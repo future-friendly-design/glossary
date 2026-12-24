@@ -10,6 +10,20 @@ If there is a term you would like to see added, head to the [contributing page](
 
 
 
+#### Typography and its partner
+
+Typography is the parent of every term in this section. Some terms are what it measures from, some are spacing decisions or the controls for them, and two are the results it aims for. Typeface is its partner and not one of its parts. A typeface is the design that typography works with, and it lives in Font terms.
+
+[**Typography**](../../terms/typography.md)
+
+Typography is the work of deciding how written text looks.
+
+[**Typeface**](../../programming-terms/fonts/typeface.md)
+
+A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive.
+
+
+
 #### The lines and heights type is measured from
 
 Every other measurement here starts from the baseline. Cap height and x-height belong to scripts with uppercase and lowercase letters, such as Latin, so not every script has them.
@@ -28,7 +42,7 @@ The x-height is the height of a typeface's lowercase letters without ascenders o
 
 [**Ascender**](ascender.md)
 
-An ascender is the part of a lowercase letter that rises above the x-height.
+An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in Latin.
 
 [**Descender**](descender.md)
 
@@ -42,15 +56,15 @@ Kerning adjusts one pair of letters. Tracking adjusts a whole run of text by the
 
 [**Kerning**](kerning.md)
 
-Kerning is the adjustment of space between two specific letters so their pairing looks evenly balanced.
+Kerning is the adjustment of space between two specific characters so the pair looks evenly spaced.
 
 [**Tracking**](tracking.md)
 
-Tracking is uniform spacing applied evenly across a run of letters, words, or a whole block of text.
+Tracking is the adjustment of the space between all the characters in a piece of text by the same amount.
 
 [**Letter spacing**](letter-spacing.md)
 
-Letter spacing is the design-tool and CSS control that adds or removes uniform space between every character in a run of text.
+Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a run of text.
 
 
 
@@ -60,15 +74,15 @@ Leading is the typographer's word for the space between lines, and line height i
 
 [**Leading**](leading.md)
 
-Leading is the vertical space between lines of text, measured from one baseline to the next.
+Leading is the distance from one line of text to the next, which in horizontal text is measured from one baseline to the next.
 
 [**Line height**](line-height.md)
 
-Line height is the property in CSS and design tools that sets the total vertical space a line of text occupies, including the text itself.
+Line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
 
 [**Vertical trim**](vertical-trim.md)
 
-Vertical trim removes the extra space a font reserves above and below its letters so text aligns to cap height and baseline.
+Vertical trim removes the extra space above the first line and below the last line of a text box, so the box ends at edges of the letters, such as the cap height and the baseline.
 
 [**Measure**](measure.md)
 
@@ -100,7 +114,7 @@ Small caps are uppercase letter shapes drawn at roughly the height of lowercase 
 
 [**Figure styles**](figure-styles.md)
 
-Figure styles are the different designs a font offers for numerals, such as lining vs oldstyle and tabular vs proportional.
+Figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
 
 [**Script (typeface)**](script-typeface.md)
 
@@ -110,11 +124,7 @@ A script typeface is a typeface drawn to look like handwriting.
 
 #### Terms from other sections
 
-These terms live in other sections because of the kind of thing they are, and typography decisions lean on them.
-
-[**Typeface**](../../programming-terms/fonts/typeface.md)
-
-A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive.
+These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface, font weight is one of the things that describes a font, and the last two describe how a script sits on its lines.
 
 [**Font**](../../programming-terms/fonts/font.md)
 

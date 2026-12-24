@@ -3,51 +3,69 @@ term: Typography
 slug: typography
 aliases: []
 level: foundational
-entry_type: overview
-summary: >-
-  Typography is the craft of arranging type, choosing typefaces and setting the
-  size, spacing, and alignment of text so it is readable, usable, and right for
-  its purpose.
+depth: core
+summary: Typography is the work of deciding how written text looks.
 related:
-  - characters-encoding
+  - typeface
+  - font
+  - legibility
+  - readability
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-24
 contributors:
   - sam-gordashko
 further_reading:
-  - title: Butterick's Practical Typography
-    url: https://practicaltypography.com/
+  - title: "What is typography? (Butterick's Practical Typography)"
+    url: https://practicaltypography.com/what-is-typography.html
     type: authority
   - title: Google Fonts Knowledge
     url: https://fonts.google.com/knowledge
     type: resource
 license: CC-BY-4.0
+tags:
+  - typography
 ---
 
 # Typography
 
 ## Definition
 
-Typography is the craft of arranging type, choosing typefaces and setting the size, spacing, and alignment of text so it is readable, usable, and right for its purpose.
+Typography is the work of deciding how written text looks.<sup>1</sup>
 
-## Why it matters
+The same words stay the same text however they are shown, and typography is every choice about how they appear.<sup>2</sup> Choosing a [typeface](../programming-terms/fonts/typeface.md), the design of the symbols and marks, is one of those choices, and the [font](../programming-terms/fonts/font.md) that carries it is only one part of typography.<sup>3</sup>
 
-Most of a digital product is text, so typography is doing quiet work on almost every screen, whether anyone planned it or not. Good typographic choices make an interface easier to read, faster to scan, and more trustworthy; poor ones add friction the user feels but cannot always name. For a design system the payoff is leverage: decisions made once (a type scale, weights, line length, spacing) ripple across every screen, so getting the typographic fundamentals right is one of the highest-return things a team can do. This category collects the vocabulary you need to make those decisions deliberately and talk about them precisely with designers and developers.
+The other terms in this section are the pieces of that work:
 
-## Key terms
+* **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line the others are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface, and an [ascender](../design-terms/typography/ascender.md) or a [descender](../design-terms/typography/descender.md) is a part of a letter that goes above or below them.
+* **The space between letters.** [Kerning](../design-terms/typography/kerning.md) adjusts one pair. [Tracking](../design-terms/typography/tracking.md) adjusts a whole piece of text, and design tools and CSS, the code that styles web pages, call the control for it [letter spacing](../design-terms/typography/letter-spacing.md).
+* **The space between lines, and how long a line runs.** [Leading](../design-terms/typography/leading.md) is the distance from one line to the next, and design tools and CSS call the control for it [line height](../design-terms/typography/line-height.md). [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below a block of text. [Measure](../design-terms/typography/measure.md) is the length of a line.
+* **What all of it is for.** [Legibility](../design-terms/typography/legibility.md) is whether a reader can tell one [character](../programming-terms/text-in-software/character.md) from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
+* **Styles a typeface can include.** [Small caps](../design-terms/typography/small-caps.md) and [figure styles](../design-terms/typography/figure-styles.md) are extra designs inside a typeface, and a [script typeface](../design-terms/typography/script-typeface.md) is a kind of typeface.
 
-A guided tour of the typography terms in this glossary, grouped by what they help you decide:
+### Why it matters in design systems
 
-* **Typefaces and fonts:** [Typeface](../programming-terms/fonts/typeface.md), [Font](../programming-terms/fonts/font.md), [Font weight](../programming-terms/fonts/font-weight.md), [Variable font](../programming-terms/fonts/variable-font.md)
-* **Anatomy and vertical metrics:** [Baseline](../design-terms/typography/baseline.md), [Hanging baseline](../language-terms/writing-systems-and-scripts/hanging-baseline.md), [Cap height](../design-terms/typography/cap-height.md), [x-height](../design-terms/typography/x-height.md), [Ascender](../design-terms/typography/ascender.md), [Descender](../design-terms/typography/descender.md)
-* **Spacing:** [Kerning](../design-terms/typography/kerning.md), [Tracking](../design-terms/typography/tracking.md), [Letter spacing](../design-terms/typography/letter-spacing.md), [Leading](../design-terms/typography/leading.md), [Line height](../design-terms/typography/line-height.md), [Vertical trim](../design-terms/typography/vertical-trim.md)
-* **Line and layout:** [Measure](../design-terms/typography/measure.md)
-* **Style and detail:** [Small caps](../design-terms/typography/small-caps.md), [Figure styles](../design-terms/typography/figure-styles.md), [Faux bold](../programming-terms/fonts/faux-bold.md), [Faux italic](../programming-terms/fonts/faux-italic.md)
-* **Font technology and coverage:** [Font subsetting](../programming-terms/fonts/font-subsetting.md), [Fallback font](../programming-terms/fonts/fallback-font.md), [Font coverage](../programming-terms/fonts/font-coverage.md)
-* **East Asian setting:** [Full-width](../programming-terms/text-in-software/full-width.md), [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md)
+Open almost any screen of a product and most of what you see is text. Somebody decided how that text looks, or nobody did and the defaults decided for them.
 
-## Further reading
+In a design system, typography is a composite design decision. It has lots of different parts in it. The bare minimum to create a text style is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again.
 
-* Foundations: [Butterick's Practical Typography](https://practicaltypography.com/)
+Those decisions are made once and then used on every screen, which is why they are worth making on purpose.
+
+None of them carries over from one [script](../language-terms/writing-systems-and-scripts/script.md) to another untouched. When a design system adds a [language](../language-terms/linguistics/language.md), look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), identify which typography properties it maps to, and decide again for that script. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters.
+
+***
+
+### Related terms and mentions
+
+[Ascender](../design-terms/typography/ascender.md) · [Baseline](../design-terms/typography/baseline.md) · [Cap height](../design-terms/typography/cap-height.md) · [Character](../programming-terms/text-in-software/character.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Kerning](../design-terms/typography/kerning.md) · [Language](../language-terms/linguistics/language.md) · [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](../design-terms/typography/script-typeface.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md) · [x-height](../design-terms/typography/x-height.md) · [Typography](../design-terms/typography/)
+
+### Further reading
+
+* Foundations: [What is typography? (Butterick's Practical Typography)](https://practicaltypography.com/what-is-typography.html)
 * Resource library: [Google Fonts Knowledge](https://fonts.google.com/knowledge)
+
+### Sources
+
+1. "Typography is the visual component of the written word" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
+2. "A text stays the same no matter how it's rendered" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
+3. "Typography encompasses all the considerations about the visual appearance of type. Fonts are one part of that" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
