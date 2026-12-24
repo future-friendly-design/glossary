@@ -59,7 +59,7 @@ While this glossary doesn't cover every script, here are some of the scripts to 
 
 ### Why it matters in design systems
 
-A script's text direction reaches across the design system: typography and font styling, text and icon layers, component and page layouts, and code and functional systems. For multi-language design systems, adding support for a new language with the same text direction is a much smaller scope of work than adding one with a different text direction.
+A script's text direction reaches across the design system: [typography](../../terms/typography.md) and font styling, text and icon layers, component and page layouts, and code and functional systems. For multi-language design systems, adding support for a new language with the same text direction is a much smaller scope of work than adding one with a different text direction.
 
 If you suspect your design system will support languages with more than one text direction at any point in the future, there are a few things you can do now to prevent rework later.
 
@@ -67,7 +67,7 @@ If you suspect your design system will support languages with more than one text
 
 For typography and font styling, it's generally a good idea to choose a typeface that explicitly supports the script you are working in, so its script rules, like text direction, are handled by the font. For example, a typeface built specifically for the Latin script won't have the [glyphs](../../programming-terms/fonts/glyph.md) required to support Arabic symbols, and vice versa.
 
-Once you have script-specific typefaces, font styling also has to account for how spacing changes with direction. In a horizontal script the space between lines runs vertically (line height); set the same text top to bottom and that line spacing runs horizontally instead, as the gap between columns. So the axis your spacing applies to flips with the direction.
+Once you have script-specific typefaces, font styling also has to account for how spacing changes with direction. In a horizontal script the space between lines runs vertically ([line height](../../design-terms/typography/line-height.md)); set the same text top to bottom and that [line spacing](../../design-terms/typography/leading.md) runs horizontally instead, as the gap between columns. So the axis your spacing applies to flips with the direction.
 
 #### Text and icon layers
 
@@ -113,7 +113,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Bidirectional text](bidirectional-text.md) · [CJK](cjk.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Greek script](greek-script.md) · [Hebrew script](hebrew-script.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mongolian script (traditional)](mongolian-script.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Tategaki](tategaki.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+[Arabic script](arabic-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bidirectional text](bidirectional-text.md) · [CJK](cjk.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Greek script](greek-script.md) · [Hebrew script](hebrew-script.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Leading](../../design-terms/typography/leading.md) · [Left-to-right](left-to-right.md) · [Line height](../../design-terms/typography/line-height.md) · [Mongolian script (traditional)](mongolian-script.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Tategaki](tategaki.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

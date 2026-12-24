@@ -46,7 +46,7 @@ The abjads the glossary has an entry for are listed below, alongside a few other
 
 ### Why it matters in design systems
 
-If your design system supports a language whose [writing system](writing-system.md) uses an abjad, that can require substantially different typography, code, and design decisions than the alphabets most projects start from, such as the Latin script used for English.
+If your design system supports a language whose [writing system](writing-system.md) uses an abjad, that can require substantially different [typography](../../terms/typography.md), code, and design decisions than the alphabets most projects start from, such as the Latin script used for English.
 
 For example, [text direction](text-direction.md): Arabic and Hebrew run right to left,<sup>3</sup> so supporting them alongside English often means mirroring the entire layout of a component or pattern and handling complex text layouts and bidirectional text in code. It's not as simple as choosing a new typeface and swapping a font. In contrast, adding another same-direction alphabet is often much closer to that: choosing a font with the right coverage and moving on.
 

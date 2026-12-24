@@ -96,7 +96,7 @@ Figma: the style menu in the Typography section, which has no label of its own o
 
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [Design token](../../design-terms/design-token.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Glyph](glyph.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [Font terms](./)
+[Character](../text-in-software/character.md) · [Design token](../../design-terms/design-token.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Glyph](glyph.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Variable font](variable-font.md) · [Font terms](./)
 
 ### Further reading
 

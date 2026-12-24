@@ -56,7 +56,7 @@ Treating a language as if it were a country or a [locale](../../programming-term
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Dialect](dialect.md) · [ISO 639-3](iso-639-3.md) · [Language family](language-family.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
+[Autonym](autonym.md) · [Baseline](../../design-terms/typography/baseline.md) · [Dialect](dialect.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [ISO 639-3](iso-639-3.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language family](language-family.md) · [Leading](../../design-terms/typography/leading.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Measure](../../design-terms/typography/measure.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Readability](../../design-terms/typography/readability.md) · [Script](../writing-systems-and-scripts/script.md) · [Tracking](../../design-terms/typography/tracking.md) · [Typography](../../terms/typography.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
 
 ### Further reading
 

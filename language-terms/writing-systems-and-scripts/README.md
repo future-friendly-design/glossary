@@ -9,7 +9,7 @@ From a zoomed-out perspective, a writing system consists of:
 * at least one script - the visual symbols used to write a language
 * an orthography - the language-specific rules on how to use a script to write the language.
 
-When a written language is represented digitally, we can zoom in to the various parts of its writing system to understand how each part connects to typography.
+When a written language is represented digitally, we can zoom in to the various parts of its writing system to understand how each part connects to [typography](../../terms/typography.md).
 
 ### Why it matters
 
@@ -17,7 +17,7 @@ The goal is to look at a part of a writing system, identify which typography pro
 
 #### Example
 
-For example, both French and Vietnamese languages use the Latin script in their writing systems. However, the orthography of each calls for differences in the marks used to modify the Latin symbols, which map to the line-height typographic property.
+For example, both French and Vietnamese languages use the Latin script in their writing systems. However, the orthography of each calls for differences in the marks used to modify the Latin symbols, which map to the [line-height](../../design-terms/typography/line-height.md) typographic property.
 
 * French - one mark per letter
 * Vietnamese - stacks multiple marks per letter
