@@ -3,7 +3,7 @@ term: Legibility
 slug: legibility
 aliases: []
 level: foundational
-depth: deep
+depth: core
 summary: Legibility is how easily a reader can tell one character apart from another.
 related:
   - readability
@@ -29,36 +29,69 @@ tags:
 
 ## Definition
 
-Legibility is how easily a reader can tell one character apart from another.
+Legibility is how easily a reader can tell one character apart from another.<sup>1</sup>
 
-It is a typographic property decided at the level of the individual [symbol](../../language-terms/writing-systems-and-scripts/symbol.md): whether a lowercase "l" can be mistaken for a capital "I" or the digit "1", an "O" for a "0". It lives in the [typeface](../../programming-terms/fonts/typeface.md) and its [glyph](../../programming-terms/fonts/glyph.md) shapes, so it is set by font choice and letterform style: weight, [x-height](x-height.md), how open the counters are, whether the zero is slashed. Its partner is [readability](readability.md), how comfortably a reader moves through whole lines and paragraphs; legibility is the zoomed-in view, readability the zoomed-out one.
+Legibility is one of the things [typography](../../terms/typography.md) aims for. Typography is the work of deciding how written text looks.<sup>2</sup>
 
-## Why it matters in design systems
+A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter or a digit. Legibility is a question about single shapes. Can a lowercase "l" be mistaken for a capital "I" or the digit "1"? Can a capital "O" pass for a zero? The answer starts with the [typeface](../../programming-terms/fonts/typeface.md), which is the design that a set of letters and other [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) shares, and with the [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) file holds for each character. It also depends on how the text is shown. Tiny text is harder to make out,<sup>3</sup> and so is text that does not stand out from its background.<sup>4</sup>
 
-It is tempting to file legibility under "a nice font", but it is specific and testable, and it is decided by choices a design system controls. The typeface comes first: some faces draw "I l 1" or "O 0" as near-twins, others keep them apart, and that is a legibility decision before it is a brand one. Font setup comes second: many families ship a slashed zero, a single-story "a", or a dotted "i" as stylistic alternates you can switch on where a misread is costly. Size and context come third: a face that is crisp on a specimen can blur at 12px on a low-resolution screen, so legibility has to be judged where the text ships, not where it is shown off. And it is not readability: a font can be flawlessly legible, every character distinct, and still be a tiring wall of text if the spacing and measure are wrong. Legibility is necessary, not sufficient.
+Legibility is a different question from [readability](readability.md), which is how comfortably a reader can move through a whole block of text. Legibility is about the shapes. Readability is about how the lines are spaced and laid out.
 
-## Example
+### Why it matters in design systems
 
-The everyday legibility failures are confusable pairs: lowercase "l", capital "I", and digit "1" collapsing into one stroke, or "O" and "0" swapping, which is why password fields, part numbers, and verification codes are where illegibility does real harm. The fix is usually a font choice or an alternate glyph, not new copy. And it is contextual: a face that separates those shapes cleanly at 72px can still merge them at the size and contrast of a real phone, so legibility belongs to the type in its setting, not the type alone. NN/g places legibility at the lowest level of content usability, the layer that decides whether a reader can recognize the characters at all before anything else about the text can matter.<sup>1</sup>
+Think of the last time you copied a password, a booking reference or a parcel number from a screen and had to guess whether one shape was a letter or a digit. Nothing was wrong with the words. Two shapes were too alike, and that is a legibility problem.
 
-## Common mistake
+Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-Treating legibility and readability as the same thing, or as "how good the font looks". They are separate and can move in opposite directions: a distinctive display face can be very legible, every letter unmistakable, yet unreadable set as a paragraph, while a plain, legible text face can be made unreadable by cramped leading or an over-long line. Diagnose them apart. If single characters get misread, that is legibility, fix the typeface or the glyph. If the page is tiring to read, that is readability, fix the spacing and layout.
+A design system makes that decision in three places.
 
-## In practice
+**The typeface.** Typefaces with unusual shapes, such as ones that imitate handwriting, are less legible.<sup>5</sup> A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. The [script typeface](script-typeface.md) entry covers that style.
 
-* **Choose the typeface for its hard cases, not its headline:** set the confusable pairs ("Il1", "O0", "rn" against "m") in the real face at the smallest size they will ship, and check that they hold apart. The hero-size specimen hides exactly the failures that bite.
-* **Switch on the alternates that fix legibility:** many fonts carry a slashed or dotted zero, a single-story "a", or a disambiguated "l" as OpenType stylistic sets. Turn them on for credential fields, codes, and data tables, and bake the choice into the component so it is not redecided per screen.
-* **Separate the diagnosis from the cure:** a misread character is a legibility problem (typeface, glyph, size); a tiring paragraph is a readability problem (spacing, measure). Naming the right one keeps you from restyling a layout when the font was the issue.
+**The proportions of the letters.** Some [scripts](../../language-terms/writing-systems-and-scripts/script.md) have two letter cases, which means each letter has a capital form and a small form. The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) and the [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) are two of them. In those scripts, how tall the small letters are compared with the capitals is a deciding factor in legibility.<sup>6</sup> That height is called the [x-height](x-height.md). Taller is not always better. Where letters carry [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), which are small marks added to a symbol, too large an x-height cramps the marks and legibility goes down.<sup>7</sup>
 
-## Related terms and mentions
+**Alternate glyphs.** Some fonts hold a second zero with a diagonal stroke through it, for the places where 0 and O are hard to tell apart.<sup>8</sup> Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. That switch is one of the font's [OpenType features](../../programming-terms/fonts/opentype-features.md), which are named instructions in a font file that tell software how to swap or place the font's glyphs. Its name is `zero`. In CSS, the code that styles web pages, it is written `font-variant-numeric: slashed-zero`.<sup>9</sup> Other fonts collect alternative shapes into groups called stylistic sets, named `ss01` to `ss20`.<sup>10</sup> What a stylistic set changes is different in every font, and none of these switches does anything unless the font holds the alternate glyph, so check the font you ship.
 
-[Glyph](../../programming-terms/fonts/glyph.md) · [Readability](readability.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [X-height](x-height.md)
+Legibility is a floor. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because line length and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
 
-## Further reading
+### Examples
+
+Here is a test string for the Latin script and the digits most easily mistaken for its letters. It shows how the characters that are easily mistaken for each other look at different font sizes and settings.
+
+```
+iIlL10oO8B
+Il1 S5 esa eco 0Oc
+turn tum
+```
+
+The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line repeats the hardest groups the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum".
+
+Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
+
+That string tests one script. Shapes that are easy to confuse exist in other scripts too, and they are different shapes. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>11</sup> The letters beh ب and teh ت are one such pair. Beh has a single dot below the shared shape and teh has two dots above it,<sup>12</sup> so in Arabic text the dots are what must stay clear when the text is small.
+
+A test string for another script has to be written with somebody who reads that script. A Latin string that passes tells you nothing about the text in any other script in the same product.
+
+***
+
+### Related terms and mentions
+
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](script-typeface.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [x-height](x-height.md) · [Typography](./)
+
+### Further reading
 
 * Foundations: [Legibility, Readability, and Comprehension (Nielsen Norman Group)](https://www.nngroup.com/articles/legibility-readability-comprehension/)
 
 ### Sources
 
-1. Legibility is the lowest-level consideration in content usability, whether people can see, distinguish, and recognize the characters in the text, and is mainly determined by typography - Nielsen Norman Group: Legibility, Readability, and Comprehension [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+1. "Legibility is the lowest-level consideration in content usability: it's whether people are able to see, distinguish, and recognize the characters and words in your text" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+2. "Typography encompasses all the considerations about the visual appearance of type" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
+3. "Use a reasonably large default font size and allow users to change the font size. Tiny text dooms legibility" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+4. "Have high contrast between characters and background" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+5. "strangely shaped fonts (e.g., emulating handwriting or gothic style) have reduced legibility" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+6. "For bicameral scripts such as Latin or Cyrillic that distinguish between upper and lowercase letters, the relative height of lowercase letters compared to their uppercase counterparts is a determining factor of legibility" - CSS Fonts Module Level 4, W3C Working Draft, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/css-fonts-4/#font-size-adjust-prop](https://www.w3.org/TR/css-fonts-4/#font-size-adjust-prop)
+7. "For text which uses diacritics, too large an x-height will actually decrease legibility as the diacritics become cramped" - CSS Fonts Module Level 4, W3C Working Draft, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/css-fonts-4/#font-size-adjust-prop](https://www.w3.org/TR/css-fonts-4/#font-size-adjust-prop)
+8. 'zero': "Some fonts contain both a default form of zero, and an alternative form which uses a diagonal slash through the counter. Especially in condensed designs, it can be difficult to distinguish between 0 and O (zero and capital O)" - Registered features, u-z, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz)
+9. "slashed-zero Enables display of slashed zeros (OpenType feature: zero)" - CSS Fonts Module Level 4, W3C Working Draft, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop)
+10. 'ss01' to 'ss20': "some fonts can contain sets of stylistic variant glyphs corresponding to portions of the character set, e.g., multiple variants for lowercase letters in a Latin font" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+11. "Many of the characters share a common base form, and are distinguished by the number and location of dots or other small diacritics, called i'jam" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+12. "the BEH joining group applies not only to U+0628 ب ARABIC LETTER BEH, which has a single dot below the skeleton, but also to U+062A ت ARABIC LETTER TEH, which has two dots above the skeleton" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I, section 9.2.3 Arabic Joining Groups [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212)
