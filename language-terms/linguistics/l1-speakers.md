@@ -33,7 +33,7 @@ tags:
 
 ## Definition
 
-L1 speakers are people who learned a language as their first or native language, usually in childhood.<sup>1</sup> "L1" is short for first language, also called a native language or mother tongue; it contrasts with an [L2](l2-speakers.md), a language learned later in addition to the first.
+L1 speakers are people who learned a language as their first or native language, usually in childhood.<sup>1</sup> "L1" is short for first [language](language.md), also called a native language or mother tongue; it contrasts with an [L2](l2-speakers.md), a language learned later in addition to the first.
 
 ### Why it matters in design systems
 
@@ -47,7 +47,7 @@ For someone raised speaking Spanish at home, Spanish is their L1, whatever other
 
 ### Related terms and mentions
 
-[Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Language & linguistics](./)
+[Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Language & linguistics](./)
 
 ### Further reading
 

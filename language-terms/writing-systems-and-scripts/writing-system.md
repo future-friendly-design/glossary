@@ -35,11 +35,11 @@ tags:
 
 A writing system defines the symbols and rules for writing a specific language.
 
-[Symbols](symbol.md) belong to a [script](script.md), and they follow their own [script rules](script-rules.md) regardless of the language they are applied to.
+[Symbols](symbol.md) belong to a [script](script.md), and they follow their own [script rules](script-rules.md) regardless of the [language](../linguistics/language.md) they are applied to.
 
 When a community sets rules on how a script can be used to write their specific language it becomes an [orthography](orthography.md).
 
-A single language may use more than one script within one writing system (Japanese mixes four scripts: kanji, hiragana, katakana, and Latin<sup>1</sup>), or more than one writing system (Serbian can be written in either Cyrillic or Latin script depending on context<sup>2</sup>).
+A single language may use more than one script within one writing system (Japanese mixes four scripts: [kanji](han-characters.md), hiragana, katakana, and Latin<sup>1</sup>), or more than one writing system (Serbian can be written in either Cyrillic or Latin script depending on context<sup>2</sup>).
 
 ### Why it matters in design systems
 
@@ -60,9 +60,9 @@ Or returning to the Serbian example from above, websites with automatic translat
 
 ### Common mistake
 
-> "We support the Latin alphabet, so we can easily support Vietnamese." - Some well intentioned team member who didn't know better
+> "We support the Latin [alphabet](alphabet.md), so we can easily support Vietnamese." - Some well intentioned team member who didn't know better
 
-Checking that a font has the right glyphs at the script level and stopping there without checking the writing system layered on top of it.
+Checking that a [font](../../programming-terms/fonts/font.md) has the right [glyphs](../../programming-terms/fonts/glyph.md) at the script level and stopping there without checking the writing system layered on top of it.
 
 The glyphs render, so the language looks supported, right up until Vietnamese's stacked vowel-and-tone marks collide with a line-height you set for English. Later on you get complaints that the quotation marks are incorrect when the website is in French.
 
@@ -83,7 +83,7 @@ When a language has more than one writing system, let the reader choose instead 
 
 ### Related terms and mentions
 
-[Cyrillic script](cyrillic.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Measure](../../design-terms/typography/measure.md) · [Orthography](orthography.md) · [Readability](../../design-terms/typography/readability.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md) · [Typography](../../terms/typography.md) · [Writing systems & scripts](./)
+[Abjad](abjad.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Logosyllabary](logosyllabary.md) · [Mark](mark.md) · [Measure](../../design-terms/typography/measure.md) · [Mongolian script (traditional)](mongolian-script.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Phoneme](../linguistics/phoneme.md) · [Pictographic](pictographic.md) · [Readability](../../design-terms/typography/readability.md) · [Reph](reph.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Sign language](../linguistics/sign-language.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Tone mark](tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

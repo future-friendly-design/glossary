@@ -4,7 +4,7 @@
 
 Language and linguistics terms are the vocabulary for talking about languages themselves: how they are classified and coded, how they vary, who speaks them, and how threatened they are.
 
-One distinction runs under the whole cluster: a [language](language.md) is not the same thing as the [script](../writing-systems-and-scripts/script.md) it is written in, and it is not the same thing as a country or a locale. A language is spoken or signed; writing is a separate layer added on top of it. The same language can be written in more than one script, and one script can write many languages, so the [writing system](../writing-systems-and-scripts/writing-system.md) that pairs a language with a script is its own thing again.
+One distinction runs under the whole cluster: a [language](language.md) is not the same thing as the [script](../writing-systems-and-scripts/script.md) it is written in, and it is not the same thing as a country or a [locale](../../programming-terms/internationalization-and-localization/locale.md). A language is spoken or signed; writing is a separate layer added on top of it. The same language can be written in more than one script, and one script can write many languages, so the [writing system](../writing-systems-and-scripts/writing-system.md) that pairs a language with a script is its own thing again.
 
 ### Why it matters
 

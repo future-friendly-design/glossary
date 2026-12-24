@@ -30,7 +30,7 @@ Characters, encoding, and the text model are how written language is represented
 
 ## Why it matters
 
-Every product handles text, and a surprising share of bugs trace back to this layer: garbled accents, miscounted string lengths, emoji sliced in half, searches that miss obvious matches, empty boxes where a script should be. Most of them come from blurring the layers, treating a character as a glyph, a code point as a byte, or a code unit as a user-visible character. Getting the model straight, plus the algorithms that operate on it (encoding, normalization, the bidirectional algorithm, segmentation), is what lets you build software that handles the world's languages without corrupting them. This category collects the vocabulary for reasoning about text precisely.
+Every product handles text, and a surprising share of bugs trace back to this layer: garbled accents, miscounted string lengths, emoji sliced in half, searches that miss obvious matches, empty boxes where a script should be. Most of them come from blurring the layers, treating a character as a glyph, a code point as a byte, or a [code unit](../programming-terms/text-in-software/code-unit.md) as a user-visible character. Getting the model straight, plus the algorithms that operate on it (encoding, normalization, the bidirectional algorithm, [segmentation](../programming-terms/text-in-software/segmentation.md)), is what lets you build software that handles the world's [languages](../language-terms/linguistics/language.md) without corrupting them. This category collects the vocabulary for reasoning about text precisely.
 
 ## Key terms
 

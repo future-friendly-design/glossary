@@ -45,7 +45,7 @@ British and American English are dialects of English that differ in spelling ("c
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Language](language.md) · [Language family](language-family.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Language & linguistics](./)
+[Autonym](autonym.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Language & linguistics](./)
 
 ### Further reading
 

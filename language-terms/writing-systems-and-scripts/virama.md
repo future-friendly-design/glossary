@@ -45,13 +45,13 @@ For example, in [Devanagari](devanagari.md) `क` (ka) plus a virama gives `क�
 
 ### Why it matters in design systems
 
-A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consonant carries a built-in vowel, and the virama (called halant in Hindi) strips that vowel to leave a bare consonant. It also does double duty: placed between two consonants, it asks the shaping software to join them into a [conjunct](conjunct.md) form.<sup>1</sup> Depending on the [font](../../programming-terms/fonts/font.md) and context, the virama may show as a small visible stroke or be absorbed into the combined conjunct shape. That makes it the small but pivotal control behind much Devanagari conjunct formation and [reordering](../../programming-terms/text-shaping-and-layout/reordering.md).
+A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consonant carries a built-in vowel, and the virama (called halant in Hindi) strips that vowel to leave a bare consonant. It also does double duty: placed between two consonants, it asks the [shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) software to join them into a [conjunct](conjunct.md) form.<sup>1</sup> Depending on the [font](../../programming-terms/fonts/font.md) and context, the virama may show as a small visible stroke or be absorbed into the combined conjunct shape. That makes it the small but pivotal control behind much Devanagari conjunct formation and [reordering](../../programming-terms/text-shaping-and-layout/reordering.md).
 
 ***
 
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Mark](mark.md) · [Matra](matra.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Reph](reph.md) · [Script](script.md) · [Symbol](symbol.md) · [Writing systems & scripts](./)
+[Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Reph](reph.md) · [Script](script.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

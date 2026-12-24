@@ -37,9 +37,9 @@ tags:
 
 Pseudolocalization is a testing technique that swaps a product's text for a fake translation, to show whether the product is ready for a real one.<sup>1</sup>
 
-Pseudolocalization is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>2</sup>
+Pseudolocalization is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.<sup>2</sup>
 
-The fake translation is made by software, not by a translator. It changes the letters and makes the text longer, but the result can still be read, so a team can keep using the product while they test it.<sup>3</sup> For example, the English label "Settings" might be shown as "\[Šéţţîñĝš one two]": accents on the letters, extra words to add length, and a bracket at each end.<sup>4</sup>
+The fake translation is made by software, not by a translator. It changes the letters and makes the text longer, but the result can still be read, so a team can keep using the product while they test it.<sup>3</sup> For example, the English label "Settings" might be shown as "\[Šéţţîñĝš one two]": [accents](../../language-terms/writing-systems-and-scripts/diacritic.md) on the letters, extra words to add length, and a bracket at each end.<sup>4</sup>
 
 The name borrows from [localization](localization.md), which is adapting a product to one particular language and place, with "pseudo" meaning fake. What it actually tests is internationalization, the earlier design and development work that makes a product able to be adapted at all.
 
@@ -68,7 +68,7 @@ How much longer should the fake text be? One published rule of thumb, when the o
 
 Pseudolocalization shows whether a product can be translated. It does not replace testing the real translated product,<sup>14</sup> and it leaves these things unchecked:
 
-* **Real scripts.** Accented Latin letters are still letters of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Some tools also mix in characters from other [scripts](../../language-terms/writing-systems-and-scripts/script.md) to help reveal [font](../fonts/font.md) problems,<sup>15</sup> but scattered characters are not words. Only real text shows whether a script is displayed correctly.
+* **Real scripts.** Accented Latin letters are still letters of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Some tools also mix in [characters](../text-in-software/character.md) from other [scripts](../../language-terms/writing-systems-and-scripts/script.md) to help reveal [font](../fonts/font.md) problems,<sup>15</sup> but scattered characters are not words. Only real text shows whether a script is displayed correctly.
 * **Right-to-left layout**, unless a mirrored version is used. Some platforms offer a second fake translation that turns the text [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so a team can check a mirrored layout without reading a right-to-left language.<sup>16</sup> It works by reversing the original characters, so it is still not Arabic or Hebrew.<sup>17</sup>
 * **Shorter and taller text.** A translation can be shorter than the original, which is hard to imitate and so is left out.<sup>18</sup> Accented Latin letters also do not show how much taller the text of another script can be.<sup>19</sup>
 * **Translation quality.** No real language is involved, so there is no translation to judge. Whether the words are right, natural, and respectful can only be checked by someone who knows the language.
@@ -79,7 +79,7 @@ For a design system, this makes pseudolocalization a cheap habit to add to compo
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
+[Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
 
 ### Further reading
 

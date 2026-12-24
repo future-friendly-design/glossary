@@ -33,7 +33,7 @@ tags:
 
 ## Definition
 
-A featural script is a type of [script](script.md) whose symbol shapes are built to reflect the physical features of the sounds they represent, so related sounds get visually related symbols. [Hangul](hangul.md), the Korean script, is the most cited example; the Unicode Standard says it may be considered a featural syllabic script.<sup>1</sup> That sets it apart from an ordinary [alphabet](alphabet.md), where the link between a letter's shape and its sound is arbitrary.
+A featural script is a type of [script](script.md) whose symbol shapes are built to reflect the physical features of the sounds they represent, so related sounds get visually related symbols. [Hangul](hangul.md), the Korean script, is the most cited example; the [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) says it may be considered a featural syllabic script.<sup>1</sup> That sets it apart from an ordinary [alphabet](alphabet.md), where the link between a letter's shape and its sound is arbitrary.
 
 For example, in Hangul the basic consonant ㄴ (n) gains a stroke to become ㄷ (d) and another to become ㅌ (t), each a stronger sound, so related sounds take related shapes.<sup>2</sup>
 
@@ -46,15 +46,15 @@ The scripts described as featural that the glossary has an entry for are listed 
 
 ### Why it matters in design systems
 
-Featural design shows that a script's shapes can carry linguistic structure directly, rather than assigning arbitrary symbols to sounds. Hangul, developed under King Sejong and promulgated in 1446,<sup>3</sup> was designed so its five basic consonants are shaped after the human speech organs used to make each sound, so related sounds look related;<sup>4</sup> the letters are then grouped into square syllable blocks built from a set of alphabetic components, rather than written in a simple line.<sup>5</sup> [Canadian Aboriginal Syllabics](canadian-aboriginal-syllabics.md) is also often described as featural, because rotating a consonant's symbol systematically encodes the following vowel (which is why it is sometimes called a featural abugida).
+Featural design shows that a script's shapes can carry linguistic structure directly, rather than assigning arbitrary [symbols](symbol.md) to sounds. Hangul, developed under King Sejong and promulgated in 1446,<sup>3</sup> was designed so its five basic consonants are shaped after the human speech organs used to make each sound, so related sounds look related;<sup>4</sup> the letters are then grouped into square syllable blocks built from a set of alphabetic components, rather than written in a simple line.<sup>5</sup> [Canadian Aboriginal Syllabics](canadian-aboriginal-syllabics.md) is also often described as featural, because rotating a consonant's symbol systematically encodes the following vowel (which is why it is sometimes called a featural [abugida](abugida.md)).
 
-The practical consequence is the unit of layout. Because Hangul builds syllable blocks out of letter components, [font](../../programming-terms/fonts/font.md) design and rendering treat the block, not the single letter, as the shape that has to sit consistently in a square. That is a different problem from placing alphabetic letters one after another, so featural does not mean "just an alphabet" when you scope typeface and layout work.
+The practical consequence is the unit of layout. Because Hangul builds syllable blocks out of letter components, [font](../../programming-terms/fonts/font.md) design and rendering treat the block, not the single letter, as the shape that has to sit consistently in a square. That is a different problem from placing alphabetic letters one after another, so featural does not mean "just an alphabet" when you scope [typeface](../../programming-terms/fonts/typeface.md) and layout work.
 
 ***
 
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Alphabet](alphabet.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Font](../../programming-terms/fonts/font.md) · [Hangul script](hangul.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) · [Writing systems & scripts](./)
+[Abugida](abugida.md) · [Alphabet](alphabet.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Font](../../programming-terms/fonts/font.md) · [Hangul script](hangul.md) · [Language](../linguistics/language.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

@@ -36,11 +36,11 @@ Font subsetting is the practice of making a smaller copy of a font file by keepi
 
 Font subsetting is something done to a [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup>
 
-A subset is a smaller part taken from a whole set. A font holds one or more shapes, called [glyphs](glyph.md), for each character it covers, together with instructions for swapping and placing those glyphs. The smaller copy is called a subset font, or just a subset.
+A subset is a smaller part taken from a whole set. A font holds one or more shapes, called [glyphs](glyph.md), for each [character](../text-in-software/character.md) it covers, together with instructions for swapping and placing those glyphs. The smaller copy is called a subset font, or just a subset.
 
 ### Why it matters in design systems
 
-A font is a file, and a file has to be downloaded before a page can use it. A font that covers many scripts can be a large file, and a page written in one language uses only a small part of it. Subsetting removes the rest so the page appears sooner. It is a sensible thing to do. It is also done out of the designer's sight, in the step that prepares a product for release, or by the service that hosts the fonts. Google Fonts, one such service, uses the slicing described below extensively.<sup>3</sup>
+A font is a file, and a file has to be downloaded before a page can use it. A font that covers many scripts can be a large file, and a page written in one [language](../../language-terms/linguistics/language.md) uses only a small part of it. Subsetting removes the rest so the page appears sooner. It is a sensible thing to do. It is also done out of the designer's sight, in the step that prepares a product for release, or by the service that hosts the fonts. Google Fonts, one such service, uses the slicing described below extensively.<sup>3</sup>
 
 Subsetting changes a font's [coverage](font-coverage.md), the set of characters it has glyphs for, so the font you chose and tested is no longer the font your readers receive.
 
@@ -70,7 +70,7 @@ Both failures are invisible to the team that caused them, because the team's own
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Tofu](tofu.md) · [Variable font](variable-font.md) · [Font terms](./)
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Noto fonts](noto-fonts.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SIL fonts](sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Tofu](tofu.md) · [Variable font](variable-font.md) · [Font terms](./)
 
 ### Further reading
 

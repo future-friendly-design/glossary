@@ -37,13 +37,13 @@ Tofu is the nickname for the empty box that appears in place of a character when
 
 Tofu is what you see when every [font](font.md) available, the files that hold the shapes software uses to show text, falls short.<sup>2</sup>
 
-For example, the Amharic greeting ሰላም ("selam", "peace") is written with three characters of [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). On a device with no font for Ethiopic, the same word appears as three empty boxes, as in the image below.
+For example, the Amharic greeting ሰላም ("selam", "peace") is written with three [characters](../text-in-software/character.md) of [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). On a device with no font for Ethiopic, the same word appears as three empty boxes, as in the image below.
 
 <figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a Latin-script font that has none, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
 
 ### Why it matters in design systems
 
-A row of small empty rectangles where words should be is easy to dismiss as a glitch. For the person reading, it is their name, their message or their language that has been replaced by boxes, and they cannot read any of it.
+A row of small empty rectangles where words should be is easy to dismiss as a glitch. For the person reading, it is their name, their message or their [language](../../language-terms/linguistics/language.md) that has been replaced by boxes, and they cannot read any of it.
 
 Each box stands for one real character. The software received the character correctly and then could not find a font with a [glyph](glyph.md) for it.<sup>3</sup> So the text itself is not damaged. Nothing needs to be typed again, and the same text will read correctly anywhere a suitable font is present.
 
@@ -66,7 +66,7 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Noto fonts](noto-fonts.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Font terms](./)
+[Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Noto fonts](noto-fonts.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md) · [Font terms](./)
 
 ### Further reading
 

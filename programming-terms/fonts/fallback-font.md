@@ -36,7 +36,7 @@ A fallback font is a font that software uses when your main font has no glyph fo
 
 A fallback font is a kind of [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup> You can choose fallback fonts yourself, or the device chooses one for you.
 
-A font only has glyphs for the characters its makers drew, and that set of characters is its [font coverage](font-coverage.md). So a product does not name one font. It names a list of fonts in order of preference, often called a font stack, and every font after the first one is a fallback.
+A font only has [glyphs](glyph.md) for the [characters](../text-in-software/character.md) its makers drew, and that set of characters is its [font coverage](font-coverage.md). So a product does not name one font. It names a list of fonts in order of preference, often called a font stack, and every font after the first one is a fallback.
 
 ### Why it matters in design systems
 
@@ -57,7 +57,7 @@ These are the steps a web browser follows. They come from CSS, the language that
 
 Because the search runs for each character, a single line can be shown in two or three fonts, and so can a single word.
 
-Two fonts set to the same size do not look the same size.<sup>8</sup> The fallback can look bigger or smaller than its neighbours even though every setting is identical. Fonts made for different scripts also need different amounts of room above and below the line.<sup>9</sup> And CSS only promises that lines will sit exactly one [line height](../../design-terms/typography/line-height.md) apart when all of their text is in the same font.<sup>10</sup> So mixed-script text can shift. Lines may sit further apart where the fallback appears, and a button that fitted its label in one language may no longer fit it in another.
+Two fonts set to the same size do not look the same size.<sup>8</sup> The fallback can look bigger or smaller than its neighbours even though every setting is identical. Fonts made for different scripts also need different amounts of room above and below the line.<sup>9</sup> And CSS only promises that lines will sit exactly one [line height](../../design-terms/typography/line-height.md) apart when all of their text is in the same font.<sup>10</sup> So mixed-script text can shift. Lines may sit further apart where the fallback appears, and a button that fitted its label in one [language](../../language-terms/linguistics/language.md) may no longer fit it in another.
 
 A fallback can also appear while a page loads. A font that has to be downloaded is not there in the first moment, so the page may be shown in a fallback first and then shown again when your font arrives. If the two fonts have different proportions, the whole layout moves in front of the reader. The closer the fallback's proportions are to your font's, the smaller that movement is.<sup>11</sup>
 
@@ -67,16 +67,16 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 ### In practice
 
-* **Name a font for every script you support.** Put it in the list on purpose, so that step 3 is rarely reached. In a design system this means the font family value is a list, not one name. For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif`. The [Noto fonts](noto-fonts.md) are a free collection with a family for many scripts.
+* **Name a font for every script you support.** Put it in the list on purpose, so that step 3 is rarely reached. In a design system this means the [font family](typeface.md) value is a list, not one name. For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif`. The [Noto fonts](noto-fonts.md) are a free collection with a family for many scripts.
 * **End the list with a generic name.** Names such as `sans-serif` mean "any font of this general kind", and adding one as the last item is the recommended safety net.<sup>12</sup> It is not a design choice, though. What a generic name gives you can change with the character, the language of the text and the person's own settings.<sup>13</sup>
-* **Choose fallbacks that sit well beside the main font.** Compare them in a real mixed-script line, at the sizes you use. Look at weight, apparent size and the height of the line, and adjust the fallback, not the main font.
+* **Choose fallbacks that sit well beside the main font.** Compare them in a real mixed-script line, at the sizes you use. Look at [weight](font-weight.md), apparent size and the height of the line, and adjust the fallback, not the main font.
 * **Check that the fallback is correct, not only present.** A font can hold every character of a script and still lack the instructions it needs for connecting or stacking its shapes. [Font coverage](font-coverage.md) explains how to test for that.
 
 ***
 
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Noto fonts](noto-fonts.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Tofu](tofu.md) · [x-height](../../design-terms/typography/x-height.md) · [Font terms](./)
+[Character](../text-in-software/character.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [x-height](../../design-terms/typography/x-height.md) · [Font terms](./)
 
 ### Further reading
 

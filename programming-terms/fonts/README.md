@@ -4,17 +4,17 @@
 
 When your design system chooses a [typeface](typeface.md), it is choosing the visual identity of written content. In programming, each typeface comes as one or more font files, which software loads and then reads during [text shaping](../text-shaping-and-layout/text-shaping.md). Text needs both: the font, and a [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that uses it.
 
-A [font](font.md) is a file that holds the shape for each character of text, called a [glyph](glyph.md), plus instructions for how to swap and place those glyphs during the text shaping process. A font has a limited number of glyphs specific to the script or scripts it was designed to support.
+A [font](font.md) is a file that holds the shape for each [character](../text-in-software/character.md) of text, called a [glyph](glyph.md), plus instructions for how to swap and place those glyphs during the text shaping process. A font has a limited number of glyphs specific to the script or scripts it was designed to support.
 
 Text shaping happens before text appears on a screen: software reads the font file and picks the right shapes (glyphs) for each character of text and decides where they go. When the text contains a character the font doesn’t have a glyph for, the software either borrows a shape from another font, called a [fallback font](fallback-font.md), or shows an empty box, called [tofu](tofu.md).
 
 ### Why it matters
 
-Choosing fonts for a multilingual product needs to be done with care. A font that looks right in the English brand deck may have no Arabic glyphs which means you need to choose a fallback font.
+Choosing fonts for a multilingual product needs to be done with care. A font that looks right in the English brand deck may have no [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) glyphs which means you need to choose a fallback font.
 
 #### Example
 
-Set a page in a font made only for the Latin script, then show an Amharic name in it. The name does not appear in the style you chose. It appears as empty boxes, or in whatever unrelated font the operating system finds first. Neither outcome is a type decision anyone made on purpose.
+Set a page in a font made only for the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), then show an Amharic name in it. The name does not appear in the style you chose. It appears as empty boxes, or in whatever unrelated font the operating system finds first. Neither outcome is a type decision anyone made on purpose.
 
 ***
 
@@ -54,7 +54,7 @@ Font weight is how thick the strokes of a font are, from very thin to very heavy
 
 A variable font is a kind of font file that holds a range of styles of a typeface, such as its weights, in a single file.
 
-One more term shares the word "script" without sharing the meaning. A script typeface is a style of lettering that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of symbols used to write a language. The category comes from Latin type; other scripts have handwriting-based styles of their own.
+One more term shares the word "script" without sharing the meaning. A script typeface is a style of lettering that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write a [language](../../language-terms/linguistics/language.md). The category comes from Latin type; other scripts have handwriting-based styles of their own.
 
 [**Script (typeface)**](../../design-terms/typography/script-typeface.md)
 

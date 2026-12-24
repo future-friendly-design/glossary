@@ -40,7 +40,7 @@ Localization is the second half of a pair. The first half is [internationalizati
 
 ### Why it matters in design systems
 
-Most people meet localization as a language menu. You choose another language, and the words change. That makes it look like translation, and translation is only one part of it.<sup>5</sup>
+Most people meet localization as a [language](../../language-terms/linguistics/language.md) menu. You choose another language, and the words change. That makes it look like translation, and translation is only one part of it.<sup>5</sup>
 
 A language and a place come with habits that readers there expect a product to follow, and most of them are not words at all. Software has a name for one such set of language and regional preferences: a [locale](locale.md).<sup>6</sup> Here is some of what changes from one locale to the next:
 
@@ -63,7 +63,7 @@ That gives designers two jobs here, even though they are not the ones translatin
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Locale](locale.md) · [Pseudolocalization](pseudolocalization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Internationalization & localization terms](./)
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Locale](locale.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Pseudolocalization](pseudolocalization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
 
 ### Further reading
 

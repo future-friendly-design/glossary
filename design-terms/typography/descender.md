@@ -48,7 +48,7 @@ The [font](../../programming-terms/fonts/font.md), the file that holds a [typefa
 
 Two design decisions touch descenders directly.
 
-The first is [line height](line-height.md). To test a tight line height, set two lines so that letters with descenders sit directly above capitals that carry accents, such as `gyp` over `ÉÀ`, and look for the place where they meet.
+The first is [line height](line-height.md). To test a tight line height, set two lines so that letters with descenders sit directly above capitals that carry [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), such as `gyp` over `ÉÀ`, and look for the place where they meet.
 
 The second is trimming. [Vertical trim](vertical-trim.md) removes the extra room a font reserves above and below its letters, and in CSS, the code that styles web pages, the bottom of a trimmed text box can be set to the baseline.<sup>7</sup> Descenders then hang below the box. Padding measured from that edge will look tighter under `page` than under `HELLO`.
 
@@ -64,7 +64,7 @@ The tail of a lowercase `y` that hangs below the baseline is its descender.
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
 
 ### Further reading
 
