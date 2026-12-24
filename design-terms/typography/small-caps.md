@@ -41,7 +41,7 @@ A word in capital letters stands out in a paragraph. Sometimes that is the point
 
 They only work when they are designed. In a font that holds real small caps, their height and their colour, meaning how light or dark they look on the page, have been tuned to blend with the capitals and lowercase letters beside them.<sup>5</sup>
 
-[OpenType](../../programming-terms/fonts/opentype.md) is a font file format. A font in that format offers small caps through [OpenType features](../../programming-terms/fonts/opentype-features.md), which are named instructions in a font file that tell software to swap one glyph for another. There are two, and they do different jobs. On the web they are switched on with CSS, the code that styles web pages:
+[OpenType](../../programming-terms/fonts/opentype.md) is a font file format. A font in that format offers small caps through [OpenType features](../../programming-terms/fonts/opentype-features.md), which are named instructions in a font file that tell software how to swap or place the font's glyphs. There are two, and they do different jobs. On the web they are switched on with CSS, the code that styles web pages:
 
 | What it changes                                             | OpenType feature | CSS                                               |
 | ----------------------------------------------------------- | ---------------- | ------------------------------------------------- |
@@ -50,7 +50,7 @@ They only work when they are designed. In a font that holds real small caps, the
 
 Small caps can bring other shapes with them. A font may include digits designed to sit with its small caps, one of its [figure styles](figure-styles.md).<sup>10</sup>
 
-Small caps are not available to every script. A script with one set of letters has no capitals to make small. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>11</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>12</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>13</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>14</sup> So when a label styled in small caps is translated into Arabic or Hindi, the style has nothing to change. Whatever the small caps were there to show, such as a heading or a category, has to be shown another way in that script, and that is a decision to make with somebody who reads it.
+Small caps are not available to every script. A script with one set of letters has no capitals to make small. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>11</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>12</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>13</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>14</sup> So when a label styled in small caps is translated into Arabic or Hindi, the style has no capital or lowercase letters to change. Whatever the small caps were there to show, such as a heading or a category, has to be shown another way in that script, and that is a decision to make with somebody who reads it.
 
 ### Examples
 
@@ -69,7 +69,7 @@ Nothing warns you when it happens. The text still looks like small caps at a gla
 ### In practice
 
 * **Check that the font holds small caps before you design with them.** In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>20</sup> so a font without small caps shows ordinary letters and the gap is easy to see.
-* **Give small caps a text style of their own, with extra letter spacing.** Butterick's Practical Typography, a widely used style guide, gives two rules. Never use the small-cap formatting box in a word processor,<sup>21</sup> and treat small caps like text in all capitals by adding [letter spacing](letter-spacing.md),<sup>22</sup> which the guide sets in CSS at 0.05em to 0.12em, or 5 to 12 percent of the font size.<sup>23</sup> Both are that guide's advice, not a standard.
+* **Give small caps a text style of their own, with extra letter spacing.** Butterick's Practical Typography, a style guide for typography, gives two rules. Never use the small-cap formatting box in a word processor,<sup>21</sup> and treat small caps like text in all capitals by adding [letter spacing](letter-spacing.md),<sup>22</sup> which the guide sets in CSS at 0.05em to 0.12em, or 5 to 12 percent of the font size.<sup>23</sup> Both are that guide's advice, not a standard.
 * **Keep the features when a web font is made smaller.** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) makes a smaller copy of a font file by removing what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and `smcp` and `c2sc` are not on it.<sup>24</sup> Ask for them by name, or the browser will fall back to fakes.
 
 ***
