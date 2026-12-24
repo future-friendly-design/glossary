@@ -24,41 +24,82 @@ further_reading:
   - title: "WCAG 2.1: 1.4.12 Text Spacing"
     url: https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html
     type: authority
-  # type: resource -> empty until a matching pick exists in DS | Designer Resources;
-  # a talk/guide on web vertical rhythm would fit here.
 license: CC-BY-4.0
 ---
 
 # Line height
 
 ## Definition
-Line height is the property in CSS and design tools that sets the total vertical space a line of text occupies, including the text itself.
 
-## Why it matters
-This is where leading actually gets set in the tools you use every day: the CSS `line-height` property and Figma's "Line height" control. Same goal as leading, give text room to breathe, but here's the subtlety that trips people up. Classic leading was the space *added between* lines. Line height is the height of the *whole* line box, text included. They aim at the same thing and measure it differently, which is exactly why "leading" and "line height" feel like they should be identical and then don't quite line up.
+Line height is the property in CSS and design tools that sets the total vertical space a line of text occupies, including the text itself.<sup>1</sup> A property is one setting of a piece of text, like its size or its colour, and CSS is the code that styles web pages.
 
-## Example
-In CSS, `line-height: 1.5` on 16px text produces 24px line boxes. In Figma, setting Line height to 150% on 16px text does the same.
+Designers use line height to set how far apart the lines of a paragraph sit, a distance that typographers call [leading](leading.md). The space is vertical when lines run across the page. In [vertical text](../../terms/vertical-text.md), where the lines are columns, the same property sets how wide each column's share of the page is.<sup>2</sup>
 
-## Also called
-Figma: Line height · CSS: `line-height`. The print-world term for the same idea is [leading](leading.md).
+### Why it matters in design systems
 
-## Common mistake
-Treating leading and line height as the same number you can swap freely. They target the same look but measure differently, so a "20px of leading" mental model doesn't map cleanly onto `line-height: 20px`. The other classic trap is CSS-specific: a unitless `line-height: 1.5` scales with the font size, while `line-height: 24px` stays locked at 24 even when the text grows.
+Type two lines of text in any design tool and they land a set distance apart. Every line of text sits in an invisible slot, and line height is the size of that slot. Software reads from the [font](../../programming-terms/fonts/font.md) how far its letters reach above and below the [baseline](baseline.md), the invisible line that the letters are lined up on. It takes that height away from the line height, then puts half of what is left above the letters and half below.<sup>3</sup> So the number you type is never only the gap between lines. It is the letters plus the space around them. When the number is smaller than the letters, what is left is a negative amount, and the lines are pulled closer together than the letters are tall.<sup>4</sup>
 
-## In practice
-Three connections worth building into a design system:
-- **[Tokens](../design-token.md):** store line height as a unitless ratio (like `1.5`), not a pixel value, so it scales when font sizes change. Pixel-locked line heights are a common source of broken vertical rhythm in a token system.
-- **Accessibility:** WCAG 2.1 (Success Criterion 1.4.12, Text Spacing) expects content to stay usable when a reader bumps line height to at least 1.5x the font size, so avoid layouts that clip or overlap when text spacing increases. See [Understanding 1.4.12](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html). *(Verify exact wording before publish.)*
-- **Languages:** scripts with tall ascenders or stacked diacritics (for example Thai, Devanagari, or Vietnamese with its layered marks) can clip at a line height tuned only for Latin text, so test multilingual content and give it more vertical room. *(Flag for the language experts to confirm specifics.)*
+What has to fit in the slot depends on the [script](../../language-terms/writing-systems-and-scripts/script.md) and the [language](../../language-terms/linguistics/language.md), and this is where a value chosen for English stops working. A [mark](../../language-terms/writing-systems-and-scripts/mark.md) is a smaller [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) added to a letter, such as an accent. Stacked marks take up more vertical space on a letter. That extra height needs room between lines, which is what line height controls. Vietnamese is written in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and one Vietnamese vowel can carry two marks at once,<sup>5</sup> as in Tiếng Việt ("Vietnamese"). That would mean a larger value for the line height when working with the Vietnamese language compared to French. Capital letters with marks are a known tight spot.<sup>6</sup>
 
-In Figma, "Auto" line height varies by typeface, so set an explicit value when you need consistency across fonts. The [MDN line-height page](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height) shows how the unit choices behave.
+Other scripts need room in other places. [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) places vowel marks and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md), which show the pitch of the voice, above its letters, one above the other, and can add marks below the line too.<sup>7</sup> In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), letters travel further above and below the baseline than Latin letters do, and the line height has to allow for that.<sup>8</sup>
 
-## Related terms
-[Design token](../design-token.md) · [Leading](leading.md) · [Measure](measure.md) · [Vertical trim](vertical-trim.md)
+Usually you have to change the line height as well as the [letter spacing](letter-spacing.md), especially if you are working from English in the Latin script into something like Mongolian, because they are not the same. The traditional [Mongolian script](../../language-terms/writing-systems-and-scripts/mongolian-script.md) is written in columns from top to bottom,<sup>9</sup> so there the line height is the width of a column.
 
-## Further reading
-- Code & specs: [line-height (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
-- Design tools: [Explore text properties (Figma Help)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-- Foundations: [WCAG 2.1: 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)
-- *Resource library: (empty until a matching pick exists in DS | Designer Resources; a talk or guide on web vertical rhythm would fit here)*
+A design system that supports more than one script needs a line height for each one, and sometimes for each language, checked against real text.
+
+### Example
+
+In CSS, `line-height: 1.5` on 16px text gives a line height of 24px, because a plain number is multiplied by the font size.<sup>10</sup> In Figma, a line height can be a fixed number of pixels or a percentage of the font size,<sup>11</sup> so 150% on 16px text gives the same 24px.
+
+Both tools also have a setting that leaves the choice to the font. In Figma it is called Auto, and it is the default. It uses the font's own default line height, which varies between [typefaces](../../programming-terms/fonts/typeface.md).<sup>12</sup> In CSS it is called `normal`, and it works the line height out from measurements stored in the font.<sup>13</sup> Two fonts at the same size can therefore produce lines that sit different distances apart.
+
+### Also called
+
+Figma: Line height · CSS: `line-height`. Also line spacing.<sup>14</sup> Leading is the typographer's word for the distance that line height sets.
+
+### Common mistake
+
+Saving a fixed line height in a text style, and then changing the font. A fixed line height is a number that doesn't respond to the changes in the font. Swap in a typeface for another script and the slot stays the size that suited the old one. The new letters and their marks may need more room than that, and this is when people report that the tops and bottoms of stacked marks are cut off.
+
+CSS has its own version of this. A line height written as a length, such as `24px`, is handed down to the text inside an element as that same fixed length, even where the text inside is larger. A plain number is handed down as a number and multiplied again by each font size.<sup>15</sup>
+
+### In practice
+
+* **Store a ratio in the token.** A [design token](../design-token.md) is a named design decision that tools and code share. A plain number such as `1.5`, or a percentage in Figma, keeps its proportion when the font size changes. In CSS, a number with no unit is the preferred way to set line height in most cases.<sup>16</sup>
+* **Know what accessibility requires and what is advice.** WCAG 2.2 Success Criterion 1.4.12 Text Spacing, Level AA, is a requirement. Nothing may be lost when a reader sets the line height to at least 1.5 times the font size.<sup>17</sup> It is about your layout surviving the reader's change, and it does not require your own text to use 1.5.<sup>18</sup> The advice to use at least 1.5 for main paragraph text comes from MDN, and it is advice.<sup>19</sup> In both cases, do not give text containers a fixed height.
+* **Set it per script, and trim separately.** Give each script you support its own line height, and test it with real sentences that include capital letters with marks. Line height also adds space above the first line and below the last line of a text box. [Vertical trim](vertical-trim.md) removes that space without bringing the lines closer together.<sup>20</sup>
+
+***
+
+### Related terms and mentions
+
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Baseline](baseline.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](measure.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [Typography](./)
+
+### Further reading
+
+* Code & specs: [line-height (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+* Design tools: [Explore text properties (Figma Help)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+* Foundations: [WCAG 2.1: 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)
+
+### Sources
+
+1. "Line height allows you to control the vertical distance between lines of text in a paragraph" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+2. "The line-height CSS property sets the height of a line box in horizontal writing modes. In vertical writing modes, it sets the width of a line box" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+3. "Half the leading (its half-leading) is added above A of the first available font, and the other half below D of the first available font" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+4. "Note: L may be negative" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+5. For the Vietnamese letter Ẩ, "Normalization Form D decomposes this combination into the combining character sequence, such as \<U+0041, U+0302, U+0309>", which is one base letter followed by two marks - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+6. "Accented capitals pose a challenge for leading because of the limit of space" - Design Challenges, Vietnamese Typography [https://vietnamesetypography.com/design-challenges/](https://vietnamesetypography.com/design-challenges/)
+7. "Thai places vowel and tone marks above base characters, one above the other, and can also add combining characters below the line" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
+8. "the ascenders and descenders of Arabic letters tend to travel further from the baseline that is usual in Latin script text. Allowances for this need to be made for line height settings on a page" - Arabic, Modern Standard orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+9. "Mongolian script is written vertically, top to bottom, in columns that flow left to right" - Mongolian Traditional script orthography notes, r12a [https://r12a.github.io/scripts/mong/mn.html](https://r12a.github.io/scripts/mong/mn.html)
+10. "The preferred line height is this number multiplied by the element's computed font-size" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+11. "Figma allows you to set a fixed line height in pixels (px) or a line height that's a percentage of the font size (%)" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+12. "By default, line height is set to Auto. This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+13. "Determine the preferred line height automatically based on font metrics" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+14. "Line height (line spacing) to at least 1.5 times the font size" - Success Criterion 1.4.12 Text Spacing (Level AA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+15. "the first one inherits as a number, which will lead to different line heights if descendants have different font sizes; the last two as inherit as absolute lengths, which will not be influenced by the font size on descendants" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+16. "In most cases, this is the preferred way to set line-height and avoid unexpected results due to inheritance" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+17. "no loss of content or functionality occurs by setting all of the following and by changing no other style property: Line height (line spacing) to at least 1.5 times the font size" - Success Criterion 1.4.12 Text Spacing (Level AA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+18. "Content is not required to use these text spacing values. The requirement is to ensure that when a user overrides the authored text spacing, content or functionality is not lost" - Success Criterion 1.4.12 Text Spacing (Level AA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+19. "Use a minimum value of 1.5 for line-height for main paragraph content" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+20. "specifies whether to trim half-leading at the start/end of the box's content to better match its content edge to its text content" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
