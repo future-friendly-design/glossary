@@ -43,7 +43,7 @@ A single language may use more than one script within one writing system (Japane
 
 ### Why it matters in design systems
 
-The goal is to zoom in and look at a part of a writing system, identify which typography properties it maps to, and make user-friendly decisions when working with text in a design system.
+The goal is to zoom in and look at a part of a writing system, identify which [typography](../../terms/typography.md) properties it maps to, and make user-friendly decisions when working with text in a design system.
 
 This is especially important when working with languages that are not commonly documented inside digital design systems.
 
@@ -83,7 +83,7 @@ When a language has more than one writing system, let the reader choose instead 
 
 ### Related terms and mentions
 
-[Cyrillic script](cyrillic.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md) · [Writing systems & scripts](./) · [Typography](../../terms/typography.md)
+[Cyrillic script](cyrillic.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Measure](../../design-terms/typography/measure.md) · [Orthography](orthography.md) · [Readability](../../design-terms/typography/readability.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md) · [Typography](../../terms/typography.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

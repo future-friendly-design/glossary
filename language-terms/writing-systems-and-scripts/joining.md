@@ -67,7 +67,7 @@ The shape of a symbol changes depending on **where it sits in the word** and **w
 
 Not every symbol takes all four. Some join on one side only, so they appear just in the isolated and final shapes.
 
-As you can imagine, supporting a language whose writing system has a joining script rule influences multiple parts of the design system across typography, design, and development.
+As you can imagine, supporting a language whose writing system has a joining script rule influences multiple parts of the design system across [typography](../../terms/typography.md), design, and development.
 
 In typography, the [typeface](../../programming-terms/fonts/typeface.md) must include [glyphs](../../programming-terms/fonts/glyph.md) for all positional forms of the script's symbols. In design, [tracking](../../design-terms/typography/tracking.md) and [letter-spacing](../../design-terms/typography/letter-spacing.md) must stay at zero for these scripts, because adding space between symbols breaks the joins.<sup>1</sup>
 
@@ -93,7 +93,7 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../linguistics/language.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Mongolian script (traditional)](mongolian-script.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tracking](../../design-terms/typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+[Arabic script](arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../linguistics/language.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Mongolian script (traditional)](mongolian-script.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Orthography](orthography.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tracking](../../design-terms/typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

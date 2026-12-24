@@ -61,7 +61,7 @@ While this glossary doesn't cover every script rule (or every script), here's a 
 
 ### Why it matters in design systems
 
-Script rules define several behaviours that influence design decisions that extend past typography and font styling. When a design system needs to support multiple languages, it is important to zoom out and look at the design elements and styling properties related to text in order to understand the full scope of system requirements.
+Script rules define several behaviours that influence design decisions that extend past [typography](../../terms/typography.md) and font styling. When a design system needs to support multiple languages, it is important to zoom out and look at the design elements and styling properties related to text in order to understand the full scope of system requirements.
 
 A script rule can affect design system decisions at multiple levels:
 

@@ -71,7 +71,7 @@ Line spacing. In design tools and in CSS, the control that sets it is called [li
 
 ### Related terms and mentions
 
-[Baseline](baseline.md) · [Character](../../programming-terms/text-in-software/character.md) · [Font](../../programming-terms/fonts/font.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](line-height.md) · [Measure](measure.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tracking](tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Typography](./)
+[Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Baseline](baseline.md) · [Character](../../programming-terms/text-in-software/character.md) · [Descender](descender.md) · [Font](../../programming-terms/fonts/font.md) · [Kerning](kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](line-height.md) · [Measure](measure.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tracking](tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [Typography](./)
 
 ### Further reading
 

@@ -52,7 +52,7 @@ So for a design system, supporting RTL is more than flipping the text. The whole
 
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Bidirectional text](bidirectional-text.md) · [Hebrew script](hebrew-script.md) · [Left-to-right](left-to-right.md) · [Script rules](script-rules.md) · [Text direction](text-direction.md) · [Writing systems & scripts](./)
+[Arabic script](arabic-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bidirectional text](bidirectional-text.md) · [Hebrew script](hebrew-script.md) · [Left-to-right](left-to-right.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Text direction](text-direction.md) · [Writing systems & scripts](./)
 
 ### Further reading
 
