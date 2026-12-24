@@ -23,3 +23,9 @@ license: CC-BY-4.0
 {% hint style="info" %}
 This entry is being written and will appear here soon.
 {% endhint %}
+
+***
+
+### Related terms and mentions
+
+[Alias token](design-tokens/alias-token.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Design token](design-token.md) · [Token structure](design-tokens/token-structure.md)

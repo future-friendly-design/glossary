@@ -23,3 +23,9 @@ license: CC-BY-4.0
 {% hint style="info" %}
 This entry is being written and will appear here soon.
 {% endhint %}
+
+***
+
+### Related terms and mentions
+
+[Design token](design-token.md)
