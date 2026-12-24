@@ -17,6 +17,9 @@ updated: 2026-06-25T00:00:00.000Z
 contributors:
   - sam-gordashko
 further_reading:
+  - title: 'Understanding Success Criterion 1.4.8: Visual Presentation (W3C)'
+    url: https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html
+    type: code
   - title: Legibility, Readability, and Comprehension (Nielsen Norman Group)
     url: https://www.nngroup.com/articles/legibility-readability-comprehension/
     type: authority
@@ -31,36 +34,83 @@ tags:
 
 Readability is how comfortably a reader can move through a block of text.
 
-Where [legibility](legibility.md) is about recognizing a single character, readability is about the whole passage: how easily the eye takes in the words and travels along each line and down to the next. It is a typographic property set by spacing and layout: the [line length](../../design-terms/typography/measure.md), the [leading](../../design-terms/typography/leading.md) between lines, the letter and word spacing ([tracking](../../design-terms/typography/tracking.md)), the alignment, and the size. Legibility is the zoomed-in view of type, readability the zoomed-out one.
+A block of text is a paragraph or more, which means several lines that follow one another. Readability comes from how that block is set. The size of the type and the spacing around it are part of it.<sup>1</sup> So is the length of each line, called the [measure](measure.md).<sup>2</sup> The spacing has its own names. The space between lines is the [leading](leading.md), set with the [line height](line-height.md) control. The space added evenly between letters is [tracking](tracking.md), set with the [letter spacing](letter-spacing.md) control.
 
-A note on the word: "readability" is also used, in a different field, to mean how complex the language is, the reading level a text demands, scored by formulas like Flesch-Kincaid. That sense is about words and sentences, not type. This entry is the typographic one, about how the text is set.<sup>1</sup>
+Readability is a different question from [legibility](legibility.md), which is how easily a reader can tell one [character](../../programming-terms/text-in-software/character.md) apart from another. Every letter in a paragraph can be clear, and the paragraph can still be tiring to read.
 
-## Why it matters in design systems
+The word also has a second meaning, used in writing and content work. There, readability measures how complex the words and sentences are, and it is usually reported as a reading level.<sup>3</sup> Formulas such as Flesch-Kincaid give the score.<sup>4</sup> That meaning is about the wording. This entry is about how the text is set.
 
-Readability is where typography becomes a systems problem, because its levers are [tokens](../design-token.md), not one-off tweaks. [Line height](../../design-terms/typography/line-height.md) sets the vertical rhythm: too tight and the lines tangle, too loose and they drift apart. The line length, or measure, has a comfortable range before the eye starts losing its place on the return sweep. Letter and word spacing change the texture of the paragraph, and size ties it all together. In a design system these live as line-height, spacing, and max-width tokens applied across every component, so a readability decision made once propagates everywhere, which is power when it is right and damage when it is wrong. And readability is not legibility: you can have every character crisp and still build an unreadable page with the wrong measure and leading.
+### Why it matters in design systems
 
-## Example
+Everyone has opened a page, seen a dense wall of text and closed it again, even though every letter on it was sharp. The letters were not the problem. The lines were too long, or too close together, or both.
 
-Take one perfectly legible paragraph and break its readability three ways without touching the font. Run the measure too wide, a line spanning a full desktop width, and the eye struggles to find the start of the next line. Pull the leading too tight and the lines visually merge; open it too far and they stop reading as a unit. Every character stays sharp and recognizable the whole time; the passage still gets harder to read. That gap, crisp letters and a tiring read, is what readability names and legibility cannot catch.
+In a design system these settings are shared. Line length, line height and spacing are usually stored as [design tokens](../design-token.md), which are named design decisions that tools and code share, and every component uses them. One good decision improves every screen. One poor decision harms every screen.
 
-## Common mistake
+The Web Content Accessibility Guidelines (WCAG) 2.2 are the W3C standard for accessible web content. Two of their success criteria are about these settings, at different levels:
 
-Assuming a clear, legible font guarantees a readable page. Legibility is necessary but not enough: the most legible typeface is undone by a 120-character line, by leading so tight the rows blur, or by justified text that opens rivers of white space. Readability is decided after the font is chosen, in the spacing and layout, which is exactly the part a design system encodes in tokens. Reaching for a new font to fix a readability problem usually misses the cause.
+| Success criterion         | Level | What the criterion itself requires                                                                                                                                                                                                              |
+| ------------------------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.4.12 Text Spacing       | AA    | Nothing is lost when a reader sets line height to at least 1.5 times the font size, spacing after paragraphs to at least 2 times, letter spacing to at least 0.12 times and word spacing to at least 0.16 times.<sup>5</sup>                     |
+| 1.4.8 Visual Presentation | AAA   | For blocks of text, a way is available for the reader to get lines no wider than 80 characters or glyphs (40 if CJK), text that is not justified, and line spacing of at least space-and-a-half within paragraphs, among other things.<sup>6</sup> |
 
-## In practice
+Those numbers are requirements, at the level shown. A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a character, and [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) is short for Chinese, Japanese and Korean.
 
-* **Set measure with a token, not by eye:** cap line length in the comfortable range so paragraphs do not stretch across wide screens, where the eye loses the start of the next line. See [measure](../../design-terms/typography/measure.md).
-* **Tune leading to the text, not a default:** body copy, dense tables, and large headings each want different [line height](../../design-terms/typography/line-height.md); set them as steps in the type scale so the rhythm stays consistent across components.
-* **Judge readability on a real paragraph, not a label:** a single line or a specimen will not reveal a bad measure or tight leading. Test with a full block of the actual content at the actual width.
+Look at the line-width row again, because it holds two numbers. A count of characters does not mean the same thing in every [script](../../language-terms/writing-systems-and-scripts/script.md), the set of symbols a [language](../../language-terms/linguistics/language.md) is written with. The W3C's explanation, which is advice and not part of the requirement, says that Chinese, Japanese and Korean characters are about twice as wide as other characters at the same readability, so their limit is half.<sup>7</sup> Japanese typesetting plans a line as a number of characters from the start.<sup>8</sup> And in [vertical text](../../terms/vertical-text.md) the lines themselves are vertical,<sup>9</sup> so the length of a line is a height.
 
-## Related terms and mentions
+Line spacing changes with the script too. In the [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md), parts of the letters and the marks placed above and below them reach well beyond the top and bottom of letters in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and that creates a need for larger line spacing.<sup>10</sup> Thai is one example, and each script has to be checked on its own.
 
-[Design token](../design-token.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Tracking](../../design-terms/typography/tracking.md)
+WCAG allows for this. Success criterion 1.4.12 has an exception for languages and scripts that do not use one of its spacing properties,<sup>11</sup> and a note to 1.4.8 encourages authors to follow the guidance for their own [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), which is a script together with the rules one language has for using it.<sup>12</sup> So a line length and a line height tuned on English paragraphs are settings for one script. Treat them as a starting point when your product adds another.
 
-## Further reading
+### Example
 
+Take one paragraph in which every character is clear, and make it hard to read three ways without changing the font. The reasons below come from the W3C's explanation of success criterion 1.4.8, which is advice.
+
+1. Let the lines run the full width of a wide screen. Long lines are a barrier for some readers, who have trouble keeping their place.<sup>13</sup>
+2. Pull the lines close together. Some readers find it difficult to track text where the lines are close together.<sup>14</sup>
+3. Justify the text, which stretches each line so both edges are straight. The uneven spaces between words can join up into "rivers of white" that run down the page.<sup>15</sup>
+
+In all three versions every character is as sharp as before. The paragraph is still harder to get through. That gap is what readability names.
+
+### Common mistake
+
+Reading the WCAG numbers as a recipe, as in "set line height to 1.5 and the text passes". Neither criterion asks for that. For 1.4.12, content is not required to use the spacing values. The requirement is that nothing is lost when a reader overrides the spacing.<sup>16</sup> For 1.4.8, the requirement is that a mechanism is available for the reader to change these settings.<sup>17</sup>
+
+So a page can use comfortable spacing and still fail, because text inside a box of fixed height is cut off when a reader adds space, and cut-off text is a failure.<sup>18</sup> The numbers describe what a reader may need. Your layout has to survive them.
+
+### In practice
+
+* **Decide the settings together, for each kind of text.** Body paragraphs, dense tables and large headings need different line heights and line lengths. Choose them as a set for each one and store the set, so the choice is made once and not on every screen.
+* **Test with the reader's spacing as well as yours.** Apply the four values from success criterion 1.4.12 to a real page and look for text that is cut off or overlaps. This finds fixed heights and widths that your own spacing never reaches.
+* **Judge a real paragraph in every script you ship.** A single line cannot show a line length that is too long or lines that are too close. Set real content at the real width, use the count that fits the script (40 and not 80 for Chinese, Japanese and Korean, under 1.4.8), and ask somebody who reads that script whether it is comfortable.
+
+***
+
+### Related terms and mentions
+
+[Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Measure](measure.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tracking](tracking.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Typography](./)
+
+### Further reading
+
+* Code & specs: [Understanding Success Criterion 1.4.8: Visual Presentation (W3C)](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
 * Foundations: [Legibility, Readability, and Comprehension (Nielsen Norman Group)](https://www.nngroup.com/articles/legibility-readability-comprehension/)
 
 ### Sources
 
-1. "Readability" is also used to mean how complex a text's language is, the reading level it demands (e.g. Flesch-Kincaid), a measure separate from the typographic sense - Nielsen Norman Group: Legibility, Readability, and Comprehension [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+1. "Typesetting controls the readability of a text with the size, style, and spacing of its type" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)
+2. "Controlling the length of lines of text (also known as measure) helps readers' attention flow easily from one line to the next, making reading more natural and comfortable" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)
+3. "Readability measures the complexity of the words and sentence structure in a piece of content" and "It's usually reported as the reading level" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+4. "Readability is usually scored by computer" and "the Flesch-Kincaid reading level is available under Review > Spelling & Grammar" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+5. "no loss of content or functionality occurs by setting all of the following and by changing no other style property: Line height (line spacing) to at least 1.5 times the font size; Spacing following paragraphs to at least 2 times the font size; Letter spacing (tracking) to at least 0.12 times the font size; Word spacing to at least 0.16 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/WCAG22/#text-spacing](https://www.w3.org/TR/WCAG22/#text-spacing)
+6. "For the visual presentation of blocks of text, a mechanism is available to achieve the following" including "Width is no more than 80 characters or glyphs (40 if CJK)", "Text is not justified (aligned to both the left and the right margins)" and "Line spacing (leading) is at least space-and-a-half within paragraphs" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.8 Visual Presentation (Level AAA) [https://www.w3.org/TR/WCAG22/#visual-presentation](https://www.w3.org/TR/WCAG22/#visual-presentation)
+7. "Chinese, Japanese and Korean (CJK) characters are approximately twice as wide as non-CJK characters when both types of characters are displayed with characteristics that achieve the same readability, so the maximum line width for CJK characters is half that of non-CJK characters" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
+8. "specify the character size, the line length (the number of characters per line), the number of lines per page, and the line gap" - Requirements for Japanese Text Layout, W3C Working Group Note, 2.4.1 Procedure for Defining the Kihon-hanmen [https://www.w3.org/TR/jlreq/](https://www.w3.org/TR/jlreq/)
+9. "A vertical writing mode is one with vertical lines of text" - CSS Writing Modes Level 4, W3C Candidate Recommendation, 3.1 Block Flow Direction: the writing-mode property [https://www.w3.org/TR/css-writing-modes-4/#block-flow](https://www.w3.org/TR/css-writing-modes-4/#block-flow)
+10. "extenders and combining marks reach well beyond the Latin ascenders and descenders, creating a need for larger line spacing" - Thai orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
+11. "Exception: Human languages and scripts that do not make use of one or more of these text style properties in written text can conform using only the properties that exist for that combination of language and script" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/WCAG22/#text-spacing](https://www.w3.org/TR/WCAG22/#text-spacing)
+12. "Writing systems for some languages use different presentation aspects to improve readability and legibility" and "Authors are encouraged to follow guidance for improving readability and legibility of text in their writing system" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.8 Visual Presentation (Level AAA), Note 2 [https://www.w3.org/TR/WCAG22/#visual-presentation](https://www.w3.org/TR/WCAG22/#visual-presentation)
+13. "For people with some reading or vision disabilities, long lines of text can become a significant barrier. They have trouble keeping their place and following the flow of text" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
+14. "People with some cognitive disabilities find it difficult to track text where the lines are close together" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
+15. "The uneven spacing between words in fully justified text can cause "rivers of white" space to run down the page making reading difficult and in some cases impossible" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
+16. "Content is not required to use these text spacing values. The requirement is to ensure that when a user overrides the authored text spacing, content or functionality is not lost" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA), Note 1 [https://www.w3.org/TR/WCAG22/#text-spacing](https://www.w3.org/TR/WCAG22/#text-spacing)
+17. "Content is not required to use these values. The requirement is that a mechanism is available for users to change these presentation aspects" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.8 Visual Presentation (Level AAA), Note 1 [https://www.w3.org/TR/WCAG22/#visual-presentation](https://www.w3.org/TR/WCAG22/#visual-presentation)
+18. "some types of failures when authors do not take into consideration that users may override spacing to the metrics specified in this success criterion" and "Vertical text cut off is a failure" - Understanding Success Criterion 1.4.12: Text Spacing, W3C [https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)

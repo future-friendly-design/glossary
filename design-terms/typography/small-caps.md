@@ -5,9 +5,7 @@ aliases:
   - small capitals
 level: intermediate
 depth: deep
-summary: >-
-  Small caps are uppercase letter shapes drawn at roughly the height of
-  lowercase letters.
+summary: Small caps are uppercase letter shapes drawn at roughly the height of lowercase letters.
 related:
   - figure-styles
   - x-height
@@ -33,31 +31,81 @@ tags:
 
 ## Definition
 
-Small caps are uppercase letter shapes drawn at roughly the height of lowercase letters.
+Small caps are uppercase letter shapes drawn at roughly the height of lowercase letters.<sup>1</sup>
 
-## Why it matters
+They belong to [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have two letter cases, which means each letter has a capital form and a small form. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) scripts are four of them.<sup>2</sup> In a [font](../../programming-terms/fonts/font.md), real small caps are a set of [glyphs](../../programming-terms/fonts/glyph.md) of their own, which are the shapes the font holds for each [character](../../programming-terms/text-in-software/character.md). They are not capitals made smaller. They are usually a little taller than the lowercase letters,<sup>3</sup> whose height is called the [x-height](x-height.md).
 
-True small caps are a distinct set of glyphs, with the stroke weight and spacing adjusted so they sit at home next to lowercase text. They are the polite way to set an acronym in running prose: "PhD" or "NASA" in small caps reads at the right size instead of shouting in full-height capitals. Their height is tuned around the [x-height](x-height.md), which is what lets them blend in.
+### Why it matters in design systems
 
-## Example
+A word in capital letters stands out in a paragraph. Sometimes that is the point. Often it is an accident. An acronym such as UNICEF is only ever spelled in capitals, and in the middle of a sentence it looks louder than the words around it. Small caps are generally used for words like these, which would otherwise be set in all capitals, so that they do not disrupt the flow of the text.<sup>4</sup>
 
-"PhD" set in true small caps blends with running text instead of shouting in full-size capitals.
+They only work when they are designed. In a font that holds real small caps, their height and their colour, meaning how light or dark they look on the page, have been tuned to blend with the capitals and lowercase letters beside them.<sup>5</sup>
 
-## Common mistake
+[OpenType](../../programming-terms/fonts/opentype.md) is a font file format. A font in that format offers small caps through [OpenType features](../../programming-terms/fonts/opentype-features.md), which are named instructions in a font file that tell software to swap one glyph for another. There are two, and they do different jobs. On the web they are switched on with CSS, the code that styles web pages:
 
-Letting an app fake them. Faux small caps, made by just shrinking the capitals, come out too light in stroke and too tightly spaced, the same kind of distortion as [faux-bold](../../programming-terms/fonts/faux-bold.md). Butterick's advice is blunt: do not click the small-caps box in your word processor; use a font that actually ships small caps. In CSS, `font-variant-caps: small-caps` uses real small caps when the font has them and synthesizes them otherwise, so the same trap applies if the font lacks the glyphs.
+| What it changes                                             | OpenType feature | CSS                                               |
+| ----------------------------------------------------------- | ---------------- | ------------------------------------------------- |
+| Lowercase letters become small caps. Capitals stay capitals | `smcp`<sup>6</sup> | `font-variant-caps: small-caps`<sup>7</sup>     |
+| Capital letters become small caps                           | `c2sc`<sup>8</sup> | `font-variant-caps: all-small-caps`, which switches on both features<sup>9</sup> |
 
-## In practice
+Small caps can bring other shapes with them. A font may include digits designed to sit with its small caps, one of its [figure styles](figure-styles.md).<sup>10</sup>
 
-* **Tools and CSS:** set `font-variant-caps: small-caps` (the OpenType `smcp` feature) and confirm the font genuinely includes small caps, or the browser will fake them. See [font-variant-caps (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-caps).
-* **Type styles:** bake small caps into a dedicated type style for the place you use them (acronyms, labels, legal lines) rather than applying them ad hoc, and add a touch of letterspacing, which small caps usually want.
-* **Languages:** small caps are a cased-script idea (Latin, Greek, Cyrillic). Scripts without an uppercase/lowercase distinction, like [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md), and CJK, have no small caps, so do not apply the styling to them.
+Small caps are not available to every script. A script with one set of letters has no capitals to make small. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>11</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>12</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>13</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>14</sup> So when a label styled in small caps is translated into Arabic or Hindi, the style has nothing to change. Whatever the small caps were there to show, such as a heading or a category, has to be shown another way in that script, and that is a decision to make with somebody who reads it.
 
-## Related terms
+### Examples
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figure styles](figure-styles.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [x-height](x-height.md)
+Each of these uses the same font, one that holds real small caps.
 
-## Further reading
+1. Type `UNICEF` and apply the `c2sc` feature. The capitals become small caps,<sup>15</sup> and the acronym sits quietly in its sentence.
+2. Type `UNICEF` and apply only `font-variant-caps: small-caps`. Nothing changes. That value switches on `smcp`, which replaces lowercase letters, and this word has none.
+3. Type `Witness Protection` and apply `font-variant-caps: small-caps`. The W and the P stay as capitals and the other letters become small caps, so the result is a mix of the two.<sup>16</sup>
+
+### Common mistake
+
+Letting software fake them. When small caps are requested in CSS and the font holds none, software should imitate them, for example by replacing the lowercase letters with scaled-down capitals.<sup>17</sup> The result is an imitation of the same kind as [faux bold](../../programming-terms/fonts/faux-bold.md). Fake small caps come out too tall, and their vertical strokes are too light beside the rest of the font.<sup>18</sup> Imitation of this kind is a fallback, and it does not reach the quality of a design made for the purpose.<sup>19</sup>
+
+Nothing warns you when it happens. The text still looks like small caps at a glance, so a design that was approved with one font can quietly lose its real small caps when the font changes.
+
+### In practice
+
+* **Check that the font holds small caps before you design with them.** In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>20</sup> so a font without small caps shows ordinary letters and the gap is easy to see.
+* **Give small caps a text style of their own, with extra letter spacing.** Butterick's Practical Typography, a widely used style guide, gives two rules. Never use the small-cap formatting box in a word processor,<sup>21</sup> and treat small caps like text in all capitals by adding [letter spacing](letter-spacing.md),<sup>22</sup> which the guide sets in CSS at 0.05em to 0.12em, or 5 to 12 percent of the font size.<sup>23</sup> Both are that guide's advice, not a standard.
+* **Keep the features when a web font is made smaller.** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) makes a smaller copy of a font file by removing what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and `smcp` and `c2sc` are not on it.<sup>24</sup> Ask for them by name, or the browser will fall back to fakes.
+
+***
+
+### Related terms and mentions
+
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Letter spacing](letter-spacing.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [x-height](x-height.md) · [Typography](./)
+
+### Further reading
 
 * Code & specs: [font-variant-caps (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-caps)
 * Foundations: [Small caps (Butterick's Practical Typography)](https://practicaltypography.com/small-caps.html)
+
+### Sources
+
+1. "Small-caps glyphs typically use the form of uppercase letters but are reduced to the size of lowercase letters" - CSS Fonts Module Level 4, W3C Working Draft, 6.6 Capitalization: the font-variant-caps property [https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop)
+2. 'smcp': "Script/language sensitivity: Used for bicameral scripts (i.e. those with case differences), such as Latin, Greek, Cyrillic, and Armenian" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+3. "Small caps are short capital letters designed to blend with lowercase text. They're usually slightly taller than lowercase letters" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
+4. 'c2sc': "It is generally used for words which would otherwise be set in all caps, such as acronyms, but which are desired in small-cap form to avoid disrupting the flow of text" - Registered features, a-e, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ae](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae)
+5. "The color and height of real small caps have been calibrated to blend well with the normal uppercase and lowercase letters" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
+6. 'smcp': "This feature turns glyphs for lowercase characters into small capitals" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+7. "small-caps Enables display of small capitals (OpenType feature: smcp)" - CSS Fonts Module Level 4, W3C Working Draft, 6.6 Capitalization: the font-variant-caps property [https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop)
+8. 'c2sc': "This feature turns capital characters into small capitals" - Registered features, a-e, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ae](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae)
+9. "all-small-caps Enables display of small capitals for both upper and lowercase letters (OpenType features: c2sc, smcp)" - CSS Fonts Module Level 4, W3C Working Draft, 6.6 Capitalization: the font-variant-caps property [https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop)
+10. 'smcp': "Forms related to small capitals, such as oldstyle figures, may be included" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+11. "There is no case distinction" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+12. "There is no case distinction" - Hebrew orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
+13. "There is no case distinction" - Hindi orthography notes (Devanagari), Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+14. "when a user agent simulates small capitals, it must not attempt to simulate alternates for codepoints which are considered caseless" - CSS Fonts Module Level 4, W3C Working Draft, 6.6 Capitalization: the font-variant-caps property [https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop)
+15. 'c2sc': "The user types UNICEF or SCUBA, applies 'c2sc' and gets small cap text" - Registered features, a-e, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ae](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae)
+16. 'smcp': "The user applies this feature to text with mixed capitals and lowercase and gets mixed capitals and small cap glyphs" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+17. "if small-caps or all-small-caps is specified but small-caps glyphs are not available for a given font, user agents should simulate a small-caps font, for example by taking a normal font and replacing the glyphs for lowercase letters with scaled versions of the glyphs for uppercase characters" - CSS Fonts Module Level 4, W3C Working Draft, 6.6 Capitalization: the font-variant-caps property [https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop)
+18. "compared to the other characters in the font, the fake small caps that result are too tall, and their vertical strokes are too light" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
+19. "Synthesis is a fallback strategy because the end result, while perhaps better than nothing at all, does not meet the level of quality of a face designed for the purpose" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
+20. "This property controls whether user agents are allowed to synthesize small caps font faces when a font family lacks small caps faces" and "none Synthesis of small caps faces is not allowed" - CSS Fonts Module Level 4, W3C Working Draft, 2.8.3 Controlling synthesized small caps: The font-synthesis-small-caps property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-small-caps](https://www.w3.org/TR/css-fonts-4/#font-synthesis-small-caps)
+21. "Don't click on the small-cap formatting box in your word processor. Ever" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
+22. "The rules for all caps also apply to small caps: use small caps sparingly, add letterspacing, and turn on kerning" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
+23. "Set the letter-spacing property in the range 0.05em to 0.12em" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
+24. "By default, 'calt', 'ccmp', 'clig', 'curs', 'dnom', 'frac', 'kern', 'liga', 'locl', 'mark', 'mkmk', 'numr', 'rclt', 'rlig', 'rvrn', and all features required for script shaping are preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
