@@ -27,19 +27,19 @@ license: CC-BY-4.0
 
 A decision token is a design token for a decision that has been made, with a name that has meaning for its intended use case.
 
-Decision tokens are the middle of the three tiers in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named. [Option tokens](option-token.md) and [component-specific tokens](component-specific-token.md) are the other two.
+Decision tokens are the middle of the three tiers in a [token structure](token-structure.md), between [option tokens](option-token.md) and [component-specific tokens](component-specific-token.md). A token structure is how the design decisions in a [design system](../design-system.md) are organized and named.
 
-A [design token](../design-token.md) is a design decision saved with a name and a value, so that people and software can share it. A design system is the shared set of styles, parts and guidance that a team builds its products from. A use case is the job something is for, such as the text on a page. A decision token usually [references](alias-token.md) another token for its value, instead of holding a value of its own.
+A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A use case is the job something is for, such as the text on a page. A decision token usually [references](alias-token.md) another token for its value, instead of holding a value of its own.
 
 ### Why it matters in design systems
 
-A colour code such as `#202020` tells a computer which colour to show, but it tells a person nothing about where to use it. Once I start to narrow down my options and make some decisions about how I intend things to work in my system,<sup>1</sup> I have a smaller group of things, and each one gets a name that has some meaning to the intended use case. These tokens provide meaningful context about my intentions.<sup>2</sup>
+A colour code such as `#202020` tells a computer which colour to show, but it tells a person nothing about where to use it. Once you start to narrow down your options and make some decisions about how you intend things to work in your system,<sup>1</sup> you have a smaller group of things, and each one gets a name that has some meaning to the intended use case. Decision tokens provide meaningful context about your intentions.<sup>2</sup>
 
-This is the tier that gets shared with cross-functional team members, meaning the people in other roles who work with the design, such as product and marketing. Those are the things that most people use. So the names have to be friendly to the way those people work.
+This is the tier that gets shared with cross-functional team members, meaning the people in other roles who work with the design, such as product and marketing. These are the tokens most people use, so the names have to be friendly to the way those people work.
 
 A decision token could be applied to anything. Anytime you need something that looks and feels like the brand, you can use it.
 
-This is also where [theming](../theme.md) happens. A theme is a set of styling decisions that changes under certain conditions, such as light and dark mode, or one brand and another. You keep one [token name](token-name.md), such as a strong information colour, and in one brand it references a blue while in another brand it references a green. The name stays the same, but the value changes, and that is what enables theme switching under the hood.
+This is also where [theming](../theme.md) happens. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in one brand it references a blue while in another brand it references a green. The name stays the same, but the value changes, and that is what lets the code switch themes.
 
 In the paint store story on [Token structure](token-structure.md), decision tokens are the paint swatches you mark with a heart and a star.
 
@@ -49,14 +49,14 @@ This one comes from Future Friendly UI, Sam Gordashko's design system.
 
 `mode-color.neutral.on-theme.solid-standard-styling.container`
 
-The name reads from left to right. `mode-color` is a colour that changes between light and dark mode. `neutral` is the gray family. `on-theme` means it is for use on the theme's usual background. `solid-standard-styling` is a filled style at standard strength. `container` is the box behind the content, such as the fill of a button.
+The name reads from left to right. `mode-color` is a colour that changes between light and dark mode. `neutral` is the grey family. `on-theme` means it is for use on the theme's usual background. `solid-standard-styling` is a filled style at standard strength. `container` is the box behind the content, such as the fill of a button.
 
 | Theme | What its value references                  |
 | ----- | ------------------------------------------ |
 | Light | `{brand-identity.colors.light.neutral.12}` |
 | Dark  | `{brand-identity.colors.dark.neutral.12}`  |
 
-The curly brackets mean "take the value of the token with this name". The token it takes from is the brand's choice of neutral colour. In this system a brand's choice sits between the primitive (an option token with a typed-in value) and the decision, which is one way the three tiers are a simplification. In the light theme, the chain ends at the gray `#202020`. In the dark theme, it ends at `#eeeeee`. The name you apply never changes.
+The curly brackets mean "take the value of the token with this name". The token it takes from is the brand's choice of neutral colour, which references a primitive. So the chain ends at the grey `#202020` in the light theme and `#eeeeee` in the dark theme. The name you apply never changes. [Token structure](token-structure.md) follows this chain one step at a time.
 
 Decisions are not only about colour. In the same system, `dimension.space.dynamic.sm` is a small (`sm`) amount of space that grows with the reader's text size. It references `{spacing.dynamic.2}`.
 
@@ -64,9 +64,9 @@ Decisions are not only about colour. In the same system, `dimension.space.dynami
 
 Other teams call these semantic tokens or system tokens.<sup>3</sup> Adobe's design system, Spectrum, calls this tier semantic tokens.<sup>4</sup>
 
-Sam doesn't love the word semantic for this tier. Semantic means that a name has meaning, but the option names and the component-specific names are meaningful too. Some people also call everything in the middle an alias. An alias is just another name for another name, and component-specific tokens are aliasing other tokens as well. So [alias token](alias-token.md) is its own term in this glossary, for any token that references another, in any tier.
+Take care with the word semantic. It means that a name has meaning, but the option names and the component-specific names are meaningful too, so decision token is the simpler name for this tier. Some people also call everything in the middle an alias. In this glossary [alias token](alias-token.md) is its own term, for any token that references another, in any tier.
 
-Design decision is another phrase to watch. Every design token records a design decision, but a decision token is only the middle tier. You can name your tiers differently, as long as everyone agrees, knows what everything is called and knows how to find it.
+Design decision is another phrase to watch. Every design token records a design decision, but a decision token is only the middle tier.
 
 ### Common mistake
 
@@ -76,8 +76,8 @@ The other version of this is a name that only makes sense to the person who wrot
 
 ### In practice
 
-* **Keep the list small.** Give designers a little tiny range of things they can use. A short list of clear choices is easier to pick from than every colour in the system.
-* **Make your themes switch here.** Keep the same token names in every theme and change only what they reference. Light mode can take step 500 of a scale while dark mode takes step 300, and nothing that uses the token has to change.
+* **Keep the list small.** Give designers a small range of things they can use. A short list of clear choices is easier to pick from than every colour in the system.
+* **Make your themes switch here.** Light mode can take step 500 of a scale while dark mode takes step 300, under the same token name, so nothing that uses the token has to change.
 * **Ask the people who will use the names.** Work with cross-functional team members to figure out what to call these things in the middle, so it makes sense to everyone else.
 
 ***

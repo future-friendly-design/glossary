@@ -27,17 +27,17 @@ license: CC-BY-4.0
 
 A component-specific token is a design token for a design decision that is specific to a component, written for developers and machines.
 
-Component-specific tokens are the last of the three tiers in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named. [Option tokens](option-token.md) and [decision tokens](decision-token.md) are the other two.
+Component-specific tokens are the last of the three tiers in a [token structure](token-structure.md), after [option tokens](option-token.md) and [decision tokens](decision-token.md). A token structure is how the design decisions in a [design system](../design-system.md) are organized and named.
 
-A [design token](../design-token.md) is a design decision saved with a name and a value, so that people and software can share it. A design system is the shared set of styles, parts and guidance that a team builds its products from. A [component](../component.md) is a reusable part of an interface, such as a button or a card. This tier is optional. It gets its values from the tiers above it, because its tokens [reference](alias-token.md) them.
+A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A [component](../component.md) is a reusable part of an interface, such as a button or a card. This tier is optional. Its tokens get their values from the tiers above, because they [reference](alias-token.md) them.
 
 ### Why it matters in design systems
 
-A button looks simple, but it has a background, a text colour, padding (the space inside its edges) and corners, and several of these change when someone hovers over it with a mouse. In code, each of those has to be written down somewhere. People say you don't need component-specific tokens. Technically you don't, but you have to write code for each of those specific properties anyway.
+A button looks simple, but it has a background, a text colour, padding (the space inside its edges) and corners, and several of these change when someone hovers over it with a mouse. In code, each of those has to be written down somewhere. People say you don't need component-specific tokens. Technically you don't, but you have to write code for each of those specific properties anyway. With a component-specific token, what you write there is a [token name](token-name.md).
 
-Once I build components styled with tokens from the decisions I've made, I can create component specific tokens to be shared with engineers in code.<sup>1</sup> They are written for developers, and for machines such as build tools and AI models, so each one says exactly where a decision goes. They can also help designers stay consistent.
+Once you build components styled with tokens from the decisions you've made, you can create component-specific tokens to be shared with engineers in code.<sup>1</sup> They are written for developers, and for machines such as build tools and AI models, so each one says exactly where a decision goes. They can also help designers stay consistent.
 
-The big benefit is that the name stays put. The name tells the system which component, interaction state and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>2</sup> A brand or a [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update that needs someone to change code by hand before things work again.
+The big benefit is that the name does not change. The name tells the system which component, interaction state and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>2</sup> A brand or a [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to change the code by hand. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference.
 
 In the paint store story on [Token structure](token-structure.md), component-specific tokens are the heart drawn on the wall and on the paint can, so the people doing the painting know exactly what goes where.
 
@@ -47,35 +47,35 @@ These come from Future Friendly UI, Sam Gordashko's design system.
 
 `action.button.neutral.strong.hover.root.background-color`
 
-It references `{mode-color.neutral.on-theme.solid-standard-styling.container}`, a decision token. The curly brackets mean "take the value of the token with this name". Read the name from left to right. `action` is the group of components that make something happen. `button` is the component. `neutral` is the gray colour family. `strong` is how much it stands out. `hover` is the state, when a pointer is over it. `root` is the outer part of the button, and `background-color` is the property being set.
+It references `{mode-color.neutral.on-theme.solid-standard-styling.container}`, a decision token. The curly brackets mean "take the value of the token with this name". Read the name from left to right. `action` is the group of components that make something happen. `button` is the component. `neutral` is the grey colour family. `strong` is how much it stands out. `hover` is the state, when a pointer is over it. `root` is the outer part of the button, and `background-color` is the property being set.
 
-A second one is about space. `action.button.sm.root.padding-inline` references `{dimension.space.dynamic.sm}`. It sets the space on the left and right inside a small (`sm`) button, for text that reads left to right or right to left.
+A second one is about space. `action.button.sm.root.padding-inline` references `{dimension.space.dynamic.sm}`. It sets the space before and after the content of a small (`sm`) button, which is left and right whether the text reads left to right or right to left.
 
 A component-specific token doesn't have to belong to only one component. If you decide every form input has the same corner radius, whether it is a select menu or a number field, and big or really small, one token for that radius can serve all of them. That is totally okay.
 
 ### Also called
 
-Many people call these component tokens.<sup>3</sup> Adobe's design system, Spectrum, says component-specific tokens.<sup>4</sup> Sam says component-specific, so nobody mistakes them for something every component must have.
+You may also see component token.<sup>3</sup> Adobe's design system, Spectrum, says component-specific tokens.<sup>4</sup>
 
 "Component" can also be confusing here. In the context of design tokens, it does not always mean what a developer means by a component.<sup>5</sup>
 
 ### Common mistake
 
-Starting with them, or assuming every system needs them. It does add a lot of tokens that you have to write and maintain. Not every system needs them, and neither does every component or every property. If you are not going into automation, such as a pipeline that moves changes from the design file to the code on its own, you can probably get away with just the top and the middle tiers. Don't start there.
+Starting with them, or assuming every system needs them. This tier does add a lot of tokens that you have to write and maintain. Not every system needs them, and neither does every component or every property. If you are not going into automation, such as a pipeline that moves changes from the design file to the code on its own, you can probably get away with just the top and the middle tiers. Don't start with component-specific tokens.
 
 A good signal that you do want some is when your team keeps asking where to use one decision instead of another.
 
 ### In practice
 
-* **Look for variation before you add any.** Pick one component, such as a button, and look across the top navigation of your website. How many differences do you see? If the answer is none, you probably don't need a component-specific token. A lot of variation is a sign that the team needs a playbook for it.
-* **Use them for what repeats or changes.** These are Sam's quick and dirty rules. They help with things that are repeated a lot, like cards, where you want fewer inconsistencies, and anywhere the styling changes between brands, products, platforms or tools.
+* **Look for variation before you add any.** Pick one component, such as a button, and look across the top navigation of your website. How many differences do you see? If the answer is none, you probably don't need a component-specific token. If you see a lot of variation, component-specific tokens can act as a playbook, for example by setting how round an outlined button always is.
+* **Use them for what repeats or changes.** As a quick rule, they help with things that are repeated a lot, like cards, where you want fewer inconsistencies, and anywhere the styling changes between brands, products, platforms or tools.
 * **Agree on the names with your developers.** Start the name with the component group and component, then follow one pattern. Ask your developers what they would like to have, and begin with the few pieces that are important now.
 
 ***
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
 
 ### Further reading
 

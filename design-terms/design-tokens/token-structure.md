@@ -36,33 +36,31 @@ license: CC-BY-4.0
 
 Token structure is how your design decisions are organized and named to support scaling, automation, and adoption across cross-functional teams in the tools and technology of their choice.
 
-Each decision is written down as a [design token](../design-token.md), and cross-functional teams are the people with different jobs, such as design, engineering, product and marketing, who build a product together. A token structure has three tiers, and information flows from the top down. [Option tokens](option-token.md) are at the top, [decision tokens](decision-token.md) are in the middle, and [component-specific tokens](component-specific-token.md) come last and are optional. An [alias token](alias-token.md) is not a tier. It is any token whose value references another token, in any tier.
+Each decision is written down as a [design token](../design-token.md), and cross-functional teams are the people with different jobs, such as design, engineering, product and marketing, who build a product together. A token structure has three tiers, and information flows from the top down. [Option tokens](option-token.md) are at the top: all the options you have to choose from. [Decision tokens](decision-token.md) are in the middle: the decisions you have made, named for their intended use and shared with cross-functional teams. [Component-specific tokens](component-specific-token.md) come last. They are optional and written for developers and machines. An [alias token](alias-token.md) is not a tier. It is any token whose value references another token, in any tier.
 
 ### Why it matters in design systems
 
-If you have to look at one list of a few hundred things, with primitive values, decisions and choices for single parts all mixed in, it becomes very overwhelming. Structure is what sorts that list, so each person can find the part that is meant for them.
+If you have to look at one list of a few hundred things, with primitive values (values typed straight in, such as a colour code), decisions and choices for single components all mixed in, it becomes very overwhelming. Structure is what sorts that list, so each person can find the part that is meant for them.
 
-It also shapes the [names](token-name.md). I think about this as tiers of design decisions captured as design tokens.<sup>1</sup> Each tier holds different design decisions, with different uses and purposes, so the names in each tier can be written to suit it.<sup>2</sup> That way a name tells you where the token lives in the [design system](../design-system.md), the shared set of parts and rules a team builds with. The name becomes self-addressing, like an address you can read.
+It also shapes the [names](token-name.md). Think about this as tiers of design decisions captured as design tokens.<sup>1</sup> Each tier holds different design decisions, with different uses and purposes, so the names in each tier can be written to suit it.<sup>2</sup> That way a name tells you where the token lives in the [design system](../design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. The name becomes self-addressing, like an address you can read.
 
-The three words in the definition are the goals. Scaling means the system can grow to more brands, products and [themes](../theme.md), which are the sets of styling choices for one brand or setting. Automation means software can carry a change from design into code. Adoption means people on your team actually use it.
-
-Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. Draw your own map and look at its shape. If it looks more like a column, you probably don't need component-specific tokens. The more it looks like a diamond, the more likely you do, because so many things are changing and switching.
+The three words in the definition are the goals. Scaling means the system can grow to more brands, products and [themes](../theme.md), which are the styling decisions for a specific context, such as a brand, platform or user preference. Automation means software can carry a change from design into code. Adoption means people on your team actually use it.
 
 ### Examples
 
-**Painting a room.** Think about token structure like painting a room. The primitives, all the options to choose from, are like going to the store and seeing all the paint palettes there. I'm like, holy smokes. Do I even know what kind of colour I want to go? Maybe it's purple. Maybe it's blue. I grab a few options of each. This is the place where I'm going to buy my paint, so I want to make sure I have stuff that works with what I have access to.
+**Painting a room.** Think of painting a room. You go to the paint store and see all the paint palettes there: all the options you could choose from. Holy smokes. Do you even know what kind of colour you want? Maybe it's purple. Maybe it's blue. You grab a few options of each. This is where you are going to buy your paint, so you want to make sure you have colours that work with what you can get there.
 
-Then I bring it home and try it on. At the very minimum, I'm going to tape the paint swatch to the wall and go, do I like this or not? I think about what else is going on in the room. I don't want anything too distracting, and I've got some fabrics around here I really like, so I narrow it down. That to me is the specific use case.
+Then you bring them home and try them on. At the very minimum, you tape the paint swatch to the wall and ask, do I like this or not? You think about what else is going on in the room. You don't want anything too distracting, and you have some fabrics around that you really like, so you narrow it down. That is the specific use case.
 
-I've decided on a purple theme. This is my decision. I like two or three options that go well with everything, and I mark them, so that when I send someone else to pick up the paint, a contractor or whoever, they know which ones. One gets a heart and one gets a star. We just need a small can of the heart one, because it's only going on one wall. We need lots of the star one, because it's going on everything else. So now the colour has a name with some meaning to it: heart for the wall I love, and star for everything else.
+You decide on purple. This is your decision. You like two or three options that go well with everything, and you mark them, so that when you send someone else to pick up the paint, a contractor or whoever, they know which ones. One gets a heart and one gets a star. You only need a small can of the heart one, because it is going on just one wall. You need lots of the star one, because it is going on everything else. Now each colour has a name with some meaning to it: heart for the wall you love, and star for everything else.
 
-Then the contractors come and the paint is there. I took a marker and drew the heart on the wall I wanted painted the darker colour, and drew the heart on the paint can, so they really got it. The can also has the code for how to mix the paint, which traces all the way back up to the primitives. I could bring that can, or a photograph of it, back to the store and say I need more paint for touch-ups, or I hated this colour and want to shift to a different part of the palette. This is kind of how design systems are structured.
+Then the painters come and the paint is there. You have drawn a heart on the wall you want painted the darker colour, and a heart on the paint can, so they really get it. The can also has the code for how to mix the paint, which traces all the way back up to the palettes you started with. You could take that can, or a photograph of it, back to the store to get more paint for touch-ups, or, if you end up hating the colour, to move to a different part of the palette. This is kind of how design systems are structured.
 
 The palettes in the store are your option tokens. The marked paints are your decision tokens. Drawing the heart on the wall is like writing a component-specific token for the people who are building.
 
 **A real chain.** These token names come from Future Friendly UI, Sam Gordashko's design system. Each value in curly braces references the token with that name.
 
-| Tier | Token name | Its value |
+| Step in the chain | Token name | Its value |
 | --- | --- | --- |
 | Option token | `colors.light.gray.12` | `#202020`, a hard-coded colour (a primitive) |
 | The brand's choice | `brand-identity.colors.light.neutral.12` | `{colors.light.gray.12}` |
@@ -71,7 +69,7 @@ The palettes in the store are your option tokens. The marked paints are your dec
 
 Read the last name one part at a time. `action` is the group of [components](../component.md), `button` is the component, `neutral` is the variation, `strong` is how much it stands out, `hover` is the moment the pointer is over it, `root` is the button's outer part, and `background-color` is what gets coloured. In the decision token's name, `mode-color` is the set of colours that change between light and dark, `neutral` is the greys, `on-theme` means it is used on the theme's usual background, `solid-standard-styling` is a solid fill at standard strength, and `container` is the shape being filled.
 
-In the dark theme, the decision token references the dark neutral instead, and the chain ends at `colors.dark.gray.12`, which is `#eeeeee`. The button's token does not change at all. In this system, the brand's choice sits between the primitive and the decision, which is one way the three tiers are a simplification.
+In the dark theme, the decision token references the dark neutral instead, and the chain ends at `colors.dark.gray.12`, which is `#eeeeee`. The button's token does not change at all. In this system the chain has one more step, for the brand's choice, which is one way the three tiers are a simplification.
 
 ### Also called
 
@@ -81,11 +79,11 @@ Watch for one other use. The Design Tokens Community Group's format, a W3C commu
 
 ### Common mistake
 
-Treating the three tiers as a rule that every system has to fit. A small system may have no component-specific tokens at all, and a system with several brands or themes may need extra layers in the middle. Start from the decisions your team has to make, then check whether the three tiers describe them.
+Treating the three tiers as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several brands or themes may need extra layers in the middle. Start from the decisions your team has to make, then check whether the three tiers describe them.
 
 ### In practice
 
-* **Draw the map before you add more tokens.** Mapping is the easier way to understand how your system is structured, and it shows where the middle is getting crowded.
+* **Draw the map before you add more tokens.** Mapping is the easier way to understand how your system is structured, and it shows where the middle is getting crowded. Look at the shape of your map. If it looks more like a column, you probably don't need component-specific tokens. The more it looks like a diamond, the more likely you do, because so many things are changing and switching.
 * **Let the name show the tier.** When each tier has its own naming pattern, a person can tell from the name alone where to look and whether they are meant to use it.
 * **Agree on the words.** If your team calls a tier something else, that is okay, as long as everyone agrees, knows what each part is called and knows how to find it.
 
