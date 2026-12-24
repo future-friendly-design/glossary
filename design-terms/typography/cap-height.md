@@ -38,7 +38,7 @@ tags:
 
 Cap height is the distance from the baseline to the top of the uppercase letters.<sup>1</sup>
 
-Cap height is one of the measurements of a typeface that [typography](../../terms/typography.md), the work of deciding how written text looks, works from.<sup>2</sup>
+Cap height is one of the measurements of a typeface that [typography](../../terms/typography.md), the work of deciding how written text looks, works with.<sup>2</sup>
 
 The [baseline](baseline.md) is the invisible line that letters rest on. The measurement leaves out [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), the accents and other small [marks](../../language-terms/writing-systems-and-scripts/mark.md) that can sit above a capital, as in É.<sup>3</sup> Type designers record cap height as one of four vertical measurements of a [typeface](../../programming-terms/fonts/typeface.md). The other three are the [x-height](x-height.md), which is the height of short lowercase letters such as x, the reach of the [ascenders](ascender.md) above it, and the reach of the [descenders](descender.md) below the baseline.<sup>4</sup>
 

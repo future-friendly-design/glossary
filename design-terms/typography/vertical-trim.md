@@ -86,7 +86,7 @@ Copying the CSS that Figma shows for a trimmed layer. Figma Learn says that Dev 
 
 ### Sources
 
-1. "Use vertical trim to remove the extra space above and below text" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+1. "Use vertical trim to remove the extra space above and below text" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties); in CSS the matching property "specifies which of the over and under edges of text content to trim" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
 2. "Typography encompasses all the considerations about the visual appearance of type" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
 3. "In digital font files, the height contains all characters, including capital letters, ascenders, descenders, etc" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
 4. "This can include the leading at the text's block-start edge and block-end edges and the spacing defined inside the font" - text-box-edge, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-edge](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-edge)

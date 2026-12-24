@@ -61,7 +61,7 @@ Figma: Line height · CSS: `line-height`. Also line spacing.<sup>16</sup> Leadin
 
 ### Common mistake
 
-Saving a fixed line height in a text style, and then changing the font. A fixed line height is a number that doesn't respond to the changes in the font. A percentage does not respond either. Only Auto follows the font. Swap in a typeface for another script and the slot stays the size that suited the old one. The new letters and their marks may need more room than that, and stacked marks can then touch or overlap the line above or below.
+Saving a fixed line height in a text style, and then changing the font. A fixed line height is a number that doesn't respond to the changes in the font. A percentage follows the font size, but not a change of typeface. Only Auto follows the font. Swap in a typeface for another script and the slot stays the size that suited the old one. The new letters and their marks may need more room than that, and stacked marks can then touch or overlap the line above or below.
 
 CSS has its own version of this. A line height written as a length, such as `24px`, or as a percentage, is handed down to the text inside an element as one fixed length, even where the text inside is larger. A plain number is handed down as a number and multiplied again by each font size.<sup>17</sup>
 

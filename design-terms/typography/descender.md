@@ -36,7 +36,7 @@ tags:
 
 A descender is the part of a letter that drops below the baseline.<sup>1</sup>
 
-A descender is one of the parts of a letter that [typography](../../terms/typography.md), the work of deciding how written text looks, works from.<sup>2</sup>
+A descender is one of the parts of a letter that [typography](../../terms/typography.md), the work of deciding how written text looks, works with.<sup>2</sup>
 
 The [baseline](baseline.md) is the invisible line that letters rest on. In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the lowercase letters g, j, p, q and y are the most common ones with descenders.<sup>3</sup> Other shapes can have them too. In italic styles the letter f often has one, and so do the numerals 3, 4, 5, 7 and 9 in the [figure style](figure-styles.md) called old-style.<sup>4</sup> The opposite part, which rises above the [x-height](x-height.md) of the short lowercase letters, is called an [ascender](ascender.md).
 

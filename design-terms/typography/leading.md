@@ -5,7 +5,7 @@ aliases:
   - line spacing
 level: foundational
 depth: core
-summary: Leading is the distance from one line of text to the next, which in horizontal text is measured from one baseline to the next.
+summary: Leading is the distance from one line of text to the next, usually measured from one baseline to the next.
 related:
   - line-height
   - tracking
@@ -30,11 +30,11 @@ tags:
 
 ## Definition
 
-Leading is the distance from one line of text to the next, which in horizontal text is measured from one baseline to the next.<sup>1</sup> A [baseline](baseline.md) is the invisible line that the letters of a line of text are lined up on.
+Leading is the distance from one line of text to the next, usually measured from one baseline to the next.<sup>1</sup> A [baseline](baseline.md) is the invisible line that the letters of a line of text are lined up on.
 
 Leading is one of the spacing decisions in [typography](../../terms/typography.md), the work of deciding how written text looks.<sup>2</sup>
 
-The word is said like "bedding". It comes from metal type, when print shops put strips of lead between lines of type to add space.<sup>3</sup> Since then the word has been used for two different measurements, and it helps to know which one somebody means. The first is the whole step from one line to the next, which is the one in the sentence above. The second is only the extra space, which is what is left of that step once the height of the letters has been taken away. CSS, the code that styles web pages, uses the word in the second way.<sup>4</sup>
+The word is said like "bedding". It comes from metal type, when print shops put strips of lead between lines of type to add space.<sup>3</sup> Since then the word has been used for two different measurements, and it helps to know which one somebody means. The first is the whole step from one line to the next, which is the one this entry opens with. The second is only the extra space, which is what is left of that step once the height of the letters has been taken away. CSS, the code that styles web pages, uses the word in the second way.<sup>4</sup>
 
 ### Why it matters in design systems
 

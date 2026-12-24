@@ -4,7 +4,7 @@ slug: ascender
 aliases: []
 level: foundational
 depth: core
-summary: An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in Latin.
+summary: An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in the Latin script.
 related:
   - descender
   - x-height
@@ -34,9 +34,9 @@ tags:
 
 ## Definition
 
-An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in Latin.<sup>1</sup>
+An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in the Latin script.<sup>1</sup>
 
-An ascender is one of the parts of a letter that [typography](../../terms/typography.md), the work of deciding how written text looks, works from.<sup>2</sup>
+An ascender is one of the parts of a letter that [typography](../../terms/typography.md), the work of deciding how written text looks, works with.<sup>2</sup>
 
 The [x-height](x-height.md) is the height of the short lowercase letters, such as x. In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the letters b, d, f, h and k all have ascenders.<sup>3</sup> A typeface's ascender height is recorded separately from its [cap height](cap-height.md), the height of its capital letters, so the two do not have to match.<sup>4</sup> The part of a letter that drops below the [baseline](baseline.md), the invisible line that letters rest on, is called a [descender](descender.md).
 

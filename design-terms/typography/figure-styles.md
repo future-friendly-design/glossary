@@ -34,7 +34,7 @@ tags:
 
 Figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
 
-Figure styles are one of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive.<sup>2</sup>
+Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive.<sup>2</sup>
 
 "Figure" is the word typographers use for a digit.<sup>3</sup> A figure style is a set of [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) holds, for the same ten [characters](../../programming-terms/text-in-software/character.md), 0 to 9. Choosing a style changes how the digits look and how wide they are. It does not change which characters are in the text.<sup>4</sup>
 

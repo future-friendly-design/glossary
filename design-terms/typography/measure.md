@@ -27,7 +27,7 @@ license: CC-BY-4.0
 
 Measure is the length of a line of text, usually counted in characters per line.<sup>1</sup> A [character](../../programming-terms/text-in-software/character.md) here is one letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) of a script, or one digit, [punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) or space.
 
-Measure is one of the spacing decisions in [typography](../../terms/typography.md), the work of deciding how written text looks.<sup>2</sup>
+Measure is one of the decisions in [typography](../../terms/typography.md), the work of deciding how written text looks.<sup>2</sup>
 
 "Line length" is the everyday name for the same thing, the distance from one edge of a block of text to the other.<sup>3</sup> It is counted in characters because a width in centimetres or pixels holds more letters when the type is small and fewer when it is large, so the width alone does not say how much a reader takes in on each line.<sup>4</sup> Measure works together with [leading](leading.md), the distance from one line to the next, which is set with the [line height](line-height.md) control.
 

@@ -4,7 +4,7 @@ slug: letter-spacing
 aliases: []
 level: foundational
 depth: deep
-summary: Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a run of text.
+summary: Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a piece of text.
 tool_names:
   figma: Letter spacing
   css: letter-spacing
@@ -35,7 +35,7 @@ tags:
 
 ## Definition
 
-Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a run of text.<sup>1</sup>
+Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a piece of text.<sup>1</sup>
 
 Letter spacing is one of the controls that design tools and CSS give you for [typography](../../terms/typography.md), the work of deciding how written text looks.<sup>2</sup>
 

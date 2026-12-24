@@ -37,7 +37,7 @@ The same words stay the same text however they are shown, and typography is ever
 
 The other terms in this section are the pieces of that work:
 
-* **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line the others are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface, and an [ascender](../design-terms/typography/ascender.md) or a [descender](../design-terms/typography/descender.md) is a part of a letter that goes above or below them.
+* **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line the others are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. An [ascender](../design-terms/typography/ascender.md) is a part of a letter that rises above the x-height, and a [descender](../design-terms/typography/descender.md) is a part that drops below the baseline.
 * **The space between letters.** [Kerning](../design-terms/typography/kerning.md) adjusts one pair. [Tracking](../design-terms/typography/tracking.md) adjusts a whole piece of text, and design tools and CSS, the code that styles web pages, call the control for it [letter spacing](../design-terms/typography/letter-spacing.md).
 * **The space between lines, and how long a line runs.** [Leading](../design-terms/typography/leading.md) is the distance from one line to the next, and design tools and CSS call the control for it [line height](../design-terms/typography/line-height.md). [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below a block of text. [Measure](../design-terms/typography/measure.md) is the length of a line.
 * **What all of it is for.** [Legibility](../design-terms/typography/legibility.md) is whether a reader can tell one [character](../programming-terms/text-in-software/character.md) from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
@@ -66,6 +66,6 @@ None of them carries over from one [script](../language-terms/writing-systems-an
 
 ### Sources
 
-1. "Typography is the visual component of the written word" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
+1. "Typography is the visual component of the written word", and it "encompasses all the considerations about the visual appearance of type" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
 2. "A text stays the same no matter how it's rendered" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
-3. "Typography encompasses all the considerations about the visual appearance of type. Fonts are one part of that" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
+3. "Fonts are one part of that" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)

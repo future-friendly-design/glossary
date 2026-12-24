@@ -42,7 +42,7 @@ The x-height is the height of a typeface's lowercase letters without ascenders o
 
 [**Ascender**](ascender.md)
 
-An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in Latin.
+An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in the Latin script.
 
 [**Descender**](descender.md)
 
@@ -64,7 +64,7 @@ Tracking is the adjustment of the space between all the characters in a piece of
 
 [**Letter spacing**](letter-spacing.md)
 
-Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a run of text.
+Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a piece of text.
 
 
 
@@ -74,7 +74,7 @@ Leading is the typographer's word for the space between lines, and line height i
 
 [**Leading**](leading.md)
 
-Leading is the distance from one line of text to the next, which in horizontal text is measured from one baseline to the next.
+Leading is the distance from one line of text to the next, usually measured from one baseline to the next.
 
 [**Line height**](line-height.md)
 
