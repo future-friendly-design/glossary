@@ -5,7 +5,7 @@ aliases: [semantic token, system token]
 tags: [design-token]
 level: foundational
 depth: deep
-summary: "A decision token is a design token for a decision that has been made, with a name that has meaning for its intended use case."
+summary: "When it comes to describing token structure (also known as token architecture), decision tokens are the middle tier, the decisions you make about how you intend things to work in your system once you start to narrow down your options."
 related: [token-structure, option-token, component-specific-token, alias-token, design-token, theme]
 status: voice-passed
 version_added: 0.1
@@ -25,11 +25,11 @@ license: CC-BY-4.0
 
 ## Definition
 
-A decision token is a design token for a decision that has been made, with a name that has meaning for its intended use case.
+When it comes to describing token structure (also known as token architecture), decision tokens are the middle tier, the decisions you make about how you intend things to work in your system once you start to narrow down your options.
 
-Decision tokens are the middle of the three tiers in a [token structure](token-structure.md), between [option tokens](option-token.md) and [component-specific tokens](component-specific-token.md). A token structure is how the design decisions in a [design system](../design-system.md) are organized and named.
+These tokens provide meaningful context about your intentions. They sit between [option tokens](option-token.md) and [component-specific tokens](component-specific-token.md) in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named.
 
-A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A use case is the job something is for, such as the text on a page. A decision token usually [references](alias-token.md) another token for its value, instead of holding a value of its own.
+A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A decision token usually [references](alias-token.md) another token for its value, instead of holding a value of its own.
 
 ### Why it matters in design systems
 

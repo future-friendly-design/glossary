@@ -30,15 +30,15 @@ A token structure is usually described as three tiers, with information flowing 
 
 [**Option token**](option-token.md)
 
-An option token is a design token for one of all the options a design system has to choose from.
+When it comes to describing token structure (also known as token architecture), option tokens are the first tier, the options you have to choose from when working on a project.
 
 [**Decision token**](decision-token.md)
 
-A decision token is a design token for a decision that has been made, with a name that has meaning for its intended use case.
+When it comes to describing token structure (also known as token architecture), decision tokens are the middle tier, the decisions you make about how you intend things to work in your system once you start to narrow down your options.
 
 [**Component-specific token**](component-specific-token.md)
 
-A component-specific token is a design token for a design decision that is specific to a component, written for developers and machines.
+When it comes to describing token structure (also known as token architecture), component-specific tokens are the last tier, the tokens that tell the system where and when to use your decision tokens.
 
 
 

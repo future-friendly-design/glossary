@@ -5,7 +5,7 @@ aliases: [primitive token, primitive option, primitive, global token, base token
 tags: [design-token]
 level: foundational
 depth: deep
-summary: "An option token is a design token for one of all the options a design system has to choose from."
+summary: "When it comes to describing token structure (also known as token architecture), option tokens are the first tier, the options you have to choose from when working on a project."
 related: [token-structure, decision-token, component-specific-token, alias-token, design-token]
 status: voice-passed
 version_added: 0.1
@@ -25,9 +25,9 @@ license: CC-BY-4.0
 
 ## Definition
 
-An option token is a design token for one of all the options a design system has to choose from.
+When it comes to describing token structure (also known as token architecture), option tokens are the first tier, the options you have to choose from when working on a project.
 
-Option tokens are the first of the three tiers in a [token structure](token-structure.md), before [decision tokens](decision-token.md) and [component-specific tokens](component-specific-token.md). A token structure is how the design decisions in a [design system](../design-system.md) are organized and named.
+These tokens represent the primitive decisions in a [design system](../design-system.md). [Decision tokens](decision-token.md) and [component-specific tokens](component-specific-token.md) are the other two tiers of a [token structure](token-structure.md), which is how the design decisions in a design system are organized and named.
 
 A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. The primitives live in this first tier. A primitive is a token with a hard-coded value, which means the value is typed straight in, such as a colour code, and does not [reference](alias-token.md) another token. Primitive tokens capture the hard-coded values that all the other design decisions in the system will inherit.
 

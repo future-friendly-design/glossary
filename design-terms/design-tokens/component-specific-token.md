@@ -5,7 +5,7 @@ aliases: [component token]
 tags: [design-token]
 level: intermediate
 depth: deep
-summary: "A component-specific token is a design token for a design decision that is specific to a component, written for developers and machines."
+summary: "When it comes to describing token structure (also known as token architecture), component-specific tokens are the last tier, the tokens that tell the system where and when to use your decision tokens."
 related: [token-structure, option-token, decision-token, alias-token, design-token, component, breaking-change, theme]
 status: voice-passed
 version_added: 0.1
@@ -25,9 +25,9 @@ license: CC-BY-4.0
 
 ## Definition
 
-A component-specific token is a design token for a design decision that is specific to a component, written for developers and machines.
+When it comes to describing token structure (also known as token architecture), component-specific tokens are the last tier, the tokens that tell the system where and when to use your decision tokens.
 
-Component-specific tokens are the last of the three tiers in a [token structure](token-structure.md), after [option tokens](option-token.md) and [decision tokens](decision-token.md). A token structure is how the design decisions in a [design system](../design-system.md) are organized and named.
+They come after [option tokens](option-token.md) and [decision tokens](decision-token.md) in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named. You create them once components are built, to be shared with engineers in code.
 
 A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A [component](../component.md) is a reusable part of an interface, such as a button or a card. This tier is optional. Its tokens get their values from the tiers above, because they [reference](alias-token.md) them.
 
