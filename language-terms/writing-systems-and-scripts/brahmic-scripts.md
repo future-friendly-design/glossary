@@ -38,7 +38,7 @@ tags:
 
 Brahmic scripts are a family of related scripts used across South and Southeast Asia, all descended from the ancient Brahmi script.<sup>1</sup> They are almost all [abugidas](abugida.md): most [symbols](symbol.md) stand for a consonant plus an inherent vowel, generally the short /a/, which dependent vowels ([matras](matra.md)) can change.<sup>2</sup>
 
-Brahmic is a family, not a single script: the members share a structure but differ enough that you design for each one, not for "Brahmic" as a whole. [Unicode](../../programming-terms/text-in-software/unicode.md) itself warns that implementations should not assume the South Indian scripts work just as Devanagari does.<sup>3</sup>
+Brahmic is a family, not a single [script](script.md): the members share a structure but differ enough that you design for each one, not for "Brahmic" as a whole. [Unicode](../../programming-terms/text-in-software/unicode.md) itself warns that implementations should not assume the South Indian scripts work just as Devanagari does.<sup>3</sup>
 
 {% hint style="info" %}
 This glossary doesn't cover every Brahmic script or every shared feature; select a linked term to navigate to its glossary page to learn more. As new glossary entries are [contributed](../../CONTRIBUTING.md), they will be linked.

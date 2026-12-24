@@ -41,7 +41,7 @@ For example, in [Devanagari](devanagari.md), क (ka) plus a [virama](virama.md)
 
 ### Why it matters in design systems
 
-In scripts like Devanagari, when two or more consonants meet with no vowel between them (the absence is marked by a [virama](virama.md), the [mark](mark.md) that cancels a consonant's built-in vowel), they merge into a single conjunct form instead of standing as separate letters.<sup>1</sup>
+In [scripts](script.md) like Devanagari, when two or more consonants meet with no vowel between them (the absence is marked by a [virama](virama.md), the [mark](mark.md) that cancels a consonant's built-in vowel), they merge into a single conjunct form instead of standing as separate letters.<sup>1</sup>
 
 To a [font](../../programming-terms/fonts/font.md), that merge is drawn by rendering the first consonant in a reduced half-form and attaching the next, sometimes stacking them vertically. A [shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) selects which conjuncts form through [OpenType](../../programming-terms/fonts/opentype.md) rules, and which clusters join depends on the [language](../linguistics/language.md) and the font.<sup>2</sup>
 

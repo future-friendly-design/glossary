@@ -40,7 +40,7 @@ A subset is a smaller part taken from a whole set. A font holds one or more shap
 
 ### Why it matters in design systems
 
-A font is a file, and a file has to be downloaded before a page can use it. A font that covers many scripts can be a large file, and a page written in one [language](../../language-terms/linguistics/language.md) uses only a small part of it. Subsetting removes the rest so the page appears sooner. It is a sensible thing to do. It is also done out of the designer's sight, in the step that prepares a product for release, or by the service that hosts the fonts. Google Fonts, one such service, uses the slicing described below extensively.<sup>3</sup>
+A font is a file, and a file has to be downloaded before a page can use it. A font that covers many [scripts](../../language-terms/writing-systems-and-scripts/script.md) can be a large file, and a page written in one [language](../../language-terms/linguistics/language.md) uses only a small part of it. Subsetting removes the rest so the page appears sooner. It is a sensible thing to do. It is also done out of the designer's sight, in the step that prepares a product for release, or by the service that hosts the fonts. Google Fonts, one such service, uses the slicing described below extensively.<sup>3</sup>
 
 Subsetting changes a font's [coverage](font-coverage.md), the set of characters it has glyphs for, so the font you chose and tested is no longer the font your readers receive.
 

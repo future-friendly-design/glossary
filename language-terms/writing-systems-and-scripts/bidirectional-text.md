@@ -47,7 +47,7 @@ For example, a line like `مرحبا iPhone 2026` mixes an Arabic greeting (righ
 
 ### Why it matters in design systems
 
-Scripts like [Arabic](arabic-script.md) and [Hebrew](hebrew-script.md) run right to left, but numbers and embedded [Latin-script](latin-script.md) text run left to right. So the order the [characters](../../programming-terms/text-in-software/character.md) are stored in, called the logical order, is not the order they are displayed in, called the visual order.
+[Scripts](script.md) like [Arabic](arabic-script.md) and [Hebrew](hebrew-script.md) run right to left, but numbers and embedded [Latin-script](latin-script.md) text run left to right. So the order the [characters](../../programming-terms/text-in-software/character.md) are stored in, called the logical order, is not the order they are displayed in, called the visual order.
 
 A computer cannot guess that order. [Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every character a unique number, has a Bidirectional Algorithm that considers each character's direction property and the base direction of the line to resolve neutral characters like spaces and punctuation that sit between text of opposite directions.<sup>1</sup> Setting that base direction correctly is what keeps mixed text from coming out scrambled.
 

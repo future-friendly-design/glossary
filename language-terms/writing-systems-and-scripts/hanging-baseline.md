@@ -42,7 +42,7 @@ The hanging baseline is a top line that a script's symbols hang from, instead of
 
 The visible headstroke that runs along it in [Devanagari](devanagari.md) is the [shirorekha](shirorekha.md); the hanging baseline is the invisible alignment line, not the stroke itself. In नमस्ते (namaste), for instance, every letter hangs from the unbroken line across the top of the word, and that top line is the hanging baseline.
 
-While this glossary doesn't cover every script, here are some scripts you may want to explore that use a hanging baseline. Select a linked term to open its glossary page:
+While this glossary doesn't cover every [script](script.md), here are some scripts you may want to explore that use a hanging baseline. Select a linked term to open its glossary page:
 
 | Script                                  | Example languages      | How the hanging baseline works                                                     | Example          |
 | --------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------- | ---------------- |
@@ -64,7 +64,7 @@ On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline
 
 ### Related terms and mentions
 
-[Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Descender](../../design-terms/typography/descender.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tibetan script](tibetan-script.md) · [Typography](../../terms/typography.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Writing systems & scripts](./)
+[Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Descender](../../design-terms/typography/descender.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tibetan script](tibetan-script.md) · [Typography](../../terms/typography.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

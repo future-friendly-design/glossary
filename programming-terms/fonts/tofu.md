@@ -55,7 +55,7 @@ Tofu is often confused with a different failure that looks just as broken.
 
 | What you see  | Example                  | What went wrong                                                                                                                                                          | What fixes it                                       |
 | ------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- |
-| Empty boxes   | □□□                      | No available font has a shape for these characters. This is tofu.                                                                                                        | A font that covers the script.                      |
+| Empty boxes   | □□□                      | No available font has a shape for these characters. This is tofu.                                                                                                        | A font that covers the [script](../../language-terms/writing-systems-and-scripts/script.md).                      |
 | Wrong letters | `Ã©` where `é` should be | The stored numbers were turned back into characters using the wrong list. This is a [character encoding](../text-in-software/character-encoding.md) failure.<sup>9</sup> | Reading the text with the encoding it was saved in. |
 
 The word also gave a font collection its name. The [Noto fonts](noto-fonts.md) project says its name is short for "no tofu".<sup>10</sup>

@@ -40,7 +40,7 @@ A font only has [glyphs](glyph.md) for the [characters](../text-in-software/char
 
 ### Why it matters in design systems
 
-Look closely at a line of text that mixes two scripts, such as an English sentence with a name from another script in the middle of it. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is being shown in a different font.
+Look closely at a line of text that mixes two [scripts](../../language-terms/writing-systems-and-scripts/script.md), such as an English sentence with a name from another script in the middle of it. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is being shown in a different font.
 
 This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, your device has no font for Ethiopic at all.
 

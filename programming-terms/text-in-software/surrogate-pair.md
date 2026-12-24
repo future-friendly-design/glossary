@@ -46,7 +46,7 @@ The mechanism belongs to one way of storing text and no other. Surrogate pairs a
 
 Where this reaches a design system is anywhere text gets cut by index. [Truncating](../internationalization-and-localization/truncation.md) a string at "20 characters", stepping a cursor, or slicing for a preview will eventually land between the two halves of a pair, and the visible result can be a replacement character (�), which software puts in place of text it cannot read,<sup>6</sup> or an empty box ([tofu](../fonts/tofu.md)) in the middle of someone's content. Stepping through the text one [code point](code-point.md) at a time, one whole character number at a time, avoids splitting a pair, and iterating by [grapheme cluster](grapheme-cluster.md) additionally avoids splitting a character from its [marks](../../language-terms/writing-systems-and-scripts/mark.md), which is the behaviour a reader actually expects.
 
-This is not an emoji edge case, though emoji are where teams usually meet it. The supplementary [planes](plane-bmp.md) hold historic scripts and recently encoded ones,<sup>7</sup> so the communities affected by naive string slicing include the ones whose scripts arrived in Unicode most recently.
+This is not an emoji edge case, though emoji are where teams usually meet it. The supplementary [planes](plane-bmp.md) hold historic [scripts](../../language-terms/writing-systems-and-scripts/script.md) and recently encoded ones,<sup>7</sup> so the communities affected by naive string slicing include the ones whose scripts arrived in Unicode most recently.
 
 ***
 
