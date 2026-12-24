@@ -48,7 +48,7 @@ The logographic [scripts](script.md) the glossary has an entry for are listed be
 
 The common shortcut is to call these characters "ideographic", as if each were a picture of an idea. That is mostly wrong: Han characters are tied to specific words and morphemes of a spoken [language](../linguistics/language.md), and they represent them phonetically for the most part,<sup>3</sup> so logographic (or more precisely [logosyllabary](logosyllabary.md)) is the accurate term, not [ideographic](ideographic.md).
 
-For type and product work the defining consequence is scale. A logographic script needs thousands of distinct symbols rather than a few dozen letters, which drives [font](../../programming-terms/fonts/font.md) file size and [subsetting](../../programming-terms/fonts/font-subsetting.md), [glyph](../../programming-terms/fonts/glyph.md) coverage, and input: text entry relies on an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md) that converts typed sounds into characters, rather than one key per symbol.
+For type and product work the defining consequence is scale. A logographic script needs thousands of distinct symbols rather than a few dozen letters, which drives [font](../../programming-terms/fonts/font.md) file size and [subsetting](../../programming-terms/fonts/font-subsetting.md), [glyph](../../programming-terms/fonts/glyph.md) coverage, and input: text entry relies on an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md) that converts typed sounds into [characters](../../programming-terms/text-in-software/character.md), rather than one key per symbol.
 
 ***
 
