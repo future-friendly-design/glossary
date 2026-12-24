@@ -41,13 +41,13 @@ The Noto fonts are a collection of free [fonts](font.md), directed by Google, th
 
 A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md), such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) or [Ethiopic](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in every script its own number. Each font has [glyphs](glyph.md) for some of those characters.
 
-The [Noto fonts are a collection](https://app.gitbook.com/s/4e0AWp8MeDYPLQFZzQRP/language-terms) of [fonts](font.md), the files that hold the shapes software uses to show text.<sup>2</sup>
+The Noto fonts are a collection of [fonts](font.md), the files that hold the shapes software uses to show text.<sup>2</sup>
 
 ### Why it matters in design systems
 
 You have probably seen a row of empty boxes where words should be. Each box appears when no available font has a glyph for a character. The boxes are nicknamed [tofu](tofu.md), and the Noto project says its name is short for "no tofu".<sup>3</sup>
 
-So Noto is a natural place to look when a product has to display show a script that its brand font does not cover.
+So Noto is a natural place to look when a product has to show a script that its brand font does not cover.
 
 The counts in the table are the project's own.
 
