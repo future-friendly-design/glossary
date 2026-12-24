@@ -63,7 +63,7 @@ Two things fall out of that table. Text written by one encoding and read by the 
 
 ### Common mistake
 
-Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool in the chain has a default that is probably UTF-8 but might not be. The bug then hides through the entire build, because English text looks identical under almost every encoding. It appears the first time somebody enters an accented name, a curly quotation mark, an emoji, or any script other than Latin. By then the broken text is usually already saved, which is what makes this expensive: you are repairing stored data, not changing code.
+Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool in the chain has a default that is probably UTF-8 but might not be. The bug then hides through the entire build, because English text looks identical under almost every encoding. It appears the first time somebody enters an accented name, a curly quotation mark, an emoji, or any [script](../../language-terms/writing-systems-and-scripts/script.md) other than Latin. By then the broken text is usually already saved, which is what makes this expensive: you are repairing stored data, not changing code.
 
 ### In practice
 

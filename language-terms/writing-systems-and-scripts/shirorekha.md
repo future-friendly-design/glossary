@@ -39,7 +39,7 @@ The shirorekha is a horizontal stroke at the top of a series of symbols in Devan
 
 For example, in Devanagari `नमस्ते`, the unbroken line across the top of the word is the shirorekha.
 
-While this glossary doesn't cover every script, here are the scripts that use a shirorekha. The linked ones have a page in the glossary.
+While this glossary doesn't cover every [script](script.md), here are the scripts that use a shirorekha. The linked ones have a page in the glossary.
 
 | Script                                  | Languages                        | How the shirorekha works here                                                                            |
 | --------------------------------------- | -------------------------------- | -------------------------------------------------------------------------------------------------------- |
@@ -75,7 +75,7 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [Conjunct](conjunct.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Hanging baseline](hanging-baseline.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tracking](../../design-terms/typography/tracking.md) · [Writing systems & scripts](./)
+[Arabic script](arabic-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [Conjunct](conjunct.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Hanging baseline](hanging-baseline.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tracking](../../design-terms/typography/tracking.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

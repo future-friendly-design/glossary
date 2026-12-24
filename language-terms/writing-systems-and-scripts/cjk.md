@@ -36,7 +36,7 @@ tags:
 
 CJK is a collective term for the writing systems of China, Japan, and Korea.<sup>1</sup> The three traditions share a large stock of [Han characters](han-characters.md), which [Unicode](../../programming-terms/text-in-software/unicode.md) encodes once as a unified set used across the written Chinese, Japanese, and Korean [languages](../linguistics/language.md).<sup>2</sup> The grouping is sometimes written CJKV, which is more accurate in a historical sense because earlier Vietnamese writing also used Han characters.<sup>3</sup>
 
-CJK is a convenience grouping, not a single script: what the members have in common is a set of shared engineering concerns, not a common ancestor, so you design for each script, not for "CJK" as a whole. Unicode's own guidance is that font choice is language-dependent, advising that a CJK font intended for one language be used to present that language's text.<sup>4</sup>
+CJK is a convenience grouping, not a single [script](script.md): what the members have in common is a set of shared engineering concerns, not a common ancestor, so you design for each script, not for "CJK" as a whole. Unicode's own guidance is that font choice is language-dependent, advising that a CJK font intended for one language be used to present that language's text.<sup>4</sup>
 
 {% hint style="info" %}
 This glossary doesn't cover every CJK script or every shared concern; select a linked term to navigate to its glossary page to learn more. As new glossary entries are [contributed](../../CONTRIBUTING.md), they will be linked.

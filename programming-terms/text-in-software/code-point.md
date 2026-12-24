@@ -35,7 +35,7 @@ For example, the code point for the [symbol](../../language-terms/writing-system
 
 ### Why it matters in design systems
 
-Code points are written as `U+` followed by hexadecimal digits, and they live in a fixed range. Unicode's codespace runs from 0 to 10FFFF, which is 1,114,112 possible code points, or roughly 1.1 million.<sup>2</sup> That range is the whole budget for every script Unicode has encoded and every one it has yet to encode.
+Code points are written as `U+` followed by hexadecimal digits, and they live in a fixed range. Unicode's codespace runs from 0 to 10FFFF, which is 1,114,112 possible code points, or roughly 1.1 million.<sup>2</sup> That range is the whole budget for every [script](../../language-terms/writing-systems-and-scripts/script.md) Unicode has encoded and every one it has yet to encode.
 
 The code point is what makes text portable: the same number identifies the same character in every system that follows the [Unicode Standard](unicode-standard.md).
 

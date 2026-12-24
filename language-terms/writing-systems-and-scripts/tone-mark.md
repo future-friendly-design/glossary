@@ -39,7 +39,7 @@ For example, in Hanyu Pinyin (Mandarin written in the Latin [alphabet](alphabet.
 
 A tone mark is a specialized kind of [diacritic](diacritic.md), used where the pitch of a syllable changes a word's meaning, as in Mandarin Chinese and Vietnamese.
 
-Vietnamese can stack a tone mark on a vowel letter that already carries a diacritic, so one vowel may carry two diacritics at once. That stack rises higher than a single accent, so it needs more room between lines. How many [marks](mark.md) pile on a letter is set by the [language](../linguistics/language.md)'s [orthography](orthography.md), not the shared script, which is why the same Latin letters need more [line height](../../design-terms/typography/line-height.md) for Vietnamese than for most languages.<sup>1</sup>
+Vietnamese can stack a tone mark on a vowel letter that already carries a diacritic, so one vowel may carry two diacritics at once. That stack rises higher than a single accent, so it needs more room between lines. How many [marks](mark.md) pile on a letter is set by the [language](../linguistics/language.md)'s [orthography](orthography.md), not the shared [script](script.md), which is why the same Latin letters need more [line height](../../design-terms/typography/line-height.md) for Vietnamese than for most languages.<sup>1</sup>
 
 ***
 
