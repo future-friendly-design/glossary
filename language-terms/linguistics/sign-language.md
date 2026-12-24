@@ -33,7 +33,7 @@ tags:
 
 ## Definition
 
-A sign language is a natural language that uses the visual-manual mode, conveying meaning through manual articulation such as handshape, movement, and location combined with facial expression rather than through sound.<sup>1</sup> Like spoken languages, sign languages are full-fledged natural languages with their own grammar and lexicon,<sup>2</sup> not a spoken language expressed in signs and not invented by hearing people.<sup>3</sup> Nor are they an intuitive system of gestures or mime: like spoken words, most signs are conventional and often arbitrary, without a necessary visual link to what they mean.<sup>4</sup> They are also not universal, and each is its own language, distinct from whatever spoken language happens to surround it.<sup>5</sup>
+A sign language is a natural language that uses the visual-manual mode, conveying meaning through manual articulation such as handshape, movement, and location combined with facial expression rather than through sound.<sup>1</sup> Like spoken [languages](language.md), sign languages are full-fledged natural languages with their own grammar and lexicon,<sup>2</sup> not a spoken language expressed in signs and not invented by hearing people.<sup>3</sup> Nor are they an intuitive system of gestures or mime: like spoken words, most signs are conventional and often arbitrary, without a necessary visual link to what they mean.<sup>4</sup> They are also not universal, and each is its own language, distinct from whatever spoken language happens to surround it.<sup>5</sup>
 
 ### Why it matters in design systems
 
@@ -57,7 +57,7 @@ Treating captions in the spoken language as sign-language access. Captions rende
 
 ### Related terms and mentions
 
-[Endangered language](endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
+[Endangered language](endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
 
 ### Further reading
 

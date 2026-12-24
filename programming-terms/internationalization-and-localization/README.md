@@ -2,13 +2,13 @@
 
 ## Internationalization and localization for multi-language support
 
-When your design system has to support multiple languages, the internationalization and localization work makes that possible. Internationalization (i18n) is the design and development work that prepares a product to be adapted to other languages and places. Localization (l10n) is the work of adapting a product to one particular language and place, with consideration for regional differences in reading and writing.
+When your design system has to support multiple [languages](../../language-terms/linguistics/language.md), the internationalization and localization work makes that possible. Internationalization (i18n) is the design and development work that prepares a product to be adapted to other languages and places. Localization (l10n) is the work of adapting a product to one particular language and place, with consideration for regional differences in reading and writing.
 
 For example, the order a date appears in its numeric form is different between the US and the UK, even though both use English: the US puts the month first and the UK puts the day first.
 
 ### Why it matters
 
-Almost none of this is translation. A design system supporting several languages has to decide what a text style does when the same label arrives three times as long, what a sort order means when the alphabet is not the one the code was written for, how a person types a language whose characters outnumber the keys on their keyboard, and which of a date, a number, a name order, and a currency are allowed to be assumptions.
+Almost none of this is translation. A design system supporting several languages has to decide what a text style does when the same label arrives three times as long, what a sort order means when the [alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) is not the one the code was written for, how a person types a language whose [characters](../text-in-software/character.md) outnumber the keys on their keyboard, and which of a date, a number, a name order, and a currency are allowed to be assumptions.
 
 Those are design decisions with visible consequences, made long before a translator sees a string.
 

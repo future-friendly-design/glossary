@@ -31,7 +31,7 @@ tags:
 
 ## Definition
 
-The UNESCO endangerment scale rates how threatened a language is, from safe through several risk levels to extinct. It sorts languages into named categories, mainly by intergenerational transmission: safe, vulnerable, definitely endangered, severely endangered, critically endangered, and extinct.<sup>1</sup>
+The UNESCO endangerment scale rates how threatened a language is, from safe through several risk levels to extinct. It sorts [languages](language.md) into named categories, mainly by intergenerational transmission: safe, vulnerable, definitely endangered, severely endangered, critically endangered, and extinct.<sup>1</sup>
 
 ### Why it matters in design systems
 

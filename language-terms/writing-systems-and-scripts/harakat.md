@@ -46,7 +46,7 @@ The Arabic script is an [abjad](abjad.md): it writes consonants and long vowels,
 
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Diacritic](diacritic.md) · [Mark](mark.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md) · [Script](script.md) · [Symbol](symbol.md) · [Writing systems & scripts](./)
+[Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Diacritic](diacritic.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Hebrew script](hebrew-script.md) · [Mark](mark.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md) · [Script](script.md) · [Symbol](symbol.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

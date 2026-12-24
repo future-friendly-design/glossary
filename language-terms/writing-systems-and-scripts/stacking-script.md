@@ -33,7 +33,7 @@ tags:
 
 ## Definition
 
-A stacking script follows a script rule that vertically arranges the symbols within a consonant cluster. A cluster is two or more consonants that come together with no vowel between them. This stacking is independent of text direction, which can still run horizontally.
+A stacking script follows a script rule that vertically arranges the symbols within a consonant cluster. A cluster is two or more consonants that come together with no vowel between them. This stacking is independent of [text direction](text-direction.md), which can still run horizontally.
 
 For example, the Tibetan script writes the word རྒྱུད (rgyud, "string") as an initial stack of three consonants read top to bottom: ra on top, the main consonant ga in the middle, and ya below, with the vowel u beneath the stack and a suffix consonant da to the right. The stack is vertical, yet the line runs left to right.<sup>1</sup>
 
@@ -61,7 +61,7 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 
 ### Related terms and mentions
 
-[Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Symbol](symbol.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+[Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

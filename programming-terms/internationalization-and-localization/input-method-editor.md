@@ -33,7 +33,7 @@ tags:
 
 An input method editor (IME) is software that turns what a person types into the characters they mean, usually by offering a list of choices to pick from.<sup>1</sup>
 
-Input method editors are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>2</sup> Internationalization is the design and development work that makes a product able to be adapted to other languages and places.
+Input method editors are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>2</sup> Internationalization is the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.
 
 People use an IME to type Chinese, Japanese, or Korean on a keyboard of Latin letters, and in several other situations where the keys in front of them do not match the text they want to write.<sup>3</sup>
 
@@ -46,16 +46,16 @@ Here is a person typing the Japanese word for city, which is pronounced "shi":
 | What the person does | What the text field shows |
 | -------------------- | ------------------------- |
 | Presses `s` | s |
-| Presses `i` | し, the [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) symbol for the sound "shi" |
+| Presses `i` | し, the [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) for the sound "shi" |
 | Presses the convert key, which can be the space bar | 詩, a character that means poem and is also pronounced "shi" |
 | Presses the convert key again | 市, the character that means city |
 | Presses the accept key, which can be Enter | 市, now part of the text |
 
-Five key presses made one character, and the field showed four different things on the way.<sup>4</sup> The two characters sound the same, so the software cannot know which one is meant. Only the person can choose.<sup>5</sup>
+Five key presses made one [character](../text-in-software/character.md), and the field showed four different things on the way.<sup>4</sup> The two characters sound the same, so the software cannot know which one is meant. Only the person can choose.<sup>5</sup>
 
 This whole stretch, from the first key to the confirmation, is called a composition. Software is told when a composition starts, each time it changes, and when it ends.<sup>6</sup> It can end with the text accepted, or with the person cancelling it.<sup>7</sup>
 
-Chinese and Japanese are the well-known cases, but composition is not limited to them. Writing by hand on a touch screen works this way, and so does typing words on a number pad.<sup>8</sup> So do the word suggestions on a phone keyboard.<sup>9</sup> Even an accent can be a short composition: on a keyboard with a key that adds an accent to the next letter, pressing `^` and then `e` to get `ê` counts as one.<sup>10</sup>
+Chinese and Japanese are the well-known cases, but composition is not limited to them. Writing by hand on a touch screen works this way, and so does typing words on a number pad.<sup>8</sup> So do the word suggestions on a phone keyboard.<sup>9</sup> Even an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) can be a short composition: on a keyboard with a key that adds an accent to the next letter, pressing `^` and then `e` to get `ê` counts as one.<sup>10</sup>
 
 An input method editor is not a [keyboard layout](keyboard-layout.md). A layout is a set of fixed rules, so the same keys always give the same character. An IME is a second way in, built for characters that the keys do not offer,<sup>11</sup> and it works by asking the person to choose. A product has to work with both.
 
@@ -75,7 +75,7 @@ The fix is the same in every case: let the composition finish before the product
 
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Segmentation](../text-in-software/segmentation.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Internationalization & localization terms](./)
+[Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Segmentation](../text-in-software/segmentation.md) · [Syllabary](../../language-terms/writing-systems-and-scripts/syllabary.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Internationalization & localization terms](./)
 
 ### Further reading
 

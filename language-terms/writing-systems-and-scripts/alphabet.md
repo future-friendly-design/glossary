@@ -35,7 +35,7 @@ An alphabet is a type of [script](script.md) with separate letters for both cons
 
 For example, the Russian word мир ("world") is written м, и, р: a consonant, a vowel, and a consonant, each its own letter.
 
-Each letter stands for roughly one sound, and consonants and vowels alike get their own letters written in sequence. That sets an alphabet apart from an [abjad](abjad.md), where vowels are usually left unwritten,<sup>2</sup> and an [abugida](abugida.md), where each consonant carries a built-in vowel that added marks change.<sup>3</sup>
+Each letter stands for roughly one sound, and consonants and vowels alike get their own letters written in sequence. That sets an alphabet apart from an [abjad](abjad.md), where vowels are usually left unwritten,<sup>2</sup> and an [abugida](abugida.md), where each consonant carries a built-in vowel that added [marks](mark.md) change.<sup>3</sup>
 
 The alphabets the glossary has an entry for are listed below; the list grows as new scripts are added. Select a linked term to navigate to its glossary page.
 
@@ -53,7 +53,7 @@ The alphabets the glossary has an entry for are listed below; the list grows as 
 
 ### Why it matters in design systems
 
-Alphabets are the structure most interface and typeface tooling assumes by default, so it is easy to wrongly define "one letter per sound, in a line" as how all scripts work. However, it is one type of script among several, and "alphabet" is technically not a fixed property of a script: it describes how a script is used for the writing system of a given language.
+Alphabets are the structure most interface and [typeface](../../programming-terms/fonts/typeface.md) tooling assumes by default, so it is easy to wrongly define "one letter per sound, in a line" as how all scripts work. However, it is one type of script among several, and "alphabet" is technically not a fixed property of a script: it describes how a script is used for the writing system of a given [language](../linguistics/language.md).
 
 For example, the [Arabic script](arabic-script.md) is an [abjad](abjad.md) when it writes Arabic, with short vowels omitted, but it works as an alphabet when it writes languages such as Kashmiri or Uyghur, where every vowel is written.<sup>4</sup>
 
@@ -69,7 +69,7 @@ Check the whole [writing system](writing-system.md), not just the fact that it i
 
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Diacritic](diacritic.md) · [Featural script](featural-alphabet.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script](georgian-script.md) · [Greek script](greek-script.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Mongolian script](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+[Abjad](abjad.md) · [Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Cyrillic script](cyrillic.md) · [Diacritic](diacritic.md) · [Featural script](featural-alphabet.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script](georgian-script.md) · [Greek script](greek-script.md) · [Hangul script](hangul.md) · [Ideographic](ideographic.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Logographic](logographic.md) · [Mark](mark.md) · [Mongolian script](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

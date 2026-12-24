@@ -44,7 +44,7 @@ It matters most in two places. The first is text in capitals. Capital letters ar
 
 Ordinary lowercase body text is the place to leave alone.<sup>8</sup> Even a small amount shows there. One test is to ask whether another letter would fit in the gap. If it would, the tracking has gone too far.<sup>9</sup>
 
-All of that advice comes from the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and it does not carry over to every [script](../../language-terms/writing-systems-and-scripts/script.md), the set of symbols a [language](../../language-terms/linguistics/language.md) is written with. Capital letters are the first limit. Latin letters come in uppercase and lowercase pairs,<sup>10</sup> and a rule about capitals has nothing to act on in a script that has none.
+All of that advice comes from the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and it does not carry over to every [script](../../language-terms/writing-systems-and-scripts/script.md), the set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) a [language](../../language-terms/linguistics/language.md) is written with. Capital letters are the first limit. Latin letters come in uppercase and lowercase pairs,<sup>10</sup> and a rule about capitals has nothing to act on in a script that has none.
 
 The larger limit is the idea of space between letters itself. What a script does with that space is a rule of the script, and it comes before any choice a designer makes:
 
@@ -68,7 +68,7 @@ Figma: Letter spacing · CSS: `letter-spacing`. Typographers also write lettersp
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Kerning](kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Typography](../../terms/typography.md) · [Typography](./)
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Kerning](kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typography](../../terms/typography.md) · [Typography](./)
 
 ### Further reading
 

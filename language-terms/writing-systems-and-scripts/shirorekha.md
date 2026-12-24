@@ -49,22 +49,22 @@ While this glossary doesn't cover every script, here are the scripts that use a 
 
 ### Why it matters in design systems
 
-In scripts such as [Devanagari](devanagari.md) and [Bengali](bengali-assamese.md), most letters hang from the shirorekha, the line along the top, instead of sitting on a [baseline](../../design-terms/typography/baseline.md) the way [Latin](latin-script.md) does.<sup>4</sup> The shirorekha is part of the shapes of the letters themselves, not a separate [mark](mark.md) added on top; neighbouring letters are drawn so it runs unbroken from one to the next, and that join is what visually ties the letters of a word together.<sup>5</sup> Which scripts carry a shirorekha, and that it joins across a word, are [script rules](script-rules.md): they hold for every language written in the script.
+In scripts such as [Devanagari](devanagari.md) and [Bengali](bengali-assamese.md), most letters hang from the shirorekha, the line along the top, instead of sitting on a [baseline](../../design-terms/typography/baseline.md) the way [Latin](latin-script.md) does.<sup>4</sup> The shirorekha is part of the shapes of the letters themselves, not a separate [mark](mark.md) added on top; neighbouring letters are drawn so it runs unbroken from one to the next, and that join is what visually ties the letters of a word together.<sup>5</sup> Which scripts carry a shirorekha, and that it joins across a word, are [script rules](script-rules.md): they hold for every [language](../linguistics/language.md) written in the script.
 
-A script with a shirorekha influences several design system decisions including spacing, alignment, and font coverage.
+A script with a shirorekha influences several design system decisions including spacing, alignment, and [font coverage](../../programming-terms/fonts/font-coverage.md).
 
-[Letter-spacing](../../design-terms/typography/letter-spacing.md), the [tracking](../../design-terms/typography/tracking.md) you might add to Latin headings or labels, should not be applied character by character to a script with a shirorekha.
+[Letter-spacing](../../design-terms/typography/letter-spacing.md), the [tracking](../../design-terms/typography/tracking.md) you might add to Latin headings or labels, should not be applied [character](../../programming-terms/text-in-software/character.md) by character to a script with a shirorekha.
 
 * It inserts a gap between each unit, the gap lands on the seam where the shirorekha joins, and the top line breaks so the word looks split.<sup>6</sup>
 * It is the same reason connected scripts like [Arabic](arabic-script.md) reject letter-spacing.<sup>7</sup>
-* A tracking token that is safe, even useful, on Latin cannot be applied once across the board; letter-spacing has to be scoped by script.
+* A tracking [token](../../design-terms/design-token.md) that is safe, even useful, on Latin cannot be applied once across the board; letter-spacing has to be scoped by script.
 
 Letters hanging from the shirorekha at the top means the design system has to account for the text alignment as a [hanging baseline](hanging-baseline.md) which is different from the baseline Latin sits on.
 
 * Script rules may also define marks that stack above and below the shirorekha.
 * This means if you have a fixed value as your [line-height](../../design-terms/typography/line-height.md) that works for Latin script using languages, it may need to be adjusted to ensure scripts with shirorekha don't appear clipped or cut off.
 
-In digital design and programming, ensuring you have chosen a font with coverage for the specific script with the shirorekha is important.
+In digital design and programming, ensuring you have chosen a [font](../../programming-terms/fonts/font.md) with coverage for the specific script with the shirorekha is important.
 
 * The shirorekha has to join continuously across a whole word, including where consonants form [conjuncts](conjunct.md) or half-forms, or the word looks broken.<sup>8</sup> (It is sometimes called the matra line, which is not the same as a [matra](matra.md) vowel mark.)
 * A font that covers every letter can still render the join wrong if it doesn't have coverage for letters with shirorekha; the connection and the alignment both have to be right.
@@ -75,7 +75,7 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Tracking](../../design-terms/typography/tracking.md) · [Writing systems & scripts](./)
+[Arabic script](arabic-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [Conjunct](conjunct.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Hanging baseline](hanging-baseline.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tracking](../../design-terms/typography/tracking.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

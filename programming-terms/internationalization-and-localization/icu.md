@@ -36,9 +36,9 @@ tags:
 
 ICU is a widely used collection of ready-made code that products reuse to handle text and local conventions in many languages, such as formatting a date or sorting a list.<sup>1</sup>
 
-ICU is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>2</sup>
+ICU is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.<sup>2</sup>
 
-The name ICU stands for International Components for Unicode.<sup>3</sup> [Unicode](../text-in-software/unicode.md) is the standard that gives every character a number. ICU carries the Unicode name too: one of Unicode's own websites calls it Unicode's production code for four programming languages, C, C++, Java and Rust.<sup>4</sup> Developers call a collection of reusable code like this one a library.
+The name ICU stands for International Components for Unicode.<sup>3</sup> [Unicode](../text-in-software/unicode.md) is the standard that gives every [character](../text-in-software/character.md) a number. ICU carries the Unicode name too: one of Unicode's own websites calls it Unicode's production code for four programming languages, C, C++, Java and Rust.<sup>4</sup> Developers call a collection of reusable code like this one a library.
 
 ### Why it matters in design systems
 
@@ -65,7 +65,7 @@ This is where ICU reaches into design. A message has to be written and translate
 
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Segmentation](../text-in-software/segmentation.md) · [Unicode](../text-in-software/unicode.md) · [Internationalization & localization terms](./)
+[Character](../text-in-software/character.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Segmentation](../text-in-software/segmentation.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Unicode](../text-in-software/unicode.md) · [Internationalization & localization terms](./)
 
 ### Further reading
 

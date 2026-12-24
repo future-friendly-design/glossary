@@ -36,7 +36,7 @@ A UNESCO reference that maps endangered languages and rates how close each is to
 
 ### Why it matters in design systems
 
-The Atlas documents endangered languages and classifies their vitality across six levels, from "safe" through "vulnerable," "definitely endangered," "severely endangered," and "critically endangered," to "extinct."<sup>1</sup> It is where the shared [endangerment scale](unesco-endangerment-scale.md) many people cite comes from. One caution for anyone linking to it: since 2019 UNESCO has been folding this work into a broader World Atlas of Languages,<sup>2</sup> and the older interactive atlas has had periods offline, so check current availability before you depend on the URL. As with any such source, treat where a specific language sits as a community-and-specialist question, not a product's call.
+The Atlas documents [endangered languages](endangered-language.md) and classifies their vitality across six levels, from "safe" through "vulnerable," "definitely endangered," "severely endangered," and "critically endangered," to "extinct."<sup>1</sup> It is where the shared [endangerment scale](unesco-endangerment-scale.md) many people cite comes from. One caution for anyone linking to it: since 2019 UNESCO has been folding this work into a broader World Atlas of Languages,<sup>2</sup> and the older interactive atlas has had periods offline, so check current availability before you depend on the URL. As with any such source, treat where a specific [language](language.md) sits as a community-and-specialist question, not a product's call.
 
 ### Example
 

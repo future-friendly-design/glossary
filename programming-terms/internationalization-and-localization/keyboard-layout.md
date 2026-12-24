@@ -34,13 +34,13 @@ tags:
 
 A keyboard layout is the set of rules that decides which character appears when a person presses a key on a keyboard or taps one on a screen.<sup>1</sup>
 
-Keyboard layouts are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>2</sup> Internationalization is the design and development work that makes a product able to be adapted to other languages and places.
+Keyboard layouts are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>2</sup> Internationalization is the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.
 
 The layout is a setting in the software, and it is separate from the keyboard as an object. The keys can stay exactly where they are while the layout changes what they produce.<sup>3</sup>
 
 ### Why it matters in design systems
 
-Look down at a keyboard and every key has a character printed on it, so it is natural to think that the key is that character. It is not. Pressing a key only tells the computer which key went down, and the layout chosen in the settings turns that into a character. The printed label is a hint about one layout, and it can be wrong.<sup>4</sup>
+Look down at a keyboard and every key has a [character](../text-in-software/character.md) printed on it, so it is natural to think that the key is that character. It is not. Pressing a key only tells the computer which key went down, and the layout chosen in the settings turns that into a character. The printed label is a hint about one layout, and it can be wrong.<sup>4</sup>
 
 Here is one key, the one labelled `2` on a keyboard sold in the United States, under three layouts:
 
@@ -52,7 +52,7 @@ Here is one key, the one labelled `2` on a keyboard sold in the United States, u
 
 Same key, same finger, three results.<sup>5</sup>
 
-The keyboard on a phone screen is a layout too, and it has moves that a physical keyboard does not. Holding a key down can open a small set of related characters, such as the accented forms of a letter.<sup>6</sup> Physical keyboards have their own move for accents, called a dead key: a key that types no character of its own and changes the next key instead, so that `^` followed by `e` gives `ê`.<sup>7</sup>
+The keyboard on a phone screen is a layout too, and it has moves that a physical keyboard does not. Holding a key down can open a small set of related characters, such as the accented forms of a letter.<sup>6</sup> Physical keyboards have their own move for [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), called a dead key: a key that types no character of its own and changes the next key instead, so that `^` followed by `e` gives `ê`.<sup>7</sup>
 
 One language does not mean one layout. Several layouts are often in use for the same language,<sup>8</sup> so knowing which language a person writes does not tell you where their keys are.
 
@@ -60,13 +60,13 @@ In a product, this shows up first in keyboard shortcuts. A shortcut can be tied 
 
 A keyboard layout is also not the only way text gets in. Some languages are typed through an [input method editor](input-method-editor.md), software that offers a list of possible characters and lets the person choose. The two are separate things. A layout follows fixed rules, so the same keys always give the same character, while an input method editor asks a question. The shared format for describing layouts, published in [CLDR](cldr.md), a public collection of language conventions, covers layouts and, for now, leaves input method editors out.<sup>10</sup>
 
-The larger problem is whether a layout exists at all. For most of the world's languages, keyboard support is either missing or does not meet the needs of the people who write them.<sup>11</sup> Being able to type often arrives many years after a [script](../../language-terms/writing-systems-and-scripts/script.md) is added to [Unicode](../text-in-software/unicode.md), the shared list of characters that software uses.<sup>12</sup> So a product can hold the right font, show a language correctly on every screen, and still be unusable in that language, because nobody can type in it. When a design system adds a language, ask the people who write it how they enter text today, and test every text field that way.
+The larger problem is whether a layout exists at all. For most of the world's languages, keyboard support is either missing or does not meet the needs of the people who write them.<sup>11</sup> Being able to type often arrives many years after a [script](../../language-terms/writing-systems-and-scripts/script.md) is added to [Unicode](../text-in-software/unicode.md), the shared list of characters that software uses.<sup>12</sup> So a product can hold the right [font](../fonts/font.md), show a language correctly on every screen, and still be unusable in that language, because nobody can type in it. When a design system adds a language, ask the people who write it how they enter text today, and test every text field that way.
 
 ***
 
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [CLDR](cldr.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../fonts/font.md) · [Input method editor (IME)](input-method-editor.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Locale](locale.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Unicode](../text-in-software/unicode.md) · [Internationalization & localization terms](./)
+[Character](../text-in-software/character.md) · [CLDR](cldr.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../fonts/font.md) · [Input method editor (IME)](input-method-editor.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Unicode](../text-in-software/unicode.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Internationalization & localization terms](./)
 
 ### Further reading
 

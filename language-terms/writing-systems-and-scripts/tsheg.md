@@ -45,7 +45,7 @@ So for a design system, the tsheg is what line breaking and word finding have to
 
 ### Related terms and mentions
 
-[Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Punctuation mark](punctuation-mark.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Tibetan script](tibetan-script.md) · [Writing systems & scripts](./)
+[Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Punctuation mark](punctuation-mark.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Tibetan script](tibetan-script.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

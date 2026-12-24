@@ -38,7 +38,7 @@ An exonym is the name outsiders use for a language, place, or people, different 
 
 ### Why it matters in design systems
 
-English speakers say "German," "Finnish," and "Japanese"; the speakers themselves say "Deutsch," "suomi," and "日本語." The practical rule is the one the [autonym](autonym.md) entry makes: a language picker should show each language by its autonym, not its English exonym, so a user spots their language at a glance. It also matters because some exonyms are dated or politically loaded, and a community may prefer not to be labelled by one, so treat the choice of name as a respect decision sourced from a maintained dataset like [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), not an English default hardcoded into the interface.
+English speakers say "German," "Finnish," and "Japanese"; the speakers themselves say "Deutsch," "suomi," and "日本語." The practical rule is the one the [autonym](autonym.md) entry makes: a [language](language.md) picker should show each language by its autonym, not its English exonym, so a user spots their language at a glance. It also matters because some exonyms are dated or politically loaded, and a community may prefer not to be labelled by one, so treat the choice of name as a respect decision sourced from a maintained dataset like [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), not an English default hardcoded into the interface.
 
 ### Example
 

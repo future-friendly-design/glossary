@@ -44,18 +44,18 @@ Faux italic is what you see when a family of [fonts](font.md), the files that ho
 
 ### Why it matters in design systems
 
-In an English sentence, a slanted word carries a message. It can mean stress, the title of a book, or a phrase borrowed from another language.<sup>4</sup> Readers of English learn this so early that italic feels like a basic part of text, something every font and every language must have.
+In an English sentence, a slanted word carries a message. It can mean stress, the title of a book, or a phrase borrowed from another [language](../../language-terms/linguistics/language.md).<sup>4</sup> Readers of English learn this so early that italic feels like a basic part of text, something every font and every language must have.
 
 It is neither. Start with the font. In Latin type, a real italic is usually not the regular letters leaning over. It is a second set of shapes, closer to handwriting, that the type designer drew.<sup>5</sup> When the font with those shapes is missing, software can lean the regular shapes over and present the result as italic.<sup>6</sup> The slant is there. The different shapes are not, and the result is of lower quality than a font designed for the purpose.<sup>7</sup>
 
-Then the language. Italic belongs to particular [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of symbols that languages are written with. Many scripts have no tradition of mixing a handwriting-like form into upright text at all.<sup>8</sup> Here is what the web's font standard says, case by case:
+Then the language. Italic belongs to particular [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that languages are written with. Many scripts have no tradition of mixing a handwriting-like form into upright text at all.<sup>8</sup> Here is what the web's font standard says, case by case:
 
 | Script or languages          | What happens when italic is asked for                                                                                                                                           |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Latin                        | If the font family has a real italic, it is used. If it does not, the regular letters are slanted, and the standard says a real italic is always the better choice.<sup>9</sup> |
 | Cyrillic                     | The italic forms are very different in shape from the upright ones, so slanting the upright letters produces shapes that italic Cyrillic does not use.<sup>10</sup>              |
 | Chinese, Japanese and Korean | Fonts almost always have no italic. Anything slanted on screen was made by the software.<sup>11</sup>                                                                           |
-| Arabic                       | A font that holds several scripts sometimes leaves Arabic out of its italic. The standard's own example switches the faked slant off for Arabic.<sup>12</sup>                   |
+| [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)                       | A font that holds several scripts sometimes leaves Arabic out of its italic. The standard's own example switches the faked slant off for Arabic.<sup>12</sup>                   |
 
 For a script with no italic tradition, a slant is not a weaker version of something the reader expects. It is something software did to the text, and for Chinese, Japanese and Korean it can make the text harder to read or even change what it says.<sup>13</sup>
 
@@ -75,7 +75,7 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Design token](../../design-terms/design-token.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [Font terms](./)
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Design token](../../design-terms/design-token.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [Font terms](./)
 
 ### Further reading
 

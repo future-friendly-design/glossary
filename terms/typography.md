@@ -33,7 +33,7 @@ tags:
 
 Typography is the work of deciding how written text looks.<sup>1</sup>
 
-The same words stay the same text however they are shown, and typography is every choice about how they appear.<sup>2</sup> Choosing a [typeface](../programming-terms/fonts/typeface.md), the design of the symbols and marks, is one of those choices, and the [font](../programming-terms/fonts/font.md) that carries it is only one part of typography.<sup>3</sup>
+The same words stay the same text however they are shown, and typography is every choice about how they appear.<sup>2</sup> Choosing a [typeface](../programming-terms/fonts/typeface.md), the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), is one of those choices, and the [font](../programming-terms/fonts/font.md) that carries it is only one part of typography.<sup>3</sup>
 
 The other terms in this section are the pieces of that work:
 

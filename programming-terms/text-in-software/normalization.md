@@ -41,9 +41,9 @@ Normalization rewrites text into one consistent form, so that two pieces of text
 
 ### Why it matters in design systems
 
-The same visible text can be stored in more than one way. `é` can be a single character with the accent already built in, or the plain letter `e` followed by a separate accent character. A reader cannot tell the two apart. Software comparing them piece by piece can, and reports that they do not match.
+The same visible text can be stored in more than one way. `é` can be a single [character](character.md) with the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) already built in, or the plain letter `e` followed by a separate accent character. A reader cannot tell the two apart. Software comparing them piece by piece can, and reports that they do not match.
 
-Normalization is the repair: rewrite both into whichever form you have chosen, and only then compare. [Unicode](unicode.md) defines four such forms in UAX #15.<sup>2</sup> NFC usually composes sequences into [precomposed characters](precomposed-character.md), while NFD decomposes them into a base plus [combining marks](combining-mark.md); the compatibility forms NFKC and NFKD additionally fold formatting variants together, such as a [ligature](../fonts/ligature.md) back into its separate letters, or a [full-width](full-width.md) form into an ordinary one. Normalization also puts combining marks into a fixed order when their order makes no visible difference, such as one mark above the base and one below, so the text matches whichever mark was typed first.<sup>3</sup> Without it, text that looks identical can fail to match.
+Normalization is the repair: rewrite both into whichever form you have chosen, and only then compare. [Unicode](unicode.md) defines four such forms in UAX #15.<sup>2</sup> NFC usually composes sequences into [precomposed characters](precomposed-character.md), while NFD decomposes them into a base plus [combining marks](combining-mark.md); the compatibility forms NFKC and NFKD additionally fold formatting variants together, such as a [ligature](../fonts/ligature.md) back into its separate letters, or a [full-width](full-width.md) form into an ordinary one. Normalization also puts combining marks into a fixed order when their order makes no visible difference, such as one [mark](../../language-terms/writing-systems-and-scripts/mark.md) above the base and one below, so the text matches whichever mark was typed first.<sup>3</sup> Without it, text that looks identical can fail to match.
 
 ### Example
 
@@ -63,7 +63,7 @@ Comparing, searching, or deduplicating user text without normalizing first. Two 
 
 ### Related terms and mentions
 
-[Character](character.md) · [Combining mark](combining-mark.md) · [Full-width](full-width.md) · [Grapheme cluster](grapheme-cluster.md) · [Ligature](../fonts/ligature.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Precomposed character](precomposed-character.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+[Character](character.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Combining mark](combining-mark.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Full-width](full-width.md) · [Grapheme cluster](grapheme-cluster.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Ligature](../fonts/ligature.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md) · [Precomposed character](precomposed-character.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [Text encoding & character terms](./)
 
 ### Further reading
 

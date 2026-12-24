@@ -30,13 +30,13 @@ tags:
 
 ## Definition
 
-Logosyllabary is a more precise name for a [logographic](logographic.md) system like Chinese, where each character stands for a word or morpheme and also for a syllable. It is also called a morphosyllabary. Unicode defines a logosyllabary as a writing system whose units "are used primarily to write words and/or morphemes of words, with some subsidiary usage to represent just syllabic sounds", with Han as the best example.<sup>1</sup> The plain label "logographic" leaves the syllable part out; see [logographic](logographic.md) for the full entry, the [Han characters](han-characters.md) example, and what the scale means for fonts and input.
+Logosyllabary is a more precise name for a [logographic](logographic.md) system like Chinese, where each character stands for a word or morpheme and also for a syllable. It is also called a morphosyllabary. [Unicode](../../programming-terms/text-in-software/unicode.md) defines a logosyllabary as a [writing system](writing-system.md) whose units "are used primarily to write words and/or morphemes of words, with some subsidiary usage to represent just syllabic sounds", with Han as the best example.<sup>1</sup> The plain label "logographic" leaves the syllable part out; see [logographic](logographic.md) for the full entry, the [Han characters](han-characters.md) example, and what the scale means for [fonts](../../programming-terms/fonts/font.md) and input.
 
 ***
 
 ### Related terms and mentions
 
-[Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Logographic](logographic.md) · [Script](script.md) · [Symbol](symbol.md) · [Writing systems & scripts](./)
+[Font](../../programming-terms/fonts/font.md) · [Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Logographic](logographic.md) · [Script](script.md) · [Symbol](symbol.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

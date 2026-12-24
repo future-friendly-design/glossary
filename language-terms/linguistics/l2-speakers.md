@@ -31,7 +31,7 @@ tags:
 
 ## Definition
 
-L2 speakers are people who use a language as a second (or additional) language rather than their native one.<sup>1</sup> "L2" is short for second language, one learned after a person's [first language](l1-speakers.md); L2 users can be highly fluent but acquired the language later rather than from birth.
+L2 speakers are people who use a language as a second (or additional) language rather than their native one.<sup>1</sup> "L2" is short for second [language](language.md), one learned after a person's [first language](l1-speakers.md); L2 users can be highly fluent but acquired the language later rather than from birth.
 
 ### Why it matters in design systems
 

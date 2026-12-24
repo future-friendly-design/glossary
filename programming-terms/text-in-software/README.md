@@ -2,7 +2,7 @@
 
 ## How software stores text
 
-When a person writes, they produce visible symbols and marks on a surface. When software stores that same writing, it becomes numbers, and those numbers become bytes.
+When a person writes, they produce visible [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) on a surface. When software stores that same writing, it becomes numbers, and those numbers become bytes.
 
 Nothing in that trip is one to one. What a reader counts as one character may be several numbers underneath, and the shape on screen is drawn by a [font](../fonts/font.md) that was never involved in the storing. Most text bugs come from treating one of those layers as if it were another.
 
@@ -23,7 +23,7 @@ Each row is a different answer to the question "how many characters is this?", u
 | [Glyph](../fonts/glyph.md)                  | the shape a font holds                      | whatever that font contains          |
 | [Character encoding](character-encoding.md) | the bytes it is stored as                   | two bytes, or three                  |
 
-The gap between the rows widens outside the Latin script. In Devanagari, नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader counting on their fingers will disagree.
+The gap between the rows widens outside the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). In Devanagari, नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader counting on their fingers will disagree.
 
 ***
 
@@ -55,7 +55,7 @@ A code point is a number, not a file. An encoding is the rule that turns those n
 
 #### Characters that combine
 
-Some characters attach to the one before them instead of standing on their own, which is how an accent, a vowel mark, or an enclosing shape is encoded. The same visible letter can often be stored either as one character or as a base plus a mark, and normalization is what makes those two forms compare as equal.
+Some characters attach to the one before them instead of standing on their own, which is how an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), a vowel mark, or an enclosing shape is encoded. The same visible letter can often be stored either as one character or as a base plus a mark, and normalization is what makes those two forms compare as equal.
 
 * [Combining mark](combining-mark.md)
 * [Enclosing mark](enclosing-mark.md)
@@ -80,5 +80,5 @@ Some characters exist in more than one width or form, which affects how text lin
 ### Where to go next
 
 * The shapes these characters turn into are covered in [Text shaping & layout terms](../text-shaping-and-layout/) and [Font terms](../fonts/).
-* The writing systems being represented are covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/).
-* Building a product for more than one language is covered in [Internationalization & localization terms](../internationalization-and-localization/).
+* The [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) being represented are covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/).
+* Building a product for more than one [language](../../language-terms/linguistics/language.md) is covered in [Internationalization & localization terms](../internationalization-and-localization/).

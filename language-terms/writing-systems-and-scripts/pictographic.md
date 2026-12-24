@@ -31,11 +31,11 @@ tags:
 
 ## Definition
 
-A pictographic symbol conveys meaning through a stylized picture of the thing it represents, rather than by spelling out sounds. Unicode's example is `✈`, which denotes an airplane by a conventional visual likeness.<sup>1</sup> As a [script](script.md) category it is the historical precursor to writing, and it is distinct from an [ideographic](ideographic.md) symbol (an idea, shown more abstractly) and a [logographic](logographic.md) character (a specific word or morpheme of a language).
+A pictographic symbol conveys meaning through a stylized picture of the thing it represents, rather than by spelling out sounds. [Unicode](../../programming-terms/text-in-software/unicode.md)'s example is `✈`, which denotes an airplane by a conventional visual likeness.<sup>1</sup> As a [script](script.md) category it is the historical precursor to writing, and it is distinct from an [ideographic](ideographic.md) [symbol](symbol.md) (an idea, shown more abstractly) and a [logographic](logographic.md) character (a specific word or morpheme of a [language](../linguistics/language.md)).
 
 ### Why it matters in design systems
 
-In the usual account of how writing developed, a picture of an ox meaning "ox" comes before any system that records the sounds of a word. As full writing systems pictographs are limited, because not everything has a picture, which is why scripts moved toward representing sound. For design work, though, the idea is alive and well: icons, wayfinding symbols, and signage are modern pictograms. Keeping the vocabulary straight, a pictogram resembles its meaning, an ideographic symbol represents an idea more abstractly, and a logographic character stands for a specific word, is what stops the common "icons are a universal language" overclaim.
+In the usual account of how writing developed, a picture of an ox meaning "ox" comes before any system that records the sounds of a word. As full [writing systems](writing-system.md) pictographs are limited, because not everything has a picture, which is why scripts moved toward representing sound. For design work, though, the idea is alive and well: icons, wayfinding symbols, and signage are modern pictograms. Keeping the vocabulary straight, a pictogram resembles its meaning, an ideographic symbol represents an idea more abstractly, and a logographic character stands for a specific word, is what stops the common "icons are a universal language" overclaim.
 
 ### Common mistake
 
@@ -51,7 +51,7 @@ Assuming a picture is universally understood. Pictographic legibility is cultura
 
 ### Related terms and mentions
 
-[Ideographic](ideographic.md) · [Logographic](logographic.md) · [Script](script.md) · [Symbol](symbol.md) · [Writing systems & scripts](./)
+[Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Language](../linguistics/language.md) · [Logographic](logographic.md) · [Script](script.md) · [Symbol](symbol.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

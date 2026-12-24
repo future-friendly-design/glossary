@@ -20,7 +20,7 @@ Typography is the work of deciding how written text looks.
 
 [**Typeface**](../../programming-terms/fonts/typeface.md)
 
-A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive.
+A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.
 
 
 
@@ -30,7 +30,7 @@ Every other measurement here starts from the baseline. Cap height and x-height b
 
 [**Baseline**](baseline.md)
 
-In typography, the baseline refers to an invisible line that aligns glyphs that are placed together to form words.
+In typography, the baseline refers to an invisible line that aligns [glyphs](../../programming-terms/fonts/glyph.md) that are placed together to form words.
 
 [**Cap height**](cap-height.md)
 
@@ -42,7 +42,7 @@ The x-height is the height of a typeface's lowercase letters without ascenders o
 
 [**Ascender**](ascender.md)
 
-An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in the Latin script.
+An ascender is the part of a letter that rises above the height of the short letters around it, such as the x-height in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).
 
 [**Descender**](descender.md)
 
@@ -56,7 +56,7 @@ Kerning adjusts one pair of letters. Tracking adjusts a whole run of text by the
 
 [**Kerning**](kerning.md)
 
-Kerning is the adjustment of space between two specific characters so the pair looks evenly spaced.
+Kerning is the adjustment of space between two specific [characters](../../programming-terms/text-in-software/character.md) so the pair looks evenly spaced.
 
 [**Tracking**](tracking.md)
 
@@ -140,7 +140,7 @@ The hanging baseline is a top line that a script's symbols hang from, instead of
 
 [**Vertical text**](../../terms/vertical-text.md)
 
-Vertical text refers to the text direction script rule that defines reading and writing the script in columns running from top to bottom.
+Vertical text refers to the [text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) script rule that defines reading and writing the script in columns running from top to bottom.
 
 ***
 

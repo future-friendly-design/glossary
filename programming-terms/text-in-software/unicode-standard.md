@@ -36,11 +36,11 @@ It is one document set in four parts: the core specification, the code charts, t
 
 ### Why it matters in design systems
 
-Those four parts do different jobs, and knowing which one answers your question saves a lot of searching. The core specification gives the general principles, requirements for conformance, and guidelines for implementers. The code charts show representative [glyphs](../fonts/glyph.md) for all the Unicode characters. The annexes, each a separate numbered document covering one aspect of text in detail, supply the information that anyone building software is required to follow. The Character Database supplies the normative and informative data implementers need.<sup>2</sup>
+Those four parts do different jobs, and knowing which one answers your question saves a lot of searching. The core specification gives the general principles, requirements for conformance, and guidelines for implementers. The code charts show representative [glyphs](../fonts/glyph.md) for all the Unicode [characters](character.md). The annexes, each a separate numbered document covering one aspect of text in detail, supply the information that anyone building software is required to follow. The Character Database supplies the normative and informative data implementers need.<sup>2</sup>
 
 When an entry here explains how text is segmented, normalized, or laid out in two directions at once, it is citing an annex, and those annexes are the closest thing the field has to a shared rulebook. If you ever need to settle an argument about how text should behave, this is where the answer lives.
 
-The standard is versioned, and the version matters more than it looks. The current release is Unicode 18.0.0, published 2026 September 16,<sup>3</sup> which added 13,007 characters for a total of 172,808.<sup>4</sup> A character existing in the standard is the starting line, not the finish: newly encoded scripts still need fonts drawn, keyboards built, and operating system support shipped before anyone can actually use them, which is why an encoding date and a usable date can be years apart. When you are supporting a recently encoded script, check what your platforms and fonts actually implement rather than assuming the standard's coverage is available to you.
+The standard is versioned, and the version matters more than it looks. The current release is Unicode 18.0.0, published 2026 September 16,<sup>3</sup> which added 13,007 characters for a total of 172,808.<sup>4</sup> A character existing in the standard is the starting line, not the finish: newly encoded scripts still need [fonts](../fonts/font.md) drawn, keyboards built, and operating system support shipped before anyone can actually use them, which is why an encoding date and a usable date can be years apart. When you are supporting a recently encoded script, check what your platforms and fonts actually implement rather than assuming the standard's coverage is available to you.
 
 The Unicode Consortium was founded in 1988 and incorporated in 1991.<sup>5</sup>
 
@@ -48,7 +48,7 @@ The Unicode Consortium was founded in 1988 and incorporated in 1991.<sup>5</sup>
 
 ### Related terms and mentions
 
-[Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Character](character.md) · [Code point](code-point.md) · [Font](../fonts/font.md) · [Glyph](../fonts/glyph.md) · [Noto fonts](../fonts/noto-fonts.md) · [Normalization](normalization.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Segmentation](segmentation.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+[Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Character](character.md) · [Code point](code-point.md) · [Collation](../internationalization-and-localization/collation.md) · [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Font](../fonts/font.md) · [Glyph](../fonts/glyph.md) · [Grapheme cluster](grapheme-cluster.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Normalization](normalization.md) · [Noto fonts](../fonts/noto-fonts.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Segmentation](segmentation.md) · [SIL fonts](../fonts/sil.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
 
 ### Further reading
 

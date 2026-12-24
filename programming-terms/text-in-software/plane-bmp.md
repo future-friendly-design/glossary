@@ -40,7 +40,7 @@ A plane is one slice of [Unicode](unicode.md)'s numbering range, 65,536 numbers 
 
 Unicode's numbers run from zero to a little over one million. That is a lot of range to talk about at once, so the standard cuts it into 17 equal slices, called planes and numbered 0 to 16.<sup>3</sup> Each slice holds 65,536 numbers; an individual number in that range is a [code point](code-point.md).
 
-Plane 0, the Basic Multilingual Plane (BMP), covers U+0000 to U+FFFF and holds almost all of the characters that modern languages use day to day, plus the common symbols.<sup>4</sup> Planes 1 to 16 are the supplementary planes,<sup>5</sup> used for many historic [scripts](../../language-terms/writing-systems-and-scripts/script.md), some scripts still in use today,<sup>6</sup> additional [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), emoji, and private-use characters.
+Plane 0, the Basic Multilingual Plane (BMP), covers U+0000 to U+FFFF and holds almost all of the [characters](character.md) that modern [languages](../../language-terms/linguistics/language.md) use day to day, plus the common symbols.<sup>4</sup> Planes 1 to 16 are the supplementary planes,<sup>5</sup> used for many historic [scripts](../../language-terms/writing-systems-and-scripts/script.md), some scripts still in use today,<sup>6</sup> additional [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), emoji, and private-use characters.
 
 The split shows up in product work because of how text gets stored. [UTF-16](utf-16.md), one common way of storing text, fits any BMP character into a single storage slot but needs two slots for anything above the BMP, in the form of a [surrogate pair](surrogate-pair.md). That is the root of the "emoji counts as length 2" quirk.
 
@@ -52,7 +52,7 @@ The letter `A` lives in the BMP, while most emoji live in supplementary planes.
 
 ### Related terms and mentions
 
-[Character](character.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Language](../../language-terms/linguistics/language.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [Text encoding & character terms](./)
+[Character](character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Language](../../language-terms/linguistics/language.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [Text encoding & character terms](./)
 
 ### Further reading
 

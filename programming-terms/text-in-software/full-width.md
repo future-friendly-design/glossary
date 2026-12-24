@@ -38,7 +38,7 @@ A full-width character fills one full square cell, the same width as a typical C
 
 ### Why it matters in design systems
 
-Chinese<sup>2</sup> and Japanese<sup>3</sup> text is traditionally set on a grid: each character sits in its own square cell, and the cells line up down the column and across the line. The two widths come out of that grid. A full-width character fills the cell, which in typographic terms is one em, the full width of the type size; a half-width character takes about half of it.<sup>4</sup> Anything mixed into that text, such as Latin letters, digits, or punctuation, has to be one or the other, or the grid stops lining up.
+Chinese<sup>2</sup> and Japanese<sup>3</sup> text is traditionally set on a grid: each character sits in its own square cell, and the cells line up down the column and across the line. The two widths come out of that grid. A full-width [character](character.md) fills the cell, which in typographic terms is one em, the full width of the type size; a half-width character takes about half of it.<sup>4</sup> Anything mixed into that text, such as Latin letters, digits, or punctuation, has to be one or the other, or the grid stops lining up.
 
 [Unicode](unicode.md) includes a Halfwidth and Fullwidth Forms block (U+FF00 to U+FFEF) that holds full-width Latin letters, digits, and punctuation, plus half-width Katakana and half-width Hangul, the Korean script.<sup>5</sup> Those exist mainly so that text from older character lists, the ones that predate Unicode, could be converted into Unicode and back without losing anything.<sup>6</sup> For live layout, the width is normally selected through [OpenType features](../fonts/opentype-features.md) (`fwid`, `hwid`) or CSS, not by reaching for those compatibility characters.
 
@@ -52,15 +52,15 @@ Treating the Halfwidth and Fullwidth Forms block as the normal way to set width 
 
 ### In practice
 
-* **CSS and OpenType:** `font-variant-east-asian: full-width` (OpenType `fwid`) selects full-width forms at the rendering layer, keeping the underlying text as ordinary [code points](code-point.md). See [font-variant-east-asian (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-east-asian).
+* **CSS and [OpenType](../fonts/opentype.md):** `font-variant-east-asian: full-width` (OpenType `fwid`) selects full-width forms at the rendering layer, keeping the underlying text as ordinary [code points](code-point.md). See [font-variant-east-asian (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-east-asian).
 * **Engineering:** when text mixes full-width and half-width forms, decide deliberately whether to normalize (NFKC) before indexing or comparing it, so the two widths do not split what users think of as the same string.
-* **Languages:** this is an East-Asian-specific model; the conventions for when full-width versus half-width is expected are best confirmed by the language experts rather than assumed.
+* **[Languages](../../language-terms/linguistics/language.md):** this is an East-Asian-specific model; the conventions for when full-width versus half-width is expected are best confirmed by the language experts rather than assumed.
 
 ***
 
 ### Related terms and mentions
 
-[Character](character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Code point](code-point.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font coverage](../fonts/font-coverage.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Normalization](normalization.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+[Character](character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Code point](code-point.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font coverage](../fonts/font-coverage.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Normalization](normalization.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md) · [Text expansion](../internationalization-and-localization/text-expansion.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
 
 ### Further reading
 
