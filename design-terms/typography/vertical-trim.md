@@ -51,7 +51,7 @@ Which edges should the box be cut back to? The top of the capital letters and th
 
 Trimming to the capital letters has a cost even inside the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Anything that rises above the capitals is now outside the box. That includes the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) on É, and the stacked [marks](../../language-terms/writing-systems-and-scripts/mark.md) of Vietnamese in Tiếng Việt ("Vietnamese"). Edges tighter than the font's full height are more likely to cause overlap or overflow from parts that rise above them, and this matters most where text appears in several [languages](../../language-terms/linguistics/language.md).<sup>10</sup>
 
-So vertical trim is a decision about which text a component will hold. On a label whose words you control, in one script, trimming to the capitals and the baseline gives spacing you can trust. Where translated text or people's names appear, leave room above and below, or do not trim.
+So vertical trim is a decision about which text a [component](../component.md) will hold. On a label whose words you control, in one script, trimming to the capitals and the baseline gives spacing you can trust. Where translated text or people's names appear, leave room above and below, or do not trim.
 
 ### Example
 
@@ -77,7 +77,7 @@ Copying the CSS that Figma shows for a trimmed layer. Figma Learn says that Dev 
 
 ### Related terms and mentions
 
-[Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Descender](descender.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../../programming-terms/fonts/font.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typography](../../terms/typography.md) · [Typography](./)
+[Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Component](../component.md) · [Descender](descender.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../../programming-terms/fonts/font.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typography](../../terms/typography.md) · [Typography](./)
 
 ### Further reading
 

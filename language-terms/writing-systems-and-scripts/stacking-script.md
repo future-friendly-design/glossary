@@ -49,7 +49,7 @@ While this glossary doesn't cover every script, here are some to be aware of tha
 
 ### Why it matters in design systems
 
-For a design system to support stacking scripts, it has typographic and font design decisions to consider, as well as functional requirements on the development side.
+For a [design system](../../design-terms/design-system.md) to support stacking scripts, it has typographic and font design decisions to consider, as well as functional requirements on the development side.
 
 Displaying a stacking script correctly requires both a [font](../../programming-terms/fonts/font.md) that includes the stacked forms of the consonant [glyphs](../../programming-terms/fonts/glyph.md) and a [shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) that assembles those separate glyphs into one vertical shape.<sup>2</sup>
 
@@ -61,7 +61,7 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 
 ### Related terms and mentions
 
-[Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+[Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

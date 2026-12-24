@@ -8,7 +8,7 @@ In programming, there are many processes that happen under the hood to ensure te
 
 Computers store text as numbers. [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in the world's [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) its own number.
 
-Before that text appears on a screen, software has to pick the right shapes from a font and decide where each one goes. That step is called text shaping. When a design system supports multiple languages, writing systems, and scripts, the text shaping process becomes more important.
+Before that text appears on a screen, software has to pick the right shapes from a font and decide where each one goes. That step is called text shaping. When a [design system](../../design-terms/design-system.md) supports multiple languages, writing systems, and scripts, the text shaping process becomes more important.
 
 For example, in English and many other languages that use a [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), text shaping looks like it does nothing: one character comes in, one [glyph](../fonts/glyph.md) goes out, placed to the right of the last one.
 

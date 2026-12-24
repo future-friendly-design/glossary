@@ -13,7 +13,7 @@ When a written language is represented digitally, we can zoom in to the various 
 
 ### Why it matters
 
-The goal is to look at a part of a writing system, identify which typography properties it maps to, and make user-friendly decisions when working with text in a design system.
+The goal is to look at a part of a writing system, identify which typography properties it maps to, and make user-friendly decisions when working with text in a [design system](../../design-terms/design-system.md).
 
 #### Example
 

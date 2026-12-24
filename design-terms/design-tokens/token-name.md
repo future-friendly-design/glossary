@@ -28,4 +28,4 @@ This entry is being written and will appear here soon.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Token structure](token-structure.md)
+[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Token structure](token-structure.md)
