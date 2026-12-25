@@ -101,6 +101,9 @@ A person makes this decision, never a script or an AI tool.
 
 ### 8. Look back
 
+If accepting it left work to do, or settled a question others will ask again, record that before moving on: work goes in Linear, and a decision goes in `adr-decisions/`.
+A contributor is never asked to do this.
+
 When something goes wrong or takes too long, change this page, or record the decision in [`adr-decisions/`](../adr-decisions/README.md).
 
 ## Before the site is published

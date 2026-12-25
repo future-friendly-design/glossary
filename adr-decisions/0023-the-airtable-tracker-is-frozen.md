@@ -6,7 +6,7 @@
 ### What we learned:
 The glossary had a second copy of its data in Airtable: each term's status, tags, parent and groupings.
 We no longer update it, and nothing is copied into it.
-Sam decided this on 2026-12-24, because it meant doing the same work twice; Claude had recommended not updating it.
+Sam decided this on 2026-12-24, because it is expensive and meant doing the same work twice; Claude had recommended not updating it.
 The rejected alternative is copying every change across.
 
 ### Why it matters:
