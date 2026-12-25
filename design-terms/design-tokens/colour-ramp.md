@@ -57,7 +57,7 @@ These published colour systems all have ramps, and a step number does not tell y
 | --- | --- | --- | --- |
 | [Tailwind CSS](https://tailwindcss.com/docs/colors) | 11, from `50` to `950`<sup>1</sup> | How light or dark the colour is | One ramp for both. A background can be `white` in light mode and `gray-800` in dark mode<sup>2</sup> |
 | [Carbon](https://carbondesignsystem.com/elements/color/overview/), by IBM | 10 for each hue<sup>3</sup> | How light or dark the colour is. Counting the steps between two colours helps you check their contrast<sup>4</sup> | One ramp for both. Apart from text and icons, light themes mostly use White to Gray 20, and dark themes use Gray 100 to Gray 70<sup>5</sup> |
-| [Primer](https://primer.style/product/getting-started/foundations/color-usage/), by GitHub | For its grays, `0` to `13`<sup>6</sup> | Partly what the gray is for. The first six steps are mostly backgrounds<sup>7</sup> | Two gray ramps. The light one starts with white, and the dark one starts with black<sup>8</sup> |
+| [Primer](https://primer.style/product/getting-started/foundations/color-usage/), by GitHub | For its greys, `0` to `13`<sup>6</sup> | Partly what the grey is for. The first six steps are mostly backgrounds<sup>7</sup> | Two grey ramps. The light one starts with white, and the dark one starts with black<sup>8</sup> |
 | [Radix Colors](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale) | 12<sup>9</sup> | What the colour is for<sup>10</sup> | A light ramp and a dark ramp for each hue<sup>11</sup> |
 
 The last column shows two ways to handle light and dark, and both work.

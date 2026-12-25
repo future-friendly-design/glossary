@@ -43,7 +43,7 @@ Separators are part of [syntax](syntax.md), the rules for how names are written.
 
 Names in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, can be long. Without a separator, `buttonstronghovercolor` is hard to read. With separators, as in `button.strong.hover.color`, you can see each part.
 
-Software reads separators too. A [design token](../design-token.md) is a design decision written down with a name. In a token file, tokens sit inside groups. When the full name is written with periods, each period marks a [group](token-group.md), a bit like a folder. A hyphen doesn't. If you change the periods to hyphens, the name looks almost the same to a person, and the groups are gone.
+Software reads separators too. A [design token](../design-token.md) is a design decision written down with a name. In a token file, tokens can sit inside groups. When the full name is written with periods, each period marks a [group](token-group.md), a bit like a folder. A hyphen doesn't. If you change the periods to hyphens, the name looks almost the same to a person, and the groups are gone.
 
 The separator also changes what people see in a design tool. In Figma, a [component](../component.md), a reusable piece such as a button, often shows only the last part of a name with slashes. So a designer sees `neutral` where a developer sees `button/neutral`. A hyphen keeps the whole name together, as in `button-neutral`.
 

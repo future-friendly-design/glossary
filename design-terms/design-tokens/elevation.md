@@ -72,7 +72,7 @@ These published design systems all show what is in front, and they do it with di
 
 You may hear shadow or depth. In CSS, the code that styles web pages, the property is `box-shadow`. In Figma you save a shadow as an effect style, a kind of [style](../design-systems/style.md), and blurs can be saved that way too.<sup>13</sup> When you talk with developers, be literal. If it is a box shadow, call it a box shadow.
 
-Some systems use elevation for more than the shadow. In Atlassian's design system it is a layered surface, and most levels are a surface colour and a shadow together.<sup>14</sup>
+Some systems use elevation for more than the shadow. In Atlassian's design system it is a layered surface, and its two highest levels are a surface colour and a shadow together.<sup>14</sup>
 
 ### Common mistake
 
@@ -136,6 +136,6 @@ Your levels can be different from these. To plan your own, try this.
 11. "Colors in the neutral gray palette are layered on top of each other to create depth and spatial associations." and "In the dark themes, layers become one step lighter with each added layer." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
 12. "$layer-01", "$layer-02", "$layer-03" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
 13. "You can also create Styles for shadow and blur effects." and "Learn how to create effect styles." - Apply effects to layers, Figma Learn [https://help.figma.com/hc/en-us/articles/360041488473-Apply-effects-to-layers](https://help.figma.com/hc/en-us/articles/360041488473-Apply-effects-to-layers)
-14. "Most elevations consist of surfaces and shadows." - Elevation, Atlassian Design System [https://atlassian.design/foundations/elevation](https://atlassian.design/foundations/elevation)
+14. "The highest two elevation surfaces, raised and overlay, are paired with shadows to create more depth." - Elevation, Atlassian Design System [https://atlassian.design/foundations/elevation](https://atlassian.design/foundations/elevation)
 15. "The visual presentation of the following have a contrast ratio of at least 3:1 against adjacent color(s):" and "Visual information required to identify user interface components and states, except for inactive components or where the appearance of the component is determined by the user agent and not modified by the author;" - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.11 Non-text Contrast, Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#non-text-contrast](https://www.w3.org/TR/WCAG22/#non-text-contrast)
 16. "This success criterion does not require that controls have a visual boundary indicating the hit area." - Understanding Success Criterion 1.4.11: Non-text Contrast, W3C (explains the requirement) [https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
