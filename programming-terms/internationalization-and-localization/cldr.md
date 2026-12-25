@@ -69,7 +69,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 ### Sources
 
 1. "Formatting dates, numbers, currencies, and units of measurement is far more complicated across different languages and regions than most people recognize. Part of the goal of CLDR is to provide the foundation for APIs that handle that complexity without developers needing to know about 100+ languages" - Unicode CLDR Project: What is CLDR? [https://cldr.unicode.org/](https://cldr.unicode.org/)
-2. "Typically this involves incorporating predefined localization data and features derived from existing libraries or user preferences" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
+2. "The standards, data, and algorithms that make up CLDR provide the basis for international language support and cultural adaptation of software" - Unicode CLDR Project [https://cldr.unicode.org/](https://cldr.unicode.org/)
 3. "This format is used in the Unicode Common Locale Data Repository" - Unicode Technical Standard #35, version 48.2: Summary [https://www.unicode.org/reports/tr35/tr35-78/tr35.html](https://www.unicode.org/reports/tr35/tr35-78/tr35.html)
 4. "CLDR (Common Locale Data & Rules)" - Unicode CLDR Project: What is CLDR? [https://cldr.unicode.org/](https://cldr.unicode.org/)
 5. "Just as Unicode has standards for handling characters, writing systems, and their properties, CLDR is focused on languages and their regional variations (collectively referred to as locales)" - Unicode CLDR Project: What is CLDR? [https://cldr.unicode.org/](https://cldr.unicode.org/)
