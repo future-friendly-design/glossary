@@ -5,8 +5,8 @@
 
 ### What we learned:
 When a new entry relies on a term with no page yet, we make a short placeholder page for it and link to that.
-Sam suggested this on 2026-12-24, asked whether a tag has to be a term with a page: "You can always create the stub pages which ends up being a to-do list of whats next."
-She then asked for every mention of those terms to be linked at once, not left until the entries are written, because later it might be forgotten.
+Sam suggested this on 2026-12-24, when she questioned the rule that a tag has to be a term with a page: "You can always create the stub pages which ends up being a to-do list of whats next."
+She then said that every mention could be linked at once, which is better than leaving it and forgetting.
 
 ### Why it matters:
 Links to the term are made while the pages are being written, so nobody has to come back and find every mention later.
