@@ -40,11 +40,11 @@ A naming pattern is the structural template that defines how different parts com
 
 A template is a shape you fill in, and here each place in it is for one kind of information, such as the [component](../component.md) or its state. A pattern works with two other sets of rules to make a complete name, such as a [token name](token-name.md). The [naming convention](naming-convention.md) defines which words to use and what they mean, and the [syntax](syntax.md) defines how it's formatted.
 
-A pattern is often written with each part in curly brackets, to show that a word goes there. The pattern `{component}-{element}` could give you `button-label`.
+A pattern is often written with each part in curly brackets, to show that a word goes there. The pattern `{component}.{element}` could give you `button.label`. Curly brackets have another job inside a token file, where they refer to another token. [Syntax](syntax.md) shows that one.
 
 ### Why it matters in design systems
 
-When every name follows the same order, you know where to look. You can find the state in a name you have never seen before, because it is always in the same place. When you need a new name, you fill in the template and you don't have to invent one.
+When every name follows the same order, you know where to look. You can find the state in a name you have never seen before, because it always comes at the same point in the order. When you need a new name, you fill in the template and you don't have to invent one.
 
 The order also decides what ends up together in a list. If the component comes first, everything for the button is in one place. If the state comes first, you get every hover [token](../design-token.md) from every component, mixed together.
 
@@ -65,21 +65,21 @@ Here it is filled in: `action.button.neutral.strong.hover.root.background-color`
 | `variation` | Which version of it? | `neutral.strong` |
 | `condition` | In which state? | `hover` |
 | `child-element` | Which part of the component? | `root` |
-| `property` | Which CSS property? | `background-color` |
+| `property` | Which CSS property? CSS is the language that styles web pages | `background-color` |
 
-A part can take more than one word, the way `variation` does here. A part can also be left out when it does not apply. `action.button.root.border-radius` has no variation and no condition, because every button in the system has the same rounded corners.
+A part can take more than one word, the way `variation` does here. A part can also be left out when it does not apply. `action.button.root.border-radius` has no variation and no condition, because every button in the system has the same rounded corners. If your team would rather fill every place in every name, that works too. Write down which one you chose, and do it the same way each time.
 
 Now move one word: `action.button.hover.neutral.strong.root.background-color`. The words are the right words, and the name is still written the right way. Only the pattern is broken.
 
 ### Also called
 
-Naming template, or token naming template,<sup>2</sup> means the same thing. Nathan Curtis describes naming patterns made of levels,<sup>3</sup> so you may hear "level" for what this page calls a part.
+Naming template, or token naming template,<sup>2</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>3</sup> so you may hear "level" for what this page calls a part.
 
 The word "pattern" alone usually means something else in a design system. It is a way of putting components together to solve a problem.
 
 ### Common mistake
 
-Using the same pattern for every kind of token. Having the same name format for every part of your [token structure](token-structure.md), which is how your design decisions are organized, adds to the confusion.<sup>4</sup> Each tier of the structure holds different decisions for different people, so each one can have a pattern of its own. Options can start with the property,<sup>5</sup> such as `colors.light.gray.12`. Component names can start with the component or its group,<sup>6</sup> such as `action.button`. Then the first word tells you which tier you are in.
+Keeping one pattern for every kind of token as the system grows. While a system is small, one pattern is fine, and starting every colour with `color` is easy to follow. Later, having the same name format for every part of your [token structure](token-structure.md), which is how your design decisions are organized, adds to the confusion.<sup>4</sup> Each tier, or level, of the structure holds different decisions for different people, so each one can have a pattern of its own. [Option tokens](option-token.md), the values you have to choose from, can start with the property,<sup>5</sup> such as `colors.light.gray.12`. The names of component-specific tokens can start with the component or its group,<sup>6</sup> such as `action.button`. Then the first word tells you which tier you are in.
 
 ### In practice
 
@@ -91,7 +91,7 @@ Using the same pattern for every kind of token. Having the same name format for 
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming convention](naming-convention.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Component](../component.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
 
 ### Further reading
 

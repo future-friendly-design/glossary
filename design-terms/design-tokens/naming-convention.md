@@ -41,7 +41,7 @@ Semantic means to do with meaning. So a naming convention is about the words: wh
 
 ### Why it matters in design systems
 
-A name in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, is a few words put together, and each word brings its meaning with it. If people read the same word in different ways, the name stops working.
+A name in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, is a few words put together, and each word brings its meaning with it. If the words don't match the way people think, they can't find what they need. That is a naming problem, even when it looks like people are ignoring the system.
 
 Take the word `primary`. It could be the main brand colour. It could be the button for the most important action. It could be how much something stands out. All three can be true in one system, and then nobody can tell which one a name is talking about.
 
@@ -58,7 +58,7 @@ These are some of the choices about words behind it.
 | Word in the name | What the convention says |
 | --- | --- |
 | `strong` | How much the button stands out. The words are `strong`, `standard` and `subtle`, and never `primary` |
-| `hover` | A pointer is over the button. When nobody is touching it, the word is `rest`, not `default` |
+| `hover` | A pointer is over the button. When nobody is touching it, the word is `rest`. It isn't `default`, because some components start out in another state, such as inactive |
 | `root` | The outer part of the component. Other components, such as the switch, use the same word for theirs |
 | `background-color` | The name CSS uses for this property. CSS is the language that styles web pages |
 
@@ -66,9 +66,9 @@ Now change one word: `action.button.neutral.primary.hover.root.background-color`
 
 ### Also called
 
-Teams also say naming rules or terminology standards. Nathan Curtis writes about a team forming a controlled vocabulary,<sup>1</sup> which is the list of agreed words.
+Teams also say naming rules, terminology standards or semantic naming. Nathan Curtis writes about a team forming a controlled vocabulary,<sup>1</sup> which is the list of agreed words.
 
-Many people use "naming convention" for everything about a name. Primer, GitHub's design system, uses it for the whole system behind its token names.<sup>2</sup> In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (`background-color`) is often used as a naming convention.<sup>3</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
+Many people use "naming convention" for everything about a name. Primer, GitHub's design system, uses it for the whole system behind its token names.<sup>2</sup> In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (`background-color`) is often used as a naming convention for variables, the named values in code.<sup>3</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. You may also hear taxonomy, a fancy word for all the guidelines, patterns and decisions a team makes about names. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
 
 ### Common mistake
 
@@ -77,7 +77,8 @@ Using one word for several ideas. You can have a button called `button-primary`,
 ### In practice
 
 * **Collect the words you already use.** Write down every name for the same idea, including the ones that are only spelled differently, such as `hover` and `hovered`. That shows you where the names have drifted apart.
-* **Choose words people already know.** Pick clarity over brevity, and a familiar word over jargon. If there is a debate, choose the word that matches the code.
+* **Test the short words.** Does everyone who touches the system know what `bg` means? Ask a developer, a product designer, someone making slides and an agent. If one of them doesn't know, write `background`.
+* **Let the code break a tie.** If two words are equally good, choose the one that is closer to the code.
 * **Write down what each word means.** Keep the word, its meaning and the words to avoid in one list that people and agents can both read. Put the reasons in an [architecture decision record](../architecture-decision-record.md), a log of why you decided something.
 
 ***

@@ -69,11 +69,11 @@ The periods divide the parts of the name. Only the last part has two words in it
 
 ### Also called
 
-Case, case style and capitalization are all used. Kebab case is also called hyphen-case or dash-case, and snake case is also called underscore case. Pascal case is also known as upper camel case.<sup>8</sup> When someone says only "camel case", ask whether the first letter is a capital.
+Case, case style and capitalization are all used. You may hear hyphen-case or dash-case for kebab case, and underscore case for snake case. Pascal case is also known as upper camel case.<sup>8</sup> When someone says only "camel case", ask whether the first letter is a capital.
 
 ### Common mistake
 
-Looking for the one correct casing. One developer writes in camel case, another in kebab case, and both are valid in code. What causes trouble is mixing them for the same kind of thing. If one layer is called `Label` and another is called `label`, someone has to work out whether that was on purpose.
+Looking for the one correct casing. One developer writes in camel case, another in kebab case, and both are valid in code. What causes trouble is mixing them for the same kind of thing. If one layer, a piece inside a design file, is called `Label` and another is called `label`, someone has to work out whether that was on purpose.
 
 ### In practice
 
