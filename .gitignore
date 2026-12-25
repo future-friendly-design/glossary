@@ -25,3 +25,4 @@ findings-report-*.md
 
 # Python
 __pycache__/
+.venv/

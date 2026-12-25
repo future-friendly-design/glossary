@@ -171,10 +171,10 @@ The `status` field says how far an entry has been checked. New entries start at 
 
 ## Check your work
 
-GitHub runs these checks on every pull request, so this step is optional. To run them yourself you need Git, Python 3.10 or later, and a [clone of the project](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) on your computer. From the project's folder, install what the checks use, then run them:
+GitHub runs these checks on every pull request, so this step is optional. To run them yourself you need Git, Python 3.10 or later, and a [clone of the project](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) on your computer. From the project's folder, install what the checks use into a folder of its own, called `.venv`, then run them:
 
 ```bash
-python3 -m pip install -r scripts/requirements.txt
+python3 -m venv .venv && source .venv/bin/activate && python3 -m pip install -r scripts/requirements.txt
 ```
 
 ```bash

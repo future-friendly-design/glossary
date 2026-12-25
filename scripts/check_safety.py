@@ -28,7 +28,6 @@ It catches the common cases, not every one: GitBook may read a page slightly dif
 script can tell whether a page is true, kind or well meant. A person still reads every change.
 """
 import argparse
-import html
 import os
 import re
 import subprocess
@@ -118,7 +117,7 @@ def same_site(a, b):
 
 def sites_shown(text):
     found = re.findall(r"(?:https?://|\bwww\.)[^\s/?#)\]]+", text, re.I)
-    whole = re.fullmatch(r"\s*((?:[\w-]+\.)+(?:com|org|net|io|dev|edu|gov|int|info|app))(?:[/?#]\S*)?\s*", text, re.I)
+    whole = re.fullmatch(r"\s*((?:[\w-]+\.)+(?:com|org|net|io|dev|edu|gov|int|info|app))(?:[/?#]\S*)?\s*", text)
     return {site(f if "//" in f else "https://" + f) for f in found} | ({whole[1].lower()} if whole else set())
 
 
@@ -127,7 +126,7 @@ class Page(HTMLParser):
 
     def __init__(self, source):
         super().__init__(convert_charrefs=True)
-        self.problems, self.links, self.images, self.text = [], [], [], []
+        self.problems, self.links, self.images, self.text, self.alts = [], [], [], [], []
         self.open_links, self.code = [], 0
         self.feed(source)
         self.close()
@@ -153,6 +152,7 @@ class Page(HTMLParser):
             self.open_links.append([values.get("href") or "", ""])
         if values.get("src") is not None:
             self.images.append(values["src"])
+            self.alts.append(values.get("alt") or "")
         self.code += tag in ("code", "pre")
 
     def handle_endtag(self, tag):
@@ -185,9 +185,11 @@ def split_frontmatter(text):
 
 
 def check_frontmatter(source):
-    """Its outside addresses, and whether it holds a comment."""
+    """Its outside addresses, and whether it holds a comment or a value that repeats another."""
     try:
         data = yaml.safe_load(source)
+        if any(isinstance(t, yaml.AliasToken) for t in yaml.scan(source)):
+            return [], True  # a value that repeats another, which an entry never needs and which can loop for ever
         bare = list(source)
         for token in yaml.scan(source):
             if isinstance(token, yaml.ScalarToken):
@@ -239,7 +241,7 @@ def read_page(text):
     page = Page(md.renderer.render(tokens, md.options, env))
     urls, comment = check_frontmatter(front)
     if comment:
-        page.problems.append("remove the comment (#) from the frontmatter; put notes for reviewers in the pull request")
+        page.problems.append("remove the comment (#) or repeated value (*) from the frontmatter; put notes for reviewers in the pull request")
     for name in env.get("references", {}):
         page.problems.append(f"write the address of {name!r} in the link itself, not in a separate definition")
     for token in tokens:
@@ -248,19 +250,24 @@ def read_page(text):
                 for tag in re.findall(r"<\s*/?\s*([a-z][a-z0-9-]*)", part.content, re.I):
                     if tag.lower() not in TAGS:
                         page.problems.append(f"remove the HTML tag <{tag}>; if you mean the characters themselves, write them as code: `<{tag}>`")
-    return page, urls + [url for url, _ in page.links]
+    shown = "".join(page.text)
+    # Addresses inside a GitBook block, and ones written as plain text, which many sites turn into links
+    urls += [b for block in re.findall(r"\{%(.*?)%\}", shown, re.S) for _, b in re.findall(r"\b(?:url|href|src)\s*=\s*([\"'\u201c]?)([^\"'\s\u201d%]+)", block)]
+    urls += re.findall(r"(?:https?://|\bwww\.)[^\s<>\"'\])]+", re.sub(r"\{%.*?%\}", "", shown, flags=re.S), re.I)
+    return page, [("https://" + u if u.lower().startswith("www.") else u) for u in urls + [url for url, _ in page.links]]
 
 
 def check_page(page, text):
     problems, looks = [], []
-    lines = set(hidden_characters(text)) | set(hidden_characters(html.unescape(text)))
-    for number, name in sorted(lines):
+    for number, name in hidden_characters(text):
         problems.append(f"{page}, line {number}: remove the hidden character {name}")
     if page in INSTRUCTIONS:
         return problems, looks
     read, urls = read_page(text)
     problems += [f"{page}: {p}" for p in read.problems]
-    for block in re.findall(r"\{%-?\s*([\w-]+)", "".join(read.text)):
+    if not problems:  # ones written as a code, such as &#x202e;
+        problems += [f"{page}: remove the hidden character {name}" for _, name in hidden_characters("".join(read.text + ["\n", *read.alts]))]
+    for block in re.findall(r"\{%-?\s*([^\s%]+)", "".join(read.text)):
         if block not in BLOCKS:
             problems.append(f"{page}: the GitBook block {block!r} is not one the glossary uses; ask a maintainer")
     for url in urls:
