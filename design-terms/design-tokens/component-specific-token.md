@@ -75,7 +75,7 @@ A good signal that you do want some is when your team keeps asking where to use 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

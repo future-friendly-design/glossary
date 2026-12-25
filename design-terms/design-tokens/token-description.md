@@ -68,7 +68,7 @@ In a token file, a description is labelled `$description`. People call it a desc
 
 ### Common mistake
 
-Repeating the name or the value in the description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as dark mode. A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
+Repeating the name or the value in the description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as [dark mode](../design-systems/mode.md). A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
 
 ### In practice
 
@@ -80,7 +80,7 @@ Repeating the name or the value in the description. "Small space, 0.5rem" on a s
 
 ### Related terms and mentions
 
-[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
+[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

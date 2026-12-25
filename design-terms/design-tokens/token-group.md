@@ -75,7 +75,7 @@ The two full names are `spacing.dynamic.1` and `spacing.dynamic.2`.
 | Name | What to know |
 | --- | --- |
 | Group | The short form, and the format's own word.<sup>9</sup> |
-| Collection | The format describes groups as logical collections.<sup>10</sup> In Figma it is a different thing: a variable collection contains groups.<sup>11</sup> |
+| Collection | The format describes groups as logical collections.<sup>10</sup> In Figma it is a different thing: a [variable collection](../design-systems/variable-collection.md) contains groups.<sup>11</sup> |
 | Category | Also used for one level of a token name, such as color, [font](../../programming-terms/fonts/font.md) or space.<sup>12</sup> |
 | Namespace | Also used for a prefix that marks which system, [theme](../theme.md) or domain a name belongs to.<sup>13</sup> |
 | Set | The format's Resolver module, which covers combining token files, uses set for a collection of design tokens,<sup>14</sup> which is not the same as a group. |
@@ -84,7 +84,7 @@ The two full names are `spacing.dynamic.1` and `spacing.dynamic.2`.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 
