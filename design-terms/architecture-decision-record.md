@@ -1,19 +1,33 @@
 ---
 term: Architecture decision record
 slug: architecture-decision-record
-aliases: 
+aliases:
   - ADR
-tags: []
+  - architectural decision record
+  - decision record
+  - decision log
+tags:
+  - design-system
 level: foundational
-depth: core
-summary: Entry in progress.
-related: []
-status: drafted
+depth: deep
+summary: "An architecture decision record (ADR) is a living decision log (basically a \"why we did this\" diary) and template you (or an LLM) can complete each time you make a decision about a part of your design system."
+related:
+  - design-system
+  - design-token
+  - source-of-truth
+  - breaking-change
+status: voice-passed
 version_added: 0.1
 updated: 2026-12-24
 contributors:
   - sam-gordashko
-further_reading: []
+further_reading:
+  - title: "Documenting Architecture Decisions (Michael Nygard)"
+    url: https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+    type: authority
+  - title: "Design Tokens aren't enough (Sam Gordashko)"
+    url: https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture
+    type: resource
 license: CC-BY-4.0
 ---
 
@@ -21,12 +35,69 @@ license: CC-BY-4.0
 
 ## Definition
 
-{% hint style="info" %}
-This entry is being written and will appear here soon.
-{% endhint %}
+An architecture decision record (ADR) is a living decision log (basically a "why we did this" diary) and template you (or an LLM) can complete each time you make a decision about a part of your design system.
+
+An LLM, or large language model, is the kind of AI that writes and answers in ordinary language. Architecture here means how the parts of your [design system](design-system.md) are organized and connected, and a design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. Three things in a design system work together. [Design tokens](design-token.md) show what you decided, the documentation for a [component](component.md), a reusable piece of an interface, shows how to use it, and the record shows why.<sup>1</sup>
+
+### Why it matters in design systems
+
+You have probably looked at something you made a few months ago and asked, "Why did I do this?" The decision was made for a good reason at the time, but nobody wrote the reason down.
+
+Design systems are full of decisions like that. A design token captures what was decided: this colour, this amount of space. It cannot tell you that the team tried two other options first, or that an engineer explained why one of them would not work. Without the why, the next person may undo a good decision by accident, or spend an afternoon working out something you already knew.
+
+Developers have used these records for years.<sup>2</sup> Michael Nygard described the practice for software teams in 2011, as a short text file for each decision.<sup>3</sup> It is not so common on the design side yet, and design systems need it just as much. A record helps new team members, people who work at a different time of day from you, AI agents (software that does tasks for you), and your future self.
+
+### Example
+
+This is a shortened record from Future Friendly UI, Sam Gordashko's design system.<sup>4</sup> It uses five headings. It is shown as written in 2024, and some token names have changed since.
+
+| Heading | What it says |
+| --- | --- |
+| Decision name and date | No hierarchy words in design tokens or components. Last updated 2024-11-15 |
+| What we learned | Avoid `primary`, `secondary`, `tertiary` and `quaternary` as names for tokens or components. They describe importance, and importance changes with context |
+| Why it matters | A "tertiary" button that is alone on a page becomes the main action, so its name is no longer true. `strong`, `standard` and `subtle` describe how much something stands out, and that does not change |
+| Implementation notes | Use `action.button.brand.strong`, not `action.button.primary`. Exception: if a team already calls its logo colour "brand primary", that is fine |
+| Documented in | The naming guide, and the list of component tokens |
+
+Look at what a token alone would tell you. You could see the name `strong`, but not that `primary` was considered, or why it was turned down. The last heading points to where the decision is used, so the record and the system stay connected.
+
+### Also called
+
+ADR is the short form that most teams say. Some sources write architectural decision record.<sup>5</sup> The same community also uses "any decision record" for decisions outside software architecture, such as design.<sup>6</sup>
+
+Decision log can mean two things. In this entry, the record is one living document that you keep adding decisions to. In other teams, each decision is its own file and the decision log is the whole collection.<sup>7</sup> Both work.
+
+### Common mistake
+
+Planning to write it down later. While you are deciding, the reasons feel obvious, and a few weeks later they are gone. The moment you are discussing "should this be X or Y?" is the moment to document it.<sup>8</sup> A few plain lines written that day are worth more than a perfect page you never get to.
+
+### In practice
+
+* **Start with a note.** Write what you did, why you did it and, ideally, who helped you decide. A sticky note on the page of a design file counts. When you have a few, move them into one document.
+* **Keep it where people can find it.** Either a shared document or a Markdown file (plain text with simple formatting) in the code repository, the shared folder where the code is kept, works. Make sure you can search it quickly.
+* **Decide how you handle a change of mind.** One way is to update the date and add notes about what evolved, and to remove something only when it is truly obsolete or would confuse people.<sup>9</sup> Another, from Michael Nygard, is to number each record, keep the old one and mark it as superseded, which means replaced by a newer one.<sup>10</sup> Choose one and tell your team.
+* **Point your AI tools to it.** Ask an agent to read the records before it starts. You don't have to keep repeating yourself, and it can tell you what you decided and why.
 
 ***
 
 ### Related terms and mentions
 
-[Design token](design-token.md)
+[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Source of truth](source-of-truth.md) · [Design systems](design-systems/)
+
+### Further reading
+
+* Foundations: [Documenting Architecture Decisions (Michael Nygard)](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+* Resource library: [Design Tokens aren't enough (Sam Gordashko)](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+
+### Sources
+
+1. "Your design tokens (that shows the what) Your component documentation (that shows the how)" and "So for design systems, the ADR captures the reasoning behind your decisions" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+2. "One of the best tools to prevent it is something developers have been using for years: Architecture Decision Records (ADR)." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+3. "An architecture decision record is a short text file in a format similar to an Alexandrian pattern." and "Each record describes a set of forces and a single decision in response to those forces." - Michael Nygard, Documenting Architecture Decisions [https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+4. "Let me show you an example from my Future Friendly UI system to make this concrete:" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+5. "An Architectural Decision Record (ADR) captures a single AD and its rationale" - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
+6. "ADR usage can be extended to design and other decisions ("any decision record")." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
+7. "The collection of ADRs created and maintained in a project constitute its decision log." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
+8. "The moment you're discussing "should this be X or Y?" - that's when you document it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+9. "When a pattern changes, update the date and add notes about what evolved." and "But if something is truly obsolete or conflicting information that could cause more confusion than clarity, go ahead and remove it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+10. "ADRs will be numbered sequentially and monotonically. Numbers will not be reused. If a decision is reversed, we will keep the old one around, but mark it as superseded." - Michael Nygard, Documenting Architecture Decisions [https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)

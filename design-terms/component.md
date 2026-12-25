@@ -1,18 +1,32 @@
 ---
 term: Component
 slug: component
-aliases: []
-tags: []
+aliases:
+  - UI component
+  - components
+  - design system component
+tags:
+  - design-system
 level: foundational
-depth: core
-summary: Entry in progress.
-related: []
-status: drafted
+depth: deep
+summary: "A component is a reusable piece of a user interface with specific properties defined to support its function."
+related:
+  - design-system
+  - component-specific-token
+  - design-token
+  - breaking-change
+status: voice-passed
 version_added: 0.1
 updated: 2026-12-24
 contributors:
   - sam-gordashko
-further_reading: []
+further_reading:
+  - title: "Web Components (MDN)"
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Web_components
+    type: code
+  - title: "Atomic Design, chapter 2 (Brad Frost)"
+    url: https://atomicdesign.bradfrost.com/chapter-2/
+    type: authority
 license: CC-BY-4.0
 ---
 
@@ -20,12 +34,68 @@ license: CC-BY-4.0
 
 ## Definition
 
-{% hint style="info" %}
-This entry is being written and will appear here soon.
-{% endhint %}
+A component is a reusable piece of a user interface with specific properties defined to support its function.
+
+A user interface is the part of a product that people see and use, and properties are the settings a component comes with, such as its size. Components are often referred to as the building blocks of a [design system](design-system.md) that can be combined to create larger, more complex parts of the system or application. A design system is a set of related systems that manage design decisions shared across teams, tools and technologies. A button, a text field and a card are all components. The design decisions inside one, such as its colours and spacing, can each be written down as a [design token](design-token.md), which expresses a design decision in a common language.
+
+### Why it matters in design systems
+
+You press the same kind of button many times a day, and you expect it to look and work the same way each time. A component is how a team makes that happen. The button is designed and built once, then reused.
+
+For that to work, designers and developers need the same names. The names of a component, its properties and its parts become part of an API, the agreed way one piece of software asks another for something. That agreement is shared with developers, with machines and with agents, which are software that does tasks for you. If a design file says one thing and the code says another, someone has to translate every time.
+
+Components also sit at the end of the flow of decisions. They are always getting their information from what is happening above them. A [theme](theme.md), the styling decisions for a context such as a brand, can change a colour, and the component picks it up without being rebuilt. A [component-specific token](design-tokens/component-specific-token.md) is a token that tells the system where and when to use your [decision tokens](design-tokens/decision-token.md), the choices your team has made and named for their intended use.
+
+### Example
+
+This is the `button` component in Future Friendly UI, Sam Gordashko's design system.
+
+| What you can name | In this button |
+| --- | --- |
+| Its parts | `root` (the outer container), `label` (the text), `icon`, `loader` (shown while something is loading) |
+| Its colour variations | `neutral`, `signature`, `danger` |
+| How much it stands out | `strong`, `standard`, `subtle` |
+| Its size | `sm`, `md` (small and medium) |
+| Its state | `rest`, `hover`, `active`, `loading`, `inactive`, `disabled` |
+
+The parts are called its anatomy, and they have a family relationship. The `root` is the parent, a container that sets the rules for what is inside it, such as the space between the icon and the text. The `label`, the `icon` and the `loader` are its children, and they provide the content. When a component does not behave the way you expect, look here first. Most of the time, the rules set by the parent are not cooperating with the children.
+
+The rows for colour, how much it stands out and size are choices. A combination of them, such as a small neutral subtle button, is a variation, which is an alternate configuration of the component for a specific use case. State is different. It shows how one variation changes as it is used.
+
+### Also called
+
+The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
+
+* **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>1</sup>
+* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>2</sup> molecules are simple groups of them,<sup>3</sup> and organisms are relatively complex components made of those smaller pieces.<sup>4</sup>
+* **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>5</sup> A component does not have to be built with them.
+
+### Common mistake
+
+Naming a component for how it looks. "Pill" describes a shape, not what the component is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that requires an engineer to manually update the code. Name it for its job instead.
+
+### In practice
+
+* **Define each name with an example.** Show a picture of the thing and write what the name means to your team. People can disagree about words, and it is fine as long as everyone knows what you are talking about.
+* **Let code break the tie.** When two names are both reasonable, align with the one in code as much as possible.
+* **Ask whether it needs to be a new component.** If the spacing and the [typography](../terms/typography.md) are the same and only the content is different, you probably already have it.
+* **Split one when it has a different job.** A component with many variations can become sibling components, which are separate components of the same family. Good reasons are different parts inside, or a purpose of its own, where a designer would never swap one for the other. Splitting can also keep a design file fast. In code, the same family may be fine as one component.
 
 ***
 
 ### Related terms and mentions
 
-[Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Alias token](design-tokens/alias-token.md) · [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Collation](../programming-terms/internationalization-and-localization/collation.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [ICU](../programming-terms/internationalization-and-localization/icu.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Language tag](../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Readability](typography/readability.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../programming-terms/text-shaping-and-layout/text-shaping.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Truncation](../programming-terms/internationalization-and-localization/truncation.md) · [Vertical text](../terms/vertical-text.md) · [Vertical trim](typography/vertical-trim.md)
+[Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Alias token](design-tokens/alias-token.md) · [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Architecture decision record](architecture-decision-record.md) · [Bidirectional text](../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Breaking change](breaking-change.md) · [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Collation](../programming-terms/internationalization-and-localization/collation.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [ICU](../programming-terms/internationalization-and-localization/icu.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Language tag](../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Readability](typography/readability.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Source of truth](source-of-truth.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../programming-terms/text-shaping-and-layout/text-shaping.md) · [Theme](theme.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Truncation](../programming-terms/internationalization-and-localization/truncation.md) · [Typography](../terms/typography.md) · [Vertical text](../terms/vertical-text.md) · [Vertical trim](typography/vertical-trim.md) · [Design systems](design-systems/)
+
+### Further reading
+
+* Code & specs: [Web Components (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)
+* Foundations: [Atomic Design, chapter 2 (Brad Frost)](https://atomicdesign.bradfrost.com/chapter-2/)
+
+### Sources
+
+1. "Components are how something DOES work, inclusive of tradeoffs and constraints realized through a build process. Patterns describe how something SHOULD work" - Nathan Curtis, Patterns ≠ Components [https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8](https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8)
+2. "These atoms include basic HTML elements like form labels, inputs, buttons, and others that can't be broken down any further without ceasing to be functional." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+3. "In interfaces, molecules are relatively simple groups of UI elements functioning together as a unit." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+4. "Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+5. "Web Components is a suite of different technologies allowing you to create reusable custom elements" - Web Components, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Web_components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)
