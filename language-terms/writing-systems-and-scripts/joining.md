@@ -63,9 +63,9 @@ The shape of a symbol changes depending on **where it sits in the word** and **w
 * **isolated** - When the symbol stands **alone**, not joined to anything.
 * **initial** - When the symbol is at the **start** of a word, connecting to the symbol after it.
 * **medial** - When the symbol is in the **middle** of a word, connecting to a symbol on both sides.
-* **final** - When the symbol is at the **end** of a word, connecting to the symbol before it.
+* **final** - When the symbol is at the **end** of a word or joined group, connecting to the symbol before it.
 
-Not every symbol takes all four. Some join on one side only, so they appear just in the isolated and final shapes.
+Not every symbol takes all four. Some join only to the symbol before them, so they appear just in the isolated and final shapes.
 
 As you can imagine, supporting a language whose writing system has a joining script rule influences multiple parts of the [design system](../../design-terms/design-system.md) across [typography](../../terms/typography.md), design, and development.
 
@@ -76,7 +76,7 @@ Design tooling needs to support shaping; otherwise the tool will display the [ch
 In development, the text-rendering layer (the browser, OS, or app's text engine) needs to support shaping, so the right form of each symbol appears when text is displayed in a language written in a joining script.
 
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) is the step that turns stored characters into properly positioned glyphs.
-* [OpenType](../../programming-terms/fonts/opentype.md) is a widely supported standard for formatting [font](../../programming-terms/fonts/font.md) data for digital typography, with features for supporting script rules like joining automatically. OpenType selects the positional forms of glyphs with the `isol`, `init`, `medi`, and `fina` features.<sup>2</sup>
+* [OpenType](../../programming-terms/fonts/opentype.md) is a widely supported standard for formatting [font](../../programming-terms/fonts/font.md) data for digital typography, with features for supporting script rules like joining automatically. The shaping engine selects the positional forms of glyphs with OpenType's `isol`, `init`, `medi`, and `fina` features.<sup>2</sup>
 
 A quick thing to keep in mind: joining is just one of a script's rules. A script usually has several, and they all apply to every language that uses the script. So check the other [script rules](script-rules.md) too, not only this page. After that, look at the [orthography](orthography.md) for each language you support. Orthography is the language-specific layer: how that one language uses the script, like its spelling and punctuation.
 
@@ -102,6 +102,6 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 
 ### Sources
 
-1. Some written languages should have no letter spacing applied; languages that use the Arabic script "expect connected letters to remain visually connected", and applying letter spacing "may lead to the text looking broken" - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
-2. The shaping engine determines each letter's contextual form (isolated, initial, medial, final) from the characters before and after it, and OpenType selects them with the `isol`, `init`, `medi`, and `fina` features - Developing OpenType Fonts for Arabic Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/arabic](https://learn.microsoft.com/en-us/typography/script-development/arabic)
-3. Common and discretionary ligatures, such as fi, are optional and can be switched on or off through the CSS `font-variant-ligatures` property and the OpenType `liga` and `dlig` features - font-variant-ligatures (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-ligatures](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-ligatures)
+1. "Some written languages should not have any letter spacing applied. For instance, languages that use the Arabic script expect connected letters to remain visually connected" ... "Applying letter spacing may lead to the text looking broken." - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
+2. "The contextual analysis engine determines the correct contextual form the character should take, based on the character before and after it. The contextual shape maps to an OTL feature for that form (isol, init, medi, fina)." - Developing OpenType Fonts for Arabic Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/arabic](https://learn.microsoft.com/en-us/typography/script-development/arabic)
+3. "These values control the most common ligatures, like for fi, ffi, th, or similar. They correspond to the OpenType values liga and clig." ... "deactivating these ligatures." - font-variant-ligatures (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-ligatures](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-ligatures)

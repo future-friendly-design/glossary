@@ -32,7 +32,7 @@ tags:
 
 An abjad is a type of [script](script.md) in which each letter represents a consonant and vowels are usually left unwritten.<sup>1</sup> The [Arabic](arabic-script.md), [Hebrew](hebrew-script.md), and Syriac scripts are abjads.
 
-For example, the Arabic greeting مرحبا ("hello") is written as a sequence of consonant letters, with the short vowels left for the reader to fill in.
+For example, the Arabic greeting مرحبا ("hello") is written as consonant letters and one final long vowel, with the short vowels left for the reader to fill in.
 
 The reader supplies the missing vowels from context, which is what sets an abjad apart from an [alphabet](alphabet.md), where consonants and vowels both get their own letters.<sup>2</sup>
 
@@ -41,8 +41,8 @@ The abjads the glossary has an entry for are listed below, alongside a few other
 | Script                     | Languages                  | Example                  |
 | -------------------------- | -------------------------- | ------------------------ |
 | [Arabic](arabic-script.md) | Arabic, Persian, Urdu      | marhaba (مرحبا): "hello" |
-| [Hebrew](hebrew-script.md) | Hebrew, Yiddish            | shalom (שלום): "hello"   |
-| Syriac                     | Syriac (a form of Aramaic) | shlama (ܫܠܡܐ): "hello"   |
+| [Hebrew](hebrew-script.md) | Hebrew                     | shalom (שלום): "hello"   |
+| Syriac                     | Classical Syriac (a form of Aramaic) | shlama (ܫܠܡܐ): "hello"   |
 
 ### Why it matters in design systems
 
@@ -66,7 +66,7 @@ For example, the Arabic script writes Arabic as an abjad, with short vowels omit
 
 ### Sources
 
-1. An abjad indicates only consonants - Unicode Glossary: Abjad [https://www.unicode.org/glossary/#abjad](https://www.unicode.org/glossary/#abjad)
-2. An alphabet indicates both consonants and vowels - Unicode Glossary: Alphabet [https://www.unicode.org/glossary/#alphabet](https://www.unicode.org/glossary/#alphabet)
+1. "An abjad is a writing system in which consonant sounds are written but short vowel sounds are typically omitted. The main letters are all consonants (or long vowels)" - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)
+2. "A writing system that consists of letters for the writing of both consonants and vowels is called an alphabet." - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)
 3. "However, there are several scripts (such as Arabic or Hebrew) where the natural ordering of horizontal text in display is from right to left." - Unicode Standard Annex #9: Unicode Bidirectional Algorithm [https://www.unicode.org/reports/tr9/](https://www.unicode.org/reports/tr9/)
 4. "When this script is used to represent the Arabic language, short vowels diacritics are omitted. In that case, the Arabic script is referred to as an 'abjad'... when this script is used to write some other languages (such as Kashmiri, Uighur, and most African languages), all vowels are represented, including short vowels. The Arabic script is then an 'alphabet'." - W3C: An Introduction to Writing Systems & Unicode [https://www.w3.org/International/questions/qa-scripts](https://www.w3.org/International/questions/qa-scripts)

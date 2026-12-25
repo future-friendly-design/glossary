@@ -60,5 +60,5 @@ For software, the key point is order. A matra is typed after its consonant but m
 
 ### Sources
 
-1. Unicode's neutral term for a matra is "dependent vowel" - Unicode Glossary: Dependent Vowel [https://www.unicode.org/glossary/#dependent\_vowel](https://www.unicode.org/glossary/#dependent_vowel)
-2. In Devanagari the i-matra is stored after its consonant but displayed to its left, so it must be reordered for display - Microsoft: Developing OpenType Fonts for Devanagari Script [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
+1. "A dependent vowel in an Indic script." - Unicode Glossary: Matra [https://www.unicode.org/glossary/#matra](https://www.unicode.org/glossary/#matra)
+2. "a CV syllable with a dependent vowel is always encoded as a consonant letter C followed by a vowel sign V in the memory representation" ... "When the dependent vowel Ivs is used to override the inherent vowel of a syllable, it is always written to the extreme left of the orthographic syllable." - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
