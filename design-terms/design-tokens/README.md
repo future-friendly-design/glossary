@@ -74,6 +74,32 @@ An alias token has a value referencing another token and a unique name.
 
 
 
+#### From the Design systems section
+
+These terms live in the [Design systems](../design-systems/) section, and the pages above lean on them.
+
+[**Design system**](../design-system.md)
+
+A design system is a set of related systems that support an organization's growth by creating, managing, and evolving design decisions shared across teams, tools and technologies.
+
+[**Component**](../component.md)
+
+A component is a reusable piece of a user interface with specific properties defined to support its function.
+
+[**Source of truth**](../source-of-truth.md)
+
+A source of truth is the one place a team trusts for the current version of its design decisions, shared across all the touch points for the team.
+
+[**Architecture decision record**](../architecture-decision-record.md)
+
+An architecture decision record (ADR) is a living decision log (basically a "why we did this" diary) and template you (or an LLM) can complete each time you make a decision about a part of your design system.
+
+[**Breaking change**](../breaking-change.md)
+
+A breaking change is an update to a design system that requires an engineer to manually update the code.
+
+
+
 #### Terms being written
 
 These pages are placeholders for terms the pages above lean on. They are the list of what comes next.
@@ -87,25 +113,5 @@ Entry in progress.
 Entry in progress.
 
 [**Figma variable**](../figma-variable.md)
-
-Entry in progress.
-
-[**Component**](../component.md)
-
-Entry in progress.
-
-[**Design system**](../design-system.md)
-
-Entry in progress.
-
-[**Source of truth**](../source-of-truth.md)
-
-Entry in progress.
-
-[**Architecture decision record**](../architecture-decision-record.md)
-
-Entry in progress.
-
-[**Breaking change**](../breaking-change.md)
 
 Entry in progress.

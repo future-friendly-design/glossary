@@ -122,13 +122,14 @@
   * [Token type](design-terms/design-tokens/token-type.md)
   * [Token description](design-terms/design-tokens/token-description.md)
   * [Composite token](design-terms/design-tokens/composite-token.md)
-* [Architecture decision record](design-terms/architecture-decision-record.md)
-* [Breaking change](design-terms/breaking-change.md)
-* [Component](design-terms/component.md)
-* [Design system](design-terms/design-system.md)
-* [Figma variable](design-terms/figma-variable.md)
-* [Source of truth](design-terms/source-of-truth.md)
-* [Theme](design-terms/theme.md)
+* [Design systems](design-terms/design-systems/README.md)
+  * [Design system](design-terms/design-system.md)
+  * [Component](design-terms/component.md)
+  * [Source of truth](design-terms/source-of-truth.md)
+  * [Architecture decision record](design-terms/architecture-decision-record.md)
+  * [Breaking change](design-terms/breaking-change.md)
+  * [Theme](design-terms/theme.md)
+  * [Figma variable](design-terms/figma-variable.md)
 
 ## Programming Terms
 
