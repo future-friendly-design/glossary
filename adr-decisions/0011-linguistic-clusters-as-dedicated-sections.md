@@ -1,7 +1,10 @@
 # 0011. Linguistic clusters move into dedicated sub-sections; the main glossary stays design-systems-scoped
 
 **Status:** Accepted
-**Last updated:** 2026-06-23
+**Last updated:** 2026-12-25
+
+> Revision note (2026-12-25): the move described here has gone further.
+> Nearly every entry is now in a section, design-system subjects included, and the A to Z list is gone; see [0017](0017-navigation-by-section-not-a-to-z.md).
 
 ### What we learned:
 The glossary's primary audience is design-systems and typography practitioners, but the term set grew to include deep linguistics and writing-systems material (scripts, marks, orthography, language classification) that is valuable but is not what most readers come for.

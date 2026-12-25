@@ -1,7 +1,7 @@
 # 0008. A-Z letter folders are the canonical navigation; topics are presentational views
 
-**Status:** Accepted
-**Last updated:** 2026-06-20
+**Status:** Superseded by [0017](0017-navigation-by-section-not-a-to-z.md)
+**Last updated:** 2026-12-25
 
 ### What we learned:
 The first navigation used the seven topic categories as the structural backbone, with each term nested under its category.
