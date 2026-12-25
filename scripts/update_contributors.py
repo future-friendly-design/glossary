@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fill in the names in CONTRIBUTORS.md from contributors.yml and the entries themselves.
 
-Run from the repo root; it needs Python 3.9 or later with PyYAML:
+Run from the repo root; it needs Python 3.10 or later and the packages in scripts/requirements.txt:
 
     python3 scripts/update_contributors.py
 
@@ -20,7 +20,8 @@ import sys
 
 import yaml
 
-from check_glossary import Loader, list_files
+from check_glossary import Loader, list_files, printable
+from check_safety import check_address, hidden_characters
 
 PAGE = "CONTRIBUTORS.md"
 HEADINGS = {"maintainer": "## Maintainers", "contributor": "## Contributors", "reviewer": "## Expert reviewers"}
@@ -28,11 +29,14 @@ EMPTY = "No one is listed here yet."
 
 
 def read_people(problems):
-    with open("contributors.yml", encoding="utf-8") as f:
-        try:
-            people = (yaml.load(f, Loader) or {}).get("people") or []
-        except (yaml.YAMLError, AttributeError) as e:
-            sys.exit(f"PROBLEM: contributors.yml does not parse: {' '.join(str(e).split())}")
+    try:
+        with open("contributors.yml", encoding="utf-8") as f:
+            data = yaml.load(f, Loader)
+    except (OSError, ValueError, yaml.YAMLError) as e:
+        sys.exit(printable(f"PROBLEM: contributors.yml cannot be read: {e}"))
+    people = data.get("people") if isinstance(data, dict) else None
+    if not isinstance(people, list):
+        sys.exit("PROBLEM: contributors.yml needs a list called people")
     good = {}
     for person in people:
         if not isinstance(person, dict) or not all(isinstance(person.get(k), str) for k in ("id", "name", "role")):
@@ -41,9 +45,9 @@ def read_people(problems):
             problems.append(f"contributors.yml: the id {person['id']!r} should be lowercase with hyphens, and used once")
         elif person["role"] not in HEADINGS:
             problems.append(f"contributors.yml: the role of {person['id']!r} should be one of {', '.join(HEADINGS)}")
-        elif not re.fullmatch(r"[^\n\[\]<>{}|`]+", person["name"]):
+        elif not re.fullmatch(r"[^\s\[\]<>{}|`*_\\](?:[^\r\n\t\[\]<>{}|`*_\\]*[^\s\[\]<>{}|`*_\\])?", person["name"]) or "://" in person["name"] or list(hidden_characters(person["name"])):
             problems.append(f"contributors.yml: the name of {person['id']!r} should be plain text")
-        elif "link" in person and not re.fullmatch(r"https://[^\s()<>\[\]]+", str(person["link"])):
+        elif "link" in person and not re.fullmatch(r"https://[^\s()<>\[\]]+", str(person["link"])) or "link" in person and check_address(person["link"]):
             problems.append(f"contributors.yml: the link of {person['id']!r} should be one web address starting with https://")
         else:
             good[person["id"]] = person
@@ -64,6 +68,8 @@ def entries_by_person(people, problems):
         ids = data.get("contributors") if isinstance(data, dict) else None
         for who in ids if isinstance(ids, list) else [ids] if ids else []:
             if isinstance(who, str) and who in people:
+                if (str(data.get("term")), page) in worked_on.get(who, []):
+                    continue
                 worked_on.setdefault(who, []).append((str(data.get("term")), page))
             else:
                 problems.append(f"{page}: {who!r} is not in contributors.yml; add them there if they agreed to be named, or leave them out")
@@ -97,7 +103,7 @@ def main():
         old = f.read()
     new = fill_in(old, people, worked_on)
     for line in problems:
-        print("PROBLEM:", line)
+        print("PROBLEM:", printable(line))
     if problems:
         sys.exit(1)
     if new == old:

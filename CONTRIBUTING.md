@@ -9,9 +9,9 @@ Pick the way in that suits you. You do not need to read this whole page to fix a
 | Point out something wrong or missing | [Report a correction](https://github.com/future-friendly-design/glossary/issues/new?template=correct-a-fact.yml). Name the term, say what is wrong, and tell us where the right answer can be checked. |
 | Suggest a new term | [Suggest a term](https://github.com/future-friendly-design/glossary/issues/new?template=suggest-a-term.yml). Tell us what it means to you and why it belongs. |
 | Edit an entry myself | Follow [Edit an entry](#edit-an-entry) below. |
-| Write a new entry | Read [How terms are organized](#how-terms-are-organized) and [Entry format](#entry-format), copy a similar entry, and open a pull request. |
+| Write a new entry | Read [How terms are organized](#how-terms-are-organized) and [Entry format](#entry-format), copy a similar entry, and open a pull request, which is a proposed change that a maintainer reads. |
 
-All of these need a free GitHub account. **If you do not use GitHub,** a short form and an email address are being set up, and both will be linked here.
+All of these need a [free GitHub account](https://github.com/signup). **If you do not use GitHub,** a short form and an email address are being set up, and both will be linked here.
 
 You do not have to write perfect English, know the format, or have a finished answer. "This is not how we write it" is useful on its own, especially from someone who uses the language.
 
@@ -23,25 +23,26 @@ A **pull request** is a proposed change that a maintainer reads before it goes i
 
 1. Open the term's file. Each term is one file, named after the term, and [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md) links to all of them.
 2. Select the pencil button at the top right of the file. If GitHub asks, select **Fork this repository**, which makes your own copy to edit.
-3. Make your change. Leave the lines between the two `---` marks at the top alone, unless they are what you are correcting.
-4. Select **Commit changes**, then **Propose changes**, then **Create pull request**.
-5. Say what you changed and where the fact can be checked.
+3. Make your change. Keep the small numbers, such as `<sup>1</sup>`: each one points to a source at the bottom of the page. If your change no longer matches that source, add the source you used.
+4. If you changed the first sentence of the Definition, make the same change to `summary` at the top of the file. Leave the other lines between the two `---` marks alone.
+5. Select **Commit changes**, then **Propose changes**, then **Create pull request**.
+6. A short form opens. Say what you changed and where the fact can be checked. To tick a box, put an `x` between its brackets: `[x]`. Then select **Create pull request** again to send it.
 
 ### What happens next
 
 1. An automatic check reads your pull request for broken links, missing parts and unsafe content. The first time you contribute, it may wait until a maintainer starts it. If it finds a problem, it says what to change.
 2. A person reads the change. Nothing is published by the check alone.
-3. We accept it, ask you a question, or explain why it does not fit.
+3. They may accept it, ask you a question, or say why it does not fit.
 
-We are still deciding who reviews facts about each language and script, and how long a reply usually takes. We will say so here once that is settled.
+We are still setting up the expert review of facts about each language and script, and cannot say yet how long a reply takes. We will say so here once that is settled.
 
 ### Getting credit
 
-Everyone who agrees to be named is listed in [`CONTRIBUTORS.md`](https://github.com/future-friendly-design/glossary/blob/main/CONTRIBUTORS.md) with the entries they worked on. Tell us in your issue or pull request how you want to be named, or add yourself to [`contributors.yml`](https://github.com/future-friendly-design/glossary/blob/main/contributors.yml). If you would rather not be named, you do not have to do anything.
+Contributors who agree to be named are listed in [`CONTRIBUTORS.md`](https://github.com/future-friendly-design/glossary/blob/main/CONTRIBUTORS.md) with the entries they worked on. Tell us in your issue or pull request how you want to be named, or add yourself to [`contributors.yml`](https://github.com/future-friendly-design/glossary/blob/main/contributors.yml). If you would rather not be named, you do not have to do anything.
 
 ## How terms are organized
 
-Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation, and a link on the category's overview page. Every entry you link to should also list yours under its own "Related terms and mentions"; if you get stuck on that part, say so in your pull request. A check on your pull request tells you if one of these is missing. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
+Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic (if two fit, choose the one with the most similar terms) and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation, and a link on the category's overview page. Every entry you link to should also list yours under its own "Related terms and mentions"; if you get stuck on that part, say so in your pull request. A check on your pull request tells you if one of these is missing. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
 
 A term belongs to one or more categories. This release covers nine (writing systems & scripts; language & linguistics; typography; design tokens; design systems; fonts; internationalization & localization; text shaping & layout; text encoding & characters), and the set will expand as the glossary grows into a broader design-system reference. Each category also has an **overview** page, the `README.md` in its folder, that introduces the area and links its member terms.
 
@@ -111,7 +112,7 @@ tells it.
 ***
 
 ### Related terms and mentions   (every entry)
-Links to the related terms, every glossary term the entry mentions, and its category page.
+Links to the related terms, every glossary term the entry mentions, and the overview page of its category.
 
 ### Further reading      (every entry)
 The typed source links from frontmatter, rendered out.
@@ -170,7 +171,11 @@ The `status` field says how far an entry has been checked. New entries start at 
 
 ## Check your work
 
-GitHub runs these checks on every pull request, so this step is optional. To run them yourself you need Python with PyYAML:
+GitHub runs these checks on every pull request, so this step is optional. To run them yourself you need Git, Python 3.10 or later, and a [clone of the project](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) on your computer. From the project's folder, install what the checks use, then run them:
+
+```bash
+python3 -m pip install -r scripts/requirements.txt
+```
 
 ```bash
 python3 scripts/check_glossary.py
@@ -180,7 +185,7 @@ python3 scripts/check_glossary.py
 python3 scripts/check_safety.py
 ```
 
-The first looks for missing parts and broken links. The second looks for hidden text, unsafe code and misleading links. Entries are plain text, with source numbers, tables and images; an image has to be added to the project, not loaded from another site.
+`check_glossary.py` looks for missing sections and broken links. `check_safety.py` looks for hidden text, unsafe code and misleading links. Entries are plain text, with source numbers, tables and images; an image has to be added to the project, not loaded from another site.
 
 ## Why things are the way they are
 

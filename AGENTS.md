@@ -53,13 +53,14 @@ One malformed file fails the entire sync, not just that page.
   Note: GitBook itself re-folds `summary` into a `>-` block scalar on every editor save, and those pages render and register fine, so a folded `>-` summary is harmless and not worth chasing (flattening it just gets undone on the next GitBook edit).
   What to still avoid is a genuinely multi-line *literal* (`|`) value or a folded value that a strict YAML loader can't parse; keep the value semantically single-line.
 - **Validate before opening a PR:** run `python3 scripts/check_glossary.py` and `python3 scripts/check_safety.py` from the repo root and fix every problem they print.
-  They need Python with PyYAML, and they cover every entry in every folder, new files included.
+  They need the packages in `scripts/requirements.txt`, and they cover every entry in every folder, new files included.
   GitHub runs the same checks on every pull request; see [adr-decisions/0012](adr-decisions/0012-check-new-entries-with-a-github-action.md) and [0013](adr-decisions/0013-check-contributions-for-unsafe-content.md).
 
 ## When you add an entry, update these too
 `scripts/check_glossary.py` fails until these are done:
 - `SUMMARY.md` lists the entry once, under its section.
 - The landing page (`README.md`) of its section links to it.
+- The entry has its Definition, Related terms and mentions, Further reading and Sources sections.
 - Every entry it links to lists it under "Related terms and mentions", and it lists them.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
 - For a new section, "The categories in this release" in the root `README.md` names it, spelled as in `SUMMARY.md`.

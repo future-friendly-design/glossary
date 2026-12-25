@@ -12,14 +12,17 @@ The rejected alternative is having an AI tool approve contributions: it reads th
 
 ### Why it matters:
 Allowing a short list of harmless tags and refusing the rest is safer than trying to name every harmful one.
-A script cannot tell whether a claim is true, hurtful or persuasive, so a person still reads every change.
+The script catches the common cases, not every one, and it cannot tell whether a claim is true, hurtful or persuasive.
+A person still reads every change.
 
 ### Implementation notes:
+The script turns each page into HTML with a markdown library and checks the result; an earlier draft searched the raw text, and an independent review found many ways to hide content from it.
 Problems that are never needed in an entry fail the check.
 Things that are often fine, such as a link to a new site or wording that mentions AI, show as a yellow note for the reviewer and do not fail it.
-A pull request that changes the scripts, the workflow or the instructions for AI tools also gets a note, because it could change the check itself.
+A pull request that changes the scripts, the workflow or the guidance for AI tools also gets a note.
+Such a pull request runs its own copy of the check, so it could remove that note: always look at the list of changed files as well.
 The workflow can only read the repo, holds no secrets, and must never use the `pull_request_target` trigger, which would run with the project's own permissions.
-Invisible joiners are allowed beside a letter of a script that needs them, such as Persian or Devanagari.
+Hidden characters that a script needs are allowed beside its letters, such as joiners in Persian and direction marks in Hebrew.
 To allow a new tag or GitBook block, add it to the list at the top of the script and a safe example to its test.
 
 ### Documented in:
