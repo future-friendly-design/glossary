@@ -74,7 +74,7 @@ In English, in its `white-label` brand, `font.statement.2xl-strong` is Inter, se
 
 ### Also called
 
-Some teams say type style.<sup>2</sup> The Design Tokens Community Group, which publishes a format for token files, calls the token type `typography`,<sup>3</sup> so you may hear typography token as well. Be careful with "font style". In CSS, the code that styles web pages, `font-style` is only the setting for italic and slanted text.<sup>4</sup>
+Some teams say type style.<sup>2</sup> The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md), which publishes a format for token files, calls the token type `typography`,<sup>3</sup> so you may hear typography token as well. Be careful with "font style". In CSS, the code that styles web pages, `font-style` is only the setting for italic and slanted text.<sup>4</sup>
 
 ### Common mistake
 
@@ -91,7 +91,7 @@ Naming text styles `H1`, `H2` and `P`. Those are names for the parts of a web pa
 
 ### Related terms and mentions
 
-[Breakpoint](../design-tokens/breakpoint.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](style.md) · [Theme](../theme.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design systems](./)
+[Breakpoint](../design-tokens/breakpoint.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](style.md) · [Theme](../theme.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design systems](./)
 
 ### Further reading
 

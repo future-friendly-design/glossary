@@ -1,0 +1,106 @@
+---
+term: Style Dictionary
+slug: style-dictionary
+aliases:
+  - style-dictionary
+  - token transformer
+  - translation tool
+tags:
+  - design-token
+level: intermediate
+depth: deep
+summary: "Style Dictionary is a tool engineers use to transform design tokens from their platform-agnostic format into whatever programming needs are required to use them in code."
+related:
+  - design-token
+  - token-flattening
+  - design-tokens-community-group
+  - source-of-truth
+  - alias-token
+status: voice-passed
+version_added: 0.1
+updated: 2026-12-25
+contributors:
+  - sam-gordashko
+further_reading:
+  - title: "Style Dictionary documentation"
+    url: https://styledictionary.com/
+    type: code
+  - title: "A new approach to naming design tokens (Sam Gordashko)"
+    url: https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens
+    type: resource
+license: CC-BY-4.0
+---
+
+# Style Dictionary
+
+## Definition
+
+Style Dictionary is a tool engineers use to transform design tokens from their platform-agnostic format into whatever programming needs are required to use them in code.
+
+Platform agnostic means not tied to any one tool or programming language. To transform is to turn one form into another. [Design tokens](../design-token.md) are design decisions written in a common language, and a website or a phone app can't usually read that language directly. Style Dictionary sits in the middle and does the translating.<sup>1</sup> It is free and open source, so anyone can use it and see how it works.<sup>2</sup>
+
+### Why it matters in design systems
+
+Say your brand's blue is used on a website, in an iPhone app and in an Android app. Each one is built in a different programming language, and each language writes a colour its own way. Copy the blue by hand three times and sooner or later one of them will be wrong.
+
+With a tool in the middle, there is one set of tokens, and each platform gets its own version made from it.<sup>3</sup> When the blue changes, you change it once and run the tool again. The token files stay the [source of truth](../source-of-truth.md), the one place everyone trusts for the current answer.
+
+It also means that people can keep their own habits. Developers can change how names are written, or add a short word to the front of every name, as the tokens go into code. That does not have to be built into the design file. The token files usually live where the code lives, so a developer can fix a token there and the designer can bring the change back into the design file.
+
+### Example
+
+Think of the steps as a line from the designer to the developer.
+
+1. A designer decides on a space of 8 pixels, and it is saved in a token file.
+2. Style Dictionary finds the token files and joins them into one set.<sup>4</sup>
+3. It changes names and values to suit each platform, and swaps each [reference](alias-token.md) to another token for the real value.
+4. It writes a new file for each platform, ready for developers to use.
+
+Here is one token from Future Friendly UI, Sam Gordashko's [design system](../design-system.md), and the kind of names it can become. The parts are often joined with hyphens.
+
+| Where | What the name looks like |
+| --- | --- |
+| Token file | `dimension.space.dynamic.sm` |
+| CSS, the code that styles web pages | `--dimension-space-dynamic-sm` |
+| CSS, with `ffui` added to the front | `--ffui-dimension-space-dynamic-sm` |
+
+All three stand for the same decision, `0.5rem`.
+
+### Also called
+
+Style Dictionary is the name of one tool. The kind of tool has several names. You may hear token transformer or token pipeline, and the group that writes the shared format for tokens calls it a translation tool.<sup>5</sup> Terrazzo is another one.
+
+It is easy to mix up with Storybook. Style Dictionary turns tokens into code. Storybook is a place to build and look at the finished [components](../component.md), a website where designers and developers can also read about them.<sup>6</sup>
+
+### Common mistake
+
+Thinking designers have to run it. Style Dictionary is a developer tool, and it is set up with configuration files, which tell it what to read and what to make.<sup>7</sup> If you look after a Figma library, you probably don't need it yourself. What you do need is a conversation with your developers about what happens to your tokens after they leave the design file.
+
+### In practice
+
+* **Ask to see one token at both ends.** Pick a token, and ask a developer to show you what it is called in the code. If you can't recognize it, agree on what may change and write it down. [Token flattening](token-flattening.md), which removes the groups from a name, is one change to ask about.
+* **Leave the references in when you can.** By default the finished CSS holds only the final values. A setting can keep the references from one token to another,<sup>8</sup> which makes it easier to trace a value back to where it came from.
+* **Check which version of the format it reads.** On 25 December 2026, its own documentation said that support for the newest version of the shared token format, 2025.10, was not complete yet.<sup>9</sup> Test a few of your real tokens, such as a shadow and a colour, before you rely on it.
+
+***
+
+### Related terms and mentions
+
+[Alias token](alias-token.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Source of truth](../source-of-truth.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Design tokens](./)
+
+### Further reading
+
+* Code & specs: [Style Dictionary documentation](https://styledictionary.com/)
+* Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+
+### Sources
+
+1. "they use a tool like Style Dictionary to transform design tokens from their platform-agnostic format into whatever programming needs are required to use design tokens in code." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+2. "Apache-2.0 license" - style-dictionary, GitHub [https://github.com/style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
+3. "to parse and transform your design tokens to then export them to any platform:" - Getting started, Style Dictionary [https://styledictionary.com/getting-started/installation/](https://styledictionary.com/getting-started/installation/)
+4. "Style Dictionary takes all the files it found and performs a deep merge." - Architecture, Style Dictionary [https://styledictionary.com/info/architecture/](https://styledictionary.com/info/architecture/)
+5. "Design token translation tools translate token data from one format to another." - Design Tokens Format Module 2025.10, 3.4 Translation tool [https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool](https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool)
+6. "Storybook is a frontend workshop for building UI components and pages in isolation." and "Thousands of teams use it for UI development, testing, and documentation." - Get started with Storybook, Storybook docs [https://storybook.js.org/docs/](https://storybook.js.org/docs/)
+7. "Style Dictionary is a configuration based framework, you tell it what to do in a configuration file." - Architecture, Style Dictionary [https://styledictionary.com/info/architecture/#1-parse-the-config](https://styledictionary.com/info/architecture/#1-parse-the-config)
+8. "Whether or not to keep references (a -> b -> c) in the output. Defaults to false." - Built-in formats, css/variables, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables](https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables)
+9. "the latest format 2025.10 does not have full support yet in Style Dictionary" and "This is a work in progress in v5" - Design Tokens Community Group, Style Dictionary (read 25 December 2026) [https://styledictionary.com/info/dtcg/](https://styledictionary.com/info/dtcg/)

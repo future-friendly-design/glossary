@@ -59,7 +59,7 @@ None of the three names says where to use the value. `colors.light.gray.12` coul
 
 People use many names for this tier. You may see primitive token, base token, core token, foundation token or reference token.<sup>2</sup> Adobe's design system, Spectrum, says primitive or global token.<sup>3</sup> Designers often call a single value like `blue-500` a primitive option.<sup>4</sup> Primitive on its own is the short form. A martinfowler.com article uses option token, a name it credits to Sam Gordashko.<sup>5</sup>
 
-Watch out for reference token. Some people use it for this first tier. The Design Tokens Community Group, a W3C community group that writes a shared file format for tokens, uses "reference" and "alias" to mean the same thing.<sup>6</sup> So another team may hear "reference token" as a token that references another token, which is an [alias token](alias-token.md). When you hear the name, ask which one is meant.
+Watch out for reference token. Some people use it for this first tier. The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group that writes a shared file format for tokens, uses "reference" and "alias" to mean the same thing.<sup>6</sup> So another team may hear "reference token" as a token that references another token, which is an [alias token](alias-token.md). When you hear the name, ask which one is meant.
 
 ### Common mistake
 
@@ -75,7 +75,7 @@ Applying an option token straight to a design. It is easy to do, because the col
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Scale](scale.md) · [Scoping](../design-systems/scoping.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Scale](scale.md) · [Scoping](../design-systems/scoping.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

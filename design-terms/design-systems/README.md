@@ -126,6 +126,10 @@ A Figma variable is a named, reusable value in Figma that can change based on a 
 
 A variable collection is a group of related variables in Figma.
 
+[**Extended collection**](extended-collection.md)
+
+An extended collection is a variable collection in Figma that keeps its connection to a parent collection and changes only the values that are different.
+
 [**Scoping**](scoping.md)
 
 Scoping is a setting on a Figma variable that limits where it shows up, so that people don't see it when they don't need it.

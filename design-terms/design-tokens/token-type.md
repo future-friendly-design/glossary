@@ -48,9 +48,9 @@ Back then, the name had to say something about the type of thing you were using 
 
 Now that the type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>3</sup> The name can still allude to it (hint at it).
 
-The type also changes how a token is written in the shared language. A [typography](../../terms/typography.md) token is written very differently from a duration for an animation. Tools that turn tokens into code may convert them differently depending on their type.<sup>4</sup>
+The type also changes how a token is written in the shared language. A [typography](../../terms/typography.md) token is written very differently from a duration for an animation. [Tools that turn tokens into code](style-dictionary.md) may convert them differently depending on their type.<sup>4</sup>
 
-The Design Tokens Community Group, a W3C community group, has a format for token files that writes the type as `$type`. As requirements, every token must use one of the format's types,<sup>5</sup> and tools must not guess the type by looking at the value.<sup>6</sup> Writing `$type` on each token is optional,<sup>7</sup> and [Design token](../design-token.md) explains where the type comes from when it is left off.
+The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for token files that writes the type as `$type`. As requirements, every token must use one of the format's types,<sup>5</sup> and tools must not guess the type by looking at the value.<sup>6</sup> Writing `$type` on each token is optional,<sup>7</sup> and [Design token](../design-token.md) explains where the type comes from when it is left off.
 
 ### Examples
 
@@ -89,7 +89,7 @@ Still putting the type at the front of every name because older systems had to. 
 
 ### Related terms and mentions
 
-[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

@@ -59,7 +59,7 @@ You may also read shared source of truth, or single source of truth, sometimes s
 
 People also disagree about which thing deserves the name:
 
-* The Design Tokens Community Group, which publishes a format for token files, uses it in its glossary for the design token itself, as the single source of truth to name and store a design decision.<sup>4</sup>
+* The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md), which publishes a format for token files, uses it in its glossary for the design token itself, as the single source of truth to name and store a design decision.<sup>4</sup>
 * Brad Frost gives it to the library of coded components, and says that a [design library](design-systems/component-library.md) is helpful but is not the true source.<sup>5</sup>
 
 They can all be useful to one team. Write down which place is the source for each kind of information, for example in an [architecture decision record](architecture-decision-record.md), a note of a decision and why it was made. Nathan Curtis gives a warning about component contracts, which are written descriptions of what a component is and does. Be careful with one that is called a single source of truth but keeps the same decisions in several places.<sup>6</sup>
@@ -68,7 +68,7 @@ They can all be useful to one team. Write down which place is the source for eac
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Figma variable](figma-variable.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Figma variable](figma-variable.md) · [Main component](design-systems/main-component.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Theme](theme.md) · [Design systems](design-systems/)
 
 ### Further reading
 
