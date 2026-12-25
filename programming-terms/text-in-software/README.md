@@ -50,6 +50,7 @@ Unicode is the shared agreement that gives every character a number, so text can
 A code point is a number, not a file. An encoding is the rule that turns those numbers into bytes and back again, and the reason a file opened with the wrong rule comes out as garbage.
 
 * [Character encoding](character-encoding.md)
+* [Code unit](code-unit.md)
 * [UTF-8](utf-8.md)
 * [UTF-16](utf-16.md)
 
