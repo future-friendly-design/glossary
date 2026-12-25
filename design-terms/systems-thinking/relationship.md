@@ -43,7 +43,7 @@ A relationship is what carries a change from one part of a [design system](../de
 
 Often that is what you want. A [design token](../design-token.md) is a design decision written down with a name, and many [components](../component.md), such as a button and a menu, can point to the same one. Change its value once and they all follow.
 
-The same connection can also surprise you. Say a teammate tidies up a component in a design file and renames its layers, the named pieces inside it. The new names are better. In other files, people have made changes to their own copies of that component. When someone in Figma swaps one copy for another, the names of the layers have to match for those changes to be kept.<sup>1</sup> The teammate changed a name, and somebody they have never met lost their work.
+The same connection can also surprise you. Say a teammate tidies up a component in a design file and renames its layers, the named pieces inside it. The new names are better. In other files, people have made changes to their own copies of that component. When someone in Figma swaps one copy for another, the names of the layers have to match for those changes to be kept.<sup>1</sup> The teammate changed a name, and the next time somebody they have never met swaps that component, their changes can be lost.
 
 Nobody can avoid that by looking at one part. You have to know what it is connected to.
 

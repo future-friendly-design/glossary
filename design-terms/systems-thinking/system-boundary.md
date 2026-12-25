@@ -66,7 +66,7 @@ Brad Frost sets the boundary by subject. In his work, a design system handles co
 
 ### Also called
 
-In a project, people usually say scope. What is inside the boundary is in scope, and what is outside is out of scope. What is outside has two common names. We call it the context, and the Open University calls it the environment.<sup>14</sup> [Scoping](../design-systems/scoping.md) is a different thing in Figma. It limits where a variable, a stored value, can be used.
+In a project, people usually say scope. What is inside the boundary is in scope, and what is outside is out of scope. What is outside has two common names. One is the context. The other is the environment, which is the word The Open University uses.<sup>14</sup> [Scoping](../design-systems/scoping.md) is a different thing in Figma. It limits where a variable, a stored value, can be used.
 
 ### Future friendly approach to system boundaries
 
@@ -79,7 +79,7 @@ In a project, people usually say scope. What is inside the boundary is in scope,
 | Could be | What we can already see coming | A high contrast mode |
 | Unknown | What we have to ask about | Do the charts change too? |
 
-The "could be" group is for the future. You are not building those things today, and knowing about them can change how you build the ones you are.
+The first two groups ask the same question as distinctions, one of the four patterns in DSRP, the framework by Derek Cabrera and Laura Cabrera that the [systems thinking](systems-thinking.md) page explains. The "could be" group is for the future. You are not building those things today, and knowing about them can change how you build the ones you are.
 
 * **Fill in "unknown" honestly.** Each note there is a question, and somebody in the company probably knows the answer.
 * **Do it with more than one group.** Designers, developers and stakeholders often draw the line in different places, so look at where their answers overlap.

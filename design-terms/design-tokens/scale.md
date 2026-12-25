@@ -66,7 +66,7 @@ The [Design Tokens Community Group](design-tokens-community-group.md), a W3C com
 
 You may hear ramp, for colour,<sup>8</sup> or palette, which some people use for one scale and others for several scales together. The members of a scale are its steps.
 
-"To scale" a design system is something else: it means to grow it.
+"To scale" a design system is something else. It means to support more without needing the same amount of extra time, people or money. That is called [scaling](../systems-thinking/scaling.md).
 
 ### Common mistake
 

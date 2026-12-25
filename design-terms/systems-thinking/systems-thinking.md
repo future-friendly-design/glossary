@@ -73,7 +73,7 @@ Trying to solve a problem with many sides using a flat tool. A design system may
 | --- | --- | --- |
 | Distinctions | What is it, and what is it not? | It is a second set of colours. It is not a new brand |
 | Systems | What are its parts? | Backgrounds, text, borders, shadows, icons |
-| Relationships | What is connected to what? | Text may need a heavier [font weight](../../programming-terms/fonts/font-weight.md) to stay easy to read on a dark background, so type is connected too |
+| Relationships | What is connected to what? | Text may need a different [font weight](../../programming-terms/fonts/font-weight.md) to stay easy to read on a dark background, so type is connected too |
 | Perspectives | How does it look to each person who touches it? | A developer needs to know how it switches. Someone in marketing needs a logo that works on both |
 
 To try it with your team, start with these.
