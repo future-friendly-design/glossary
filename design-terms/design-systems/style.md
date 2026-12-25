@@ -73,7 +73,7 @@ Figma: style, or by its kind: color style, text style, effect style, layout guid
 
 ### Common mistake
 
-Expecting a text style to match the code. A text style looks like one thing in Figma, but in code its parts are separate properties, and Figma's settings do not line up with them one for one. A style called `Heading 1` does not make the text a heading on a web page either. That is a separate choice a developer makes, and it matters to people who use a screen reader, software that reads a page aloud. Share the style's name and the values inside it, and say what the text is for.
+Expecting a text style to match the code. A text style looks like one thing in Figma, but in code its parts are separate properties, and Figma's settings do not line up with them one for one. A style called `Heading 1` does not make the text a heading on a web page either. That is a separate choice a developer makes, and it matters to [people who use a screen reader](accessibility.md), software that reads a page aloud. Share the style's name and the values inside it, and say what the text is for.
 
 ### In practice
 
@@ -85,7 +85,7 @@ Expecting a text style to match the code. A text style looks like one thing in F
 
 ### Related terms and mentions
 
-[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

@@ -24,6 +24,28 @@ A component is a reusable piece of a user interface with specific properties def
 
 
 
+#### How components change, and who can use them
+
+A state is how a component looks because a condition has changed. Accessibility is about whether people with disabilities can use what you make.
+
+[**Interaction state**](interaction-state.md)
+
+Interaction states are temporary changes to a component triggered by user input that provide feedback.
+
+[**Selection state**](selection-state.md)
+
+Selection states define styling changes due to persistent behaviours that require state management between interactions.
+
+[**Validation state**](validation-state.md)
+
+Validation states communicate the system status of user input and form data without affecting interaction capability.
+
+[**Accessibility**](accessibility.md)
+
+Accessibility means that people with disabilities can use what you design and build.
+
+
+
 #### Looking after a design system
 
 These terms are about where decisions live, why they were made and what happens when they change.
