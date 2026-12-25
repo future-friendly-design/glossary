@@ -39,7 +39,7 @@ Composite means made of several parts. A composite token is a kind of [design to
 
 ### Why it matters in design systems
 
-Think of one text [style](../design-systems/style.md), the saved look of a piece of text such as a heading. In Figma it looks like one thing, but when you break it open, it has a lot of design decisions inside it. At the very least, a font family, a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md) have to work in harmony in order to define a [font](../../programming-terms/fonts/font.md) style. That is why a [text style](../design-systems/text-style.md) is a composite. A composite token keeps them together under one name, so nobody has to recreate those settings by hand.
+Think of one text [style](../design-systems/style.md), the saved look of a piece of text such as a heading. In Figma it looks like one thing, but when you break it open, it has a lot of design decisions inside it. At the very least, a font family, a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md) have to work in harmony in order to define a [font](../../programming-terms/fonts/font.md) style. That is why a [text style](../design-systems/text-style.md) is a composite. A composite token keeps those five decisions together under one name, so nobody has to recreate them by hand.
 
 A colour is not a composite, for the most part. It is one little piece of a design decision, and it works on its own.
 
