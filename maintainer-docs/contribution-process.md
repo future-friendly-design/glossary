@@ -114,5 +114,6 @@ When something goes wrong or takes too long, change this page, or record the dec
 
 Try each way in once, as someone outside the project would, and follow it through every step above.
 Then remove the test contributions and update the table at the top.
-Search the repo for `TO COME]`: every placeholder has to be replaced or removed first.
-The email address in the code of conduct has to be filled in, not removed, because it is the private way to report behaviour.
+
+Proposed, to be confirmed: search the repo for `TO COME]`, and replace or remove every placeholder first.
+The one in the code of conduct is filled in, never removed, because it is the private way to report behaviour.
