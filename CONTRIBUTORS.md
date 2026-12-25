@@ -23,5 +23,5 @@ To be populated.
 
 ## Expert reviewers
 
-The SILCON language cohort reviews the writing-systems and language entries for accuracy.
+The SILICON language cohort reviews the writing-systems and language entries for accuracy.
 Reviewers will be credited here, with their permission, as reviews are completed.
