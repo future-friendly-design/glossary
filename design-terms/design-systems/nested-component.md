@@ -45,17 +45,17 @@ You have probably seen a small "x" that closes a window, and the same "x" that c
 
 Nesting is how a system stays small. It also tells you where to make a change. A nested component keeps its own settings and its own styling, so if every close button should be rounder, you change the button, and every place where it is nested can follow.
 
-The cost is weight. In Figma, a nested component brings all of its [variants](variant.md) with it, which are the versions you can choose from. If a button has 100 variants and a table row holds three buttons, one row carries a lot more than it shows. Check what is inside a component before you nest it many times.
+The cost is weight. In Figma, a component brings all of its [variants](variant.md) with it, which are the versions you can choose from.<sup>1</sup> If a button has 100 variants, a table row with one small button in it brings all 100 along. Check what is inside a component before you nest it many times.
 
 ### Example
 
-In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), `form-number-field` is a box for typing a number, with a minus and a plus beside it. The minus and the plus are both the system's icon-only button, placed inside the field. In the field's layers they are named `decrement` and `increment`, for the job they do there.
+In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), `form-number-field` is a box for typing a number, with a minus and a plus beside it. The minus and the plus are both the system's icon-only button, placed inside the field. In the field's layers, the named pieces inside it, they are called `decrement` and `increment`, for the job they do there.
 
-They are nested because the icon-only button has a life of its own. It also closes a pop-up window, for example, or sits alone on a page. Each one also keeps its own states, so when the number reaches its limit, the plus can be disabled while the minus still works.
+They are nested because the icon-only button has a life of its own. It also closes a pop-up window, for example, or sits alone on a page. Each one also keeps its own state, so when the number reaches its limit, the plus can be switched off while the minus still works.
 
 ### Also called
 
-Figma: nested instance, because what you place inside is an [instance](instance.md), a linked copy. Figma uses it for any instance inside another component, so it covers child components as well. You can "expose" a nested instance, which shows its properties together with the properties of the component around it.<sup>1</sup>
+Figma: nested instance, because what you place inside is an [instance](instance.md), a linked copy. There it means an instance inside another component, so a child component placed this way is a nested instance too. You can "expose" a nested instance, which shows its properties together with the properties of the component around it.<sup>2</sup>
 
 ***
 
@@ -69,4 +69,5 @@ Figma: nested instance, because what you place inside is an [instance](instance.
 
 ### Sources
 
-1. "Expose specific nested instances to reveal their component properties alongside those of the top-level instance." - Explore component properties, Figma Learn [https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
+1. "When you add an instance with variants to a file, Figma will import every variant in that component set." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
+2. "Expose specific nested instances to reveal their component properties alongside those of the top-level instance." - Explore component properties, Figma Learn [https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)

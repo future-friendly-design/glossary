@@ -39,7 +39,7 @@ license: CC-BY-4.0
 
 A parent component defines the boundaries and the rules for all the children within it.
 
-The rules are things like how much space goes between the [children](child-component.md), how they line up and which direction they flow in. The children provide the content. This works at every size. Inside one button, the button's container is the parent of its label and its icon. In a form, the form is the parent of the fields. A parent is always a container, even if you can't see it.
+The rules are things like how much space goes between the [children](child-component.md), how they line up and which direction they flow in. The children provide the content. In this sense, a child is anything inside the parent, such as a label. A child component is narrower, a component that was made only for one parent. This works at every size. Inside one button, the button's container is the parent of its label and its icon. In a form, the form is the parent of the fields. A parent is always a container, even if you can't see it.
 
 ### Why it matters in design systems
 

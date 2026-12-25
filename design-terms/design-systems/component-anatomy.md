@@ -5,6 +5,7 @@ aliases:
   - anatomy
   - component parts
   - anatomic parts
+  - component architecture
 tags:
   - design-system
 level: foundational
@@ -36,7 +37,7 @@ license: CC-BY-4.0
 
 Component anatomy is the parts that live inside a component and how we understand the relationships between them.
 
-A design system is a system made of smaller systems, and a [component](../component.md) is one of them. When you zoom in on it, you see its parts. Every component is made from the same few kinds of parts. It always has a container, a box that holds the rest, even when you can't see it. It often has text. It sometimes has icons or other drawn shapes, and it can have motion. Each of those kinds is a [design element](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
+A design system is a system made of smaller systems, and a [component](../component.md) is one of them. Anatomy is a word for the parts of a body and how they connect. When you zoom in on a component, you see its parts in the same way. Every component is made from the same few kinds of parts. It always has a container, a box that holds the rest, even when you can't see it. It often has text. It sometimes has icons or other drawn shapes, and it can have motion. The container, the text and the icons are its [design elements](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
 
 ### Why it matters in design systems
 
@@ -52,7 +53,7 @@ Knowing the parts also tells you which decisions are possible. Text can have a c
 
 ### Example
 
-These are the parts of the `form-text-field` component in Future Friendly UI, Sam Gordashko's [design system](../design-system.md). It is where someone types a short answer.
+These are some of the parts of the `form-text-field` component in Future Friendly UI, Sam Gordashko's [design system](../design-system.md). It is where someone types a short answer.
 
 | Part | What kind it is | What it does |
 | --- | --- | --- |
@@ -69,7 +70,7 @@ You can't see all of them at once. The `error` appears only when the answer is n
 
 People also say component parts, or component architecture. Libraries of ready-made components for developers use the word anatomy as well. The documentation for Base UI has an "Anatomy" section that shows the parts to assemble,<sup>1</sup> and Radix Primitives does the same.<sup>2</sup>
 
-Some of the names differ from a design file. The outermost part is often `root` in code, and a design tool gives that layer the name of the component.
+Some of the names differ from a design file. The outermost part is often called `root` in code. In a design file it is the component itself, so people know it by the component's name.
 
 ### Common mistake
 

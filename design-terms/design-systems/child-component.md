@@ -66,16 +66,16 @@ The last row shows why the two are separate. Being selected belongs to one answe
 
 In everyday use, **child** is wider than this. In Figma, children are any objects contained within a parent,<sup>1</sup> so a text layer is a child too. In HTML, the code that gives a web page its structure, a child is anything directly inside something else.<sup>2</sup> People say child element when they mean a part, such as the label of a button, and child component when that part is a component of its own.
 
-React, a common way of building interfaces, calls any component that sits inside another one a child component.<sup>3</sup> It doesn't matter there whether it was made only for that parent.
+React, a common way of building interfaces, uses parent and child for any components that are nested.<sup>3</sup> It doesn't matter there whether it was made only for that parent.
 
 ### Common mistake
 
-Hiding the children so that nobody uses them by accident. In Figma, you can add a period to the beginning of a component's name to keep it out of the published library.<sup>4</sup> That looks like a tidy solution, but the finished component depends on the hidden part, and updates may stop arriving the way you expect. Figma also can't move a hidden component to another file.<sup>5</sup> Publish the children, and make them harder to find in another way.
+Hiding the children so that nobody uses them by accident. In Figma, you can add a period to the beginning of a component's name to keep it out of the published library.<sup>4</sup> That looks like a tidy solution, but the finished component depends on the hidden part, and that can cause trouble when you publish. You also can't move the hidden part to another file until you publish it.<sup>5</sup> Publish the children, and make them harder to find in another way.
 
 ### In practice
 
-* **Let the name show the family.** Start the child's name with the parent's, such as `table-row` and `table-row-cell`. You can tell that the cell belongs to the row, and the row to the table.
-* **Add a little distance.** Put the children in their own section, or use a slash in the name, such as `menu/item`, so Figma puts them in a group of their own. People looking for the menu then see the menu before its parts.
+* **Let the name show the family.** One way is to start the child's name with the parent's, such as `table-row` and `table-row-cell`. You can tell that the cell belongs to the row, and the row to the table.
+* **Add a little distance.** Put the children in their own section, so they are one step further down. In Figma you can also use a slash, such as `menu/item`, which puts them in a group. The cost is that people may then see only the last part of the name, "item".
 * **Say it in the description.** One sentence is enough, such as "Child of `split-button`. Use `split-button` in designs."
 * **Ask whether it has a life of its own.** If people need the part somewhere else, it is not a child any more. Make it a standalone component and nest it.
 
@@ -94,6 +94,6 @@ Hiding the children so that nobody uses them by accident. In Figma, you can add 
 
 1. "Children are objects that are contained within a parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 2. "Child node: A node directly inside another node." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)
-3. "Each arrow in the tree points from a parent component to a child component." - Understanding Your UI as a Tree, React [https://react.dev/learn/understanding-your-ui-as-a-tree](https://react.dev/learn/understanding-your-ui-as-a-tree)
+3. "As we nest components, we have the concept of parent and child components, where each parent component may itself be a child of another component." - Understanding Your UI as a Tree, React [https://react.dev/learn/understanding-your-ui-as-a-tree](https://react.dev/learn/understanding-your-ui-as-a-tree)
 4. "Add a period . to the beginning of the component's name." - Hide styles, components, and variables when publishing, Figma Learn [https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing](https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing)
 5. "It's not possible to move hidden components between files." - Move published components, Figma Learn [https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components](https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components)

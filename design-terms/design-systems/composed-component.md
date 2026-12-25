@@ -34,7 +34,7 @@ license: CC-BY-4.0
 
 When a component is built by combining other parts from the system, it is referred to as being composed.
 
-The composed [component](../component.md) is the [parent](parent-component.md), and the parts inside it come in two kinds. A [child component](child-component.md) was made only for this parent. A [nested component](nested-component.md) is one that also works on its own somewhere else.
+The composed [component](../component.md) is the [parent](parent-component.md), and the components inside it come in two kinds. A [child component](child-component.md) was made only for this parent. A [nested component](nested-component.md) is one that also works on its own somewhere else.
 
 ### Why it matters in design systems
 
@@ -42,7 +42,7 @@ Look at a form on any website. The same pieces come back again and again: a labe
 
 Composing is a building block approach. Each block is made once, as its own component, and the bigger components are put together from the blocks. When the label changes, every form that uses it changes with it.
 
-It is also simpler to think about. People who are new to design systems often try to make one piece that does everything, with an option for every case. You can have small pieces that each do one job, and put them together. The composed parent then holds what belongs to the whole. An error message, for example, can belong to the form field, so the box you type in doesn't need to know about it.
+It is also simpler to think about. People who are new to design systems often try to make one piece that does everything, with an option for every case. It is easier to make small pieces that each do one job, and put them together. The composed parent then holds what belongs to the whole. An error message, for example, can belong to the form field, so the box you type in doesn't need to know about it.
 
 Developers work this way too, so a component that is composed in the design file is easier to match to the code.
 
@@ -50,17 +50,17 @@ Developers work this way too, so a component that is composed in the design file
 
 In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), `split-button` is a composed component. It is a button with a second, smaller button attached to it that opens a menu.
 
-* `split-button` is the parent. It holds the two parts together and sets the corners around the pair.
-* `split-button-action` is the main button. It was made for this parent.
+* `split-button` is the parent. It holds the two buttons together and draws one border around the pair.
+* `split-button-action` is the main button. It was made for this parent. When the main button has to show that something is switched on, `split-button-toggle` takes its place.
 * `split-button-trigger` is the small part with the arrow. It was made for this parent too.
 
-Someone who designs a screen only needs `split-button`. The two parts are there for the people who build and maintain it.
+Someone who designs a screen only needs `split-button`. The smaller components are there for the people who build and maintain it.
 
 ### Also called
 
 Brad Frost's Atomic Design has names for the sizes. Small groups of elements are molecules,<sup>1</sup> and larger groups are organisms.<sup>2</sup> Both are composed. In this glossary, composed covers them all, whatever their size.
 
-You may also hear **compound component**. In React it is the name of a specific way to write code, where the parts share information with each other behind the scenes.<sup>3</sup> A component can be composed without being written like that, so this glossary doesn't use the two words for the same thing.
+You may also hear **compound component**. In React, a common way of building interfaces, it is usually the name for one way of writing code, where the parts share information with each other behind the scenes.<sup>3</sup> A component can be composed without being written like that, so this glossary doesn't use the two words for the same thing.
 
 ***
 

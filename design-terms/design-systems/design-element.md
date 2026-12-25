@@ -3,8 +3,6 @@ term: Design element
 slug: design-element
 aliases:
   - design elements
-  - UI element
-  - interface element
 tags:
   - design-system
 level: foundational
@@ -48,7 +46,7 @@ That limit is useful. It turns "how should this look?" into a short list of ques
 | --- | --- |
 | Container | Background colour, border, round corners, shadow, the space inside it and between its [children](child-component.md) |
 | Text | [Font](../../programming-terms/fonts/font.md), size, [line height](../typography/line-height.md), colour |
-| Icon | Colour, size |
+| Icon or other shape | Colour, size |
 
 If a decision doesn't fit any element in your design, you don't need a token for it yet.
 

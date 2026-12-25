@@ -66,16 +66,16 @@ Splitting things that belong together. The resting look and the hover look of a 
 
 ### In practice
 
-* **Count, then look inside.** About 25 versions is a reasonable point to ask the question. For a simple button 25 is fine. A finished table should have far fewer, because it has so many layers.
+* **Count, then look inside.** At about 25 versions, ask the question. The more layers (the pieces inside it) a component has, the lower that number should be.
 * **Ask whether anyone would swap them.** If a designer would never change one into the other, they have different purposes and can be separate.
 * **Compare the anatomy.** When the [parts inside](component-anatomy.md) are very different, a separate component is easier to maintain.
-* **Use a flat name.** `button-neutral` shows the whole name wherever it appears. With `button/neutral`, Figma may show only "neutral", and the designer can't tell what kind of thing it is.
+* **Use a flat name.** `button-neutral` shows the whole name wherever it appears. With `button/neutral`, Figma may show only "neutral", and the designer can't tell what kind of thing it is. A slash suits [child components](child-component.md), which people don't need to pick from a list.
 
 ***
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design system](../design-system.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
+[Component library](component-library.md) · [Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design system](../design-system.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 
@@ -84,6 +84,6 @@ Splitting things that belong together. The resting look and the hover look of a 
 
 ### Sources
 
-1. "This improves memory usage because Figma loads all components in a component set." - Reduce memory usage in files, Figma Learn [https://help.figma.com/hc/en-us/articles/360040528173-Reduce-memory-usage-in-files](https://help.figma.com/hc/en-us/articles/360040528173-Reduce-memory-usage-in-files)
+1. "When you add an instance with variants to a file, Figma will import every variant in that component set. Importing large component sets will impact Figma's speed and performance." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
 2. "Siblings are objects that are contained within the same parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 3. "Sibling nodes: Nodes that sit on the same level under the same parent node in the DOM tree." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)
