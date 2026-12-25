@@ -42,7 +42,7 @@ A progressional relationship means there is an order you move through step by st
 
 Every amount of space and every blue is possible. A scale narrows those endless choices down to a short list of steps in order, such as small, medium and large. People choose a step, and they don't have to invent a value.
 
-Without a scale, one designer leaves 14 pixels between two cards, and another leaves 17. Neither is wrong, and the page still looks uneven. If both choose from the same scale, they might have 12 or 16, and the two cards match. With [spacing](spacing.md), the empty space between things, that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
+Without a scale, one designer leaves 14 pixels between two cards, and another leaves 17. Neither is wrong, and the page still looks uneven. If they use the same scale, and it has a step of 12 pixels and a step of 16, both can choose 16, and the spaces match. With [spacing](spacing.md), the empty space between things, that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
 
 Because a scale has an order, people can say "one step bigger" and mean the same thing. That makes it easier for a [design system](../design-system.md), the set of related systems that manage a team's design decisions, to set some rules, such as "the space inside a card is one step smaller than the space around it".
 

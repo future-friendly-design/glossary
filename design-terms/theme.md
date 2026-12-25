@@ -57,18 +57,18 @@ These design systems and tools all have themes. They count different things as o
 
 | Who | What a theme is there | What can be a theme |
 | --- | --- | --- |
-| [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | A collection of token values for a certain look or style<sup>1</sup> | Light, dark and high contrast, and also spacing, less motion or type<sup>2</sup> |
-| [Carbon](https://carbondesignsystem.com/elements/color/overview/), by IBM | A collection of colours<sup>3</sup> | Two light themes and two dark ones<sup>4</sup> |
-| [Dialtone](https://dialtone.dialpad.com/guides/theme-and-mode/), by Dialpad | Layers placed over one core set of tokens | Mode, brand, material and contrast<sup>5</sup> |
-| [Penpot](https://help.penpot.app/user-guide/design-systems/design-tokens/), a design tool | A way to set up tokens for one context | A brand or a mode, for example.<sup>6</sup> More than one can be on at the same time<sup>7</sup> |
+| [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | A collection of token values for a certain look or style<sup>1</sup> | Light, dark and high contrast,<sup>2</sup> and also spacing, less motion or type<sup>3</sup> |
+| [Carbon](https://carbondesignsystem.com/elements/color/overview/), by IBM | A collection of colours<sup>4</sup> | Two light themes and two dark ones<sup>5</sup> |
+| [Dialtone](https://dialtone.dialpad.com/guides/theme-and-mode/), by Dialpad | Layers placed over one core set of tokens | Mode, brand, material and contrast<sup>6</sup> |
+| [Penpot](https://help.penpot.app/user-guide/design-systems/design-tokens/), a design tool | A way to set up tokens for one context | A brand or a mode, for example.<sup>7</sup> More than one can be on at the same time<sup>8</sup> |
 
 The word is also used at three levels, so check which one people mean.
 
 | Level | What a theme is there |
 | --- | --- |
 | Design decision | The styling decisions for one context, such as "dark mode" or "brand A". |
-| Token files | A set of values for the same token names. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md), a W3C community group, has a separate document for this. It lists theming as one reason a token needs more than one value,<sup>8</sup> and it calls each alternative a context.<sup>9</sup> |
-| Figma | Figma has [variables](figma-variable.md), the values it stores, and [modes](design-systems/mode.md), the sets of those values you can switch between. Its help pages name light and dark colour themes as one use for modes.<sup>10</sup> |
+| Token files | A set of values for the same token names. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md), a W3C community group, has a separate document for this. It lists theming as one reason a token needs more than one value,<sup>9</sup> and it calls each alternative a context.<sup>10</sup> |
+| Figma | Figma has [variables](figma-variable.md), the values it stores, and [modes](design-systems/mode.md), the sets of those values you can switch between. Its help pages name light and dark colour themes as one use for modes.<sup>11</sup> |
 
 ### Also called
 
@@ -76,8 +76,8 @@ The word is also used at three levels, so check which one people mean.
 | --- | --- |
 | Theming | The work of making themes and switching between them. |
 | Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. |
-| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>11</sup> |
-| Context | The word in the community group's document for one alternative set of tokens.<sup>12</sup> |
+| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>12</sup> |
+| Context | The word in the community group's document for one alternative set of tokens.<sup>13</sup> |
 
 ### Common mistake
 
@@ -122,14 +122,15 @@ To try this in your own system, start here.
 ### Sources
 
 1. "A theme is a collection of token values designed to achieve a certain look or style." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
-2. "Non-color themes are also possible: think cozy/comfortable/compact views, reduced motion, or custom typography styles." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
-3. "A theme is a collection of colors designed to create a specific aesthetic." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
-4. "There are two default light themes and two default dark themes." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
-5. "Dialtone has four theming tiers (mode, brand, material, and contrast) overlaid on a core token bundle that loads once." - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
-6. "Themes are a way to configure your sets to be applied in a specific context, such as a brand, a mode or a touchpoint." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
-7. "you can have more than one theme active at the same time, combining the values of the active themes." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
-8. "Theming, such as light mode, dark mode, and high contrast color modes" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
-9. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
-10. "Different color themes, like light and dark modes" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-11. "The prefers-color-scheme CSS media feature is used to detect if a user has requested light or dark color themes." - prefers-color-scheme, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
-12. "A modifier SHOULD have two or more contexts, since one is the equivalent of a set." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
+2. "Light mode, dark mode, and high-contrast mode are all examples of theming." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+3. "Non-color themes are also possible: think cozy/comfortable/compact views, reduced motion, or custom typography styles." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+4. "A theme is a collection of colors designed to create a specific aesthetic." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
+5. "There are two default light themes and two default dark themes." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
+6. "Dialtone has four theming tiers (mode, brand, material, and contrast) overlaid on a core token bundle that loads once." - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
+7. "Themes are a way to configure your sets to be applied in a specific context, such as a brand, a mode or a touchpoint." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
+8. "you can have more than one theme active at the same time, combining the values of the active themes." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
+9. "Theming, such as light mode, dark mode, and high contrast color modes" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
+10. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
+11. "Different color themes, like light and dark modes" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+12. "The prefers-color-scheme CSS media feature is used to detect if a user has requested light or dark color themes." - prefers-color-scheme, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
+13. "A modifier SHOULD have two or more contexts, since one is the equivalent of a set." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)

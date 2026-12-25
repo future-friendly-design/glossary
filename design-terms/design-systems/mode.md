@@ -85,7 +85,7 @@ Thinking that modes are only for light and dark. The same switch works for anyth
 
 ### Future friendly approach to modes
 
-**Think of a mode as how you switch, and a [theme](../theme.md) as the styling decisions you switch to.** We also call it a theme when there is only one set of decisions and nothing to switch. If your team uses one word for both, that can work too, as long as everyone knows which one you mean.
+**Think of a mode as how you switch, and a [theme](../theme.md) as the styling decisions you switch to.** Styling decisions still count as a theme for us when there is only one set and nothing to switch. If your team uses one word for both, that can work too, as long as everyone knows which one you mean.
 
 Here is a made-up collection in Figma with two modes. Each row is a variable and each mode is a column.
 

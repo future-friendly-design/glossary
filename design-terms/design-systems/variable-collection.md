@@ -56,7 +56,7 @@ Figma gives examples, and it does not require one way to split your variables in
 | --- | --- |
 | [Figma](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes), in its help pages | As an example, one collection for text in different languages and another for spacing values<sup>4</sup> |
 | [Structuring Variables in Figma](https://dev.to/planetabhi_/structuring-variables-in-figma-32d8), an article by one designer | By level, from raw values to values with a purpose. It uses four collections, and one is for text in different languages<sup>5</sup> |
-| [Figma Variables Architecture](https://brainy.ink/paper/figma-variables-architecture), an article from Brainy | By level and by topic. It asks for at least three levels,<sup>6</sup> and it keeps colour and spacing apart<sup>7</sup> |
+| [Figma Variables Architecture](https://brainy.ink/paper/figma-variables-architecture), an article from Brainy | By level and by topic. It asks for at least three collections, one for each level,<sup>6</sup> and it keeps colour and spacing apart<sup>7</sup> |
 
 The split can be written down in code too. [Primer](https://github.com/primer/primitives/blob/main/README.md), by GitHub, can store the name of the Figma collection beside a token in its token files.<sup>8</sup>
 

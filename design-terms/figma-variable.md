@@ -68,7 +68,7 @@ A Figma variable also lets a whole team change a decision in one place. If `card
 
 ### How teams do it
 
-Design tools have different ways to store a reusable value, and teams use Figma's in different amounts.
+Design tools have different ways to store a reusable value, and a team can use Figma's for only some of its values.
 
 | Who | What it does |
 | --- | --- |
