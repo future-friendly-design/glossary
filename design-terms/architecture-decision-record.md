@@ -69,7 +69,7 @@ Decision log can mean two things. In this entry, the record is one living docume
 
 ### Common mistake
 
-Planning to write it in an architecture decision record later. While you are deciding, the reasons feel obvious, and a few weeks later they are gone. The moment you are discussing "should this be X or Y?" is the moment to document the decision.<sup>8</sup> A few plain lines written that day are worth more than a perfect page you never get to.
+Planning to write it down later. While you are deciding, the reasons feel obvious, and a few weeks later they are gone. The moment you are discussing "should this be X or Y?" is the moment to document it.<sup>8</sup> A few plain lines written that day are worth more than a perfect page you never get to.
 
 ### In practice
 
