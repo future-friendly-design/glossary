@@ -48,7 +48,7 @@ These published design systems all have a tier like this one. They give it diffe
 
 | Design system | Its name for the tier | An example | What the example's name tells you |
 | --- | --- | --- | --- |
-| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | functional | `bgColor-inset`<sup>1</sup> | It is a background colour, for something that looks set into the page |
+| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | functional | `bgColor-inset`<sup>1</sup> | It is a background colour, and which kind |
 | [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | core, for its colours | `$layer-01` | The part of the interface it is for. Carbon groups these tokens that way<sup>2</sup> |
 | [Spectrum](https://spectrum.adobe.com/page/design-tokens/), by Adobe | semantic | `negative-content-color-default`<sup>3</sup> | Its meaning, and what it colours |
 | [Fluent 2](https://fluent2.microsoft.design/design-tokens), by Microsoft | alias<sup>4</sup> | `colorNeutralBackground1`<sup>5</sup> | It is a neutral background colour, and the first in a set |
