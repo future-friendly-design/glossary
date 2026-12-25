@@ -18,7 +18,7 @@ contributors:
   - sam-gordashko
 further_reading:
   - title: font-family (MDN)
-    url: https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
+    url: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family
     type: code
   - title: Explore text properties (Figma Learn)
     url: >-
@@ -76,7 +76,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 ### Further reading
 
-* Code & specs: [font-family (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family)
+* Code & specs: [font-family (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family)
 * Design tools: [Explore text properties (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 * Foundations: [Glossary (Monotype)](https://support.monotype.com/en/articles/8949273-glossary)
 

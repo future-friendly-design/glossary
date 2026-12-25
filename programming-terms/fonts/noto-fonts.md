@@ -49,7 +49,7 @@ You have probably seen a row of empty boxes where words should be. Each box appe
 
 So Noto is a natural place to look when a product has to show a script that its brand font does not cover.
 
-The counts in the table are the project's own.
+The counts in the table are the project's own, read in December 2026.
 
 | Question                | Answer                                                                                                                                                                                           |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -84,7 +84,7 @@ Because the collection is large, load only the families you need. If a family is
 
 ### Sources
 
-1. "We do intend to support all scripts encoded by Unicode" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
+1. "We do intend to support all scripts encoded by Unicode" "Google provides the direction, planning, and final aesthetic decisions" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
 2. "Noto is a collection of high-quality fonts for all modern and ancient languages" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)
 3. "The name is also short for “no tofu,” as the project aims to eliminate the tofu-like blank rectangles that appear when no font is available for your text" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)
 4. "Noto is a collection of high-quality fonts with multiple weights and widths in sans, serif, mono, and other styles" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)
