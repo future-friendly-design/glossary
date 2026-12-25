@@ -17,6 +17,11 @@ related:
   - variable-collection
   - figma-variable
   - design-token
+  - variant
+child_of: variable-collection
+contrasts_with:
+  - theme
+  - variant
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24
@@ -74,7 +79,7 @@ A mode is not a [variant](variant.md). In Figma, variants are similar versions o
 
 ### Common mistake
 
-Thinking modes are only for light and dark. The same switch works for anything where the names stay the same and the values change. Figma's own suggestions include [high contrast colours](accessibility.md),<sup>6</sup> text in different [languages](../../language-terms/linguistics/language.md),<sup>7</sup> and [spacing](../design-tokens/spacing.md) for different device sizes.<sup>8</sup> If you only plan for light and dark, you may put every value in one collection. Then each new language or [screen size](../design-tokens/breakpoint.md) has to be multiplied by light and dark. Keep things that switch separately in separate collections.
+Thinking that modes are only for light and dark. The same switch works for anything where the names stay the same and the values change. Figma's own suggestions include [high contrast colours](accessibility.md),<sup>6</sup> text in different [languages](../../language-terms/linguistics/language.md),<sup>7</sup> and [spacing](../design-tokens/spacing.md) for different device sizes.<sup>8</sup> If you only plan for light and dark, you may put every value in one collection. Then each new language or [screen size](../design-tokens/breakpoint.md) has to be multiplied by light and dark. Keep things that switch separately in separate collections.
 
 ### In practice
 

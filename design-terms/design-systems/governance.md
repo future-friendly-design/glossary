@@ -17,6 +17,9 @@ related:
   - documentation
   - architecture-decision-record
   - source-of-truth
+child_of: design-system
+contrasts_with:
+  - architecture-decision-record
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

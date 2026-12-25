@@ -19,6 +19,8 @@ related:
   - mode
   - decision-token
   - colour-ramp
+  - design-token
+child_of: composite-token
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

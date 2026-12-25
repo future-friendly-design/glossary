@@ -17,6 +17,7 @@ related:
   - decision-token
   - mode
   - theme
+child_of: scale
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

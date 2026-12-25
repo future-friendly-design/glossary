@@ -17,6 +17,9 @@ related:
   - validation-state
   - accessibility
   - component-specific-token
+child_of: component
+contrasts_with:
+  - selection-state
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

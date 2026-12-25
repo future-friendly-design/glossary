@@ -18,11 +18,13 @@ With a parent on each entry, a person or a tool can read the glossary as a map, 
 Sam decided to add the fields one group of related pages at a time, because working through every page at once is too much.
 An entry can be published without them.
 The choices below are Claude's.
-`child_of` holds one slug and keeps the meaning of "nested under" from [0010](0010-term-relationships-is-a-tree-vs-faceted-groupings.md).
+`child_of` holds one slug and keeps the meaning of "nested under" from [0010](0010-term-relationships-is-a-tree-vs-faceted-groupings.md): a kind of the parent, a part of it, or something that belongs under it.
 When two terms could be the parent, one is chosen and the other goes in `related`.
+A term with no clear parent sits under the main term of its section, such as Design token or Design system.
 `child_of` sets the hierarchy and `tags` only filter, even when both name the same entry.
 A contrast is written on both entries, so that either page can be read alone, and the check fails when one side is missing.
-`content_type` is not typed here, because every entry would say the same thing and a script can add it.
+The parent and the contrasted terms are also in `related`, so a tool that reads only that field misses nothing.
+`content_type` is not typed here, because a script can add it: a page is a term unless its `entry_type` says otherwise.
 `covers` is for guides and articles, which say which terms they teach.
 The check cannot tell whether a parent or a contrast is true; someone has to read the pages for that.
 

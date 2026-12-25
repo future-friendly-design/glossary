@@ -17,6 +17,7 @@ related:
   - option-token
   - token-structure
   - design-system
+child_of: theme
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

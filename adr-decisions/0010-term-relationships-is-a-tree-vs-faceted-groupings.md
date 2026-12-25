@@ -17,7 +17,7 @@
 > Tags / "Terms in this topic" still records topic membership as before; Parent/Child now additionally roots each tree at its topic anchor, so the anchor rows participate in both structures.
 > Side effect: Writing system moved from under Language to under the Writing systems & scripts topic, severing the earlier Language -> Writing system edge (a language and its writing system now sit in sibling topic trees).
 
-> Note (2026-12-25): a term's parent is now written on its page, in the `child_of` field; see [0027](0027-fields-say-how-terms-connect.md).
+> Note (2026-12-25): a term's parent can now be written on its page, in the optional `child_of` field; see [0027](0027-fields-say-how-terms-connect.md).
 > It keeps the meaning described here: one parent, "nested under".
 
 ### What we learned:

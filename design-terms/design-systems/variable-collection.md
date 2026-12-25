@@ -16,6 +16,10 @@ related:
   - theme
   - token-structure
   - scoping
+  - token-group
+child_of: figma-variable
+contrasts_with:
+  - token-group
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24
@@ -34,11 +38,11 @@ license: CC-BY-4.0
 
 A variable collection is a group of related variables in Figma.
 
-Every [Figma variable](../figma-variable.md), a named and reusable value in Figma, sits in a collection.<sup>1</sup> The collection also holds the [modes](mode.md), the sets of values you can switch between, and every variable in the collection has one value for each of them.<sup>2</sup> You need a Professional, Education, Organization, Government or Enterprise plan to use modes.<sup>3</sup> You can picture it as a table. The variables are the rows, and the modes are the columns.
+Every [Figma variable](../figma-variable.md), a named and reusable value in Figma, sits in a collection.<sup>1</sup> The collection also holds the [modes](mode.md), the sets of values you can switch between, and every variable in the collection has one value for each of them.<sup>2</sup> You need a Professional, Education, Organization, Government or Enterprise plan to use modes.<sup>3</sup> You can picture a collection as a table. The variables are the rows, and the modes are the columns.
 
 ### Why it matters in design systems
 
-Open a Figma file with every colour, space and font size in one long list, and it is hard to know where to look. Collections split that list into parts that make sense on their own.
+Open a Figma file with every colour, space and font size in one long list, and it is hard to know where to look. Variable collections split that list into parts that make sense on their own.
 
 They also decide what switches together. A mode belongs to one collection, so everything in the collection changes when you change the mode. Colours that change between light and dark belong in one collection, and sizes that change between desktop and mobile belong in another. Then you can switch the colours and leave the sizes alone.
 

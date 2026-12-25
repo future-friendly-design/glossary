@@ -15,6 +15,11 @@ related:
   - mode
   - variable-collection
   - figma-variable
+  - extended-collection
+child_of: design-system
+contrasts_with:
+  - extended-collection
+  - mode
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

@@ -18,6 +18,7 @@ related:
   - component
   - component-property
   - variant
+child_of: component
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

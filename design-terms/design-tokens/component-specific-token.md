@@ -7,6 +7,7 @@ level: intermediate
 depth: deep
 summary: "When it comes to describing token structure (also known as token architecture), component-specific tokens are the last tier, the tokens that tell the system where and when to use your decision tokens."
 related: [token-structure, option-token, decision-token, alias-token, design-token, component, breaking-change, theme]
+child_of: token-structure
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24
@@ -39,7 +40,7 @@ Once you build components styled with tokens from the decisions you've made, you
 
 The big benefit is that the name does not change. The name tells the system which component, [interaction state](../design-systems/interaction-state.md) and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>2</sup> A [brand](brand.md) or another [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to change the code by hand. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference.
 
-In the paint store story on [Token structure](token-structure.md), component-specific tokens are the heart drawn on the wall and on the paint can, so the people doing the painting know exactly what goes where.
+[Token structure](token-structure.md) compares the three tiers to painting a room. In that story, component-specific tokens are the heart drawn on the wall and on the paint can, so the people doing the painting know exactly what goes where.
 
 ### Examples
 
@@ -55,7 +56,7 @@ A component-specific token doesn't have to belong to only one component. If you 
 
 ### Also called
 
-You may also see component token.<sup>3</sup> Adobe's design system, Spectrum, says component-specific tokens.<sup>4</sup>
+You may also see component token.<sup>3</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), says component-specific tokens.<sup>4</sup>
 
 "Component" can also be confusing here. In the context of design tokens, it does not always mean what a developer means by a component.<sup>5</sup>
 
