@@ -95,7 +95,7 @@ Be sure to consider the language-specific requirements, known as the [orthograph
 
 In code, declaring the language or script does not set the text direction. A `lang="ar"` attribute, even one carrying a script subtag such as `-Arab`, has no effect on how the text is ordered, and the browser will not infer direction from the content. A script gives its [characters](../../programming-terms/text-in-software/character.md) an inherent direction, but the base direction of an element, the setting that makes bidirectional text resolve correctly, is something a developer declares on purpose. Leave it unset and right-to-left text can lay out left to right and align to the wrong edge.<sup>3</sup>
 
-On the web you set base direction with the HTML `dir` attribute or the CSS `direction` property.
+On the web you set base direction with the HTML `dir` attribute, not the CSS `direction` property.
 
 Base direction is what makes mixed text (like an English brand name in an Arabic sentence) come out right. When one line holds both right-to-left and left-to-right text, the [Unicode](../../programming-terms/text-in-software/unicode.md) Bidirectional Algorithm uses the base direction to work out the visual order and to resolve neutral characters like spaces and punctuation that fall between the two directions.<sup>4</sup>
 
@@ -105,7 +105,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 ### In practice
 
-* **Set base direction explicitly, do not rely on the language:** use the HTML `dir` attribute (or `dir="auto"` for content whose direction you do not know) or the CSS `direction` property. A `lang` attribute, even with a script subtag, does not set direction. The mixed-direction case is [bidirectional text](bidirectional-text.md).
+* **Set base direction explicitly, do not rely on the language:** use the HTML `dir` attribute (or `dir="auto"` for content whose direction you do not know), not the CSS `direction` property. A `lang` attribute, even with a script subtag, does not set direction. The mixed-direction case is [bidirectional text](bidirectional-text.md).
 * **Build layouts with logical CSS properties:** properties like `margin-inline` and `text-align: start` follow the text's direction instead of being pinned to the left or right edge, so one layout flips correctly between left to right and right to left.<sup>6</sup>
 * **Test every direction you support with real content:** include a right-to-left paragraph with an embedded left-to-right run such as a brand name or a URL, and if you support vertical text, test the whole component in `writing-mode: vertical-rl`, not just the body copy. Confirm right-to-left and vertical behaviour with readers of those languages.
 
