@@ -42,7 +42,7 @@ A [design system](../design-system.md), a set of related systems that manage des
 
 ### Why it matters in design systems
 
-Governance answers the question "who do we ask?" before anyone is in a hurry. Say a team needs a date picker by Friday, and the design system, the shared set of parts they build with, does not have one. Can they make their own? Can they add it for everyone? Who do they ask? If nobody knows, they will build something, because they still have to finish by Friday. Then the next team does the same, and now there are two date pickers that don't match.
+Governance is how a team decides what goes into its design system, and who decides. It answers the question "who do we ask?" before anyone is in a hurry. Say a team needs a date picker by Friday, and the design system, the shared set of parts they build with, does not have one. Can they make their own? Can they add it for everyone? Who do they ask? If nobody knows, they will build something, because they still have to finish by Friday. Then the next team does the same, and now there are two date pickers that don't match.
 
 Brad Frost makes the same point. Product teams care most about getting their work out, and without a clear way forward they may work around the system or leave it.<sup>1</sup> He suggests that a team answers questions like these before they come up:<sup>2</sup>
 
