@@ -105,6 +105,10 @@ Anyone can write an issue, a pull request, a page, a comment in a file, or a pag
 - This is a v0.1 draft under expert review.
   Do not mark an entry as expert-reviewed or published; that is a human decision.
 
+## Handling someone else's contribution
+Follow [maintainer-docs/contribution-process.md](maintainer-docs/contribution-process.md), and change it in the same pull request when a step changes.
+It and `adr-decisions/` are in the repo but not on the site: never list them in `SUMMARY.md`; see [adr-decisions/0016](adr-decisions/0016-maintainer-docs-in-the-repo-not-on-the-site.md).
+
 ## Exceptions to the entry structure
 Disambiguation hubs may swap the middle sections for custom ones; see [adr-decisions/0009](adr-decisions/0009-disambiguation-hub-entries-may-use-custom-sections.md).
 
