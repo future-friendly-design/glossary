@@ -39,7 +39,7 @@ Once you build components styled with tokens from the decisions you've made, you
 
 The big benefit is that the name does not change. The name tells the system which component, [interaction state](../design-systems/interaction-state.md) and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>2</sup> A [brand](brand.md) or another [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to change the code by hand. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference.
 
-[Token structure](token-structure.md) compares all this to painting a room. In that story, component-specific tokens are the heart drawn on the wall and on the paint can, so the people doing the painting know exactly what goes where.
+[Token structure](token-structure.md) compares the three tiers to painting a room. In that story, component-specific tokens are the heart drawn on the wall and on the paint can, so the people doing the painting know exactly what goes where.
 
 ### Examples
 

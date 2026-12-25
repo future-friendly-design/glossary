@@ -39,7 +39,7 @@ When you work on a project, these are the options you have to choose from.<sup>1
 
 If you have worked in design systems for any length of time, you probably have a secret file of all the colour palettes you have ever fallen in love with, and you like to hoard them. The option tier is where a full set like that can sit, so you keep an index of all the options you have to choose from. Not everybody needs access to them. The primitives and the options are for the design system people, who need to know where the actual hard-coded values live.
 
-[Token structure](token-structure.md) compares all this to painting a room. In that story, option tokens are the wall of paint palettes at the store.
+[Token structure](token-structure.md) compares the three tiers to painting a room. In that story, option tokens are the wall of paint palettes at the store.
 
 ### Examples
 
