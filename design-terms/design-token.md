@@ -83,7 +83,7 @@ Treating a design token and a Figma variable as the same thing. A design token d
 
 A design token is a way of capturing and expressing your design decisions, written in a common language that engineers can transform, or turn into, whatever programming language they want. Designers and engineers then share a common language they can use in any tool and technology they choose, and the code becomes the [source of truth](source-of-truth.md), the one place everyone trusts for the current answer. Designers don't have to write code to produce engineer-ready code, and engineers can build components with tokens shared with designers.
 
-This token comes from Future Friendly UI, Sam Gordashko's design system.
+The token in this table comes from Future Friendly UI, Sam Gordashko's design system.
 
 | Part | In this token |
 | --- | --- |
@@ -97,7 +97,7 @@ The name reads from the widest group to the narrowest: `colors` for the kind of 
 To try this in your own system, start here.
 
 * **Name with care.** The name is how a person, a tool or an agent (software that does tasks for you) finds the decision, so agree on it with the people who will use it.
-* **Record why, not only what.** Tokens describe what the design decision is, but not why it was made.<sup>15</sup> Why you chose it over something else belongs in an [architecture decision record](architecture-decision-record.md), a short note of a decision and its reasons.
+* **Record why, not only what.** A token can say what a decision is for. It does not hold the reasoning behind it.<sup>15</sup> Why you chose it over something else belongs in an [architecture decision record](architecture-decision-record.md), a short note of a decision and its reasons.
 * **Keep the source of truth in code.** Bring the tokens into design tools through an import, a plugin or an automation, so a change is made once and travels to everyone.
 
 ***

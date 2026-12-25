@@ -49,12 +49,12 @@ A component is also something people can talk about. In a [design system](design
 
 ### How teams do it
 
-These teams and tools all have components. They draw the line in different places.
+These teams, tools and guides all describe components. They draw the line in different places.
 
 | Who | What counts as a component |
 | --- | --- |
 | [GOV.UK Design System](https://design-system.service.gov.uk/components/), by the UK government | A reusable part of an interface.<sup>1</sup> A solution for a whole task or page is a [pattern](https://design-system.service.gov.uk/patterns/) instead<sup>2</sup> |
-| [components.build](https://www.components.build/definitions), a published guide to building them | Only a piece that has styling.<sup>3</sup> It calls an unstyled piece a primitive<sup>4</sup> |
+| [components.build](https://www.components.build/definitions), a published guide to building them | A piece that comes with styling.<sup>3</sup> It calls an unstyled piece a primitive<sup>4</sup> |
 | [Base UI](https://base-ui.com/react/overview/about), a library of code | Pieces with no styling at all. Each team adds its own<sup>5</sup> |
 | [Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma), a design tool | Almost anything you want to reuse, such as a button, an icon or a layout<sup>6</sup> |
 

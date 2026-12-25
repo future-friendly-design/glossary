@@ -51,7 +51,7 @@ With a token type, a [design system](../design-system.md), the set of related sy
 
 ### How teams do it
 
-Teams record the kind of value in different places. Some put it in the name, and some leave it out of the name.
+The format records the kind of value in the type. Some teams also put it in the name, and some leave it out of the name.
 
 | Who | Where the kind is recorded | An example |
 | --- | --- | --- |

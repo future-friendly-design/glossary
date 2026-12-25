@@ -53,7 +53,7 @@ It is easy to think theming only means light and dark. It can be a lot more than
 
 ### How teams do it
 
-These design systems and tools all have themes. They count different things as one.
+These design systems and tools all have themes. They count different things as a theme.
 
 | Who | What a theme is there | What can be a theme |
 | --- | --- | --- |

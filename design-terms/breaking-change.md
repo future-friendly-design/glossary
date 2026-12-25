@@ -44,7 +44,7 @@ Teams draw the line in different places, so what counts as a breaking change in 
 
 ### Why it matters in design systems
 
-If a friend changes their phone number and doesn't tell you, your next call doesn't reach them. Nothing is wrong with your phone. The number you saved no longer leads anywhere. A breaking change does the same thing to code. It is an update that a person has to do some work for, or something stops working.
+If a friend changes their phone number and doesn't tell you, your next call doesn't reach them. Nothing is wrong with your phone. The number you saved no longer leads anywhere. A breaking change does the same thing to code. It is an update that a person has to do some work for, or something stops working as it should.
 
 Say a [design system](design-system.md), the set of related systems that manage a team's design decisions, has a colour called `sky`, and somebody renames it `ocean`. The website still asks for `sky`. That name no longer leads anywhere, so the colour is gone from every page that used it, and a developer has to change the code on each one. That is a breaking change. If the name had stayed the same and only the shade had changed, the new shade could have arrived on its own.
 

@@ -46,7 +46,7 @@ Each decision is written down as a [design token](../design-token.md), and cross
 
 A [design system](../design-system.md), the set of related systems that manage a team's design decisions, can have hundreds of design tokens. Each one is a design decision written down with a name, such as a colour or a size. Without a token structure, they all sit in one long list: every colour you could choose, the colours your team did choose, and the ones made for a single button. It becomes very overwhelming. A designer looking for a background colour has to guess, and two people can pick two different ones.
 
-A token structure, also called token architecture, sorts the design tokens into tiers, or levels. Say your [brand](brand.md) colour is green. One tier holds every green you could use, such as `green-500`. The next tier holds what your team decided, such as a token called `main-action`. It is for the background of the main buttons, and it takes its colour from `green-500`. (These names are made up.)
+A token structure, also called token architecture, sorts the design tokens into tiers, or levels. Say your [brand](brand.md) colour is green. One tier holds every green you could use, such as `green-500`. The next tier holds what your team decided, such as a token called `main-action`. That token is for the background of the main buttons, and it takes its colour from `green-500`. (These names are made up.)
 
 Sorting design tokens this way helps a design system in three ways.
 
@@ -108,7 +108,7 @@ The palettes in the store are your option tokens. The marked paints are your dec
 | Decision token | `mode-color.neutral.on-theme.solid-standard-styling.container` | `{brand-identity.colors.light.neutral.12}` in the light theme |
 | Component-specific token | `action.button.neutral.strong.hover.root.background-color` | `{mode-color.neutral.on-theme.solid-standard-styling.container}` |
 
-Read the last name one part at a time. `action` is the group of [components](../component.md), `button` is the component, `neutral` is the variation, `strong` is how much it stands out, `hover` is the moment the pointer is over it, `root` is the button's outer part, and `background-color` is what gets coloured. In the decision token's name, `mode-color` is the set of colours that change between light and dark, `neutral` is the greys, `on-theme` means it is used on the theme's usual background, `solid-standard-styling` is a solid fill at standard strength, and `container` is the shape being filled.
+Read the last name one part at a time. `action` is the group of [components](../component.md), `button` is the component, `neutral` is the variation, which here is the grey family of colours, `strong` is how much it stands out, `hover` is the moment the pointer is over it, `root` is the button's outer part, and `background-color` is what gets coloured. In the decision token's name, `mode-color` is the set of colours that change between light and dark, `neutral` is the greys, `on-theme` means it is used on the theme's usual background, `solid-standard-styling` is a solid fill at standard strength, and `container` is the shape being filled.
 
 In the dark theme, the decision token references the dark neutral instead, and the chain ends at `colors.dark.gray.12`, which is `#eeeeee`. The button's token does not change at all. In this system the first tier has two steps, the primitive and the brand's choice, which is one way the three tiers are a simplification.
 
