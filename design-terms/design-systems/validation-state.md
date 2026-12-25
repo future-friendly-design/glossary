@@ -65,7 +65,7 @@ The words can mean something else on another component. A field moves to `succes
 
 ### Also called
 
-Error state is the name you will see most. IBM's Carbon uses it for a field whose input is invalid, with a red border, an icon and a message,<sup>2</sup> and keeps warning for a condition that might not be an error but can cause problems.<sup>3</sup> `invalid` is the better name for the state, because it describes the information that was entered. The error is the message you show about it.
+Many people say error state. IBM's Carbon uses it for a field whose input is invalid, with a red border, an icon and a message,<sup>2</sup> and keeps warning for a condition that might not be an error but can cause problems.<sup>3</sup> `invalid` is the better name for the state, because it describes the information that was entered. The error is the message you show about it.
 
 It is also closer to code. WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has `aria-invalid`.<sup>4</sup> CSS, the language that styles web pages, has `:user-invalid`, which waits until the person has interacted with the field.<sup>5</sup>
 

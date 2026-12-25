@@ -81,7 +81,7 @@ Not every square in the grid is real. A disabled menu cannot be open, so nobody 
 
 ### Also called
 
-You may also read interactive states. IBM's Carbon uses that name for a wider group that includes error and warning,<sup>1</sup> which this glossary calls validation states. In CSS, the language that styles web pages, a state is often reached with a pseudo-class, a keyword such as `:hover` that picks out an element in a specific state.<sup>2</sup>
+You may also read component states, button states or interactive states. IBM's Carbon uses that name for a wider group that includes error and warning,<sup>1</sup> which this glossary calls validation states. In CSS, the language that styles web pages, a state is often reached with a pseudo-class, a keyword such as `:hover` that picks out an element in a specific state.<sup>2</sup>
 
 The names of the states vary more than the name of the group:
 
@@ -89,21 +89,21 @@ The names of the states vary more than the name of the group:
 | --- | --- | --- |
 | `rest` | default, enabled | Nielsen Norman Group says enabled, and notes that it is sometimes called default.<sup>3</sup> "Default" can be wrong, because some components start out inactive |
 | `active` | pressed | CSS uses `:active` while something is being activated,<sup>4</sup> and other teams call that moment pressed.<sup>5</sup> In Future Friendly UI, `pressed` is saved for a toggle button that is switched on |
-| `inactive` | disabled | The Web Content Accessibility Guidelines use inactive for a control that cannot be used, and give a disabled one as the example<sup>6</sup> |
+| `inactive` | disabled | The Web Content Accessibility Guidelines use inactive for a control that cannot be used, and give a disabled one as the example.<sup>6</sup> That is a wider meaning than `inactive` has in this example |
 
-If your developers' framework already says "default", using the same word is fine. Keep it for that one meaning.
+If the framework your developers use, the ready-made code they build on, already says "default", using the same word is fine. Keep it for that one meaning.
 
 ### Common mistake
 
 Putting focus in the same list as the other states: rest, hover, focused, pressed, disabled. Focus means that the keyboard is on this component right now, and a focus indicator is the visible outline that shows it. Someone can press Tab to reach a button while their mouse is sitting on top of it, so it is focused and hovered together. You can press it while it is focused too. If focus is one more item in the list, you can only choose one of them.
 
-Make it a separate on or off setting instead, so it combines with the others. That is closer to code, where `:focus-visible` applies whenever the browser decides that focus should be shown.<sup>7</sup> [Accessibility](accessibility.md), which is about whether people with disabilities can use what you make, has a requirement for it.
+Make it a separate on or off setting instead, so it combines with the others. That is closer to code, where `:focus-visible` applies whenever the browser decides that focus should be shown.<sup>7</sup> The web's accessibility standard requires that the focus indicator can be seen, and [Accessibility](accessibility.md), the page about making things that people with disabilities can use, has the details.
 
 ### In practice
 
 * **Ask which states are real.** Before you name anything, sit down with the people who build the component and ask what it can do. You will find states you missed, and a few you can drop.
 * **Choose a word and use it everywhere.** "Hover", "hovered" and "hovering" in three components are three names for one thing. Whatever your words are, write them down so you can stay consistent.
-* **Think twice before you disable something.** In HTML, the language web pages are written in, the `disabled` attribute means the control cannot be focused.<sup>8</sup> W3C's guide for people who build components warns that people who use a screen reader, software that reads the screen aloud, are then far less likely to discover it.<sup>9</sup> When someone needs to know why a button is not available, let them reach it.
+* **Think twice before you disable something.** In HTML, the language web pages are written in, the `disabled` attribute, a setting written in the code, means the control cannot be focused.<sup>8</sup> W3C's guide for people who build components warns that people who use a screen reader, software that reads the screen aloud, are then far less likely to discover it.<sup>9</sup> When someone needs to know why a button is not available, let them reach it.
 
 ***
 
@@ -123,7 +123,7 @@ Make it a separate on or off setting instead, so it combines with the others. Th
 3. "The enabled state, also sometimes called the default state, indicates that the button can be pressed or otherwise interacted with." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
 4. "The :active CSS pseudo-class represents an element (such as a button) that is being activated by the user." - :active, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:active](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)
 5. "The pressed state indicates that the user has tapped or clicked a button." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
-6. "User Interface Components that are not available for user interaction (e.g., a disabled control in HTML) are not required to meet contrast requirements." - Understanding Success Criterion 1.4.3: Contrast (Minimum), W3C (an explanation, not a requirement) [https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+6. "User Interface Components that are not available for user interaction (e.g., a disabled control in HTML) are not required to meet contrast requirements." and "An inactive user interface component is visible but not currently operable." - Understanding Success Criterion 1.4.3: Contrast (Minimum), W3C (an explanation, not a requirement) [https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 7. "The :focus-visible pseudo-class applies while an element matches the :focus pseudo-class and the UA (User Agent) determines via heuristics that the focus should be made evident on the element." - :focus-visible, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible)
 8. "The Boolean disabled attribute, when present, makes the element not mutable, focusable, or even submitted with the form." - HTML attribute: disabled, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled)
 9. "However, screen reader users are far less likely to discover disabled elements that are not focusable because moving focus is one of their primary methods of discovery." - Developing a Keyboard Interface, ARIA Authoring Practices Guide, W3C (advice) [https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/)
