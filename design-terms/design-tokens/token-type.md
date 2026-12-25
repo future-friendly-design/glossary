@@ -44,7 +44,7 @@ One hex code, a short code for a colour, could end up in many places. If its typ
 
 A token started with only a name and a value,<sup>1</sup> which is very similar to a CSS variable, a named value in the language that styles web pages. The type came later, along with the description, which is optional.
 
-Back then, the name had to say what the token was for. When you have hundreds or thousands of tokens sitting in front of a developer, they need a way to organize them. So the best practice was to put `color` at the beginning of the name, so people and tools could sort and group all the colour tokens together.<sup>2</sup> That is why, in older systems, all the colours start with the word `color`, and you can't really tell from the name where any of them live.
+Back then, the name had to say something about the type of thing you were using it for. When you have hundreds or thousands of tokens sitting in front of a developer, they need a way to organize them. So the best practice was to put `color` at the beginning of the name, so people and tools could sort and group all the colour tokens together.<sup>2</sup> That is why, in older systems, all the colours start with the word `color`, and you can't really tell from the name where any of them live.
 
 Now that the type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>3</sup> The name can still allude to it (hint at it).
 
@@ -62,34 +62,34 @@ This is a selection of types from Future Friendly UI, Sam Gordashko's design sys
 | `dimension` | `dimension.stroke-width.standard`, `1px` | a size or distance, here the thickness of a border |
 | `number` | `brand-calculated.line-heights.label-md-comfortable`, `1.2858` | a plain number, here a [line height](../typography/line-height.md) |
 | `fontFamily` | `typeface.font-families.inter` | which [typeface](../../programming-terms/fonts/typeface.md) is used |
-| `fontWeight` | `typeface.font-weights.inter-600-semibold` | the [font weight](../../programming-terms/fonts/font-weight.md), how thick or thin the letters are |
+| `fontWeight` | `typeface.font-weights.inter-600-semibold` | the [font weight](../../programming-terms/fonts/font-weight.md), how thick the strokes of a font are |
 | `shadow` | `elevation.small-container.on-theme.standard` | the shadow that lifts a small panel off the page |
 
 Look at `dimension` and `number`. A `dimension` token is a numeric value that also has a unit attached to it, such as `px` for pixels.<sup>8</sup> A `number` token has no unit,<sup>9</sup> so this line height of `1.2858` means about 1.29 times the size of the text.
 
-Types such as `shadow` bundle several values into one decision. These make a [composite token](composite-token.md).
+Types such as `shadow` bundle several values into one decision. These make a [composite token](composite-token.md).<sup>10</sup>
 
 ### Also called
 
-In a token file the type is labelled `$type`. The format describes a type as a predefined categorization of the token's value,<sup>10</sup> so you can think of it as the token's category, picked from a set list.
+In a token file the type is labelled `$type`. The format describes a type as a predefined categorization of the token's value,<sup>11</sup> so you can think of it as the token's category, picked from a set list.
 
-Watch the word category, though. The format also uses it for a group, the folder-like set that tokens are sorted into.<sup>11</sup> A group is named by your team, and a type comes from the format.
+Watch the word category, though. The format also uses it for a group, the folder-like set that tokens are sorted into.<sup>12</sup> A group is named by your team, and a type comes from the format.
 
 ### Common mistake
 
-Still putting the type at the front of every name because older systems had to. It costs you the start of the name, the most useful space. Let the type do the sorting, and use the start of the name for where the decision sits in your system.
+Still putting the type at the front of every name because older systems had to. It costs you the start of the name, the most useful space. Let the type do the sorting, and use the start of the name for where the decision sits in your system. [Option tokens](option-token.md) can still start with the property, such as `colors` or `dimension`.
 
 ### In practice
 
 * **Set the type on purpose.** A wrong type gets a token offered in the wrong places.
 * **Choose `dimension` or `number` by the unit.** If the value needs `px` or `rem` to make sense, it is a `dimension`. If it is a bare number, such as a line height multiplier, it is a `number`.
-* **Plan a rename before dropping old prefixes.** Taking `color` off the front of existing names renames them, so agree on it with your developers first.
+* **Plan a rename before dropping old prefixes.** Taking `color` off the front of names that are already in use renames them, so agree on it with your developers first.
 
 ***
 
 ### Related terms and mentions
 
-[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 
@@ -107,5 +107,6 @@ Still putting the type at the front of every name because older systems had to. 
 7. "A token's type can be specified by the optional $type property." - Design Tokens Format Module 2025.10, 5.2.2 Type [https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type](https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type)
 8. "The value MUST be an object containing a numeric value (integer or floating-point) and unit of measurement ("px" or "rem")." - Design Tokens Format Module 2025.10, 8.2 Dimension (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
 9. "Example uses for number tokens are gradient stop positions or unitless line heights." - Design Tokens Format Module 2025.10, 8.7 Number [https://www.designtokens.org/tr/2025.10/format/#x8-7-number](https://www.designtokens.org/tr/2025.10/format/#x8-7-number)
-10. "A token's type is a predefined categorization applied to the token's value." - Design Tokens Format Module 2025.10, 3.6 Type [https://www.designtokens.org/tr/2025.10/format/#x3-6-type](https://www.designtokens.org/tr/2025.10/format/#x3-6-type)
-11. "A group is a set of tokens belonging to a specific category." - Design Tokens Format Module 2025.10, 3.7 Group [https://www.designtokens.org/tr/2025.10/format/#x3-7-group](https://www.designtokens.org/tr/2025.10/format/#x3-7-group)
+10. "Shadow styles are therefore combinations of values that follow a pre-defined structure. In other words, shadow styles are themselves a type. Types like this are called composite types." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
+11. "A token's type is a predefined categorization applied to the token's value." - Design Tokens Format Module 2025.10, 3.6 Type [https://www.designtokens.org/tr/2025.10/format/#x3-6-type](https://www.designtokens.org/tr/2025.10/format/#x3-6-type)
+12. "A group is a set of tokens belonging to a specific category." - Design Tokens Format Module 2025.10, 3.7 Group [https://www.designtokens.org/tr/2025.10/format/#x3-7-group](https://www.designtokens.org/tr/2025.10/format/#x3-7-group)

@@ -68,11 +68,11 @@ This token comes from Future Friendly UI, Sam Gordashko's design system.
 
 You can tell who, what, where, when, why and how just by looking at the name and nothing else.
 
-The name can look different in code, because a translation tool, which turns token data from one format into another,<sup>5</sup> rewrites it. All token names are modified on the way, according to the engineering preferences.<sup>6</sup> The most common changes are to casing and punctuation, to flatten them (squash the groups into one string), to add or remove prefixes (extra words at the front), and to remove designer-specific words.<sup>7</sup> For CSS, the language that styles web pages, the switch token could become `--form-switch-checked-rest-root-background-color`.
+The name can look different in code, because a translation tool, which turns token data from one format into another,<sup>5</sup> rewrites it. All token names are modified on the way, according to the engineering preferences.<sup>6</sup> The most common changes are to capital letters and punctuation, to flatten them (squash the group names and the token's name into one piece of text), to add or remove prefixes (extra words at the front), and to remove designer-specific words.<sup>7</sup> For CSS, the language that styles web pages, the switch token could become `--form-switch-checked-rest-root-background-color`.
 
 ### Also called
 
-Token path, or just path, is what the format calls the group names and the token's name joined by periods.<sup>8</sup> The two uses of "name" collide here. When most people say "token name", they mean the whole string, like the switch name above. In the format, the name is only the label on the token itself,<sup>9</sup> which here is `background-color`. The same name can be used in different groups.<sup>10</sup>
+Token path, or just path, is what the format calls the group names and the token's name joined by periods.<sup>8</sup> The two uses of "name" collide here. When most people say "token name", they mean the whole thing, like the switch name above. In the format, the name is only the label on the token itself,<sup>9</sup> which here is `background-color`. The same name can be used in different groups.<sup>10</sup>
 
 ### Common mistake
 

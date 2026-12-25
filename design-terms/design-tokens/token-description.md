@@ -51,7 +51,7 @@ A description only helps when it says something that a person or an agent needs 
 
 ### Examples
 
-These come from Future Friendly UI, Sam Gordashko's [design system](../design-system.md), a set of related systems that manage shared design decisions. The descriptions are quoted exactly as stored, with US spelling.
+These come from Future Friendly UI, Sam Gordashko's [design system](../design-system.md), a set of related systems that manage shared design decisions. The descriptions are quoted exactly as stored.
 
 | Token name | Its description |
 | --- | --- |
@@ -60,15 +60,15 @@ These come from Future Friendly UI, Sam Gordashko's [design system](../design-sy
 | `elevation.small-container.on-theme.standard` | "Ideal amount of visual lift for small panel components that overlay the UI, such as a menu, hover card, tooltip, or popover." |
 | `colors.light.gray.12` | none |
 
-The first two are both border thicknesses. The numbers alone don't tell you when to pick the thicker one, and the descriptions do. The third says which [components](../component.md), the parts you reuse such as a menu, the shadow is meant for. The last one is an [option token](option-token.md), one of all the colours there are to choose from, and it has nothing extra to say.
+The first two are both border thicknesses. One is `1px` and the other is `4px`. The numbers alone don't tell you when to pick the thicker one, and the descriptions do. The third says which [components](../component.md), the parts you reuse such as a menu, the shadow is meant for. The last one is an [option token](option-token.md), one of all the colours there are to choose from, and it has nothing extra to say.
 
 ### Also called
 
-In a token file, a description is labelled `$description`. You will mostly hear it called a description, or a design token description. It is not the same as a code comment, although a tool may turn it into one.
+In a token file, a description is labelled `$description`. People call it a description, or a design token description. It is not the same as a code comment, although a tool may turn it into one.
 
 ### Common mistake
 
-Repeating the name or the value in the description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a [decision token](decision-token.md), a token for how you intend something to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as dark mode. A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
+Repeating the name or the value in the description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as dark mode. A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
 
 ### In practice
 
