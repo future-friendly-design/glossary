@@ -1,0 +1,39 @@
+name: Report a correction
+description: Something in an entry is wrong, missing or unclear.
+title: "Correction: "
+labels: [documentation]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. Short answers are fine, and your English does not need to be perfect. This form is public, so please leave out private details.
+  - type: input
+    id: term
+    attributes:
+      label: Which term or page?
+      placeholder: Line height
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, missing or unclear?
+      description: Copy the words from the page if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it say?
+      description: Leave this empty if you are not sure.
+  - type: textarea
+    id: source
+    attributes:
+      label: Where can we check this?
+      description: A link, a book, or your own experience, such as "I read and write this script every day".
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Would you like to be credited?
+      description: Tell us how to name you. Leave this empty if you would rather not be named.

@@ -47,3 +47,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0010. Term relationships: Parent/Child is the nesting hierarchy; Groupings are faceted views](0010-term-relationships-is-a-tree-vs-faceted-groupings.md)
 - [0011. Linguistic clusters move into dedicated sub-sections; the main glossary stays design-systems-scoped](0011-linguistic-clusters-as-dedicated-sections.md)
 - [0012. A GitHub Action checks that a new entry is joined up to the rest of the glossary](0012-check-new-entries-with-a-github-action.md)
+- [0013. A second GitHub check looks for unsafe or hidden content in contributions](0013-check-contributions-for-unsafe-content.md)

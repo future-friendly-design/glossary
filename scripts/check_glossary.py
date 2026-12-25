@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that every glossary entry is well formed and joined up to the rest of the glossary.
 
-Run from the repo root; it needs Python 3.9 or later with PyYAML:
+Run from the repo root; it needs Python 3.10 or later and the packages in scripts/requirements.txt:
 
     python3 scripts/check_glossary.py
 
@@ -12,6 +12,7 @@ GitHub runs it on every pull request and on every change to main
 What it checks:
 - Every page: relative links lead to a real file, and no [[wiki-links]] are left.
 - Every entry: the frontmatter parses, with no field twice, and the slug is the filename and is used once.
+- Every entry: the closing sections are there, and Definition (see UNFINISHED; a topic overview has its own sections).
 - Every entry: each `related` and `tags` slug has an entry (see TAGS_WITHOUT_ENTRY).
 - Every entry and landing page: listed in SUMMARY.md, once.
 - Every entry in a topic folder: listed in SUMMARY.md under that folder's section.
@@ -37,6 +38,9 @@ import yaml
 TAGS_WITHOUT_ENTRY = {"writing-systems-scripts", "shaping-layout", "language-linguistics", "i18n-engineering"}
 # `related` slugs known to have no entry: (page, slug).
 RELATED_WITHOUT_ENTRY = {("terms/reference-sources.md", "i18n-engineering")}
+# Placeholder pages, still to be written. Remove one when its entry is written.
+UNFINISHED = {"design-terms/design-tokens/pure-alias.md"}
+SECTIONS = ("## Definition", "### Related terms and mentions", "### Further reading", "### Sources")
 # The section's text, up to the next heading. GitBook can leave "&#x20;" or an <a> anchor after a heading.
 RELATED_SECTION = re.compile(r"^#{2,3} Related terms and mentions(?:[ \t]|&#x20;|<a\b.*?</a>)*$(.*?)(?=^#{1,6} |\Z)", re.M | re.S)
 
@@ -58,6 +62,11 @@ def list_files():
     if out.returncode:
         sys.exit("git could not list the files: run this from the glossary repo root")
     return {f for f in out.stdout.decode("utf-8").split("\0") if f and os.path.isfile(f)}
+
+
+def printable(line):
+    """One line of output. A pull request chooses its file names and text, and GitHub obeys some printed lines."""
+    return re.sub(r"[\x00-\x1f\x7f\x85\u2028\u2029]+", " ", line).replace("##[", "# #[")
 
 
 def without_code(text):
@@ -130,6 +139,10 @@ def check(files):
         by_slug[slug] = p
 
     for p, data in entries.items():
+        if p not in UNFINISHED and data.get("entry_type") != "overview":
+            for heading in SECTIONS:
+                if not re.search(rf"^{heading}(?:[ \t]|&#x20;|<a\b.*?</a>)*$", body[p], re.M):
+                    fails.append(f"{p}: add the section {heading!r}")
         for field in ("related", "tags"):
             for slug in as_list(data.get(field)):
                 if not isinstance(slug, str):
@@ -210,11 +223,11 @@ def main():
         sys.exit("no entries found: run this from the repo root")
     if args.link_backs_warn:
         for line in link_backs:
-            print("reminder:", line)
+            print("reminder:", printable(line))
     else:
         fails += link_backs
     for line in fails:
-        print("PROBLEM:", line)
+        print("PROBLEM:", printable(line))
     print(f"{entries} entries and {pages} pages checked, {len(fails)} problems")
     sys.exit(1 if fails else 0)
 

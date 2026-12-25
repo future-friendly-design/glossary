@@ -1,0 +1,13 @@
+# Everyone who has agreed to be credited by name in CONTRIBUTORS.md.
+# Add yourself in your pull request, or ask us to. Leave yourself out if you would rather not be named.
+#
+#   id:    your name in lowercase with hyphens; use the same id under `contributors` in each entry you worked on
+#   name:  how you want to be named; a nickname is fine
+#   role:  maintainer | contributor | reviewer
+#   link:  optional, one web page of yours, starting with https://
+#
+# After a change here, run: python3 scripts/update_contributors.py
+people:
+  - id: sam-gordashko
+    name: Sam Gordashko, Future Friendly Designs Inc.
+    role: maintainer

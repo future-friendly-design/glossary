@@ -11,13 +11,21 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 2 # the change and what it is compared with
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
-      - run: pip install PyYAML==6.0.5
+      - run: pip install -r scripts/requirements.txt
       # On main, a missing link-back is only a reminder, because pages saved in GitBook arrive there directly
       - run: python3 scripts/check_glossary.py ${{ github.event_name == 'push' && '--link-backs-warn' || '' }}
+      - if: ${{ !cancelled() }}
+        run: python3 scripts/check_safety.py ${{ github.event_name == 'pull_request' && '--compare HEAD^1' || '' }}
+      - if: ${{ !cancelled() }}
+        run: python3 scripts/update_contributors.py --check
+      - if: ${{ !cancelled() }}
+        run: python3 scripts/test_check_safety.py
