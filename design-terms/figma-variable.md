@@ -42,7 +42,7 @@ It is a way to use a [design token](design-token.md) in Figma, and it is not the
 
 Picture a card drawn in light mode that also has to work in dark mode. With colours typed in by hand, you copy the card and recolour every part. With variables, you apply each one once and switch the frame, and the card changes.
 
-Theme switching is the main super power of variables. A [theme](theme.md) is the styling decisions for a specific context, such as a [brand](design-tokens/brand.md) or a user preference. In Figma, you need variables to switch between themes.<sup>1</sup> You need a Professional, Education, Organization, Government or Enterprise plan to use modes.<sup>2</sup> If your work never needs that, you don't have to start with variables. A [style](design-systems/style.md), a set of properties you save and reuse, may be enough.
+Theme switching is the main super power of variables. A [theme](theme.md) is the styling decisions for a specific context, such as a [brand](design-tokens/brand.md) or a user preference. In Figma, you need variables to switch between themes.<sup>1</sup> You need a Professional, Education, Organization, Government or Enterprise plan to use modes.<sup>2</sup> If your work never needs to switch themes, you don't have to start with variables. A [style](design-systems/style.md), a set of properties you save and reuse, may be enough.
 
 Figma has six types of variable.<sup>3</sup>
 

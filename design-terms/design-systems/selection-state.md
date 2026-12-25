@@ -65,7 +65,7 @@ Many people say selected state. Developers may not use one word for all of these
 | `aria-checked` | Checkboxes, radio buttons and similar controls<sup>1</sup> |
 | `aria-pressed` | Toggle buttons<sup>2</sup> |
 | `aria-current` | The current item in a set, such as the page you are on<sup>3</sup> |
-| `aria-selected` | The tab that is showing, in a set of tabs, and the selected state of similar controls<sup>4</sup> |
+| `aria-selected` | The tab that is showing, in a set of tabs, and the selected state of various other controls<sup>4</sup> |
 | `aria-expanded` | Whether a group is expanded or collapsed<sup>5</sup> |
 
 Your design file can use other names, as long as you and your developers know which one matches which.
