@@ -18,7 +18,7 @@ related:
 child_of: design-system
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,11 +43,38 @@ A user interface is the part of a product that people see and use, and propertie
 
 You press the same kind of button many times a day, and you expect it to look and work the same way each time. A component is how a team makes that happen. The button is designed and built once, then reused.
 
-For that to work, designers and developers need the same names. The names of a component, its properties and its parts become part of an API, the agreed way one piece of software asks another for something. That agreement is shared with developers, with machines and with agents, which are software that does tasks for you. If a design file says one thing and the code says another, someone has to translate every time.
+Without components, each page gets its own button. One has a slightly different colour, and another doesn't work with a keyboard. When the team finds a problem, it has to be fixed on every page, one at a time. With a component, the team fixes it in one place, and the pages that use the component get the fix when they update.
+
+A component is also something people can talk about. In a [design system](design-system.md), the set of related systems that manage a team's design decisions, designers and developers can use the same name for the same thing, such as "button", and the same names for its settings, such as "small". If the design file says one thing and the code says another, someone has to translate every time.
+
+### How teams do it
+
+These teams and tools all have components. They draw the line in different places.
+
+| Who | What counts as a component |
+| --- | --- |
+| [GOV.UK Design System](https://design-system.service.gov.uk/components/), by the UK government | A reusable part of an interface.<sup>1</sup> A solution for a whole task or page is a [pattern](https://design-system.service.gov.uk/patterns/) instead<sup>2</sup> |
+| [components.build](https://www.components.build/definitions), a published guide to building them | Only a piece that has styling.<sup>3</sup> It calls an unstyled piece a primitive<sup>4</sup> |
+| [Base UI](https://base-ui.com/react/overview/about), a library of code | Pieces with no styling at all. Each team adds its own<sup>5</sup> |
+| [Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma), a design tool | Almost anything you want to reuse, such as a button, an icon or a layout<sup>6</sup> |
+
+### Also called
+
+The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
+
+* **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>7</sup>
+* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>8</sup> molecules are simple groups of them,<sup>9</sup> and organisms are relatively complex components made of those smaller pieces.<sup>10</sup>
+* **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>11</sup> A component does not have to be built with them.
+
+### Common mistake
+
+Naming a component for how it looks. A component called "Pill" is named for its shape, not for what it is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that requires an engineer to manually update the code. Name it for its job instead.
+
+### Future friendly approach to components
+
+**Give the design and the code the same names, and let the decisions flow in from above.** The names of a component, its properties and its parts become part of an API, the agreed way one piece of software asks another for something. That agreement is shared with developers, with machines and with agents, which are software that does tasks for you.
 
 Components also sit at the end of the flow of decisions. They are always getting their information from what is happening above them. A [theme](theme.md), the styling decisions for a context such as a [brand](design-tokens/brand.md), can change a colour, and the component picks it up without being rebuilt. A [component-specific token](design-tokens/component-specific-token.md) is a token that tells the system where and when to use your [decision tokens](design-tokens/decision-token.md), the choices your team has made and named for their intended use.
-
-### Example
 
 This is the `button` component in Future Friendly UI, Sam Gordashko's design system.
 
@@ -63,19 +90,7 @@ The parts are called its [anatomy](design-systems/component-anatomy.md), and the
 
 The rows for colour, how much it stands out and size are choices. A combination of them, such as a small neutral subtle button, is a variation, which is an alternate configuration of the component for a specific use case. [State](design-systems/interaction-state.md) is different. It shows how one variation changes as it is used.
 
-### Also called
-
-The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
-
-* **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>1</sup>
-* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>2</sup> molecules are simple groups of them,<sup>3</sup> and organisms are relatively complex components made of those smaller pieces.<sup>4</sup>
-* **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>5</sup> A component does not have to be built with them.
-
-### Common mistake
-
-Naming a component for how it looks. A component called "Pill" is named for its shape, not for what it is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that requires an engineer to manually update the code. Name it for its job instead.
-
-### In practice
+To try this with your own components, start here.
 
 * **Define each name with an example.** Show a picture of the thing and write what the name means to your team. People can disagree about words, and it is fine as long as everyone knows what you are talking about.
 * **Let code break the tie.** When two names are both reasonable, align with the one in code as much as possible.
@@ -95,8 +110,14 @@ Naming a component for how it looks. A component called "Pill" is named for its 
 
 ### Sources
 
-1. "Components are how something DOES work, inclusive of tradeoffs and constraints realized through a build process. Patterns describe how something SHOULD work" - Nathan Curtis, Patterns ≠ Components [https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8](https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8)
-2. "These atoms include basic HTML elements like form labels, inputs, buttons, and others that can't be broken down any further without ceasing to be functional." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-3. "In interfaces, molecules are relatively simple groups of UI elements functioning together as a unit." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-4. "Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-5. "Web Components is a suite of different technologies allowing you to create reusable custom elements" - Web Components, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Web_components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)
+1. "Components are reusable parts of a user interface." - Components, GOV.UK Design System [https://design-system.service.gov.uk/components/](https://design-system.service.gov.uk/components/)
+2. "Patterns are best practice design solutions for specific user-focused tasks and page types." - Patterns, GOV.UK Design System [https://design-system.service.gov.uk/patterns/](https://design-system.service.gov.uk/patterns/)
+3. "A component is a styled, reusable UI unit that adds visual design to primitives" - Definitions, components.build [https://www.components.build/definitions](https://www.components.build/definitions)
+4. "A primitive (or, unstyled component) is the lowest‑level building block that provides behavior and accessibility without any styling." - Definitions, components.build [https://www.components.build/definitions](https://www.components.build/definitions)
+5. "Base UI components are unstyled, don’t bundle CSS, and don’t prescribe a styling solution." - About Base UI [https://base-ui.com/react/overview/about](https://base-ui.com/react/overview/about)
+6. "These could be a whole range of things like buttons, icons, layouts, and more." - Guide to components in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)
+7. "Components are how something DOES work, inclusive of tradeoffs and constraints realized through a build process. Patterns describe how something SHOULD work" - Nathan Curtis, Patterns ≠ Components [https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8](https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8)
+8. "These atoms include basic HTML elements like form labels, inputs, buttons, and others that can't be broken down any further without ceasing to be functional." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+9. "In interfaces, molecules are relatively simple groups of UI elements functioning together as a unit." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+10. "Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+11. "Web Components is a suite of different technologies allowing you to create reusable custom elements" - Web Components, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Web_components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)

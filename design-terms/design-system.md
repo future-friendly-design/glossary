@@ -21,7 +21,7 @@ contrasts_with:
   - component-library
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors:
   - sam-gordashko
 further_reading:
@@ -39,17 +39,43 @@ A design system is a set of related systems that support an organization's growt
 
 A system is a set of related parts that work together within a specific context to achieve a goal. That makes a design system a system of systems. [Design tokens](design-token.md), [themes](theme.md), [components](component.md), code, [documentation](design-systems/documentation.md) and the way you name things each have parts of their own, and they all have to work together. A design decision is a choice about how something looks or behaves, such as which grey is used for text. A design token writes one of those decisions down, a theme is a set of styling decisions for a specific context, such as a [brand](design-tokens/brand.md), and a component is a reusable piece of the interface, such as a button.
 
+The organization can be a company, and a design system can also be made by one person or by a community.<sup>1</sup>
+
 Three more terms describe how a design system is looked after. A [source of truth](source-of-truth.md) is the place a team trusts for the current version of a decision, an [architecture decision record](architecture-decision-record.md) keeps the reasons behind a decision, and a [breaking change](breaking-change.md) is an update that requires an engineer to manually update the code.
 
 ### Why it matters in design systems
 
-Organizations grow, and a design system is there to support them. There are more people, more products and more screens, and every one of them needs design decisions. Growth like that is linear. To get more out, you put more time, people or money in.
+A design system is a shared set of design decisions, reusable parts and guidance that the people who make a product can all use. It answers questions such as which blue, which button and which words, so that each team doesn't have to answer them again.
 
-Scaling is different. It means doing more to support that growth with the same resources you have now, or even fewer. Design systems are here to enable you to scale. Theming is what unlocks that, especially with components and the code under the hood that supports them. Design tokens are what help you scale the theming.
+Without a design system, every team makes its own. One team builds a button, and another team builds a button that is almost the same. The people using the product notice that things look and work a little differently from page to page. When something has to change, such as a colour that is too hard to read, it has to be found and fixed in every one of those buttons.
+
+With a design system, the button is designed and built once, and every team uses it. A fix reaches all of them. New people can start with what is already there. As there are more products, more screens and more people, the work doesn't have to grow at the same speed, because the decisions that were already made are used again.
+
+### How teams do it
+
+These published design systems hold different things, and they serve different people.
+
+| Design system | What it says it holds | Who makes it or uses it |
+| --- | --- | --- |
+| [Carbon](https://carbondesignsystem.com/getting-started/about-carbon), by IBM | Working code, design tools and resources, guidelines and a community of contributors<sup>2</sup> | IBM made it for its own needs, and anyone can use it<sup>3</sup> |
+| [GOV.UK Design System](https://design-system.service.gov.uk/), by the UK government | Styles, components and patterns<sup>4</sup> | Teams that make government services, so they don't repeat work that is already done<sup>5</sup> |
+| [USWDS](https://designsystem.digital.gov/documentation/getting-started-for-designers/), the U.S. government's design system | Components, design tokens,<sup>6</sup> and design files for two design tools<sup>7</sup> | An open community of government engineers, content specialists and designers<sup>8</sup> |
+
+### Also called
+
+People often use the name of one part for the whole. Nielsen Norman Group describes the design system as the parent, with style guides, pattern libraries and [component libraries](design-systems/component-library.md) as its children.<sup>9</sup> In that group's terms, a component library specifies individual elements of an interface, and a pattern library shows how those elements combine.<sup>10</sup> Even the names of one part vary. Brad Frost writes that pattern libraries are also known as front-end style guides, UI libraries or component libraries.<sup>11</sup> Teams use these words differently, so ask what is included before you compare two of them.
+
+### Common mistake
+
+Thinking that one part is the whole system. A design system is not just the design files, or the code, or the documentation. It is all of those things coming together and working together. A library of components with no agreement on names, no record of the decisions and no link to the code is one part, still waiting for the others. Design systems are often confused with component libraries.<sup>12</sup>
+
+### Future friendly approach to design systems
+
+**See it as a system of systems, and use it to scale.** Organizations grow, and a design system is there to support them. There are more people, more products and more screens, and every one of them needs design decisions. Growth like that is linear. To get more out, you put more time, people or money in.
+
+Scaling is different. It means doing more to support that growth with the same resources you have now, or even fewer. Design systems are here to enable you to scale. In our approach, theming is what unlocks that, especially with components and the code under the hood that supports them. Design tokens are what help you scale the theming.
 
 It also matters who you are designing for. The users of a design system are not only the people who use the finished product. They include anyone who touches the system, what goes into it or what comes out of it.
-
-### Example
 
 Future Friendly UI is Sam Gordashko's design system. These are some of the systems inside it.
 
@@ -62,15 +88,7 @@ Future Friendly UI is Sam Gordashko's design system. These are some of the syste
 
 Each row is a system of its own. Theming, for example, is its own system, with code and other things around it. A change in one row can reach the others, so it helps to see them together.
 
-### Also called
-
-People often use the name of one part for the whole. Nielsen Norman Group describes the design system as the parent, with style guides, pattern libraries and [component libraries](design-systems/component-library.md) as its children.<sup>1</sup> In that group's terms, a component library specifies individual elements of an interface, and a pattern library shows how those elements combine.<sup>2</sup> Even the names of one part vary. Brad Frost writes that pattern libraries are also known as front-end style guides, UI libraries or component libraries.<sup>3</sup> Teams use these words differently, so ask what is included before you compare two of them.
-
-### Common mistake
-
-Thinking that one part is the whole system. A design system is not just the design files, or the code, or the documentation. It is all of those things coming together and working together. A library of components with no agreement on names, no record of the decisions and no link to the code is one part, still waiting for the others. Design systems are often confused with component libraries.<sup>4</sup>
-
-### In practice
+To try this with your own team, start here.
 
 * **Start with what it is not.** In systems thinking, a way of looking at how parts affect each other, saying what something is not is very important to understanding what it is. Ask your team "What is a design system? Wrong answers only." and talk about what comes back.
 * **Decide where it stops.** Your design system may not cover presentation slides, for example. That is okay, as long as it is something you have decided together.
@@ -88,7 +106,15 @@ Thinking that one part is the whole system. A design system is not just the desi
 
 ### Sources
 
-1. "Style guides, pattern libraries, and component libraries are the "children" that collectively make up a larger design system." - Design Systems vs. Style Guides, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-vs-style-guides/](https://www.nngroup.com/articles/design-systems-vs-style-guides/)
-2. "Component libraries specify individual UI elements, while pattern libraries show how those elements combine into larger groupings and layouts." - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
-3. "Pattern libraries, also known as front-end style guides, UI libraries, or component libraries, are quickly becoming a cornerstone of modern interface design." - Brad Frost, Atomic Design, chapter 1 [https://atomicdesign.bradfrost.com/chapter-1/](https://atomicdesign.bradfrost.com/chapter-1/)
-4. "Design systems are often confused with component libraries, but they are much more than a kit of parts." - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
+1. "A design system is made by an individual, team, and/or community." - Nathan Curtis, Defining Design Systems [https://nathanacurtis.substack.com/p/defining-design-systems-6dd4b03e0ff6](https://nathanacurtis.substack.com/p/defining-design-systems-6dd4b03e0ff6)
+2. "it includes working code, design tools and resources, human interface guidelines, and a vibrant community of contributors." - About Carbon, Carbon Design System (IBM) [https://carbondesignsystem.com/getting-started/about-carbon](https://carbondesignsystem.com/getting-started/about-carbon)
+3. "Carbon is funded and developed by IBM to meet the company’s business needs, but it is made open source for anyone to use and contribute to." - About Carbon, Carbon Design System (IBM) [https://carbondesignsystem.com/getting-started/about-carbon](https://carbondesignsystem.com/getting-started/about-carbon)
+4. "Design your service using GOV.UK styles, components and patterns" - GOV.UK Design System [https://design-system.service.gov.uk/](https://design-system.service.gov.uk/)
+5. "Learn from the research and experience of other service teams and avoid repeating work that’s already been done." - GOV.UK Design System [https://design-system.service.gov.uk/](https://design-system.service.gov.uk/)
+6. "USWDS components and tokens are available in their application-specific project file formats." - Getting started for designers, U.S. Web Design System [https://designsystem.digital.gov/documentation/getting-started-for-designers/](https://designsystem.digital.gov/documentation/getting-started-for-designers/)
+7. "USWDS 3 design assets are maintained in Figma and Sketch formats." - Getting started for designers, U.S. Web Design System [https://designsystem.digital.gov/documentation/getting-started-for-designers/](https://designsystem.digital.gov/documentation/getting-started-for-designers/)
+8. "USWDS is an active open source community of government engineers, content specialists, and designers." - Getting started for designers, U.S. Web Design System [https://designsystem.digital.gov/documentation/getting-started-for-designers/](https://designsystem.digital.gov/documentation/getting-started-for-designers/)
+9. "Style guides, pattern libraries, and component libraries are the "children" that collectively make up a larger design system." - Design Systems vs. Style Guides, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-vs-style-guides/](https://www.nngroup.com/articles/design-systems-vs-style-guides/)
+10. "Component libraries specify individual UI elements, while pattern libraries show how those elements combine into larger groupings and layouts." - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
+11. "Pattern libraries, also known as front-end style guides, UI libraries, or component libraries, are quickly becoming a cornerstone of modern interface design." - Brad Frost, Atomic Design, chapter 1 [https://atomicdesign.bradfrost.com/chapter-1/](https://atomicdesign.bradfrost.com/chapter-1/)
+12. "Design systems are often confused with component libraries, but they are much more than a kit of parts." - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
