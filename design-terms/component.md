@@ -72,7 +72,7 @@ The word covers more or less depending on who is speaking. In code, a component 
 
 ### Common mistake
 
-Naming a component for how it looks. "Pill" describes a shape, not what the component is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that requires an engineer to manually update the code. Name it for its job instead.
+Naming a component for how it looks. A component called "Pill" is named for its shape, not for what it is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that requires an engineer to manually update the code. Name it for its job instead.
 
 ### In practice
 

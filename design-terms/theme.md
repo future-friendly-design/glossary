@@ -80,7 +80,7 @@ Both themes can be on at once. Someone can read in Ukrainian in dark mode, so th
 
 ### Common mistake
 
-Putting the theme's own content in the token name. If brand A's colour token is called `apple-color` and brand B's is called `berry-color`, theme switching no longer works, because the button would have to ask for a different name each time. Name the token for the job it does, and let each brand give that one name its own value.
+Putting a theme's own content in the token name. Each theme gives its own value to the same token names, so the names have to stay the same. If brand A's colour token is called `apple-color` and brand B's is called `berry-color`, theme switching no longer works, because the button would have to ask for a different name each time. Name the token for the job it does, and let each brand give that one name its own value.
 
 ### In practice
 

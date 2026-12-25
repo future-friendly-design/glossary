@@ -73,13 +73,13 @@ People say "token" for short,<sup>8</sup> and "design tokens" for more than one.
 
 ### Common mistake
 
-Treating a Figma variable as the same thing as a design token. A Figma variable or [style](design-systems/style.md) is a way to use a design token in Figma, and it is not the token. Figma describes variables as a way to implement design tokens.<sup>10</sup> The two can hold different things, so check what each tool supports before you assume a value will arrive unchanged in code.
+Treating a design token and a Figma variable as the same thing. A design token does not belong to any one tool. A Figma variable or [style](design-systems/style.md) is a way to use a design token in Figma, and it is not the token. Figma describes variables as a way to implement design tokens.<sup>10</sup> The two can hold different things, so check what each tool supports before you assume a value will arrive unchanged in code.
 
 ### In practice
 
 * **Name with care.** The name is how a person, a tool or an agent (software that does tasks for you) finds the decision, so agree on it with the people who will use it.
 * **Record why, not only what.** Tokens describe what the design decision is, but not why it was made.<sup>11</sup> Why you chose it over something else belongs in an [architecture decision record](architecture-decision-record.md), a short note of a decision and its reasons.
-* **Keep the source of truth in code.** Bring the tokens into design tools through plugins or automations, so a change is made once and travels to everyone.
+* **Keep the source of truth in code.** Bring the tokens into design tools through an import, a plugin or an automation, so a change is made once and travels to everyone.
 
 ***
 

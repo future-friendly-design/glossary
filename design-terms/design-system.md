@@ -40,7 +40,7 @@ Three more terms describe how a design system is looked after. A [source of trut
 
 ### Why it matters in design systems
 
-Organizations grow. There are more people, more products and more screens, and every one of them needs design decisions. Growth like that is linear. To get more out, you put more time, people or money in.
+Organizations grow, and a design system is there to support them. There are more people, more products and more screens, and every one of them needs design decisions. Growth like that is linear. To get more out, you put more time, people or money in.
 
 Scaling is different. It means doing more to support that growth with the same resources you have now, or even fewer. Design systems are here to enable you to scale. Theming is what unlocks that, especially with components and the code under the hood that supports them. Design tokens are what help you scale the theming.
 

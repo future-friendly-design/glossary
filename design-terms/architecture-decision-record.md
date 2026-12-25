@@ -43,9 +43,9 @@ An LLM, or large language model, is the kind of AI that writes and answers in or
 
 You have probably looked at something you made a few months ago and asked, "Why did I do this?" The decision was made for a good reason at the time, but nobody wrote the reason down.
 
-Design systems are full of decisions like that. A design token captures what was decided: this colour, this amount of space. It cannot tell you that the team tried two other options first, or that an engineer explained why one of them would not work. Without the why, the next person may undo a good decision by accident, or spend an afternoon working out something you already knew.
+Design systems are full of decisions like that. A design token captures what was decided: this colour, this amount of space. It cannot tell you that the team tried two other options first, or that an engineer explained why one of them would not work. An architecture decision record keeps the why. Without it, the next person may undo a good decision by accident, or spend an afternoon working out something you already knew.
 
-Developers have used these records for years.<sup>2</sup> Michael Nygard described the practice for software teams in 2011, as a short text file for each decision.<sup>3</sup> It is not so common on the design side yet, and design systems need it just as much. A record helps new team members, people who work at a different time of day from you, AI agents (software that does tasks for you), and your future self.
+Developers have used architecture decision records for years.<sup>2</sup> Michael Nygard described the practice for software teams in 2011, as a short text file for each decision.<sup>3</sup> It is not so common on the design side yet, and design systems need it just as much. A record helps new team members, people who work at a different time of day from you, AI agents (software that does tasks for you), and your future self.
 
 ### Example
 
