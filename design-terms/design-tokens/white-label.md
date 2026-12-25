@@ -48,14 +48,14 @@ This is theming at its most useful. You do more with the same amount of resource
 
 ### Example
 
-Here is one button in Future Friendly UI, Sam Gordashko's design system, which is built to be white-label. Read it from the button up to the colour. Each [design token](../design-token.md) references the next one.
+Here is one button in Future Friendly UI, Sam Gordashko's design system, which is built to be white-label. Read it from the button up to the colour. Each [design token](../design-token.md), a named design decision, references the next one, which means it takes its value from it. The values are for the Future Friendly brand in light mode, and the next client is made up.
 
 | Step | Token name | Does it change for a new client? |
 | --- | --- | --- |
 | The button's background | `action.button.signature.strong.rest.root.background-color` | No |
 | The colour for a solid container | `mode-color.signature.on-theme.solid-standard-styling.container` | No |
 | The brand's choice | `brand-identity.colors.light.signature.9` | The name stays, and what it references changes |
-| The colour itself | `colors.light.iris.9`, which is `#5b5bd6`, a purple | The next client might use `colors.light.grass.9`, which is `#46a758`, a green |
+| The colour itself | `colors.light.iris.9`, which is the colour code `#5b5bd6`, a purple | The next client might use `colors.light.grass.9`, which is `#46a758`, a green |
 
 `signature` is the role of a brand's main colour, and `rest` means nobody is touching the button. The word purple is not in any of the first three names, and neither is the name of a client. That is what lets the same button work for the next one.
 
@@ -84,7 +84,7 @@ Building for every client you can imagine. If you never know what is coming, it 
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Theme](../theme.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

@@ -8,7 +8,7 @@ tags:
   - design-token
 level: intermediate
 depth: deep
-summary: "A theme dimension is one kind of switch in a design system's theming, such as which brand is active, light or dark mode, or density."
+summary: "A theme dimension is one of the switches in a design system's theming, such as which brand is active, light or dark mode, or density."
 related:
   - theme
   - mode
@@ -34,7 +34,7 @@ license: CC-BY-4.0
 
 ## Definition
 
-A theme dimension is one kind of switch in a design system's theming, such as which brand is active, light or dark mode, or density.
+A theme dimension is one of the switches in a design system's theming, such as which brand is active, light or dark mode, or density.
 
 Each switch has a set of options, and one option is on at a time. A [theme](../theme.md) is the styling decisions for one context, such as brand A or dark mode, so each option is a theme, and the theme dimension is the switch they belong to. "Dimension" here means a side of the problem you can look at separately. When a [design system](../design-system.md), a set of related systems that manage design decisions, has several of these switches at once, that is called multidimensional theming. Multidimensional means having many different features, facets, elements or factors.
 
@@ -67,10 +67,11 @@ Multiply the options, 2 × 2 × 2 × 1 × 5, and you get 40 combinations. Nobody
 | Name | What to know |
 | --- | --- |
 | Theme switch | The plainest name, because it says what you do with it. |
+| Layer of theming | Used when you add one switch on top of another, such as high contrast on top of light and dark. |
 | Modifier | The word in the Design Tokens Community Group's document for theming. Each option is called a context.<sup>2</sup> |
 | Variable collection with modes | How it is often set up in Figma. The [collection](../design-systems/variable-collection.md), a group of related variables, is the switch, and each [mode](../design-systems/mode.md) is one option. |
 
-Watch out for the word dimension by itself. In a token file, `dimension` is a [token type](token-type.md) for a distance, such as a width or a height.<sup>3</sup> A dimension token holds a measurement. A theme dimension holds a set of themes.
+Watch out for the word dimension by itself. In a token file, where design tokens are written down, `dimension` is a [token type](token-type.md) for a distance, such as a width or a height.<sup>3</sup> A dimension token holds a measurement. A theme dimension holds a set of themes.
 
 ### Common mistake
 
@@ -86,7 +87,7 @@ Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit 
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md) · [Token type](token-type.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Brand](brand.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md) · [Token type](token-type.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 

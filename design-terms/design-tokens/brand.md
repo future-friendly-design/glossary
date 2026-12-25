@@ -8,12 +8,14 @@ tags:
   - design-token
 level: foundational
 depth: deep
-summary: "In a design system, a brand is a context for a theme, and it brings together the decisions that make a product look and feel unique."
+summary: "In a design system, a brand is an optional theme that brings together the decisions that make a product look and feel unique."
 related:
   - theme
   - theme-dimension
   - white-label
   - density
+  - option-token
+  - token-structure
   - design-system
 status: voice-passed
 version_added: 0.1
@@ -34,9 +36,9 @@ license: CC-BY-4.0
 
 ## Definition
 
-In a design system, a brand is a context for a theme, and it brings together the decisions that make a product look and feel unique.
+In a design system, a brand is an optional theme that brings together the decisions that make a product look and feel unique.
 
-A [theme](../theme.md) is the styling decisions for one context, and a brand is one of those contexts, like a platform or a user preference. A [design system](../design-system.md) is a set of related systems that manage design decisions, and it can hold one brand or many. Outside design systems, brand is a much bigger word. It takes in a company's name, its reputation and the way it speaks. Here it means the part of that you can see and feel in the interface.
+A [theme](../theme.md) is the styling decisions for one context, and a brand is one of those contexts, like a platform or a user preference. It is optional because some systems have only one look and never need to switch it. A [design system](../design-system.md) is a set of related systems that manage design decisions, and it can hold one brand or many. Outside design systems, brand is a much bigger word. It takes in a company's name, its reputation and the way it speaks. Here it means the part of that you can see and feel in the interface.
 
 ### Why it matters in design systems
 
@@ -51,7 +53,7 @@ Brands usually differ in a few places.
 | Colour | The signature colour, which is the one people know the brand by, an accent colour to go with it, and a neutral, such as a grey, for boxes and containers |
 | [Typography](../../terms/typography.md) | The [typeface](../../programming-terms/fonts/typeface.md) and which weights of it are used, such as regular or bold |
 | Shape | How round or square things are. Some brands are round and playful, and others are square, sharp and serious |
-| [Density](density.md) | How tight or roomy the spacing is |
+| [Density](density.md) | How tight or roomy the spacing is. It can also be a switch of its own |
 
 Your list may be shorter. In some companies every brand has the same shape, and only the colour and the typeface change.
 
@@ -67,9 +69,22 @@ These choices belong to the Future Friendly brand in Future Friendly UI, Sam Gor
 
 The curly brackets mean "take the value of the token with this name". The names on the left are the same in both brands, and only the values change. That is why nobody has to touch the button when the brand is switched. [White-label](white-label.md) follows one of these choices all the way to a button.
 
+### Where a brand sits in the token structure
+
+Not every design system needs a brand theme. When one does, the brand sits in the first tier of the [token structure](token-structure.md), which is how design decisions are organized and named. That is the tier of [option tokens](option-token.md), all the options you have to choose from.
+
+Token structure tells a story about painting a room, and the brand has a place in it. At the store you could choose any purple palette on the wall, and you take one home because you like it. That palette is the brand. You have narrowed down your options, but you have not yet decided which purple goes on which wall. Those are the decisions, and they come next, in the [decision tokens](decision-token.md).
+
+A brand can be set up in two ways, and it can depend on the token. Both use the word primitive, which means a token with its value typed straight in.
+
+* **Split from the primitives.** The brand has its own tokens, and they reference the primitives. In the table above, `brand-identity.colors.light.signature.9` references `colors.light.iris.9`. This gives you room to add more brands.
+* **The brand is the primitives.** With one brand and no plans for more, you can name the primitives for the brand, as in `colors.primary.500`, and leave out the extra step. One token can also work this way inside a bigger system. In Future Friendly UI, `brand-identity.focus-indicator.outline-width` is simply `2px`. It is the thickness of the ring around the item you have reached with a keyboard, and there is no primitive behind it.
+
+Light mode and dark mode are themes too, but they sit in the decision tier. A token such as `mode-color.signature.on-theme.solid-standard-styling.container` takes its colour from whichever brand is turned on, and it changes between light and dark.
+
 ### Brand, theme and product
 
-These three words get mixed up, because a brand can be all of them.
+These three words get mixed up. A brand is one kind of theme, and a brand can have products.
 
 | Word | What it means | Example |
 | --- | --- | --- |
@@ -77,16 +92,16 @@ These three words get mixed up, because a brand can be all of them.
 | Theme | The styling decisions for any context. A brand is one, and so is dark mode | The plant company's colours, or its dark mode |
 | Product | Something a brand offers. A brand can have several, and each can have its own look | The plant company's ordering app, its website and its stock system |
 
-A brand and a [mode](../design-systems/mode.md), such as dark mode, can both be on at once. The plant company still has its own green in dark mode. It may be a different green, chosen to work on a dark background. Each one is a separate [theme dimension](theme-dimension.md), which is a kind of switch.
+A brand and a [mode](../design-systems/mode.md), such as dark mode, can both be on at once. The plant company still has its own green in dark mode. It may be a different green, chosen to work on a dark background. Brand and colour mode are two separate [theme dimensions](theme-dimension.md), or switches, and each has its own options.
 
 ### Also called
 
 | Name | What to know |
 | --- | --- |
-| Brand theme | The set of values for one brand.<sup>1</sup> |
+| Brand theme | The set of tokens that make up one brand.<sup>1</sup> |
 | Brand identity | Often used for the visual side of a brand: its colours, type and shape. |
 | Product | Some teams say they have four products and no brands. You can call it either one, as long as everyone on the team agrees. |
-| Context | The word in the Design Tokens Community Group's document for theming. In one of its examples, brand is the switch, and `brandA` and `brandB` are its contexts.<sup>2</sup> |
+| Context | The word for one option in a theming document by the Design Tokens Community Group, a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>2</sup> |
 
 ### Common mistake
 
@@ -112,5 +127,5 @@ Thinking a brand is one colour. A team swaps the main colour, turns on the new b
 
 ### Sources
 
-1. "These can be changed for each brand theme with consideration in how they are applied." - Designing with tokens for a flexible multi-brand design system, Clearleft [https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system)
+1. "A set of unique tokens that make up a unique brand theme." - Designing with tokens for a flexible multi-brand design system, Clearleft [https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system)
 2. "A brand modifier has the values brandA and brandB." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)

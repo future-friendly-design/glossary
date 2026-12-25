@@ -79,7 +79,7 @@ Watch for one other use. The Design Tokens Community Group's format, a W3C commu
 
 ### Common mistake
 
-Treating the three tiers as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several brands or themes may need extra layers in the middle. Start from the decisions your team has to make, then check whether the three tiers describe them.
+Treating the three tiers as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several themes may need extra layers in the middle. One with several brands may need a layer for each brand's choices, beside the options. Start from the decisions your team has to make, then check whether the three tiers describe them.
 
 ### In practice
 

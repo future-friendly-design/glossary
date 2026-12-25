@@ -39,7 +39,7 @@ This is the tier that gets shared with cross-functional team members, meaning th
 
 A decision token could be applied to anything. Anytime you need something that looks and feels like the [brand](brand.md), you can use it.
 
-This is also where [theming](../theme.md) happens. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in one brand it references a blue while in another brand it references a green. The name stays the same, but the value changes, and that is what lets the code switch themes.
+[Theming](../theme.md) happens here too. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in light mode it references a dark blue while in dark mode it references a light blue. The name stays the same, but the value changes, and that is what lets the code switch themes.
 
 In the paint store story on [Token structure](token-structure.md), decision tokens are the paint swatches you mark with a heart and a star.
 
@@ -77,7 +77,7 @@ The other version of this is a name that only makes sense to the person who wrot
 ### In practice
 
 * **Keep the list small.** Give designers a small range of things they can use. A short list of clear choices is easier to pick from than every colour in the system.
-* **Make your themes switch here.** Light mode can take step 500 of a [scale](scale.md) while dark mode takes step 300, under the same token name, so nothing that uses the token has to change.
+* **Make your modes switch here.** Light mode can take step 500 of a [scale](scale.md) while dark mode takes step 300, under the same token name, so nothing that uses the token has to change.
 * **Ask the people who will use the names.** Work with cross-functional team members to figure out what to call these things in the middle, so it makes sense to everyone else.
 
 ***

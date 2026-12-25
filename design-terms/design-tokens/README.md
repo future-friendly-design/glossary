@@ -102,11 +102,11 @@ These terms build on [Theme](../theme.md), the styling decisions for a specific 
 
 [**Theme dimension**](theme-dimension.md)
 
-A theme dimension is one kind of switch in a design system's theming, such as which brand is active, light or dark mode, or density.
+A theme dimension is one of the switches in a design system's theming, such as which brand is active, light or dark mode, or density.
 
 [**Brand**](brand.md)
 
-In a design system, a brand is a context for a theme, and it brings together the decisions that make a product look and feel unique.
+In a design system, a brand is an optional theme that brings together the decisions that make a product look and feel unique.
 
 [**White-label**](white-label.md)
 
@@ -114,7 +114,7 @@ A white-label design system is one that could work for any brand, with one set o
 
 [**Density**](density.md)
 
-Density is how tight or roomy the spacing in an interface is, which decides how much people can look at at one time.
+Density is how tight or roomy the spacing in an interface is, which decides how much people can see at one time.
 
 
 

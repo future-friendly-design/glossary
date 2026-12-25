@@ -63,7 +63,7 @@ Watch out for reference token. Some people use it for this first tier. The Desig
 
 ### Common mistake
 
-Applying an option token straight to a design. It is easy to do, because the colour you want is right there. But `colors.light.gray.12` only says which grey it is. It does not say why you used it, so nobody can tell whether it was meant for body text or a border, and a [theme](../theme.md) has nothing to switch, because themes switch in the decision tier. A theme defines the styling decisions for a specific context, such as a [brand](brand.md), platform or user preference. Make the choice into a decision token first, then apply that.
+Applying an option token straight to a design. It is easy to do, because the colour you want is right there. But `colors.light.gray.12` only says which grey it is. It does not say why you used it, so nobody can tell whether it was meant for body text or a border, and a [theme](../theme.md) has nothing to switch, because this token has the same value in every theme. A theme defines the styling decisions for a specific context, such as a [brand](brand.md), platform or user preference. Make the choice into a decision token first, then apply that.
 
 ### In practice
 
