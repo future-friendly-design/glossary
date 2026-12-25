@@ -22,7 +22,7 @@ contrasts_with:
   - mode
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,27 +41,55 @@ license: CC-BY-4.0
 
 A theme defines the styling decisions applied to the graphic elements of an interface that shape the look and feel of websites and software applications within a specific context, such as a brand, platform, or user preference.
 
-A theme is part of a [design system](design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. In the system those decisions are written as [design tokens](design-token.md), and the theme decides which value each token has in one context. Some themes are controlled by the person using the product, such as dark mode. Others happen under the hood, such as the change of layout between a phone and a desktop. The decisions that are always there are still a theme, even if nobody can switch them.
+A theme can be part of a [design system](design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. In a design system, those decisions are often written as [design tokens](design-token.md), and the theme decides which value each token has in one context. Some themes are controlled by the person using the product, such as dark mode. Others happen under the hood, such as the change of layout between a phone and a desktop.
 
 ### Why it matters in design systems
 
-You have probably switched an app to dark mode. The buttons and the text stay where they were, and the colours change. That is one theme being swapped for another.
+You have probably switched an app to dark mode. The buttons and the text stay where they were, and the colours change. That is one theme being swapped for another. A theme is a set of styling decisions for one context, such as dark mode or a [brand](design-tokens/brand.md).
 
-It is easy to stop there and think theming only means light and dark. It can be a lot more than that. A theme can carry the colours and corners of a [brand](design-tokens/brand.md), how tight or roomy the [spacing](design-tokens/spacing.md) is, the sizes used on a small screen, or the [typeface](../programming-terms/fonts/typeface.md) a [language](../language-terms/linguistics/language.md) needs.
+Say a company has two brands, and each one needs the same button in its own colour. Without themes, a team can end up building and maintaining a second button. Every fix then has to be made twice, and over time the two buttons stop behaving the same. With themes, there is one button. You turn on the theme for brand A or brand B, and the button takes that brand's colours.
 
-This is how a design system grows. You want to have one button, and turn on the theme for brand A or brand B. Without themes you build and maintain a second button. Theming unlocks scaling in design systems, and design tokens help you scale theming.
+It is easy to think theming only means light and dark. It can be a lot more than that. A theme can carry the colours and corners of a brand, how tight or roomy the [spacing](design-tokens/spacing.md) is, the sizes used on a small screen, or the [typeface](../programming-terms/fonts/typeface.md) a [language](../language-terms/linguistics/language.md) needs. That lets a [design system](design-system.md), the set of related systems that manage a team's design decisions, serve more brands and more people without building each part again.
 
-It works because the [token names](design-tokens/token-name.md) stay the same and the values change. The button asks for the same [decision token](design-tokens/decision-token.md) every time, and the theme that is turned on supplies the value. That makes your [token structure](design-tokens/token-structure.md), how your design decisions are organized and named, the key to theming.
+### How teams do it
 
-The word is used at three levels, so check which one people mean.
+These design systems and tools all have themes. They count different things as one.
+
+| Who | What a theme is there | What can be a theme |
+| --- | --- | --- |
+| [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | A collection of token values for a certain look or style<sup>1</sup> | Light, dark and high contrast,<sup>2</sup> and also spacing, less motion or type<sup>3</sup> |
+| [Carbon](https://carbondesignsystem.com/elements/color/overview/), by IBM | A collection of colours<sup>4</sup> | Two light themes and two dark ones<sup>5</sup> |
+| [Dialtone](https://dialtone.dialpad.com/guides/theme-and-mode/), by Dialpad | Layers placed over one core set of tokens | Mode, brand, material and contrast<sup>6</sup> |
+| [Penpot](https://help.penpot.app/user-guide/design-systems/design-tokens/), a design tool | A way to set up tokens for one context | A brand or a mode, for example.<sup>7</sup> More than one can be on at the same time<sup>8</sup> |
+
+The word is also used at three levels, so check which one people mean.
 
 | Level | What a theme is there |
 | --- | --- |
 | Design decision | The styling decisions for one context, such as "dark mode" or "brand A". |
-| Token files | A set of values for the same token names. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md), a W3C community group, has a separate document for this. It lists theming as one reason a token needs more than one value,<sup>1</sup> and it calls each alternative a context.<sup>2</sup> |
-| Figma | Figma has [variables](figma-variable.md), the values it stores, and [modes](design-systems/mode.md), the sets of those values you can switch between. Its help pages name light and dark colour themes as one use for modes.<sup>3</sup> |
+| Token files | A set of values for the same token names. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md), a W3C community group, has a separate document for this. It lists theming as one reason a token needs more than one value,<sup>9</sup> and it calls each alternative a context.<sup>10</sup> |
+| Figma | Figma has [variables](figma-variable.md), the values it stores, and [modes](design-systems/mode.md), the sets of those values you can switch between. Its help pages name light and dark colour themes as one use for modes.<sup>11</sup> |
 
-### Examples
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Theming | The work of making themes and switching between them. |
+| Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. |
+| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>12</sup> |
+| Context | The word in the community group's document for one alternative set of tokens.<sup>13</sup> |
+
+### Common mistake
+
+Putting a theme's own content in the token name. Each theme gives its own value to the same token names, so the names have to stay the same. If brand A's colour token is called `apple-color` and brand B's is called `berry-color`, theme switching no longer works, because the button would have to ask for a different name each time. Name the token for the job it does, and let each brand give that one name its own value.
+
+### Future friendly approach to themes
+
+**Build one button, and turn on the theme for brand A or brand B.** This is how a design system grows. Theming unlocks scaling in design systems, and design tokens help you scale theming.
+
+It works because the [token names](design-tokens/token-name.md) stay the same and the values change. The button asks for the same [decision token](design-tokens/decision-token.md) every time, and the theme that is turned on supplies the value. That makes your [token structure](design-tokens/token-structure.md), how your design decisions are organized and named, the key to theming.
+
+We also count the decisions that are always there as a theme, even if nobody can switch them.
 
 These tokens come from Future Friendly UI, Sam Gordashko's design system. Each one has a single name and a different value in each theme. The typefaces shown are the ones in its brand named `white-label`.
 
@@ -74,20 +102,7 @@ The first token is the background of a solid, neutral element, such as a dark bu
 
 Both themes can be on at once. Someone can read in Ukrainian in dark mode, so the [component](component.md), a part you reuse such as a button, takes its colour from one theme and its typeface from the other.
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Theming | The work of making themes and switching between them. |
-| Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. |
-| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>4</sup> |
-| Context | The word in the community group's document for one alternative set of tokens.<sup>5</sup> |
-
-### Common mistake
-
-Putting a theme's own content in the token name. Each theme gives its own value to the same token names, so the names have to stay the same. If brand A's colour token is called `apple-color` and brand B's is called `berry-color`, theme switching no longer works, because the button would have to ask for a different name each time. Name the token for the job it does, and let each brand give that one name its own value.
-
-### In practice
+To try this in your own system, start here.
 
 * **List what changes, then what changes it.** Write down everything that can change the look of your product, such as brand, light or dark, [screen size](design-tokens/breakpoint.md), [density](design-tokens/density.md) and language. Then note which decisions each one touches. That list tells you which themes you need before you build any of them.
 * **Test themes together.** A label that fits in one language at a roomy density can be cut off in another language at a tight one. Check the combinations people will really use, not one theme at a time.
@@ -106,8 +121,16 @@ Putting a theme's own content in the token name. Each theme gives its own value 
 
 ### Sources
 
-1. "Theming, such as light mode, dark mode, and high contrast color modes" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
-2. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
-3. "Different color themes, like light and dark modes" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-4. "The prefers-color-scheme CSS media feature is used to detect if a user has requested light or dark color themes." - prefers-color-scheme, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
-5. "A modifier SHOULD have two or more contexts, since one is the equivalent of a set." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
+1. "A theme is a collection of token values designed to achieve a certain look or style." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+2. "Light mode, dark mode, and high-contrast mode are all examples of theming." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+3. "Non-color themes are also possible: think cozy/comfortable/compact views, reduced motion, or custom typography styles." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+4. "A theme is a collection of colors designed to create a specific aesthetic." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
+5. "There are two default light themes and two default dark themes." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
+6. "Dialtone has four theming tiers (mode, brand, material, and contrast) overlaid on a core token bundle that loads once." - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
+7. "Themes are a way to configure your sets to be applied in a specific context, such as a brand, a mode or a touchpoint." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
+8. "you can have more than one theme active at the same time, combining the values of the active themes." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
+9. "Theming, such as light mode, dark mode, and high contrast color modes" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
+10. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
+11. "Different color themes, like light and dark modes" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+12. "The prefers-color-scheme CSS media feature is used to detect if a user has requested light or dark color themes." - prefers-color-scheme, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
+13. "A modifier SHOULD have two or more contexts, since one is the equivalent of a set." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)

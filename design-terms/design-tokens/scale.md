@@ -17,7 +17,7 @@ related:
 child_of: design-token
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,23 +36,50 @@ license: CC-BY-4.0
 
 A scale represents a range of design decisions, organized and named to communicate a progressional relationship.
 
-A progressional relationship means there is an order you move through step by step, such as small to large or light to dark. Each step on a scale is a [design token](../design-token.md), a design decision written in a common language. Its [name](token-name.md) says its position on the scale, often in the last part.
+A progressional relationship means there is an order you move through step by step, such as small to large or light to dark. Each step on a scale can be saved as a [design token](../design-token.md), a design decision written in a common language. Its [name](token-name.md) says its position on the scale, often in the last part.
 
 ### Why it matters in design systems
 
-A scale narrows endless choices down to a shortlist. Every spacing value and every blue is possible, and you pick a few that work together, with enough space between them that you can create some rules. With [spacing](spacing.md), that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
+Every amount of space and every blue is possible. A scale narrows those endless choices down to a short list of steps in order, such as small, medium and large. People choose a step, and they don't have to invent a value.
 
-In a user interface, you need tighter shifts between small numbers. As things get larger, you can take bigger steps between the spots on the scale.
+Without a scale, one designer leaves 14 pixels between two cards, and another leaves 17. Neither is wrong, and the page still looks uneven. If they use the same scale, and it has a step of 12 pixels and a step of 16, both can choose 16, and the spaces match. With [spacing](spacing.md), the empty space between things, that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
 
-A [colour scale](colour-ramp.md) is a set of options, so it sits with the [option tokens](option-token.md). Each step is an option you can choose from.<sup>1</sup>
+Because a scale has an order, people can say "one step bigger" and mean the same thing. That makes it easier for a [design system](../design-system.md), the set of related systems that manage a team's design decisions, to set some rules, such as "the space inside a card is one step smaller than the space around it".
+
+### How teams do it
+
+These published scales all put steps in order. The numbers in their names mean different things.
+
+| Design system | What the scale is for | What a step's name tells you |
+| --- | --- | --- |
+| [Radix Colors](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale) | Colour, in 12 steps<sup>1</sup> | Its job. Each step was made for at least one use,<sup>2</sup> such as step 1 for the background of an app<sup>3</sup> |
+| [USWDS](https://designsystem.digital.gov/design-tokens/color/overview/), the U.S. government's design system | Colour | How light or dark it is, from 0 for white to 100 for black<sup>4</sup> |
+| [Primer](https://primer.style/product/getting-started/foundations/color-usage/), by GitHub | Greys, one scale for light and one for dark | Its place in the order. The light scale starts with white, and the dark scale starts with black<sup>5</sup> |
+| [Atlassian](https://atlassian.design/foundations/spacing) | Space | Its size, as a percentage of 8 pixels. `space.200` is 16 pixels<sup>6</sup> |
+
+The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a colour module that advises against numbering colours 1, 2, 3, so that there is room to add one in between.<sup>7</sup> That advice is a recommendation, and Radix Colors uses 1 to 12. Choose what your team can live with.
+
+### Also called
+
+You may hear ramp, for colour,<sup>8</sup> or palette, which some people use for one scale and others for several scales together. The members of a scale are its steps.
+
+"To scale" a design system is something else: it means to grow it.
+
+### Common mistake
+
+Adding steps to a scale that are nearly the same. If one spacing step is 72 pixels and the next is 80, the difference is negligible, and people have to choose between two things they can barely tell apart.
+
+### Future friendly approach to scales
+
+**Start with a few steps, and keep the small ones close together.** You pick a few values that work together, with enough space between them that you can create some rules. In a user interface, you need tighter shifts between small numbers. As things get larger, you can take bigger steps between the spots on the scale.
+
+In our approach, a [colour scale](colour-ramp.md) is a set of options, so it sits with the [option tokens](option-token.md). Each step is an option you can choose from.<sup>9</sup>
 
 You can name the steps with numbers or with t-shirt sizes (`sm`, `md`, `lg`). Agree which way the numbers run, for example that `1` is always the smallest and it gets bigger from there, and keep it consistent. Headings run the other way: `H1` is bigger than `H2`. That makes sense if you have worked with web pages or text documents for ages. Other people may not know it, so tell them which way each scale runs.
 
 [Decision tokens](decision-token.md) can use an [emphasis](emphasis.md) scale, words that say how much something stands out, such as `strong`, `standard` and `subtle`. In light and [dark mode](../design-systems/mode.md), the same decision token can reference a different step or a different scale, as part of a [theme](../theme.md).
 
-### Examples
-
-These come from Future Friendly UI, Sam Gordashko's [design system](../design-system.md).
+These come from Future Friendly UI, Sam Gordashko's design system.
 
 **A colour scale.** `colors.light.gray` holds grey for the light mode, in steps 1 to 12.
 
@@ -89,19 +116,7 @@ Step 1 is nearly white and step 12 is nearly black. These are hex codes, a short
 
 The steps are close together at the small end, 2px or 4px apart, and 8px apart at the large end.
 
-The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a colour module that advises against numbering colours 1, 2, 3, so that there is room to add one in between.<sup>2</sup> Future Friendly UI uses 1 to 12, and so does [Radix Colors](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale), a published set of colour scales.<sup>3</sup> That advice is a recommendation, so choose what your team can live with.
-
-### Also called
-
-You may hear ramp, for colour,<sup>4</sup> or palette, which some people use for one scale and others for several scales together. The members of a scale are its steps.
-
-"To scale" a design system is something else: it means to grow it.
-
-### Common mistake
-
-Adding steps to a scale that are nearly the same. If one spacing step is 72 pixels and the next is 80, the difference is negligible, and people have to choose between two things they can barely tell apart.
-
-### In practice
+To try this in your own system, start here.
 
 * **Start with few steps.** A short list is easier to choose from. If a design needs something in between, ask your team whether you can introduce a half step, and agree on how to name it.
 * **Use a tool to work out the numbers.** There are tools that create [typography](../../terms/typography.md) scales and spacing scales from well-known number patterns, such as harmonic ones, which help to create visual rhythm.
@@ -120,7 +135,12 @@ Adding steps to a scale that are nearly the same. If one spacing step is 72 pixe
 
 ### Sources
 
-1. "Looking at color, each step in a color scale is an option I have to choose from:" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-2. "We recommend not using sequential numbers (ex: 1, 2, 3, 4) for scalability in case future colors need to be added in between two existing colors." - Design Tokens Color Module 2025.10, Ordered scales (a recommendation) [https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales](https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales)
-3. "There are 12 steps in each scale." - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
-4. "Color ramp for light neutrals, and a separate color ramp for dark neutrals." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
+1. "There are 12 steps in each scale." - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
+2. "Each step was designed for at least one specific use case." - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
+3. "Step Use Case 1 App background" - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
+4. "USWDS uses a 100-point scale to communicate a color token’s grade, where 0 is pure white and 100 is pure black." - Color tokens, U.S. Web Design System [https://designsystem.digital.gov/design-tokens/color/overview/](https://designsystem.digital.gov/design-tokens/color/overview/)
+5. "The light and dark scale directions are inverted, with the light scale starting with white and the dark scale starting with black." - Color usage, Primer (GitHub) [https://primer.style/product/getting-started/foundations/color-usage/](https://primer.style/product/getting-started/foundations/color-usage/)
+6. "space.200 is 200% of the size of the base unit, therefore represents 16px." - Spacing, Atlassian Design System [https://atlassian.design/foundations/spacing](https://atlassian.design/foundations/spacing)
+7. "We recommend not using sequential numbers (ex: 1, 2, 3, 4) for scalability in case future colors need to be added in between two existing colors." - Design Tokens Color Module 2025.10, Ordered scales (a recommendation) [https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales](https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales)
+8. "Color ramp for light neutrals, and a separate color ramp for dark neutrals." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
+9. "Looking at color, each step in a color scale is an option I have to choose from:" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
