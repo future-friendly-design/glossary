@@ -73,7 +73,7 @@ Types such as `shadow` bundle several values into one decision. These make a [co
 
 In a token file the type is labelled `$type`. The format describes a type as a predefined categorization of the token's value,<sup>11</sup> so you can think of it as the token's category, picked from a set list.
 
-Watch the word category, though. The format also uses it for a group, the folder-like set that tokens are sorted into.<sup>12</sup> A group is named by your team, and a type comes from the format.
+Watch the word category, though. The format also uses it for a [group](token-group.md), the folder-like set that tokens are sorted into.<sup>12</sup> A group is named by your team, and a type comes from the format.
 
 ### Common mistake
 
@@ -89,7 +89,7 @@ Still putting the type at the front of every name because older systems had to. 
 
 ### Related terms and mentions
 
-[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

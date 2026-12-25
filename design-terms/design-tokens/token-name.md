@@ -68,7 +68,7 @@ This token comes from Future Friendly UI, Sam Gordashko's design system.
 
 You can tell who, what, where, when, why and how just by looking at the name and nothing else.
 
-The name can look different in code, because a translation tool, which turns token data from one format into another,<sup>5</sup> rewrites it. All token names are modified on the way, according to the engineering preferences.<sup>6</sup> The most common changes are to change capital letters and punctuation, to flatten the names (squash the group names and the token's name into one piece of text), to add or remove prefixes (extra words at the front), and to remove designer-specific words.<sup>7</sup> For CSS, the language that styles web pages, the switch token could become `--form-switch-checked-rest-root-background-color`.
+The name can look different in code, because a translation tool, which turns token data from one format into another,<sup>5</sup> rewrites it. All token names are modified on the way, according to the engineering preferences.<sup>6</sup> The most common changes are to change capital letters and punctuation, to [flatten](token-flattening.md) the names (squash the [group](token-group.md) names and the token's name into one piece of text), to add or remove prefixes (extra words at the front), and to remove designer-specific words.<sup>7</sup> For CSS, the language that styles web pages, the switch token could become `--form-switch-checked-rest-root-background-color`.
 
 ### Also called
 
@@ -88,7 +88,7 @@ Treating a rename as tidying up. Anything that asks for the old name can't find 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Scale](scale.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

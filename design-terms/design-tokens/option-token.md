@@ -33,7 +33,7 @@ A [design token](../design-token.md) expresses a design decision in a common lan
 
 ### Why it matters in design systems
 
-There are more colours, sizes and [fonts](../../programming-terms/fonts/font.md) in the world than any product could use. You could think of every blue there is, in the whole colour space, as a primitive. A numeric scale, such as blue from step 1 to step 12, is a shortlist of those. You narrow them down a little bit and call this colour scale the primitives that you have to choose from.
+There are more colours, sizes and [fonts](../../programming-terms/fonts/font.md) in the world than any product could use. You could think of every blue there is, in the whole colour space, as a primitive. A numeric [scale](scale.md), such as blue from step 1 to step 12, is a shortlist of those. You narrow them down a little bit and call this colour scale the primitives that you have to choose from.
 
 When you work on a project, these are the options you have to choose from.<sup>1</sup> They are not yet a choice about where anything goes. An option token does not describe an intended use. It only says that this value is available. Choosing what a value is for happens in the next tier.
 
@@ -75,7 +75,7 @@ Applying an option token straight to a design. It is easy to do, because the col
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Scale](scale.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 
