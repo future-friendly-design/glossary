@@ -50,17 +50,19 @@ Say your colours change between light and dark, and your sizes change between de
 
 ### How teams do it
 
-Figma does not say how to split your variables into collections. These writers and this team each have a way.
+Figma gives examples, and it does not require one way to split your variables into collections. Writers suggest different ones.
 
-| Who | How they do it |
+| Who | What they suggest |
 | --- | --- |
-| [Structuring Variables in Figma](https://dev.to/planetabhi_/structuring-variables-in-figma-32d8), an article by one designer | By level, from raw values to values with a purpose. It uses four collections, and one is for text in different languages<sup>4</sup> |
-| [Figma Variables Architecture](https://brainy.ink/paper/figma-variables-architecture), an article from Brainy | By topic. Colour is one collection and spacing is another<sup>5</sup> |
-| [Primer](https://github.com/primer/primitives/blob/main/README.md), by GitHub | It writes the name of the Figma collection beside each token in its token files, so the code says where each one belongs<sup>6</sup> |
+| [Figma](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes), in its help pages | As an example, one collection for text in different languages and another for spacing values<sup>4</sup> |
+| [Structuring Variables in Figma](https://dev.to/planetabhi_/structuring-variables-in-figma-32d8), an article by one designer | By level, from raw values to values with a purpose. It uses four collections, and one is for text in different languages<sup>5</sup> |
+| [Figma Variables Architecture](https://brainy.ink/paper/figma-variables-architecture), an article from Brainy | By level and by topic. It asks for at least three levels,<sup>6</sup> and it keeps colour and spacing apart<sup>7</sup> |
+
+The split can be written down in code too. [Primer](https://github.com/primer/primitives/blob/main/README.md), by GitHub, can store the name of the Figma collection beside a token in its token files.<sup>8</sup>
 
 ### Also called
 
-Figma's own word is "collection". It is not the same as a group, which is a smaller folder of variables inside a collection.<sup>7</sup> It is also not a [style](style.md), which saves a set of properties and not a set of variables.
+Figma's own word is "collection". It is not the same as a group, which is a smaller folder of variables inside a collection.<sup>9</sup> It is also not a [style](style.md), which saves a set of properties and not a set of variables.
 
 ### Future friendly approach to variable collections
 
@@ -80,8 +82,8 @@ The last row shows that a collection does not need to switch at all. It can simp
 To try this in your own file, start here.
 
 * **Keep things that switch together in one collection.** We put colours that change between light and dark in one, and sizes that change between desktop and mobile in another.
-* **Name the collection for what people are about to change.** When you choose a mode for a frame, you hover over the name of a collection and then pick one of its modes.<sup>8</sup> A collection called `color-themes` tells people what they are about to change. A collection called `Collection 1` does not.
-* **Be careful when you tidy up.** Deleting a collection also deletes every variable in it.<sup>9</sup>
+* **Name the collection for what people are about to change.** When you choose a mode for a frame, you hover over the name of a collection and then pick one of its modes.<sup>10</sup> A collection called `color-themes` tells people what they are about to change. A collection called `Collection 1` does not.
+* **Be careful when you tidy up.** Deleting a collection also deletes every variable in it.<sup>11</sup>
 
 ***
 
@@ -98,9 +100,11 @@ To try this in your own file, start here.
 1. "The ID of the collection that contains this variable." - Variable, Figma developer docs [https://developers.figma.com/docs/plugins/api/Variable/](https://developers.figma.com/docs/plugins/api/Variable/)
 2. "each mode stores one value per variable" - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 3. "Professional, Education, Organization, Government, and Enterprise plans" - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-4. "Organize collections by abstraction levels. You can organize Figma variables into four collections, each serving a distinct purpose." - Structuring Variables in Figma, planetabhi, DEV Community [https://dev.to/planetabhi_/structuring-variables-in-figma-32d8](https://dev.to/planetabhi_/structuring-variables-in-figma-32d8)
-5. "one collection per concern, modes for variants of the same concern. Color is one concern. Spacing is one concern." - Figma Variables Architecture, Boone, Brainy [https://brainy.ink/paper/figma-variables-architecture](https://brainy.ink/paper/figma-variables-architecture)
-6. "collection the collection that the token is added to within Figma" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)
-7. "You can further organize variables by adding them to groups within a collection." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-8. "Hover over a variable collection and choose a mode." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-9. "Deleting a variable collection also deletes all of its containing variables." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
+4. "use one collection to localize text in different languages, and another collection for spatial values." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+5. "Organize collections by abstraction levels. You can organize Figma variables into four collections, each serving a distinct purpose." - Structuring Variables in Figma, planetabhi, DEV Community [https://dev.to/planetabhi_/structuring-variables-in-figma-32d8](https://dev.to/planetabhi_/structuring-variables-in-figma-32d8)
+6. "Three collections minimum: primitives, semantic, component (or equivalent naming)" - Figma Variables Architecture, Boone, Brainy [https://brainy.ink/paper/figma-variables-architecture](https://brainy.ink/paper/figma-variables-architecture)
+7. "one collection per concern, modes for variants of the same concern. Color is one concern. Spacing is one concern." - Figma Variables Architecture, Boone, Brainy [https://brainy.ink/paper/figma-variables-architecture](https://brainy.ink/paper/figma-variables-architecture)
+8. "collection the collection that the token is added to within Figma" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)
+9. "You can further organize variables by adding them to groups within a collection." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+10. "Hover over a variable collection and choose a mode." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+11. "Deleting a variable collection also deletes all of its containing variables." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)

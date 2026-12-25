@@ -75,7 +75,7 @@ The word also means something slightly different at each level.
 
 ### Also called
 
-Figma: mode, or variable mode · CSS: `prefers-color-scheme`, for light and dark only. People also say "color mode". "Theme" is often used for the same thing, but a theme is wider. It can be made of several modes, and it is still a theme when there is nothing to switch.
+Figma: mode, or variable mode · CSS: `prefers-color-scheme`, for light and dark only. People also say "color mode". "Theme" is often used for the same thing, but a theme can be wider, because it can be made of several modes.
 
 A mode is not a [variant](variant.md). In Figma, variants are similar versions of a [component](../component.md), a part you reuse such as a button, grouped into one container.<sup>9</sup> A mode is a set of values for variables.
 
@@ -85,7 +85,7 @@ Thinking that modes are only for light and dark. The same switch works for anyth
 
 ### Future friendly approach to modes
 
-**Think of a mode as how you switch, and a [theme](../theme.md) as the styling decisions you switch to.** If your team uses one word for both, that can work too, as long as everyone knows which one you mean.
+**Think of a mode as how you switch, and a [theme](../theme.md) as the styling decisions you switch to.** In our approach, it is still a theme when there is nothing to switch. If your team uses one word for both, that can work too, as long as everyone knows which one you mean.
 
 Here is a made-up collection in Figma with two modes. Each row is a variable and each mode is a column.
 

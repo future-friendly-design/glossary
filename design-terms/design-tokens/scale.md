@@ -44,7 +44,7 @@ Every amount of space and every blue is possible. A scale narrows those endless 
 
 Without a scale, one designer leaves 14 pixels between two cards, and another leaves 17. Neither is wrong, and the page still looks uneven. If both choose from the same scale, they might have 12 or 16, and the two cards match. With [spacing](spacing.md), the empty space between things, that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
 
-The steps also have to be far enough apart to see the difference. And because a scale has an order, people can say "one step bigger" and mean the same thing. That makes it easier for a [design system](../design-system.md), the set of related systems that manage a team's design decisions, to set some rules, such as "the space inside a card is one step smaller than the space around it".
+Because a scale has an order, people can say "one step bigger" and mean the same thing. That makes it easier for a [design system](../design-system.md), the set of related systems that manage a team's design decisions, to set some rules, such as "the space inside a card is one step smaller than the space around it".
 
 ### How teams do it
 
