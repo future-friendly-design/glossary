@@ -27,6 +27,18 @@ Change a row in the same pull request that changes the thing itself.
 | Contributors are credited | In place | `contributors.yml` and `scripts/update_contributors.py` |
 | Behaviour can be reported privately | Not yet | Waits for the email address |
 
+## Waiting for Sam to confirm
+
+Claude wrote these into the project, and Sam has not confirmed them.
+Until she does, treat them as how we work for now, not as decided.
+
+- The promises in the code of conduct, and that the maintainers are its "Community Moderators".
+- A person reads every contribution from outside, and the contributor gets a yes, a question or a reason.
+- An AI tool may help someone write a contribution, and may help us check one, but never approves it.
+- What someone knows from using a language is a reason to look into a correction; whether it is enough to publish one is open.
+- Only a maintainer changes an entry's `status`.
+- What makes a new term belong in the glossary.
+
 ## The steps
 
 ### 1. It arrives

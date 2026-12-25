@@ -14,6 +14,7 @@ An entry that is not in the navigation, not on its landing page or not linked ba
 The check names the file to change, so a contributor does not need to know the whole list.
 
 ### Implementation notes:
+The choices below are Claude's.
 The script checks, it never edits; its opening comment lists every rule.
 The README names its categories and gives no count of entries, so there is no number to keep up to date.
 On `main`, a missing link-back is printed as a reminder and does not fail, because pages edited in GitBook arrive there directly.

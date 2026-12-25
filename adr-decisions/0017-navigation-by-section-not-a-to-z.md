@@ -9,7 +9,9 @@ Three topic overviews are listed under "Browse by topic".
 Inside a section the sidebar is one flat list, and the headings that group the terms are on the section's landing page.
 Claude proposed the flat list for Typography and Sam decided it on 2026-12-24; the sections drawn since follow it.
 The A to Z list in 0008 was taken out earlier, step by step, as Sam reorganized the site in GitBook between June and August 2026.
-That part is written down afterwards, from the history of `SUMMARY.md`; the only reason on record is the one in [0011](0011-linguistic-clusters-as-dedicated-sections.md), that one long list hid what the glossary is for.
+That part is written down afterwards, from the history of `SUMMARY.md`.
+The letter folders held terms that did not have a section yet; Sam said on 2026-07-03 that "Everyterm will have a home eventually."
+[0011](0011-linguistic-clusters-as-dedicated-sections.md) gives another reason, that one long list hid what the glossary is for.
 The rejected alternative for a section is a second level of folders in the sidebar.
 
 Subjects that belong to design systems get sections too: Design tokens and Design systems were added on 2026-12-24.

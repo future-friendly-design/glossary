@@ -1,6 +1,6 @@
 # 0015. The code of conduct is the Contributor Covenant, version 3.0
 
-**Status:** Accepted
+**Status:** Proposed; Sam agreed to adapt a standard code of conduct, and has not yet approved this one or the promises in it
 **Last updated:** 2026-12-25
 
 ### What we learned:
@@ -11,7 +11,8 @@ The rejected alternative is writing our own, which is easy to get wrong and has 
 
 ### Why it matters:
 Many contributors will recognize it, and it names language and cultural difference directly, which fits a multilingual project.
-It also makes a promise: maintainers look into every report.
+It also makes promises for the maintainers: to look into every report, to try to answer in good time, and to keep reports private.
+Today that means Sam alone.
 
 ### Implementation notes:
 The text keeps its own spelling and its CC BY-SA 4.0 license, which is separate from the glossary's CC BY 4.0.

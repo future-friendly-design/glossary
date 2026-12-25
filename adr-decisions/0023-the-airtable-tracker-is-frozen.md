@@ -1,4 +1,4 @@
-# 0023. The Airtable tracker is frozen, and the entries are the only record
+# 0023. The Airtable tracker is parked, and the entries are the record
 
 **Status:** Accepted
 **Last updated:** 2026-12-25

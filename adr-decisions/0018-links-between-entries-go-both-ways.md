@@ -15,6 +15,7 @@ When the Typography section was first merged its own links were complete, but ab
 
 ### Implementation notes:
 A new entry is not finished until pages that already mention its term link to it.
+The details from here on are Claude's choices.
 Add the link on words that are already there; do not write a sentence to carry it.
 Leave a word alone when it is used in another sense, such as "the leading edge".
 Pages for broad terms, such as Language and Script, now have very long lists, which is expected.

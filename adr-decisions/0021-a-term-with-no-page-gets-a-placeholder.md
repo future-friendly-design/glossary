@@ -16,10 +16,10 @@ The placeholders are also the list of what to write next.
 A placeholder has `status: drafted`, the summary "Entry in progress." and a note that the entry is being written.
 Add its path to `UNFINISHED` in `scripts/check_glossary.py`, or the check fails on the missing sections; take it out when the entry is written.
 It is listed in `SUMMARY.md` and on its section's landing page like any other entry, and has a "Related terms and mentions" section as soon as a page links to it.
-Someone contributing from outside does not have to make one; naming the missing term in the pull request is enough.
+Claude proposes that someone contributing from outside does not have to make one; naming the missing term in the pull request is enough.
 A placeholder says nothing about the term's meaning, so nobody can mistake it for a definition.
 On 2026-12-25 one was left, Pure alias.
-The choice was made while the site was unpublished, so look at any placeholders again before it is published.
+The choice was made while the site was unpublished, so Claude proposes looking at any placeholders again before it is published.
 
 ### Documented in:
 `design-terms/design-tokens/pure-alias.md`; AGENTS.md ("How to look something up").

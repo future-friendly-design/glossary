@@ -19,13 +19,13 @@ Still to confirm, all proposed by Claude:
 - copying every form response, email and Discord message that asks for a change into a GitHub issue, so that there is one list and nothing is forgotten
 - leaving out a person's Discord username there, and asking before quoting them
 - the form's settings, described below
-- having the email address work before the Discord link is added, because the temporary way to report behaviour, through GitHub, does not reach Discord
 - replacing or removing every placeholder before the site is published, and always filling in the email address in the code of conduct
 
 The form asks the same questions as the issue forms, so an answer can be copied into an issue.
 It needs no Google account and does not require an email address; a file upload would force people to sign in, so it has none.
 The form, the email address and the Discord channel did not exist when this was written; CONTRIBUTING.md shows a placeholder ending in `TO COME]` for each until they do.
-The code of conduct covers Discord too, because it applies in all our community spaces.
+The email address and the Discord link can be added in either order; Sam decided this on 2026-12-25.
+Whether the code of conduct covers the whole Discord server, which is for more than the glossary, is open.
 
 ### Documented in:
 `CONTRIBUTING.md`; `CODE_OF_CONDUCT.md`; `.github/ISSUE_TEMPLATE/`; `maintainer-docs/contribution-process.md`.

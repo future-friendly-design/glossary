@@ -8,12 +8,13 @@ Anyone can propose a change to the glossary, and a page can carry things that a 
 AI tools read the same pages, so hidden or cleverly worded text could also try to give them instructions, which is called prompt injection.
 We did not find a statement in GitBook's docs on what it does with raw HTML in a synced page (read 2026-12-25), so we do not rely on it to remove anything.
 Sam asked whether the automatic check would cover "things like prompt injection, or things that may be unsafe to have on the site"; Claude proposed a separate script that runs beside the one in 0012.
-The rejected alternative is having an AI tool approve contributions: it reads the very text that may be trying to steer it.
+Sam agreed to the check.
+Claude also proposes, and Sam has not confirmed, that an AI tool never approves someone else's contribution: it reads the very text that may be trying to steer it.
 
 ### Why it matters:
 Allowing a short list of harmless tags and refusing the rest is safer than trying to name every harmful one.
 The script catches the common cases, not every one, and it cannot tell whether a claim is true, hurtful or persuasive.
-A person still reads every change.
+Claude proposes that a person still reads every contribution from outside.
 
 ### Implementation notes:
 The script turns each page into HTML with a markdown library and checks the result; an earlier draft searched the raw text, and an independent review found many ways to hide content from it.
