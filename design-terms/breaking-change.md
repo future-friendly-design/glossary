@@ -84,7 +84,7 @@ Tidying up names because you found a better way. It is easy to do. You read a go
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Design systems](design-systems/)
 
 ### Further reading
 
