@@ -41,46 +41,69 @@ license: CC-BY-4.0
 
 Versioning is giving each release of a design system its own number, so people know which snapshot in time they are using.
 
-A release is the moment when changes are sent out to everyone who uses the system, and a version is what the system looked like at that moment. A [design system](../design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, keeps changing, and not every team can take each change on the same day. The number tells them what they have, and how big a step it is to the next one. Two related words describe what can happen between versions. A [breaking change](../breaking-change.md) is an update that requires an engineer to manually update the code. [Deprecation](deprecation.md) marks a part that is on its way out.
+A release is the moment when changes are sent out to everyone who uses the system, and a version is what the system looked like at that moment. A [design system](../design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, keeps changing, and not every team can take each change on the same day. The number tells them what they have, and it can also tell them how big a step it is to the next one. Some teams use one number for the whole system, and others number each part. Two related words describe what can happen between versions. A [breaking change](../breaking-change.md) is an update that requires an engineer to manually update the code. [Deprecation](deprecation.md) marks a part that is on its way out.
 
 ### Why it matters in design systems
 
-You tell a developer that the button looks wrong. They open it, and it looks fine to them. Half an hour later you find out that you are looking at different versions.
+Versioning tells people whether they are looking at the same thing. Say you tell a developer that the button looks wrong. They open it, and it looks fine to them. Half an hour later you find out that each of you has a different version of the design system.
 
-A design system has many people using it at once, and each of them may be on a different version. Without a number, "the new button" can mean three things. With one, a developer can say "we are on 1.4.0, and that button came in 1.5.0", and everyone knows what to do next.
+A design system, the shared set of parts and decisions behind a team's products, has many people using it at once. Each of them may have updated on a different day. Without version numbers, "the new button" can mean three things. With them, a developer can say "we are on 1.4.0, and that button came in 1.5.0", and everyone knows what to do next.
 
-### Example
+Versioning also lets each team choose when to update. They can stay on the version that works for them, read what is in the next one, and move when they have time.
 
-Semantic Versioning, often shortened to SemVer, is a widely used set of rules for numbering releases of software. A version has three numbers, such as `1.4.2`. The rules say which one goes up. The changes in this table are made up.
+### How teams do it
+
+These published design systems all number their releases. What gets a number, and what the number means, is different.
+
+| Design system | How its numbers work |
+| --- | --- |
+| [GOV.UK Frontend](https://frontend.design-system.service.gov.uk/staying-up-to-date/), the code behind the UK government's design system | The whole library has one number, in three parts<sup>1</sup> |
+| [Carbon](https://github.com/carbon-design-system/carbon/blob/main/docs/guides/versioning.md), by IBM | Each package has its own number. A package is a bundle of code that a team can install<sup>2</sup> |
+| [Atlassian](https://atlassian.design/release-phases) | A number that starts with 0, such as `0.3.0`, belongs to something new and experimental, where a smaller release can still break things<sup>3</sup> |
+| [GitLab](https://design.gitlab.com/get-started/uik-release-process), for its design files | A new version at the end of each milestone, which is a set period of work. It takes the number of the milestone<sup>4</sup> |
+
+**What the three numbers mean.** GOV.UK Frontend and Carbon both aim to follow Semantic Versioning, often shortened to SemVer, a widely used set of rules for numbering releases of software. A version has three numbers, such as `1.4.2`. The rules say which one goes up. The changes in this table are made up.
 
 | What changed | Which number goes up | From 1.4.2 to |
 | --- | --- | --- |
-| A mistake is fixed, such as an icon that was slightly off centre | The last one, called patch<sup>1</sup> | `1.4.3` |
-| Something is added, such as a new size of button, or marked as deprecated, and everything that worked before still works | The middle one, called minor<sup>2</sup> | `1.5.0` |
-| Something stops working until people change their code, such as a new name for a token | The first one, called major<sup>3</sup> | `2.0.0` |
+| A mistake is fixed, such as an icon that was slightly off centre | The last one, called patch<sup>5</sup> | `1.4.3` |
+| Something is added, such as a new size of button, or marked as deprecated, and everything that worked before still works | The middle one, called minor<sup>6</sup> | `1.5.0` |
+| Something stops working until people change their code, such as a new name for a token | The first one, called major<sup>7</sup> | `2.0.0` |
 
-These are requirements for anyone who says that they follow Semantic Versioning. So is the rule that a released version is never changed.<sup>4</sup> If you find a mistake in 1.4.3, you release 1.4.4.
+These are requirements for anyone who says that they follow Semantic Versioning. So is the rule that a released version is never changed.<sup>8</sup> If you find a mistake in 1.4.3, you release 1.4.4. Before 1.0.0 the rules are looser, and anything may change at any time.<sup>9</sup>
 
-A jump to 2.0.0 does not have to be exciting. In product news, a big number means big new features. Here it means that something will break, and one renamed token is enough. Nathan Curtis writes that a major version is neither a marketing ploy nor a guarantee that a lot of work is waiting.<sup>5</sup> Not every team uses these rules, so ask what the numbers mean before you rely on them.
+A jump to 2.0.0 does not have to be exciting. In product news, a big number means big new features. Here it means that something will break, and one renamed token is enough. Nathan Curtis writes that a major version is neither a marketing ploy nor a guarantee that a lot of work is waiting.<sup>10</sup> Not every team uses these rules, so ask what the numbers mean before you rely on them.
 
-### One number, or many
-
-Nathan Curtis describes two ways to number a design system. Versioning by library, the whole [set of shared components](component-library.md), gives everything in it the same number.<sup>6</sup> It is easy to talk about, and a big change to one component moves the number for all of them. Versioning by component gives each [component](../component.md), a reusable piece of the interface, a number of its own, so a team can mix versions on the same page.<sup>7</sup> Teams can update a little at a time, and there are more numbers to keep track of.
+**One number, or many.** Nathan Curtis describes two ways to number a design system. Versioning by library, the whole [set of shared components](component-library.md), gives everything in it the same number.<sup>11</sup> It is easy to talk about, and a big change to one component moves the number for all of them. Versioning by component gives each [component](../component.md), a reusable piece of the interface, a number of its own, so a team can mix versions on the same page.<sup>12</sup> Teams can update a little at a time, and there are more numbers to keep track of.
 
 ### Also called
 
 People often just say version or version number. SemVer is the short name for one set of rules, the one in the example. Two others sound close and are different:
 
-* **Version history** is the record a tool keeps of a file. Figma has one for the changes you make to a file.<sup>8</sup> It helps you go back to an earlier one. When you publish a library, Figma also lets you describe the changes for the people who use it.<sup>9</sup> A changelog can hold the full story.
-* **Calendar Versioning**, or CalVer, bases the number on the release calendar and not on the kind of change.<sup>10</sup>
+* **Version history** is the record a tool keeps of a file. Figma has one for the changes you make to a file.<sup>13</sup> It helps you go back to an earlier one. When you publish a library, Figma also lets you describe the changes for the people who use it.<sup>14</sup> A changelog can hold the full story.
+* **Calendar Versioning**, or CalVer, bases the number on the release calendar and not on the kind of change.<sup>15</sup>
 
 "Version" is also not a good word for a small or a red button. Those are variations of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. Keep "version" for releases.
 
 ### In practice
 
-* **Write a changelog that people can read.** A changelog is a list of the notable changes in each version.<sup>11</sup> Say what changed and why, and link to the [architecture decision record](../architecture-decision-record.md), the note that holds the reasons. When a change means work for someone, the reason helps them decide whether it is worth the effort.
-* **Use the same number in design and code.** If the design library and the code library are released together, show the number in both places.
+* **Use the same number in design and code, if you can.** When the design library and the code library are released together, showing the number in both places helps people compare them. If each package has its own number, say which one the design library matches.
 * **Agree on what counts.** Decide with your developers whether a new colour value is a patch or something bigger, and write the answer in your [documentation](documentation.md).
+
+### Future friendly approach to versioning
+
+**Think of a version as a snapshot in time, and write down what changed since the last one.** The number says that something is different. A changelog, a list of the notable changes in each version,<sup>16</sup> says what.
+
+In Future Friendly UI, Sam Gordashko's design system, each changelog entry for the design tokens lists the names that were added, the names that were removed and the values that changed. Here is a made-up entry in that style.
+
+| List | Token |
+| --- | --- |
+| Added | `action.button.subtle.root.background-color` |
+| Removed | `action.button.quiet.root.background-color` |
+
+Read together, the two lines show that `quiet` became `subtle`. A developer can see which name to look for and which one to use now.
+
+When you write your own, try to make it easy for a person to read. Say what changed and why, and link to the [architecture decision record](../architecture-decision-record.md), the note that holds the reasons. When a change means work for someone, the reason helps them decide whether it is worth the effort. If another way suits your team, use it.
 
 ***
 
@@ -96,14 +119,19 @@ People often just say version or version number. SemVer is the short name for on
 
 ### Sources
 
-1. "Patch version Z (x.y.Z | x > 0) MUST be incremented if only backward compatible bug fixes are introduced." - Semantic Versioning 2.0.0, rule 6 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
-2. "Minor version Y (x.Y.z | x > 0) MUST be incremented if new, backward compatible functionality is introduced to the public API." - Semantic Versioning 2.0.0, rule 7 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
-3. "Major version X (X.y.z | X > 0) MUST be incremented if any backward incompatible changes are introduced to the public API." - Semantic Versioning 2.0.0, rule 8 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
-4. "Once a versioned package has been released, the contents of that version MUST NOT be modified." - Semantic Versioning 2.0.0, rule 3 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
-5. "A major version is neither a marketing ploy nor a guarantee that major effort awaits." - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
-6. "A design system versioning by library applies the same version number to all system assets simultaneously" - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
-7. "enables adopting teams to mix and match button version 5.3.1 with form checkbox 3.1.0 and radio 1.1.0 in the same page." - Nathan Curtis, Versioning Design Systems, on versioning by component [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
-8. "Keep track of changes you've made to your files with version history." - View a file's version history, Figma Learn [https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history](https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history)
-9. "This allows you to communicate decisions and changes to the people who use your library." - Publish a library, Figma Learn [https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library](https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library)
-10. "CalVer is a versioning convention based on your project's release calendar." - Calendar Versioning [https://calver.org/](https://calver.org/)
-11. "A changelog is a file which contains a curated, chronologically ordered list of notable changes for each version of a project." - Keep a Changelog 1.1.0 [https://keepachangelog.com/en/1.1.0/](https://keepachangelog.com/en/1.1.0/)
+1. "GOV.UK Frontend's version number follows the format MAJOR.MINOR.PATCH" and "We aim to follow semantic versioning" - Staying up to date, GOV.UK Frontend [https://frontend.design-system.service.gov.uk/staying-up-to-date/](https://frontend.design-system.service.gov.uk/staying-up-to-date/)
+2. "The Carbon Design System team aims to follow Semantic Versioning (semver) for each of the packages that we ship." - Versioning, Carbon Design System (IBM) [https://github.com/carbon-design-system/carbon/blob/main/docs/guides/versioning.md](https://github.com/carbon-design-system/carbon/blob/main/docs/guides/versioning.md)
+3. "New experimental feature. There may be breaking changes in minor releases at versions 0.x" - Release phases, Atlassian Design System [https://atlassian.design/release-phases](https://atlassian.design/release-phases)
+4. "The Pajamas UI Kit will have a new release (version) published at the end of each milestone. At the moment there's no formal version numbering other than the milestone number." - Release process, GitLab Pajamas [https://design.gitlab.com/get-started/uik-release-process](https://design.gitlab.com/get-started/uik-release-process)
+5. "Patch version Z (x.y.Z | x > 0) MUST be incremented if only backward compatible bug fixes are introduced." - Semantic Versioning 2.0.0, rule 6 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+6. "Minor version Y (x.Y.z | x > 0) MUST be incremented if new, backward compatible functionality is introduced to the public API." - Semantic Versioning 2.0.0, rule 7 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+7. "Major version X (X.y.z | X > 0) MUST be incremented if any backward incompatible changes are introduced to the public API." - Semantic Versioning 2.0.0, rule 8 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+8. "Once a versioned package has been released, the contents of that version MUST NOT be modified." - Semantic Versioning 2.0.0, rule 3 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+9. "Major version zero (0.y.z) is for initial development. Anything MAY change at any time." - Semantic Versioning 2.0.0, rule 4 [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+10. "A major version is neither a marketing ploy nor a guarantee that major effort awaits." - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
+11. "A design system versioning by library applies the same version number to all system assets simultaneously" - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
+12. "enables adopting teams to mix and match button version 5.3.1 with form checkbox 3.1.0 and radio 1.1.0 in the same page." - Nathan Curtis, Versioning Design Systems, on versioning by component [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
+13. "Keep track of changes you've made to your files with version history." - View a file's version history, Figma Learn [https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history](https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history)
+14. "This allows you to communicate decisions and changes to the people who use your library." - Publish a library, Figma Learn [https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library](https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library)
+15. "CalVer is a versioning convention based on your project's release calendar." - Calendar Versioning [https://calver.org/](https://calver.org/)
+16. "A changelog is a file which contains a curated, chronologically ordered list of notable changes for each version of a project." - Keep a Changelog 1.1.0 [https://keepachangelog.com/en/1.1.0/](https://keepachangelog.com/en/1.1.0/)

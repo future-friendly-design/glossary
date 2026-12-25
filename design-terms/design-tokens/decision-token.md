@@ -59,7 +59,7 @@ Spectrum says these tokens are the main way people use its design tokens.<sup>6<
 
 Other teams call these semantic tokens or system tokens.<sup>7</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), calls this tier semantic tokens.<sup>8</sup>
 
-Take care with the word semantic. It means that a name has meaning, but the option names and the component-specific names are meaningful too, so decision token is the simpler name for this tier. Some people also call everything in the middle an alias. In this glossary [alias token](alias-token.md) is its own term, for any token that references another, in any tier.
+Take care with the word semantic. It means that a name has meaning, but the option names and the component-specific names are meaningful too, so this glossary uses decision token for this tier. Some people also call everything in the middle an alias. In this glossary [alias token](alias-token.md) is its own term, for any token that references another, in any tier.
 
 Design decision is another phrase to watch. Every design token records a design decision, but a decision token is only the middle tier.
 

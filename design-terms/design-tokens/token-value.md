@@ -75,7 +75,7 @@ Take care with the last one. For an alias token, what is written is a reference 
 
 ### Future friendly approach to token values
 
-**Change the value and keep the name.** When you do, nothing that asks for the name has to change. So we don't count it as a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to manually update the code. Your team may decide that a big change to a value counts as one too.
+**Change the value and keep the name.** When you do, nothing that asks for the name has to change. So we don't count it as a [breaking change](../breaking-change.md), an update to a design system that requires an engineer to manually update the code. Your team may decide that a big change to a value counts as one too.
 
 References allow you to follow the chain, or the flow of information, through your design system. The flow runs from the [option tokens](option-token.md), which are all the options you have to choose from, to the decisions you've made, where you give them a new name, sometimes called an alias. At the top level of our [token structure](token-structure.md), the way tokens are organized and named, you are going to see raw, hard-coded values. Lower down, you will mostly see references.
 

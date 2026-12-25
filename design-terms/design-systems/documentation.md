@@ -38,29 +38,30 @@ license: CC-BY-4.0
 
 Documentation is the part of a design system that shows people how to use it.
 
-A [design system](../design-system.md) is a set of related systems that manage design decisions shared across teams, tools and technologies. It is not just the design, or the code, or the documentation. It is all of those things working together. The decisions in it are written down in different places, and each one answers a different question. A [design token](../design-token.md), a design decision written down with a name, shows what was decided. The documentation for a [component](../component.md), a reusable piece of an interface, shows how to use it.<sup>1</sup> An [architecture decision record](../architecture-decision-record.md) keeps the reasons, so it shows why.
+A [design system](../design-system.md) is a set of related systems that manage design decisions shared across teams, tools and technologies. It is not just the design, or the code, or the documentation. It is all of those things working together. Documentation can explain what a part is for, when to choose it, how to add it to a product, what changed and why. It can cover a [component](../component.md), a reusable piece of an interface such as a button, or a [design token](../design-token.md), a design decision written down with a name. It can live on a website, beside the code, inside a design file, or in several of those places.
 
 ### Why it matters in design systems
 
-You find a button in the library, and there are twelve versions of it. Which one do you need? If the answer is only in one person's head, you have to find that person, and so does everyone after you.
+Documentation is where a design system answers questions when nobody is there to ask. Say you find a button in the library, and there are twelve versions of it. Which one do you need? If the answer is only in one person's head, you have to find that person, and so does everyone after you.
 
-Documentation answers the question when that person is busy, asleep or working somewhere else. It also serves more people than the design team. The users of a design system are anyone who touches it, or who touches what goes into it or comes out of it. That can be a designer, a developer, a researcher, a vendor, or someone making a slide presentation who needs the right logo colour.
+With documentation, you can look up the answer when that person is busy, asleep or working somewhere else. Two teams who read the same page can make the same choice, so their products match.
 
-Some of those readers are not people. AI agents, which are software that does tasks for you, read the same pages, and clear writing helps them for the same reasons it helps everyone else.
+Documentation also serves more people than the design team. The users of a design system are anyone who touches it, or who touches what goes into it or comes out of it. That can be a designer, a developer, a researcher, a vendor, or someone making a slide presentation who needs the right logo colour.
 
-### Example
+Some of those readers are not people. AI agents, which are software that does tasks for you, can read the same pages, and clear writing helps them for the same reasons it helps everyone else.
 
-Someone wants to delete a file, and they are looking at the button in a design system. This is where each answer could live.
+### How teams do it
 
-| The question | Where the answer lives |
+These published design systems all have documentation for their button. They divide it up in different ways.
+
+| Design system | How the documentation is arranged |
 | --- | --- |
-| Which button do I use to delete something? | The page for the button, under "When to use it" |
-| What does this colour token mean? | The [token description](../design-tokens/token-description.md), the note stored with the token itself |
-| How do I add it to my code? | The developers' documentation, often in a tool such as Storybook, which shows components working and can hold guidelines beside them<sup>2</sup> |
-| Why is it called `danger` and not `red`? | The architecture decision record |
-| What changed since last month? | The changelog, a list of the changes in each [version](versioning.md) |
+| [GOV.UK Design System](https://design-system.service.gov.uk/components/button/), for UK government services | One long page. It has the code, when to use the button, how it works, research and a list of recent changes<sup>1</sup> |
+| [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | Separate tabs for guidelines, specifications, code and accessibility<sup>2</sup> |
+| [Primer](https://primer.style/product/components/button/), by GitHub | An overview, guidelines and accessibility, with links to the code and to the design file<sup>3</sup> |
+| [GitLab](https://design.gitlab.com/get-started/uik-annotation) | A website, and notes inside the design tool too. Each component there can have a description of its purpose and how it is meant to be used<sup>4</sup> |
 
-One person does not have to write all of it. Developers usually look after the documentation for the code. What helps is a page that says which place holds which answer.
+Teams also use tools made for this. Storybook shows coded components working, and can hold guidelines beside them.<sup>5</sup>
 
 ### Also called
 
@@ -68,16 +69,32 @@ Most people say docs. Some teams say guidelines, or call the whole website "the 
 
 ### Common mistake
 
-Starting documentation and never keeping it up. Most of us have done it.<sup>3</sup> It begins with energy and good intentions, then the system changes, and one day a page says something that is no longer true. After that happens a few times, people stop looking and go back to asking each other. A short page that is right is worth more than a long one that used to be.
+Starting documentation and never keeping it up. Most of us have done it.<sup>6</sup> It begins with energy and good intentions, then the system changes, and one day a page says something that is no longer true. After that happens a few times, people stop looking and go back to asking each other. A short page that is right is worth more than a long one that used to be.
 
-### In practice
+### Future friendly approach to documentation
+
+**Decide which place answers which question, and tell people where to look.** Three kinds of record work together. A design token shows what was decided. The documentation for a component shows how to use it.<sup>7</sup> An [architecture decision record](../architecture-decision-record.md), a note that keeps the reasons, shows why.
+
+Someone wants to delete a file, and they are looking at the button in a design system. This is where each answer could live.
+
+| The question | Where the answer could live |
+| --- | --- |
+| Which button do I use to delete something? | The page for the button, under "When to use it" |
+| What does this colour token mean? | The [token description](../design-tokens/token-description.md), the note stored with the token itself |
+| How do I add it to my code? | The developers' documentation, often in a tool such as Storybook |
+| Why is it called `danger` and not `red`? | The architecture decision record |
+| What changed since last month? | The changelog, a list of the changes in each [version](versioning.md) |
+
+One person does not have to write all of it. Developers usually look after the documentation for the code. What helps is a page that says which place holds which answer.
+
+To keep it useful, try this. If another way suits your team, use it.
 
 * **Write each value once.** If a page repeats the colour codes, it goes out of date the next time someone changes a colour. Take values from the [source of truth](../source-of-truth.md), the place your team trusts for the current version, where you can. Use the page for what the source cannot say, such as when to choose one option over another.
 * **Meet people where they work.** Ask where your users touch the system: the design file, the code, the content tool, the website. Put a short answer there, with a link to the full one.
 * **Keep one full version outside the design file.** Notes in a design tool are helpful. As a team grows, information gets harder to find, and one place to search matters more.
-* **Say what is not covered.** [Accessibility](accessibility.md), which is about whether people with disabilities can use what you make, is a good place to start. Nielsen Norman Group suggests that the documentation of each component shows clearly where the system's responsibility ends and the team's begins.<sup>4</sup>
+* **Say what is not covered.** [Accessibility](accessibility.md), which is about whether people with disabilities can use what you make, is a good place to start. Nielsen Norman Group suggests that the documentation of each component shows clearly where the system's responsibility ends and the team's begins.<sup>8</sup>
 * **Write down the other names.** People search for the word they know, and it may not be yours. Put the other names in the component's description, with an example of what you mean by it. [Component library](component-library.md) shows how.
-* **Know which kind of page you are writing.** Diátaxis, a method for organizing documentation, separates tutorials, how-to guides, technical reference and explanation.<sup>5</sup> A page that tries to be all four is hard to use for any of them.
+* **Know which kind of page you are writing.** Diátaxis, a method for organizing documentation, separates tutorials, how-to guides, technical reference and explanation.<sup>9</sup> A page that tries to be all four is hard to use for any of them.
 * **Date it, and give it an owner.** A date tells the reader whether the page is older than the change they are asking about. An owner is someone to tell when it is wrong.
 
 ***
@@ -93,8 +110,12 @@ Starting documentation and never keeping it up. Most of us have done it.<sup>3</
 
 ### Sources
 
-1. "Your component documentation (that shows the how)" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-2. "That allows you to create UI library usage guidelines, design system sites, and more." - How to document components, Storybook [https://storybook.js.org/docs/writing-docs](https://storybook.js.org/docs/writing-docs)
-3. "we've all started documentation that we never kept up with." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-4. "Each component's documentation should draw that line explicitly" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
-5. "Diátaxis identifies four distinct needs, and four corresponding forms of documentation - tutorials, how-to guides, technical reference and explanation." - Diátaxis [https://diataxis.fr/](https://diataxis.fr/)
+1. "When to use this component" and "How it works" and "Research on this component" and "Recent changes" - headings on the Button page, GOV.UK Design System [https://design-system.service.gov.uk/components/button/](https://design-system.service.gov.uk/components/button/)
+2. "Guidelines Specifications Code Accessibility" - tabs on the Button page, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
+3. "Overview Guidelines Accessibility" - tabs on the Button page, Primer (GitHub) [https://primer.style/product/components/button/](https://primer.style/product/components/button/)
+4. "Use descriptions to identify the purpose and intended use of the component." - Annotation, GitLab Pajamas [https://design.gitlab.com/get-started/uik-annotation](https://design.gitlab.com/get-started/uik-annotation)
+5. "That allows you to create UI library usage guidelines, design system sites, and more." - How to document components, Storybook [https://storybook.js.org/docs/writing-docs](https://storybook.js.org/docs/writing-docs)
+6. "we've all started documentation that we never kept up with." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+7. "Your component documentation (that shows the how)" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+8. "Each component's documentation should draw that line explicitly" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
+9. "Diátaxis identifies four distinct needs, and four corresponding forms of documentation - tutorials, how-to guides, technical reference and explanation." - Diátaxis [https://diataxis.fr/](https://diataxis.fr/)

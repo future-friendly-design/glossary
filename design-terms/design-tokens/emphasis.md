@@ -57,15 +57,15 @@ These published design systems all have levels of emphasis, and they use differe
 | [Atlassian](https://atlassian.design/foundations/color) | A long range, from `subtlest` to `boldest`<sup>1</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-reading) | `default`, `subtle` and `strong`<sup>2</sup> |
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | `default`, then `muted` for the quieter version of a colour and `emphasis` for the stronger one<sup>3</sup> |
-| [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | High, medium and low emphasis when it describes its buttons.<sup>4</sup> The buttons themselves are named `primary`, `secondary` and `tertiary` |
+| [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | High, medium and low emphasis when it describes its buttons.<sup>4</sup> The buttons themselves are named `primary`, `secondary` and `tertiary`. Its border colours use `subtle` and `strong`<sup>5</sup> |
 
 ### Also called
 
-You may hear visual emphasis or visual prominence. [Carbon](https://carbondesignsystem.com/components/button/usage/) uses "visual prominence" when it compares its buttons.<sup>5</sup> Some people say visual hierarchy, which can also mean the order of a whole page. [Hierarchy](hierarchy.md) covers that.
+You may hear visual emphasis or visual prominence. [Carbon](https://carbondesignsystem.com/components/button/usage/) uses "visual prominence" when it compares its buttons.<sup>6</sup> Some people say visual hierarchy, which can also mean the order of a whole page. [Hierarchy](hierarchy.md) covers that.
 
 When `emphasis` is itself a word in a name, as it is in Primer, it can be hard to read on its own. Someone may guess that it means italics, or that it is the name of a [brand](brand.md).
 
-In HTML, the language that structures web pages, the `em` element is also about emphasis. It means stress emphasis,<sup>6</sup> the way you say one word more strongly in a sentence. Moving it changes the meaning of the sentence,<sup>7</sup> not only how it looks.
+In HTML, the language that structures web pages, the `em` element is also about emphasis. It means stress emphasis,<sup>7</sup> the way you say one word more strongly in a sentence. Moving it changes the meaning of the sentence,<sup>8</sup> not only how it looks.
 
 ### Common mistake
 
@@ -109,6 +109,7 @@ When you choose your own levels, try this.
 2. "Example ordinal scale are default, subtle, strong and sm, md, lg." - Reading design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-reading](https://design.gitlab.com/product-foundations/design-tokens-reading)
 3. "The secondary color variant for a given token." and "The opposite of "muted", emphasis is a stronger color variant." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 4. "A high-emphasis button can be accompanied by medium- and low-emphasis buttons that perform less important actions." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
-5. "Although secondary buttons have less visual prominence because they are less saturated than their primary counterparts, they are still tonally heavy." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
-6. "The em element represents stress emphasis of its contents." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
-7. "The placement of stress emphasis changes the meaning of the sentence." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
+5. "$border-subtle-01", "$border-strong-01" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
+6. "Although secondary buttons have less visual prominence because they are less saturated than their primary counterparts, they are still tonally heavy." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
+7. "The em element represents stress emphasis of its contents." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
+8. "The placement of stress emphasis changes the meaning of the sentence." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)

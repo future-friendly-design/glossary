@@ -41,15 +41,33 @@ The composed [component](../component.md) is the [parent](parent-component.md), 
 
 Look at a form on any website. The same pieces come back again and again: a label, a box to type in, a message when something is wrong. Building every form from nothing would mean drawing those pieces every time.
 
-Composing is a building block approach. Each block is made once, as its own component, and the bigger components are put together from the blocks. When the label changes, every form that uses it changes with it.
+Composing is a building block approach. Each block is made once, as its own [component](../component.md), which is a reusable piece of an interface. A composed component is a bigger one that is put together from those blocks. When the label changes, the forms that use it can change with it.
 
-It is also simpler to think about. People who are new to design systems often try to make one piece that does everything, with an option for every case. It is easier to make small pieces that each do one job, and put them together. The composed parent then holds what belongs to the whole. An error message, for example, can belong to the form field, so the box you type in doesn't need to know about it.
+In a [design system](../design-system.md), the set of related systems that manage a team's design decisions, it also helps design and code to match. Developers can build from smaller pieces too, so a component that is composed in the design file is easier to compare with the code. The team still has a choice to make: does it give people the finished piece, the blocks, or both?
 
-Developers work this way too, so a component that is composed in the design file is easier to match to the code.
+### How teams do it
 
-### Example
+A form field is a good example, because it needs a label, a box and a message. These libraries of code put the pieces together in different places.
 
-In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), `split-button` is a composed component. It is a button with a second, smaller button attached to it that opens a menu.
+| Library | Who puts the pieces together |
+| --- | --- |
+| [Material UI](https://mui.com/material-ui/react-text-field/) | The library. `TextField` comes complete, with a label, an input and help text.<sup>1</sup> It is made of smaller components that you can also use yourself<sup>2</sup> |
+| [Base UI](https://base-ui.com/react/components/field) | You do. The library gives you the parts to assemble,<sup>3</sup> and the error message is one of them<sup>4</sup> |
+| [shadcn/ui](https://ui.shadcn.com/docs/components/base/field) | You do. You combine labels, controls and help text into a field<sup>5</sup> |
+
+A composed component doesn't have to be in the design system at all. Brad Frost, who writes about design systems, uses the word [recipe](https://bradfrost.com/blog/post/design-system-components-recipes-and-snowflakes/) for one that is made from the system's components but is too specific to one product to live in the system.<sup>6</sup>
+
+### Also called
+
+Brad Frost's Atomic Design has names for the sizes. Small groups of elements are molecules,<sup>7</sup> and larger groups are organisms.<sup>8</sup> Both are composed. In this glossary, composed covers them all, whatever their size.
+
+You may also hear **compound component**. In React, a common way of building interfaces, it is usually the name for one way of writing code, where the parts share information with each other behind the scenes.<sup>9</sup> A component can be composed without being written like that, so this glossary doesn't use the two words for the same thing.
+
+### Future friendly approach to composed components
+
+**Make small pieces that each do one job, and put them together.** People who are new to design systems often try to make one piece that does everything, with an option for every case. Small pieces are simpler to think about.
+
+In Future Friendly UI, Sam Gordashko's design system, `split-button` is a composed component. It is a button with a second, smaller button attached to it that opens a menu.
 
 * `split-button` is the parent. It holds the two buttons together and draws one border around the pair.
 * `split-button-action` is the main button. It was made for this parent. When the main button has to show that something is switched on, `split-button-toggle` takes its place.
@@ -57,11 +75,7 @@ In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), `sp
 
 Someone who designs a screen only needs `split-button`. The smaller components are there for the people who build and maintain it.
 
-### Also called
-
-Brad Frost's Atomic Design has names for the sizes. Small groups of elements are molecules,<sup>1</sup> and larger groups are organisms.<sup>2</sup> Both are composed. In this glossary, composed covers them all, whatever their size.
-
-You may also hear **compound component**. In React, a common way of building interfaces, it is usually the name for one way of writing code, where the parts share information with each other behind the scenes.<sup>3</sup> A component can be composed without being written like that, so this glossary doesn't use the two words for the same thing.
+When you compose one of your own, try giving the parent what belongs to the whole. An error message, for example, can belong to the form field, so the box you type in doesn't need to know about it. If your code library puts it somewhere else, you can follow the code.
 
 ***
 
@@ -76,6 +90,12 @@ You may also hear **compound component**. In React, a common way of building int
 
 ### Sources
 
-1. "In interfaces, molecules are relatively simple groups of UI elements functioning together as a unit." - Atomic Design, chapter 2, Brad Frost [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-2. "Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms." - Atomic Design, chapter 2, Brad Frost [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-3. "The `<MenuButton>`, `<MenuList>`, and `<MenuItem>` components each access and/or manipulate that state, and it's all done implicitly." - React Hooks: Compound Components, Kent C. Dodds [https://kentcdodds.com/blog/compound-components-with-react-hooks](https://kentcdodds.com/blog/compound-components-with-react-hooks)
+1. "The TextField wrapper component is a complete form control including a label, input, and help text." - Text Field, Material UI documentation [https://mui.com/material-ui/react-text-field/](https://mui.com/material-ui/react-text-field/)
+2. "TextField is composed of smaller components" - Text Field, Material UI documentation [https://mui.com/material-ui/react-text-field/](https://mui.com/material-ui/react-text-field/)
+3. "Import the component and assemble its parts:" - Field, Base UI documentation [https://base-ui.com/react/components/field](https://base-ui.com/react/components/field)
+4. "An error message displayed if the field control fails validation." - Field, Base UI documentation [https://base-ui.com/react/components/field](https://base-ui.com/react/components/field)
+5. "Combine labels, controls, and help text to compose accessible form fields and grouped inputs." - Field, shadcn/ui documentation [https://ui.shadcn.com/docs/components/base/field](https://ui.shadcn.com/docs/components/base/field)
+6. "Recipe components are specific compositions of design system components (for the most part) that are to be consistently used across a product, but aren't agnostic enough to live in the design system." - Design system components, recipes, and snowflakes, Brad Frost [https://bradfrost.com/blog/post/design-system-components-recipes-and-snowflakes/](https://bradfrost.com/blog/post/design-system-components-recipes-and-snowflakes/)
+7. "In interfaces, molecules are relatively simple groups of UI elements functioning together as a unit." - Atomic Design, chapter 2, Brad Frost [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+8. "Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms." - Atomic Design, chapter 2, Brad Frost [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
+9. "The `<MenuButton>`, `<MenuList>`, and `<MenuItem>` components each access and/or manipulate that state, and it's all done implicitly." - React Hooks: Compound Components, Kent C. Dodds [https://kentcdodds.com/blog/compound-components-with-react-hooks](https://kentcdodds.com/blog/compound-components-with-react-hooks)
