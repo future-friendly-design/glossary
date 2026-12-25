@@ -1,7 +1,7 @@
 # 0007. Credit contributors collectively, not with per-entry bylines
 
 **Status:** Accepted
-**Last updated:** 2026-06-20
+**Last updated:** 2026-12-25
 
 ### What we learned:
 Glossary entries are living, collaborative reference content: one person drafts, another corrects, an expert reviews, and someone fixes a detail later.
@@ -19,6 +19,9 @@ Git history is the authoritative, granular record, and GitBook surfaces a per-pa
 Each entry's `contributors` frontmatter captures the data per entry without rendering a byline.
 [CONTRIBUTORS.md](../CONTRIBUTORS.md) recognizes people by name with their consent; it is kept out of `SUMMARY.md` (so unpublished on the GitBook site) until it is populated.
 Expert reviewers are credited only with permission.
+`contributors.yml` lists the people who agreed to be named, and `scripts/update_contributors.py` joins it with the entries to fill in the lists in CONTRIBUTORS.md.
+Sam asked for this on 2026-12-25: "A way to credit contributors across all entries is ideal."
+An entry may only name someone who is in that file, so nobody is credited without agreeing.
 
 ### Documented in:
-[CONTRIBUTORS.md](../CONTRIBUTORS.md); entry `contributors` frontmatter; this record.
+[CONTRIBUTORS.md](../CONTRIBUTORS.md); entry `contributors` frontmatter; `contributors.yml`; `scripts/update_contributors.py`; this record.

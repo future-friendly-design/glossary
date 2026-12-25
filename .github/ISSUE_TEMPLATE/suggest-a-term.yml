@@ -1,0 +1,42 @@
+name: Suggest a term
+description: A term you looked for and did not find.
+title: "New term: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. Please search the glossary first, because the term may be there under another name. This form is public, so please leave out private details.
+  - type: input
+    id: term
+    attributes:
+      label: What is the term?
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: What does it mean, in your own words?
+      description: A rough answer is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong in this glossary?
+      description: Where did you meet it, and what would it help someone decide or build?
+    validations:
+      required: true
+  - type: input
+    id: names
+    attributes:
+      label: Does it have other names?
+      description: In another tool, field or language.
+  - type: textarea
+    id: source
+    attributes:
+      label: Do you know a good source for it?
+  - type: input
+    id: credit
+    attributes:
+      label: Would you like to be credited?
+      description: Tell us how to name you. Leave this empty if you would rather not be named.

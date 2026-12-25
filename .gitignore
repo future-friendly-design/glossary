@@ -22,3 +22,6 @@ verified-sources-code-cluster.md
 
 # Local review artefacts from glossary-entry-verify — not glossary content
 findings-report-*.md
+
+# Python
+__pycache__/

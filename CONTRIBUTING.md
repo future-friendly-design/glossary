@@ -2,14 +2,46 @@
 
 Thank you for helping improve the Future Friendly Glossary. This is a v0.1 draft under expert review, so corrections and fact-checks are especially valuable, above all from people who speak, write, and work with the languages and scripts covered here.
 
-There are two ways to help:
+Pick the way in that suits you. You do not need to read this whole page to fix a fact or suggest a term.
 
-* **Propose a correction or edit** to an existing term. Open an issue, or edit the term's file and open a pull request.
-* **Propose a new term.** Open an issue describing the term and why it belongs, or draft the entry following the format below and open a pull request.
+| I want to | Do this |
+| --- | --- |
+| Point out something wrong or missing | [Report a correction](https://github.com/future-friendly-design/glossary/issues/new?template=correct-a-fact.yml). Name the term, say what is wrong, and tell us where the right answer can be checked. |
+| Suggest a new term | [Suggest a term](https://github.com/future-friendly-design/glossary/issues/new?template=suggest-a-term.yml). Tell us what it means to you and why it belongs. |
+| Edit an entry myself | Follow [Edit an entry](#edit-an-entry) below. |
+| Write a new entry | Read [How terms are organized](#how-terms-are-organized) and [Entry format](#entry-format), copy a similar entry, and open a pull request. |
+
+All of these need a free GitHub account. **If you do not use GitHub,** a short form and an email address are being set up, and both will be linked here.
+
+You do not have to write perfect English, know the format, or have a finished answer. "This is not how we write it" is useful on its own, especially from someone who uses the language.
+
+By taking part you agree to follow our [code of conduct](https://github.com/future-friendly-design/glossary/blob/main/CODE_OF_CONDUCT.md).
+
+### Edit an entry
+
+A **pull request** is a proposed change that a maintainer reads before it goes into the glossary. You can make one in your browser:
+
+1. Open the term's file. Each term is one file, named after the term, and [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md) links to all of them.
+2. Select the pencil button at the top right of the file. If GitHub asks, select **Fork this repository**, which makes your own copy to edit.
+3. Make your change. Leave the lines between the two `---` marks at the top alone, unless they are what you are correcting.
+4. Select **Commit changes**, then **Propose changes**, then **Create pull request**.
+5. Say what you changed and where the fact can be checked.
+
+### What happens next
+
+1. An automatic check reads your pull request for broken links, missing parts and unsafe content. The first time you contribute, it may wait until a maintainer starts it. If it finds a problem, it says what to change.
+2. A person reads the change. Nothing is published by the check alone.
+3. We accept it, ask you a question, or explain why it does not fit.
+
+We are still deciding who reviews facts about each language and script, and how long a reply usually takes. We will say so here once that is settled.
+
+### Getting credit
+
+Everyone who agrees to be named is listed in [`CONTRIBUTORS.md`](https://github.com/future-friendly-design/glossary/blob/main/CONTRIBUTORS.md) with the entries they worked on. Tell us in your issue or pull request how you want to be named, or add yourself to [`contributors.yml`](https://github.com/future-friendly-design/glossary/blob/main/contributors.yml). If you would rather not be named, you do not have to do anything.
 
 ## How terms are organized
 
-Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation, and a link on the category's overview page. A check on your pull request tells you if one of these is missing. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
+Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation, and a link on the category's overview page. Every entry you link to should also list yours under its own "Related terms and mentions"; if you get stuck on that part, say so in your pull request. A check on your pull request tells you if one of these is missing. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
 
 A term belongs to one or more categories. This release covers nine (writing systems & scripts; language & linguistics; typography; design tokens; design systems; fonts; internationalization & localization; text shaping & layout; text encoding & characters), and the set will expand as the glossary grows into a broader design-system reference. Each category also has an **overview** page, the `README.md` in its folder, that introduces the area and links its member terms.
 
@@ -34,10 +66,10 @@ tool_names:                  # what tools and specs call it; leave out if there 
   figma: Line height
   css: line-height
 related: [leading, vertical-trim, measure] # peer terms, by slug
-status: drafted              # drafted | voice-passed | expert-reviewed | published
-version_added: 0.1
-updated: 2026-06-18
-contributors: [sam-gordashko] # who has worked on the entry
+status: drafted              # always drafted for a new entry; a maintainer changes it
+version_added: 0.1           # leave as it is
+updated: 2026-06-18          # the date you wrote it
+contributors: []             # your id from contributors.yml, if you want to be named
 further_reading:             # typed list; see "Further reading" below
   - title: "line-height (MDN)"
     url: https://developer.mozilla.org/en-US/docs/Web/CSS/line-height
@@ -109,7 +141,7 @@ Keep it curated, not exhaustive: at most one link per type, and only types that 
 | `authority`   | the subject-matter side        | Foundations      |
 | `resource`    | a curated guide, talk, or book | Resource library |
 
-Cite verifiable primary sources (Unicode, W3C, MDN, type foundries, recognized typography references) over aggregators. Verify that every URL resolves before adding it.
+Cite verifiable primary sources (Unicode, W3C, MDN, type foundries, recognized typography references) over aggregators. Verify that every URL resolves before adding it. When you quote a source, copy its words exactly.
 
 ## Writing rules
 
@@ -117,18 +149,38 @@ Cite verifiable primary sources (Unicode, W3C, MDN, type foundries, recognized t
 * **Reader-value voice.** Frame guidance as "what this means for your work," not "what I do." Warm and plain, but not a personal diary.
 * **Show, don't just tell.** When a section describes doing something in a tool, link a source that demonstrates it.
 * **Concrete over vague.** "45 to 75 characters" beats "a comfortable line length."
+* **Script-neutral.** Do not treat English, or the Latin script, as the normal case that others differ from. Say which script or language a statement is true for.
+* **Symbol, not sign.** A script is made of symbols, marks and rules, so we do not call a symbol a "sign".
+* **Canadian spelling** in sentences (colour, behaviour, centre). Code keeps its own spelling (`color`).
+* **Link each glossary term** the first time you mention it.
 * **No em dashes.** Use commas, semicolons, colons, or periods.
-* **Be honest about status.** Do not mark a term beyond what has actually been verified.
+* **Flag what you are unsure of.** Say so in your pull request, not in the entry. This matters most for numbers of speakers, whether a language is endangered, and how a script is classified.
+* **Using an AI tool is fine.** Open every source yourself and check that it says what the entry says. [`AGENTS.md`](https://github.com/future-friendly-design/glossary/blob/main/AGENTS.md) has the rules for the tool.
 
-## Status pipeline
+## What status means
 
-The `status` field tracks how far an entry has come:
+The `status` field says how far an entry has been checked. New entries start at `drafted`, and only a maintainer changes it.
 
+| `status` | What it tells you |
+| --- | --- |
+| `drafted` | Written, and still to be edited. It may be only a placeholder. |
+| `voice-passed` | Edited so that it reads clearly. No subject-matter expert has checked the facts yet. |
+| `expert-reviewed` | A subject-matter expert has checked the facts. |
+| `published` | Safe to treat as final. |
+
+## Check your work
+
+GitHub runs these checks on every pull request, so this step is optional. To run them yourself you need Python with PyYAML:
+
+```bash
+python3 scripts/check_glossary.py
 ```
-drafted  ->  voice-passed  ->  expert-reviewed  ->  published
+
+```bash
+python3 scripts/check_safety.py
 ```
 
-Most entries are currently at `drafted` or `voice-passed`. `expert-reviewed` means a subject-matter expert has checked the facts. Only `published` is safe to treat as final.
+The first looks for missing parts and broken links. The second looks for hidden text, unsafe code and misleading links. Entries are plain text, with source numbers, tables and images; an image has to be added to the project, not loaded from another site.
 
 ## Why things are the way they are
 
@@ -136,4 +188,4 @@ The reasoning behind non-obvious project decisions (licensing, how the content i
 
 ## License
 
-By contributing, you agree that your contributions are licensed under [CC BY 4.0](https://github.com/future-friendly-design/glossary/blob/main/LICENSE), the same license as the rest of the project.
+By contributing, you agree that your contributions are licensed under [CC BY 4.0](https://github.com/future-friendly-design/glossary/blob/main/LICENSE), the same license as the rest of the project. Only send words and images that you made, or that you have permission to share under that license. Short quotes from a source are fine when you name the source.

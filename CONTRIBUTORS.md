@@ -8,9 +8,10 @@ How credit works here:
 
 - **Git history** is the authoritative record of who contributed what, and when.
 - **This page** recognizes contributors and reviewers by name, with their consent.
-- Each entry's `contributors` frontmatter tracks who has worked on it.
+- Each entry's `contributors` field names who worked on it, if they agreed to be named.
+- [`contributors.yml`](contributors.yml) holds the people who agreed, and a script joins the two to fill in the names below.
 
-If you have contributed and want to be added, removed, or listed differently, open an issue or note it in your pull request.
+If you have contributed and want to be added, removed, or listed differently, open an issue, note it in your pull request, or change `contributors.yml` yourself.
 Contributors and reviewers are listed only with their permission.
 
 ## Maintainers
@@ -19,9 +20,11 @@ Contributors and reviewers are listed only with their permission.
 
 ## Contributors
 
-To be populated.
+No one is listed here yet.
 
 ## Expert reviewers
 
 The SILICON language cohort reviews the writing-systems and language entries for accuracy.
 Reviewers will be credited here, with their permission, as reviews are completed.
+
+No one is listed here yet.
