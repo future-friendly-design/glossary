@@ -39,7 +39,7 @@ Composite means made of several parts. A composite token is a kind of [design to
 
 ### Why it matters in design systems
 
-Think of one text style, the saved look of a piece of text such as a heading. In Figma it looks like one thing, but when you break it open, it has a lot of design decisions inside it. At the very least, a font family, a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md) have to work in harmony in order to define a [font](../../programming-terms/fonts/font.md) style. That is why a text style is a composite.
+Think of one text [style](../design-systems/style.md), the saved look of a piece of text such as a heading. In Figma it looks like one thing, but when you break it open, it has a lot of design decisions inside it. At the very least, a font family, a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md) have to work in harmony in order to define a [font](../../programming-terms/fonts/font.md) style. That is why a text style is a composite.
 
 A colour is not a composite, for the most part. It is one little piece of a design decision, and it works on its own.
 
@@ -79,7 +79,7 @@ A composite token is not the same as a [token group](token-group.md). A composit
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Style](../design-systems/style.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 
