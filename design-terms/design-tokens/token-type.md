@@ -89,7 +89,7 @@ Still putting the type at the front of every name because older systems had to. 
 
 ### Related terms and mentions
 
-[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

@@ -37,7 +37,7 @@ A colour code such as `#202020` tells a computer which colour to show, but it te
 
 This is the tier that gets shared with cross-functional team members, meaning the people in other roles who work with the design, such as product and marketing. These are the tokens most people use, so the names have to be friendly to the way those people work.
 
-A decision token could be applied to anything. Anytime you need something that looks and feels like the brand, you can use it.
+A decision token could be applied to anything. Anytime you need something that looks and feels like the [brand](brand.md), you can use it.
 
 This is also where [theming](../theme.md) happens. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in one brand it references a blue while in another brand it references a green. The name stays the same, but the value changes, and that is what lets the code switch themes.
 
@@ -84,7 +84,7 @@ The other version of this is a name that only makes sense to the person who wrot
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 

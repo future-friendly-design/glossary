@@ -51,7 +51,7 @@ You don't have to choose one or the other. A style can hold values you type in, 
 | --- | --- |
 | One colour, or one number such as a space or a corner | A variable |
 | Text settings, a shadow or a gradient | A style |
-| Text settings or a shadow that change with a [theme](../theme.md), the styling decisions for a specific context such as a brand | A style that uses variables |
+| Text settings or a shadow that change with a [theme](../theme.md), the styling decisions for a specific context such as a [brand](../design-tokens/brand.md) | A style that uses variables |
 
 ### Example
 
@@ -85,7 +85,7 @@ Expecting a text style to match the code. A text style looks like one thing in F
 
 ### Related terms and mentions
 
-[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Brand](../design-tokens/brand.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

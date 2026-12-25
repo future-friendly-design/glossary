@@ -42,7 +42,7 @@ It is a way to use a [design token](design-token.md) in Figma, and it is not the
 
 Picture a card drawn in light mode that also has to work in dark mode. With colours typed in by hand, you copy the card and recolour every part. With variables, you apply each one once and switch the frame, and the card changes.
 
-Theme switching is the main super power of variables. A [theme](theme.md) is the styling decisions for a specific context, such as a brand or a user preference. In Figma, you need variables to switch between themes.<sup>1</sup> If your work never needs that, you don't have to start with variables. A [style](design-systems/style.md), a set of properties you save and reuse, may be enough.
+Theme switching is the main super power of variables. A [theme](theme.md) is the styling decisions for a specific context, such as a [brand](design-tokens/brand.md) or a user preference. In Figma, you need variables to switch between themes.<sup>1</sup> If your work never needs that, you don't have to start with variables. A [style](design-systems/style.md), a set of properties you save and reuse, may be enough.
 
 Figma has six types of variable.<sup>2</sup>
 
@@ -87,7 +87,7 @@ Expecting a Figma variable to be the CSS variable in the code. They can share a 
 
 ### Related terms and mentions
 
-[Alias token](design-tokens/alias-token.md) · [Component](component.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Language](../language-terms/linguistics/language.md) · [Letter spacing](typography/letter-spacing.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Theme](theme.md) · [Token group](design-tokens/token-group.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable collection](design-systems/variable-collection.md) · [Design systems](design-systems/)
+[Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Language](../language-terms/linguistics/language.md) · [Letter spacing](typography/letter-spacing.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Theme](theme.md) · [Token group](design-tokens/token-group.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable collection](design-systems/variable-collection.md) · [Design systems](design-systems/)
 
 ### Further reading
 

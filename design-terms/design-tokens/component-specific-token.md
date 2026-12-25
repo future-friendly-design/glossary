@@ -37,7 +37,7 @@ A button looks simple, but it has a background, a text colour, padding (the spac
 
 Once you build components styled with tokens from the decisions you've made, you can create component-specific tokens to be shared with engineers in code.<sup>1</sup> They are written for developers, and for machines such as build tools and AI models, so each one says exactly where a decision goes. They can also help designers stay consistent.
 
-The big benefit is that the name does not change. The name tells the system which component, interaction state and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>2</sup> A brand or a [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to change the code by hand. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference.
+The big benefit is that the name does not change. The name tells the system which component, interaction state and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>2</sup> A [brand](brand.md) or a [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to change the code by hand. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference.
 
 In the paint store story on [Token structure](token-structure.md), component-specific tokens are the heart drawn on the wall and on the paint can, so the people doing the painting know exactly what goes where.
 
@@ -75,7 +75,7 @@ A good signal that you do want some is when your team keeps asking where to use 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 

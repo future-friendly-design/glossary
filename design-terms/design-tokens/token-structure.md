@@ -44,7 +44,7 @@ If you have to look at one list of a few hundred things, with primitive [values]
 
 It also shapes the [names](token-name.md). Think about this as tiers of design decisions captured as design tokens.<sup>1</sup> Each tier holds different design decisions, with different uses and purposes, so the names in each tier can be written to suit it.<sup>2</sup> That way a name tells you where the token lives in the [design system](../design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. The name becomes self-addressing, like an address you can read.
 
-The three words in the definition are the goals. Scaling means the system can grow to more brands, products and [themes](../theme.md), which are the styling decisions for a specific context, such as a brand, platform or user preference. Automation means software can carry a change from design into code. Adoption means people on your team actually use it.
+The three words in the definition are the goals. Scaling means the system can grow to more [brands](brand.md), products and [themes](../theme.md), which are the styling decisions for a specific context, such as a brand, platform or user preference. Automation means software can carry a change from design into code. Adoption means people on your team actually use it.
 
 ### Examples
 
@@ -91,7 +91,7 @@ Treating the three tiers as a rule that every system has to fit. Three tiers is 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

@@ -51,7 +51,7 @@ In Future Friendly UI, Sam Gordashko's design system, one token file holds the t
 
 If the team chooses a slightly different grey, they change it in that one token. The button's hover background follows, and so does everything else that references it.
 
-A shared library can work the same way. One team looks after the brand colour, and other teams reference it, then add their own values where they need something different.
+A shared library can work the same way. One team looks after the [brand](design-tokens/brand.md) colour, and other teams reference it, then add their own values where they need something different.
 
 ### Also called
 
@@ -68,7 +68,7 @@ They can all be useful to one team. Write down which place is the source for eac
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Figma variable](figma-variable.md) · [Theme](theme.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Figma variable](figma-variable.md) · [Theme](theme.md) · [Design systems](design-systems/)
 
 ### Further reading
 

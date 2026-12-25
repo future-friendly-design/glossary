@@ -86,7 +86,7 @@ Thinking modes are only for light and dark. The same switch works for anything w
 
 ### Related terms and mentions
 
-[Alias token](../design-tokens/alias-token.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Scale](../design-tokens/scale.md) · [Style](style.md) · [Theme](../theme.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Alias token](../design-tokens/alias-token.md) · [Brand](../design-tokens/brand.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Scale](../design-tokens/scale.md) · [Style](style.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 
