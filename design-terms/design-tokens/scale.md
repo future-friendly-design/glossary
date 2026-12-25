@@ -36,7 +36,7 @@ license: CC-BY-4.0
 
 A scale represents a range of design decisions, organized and named to communicate a progressional relationship.
 
-A progressional relationship means there is an order you move through step by step, such as small to large or light to dark. Each step on a scale is a [design token](../design-token.md), a design decision written in a common language. The last part of its [name](token-name.md) is its position on the scale.
+A progressional relationship means there is an order you move through step by step, such as small to large or light to dark. Each step on a scale is a [design token](../design-token.md), a design decision written in a common language. Its [name](token-name.md) says its position on the scale, often in the last part.
 
 ### Why it matters in design systems
 
