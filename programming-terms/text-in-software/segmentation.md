@@ -56,7 +56,7 @@ Splitting on whitespace to count words, truncate text, or build a search index. 
 
 ### In practice
 
-* **Use a Unicode-aware segmenter:** in JavaScript, `Intl.Segmenter` with `granularity: "word"` (or `"sentence"`, `"grapheme"`) builds on the UAX #29 defaults;<sup>3</sup> server-side, [ICU](../internationalization-and-localization/icu.md) provides the same, including dictionary-based word breaking for Thai and [CJK](../../language-terms/writing-systems-and-scripts/cjk.md).<sup>4</sup> See [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter).
+* **Use a Unicode-aware segmenter:** in JavaScript, `Intl.Segmenter` with `granularity: "word"` (or `"sentence"`, `"grapheme"`) builds on the UAX #29 defaults;<sup>3</sup> server-side, [ICU](../internationalization-and-localization/icu.md) provides the same, including dictionary-based word breaking for Thai and, among the [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) languages, Chinese and Japanese.<sup>4</sup> See [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter).
 * **Match the unit to the task:** count and truncate by grapheme cluster for "characters," segment by word for word counts and search, by sentence for snippets. Each is a different boundary.
 * **Languages:** word segmentation quality is language-specific; confirm space-less scripts with the language experts and test with real content.
 
