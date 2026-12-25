@@ -65,7 +65,7 @@ Now write one part another way: `action.button.neutral.strong.hover.root.backgro
 
 People also say syntax rules, formatting rules or naming syntax.
 
-In programming, syntax is a wider idea. It is the set of rules for writing the code itself,<sup>2</sup> and breaking them causes a syntax error.<sup>3</sup> The Design Tokens Community Group, which publishes a format for token files, uses the word for the way a reference is written, as in "curly brace syntax".<sup>4</sup> In Figma, code syntax is a setting on a [variable](../figma-variable.md), where you type the name a developer will use.<sup>5</sup>
+In programming, syntax is a wider idea. It is the set of rules for writing the code itself,<sup>2</sup> and breaking them causes a syntax error.<sup>3</sup> The [Design Tokens Community Group](design-tokens-community-group.md), which publishes a format for token files, uses the word for the way a reference is written, as in "curly brace syntax".<sup>4</sup> In Figma, code syntax is a setting on a [variable](../figma-variable.md), where you type the name a developer will use.<sup>5</sup>
 
 ### Common mistake
 
@@ -82,7 +82,7 @@ Choosing the rules in the design file and finding out later that the code can't 
 
 ### Related terms and mentions
 
-[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 

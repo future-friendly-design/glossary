@@ -48,7 +48,7 @@ The rest of the [component](../component.md) stays as it was designed, and only 
 
 ### Why it matters in design systems
 
-Look at the cards on a shopping site and the cards on a news site. The outside is often the same, with the same corners and the same spacing, and what is inside is different every time. A slot is how one component can do both.
+Look at the cards on a shopping site and the cards on a news site. The outside is often the same, with the same corners and the same [spacing](../design-tokens/spacing.md), and what is inside is different every time. A slot is how one component can do both.
 
 Before slots, a team had to guess what people would need. A list with three items and a list with four items needed two different [variants](variant.md), or a row of hidden items to switch on. If your content was not on the list, you broke the link to the original and lost its updates. With a slot you can add as many items as you need, and the component does not have to change.
 
@@ -80,7 +80,7 @@ Using a slot for everything. A slot is a good place for content that is designed
 
 ### Related terms and mentions
 
-[Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Variant](variant.md) · [Design systems](./)
+[Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Spacing](../design-tokens/spacing.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 

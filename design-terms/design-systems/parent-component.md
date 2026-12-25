@@ -73,13 +73,13 @@ Expecting text to be a parent. Text is not a container, so it can't hold anythin
 
 * **Troubleshoot from the inside out.** Start with the child that looks wrong, then go up one parent at a time until you find the rule that causes it.
 * **Add a parent when two things need a rule between them.** Two buttons side by side don't know about each other. Put them in a container, and the container sets the space between them.
-* **Call it a wrapper when that is its only job.** A container that only sets spacing and alignment is often named with the word wrapper, such as `label-wrapper`. A developer can see at once what it is for.
+* **Call it a wrapper when that is its only job.** A container that only sets [spacing](../design-tokens/spacing.md) and alignment is often named with the word wrapper, such as `label-wrapper`. A developer can see at once what it is for.
 
 ***
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Theme](../theme.md) · [Design systems](./)
 
 ### Further reading
 

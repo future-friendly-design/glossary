@@ -36,7 +36,7 @@ license: CC-BY-4.0
 
 When a component has many variations, it can be split into sibling components.
 
-A variation is an alternate configuration of a [component](../component.md) for a specific use case, such as a button for deleting things. Sibling components are the separate components you get after the split. They belong to the same family and share a name, such as `button-neutral` and `button-danger`, and each one stands on its own. In a design tool, the versions that stay together in one set are [variants](variant.md). After a split, they are not variants of each other any more, but they are still variations of the same idea.
+A variation is an alternate configuration of a [component](../component.md) for a specific use case, such as a button for deleting things. Sibling components are the separate components you get after the split, and they are still related. They belong to the same family, and they are named so that anyone can see they go together. Often the names start the same way, such as `button-neutral` and `button-danger`. In a design tool, the versions that stay together in one set are [variants](variant.md). After a split, they are not variants of each other any more, but they are still variations of the same idea.
 
 ### Why it matters in design systems
 
@@ -46,7 +46,7 @@ Splitting it helps in three ways.
 
 * **The file stays fast.** When you add one copy of a component, Figma loads all the versions in the same set.<sup>1</sup> Smaller sets are lighter.
 * **People can see what exists.** Each sibling has its own picture in the list of components, so a designer can see that there is a danger button and doesn't have to open the neutral one to find out.
-* **Each one can have only what it needs.** If a danger button never has an icon at the end, that option doesn't have to be there.
+* **Each one can have only what it needs.** If a danger button never has an icon at the end, that option doesn't have to be there, and nobody can turn it on by mistake. The cost is that the team has more components to look after.
 
 The split is mostly for the design tool. In code, the whole family may be one component, and that is fine.
 
@@ -67,8 +67,8 @@ Splitting things that belong together. The resting look and the hover look of a 
 ### In practice
 
 * **Count, then look inside.** At about 25 versions, ask the question. The more layers (the pieces inside it) a component has, the lower that number should be.
-* **Ask whether anyone would swap them.** If a designer would never change one into the other, they have different purposes and can be separate.
-* **Compare the anatomy.** When the [parts inside](component-anatomy.md) are very different, a separate component is easier to maintain.
+* **Ask whether anyone would swap them.** Designers often change a small button into a medium one, so sizes can stay together. They rarely change a neutral button into a danger button, so those can be separate.
+* **Compare the anatomy.** When the [parts inside](component-anatomy.md) one version are very different from the rest, it can be easier to manage on its own. It is still a sibling.
 * **Use a flat name.** `button-neutral` shows the whole name wherever it appears. With `button/neutral`, Figma may show only "neutral", and the designer can't tell what kind of thing it is. A slash suits [child components](child-component.md), which people don't need to pick from a list.
 
 ***

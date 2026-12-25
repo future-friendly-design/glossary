@@ -75,7 +75,7 @@ Figma: scope a variable, or scopes. In code, "scope" means something else. For a
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Option token](../design-tokens/option-token.md) · [Style](style.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Design token](../design-token.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Option token](../design-tokens/option-token.md) · [Style](style.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

@@ -44,7 +44,7 @@ When a colour changes, nobody wants to hunt down every button that uses it. With
 
 A reference also lets you trace a value back to where it came from. You can follow the chain from a button's colour up to the palette it was chosen from. The same [token name](token-name.md) can reference a different value in each [theme](../theme.md), the styling decisions for a specific context such as a brand or [dark mode](../design-systems/mode.md). This is covered in [decision token](decision-token.md).
 
-In the Design Tokens Community Group's format, a W3C community group's specification for token files, a reference is written inside curly braces as the path to the other token, its [group](token-group.md) names and its own name joined by periods, like `{spacing.dynamic.2}`.<sup>1</sup> Tools that follow the format must also support a second way of writing a reference, with a property called `$ref`.<sup>2</sup> A reference can point to another alias, and tools must keep following until they reach a written value.<sup>3</sup> References must not go in a circle.<sup>4</sup>
+In the [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, a reference is written inside curly braces as the path to the other token, its [group](token-group.md) names and its own name joined by periods, like `{spacing.dynamic.2}`.<sup>1</sup> Tools that follow the format must also support a second way of writing a reference, with a property called `$ref`.<sup>2</sup> A reference can point to another alias, and tools must keep following until they reach a written value.<sup>3</sup> References must not go in a circle.<sup>4</sup>
 
 ### Examples
 
@@ -58,7 +58,7 @@ These three tokens come from Future Friendly UI, Sam Gordashko's [design system]
 
 The second and third are alias tokens. `rem` is a unit that grows with the text size a reader has set. In the last name, `action` is the group of components, `button` is the component, `sm` is the small size, `root` is the button's outer part, and `padding-inline` is the space inside it before and after the label.
 
-`spacing.dynamic.2` names an option: step 2 of the spacing that grows with text. `dimension.space.dynamic.sm` names a decision: this is the small (`sm`) amount of space to use, where `dimension` means a size and `space` means spacing.
+`spacing.dynamic.2` names an option: step 2 of the [spacing](spacing.md) that grows with text. `dimension.space.dynamic.sm` names a decision: this is the small (`sm`) amount of space to use, where `dimension` means a size and `space` means spacing.
 
 ### Also called
 
@@ -75,7 +75,7 @@ Two names can be confusing. "Reference token" is one article's other name for an
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
+[Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 
