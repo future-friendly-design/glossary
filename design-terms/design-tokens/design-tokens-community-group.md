@@ -57,7 +57,7 @@ The first stable version came out on 28 October 2025 and is called 2025.10.<sup>
 | --- | --- |
 | Format | How to write a token, a [group](token-group.md) of tokens, and a reference from one token to another |
 | Color | How to write colour values and opacity<sup>4</sup> |
-| Resolver | How to work with tokens that change by context, such as light and dark [mode](../design-systems/mode.md).<sup>5</sup> Each switch like that is a [theme dimension](theme-dimension.md) |
+| Resolver | How to work with tokens that change by context, such as light and dark [mode](../design-systems/mode.md).<sup>5</sup> This glossary calls a switch between contexts a [theme dimension](theme-dimension.md), and the format calls it a modifier |
 
 ### How teams do it
 

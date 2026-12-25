@@ -53,7 +53,7 @@ With a boundary, a team knows what it has to look after, and other people know w
 
 ### How teams do it
 
-These published design systems all have a way to decide whether something new belongs inside. They put the line in different places. A boundary says what is inside. [Governance](../design-systems/governance.md) says who decides that, and how someone asks for a change.
+These published design systems all have a way to decide whether something new belongs inside. They put the line in different places.
 
 | Design system | What helps something get in | What stays out |
 | --- | --- | --- |
@@ -63,6 +63,8 @@ These published design systems all have a way to decide whether something new be
 | [GitLab](https://design.gitlab.com/get-started/contribute) | It fits one of two layers. The design system team owns the core layer,<sup>10</sup> and the teams who make extended parts own those<sup>11</sup> | Anything the team classifies as out of scope<sup>12</sup> |
 
 Brad Frost sets the boundary by subject. In his work, a design system handles common interface patterns that can be used across an organization.<sup>13</sup> Brand, content and voice have a close [relationship](relationship.md) with it, and are looked after somewhere else.
+
+A system boundary is not the same as governance. A boundary says what is inside. [Governance](../design-systems/governance.md) says who decides that, and how someone asks for a change.
 
 ### Also called
 

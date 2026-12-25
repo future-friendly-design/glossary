@@ -85,9 +85,9 @@ These names come from Future Friendly UI, Sam Gordashko's design system. It has 
 | `density.space.sm` | `{spacing.dynamic.2}`, which is `0.5rem` | `{spacing.dynamic.1-50}`, which is `0.375rem` |
 | `density.space.md` | `{spacing.dynamic.3}`, which is `0.75rem` | `{spacing.dynamic.2-50}`, which is `0.625rem` |
 
-These are not the same tokens as `dimension.space.dynamic.sm` and `.md`. Those hold the same amounts in `classic`, but they stay the same in every density, and only the `density.space` tokens change.
-
 The curly brackets mean "take the value of the token with this name". A `rem` is a unit based on the reader's base text size, which is often 16 pixels, so `0.5rem` is usually 8 pixels and `0.375rem` is 6. Picture a card that uses `density.space.md`. It asks for the same name in both densities. The [token name](token-name.md) stays the same, the value changes, and the card gets tighter.
+
+The tokens in the table are not the same as `dimension.space.dynamic.sm` and `dimension.space.dynamic.md`. Those hold the same amounts in `classic`, but they stay the same in every density, and only the `density.space` tokens change.
 
 When you plan your own, try this.
 

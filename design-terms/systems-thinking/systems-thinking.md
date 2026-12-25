@@ -71,7 +71,7 @@ Trying to solve a problem with many sides using a flat tool. A design system may
 
 | Pattern | The question | For a dark mode |
 | --- | --- | --- |
-| Distinctions | What is it, and what is it not? | It is a second set of colours. It is not a new brand, which is a separate [theme dimension](../design-tokens/theme-dimension.md), or switch |
+| Distinctions | What is it, and what is it not? | It is a second set of colours. It is not a new brand. Brand is a separate [theme dimension](../design-tokens/theme-dimension.md), or switch |
 | Systems | What are its parts? | Backgrounds, text, borders, shadows, icons |
 | Relationships | What is connected to what? | Text may need a different [font weight](../../programming-terms/fonts/font-weight.md) to stay easy to read on a dark background, so type is connected too |
 | Perspectives | How does it look to each person who touches it? | A developer needs to know how it switches. Someone in marketing needs a logo that works on both |
