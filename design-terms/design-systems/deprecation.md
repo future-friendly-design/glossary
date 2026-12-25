@@ -8,7 +8,7 @@ aliases:
 tags:
   - design-system
 level: foundational
-depth: deep
+depth: core
 summary: "Deprecation is marking a part of a design system as no longer recommended while it still works, so people have time to move to its replacement."
 related:
   - breaking-change

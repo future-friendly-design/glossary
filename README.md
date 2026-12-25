@@ -2,7 +2,7 @@
 
 An open glossary for design systems: clear, reusable definitions of the terms designers and developers reach for in real product work. Every term is a self-contained, plain-language definition, with the connections that make it useful in practice.
 
-This first release covers typography and the multilingual text, script, and language terminology behind it, plus design tokens and design systems (the categories below). The glossary is built to grow into a broader design-system reference over time.
+This first release covers typography and the multilingual text, script, and language terminology behind it, plus design tokens, design systems and systems thinking (the categories below). The glossary is built to grow into a broader design-system reference over time.
 
 Licensed under [CC BY 4.0](https://github.com/future-friendly-design/glossary/blob/main/LICENSE). You are free to share and adapt the material, including commercially, as long as you give appropriate credit.
 

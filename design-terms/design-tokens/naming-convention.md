@@ -7,7 +7,7 @@ aliases:
 tags:
   - design-token
 level: foundational
-depth: deep
+depth: core
 summary: "A naming convention is the full set of rules a team uses to create names: which words to use, what order they go in, and how they are written."
 related:
   - controlled-vocabulary
