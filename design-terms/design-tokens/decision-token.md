@@ -41,7 +41,7 @@ A decision token could be applied to anything. Anytime you need something that l
 
 [Theming](../theme.md) happens here too. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in light mode it references a dark blue while in dark mode it references a light blue. The name stays the same, but the value changes, and that is what lets the code switch themes.
 
-[Token structure](token-structure.md) compares all this to painting a room. In that story, decision tokens are the paint swatches you mark with a heart and a star.
+[Token structure](token-structure.md) compares the three tiers to painting a room. In that story, decision tokens are the paint swatches you mark with a heart and a star.
 
 ### Examples
 
