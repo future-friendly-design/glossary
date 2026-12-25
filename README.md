@@ -8,7 +8,7 @@ Licensed under [CC BY 4.0](https://github.com/future-friendly-design/glossary/bl
 
 > ## Status: v0.1 draft, under expert review
 >
-> Definitions are complete, apart from any page that says it is still being written, but **not yet verified by subject-matter experts**. The writing-systems and language clusters in particular are pending review by the SILCON language cohort. Treat specifics (speaker data, script and language details, sources) as **provisional** until they are marked reviewed. Corrections are welcome; see [CONTRIBUTING](CONTRIBUTING.md).
+> Definitions are complete, apart from any page that says it is still being written, but **not yet verified by subject-matter experts**. The writing-systems and language clusters in particular are pending review by the SILICON language cohort. Treat specifics (speaker data, script and language details, sources) as **provisional** until they are marked reviewed. Corrections are welcome; see [CONTRIBUTING](CONTRIBUTING.md).
 
 ## What this is
 
