@@ -16,6 +16,7 @@ related:
   - naming-convention
   - scale
   - component
+  - design-system
 child_of: design-system
 contrasts_with:
   - hierarchy

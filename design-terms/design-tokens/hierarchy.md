@@ -15,6 +15,7 @@ related:
   - naming-convention
   - component
   - token-group
+  - design-system
 child_of: design-system
 contrasts_with:
   - emphasis
