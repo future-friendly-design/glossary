@@ -51,7 +51,7 @@ Most of the time, parents set the rules for their children. That is true in life
 
 When a [component](../component.md), a reusable piece of an interface, doesn't behave the way you expect, the reason is often here. Either the rules set by the parent are not cooperating with the children, or the children are not cooperating with the parent. So when a label sits too close to an icon, look at the container around it before you move the label. The space between them is often set there.
 
-In a design system, the set of related systems that manage a team's design decisions, this also helps to explain [themes](../theme.md). A theme is a set of styling decisions a design can switch to, such as light or dark. In Figma, for example, the things inside a container take on its light or dark setting, unless they have one of their own.<sup>1</sup>
+In a design system, the set of related systems that manage a team's design decisions, this also helps to explain [themes](../theme.md). A theme is a set of styling decisions a design can switch to, such as light or dark. In Figma, for example, the things inside a container take on its light or dark setting, which Figma calls a [mode](mode.md), unless they have one of their own.<sup>1</sup>
 
 ### How teams do it
 
@@ -97,7 +97,7 @@ Here are some things to try.
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Relationship](../systems-thinking/relationship.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Theme](../theme.md) · [Wrapper](wrapper.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Relationship](../systems-thinking/relationship.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Theme](../theme.md) · [Wrapper](wrapper.md) · [Design systems](./)
 
 ### Further reading
 

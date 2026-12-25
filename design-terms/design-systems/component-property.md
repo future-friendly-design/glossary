@@ -98,7 +98,7 @@ Your names can be different from these. To find yours, try this.
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Casing](../design-tokens/casing.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Naming convention](../design-tokens/naming-convention.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
+[Breaking change](../breaking-change.md) · [Casing](../design-tokens/casing.md) · [Component](../component.md) · [Component library](component-library.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Naming convention](../design-tokens/naming-convention.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 

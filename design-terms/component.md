@@ -63,7 +63,7 @@ These teams, tools and guides all describe components. They draw the line in dif
 The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
 
 * **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>7</sup>
-* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>8</sup> molecules are simple groups of them,<sup>9</sup> and organisms are relatively complex components made of those smaller pieces.<sup>10</sup>
+* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>8</sup> molecules are simple groups of them,<sup>9</sup> and organisms are relatively complex components made of those smaller pieces.<sup>10</sup> This glossary calls both molecules and organisms [composed components](design-systems/composed-component.md).
 * **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>11</sup> A component does not have to be built with them.
 
 ### Common mistake
@@ -76,7 +76,7 @@ Naming a component for how it looks. A component called "Pill" is named for its 
 
 Components also sit at the end of the flow of decisions. They are always getting their information from what is happening above them. A [theme](theme.md), the styling decisions for a context such as a [brand](design-tokens/brand.md), can change a colour, and the component picks it up without being rebuilt. A [component-specific token](design-tokens/component-specific-token.md) is a token that tells the system where and when to use your [decision tokens](design-tokens/decision-token.md), the choices your team has made and named for their intended use.
 
-This is the `button` component in Future Friendly UI, Sam Gordashko's design system.
+This is the `button` component in Future Friendly UI, Sam Gordashko's design system. In the design file, its neutral colour has a component of its own, `button-neutral`, a [sibling component](design-systems/sibling-component.md). The table shows the whole family.
 
 | What you can name | In this button |
 | --- | --- |

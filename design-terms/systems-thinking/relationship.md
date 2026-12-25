@@ -43,7 +43,7 @@ A relationship is what carries a change from one part of a [design system](../de
 
 Often that is what you want. A [design token](../design-token.md) is a design decision written down with a name, and many [components](../component.md), such as a button and a menu, can point to the same one. Change its value once and they all follow.
 
-The same connection can also surprise you. Say a teammate tidies up a component in a design file and renames its layers, the named pieces inside it. The new names are better. In other files, people have made changes to their own copies of that component. When someone in Figma swaps one copy for another, the names of the layers have to match for those changes to be kept.<sup>1</sup> The teammate changed a name, and the next time somebody they have never met swaps that component, their changes can be lost.
+The same connection can also surprise you. Say a teammate tidies up a component in a design file and renames its layers, the named pieces inside it. The new names are better. In other files, people have made changes to their own copies of that component. When someone in Figma swaps one copy for another, the names of the layers have to match for those changes to be kept.<sup>1</sup> The teammate changed a name. The next time somebody in another file swaps that component, the changes that person made can be lost.
 
 Nobody can avoid that by looking at one part. You have to know what it is connected to.
 
@@ -57,7 +57,7 @@ Changing a name without knowing what depends on it. One renamed design token, se
 
 ### Future friendly approach to relationships
 
-**Before you change a part, look one step out.** You don't have to hold the whole design system in your head. Find the part you want to change, and ask what is touching it.
+**Before you change a part, look one step out.** You don't have to hold the whole design system in your head. Find the part you want to change, and ask what is touching it. One step out can take you past the [system boundary](system-boundary.md), the line between what is inside your system and what is outside it, to something another team looks after.
 
 This relationship comes from Future Friendly UI, Sam Gordashko's design system. The size of a small label and the size of the icon beside it are connected, so that they look right together.
 

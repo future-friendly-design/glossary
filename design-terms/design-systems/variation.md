@@ -99,7 +99,7 @@ To try this with a component of your own, start here.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Condition](condition.md) · [Density](../design-tokens/density.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Sibling component](sibling-component.md) · [Token structure](../design-tokens/token-structure.md) · [Variable font](../../programming-terms/fonts/variable-font.md) · [Variant](variant.md) · [Versioning](versioning.md) · [Design systems](./)
+[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Condition](condition.md) · [Density](../design-tokens/density.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Sibling component](sibling-component.md) · [Token structure](../design-tokens/token-structure.md) · [Validation state](validation-state.md) · [Variable font](../../programming-terms/fonts/variable-font.md) · [Variant](variant.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 

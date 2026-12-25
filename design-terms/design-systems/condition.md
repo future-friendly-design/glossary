@@ -40,7 +40,7 @@ Condition is a term used to describe the current state that an interactive compo
 
 A [component](../component.md) is a reusable piece of an interface, and an interactive one is something people can use, such as a button or a checkbox. Its visual presentation is how it looks. Condition is an umbrella term, a word that covers several smaller ideas. This glossary has a page for three of them.
 
-* An [interaction state](interaction-state.md) shows what someone is doing right now, such as pointing at the component.
+* An [interaction state](interaction-state.md) shows what someone is doing right now, such as pointing at the component. Some design systems also list states that the product sets, such as disabled, here.
 * A [selection state](selection-state.md) shows a choice that stays, such as a checkbox that is checked.
 * A [validation state](validation-state.md) shows whether the information someone entered passed a check.
 
@@ -83,7 +83,7 @@ These are from Future Friendly UI, Sam Gordashko's design system.
 | Validation state | Did it pass the check? | An input, a box you type in, can be `invalid` |
 | Interaction state | What is happening to it? | `rest` (nothing), `hover` (a pointer is over it), `active` (it is being pressed), `disabled` (it can't be used) |
 
-In a [naming pattern](../design-tokens/naming-pattern.md), the order of the parts in a name, the condition can have a place of its own, after the variation. When two are true together, we write the validation state first, then the selection state, and the interaction state last. Think of a select menu, a field that opens a list to choose from, that failed its check and is open. `invalid` comes before `open`, which is a selection state too, because the menu can close and the field is still invalid.
+In a [naming pattern](../design-tokens/naming-pattern.md), the order of the parts in a name, the condition can have a place of its own, after the variation. When two are true together, we write the validation state first, then the selection state, and the interaction state last. Think of a select menu, a field that opens a list to choose from, that failed its check and is open. `open` is a selection state too, because it stays until the list is closed. `invalid` comes before it, because the menu can close and the field is still invalid.
 
 * `form.checkbox.checked.hover.root.background-color` is the background of a checkbox that is checked, while a pointer is over it.
 * `form.input.invalid.hover.input-group.border` is the border of an input that failed a check, while a pointer is over it.

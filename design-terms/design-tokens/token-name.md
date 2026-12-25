@@ -50,7 +50,7 @@ A token name is also hard to change later. The code asks for the token by its na
 
 ### How teams do it
 
-These published design systems all build a token name from parts in a set order. They put different things first.
+These published design systems all build a token name from parts in a set order, called a [naming pattern](naming-pattern.md). It is one part of a [naming convention](naming-convention.md), a team's full set of rules for names. These systems put different things first.
 
 | Design system | What comes first | An example |
 | --- | --- | --- |

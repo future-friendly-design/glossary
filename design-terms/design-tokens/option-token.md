@@ -63,7 +63,7 @@ Applying an option token straight to a design. It is easy to do, because the col
 
 ### Future friendly approach to option tokens
 
-**Keep a full set of options as your index, and put a short list in each project.** When you work on a project, these are the options you have to choose from.<sup>14</sup> They are not yet a choice about where anything goes.
+**Keep a full set of options as your index, and put a short list in each project.** When you work on a project, these are the options you have to choose from.<sup>14</sup> They are not yet a choice about where anything goes. This tier can also have a second step, a [brand](brand.md)'s choice, which references a primitive. For example, `brand-identity.colors.light.neutral.12` references `colors.light.gray.12`.
 
 If you have worked in design systems for any length of time, you probably have a secret file of all the colour palettes you have ever fallen in love with, and you like to hoard them. The option tier is where a full set like that can sit, so you keep an index of all the options you have to choose from. You could think of every blue there is, in the whole colour space, as a primitive. A numeric [scale](scale.md), such as blue from step 1 to step 12, is a shortlist of those. You narrow them down a little bit and call this [colour scale](colour-ramp.md) the primitives that you have to choose from.
 

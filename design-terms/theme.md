@@ -41,7 +41,7 @@ license: CC-BY-4.0
 
 A theme defines the styling decisions applied to the graphic elements of an interface that shape the look and feel of websites and software applications within a specific context, such as a brand, platform, or user preference.
 
-A [platform](design-systems/platform.md) is an environment that apps are built for, such as Android or iOS. A theme can be part of a [design system](design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. In a design system, those decisions are often written as [design tokens](design-token.md), and the theme decides which value each token has in one context. Some themes are controlled by the person using the product, such as dark mode. Others happen under the hood, such as the change of layout between a phone and a desktop.
+A [platform](design-systems/platform.md) is an environment that apps are built for, such as Android or iOS. A theme can be part of a [design system](design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. In a design system, those decisions are often written as [design tokens](design-token.md), and the theme decides which value each token has in one context. Some themes are controlled by the person using the product, such as dark mode. Others happen under the hood, such as the change of layout between a phone and a desktop. The width where that change happens is called a [breakpoint](design-tokens/breakpoint.md).
 
 ### Why it matters in design systems
 
@@ -75,7 +75,7 @@ The word is also used at three levels, so check which one people mean.
 | Name | What to know |
 | --- | --- |
 | Theming | The work of making themes and switching between them. |
-| Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. |
+| Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. A theme can be wider than a mode, because it can be made of several modes. |
 | Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>12</sup> |
 | Context | The word in the community group's document for one alternative set of tokens.<sup>13</sup> |
 
@@ -91,7 +91,7 @@ It works because the [token names](design-tokens/token-name.md) stay the same an
 
 We also count the decisions that are always there as a theme, even if nobody can switch them.
 
-These tokens come from Future Friendly UI, Sam Gordashko's design system. Each one has a single name and a different value in each theme. The typefaces shown are the ones in its brand named `white-label`.
+These tokens come from Future Friendly UI, Sam Gordashko's design system. Each one has a single name and a different value in each theme. The typefaces shown are the ones in its brand named `white-label`. Here that is the name of one brand, which is not the same as a [white-label](design-tokens/white-label.md) design system, one that could work for any brand.
 
 | Token name | In one theme | In another theme |
 | --- | --- | --- |
@@ -100,7 +100,7 @@ These tokens come from Future Friendly UI, Sam Gordashko's design system. Each o
 
 The first token is the background of a solid, neutral element, such as a dark button on a light page. In dark mode it turns light so that it still stands out. The second is the typeface for body text, the ordinary reading text on a page. The person reading chooses a language, and the typeface comes along with it.
 
-Both themes can be on at once. Someone can read in Ukrainian in dark mode, so the [component](component.md), a part you reuse such as a button, takes its colour from one theme and its typeface from the other.
+Both themes can be on at once. Someone can read in Ukrainian in dark mode, so the [component](component.md), a part you reuse such as a button, takes its colour from one theme and its typeface from the other. Colour mode and language are two separate switches, each called a [theme dimension](design-tokens/theme-dimension.md), and each of their options is a theme.
 
 To try this in your own system, start here.
 

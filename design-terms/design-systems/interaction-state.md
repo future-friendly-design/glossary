@@ -69,7 +69,7 @@ Teams also handle a button that cannot be used in different ways. The [GOV.UK De
 
 ### Also called
 
-You may also read component states, button states or interactive states. IBM's [Carbon](https://carbondesignsystem.com/components/text-input/usage/) uses "interactive states" for a wider group that includes error and warning,<sup>13</sup> which this glossary calls validation states. In CSS, the language that styles web pages, a state is often reached with a pseudo-class, a keyword such as `:hover` that picks out an element in a specific state.<sup>14</sup>
+You may also read component states, button states or interactive states. IBM's [Carbon](https://carbondesignsystem.com/components/text-input/usage/) uses "interactive states" for a wider group that includes error and warning,<sup>13</sup> which this glossary calls validation states. Some people also say component state for any kind of [condition](condition.md), including a choice that stays or the result of a check. In CSS, the language that styles web pages, a state is often reached with a pseudo-class, a keyword such as `:hover` that picks out an element in a specific state.<sup>14</sup>
 
 The names of the states vary more than the name of the group:
 
@@ -99,7 +99,7 @@ Not every square in the grid is real. A disabled menu cannot be open, so nobody 
 
 In a design file, each kind of state can be its own [component property](component-property.md), which is a setting on the component. The other way is one long list, such as "hover selected, hover not selected", and it gets longer with every state you add.
 
-These are the states of the strong neutral button in Future Friendly UI, Sam Gordashko's design system, with its background colour in the `future-friendly-design` brand and the light [theme](../theme.md), one set of styling decisions. The full name of the first token is `action.button.neutral.strong.rest.root.background-color`.
+These are the states of the strong neutral button in Future Friendly UI, Sam Gordashko's design system, with its background colour in the `future-friendly-ui` brand and the light [theme](../theme.md), one set of styling decisions. The full name of the first token is `action.button.neutral.strong.rest.root.background-color`.
 
 | State | What is happening | Background |
 | --- | --- | --- |

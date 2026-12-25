@@ -103,6 +103,8 @@ This is the space inside a text input from Future Friendly UI, Sam Gordashko's d
 
 `dynamic` means the space is measured in `rem`, a unit that grows with the text size a reader has set. The same scale also exists as `dimension.space.fixed`, measured in pixels, which stays the same. In Future Friendly UI, the first is for space around text, so the space grows with the words. The second is for things that should never change size, such as a gap of one pixel.
 
+Neither set changes with [density](density.md), how tight or roomy the interface is. Future Friendly UI keeps the amounts that do in a separate set, named `density.space`.
+
 To set up your own spacing, try this.
 
 * **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. You might start with 4, 8, 12, 16 and 24 pixels, and take bigger steps as things get larger. You can add a half step, such as 2 pixels, for very small gaps. If your team already uses another base, such as 5, the same idea works.

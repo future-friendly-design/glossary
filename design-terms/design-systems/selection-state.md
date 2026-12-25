@@ -96,7 +96,7 @@ Putting every combination in one long list. It starts with "hover". Then someone
 | Tab | `current`, `not-current` | `layout.tabs-tab.current.rest.label.color` | Which tab you are looking at. The token says `current`, and the attribute in the code is `aria-selected` |
 | Select menu | `open`, `not-open` | `form.select.subtle.open.rest.trigger.background-color` | Whether the list is showing |
 
-Read the checkbox [token name](../design-tokens/token-name.md) from left to right. `form` is the group of components, `checkbox` is the component, `checked` is the selection state, `hover` is the interaction state, `root` is the outer part and `background-color` is what gets coloured. The state that stays comes before the one that is temporary.
+Read the checkbox [token name](../design-tokens/token-name.md) from left to right. `form` is the category, or group of components, `checkbox` is the component, `checked` is the selection state, `hover` is the interaction state, `root` is the outer part and `background-color` is what gets coloured. The state that stays comes before the one that is temporary.
 
 One word, such as `selected`, can work for all of these too. If that suits your team, use it. Either way, you can try this.
 

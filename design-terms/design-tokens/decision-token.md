@@ -99,14 +99,14 @@ Decisions are not only about colour. In the same system, `dimension.space.dynami
 To try this in your own system, start here.
 
 * **Keep the list small.** Give designers a small range of things they can use. A short list of clear choices is easier to pick from than every colour in the system.
-* **Make your modes switch here.** Light mode can take step 500 of a [scale](scale.md) while dark mode takes step 300, under the same token name, so nothing that uses the token has to change.
+* **Make your modes switch here.** Under one token name, light mode and dark mode can each reference their own [colour ramp](colour-ramp.md) at the same step, or two different steps of one [scale](scale.md), such as 500 and 300. Either way, nothing that uses the token has to change.
 * **Ask the people who will use the names.** Work with cross-functional team members to figure out what to call these things in the middle, so it makes sense to everyone else.
 
 ***
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 

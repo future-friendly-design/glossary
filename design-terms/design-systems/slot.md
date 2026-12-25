@@ -85,7 +85,7 @@ Using a slot for everything. A slot is a good place for content that is designed
 
 **Use a slot when you can't know ahead of time what, or how much, will go inside.** The `form-radio-group` component in Future Friendly UI, Sam Gordashko's [design system](../design-system.md), is a set of choices where you can pick one. It has a slot called `group`. A question with two answers and a question with six answers use the same component. The designer adds or removes the choices inside the slot, and the title, the help text and the spacing stay the same.
 
-`button-neutral` has both kinds of space. Its slot, `slot-start`, is for other content. The icon before the label is kept out of the slot and has its own property that swaps one icon for another, so the button can go on deciding the icon's colour.
+`button-neutral` has a slot and also a separate spot for its icon. Its slot, `slot-start`, is for other content. The icon before the label is kept out of the slot and has its own property that swaps one icon for another, so the button can go on deciding the icon's colour.
 
 To try slots in your own components, start here.
 

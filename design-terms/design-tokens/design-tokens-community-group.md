@@ -57,7 +57,7 @@ The first stable version came out on 28 October 2025 and is called 2025.10.<sup>
 | --- | --- |
 | Format | How to write a token, a [group](token-group.md) of tokens, and a reference from one token to another |
 | Color | How to write colour values and opacity<sup>4</sup> |
-| Resolver | How to work with tokens that change by context, such as light and dark [mode](../design-systems/mode.md)<sup>5</sup> |
+| Resolver | How to work with tokens that change by context, such as light and dark [mode](../design-systems/mode.md).<sup>5</sup> Each switch like that is a [theme dimension](theme-dimension.md) |
 
 ### How teams do it
 
@@ -80,7 +80,7 @@ Expecting the format to tell you how to organize or name your tokens. It says ho
 
 ### Future friendly approach to the Design Tokens Community Group format
 
-**Learn to read one token, and leave the long document for when you have a question.** A token file is written in JSON, a plain text format that many programs can read.<sup>13</sup> This is one token from Future Friendly UI, Sam Gordashko's design system, with its groups left out.
+**Learn to read one token, and leave the long document for when you have a question.** A token file is written in JSON, a plain text format that many programs can read.<sup>13</sup> This is one token from Future Friendly UI, Sam Gordashko's design system, with its groups left out. With its groups, its name is `dimension.space.dynamic.sm`.
 
 ```json
 "sm": {

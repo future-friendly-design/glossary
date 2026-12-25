@@ -45,7 +45,7 @@ license: CC-BY-4.0
 
 If you have many versions of a component inside of a set, it's called a component set, and each one of the items in the component set is called a variant.
 
-A [component](../component.md) is a reusable piece of a user interface, such as a button. Each variant has its own combination of choices, such as a small button that is switched off. A thing you can choose, such as the size, is a [component property](component-property.md), and each choice inside it, such as small or medium, is a value. The set is a feature of design tools such as Figma.<sup>1</sup> In Figma, not every property makes variants, and the ones that do are called variant properties. When you place a copy of the component in a design, called an [instance](instance.md), you pick the variant you need.
+A [component](../component.md) is a reusable piece of a user interface, such as a button. Each variant has its own combination of choices, such as a small button that can't be used. A thing you can choose, such as the size, is a [component property](component-property.md), and each choice inside it, such as small or medium, is a value. The set is a feature of design tools such as Figma.<sup>1</sup> In Figma, not every property makes variants, and the ones that do are called variant properties. When you place a copy of the component in a design, called an [instance](instance.md), you pick the variant you need.
 
 In code, people also say "variant", and they often mean something narrower, such as only the look of a button.
 
@@ -77,7 +77,7 @@ Two other uses are easy to mix up with this one.
 * **[Variation](variation.md)** is the idea, and variant is what a design tool calls the item in the set. A variation is an alternate configuration of a component for a specific use case, such as a button for deleting things. In Figma, that one variation can be several variants, one for each [state](interaction-state.md). It can also be a [separate component of the same family](sibling-component.md), and then it is not a variant any more.
 * **`variant` in code** is often the name of a single property. In Material UI, a library of ready-made components for developers who use React, a common way of building interfaces, `variant` on a button only chooses between `text`, `contained` and `outlined`.<sup>9</sup> In Figma's sense, that is one property with three values.
 
-A variant is not a [Figma variable](../figma-variable.md) either. A variable stores a value, such as a colour. A variant is a version of a component.
+A variant is not a [Figma variable](../figma-variable.md) either. A variable stores a value, such as a colour. A variant is a version of a component. A [mode](mode.md) is different too. It is a set of values for variables, such as the colours for dark mode.
 
 ### Common mistake
 

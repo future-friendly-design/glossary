@@ -84,7 +84,7 @@ Two neighbours are easy to confuse with it.
 
 To try this with your own library, start here.
 
-* **Put the finished components where people look first.** Keep the small internal pieces out of the way.
+* **Put the finished components where people look first.** Keep the small internal pieces out of the way, but still publish them, because the finished components depend on them.
 * **Add the other names people might search for.** Put them in the component's description, so a search for "pill" can find the component your team calls a chip.
 * **Warn people before a breaking change.** Tell them before you publish it, so nobody is surprised by the update.
 

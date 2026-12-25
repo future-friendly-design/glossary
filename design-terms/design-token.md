@@ -96,7 +96,7 @@ The name reads from the widest group to the narrowest: `colors` for the kind of 
 
 To try this in your own system, start here.
 
-* **Name with care.** The name is how a person, a tool or an agent (software that does tasks for you) finds the decision, so agree on it with the people who will use it.
+* **Name with care.** The name is how a person, a tool or an agent (software that does tasks for you) finds the decision, so agree on its rules, called a [naming convention](design-tokens/naming-convention.md), with the people who will use it.
 * **Record why, not only what.** A token can hint at why a decision exists, through its name or description. It does not hold the full reasoning behind it.<sup>15</sup> Why you chose it over something else belongs in an [architecture decision record](architecture-decision-record.md), a short note of a decision and its reasons.
 * **Keep the source of truth in code.** Bring the tokens into design tools through an import, a plugin or an automation, so a change is made once and travels to everyone.
 
