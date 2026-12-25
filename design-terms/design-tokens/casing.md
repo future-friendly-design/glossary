@@ -1,0 +1,103 @@
+---
+term: Casing
+slug: casing
+aliases:
+  - case style
+  - naming case
+  - kebab-case
+  - kebab case
+  - camelCase
+  - camel case
+  - PascalCase
+  - Pascal case
+  - snake_case
+  - snake case
+tags:
+  - design-token
+level: foundational
+depth: deep
+summary: "Casing is the part of syntax that sets how capital and small letters are used in a name, and how its words are joined."
+related:
+  - syntax
+  - separator
+  - token-name
+  - case-mapping
+status: voice-passed
+version_added: 0.1
+updated: 2026-12-25
+contributors:
+  - sam-gordashko
+further_reading:
+  - title: "Kebab case (MDN)"
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case
+    type: code
+license: CC-BY-4.0
+---
+
+# Casing
+
+## Definition
+
+Casing is the part of syntax that sets how capital and small letters are used in a name, and how its words are joined.
+
+[Syntax](syntax.md) is the set of formatting rules for how names are written. Casing works closely with the [separator](separator.md), the character that divides the words. There are four common styles, and each one has a name.
+
+| Style | How it is written | Example | Where you often see it |
+| --- | --- | --- | --- |
+| kebab-case | All small letters, words separated by hyphens | `background-color` | Property names in CSS, the language that styles web pages<sup>1</sup> |
+| camelCase | First word in small letters, each word after it starts with a capital, no separators | `backgroundColor` | JavaScript and Java<sup>2</sup> |
+| PascalCase | Every word starts with a capital, no separators | `BackgroundColor` | [Component](../component.md) names in React, a tool for building interfaces, which must start with a capital<sup>3</sup> |
+| snake_case | All small letters, words separated by underscores | `background_color` | Python and Rust<sup>4</sup> |
+
+Capital and small letters exist only in certain alphabets,<sup>5</sup> including the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) that English uses. [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) covers what happens when software changes the case of text that people read.
+
+### Why it matters in design systems
+
+You can read all four examples in the table as "background color". To a computer, they are four different names. The names in a [design system](../design-system.md) are shared by design files, code and agents (software that does tasks for you), so the casing has to be agreed on, or things that should match won't.
+
+You don't have to write names the way the code does. Changing the casing and punctuation is one of the most common things engineers do to a [token name](token-name.md) on its way into code.<sup>6</sup> So you can choose a casing that people find easy to read and let a tool do the rest.
+
+Small letters with hyphens between the words is a happy medium. It is friendly for designers, and it translates nicely into code. It doesn't work everywhere as it is. In many programming languages a hyphen means subtraction, so kebab casing is not an option there.<sup>7</sup>
+
+### Example
+
+In version 2 of Future Friendly UI, Sam Gordashko's design system, every [design token](../design-token.md) name uses one rule: small letters, with hyphens inside a part.
+
+`action.button.neutral.strong.hover.root.background-color`
+
+The periods divide the parts of the name. Only the last part has two words in it, and those are joined in kebab case.
+
+### Also called
+
+Case, case style and capitalization are all used. Kebab case is also called hyphen-case or dash-case, and snake case is also called underscore case. Pascal case is also known as upper camel case.<sup>8</sup> When someone says only "camel case", ask whether the first letter is a capital.
+
+### Common mistake
+
+Looking for the one correct casing. One developer writes in camel case, another in kebab case, and both are valid in code. What causes trouble is mixing them for the same kind of thing. If one layer is called `Label` and another is called `label`, someone has to work out whether that was on purpose.
+
+### In practice
+
+* **Pick one casing for each kind of thing.** All tokens one way, and all component properties one way. They can be the same way, which is simpler.
+* **Follow the library you build on.** If the code library your components come from already has a casing for its names and values, use that.
+* **Show it, don't debate it.** Write the names for one simple component and one complicated component in each casing. Show them to a few designers and developers, and ask which one they can read.
+
+***
+
+### Related terms and mentions
+
+[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Design tokens](./)
+
+### Further reading
+
+* Code & specs: [Kebab case (MDN)](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
+
+### Sources
+
+1. "CSS properties such as background-color and font-family are in kebab case, and so are HTML attributes such as aria-label and data-*." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
+2. "Camel case is the most popular convention in JavaScript, Java, and various other languages." - Camel case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Camel_case](https://developer.mozilla.org/en-US/docs/Glossary/Camel_case)
+3. "React components are regular JavaScript functions, but their names must start with a capital letter or they won’t work!" - Your First Component, React [https://react.dev/learn/your-first-component](https://react.dev/learn/your-first-component)
+4. "Snake case is the most popular convention in Python, Rust, and various other languages." - Snake case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Snake_case](https://developer.mozilla.org/en-US/docs/Glossary/Snake_case)
+5. "Case is a normative property of characters in certain alphabets whereby characters are considered to be variants of a single letter." - The Unicode Standard 18.0, 4.2 Case [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-4/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-4/)
+6. "Most common token name modifications: Change casing and punctuation" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+7. "However, in many languages, hyphens represent subtraction, so kebab casing is not an option." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
+8. "When the first letter of the entire phrase is upper case, it is called upper camel case or Pascal case." - Camel case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Camel_case](https://developer.mozilla.org/en-US/docs/Glossary/Camel_case)

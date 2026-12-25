@@ -87,7 +87,7 @@ Expecting a Figma variable to be the CSS variable in the code. They can share a 
 
 ### Related terms and mentions
 
-[Alias token](design-tokens/alias-token.md) · [Component](component.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Language](../language-terms/linguistics/language.md) · [Letter spacing](typography/letter-spacing.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Theme](theme.md) · [Token group](design-tokens/token-group.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable collection](design-systems/variable-collection.md) · [Design systems](design-systems/)
+[Alias token](design-tokens/alias-token.md) · [Component](component.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Language](../language-terms/linguistics/language.md) · [Letter spacing](typography/letter-spacing.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Syntax](design-tokens/syntax.md) · [Theme](theme.md) · [Token group](design-tokens/token-group.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable collection](design-systems/variable-collection.md) · [Design systems](design-systems/)
 
 ### Further reading
 
