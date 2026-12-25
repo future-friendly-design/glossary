@@ -92,7 +92,7 @@ To try this with your own library, start here.
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component property](component-property.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Figma variable](../figma-variable.md) · [Governance](governance.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Versioning](versioning.md) · [Design systems](./)
+[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component property](component-property.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Figma variable](../figma-variable.md) · [Governance](governance.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Platform](platform.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 

@@ -12,12 +12,13 @@ level: foundational
 depth: deep
 summary: "Interaction states are temporary changes to a component triggered by user input that provide feedback."
 related:
+  - condition
   - component
   - selection-state
   - validation-state
   - accessibility
   - component-specific-token
-child_of: component
+child_of: condition
 contrasts_with:
   - selection-state
 status: voice-passed
@@ -41,7 +42,7 @@ license: CC-BY-4.0
 
 Interaction states are temporary changes to a component triggered by user input that provide feedback.
 
-User input is what a person does, such as moving a mouse over something, tapping it, or reaching it with the keyboard. An AI agent, software that does tasks for someone, can do the same. A [component](../component.md) is a reusable piece of an interface, such as a button, and a state is how that component looks because a condition has changed. Some design systems also put states that the product sets, such as disabled, in the same group. Two other kinds of state can be on at the same time. A [selection state](selection-state.md) shows a choice that stays, such as a switch that is on. A [validation state](validation-state.md) shows whether the information someone entered passed a check.
+User input is what a person does, such as moving a mouse over something, tapping it, or reaching it with the keyboard. An AI agent, software that does tasks for someone, can do the same. A [component](../component.md) is a reusable piece of an interface, such as a button, and a state is how that component looks because a [condition](condition.md) has changed. Some design systems also put states that the product sets, such as disabled, in the same group. Two other kinds of state can be on at the same time. A [selection state](selection-state.md) shows a choice that stays, such as a switch that is on. A [validation state](validation-state.md) shows whether the information someone entered passed a check.
 
 ### Why it matters in design systems
 
@@ -125,7 +126,7 @@ If you want to try this with your own components, start here.
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Controlled vocabulary](../design-tokens/controlled-vocabulary.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Naming convention](../design-tokens/naming-convention.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Condition](condition.md) · [Controlled vocabulary](../design-tokens/controlled-vocabulary.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Naming convention](../design-tokens/naming-convention.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 

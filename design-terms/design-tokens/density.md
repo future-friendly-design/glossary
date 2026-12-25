@@ -97,7 +97,7 @@ When you plan your own, try this.
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
 
 ### Further reading
 

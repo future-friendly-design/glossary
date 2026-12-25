@@ -83,7 +83,7 @@ People often just say version or version number. SemVer is short for Semantic Ve
 * **Version history** is the record a tool keeps of a file. Figma has one for the changes you make to a file.<sup>13</sup> It helps you go back to an earlier one. When you publish a library, Figma also lets you describe the changes for the people who use it.<sup>14</sup> A changelog can hold the full story.
 * **Calendar Versioning**, or CalVer, bases the number on the release calendar and not on the kind of change.<sup>15</sup>
 
-"Version" is also not a good word for a small or a red button. Those are variations of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. This glossary keeps "version" for releases.
+"Version" is also not a good word for a small or a red button. Those are [variations](variation.md) of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. On this page, "version" means a release.
 
 ### Future friendly approach to versioning
 
@@ -109,7 +109,7 @@ Two more things to try:
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Governance](governance.md) · [Variant](variant.md) · [Design systems](./)
+[Architecture decision record](../architecture-decision-record.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Governance](governance.md) · [Variant](variant.md) · [Variation](variation.md) · [Design systems](./)
 
 ### Further reading
 

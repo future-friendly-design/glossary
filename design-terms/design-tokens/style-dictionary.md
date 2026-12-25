@@ -43,7 +43,7 @@ Platform agnostic means not tied to any one tool or programming language. To tra
 
 Say your [brand](brand.md)'s blue is used on a website, in an iPhone app and in an Android app. Each one is built in a different programming language, and each language writes a colour its own way. Copy the blue by hand three times and sooner or later one of them will be wrong.
 
-Style Dictionary is a tool that does the copying and the translating for you. There is one set of [design tokens](../design-token.md), which are design decisions written down with names, and each platform gets its own version made from it.<sup>3</sup> When the blue changes, you change it once and run the tool again. The website and both apps get the new blue. That helps a [design system](../design-system.md), the set of related systems that manage a team's design decisions, look the same everywhere it is used.
+Style Dictionary is a tool that does the copying and the translating for you. There is one set of [design tokens](../design-token.md), which are design decisions written down with names, and each [platform](../design-systems/platform.md) gets its own version made from it.<sup>3</sup> When the blue changes, you change it once and run the tool again. The website and both apps get the new blue. That helps a [design system](../design-system.md), the set of related systems that manage a team's design decisions, look the same everywhere it is used.
 
 Having a tool in the middle also means that people can keep their own habits. Developers can change how names are written, or add a short word to the front of every name, as the tokens go into code. That does not have to be built into the design file.
 
@@ -100,7 +100,7 @@ To try this with your own tokens, start here.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Source of truth](../source-of-truth.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Platform](../design-systems/platform.md) · [Source of truth](../source-of-truth.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Design tokens](./)
 
 ### Further reading
 

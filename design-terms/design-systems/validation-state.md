@@ -11,11 +11,12 @@ level: foundational
 depth: deep
 summary: "Validation states communicate the system status of user input and form data without affecting interaction capability."
 related:
+  - condition
   - component
   - interaction-state
   - selection-state
   - accessibility
-child_of: component
+child_of: condition
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25
@@ -37,7 +38,7 @@ license: CC-BY-4.0
 
 Validation states communicate the system status of user input and form data without affecting interaction capability.
 
-In other words, the system has checked what someone entered, and the state tells them the result. Whether they can still use the field is a separate question. A field that failed the check can still be pointed at, reached with the keyboard and typed in. The form around it may still refuse to be sent until the field is fixed.<sup>1</sup> A validation state is one of the kinds of state a [component](../component.md), a reusable piece of an interface, can have. An [interaction state](interaction-state.md) shows what someone is doing right now, and a [selection state](selection-state.md) shows a choice that stays.
+In other words, the system has checked what someone entered, and the state tells them the result. Whether they can still use the field is a separate question. A field that failed the check can still be pointed at, reached with the keyboard and typed in. The form around it may still refuse to be sent until the field is fixed.<sup>1</sup> A validation state is one of the kinds of state, or [condition](condition.md), a [component](../component.md), a reusable piece of an interface, can have. An [interaction state](interaction-state.md) shows what someone is doing right now, and a [selection state](selection-state.md) shows a choice that stays.
 
 ### Why it matters in design systems
 
@@ -104,7 +105,7 @@ When you plan your own, try this.
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Token name](../design-tokens/token-name.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Token name](../design-tokens/token-name.md) · [Design systems](./)
 
 ### Further reading
 
