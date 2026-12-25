@@ -54,6 +54,40 @@ A component library is the part of a design system that holds the components a t
 
 
 
+#### How components fit together
+
+A component is made of parts, and it can be a part of something bigger. These terms name the parts and the ways components relate to each other.
+
+[**Component anatomy**](component-anatomy.md)
+
+Component anatomy is the parts that live inside a component and how we understand the relationships between them.
+
+[**Design element**](design-element.md)
+
+Design elements refer to the anatomic parts used by designers in their tool of choice.
+
+[**Parent component**](parent-component.md)
+
+A parent component defines the boundaries and the rules for all the children within it.
+
+[**Child component**](child-component.md)
+
+A child component is created as a dedicated part of a composed component (its parent component).
+
+[**Composed component**](composed-component.md)
+
+When a component is built by combining other parts from the system, it is referred to as being composed.
+
+[**Nested component**](nested-component.md)
+
+A nested component is any standalone component that is currently being used within a composed component.
+
+[**Sibling component**](sibling-component.md)
+
+When a component has many variations, it can be split into sibling components.
+
+
+
 #### Looking after a design system
 
 These terms are about where decisions live, why they were made and what happens when they change.

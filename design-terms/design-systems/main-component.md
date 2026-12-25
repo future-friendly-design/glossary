@@ -44,7 +44,7 @@ If you have ever edited a shared document and seen it change for everyone, you a
 
 It is also where the design systems team makes its promises. Making a main component is like telling every designer who will use it "these are the things you're allowed to change". You decide which [variants](variant.md) exist, which text can be edited, and which icons can be swapped in. A good set of choices makes the component quick to customize. A missing choice sends people looking for a way around it.
 
-Because so many designs are linked to it, take care when you change one. Renaming the layers inside it can undo the changes people have already made to their instances. That makes it a [breaking change](../breaking-change.md), an update that makes someone else fix their work by hand. Try the change in a copy of the file first.
+Because so many designs are linked to it, take care when you change one. Renaming it, or the layers inside it, can undo the changes people have already made to their instances. That makes it a [breaking change](../breaking-change.md), an update that someone else has to fix in the code or in their designs. Try the change in a copy of the file first.
 
 ### Example
 
@@ -64,7 +64,7 @@ In code, the original is the component as a developer wrote it, and every place 
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Instance](instance.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Variant](variant.md) · [Design systems](./)
+[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Instance](instance.md) · [Parent component](parent-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 
