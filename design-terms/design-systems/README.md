@@ -44,7 +44,7 @@ A breaking change is an update to a design system that requires an engineer to m
 
 #### Themes and how Figma switches them
 
-A theme is a set of design decisions. The other terms are the Figma features used to store those decisions and switch between them.
+A theme is a set of design decisions, and a mode is how you switch between them. The other terms are Figma features for storing those decisions and choosing where they show up.
 
 [**Theme**](../theme.md)
 
