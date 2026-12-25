@@ -39,7 +39,7 @@ When you work on a project, these are the options you have to choose from.<sup>1
 
 If you have worked in design systems for any length of time, you probably have a secret file of all the colour palettes you have ever fallen in love with, and you like to hoard them. The option tier is where a full set like that can sit, so you keep an index of all the options you have to choose from. Not everybody needs access to them. The primitives and the options are for the design system people, who need to know where the actual hard-coded values live.
 
-In the paint store story on [Token structure](token-structure.md), option tokens are the wall of paint palettes at the store.
+[Token structure](token-structure.md) compares the three tiers to painting a room. In that story, option tokens are the wall of paint palettes at the store.
 
 ### Examples
 
@@ -57,7 +57,7 @@ None of the three names says where to use the value. `colors.light.gray.12` coul
 
 ### Also called
 
-People use many names for this tier. You may see primitive token, base token, core token, foundation token or reference token.<sup>2</sup> Adobe's design system, Spectrum, says primitive or global token.<sup>3</sup> Designers often call a single value like `blue-500` a primitive option.<sup>4</sup> Primitive on its own is the short form. A martinfowler.com article uses option token, a name it credits to Sam Gordashko.<sup>5</sup>
+People use many names for this tier. You may see primitive token, base token, core token, foundation token or reference token.<sup>2</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), says primitive or global token.<sup>3</sup> Designers often call a single value like `blue-500` a primitive option.<sup>4</sup> Primitive on its own is the short form. A martinfowler.com article uses option token, a name it credits to Sam Gordashko.<sup>5</sup>
 
 Watch out for reference token. Some people use it for this first tier. The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group that writes a shared file format for tokens, uses "reference" and "alias" to mean the same thing.<sup>6</sup> So another team may hear "reference token" as a token that references another token, which is an [alias token](alias-token.md). When you hear the name, ask which one is meant.
 
