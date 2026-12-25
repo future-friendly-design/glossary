@@ -58,7 +58,7 @@ One malformed file fails the entire sync, not just that page.
 
 ## When you add an entry, update these too
 The check above fails until these are done:
-- `SUMMARY.md` lists the entry, once.
+- `SUMMARY.md` lists the entry once, under its section.
 - The landing page (`README.md`) of its section links to it.
 - Every entry it links to lists it under "Related terms and mentions", and it lists them.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.

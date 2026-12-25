@@ -11,14 +11,15 @@ GitHub runs it on every pull request and on every change to main
 
 What it checks:
 - Every page: relative links lead to a real file, and no [[wiki-links]] are left.
-- Every entry: the frontmatter parses, and the slug is the filename and is used once.
+- Every entry: the frontmatter parses, with no field twice, and the slug is the filename and is used once.
 - Every entry: each `related` and `tags` slug has an entry (see TAGS_WITHOUT_ENTRY).
 - Every entry and landing page: listed in SUMMARY.md, once.
-- Every entry in a topic folder: linked from that folder's README.md.
-- Every entry directly in design-terms/: linked from some landing page.
+- Every entry in a topic folder: listed in SUMMARY.md under that folder's section.
+- Every entry under a section in SUMMARY.md: linked from that section's landing page.
+- Every other entry: linked from some landing page, unless it is a topic overview (entry_type: overview).
 - Every section in SUMMARY.md: named in README.md's list of categories, and the other way round.
 - Every link between two entries: the page that is linked lists the other one under
-  "Related terms and mentions". Topic overviews (entry_type: overview) are left out.
+  "Related terms and mentions". A topic overview does not have to list the pages that link to it.
   With --link-backs-warn these are printed but do not fail.
 """
 import argparse
@@ -36,7 +37,19 @@ import yaml
 TAGS_WITHOUT_ENTRY = {"writing-systems-scripts", "shaping-layout", "language-linguistics", "i18n-engineering"}
 # `related` slugs known to have no entry: (page, slug).
 RELATED_WITHOUT_ENTRY = {("terms/reference-sources.md", "i18n-engineering")}
-RELATED_HEADING = re.compile(r"^#{2,3} Related terms and mentions[ \t]*$", re.M)
+# The section's text, up to the next heading. GitBook can leave "&#x20;" or an <a> anchor after a heading.
+RELATED_SECTION = re.compile(r"^#{2,3} Related terms and mentions(?:[ \t]|&#x20;|<a\b.*?</a>)*$(.*?)(?=^#{1,6} |\Z)", re.M | re.S)
+
+
+class Loader(yaml.SafeLoader):
+    """A YAML loader that refuses a field written twice, which the standard one lets through."""
+
+    def construct_mapping(self, node, deep=False):
+        keys = [k.value for k, _ in node.value]
+        twice = sorted({str(k) for k in keys if keys.count(k) > 1})
+        if twice:
+            raise yaml.YAMLError(f"{', '.join(twice)} is written twice")
+        return super().construct_mapping(node, deep)
 
 
 def list_files():
@@ -99,8 +112,8 @@ def check(files):
             continue
         m = re.match(r"---\n(.*?)\n---(?:\n|$)", text[p], re.S)
         try:
-            data = yaml.safe_load(m.group(1)) if m else None
-        except yaml.YAMLError as e:
+            data = yaml.load(m.group(1), Loader) if m else None
+        except (yaml.YAMLError, ValueError) as e:  # ValueError: a date that does not exist
             fails.append(f"{p}: the frontmatter does not parse: {' '.join(str(e).split())}")
             data = {}
         if not isinstance(data, dict):
@@ -117,38 +130,50 @@ def check(files):
         by_slug[slug] = p
 
     for p, data in entries.items():
-        for r in as_list(data.get("related")):
-            if r not in by_slug and (p, r) not in RELATED_WITHOUT_ENTRY:
-                fails.append(f"{p}: related names {r!r}, which has no entry")
-        for t in as_list(data.get("tags")):
-            if t not in by_slug and t not in TAGS_WITHOUT_ENTRY:
-                fails.append(f"{p}: tags names {t!r}, which has no entry")
+        for field in ("related", "tags"):
+            for slug in as_list(data.get(field)):
+                if not isinstance(slug, str):
+                    fails.append(f"{p}: {field} should be a plain list of slugs, but it holds {slug!r}")
+                elif slug in by_slug or (slug in TAGS_WITHOUT_ENTRY if field == "tags" else (p, slug) in RELATED_WITHOUT_ENTRY):
+                    continue
+                else:
+                    fails.append(f"{p}: {field} names {slug!r}, which has no entry")
 
-    # The site's navigation
-    listed = Counter(path for _, path in links_in("SUMMARY.md", body.get("SUMMARY.md", "")))
-    entry_folders = {posixpath.dirname(p) for p in entries}
-    section_pages = [f for d, f in landing.items() if "/" in d and d in entry_folders]
+    # The site's navigation: how often each page is listed, and under which section
+    section_pages = [f for d, f in landing.items()
+                     if d.count("/") == 1 and in_terms(f) and not d.startswith("browse-all-terms/")]
+    listed, section_of, section = Counter(), {}, None
+    for line in body.get("SUMMARY.md", "").splitlines():
+        for _, path in links_in("SUMMARY.md", line):
+            listed[path] += 1
+            if not line.startswith(" "):
+                section = path if path in section_pages else None
+            elif section:
+                section_of[path] = section
     for p in sorted([*entries, *section_pages]):
         if listed[p] != 1:
             fails.append(f"{p}: listed {listed[p]} times in SUMMARY.md, should be once")
 
     # Landing pages
     on_a_landing_page = set().union(*(targets[f] for f in section_pages))
-    for p in entries:
+    for p, data in entries.items():
         folder = posixpath.dirname(p)
-        if "/" in folder:
-            if folder not in landing:
-                fails.append(f"{p}: its folder has no README.md landing page")
-            elif p not in targets[landing[folder]]:
-                fails.append(f"{p}: add it to its landing page, {landing[folder]}")
-        elif folder != "terms" and p not in on_a_landing_page:
+        home = landing.get(folder) if "/" in folder else section_of.get(p)
+        if "/" in folder and not home:
+            fails.append(f"{p}: its folder has no README.md landing page")
+        elif home:
+            if p not in targets[home]:
+                fails.append(f"{p}: add it to its landing page, {home}")
+            if listed[p] == 1 and section_of.get(p) != home:
+                fails.append(f"{p}: in SUMMARY.md, move it under the section for {home}")
+        elif p not in on_a_landing_page and data.get("entry_type") != "overview":
             fails.append(f"{p}: add it to the landing page of the section it belongs to")
 
     # README.md's list of categories
     in_nav = {name for name, link in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", body.get("SUMMARY.md", ""))
               if link in section_pages}
-    start = text.get("README.md", "").partition("The categories in this release:")[2]
-    in_readme = set(re.findall(r"^\d+\. (.+?)[ \t]*$", start, re.M))
+    categories = re.search(r"The categories in this release:\s*((?:\d+\. .*(?:\n|$))+)", text.get("README.md", ""))
+    in_readme = set(re.findall(r"^\d+\. (.+?)[ \t]*$", categories[1] if categories else "", re.M))
     for name in sorted(in_nav - in_readme):
         fails.append(f"README.md: add the section {name!r} to \"The categories in this release\"")
     for name in sorted(in_readme - in_nav):
@@ -157,9 +182,9 @@ def check(files):
     # Links between entries go both ways
     related = {}
     for p in entries:
-        m = RELATED_HEADING.search(body[p])
+        m = RELATED_SECTION.search(body[p])
         if m:
-            related[p] = {path for _, path in links_in(p, body[p][m.end():])}
+            related[p] = {path for _, path in links_in(p, m[1])}
         elif entries[p].get("entry_type") == "overview":
             related[p] = targets[p]  # a topic overview is itself a list of terms, with no such section
         elif any(p in targets[q] for q in entries if q != p) or targets[p] & entries.keys():
