@@ -15,11 +15,12 @@ The rejected alternative is GitHub only, which is simplest to run and leaves tho
 Someone can point out a mistake without learning a new tool.
 
 ### Implementation notes:
-Still to confirm, both proposed by Claude: copying every form response, email and Discord message that asks for a change into a GitHub issue, so that there is one list and nothing is forgotten, and the form's settings below.
+Still to confirm, all proposed by Claude: leaving out Discord usernames; copying every form response, email and Discord message that asks for a change into a GitHub issue, so that there is one list and nothing is forgotten, and the form's settings below.
 The form asks the same questions as the issue forms, so an answer can be copied into an issue.
 It needs no Google account and does not require an email address; a file upload would force people to sign in, so it has none.
 The form, the email address and the Discord channel did not exist when this was written; CONTRIBUTING.md shows a placeholder ending in `TO COME]` for each until they do.
 The code of conduct covers Discord too, because it applies in all our community spaces.
+Its temporary way to report behaviour, through GitHub, does not reach Discord, so the email address has to work before the Discord link is added.
 
 ### Documented in:
 `CONTRIBUTING.md`; `.github/ISSUE_TEMPLATE/`; `maintainer-docs/contribution-process.md`.

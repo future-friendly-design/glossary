@@ -16,7 +16,7 @@ Change a row in the same pull request that changes the thing itself.
 | Someone with GitHub can report a correction or suggest a term | In place, not yet tried by an outside person | `.github/ISSUE_TEMPLATE/` |
 | Someone with GitHub can edit an entry | In place, not yet tried by an outside person | Steps in `CONTRIBUTING.md` |
 | "Edit on GitHub" on the published site | Waits for the site to be published | A setting in GitBook |
-| Someone without GitHub can use a form | Not yet | A Google Form, to be made |
+| Someone without GitHub can use a form | Not yet; the pages show a placeholder | A Google Form, to be made |
 | Someone can write by email | Not yet; the pages show a placeholder | An email address, to be made |
 | Someone can chat with us | Not yet; the pages show a placeholder | A channel on the Future Friendly Design Discord server, to be made |
 | A new contribution is noticed | Not yet confirmed | GitHub notifications; form notifications and a regular reminder are to be set up |
@@ -42,7 +42,7 @@ Change a row in the same pull request that changes the thing itself.
 Proposed, to be confirmed when the form is made: GitHub is the one list of open contributions, so each form response, email or Discord message that asks for a change is copied into a GitHub issue, using the same questions as the issue form.
 Issues are public, so leave out the person's name unless they said they want to be named, and always leave out their email address.
 That stays in the form's responses or the inbox, and nowhere else.
-For Discord, leave out their username too, and ask before quoting them.
+Also proposed, to be confirmed when the Discord channel is made: leave out the person's username too, and ask before quoting them.
 Mark the response or message as copied, with a link to the issue, so nobody copies it twice.
 
 ### 2. Someone notices and replies
@@ -69,6 +69,7 @@ How soon we aim to reply is not decided yet, so do not promise a time.
 
 An issue only describes a change; a pull request makes it.
 A maintainer, or whoever takes on a `help wanted` issue, edits or writes the entry as `CONTRIBUTING.md` describes and opens a pull request.
+A maintainer ends its description with the "Decisions" and "Follow-ups" lines described in [AGENTS.md](../AGENTS.md).
 Write `Closes #` and the issue's number in it, so that the issue closes when it merges.
 Then it goes through step 5 like any other.
 
@@ -114,3 +115,4 @@ When something goes wrong or takes too long, change this page, or record the dec
 Try each way in once, as someone outside the project would, and follow it through every step above.
 Then remove the test contributions and update the table at the top.
 Search the repo for `TO COME]`: every placeholder has to be replaced or removed first.
+The email address in the code of conduct has to be filled in, not removed, because it is the private way to report behaviour.
