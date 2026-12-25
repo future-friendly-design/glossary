@@ -36,7 +36,7 @@ license: CC-BY-4.0
 
 An alias token has a value referencing another token and a unique name.
 
-It is a kind of [design token](../design-token.md), and it is not a tier in a [token structure](token-structure.md), the way design decisions are organized and named. Instead of holding a colour or a size itself, it references another token, which means it takes that token's value. Its new name helps to communicate where the design decision came from and what it is for.
+It is a kind of [design token](../design-token.md), and it is not a tier in a [token structure](token-structure.md), the way design decisions are organized and named. Instead of holding a colour or a size itself, it references another token, which means it takes that token's [value](token-value.md). Its new name helps to communicate where the design decision came from and what it is for.
 
 ### Why it matters in design systems
 
@@ -75,7 +75,7 @@ Two names can be confusing. "Reference token" is one article's other name for an
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

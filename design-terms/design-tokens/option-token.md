@@ -29,7 +29,7 @@ When it comes to describing token structure (also known as token architecture), 
 
 These tokens represent the primitive decisions in a [design system](../design-system.md). [Decision tokens](decision-token.md) and [component-specific tokens](component-specific-token.md) are the other two tiers of a [token structure](token-structure.md), which is how the design decisions in a design system are organized and named.
 
-A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. The primitives live in this first tier. A primitive is a token with a hard-coded value, which means the value is typed straight in, such as a colour code, and does not [reference](alias-token.md) another token. Primitive tokens capture the hard-coded values that all the other design decisions in the system will inherit.
+A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. The primitives live in this first tier. A primitive is a token with a hard-coded [value](token-value.md), which means the value is typed straight in, such as a colour code, and does not [reference](alias-token.md) another token. Primitive tokens capture the hard-coded values that all the other design decisions in the system will inherit.
 
 ### Why it matters in design systems
 
@@ -75,7 +75,7 @@ Applying an option token straight to a design. It is easy to do, because the col
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Theme](../theme.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

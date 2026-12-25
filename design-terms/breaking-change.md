@@ -28,4 +28,4 @@ This entry is being written and will appear here soon.
 
 ### Related terms and mentions
 
-[Component-specific token](design-tokens/component-specific-token.md)
+[Component-specific token](design-tokens/component-specific-token.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md)
