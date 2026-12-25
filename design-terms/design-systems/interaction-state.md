@@ -125,7 +125,7 @@ If you want to try this with your own components, start here.
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Naming convention](../design-tokens/naming-convention.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Controlled vocabulary](../design-tokens/controlled-vocabulary.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Naming convention](../design-tokens/naming-convention.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 

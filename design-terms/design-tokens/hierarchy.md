@@ -12,7 +12,7 @@ depth: deep
 summary: "In design systems, hierarchy defines the order of importance of each element, guiding users through related content in a meaningful order."
 related:
   - emphasis
-  - naming-convention
+  - controlled-vocabulary
   - component
   - token-group
   - design-system
@@ -93,13 +93,13 @@ To try this in your own system, start here.
 
 * **Decide the order on the page.** Mark which action is the main one in the design itself, with a note if you need to, so the developer doesn't have to guess from how the button looks.
 * **Tell an agent which component you mean.** Ask an AI agent (software that does tasks for you) for "the secondary action" in a system that has a secondary button, and you may get that button when you wanted something else. `button strong` and `button subtle` leave a lot less to guess.
-* **Look for hierarchy words before you add a new name.** If you find one, try a word for emphasis, and add it to your [naming convention](naming-convention.md). If your team already calls a [brand](brand.md) colour "primary", that can stay, because there it is a name and not a rank.
+* **Look for hierarchy words before you add a new name.** If you find one, try a word for emphasis, and add it to your [controlled vocabulary](controlled-vocabulary.md), the list of words your team has agreed on. If your team already calls a [brand](brand.md) colour "primary", that can stay, because there it is a name and not a rank.
 
 ***
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Naming convention](naming-convention.md) · [Text style](../design-systems/text-style.md) · [Token group](token-group.md) · [Design tokens](./)
+[Architecture decision record](../architecture-decision-record.md) · [Brand](brand.md) · [Component](../component.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Naming convention](naming-convention.md) · [Text style](../design-systems/text-style.md) · [Token group](token-group.md) · [Design tokens](./)
 
 ### Further reading
 

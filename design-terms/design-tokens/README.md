@@ -48,11 +48,15 @@ The token description is an optional part of a design token, a set of mini instr
 
 #### How names are written
 
-Three sets of rules work together to make a name. The naming convention is about the words, the naming pattern is about their order, and the syntax is about the formatting. Separators and casing are parts of the syntax.
+A naming convention is made of three sets of rules. The controlled vocabulary is about the words, the naming pattern is about their order, and the syntax is about the formatting. Separators and casing are parts of the syntax.
 
 [**Naming convention**](naming-convention.md)
 
-Naming convention defines the semantic rules and vocabulary choices that ensure names are meaningful, consistent, and aligned with design intent across the system.
+A naming convention is the full set of rules a team uses to create names: which words to use, what order they go in, and how they are written.
+
+[**Controlled vocabulary**](controlled-vocabulary.md)
+
+A controlled vocabulary defines the semantic rules and vocabulary choices that ensure names are meaningful, consistent, and aligned with design intent across the system.
 
 [**Naming pattern**](naming-pattern.md)
 

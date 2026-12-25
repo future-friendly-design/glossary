@@ -122,6 +122,7 @@
   * [Token type](design-terms/design-tokens/token-type.md)
   * [Token description](design-terms/design-tokens/token-description.md)
   * [Naming convention](design-terms/design-tokens/naming-convention.md)
+  * [Controlled vocabulary](design-terms/design-tokens/controlled-vocabulary.md)
   * [Naming pattern](design-terms/design-tokens/naming-pattern.md)
   * [Syntax](design-terms/design-tokens/syntax.md)
   * [Separator](design-terms/design-tokens/separator.md)
