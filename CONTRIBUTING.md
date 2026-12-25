@@ -11,7 +11,11 @@ Pick the way in that suits you. You do not need to read this whole page to fix a
 | Edit an entry myself | Follow [Edit an entry](#edit-an-entry) below. |
 | Write a new entry | Read [How terms are organized](#how-terms-are-organized) and [Entry format](#entry-format), copy a similar entry, and open a pull request, which is a proposed change that a maintainer reads. |
 
-All of these need a [free GitHub account](https://github.com/signup). **If you do not use GitHub,** a short form and an email address are being set up, and both will be linked here.
+All of these need a [free GitHub account](https://github.com/signup). **If you do not use GitHub,** or would rather talk first, there will be three more ways to reach us. They are not ready yet:
+
+* A short form: **[FORM LINK TO COME]**
+* Email: **[EMAIL ADDRESS TO COME]**
+* The contributions channel on our Discord server: **[DISCORD LINK TO COME]**
 
 You do not have to write perfect English, know the format, or have a finished answer. "This is not how we write it" is useful on its own, especially from someone who uses the language.
 
