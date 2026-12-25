@@ -50,11 +50,11 @@ There are limits to what it can promise. The GOV.UK Design System tells its own 
 
 ### What a system can build in, and what it cannot check for you
 
-Each row starts from a requirement in the Web Content Accessibility Guidelines (WCAG) 2.2, the W3C standard for accessible web content. Every requirement has a level. A is the minimum, and meeting AA means meeting everything at A as well.<sup>3</sup> The highest is AAA. The last two columns are advice.
+Each row starts from a requirement in the Web Content Accessibility Guidelines (WCAG) 2.2, the W3C standard for accessible web content. It gives sizes in CSS pixels, the unit that sizes on the web are written in. Every requirement has a level. A is the minimum, and meeting AA means meeting everything at A as well.<sup>3</sup> The highest is AAA. The last two columns are this page's own suggestion for sharing the work, not wording from the standard. Some of what is left for you to check is required by WCAG as well.
 
 | Requirement in WCAG 2.2 | What the system can build in | What is still yours to check |
 | --- | --- | --- |
-| Text has a contrast of at least 4.5:1 with its background, or 3:1 when it is large, which means 18 point or 14 point bold, or the equivalent size in Chinese, Japanese and Korean fonts (AA).<sup>4</sup> Contrast is how much lighter one colour is than the other. Disabled controls are exempt | Pairs of text and background colours that were measured together, in every theme | Text placed on a photo, or on a colour the pair was not made for |
+| Text has a contrast of at least 4.5:1 with its background, or 3:1 when it is large, which means 18 point or 14 point bold (24 or about 18.5 CSS pixels), or the equivalent size in Chinese, Japanese and Korean fonts (AA).<sup>4</sup> Contrast is how much lighter one colour is than the other. Disabled controls are exempt | Pairs of text and background colours that were measured together, in every theme | Text placed on a photo, or on a colour the pair was not made for |
 | The parts you need to see to recognize a control and its state have a contrast of at least 3:1 with the colours next to them (AA).<sup>5</sup> Disabled controls are exempt | Borders, icons and check marks that were measured in each state | The same component on a different background |
 | Colour is never the only way to say something (A)<sup>6</sup> | An icon, a check mark or a line as well as the colour | Charts, and anything you colour yourself |
 | Everything works with a keyboard, with rare exceptions such as drawing by hand (A)<sup>7</sup> | The keys that open a menu, move through it and close it | Whether the order makes sense on your page |
@@ -65,7 +65,7 @@ Each row starts from a requirement in the Web Content Accessibility Guidelines (
 
 ### Example
 
-A checkbox in Future Friendly UI, Sam Gordashko's design system, is drawn 18 by 18 pixels. On its own that is smaller than 24 by 24. WCAG 2.2 allows a smaller target when there is enough room around it: a circle 24 CSS pixels wide, centred on each small target, must not overlap another target or another small target's circle.<sup>12</sup> A CSS pixel is the unit that sizes are written in on the web, and this drawing uses the same one. Two of these checkboxes, with no label that you can also click, pass with 6 pixels between them, because 18 and 6 make 24. With 4 pixels between them, they do not.
+A checkbox in Future Friendly UI, Sam Gordashko's design system, is 18 by 18 CSS pixels. On its own that is smaller than 24 by 24. WCAG 2.2 allows a smaller target when there is enough room around it: a circle 24 CSS pixels wide, centred on each small target, must not overlap another target or another small target's circle.<sup>12</sup> Two of these checkboxes, with no label that you can also click, pass with 6 pixels between them, because 18 and 6 make 24. With 4 pixels between them, they do not.
 
 That is why both halves of the table matter. The system decides the size of the checkbox. The person laying out the page decides the gap.
 
@@ -81,7 +81,7 @@ Saying that a component "passes WCAG". The standard is met by whole pages, not b
 
 ### In practice
 
-* **Put it in the design decisions.** When a colour is chosen, choose the colour that goes on top of it at the same time, and keep the two together. A [decision token](../design-tokens/decision-token.md), the name for a choice and its intended use, can come in pairs for this.
+* **Put it in the design decisions.** When a colour is chosen, choose the colour that goes on top of it at the same time, and keep the two together. A [decision token](../design-tokens/decision-token.md), the name for a choice and its intended use, can come in pairs for this. If your brand colour is very bright, you may need a different button for each background it sits on.
 * **Show every state.** Draw the focus indicator and the other [interaction states](interaction-state.md) in your design files, along with the [selection](selection-state.md) and [validation](validation-state.md) states. It is easier to scale back later than to find out that nobody designed them.
 * **Read what your code library already does.** Many teams build on a package, which is ready-made code from someone else, that handles the keyboard and the roles. Its documentation tells you what is covered, and what it leaves for you, such as colours and names.
 * **Label your rules.** Write "WCAG 2.2, Level AA" beside a requirement and "our advice" beside a choice your team made. People can then tell what they have to do from what they are being encouraged to do.

@@ -58,7 +58,7 @@ Read the checkbox [token name](../design-tokens/token-name.md) from left to righ
 
 ### Also called
 
-Most people say selected state. Developers may not use one word for all of these, because WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has a separate attribute for each meaning:
+Most people say selected state. Developers may not use one word for all of these, because WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has a separate attribute, a setting written in the code, for each meaning:
 
 | Attribute | What it is for |
 | --- | --- |

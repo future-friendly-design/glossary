@@ -38,7 +38,7 @@ license: CC-BY-4.0
 
 Interaction states are temporary changes to a component triggered by user input that provide feedback.
 
-User input is what a person does, such as moving a mouse over something, tapping it, or reaching it with the keyboard. A [component](../component.md) is a reusable piece of an interface, such as a button, and a state is how that component looks because a condition has changed. Two other kinds of state can be on at the same time. A [selection state](selection-state.md) shows a choice that stays, such as a switch that is on. A [validation state](validation-state.md) shows whether the information someone entered passed a check.
+User input is what a person does, such as moving a mouse over something, tapping it, or reaching it with the keyboard. An AI agent, software that does tasks for someone, can do the same. A [component](../component.md) is a reusable piece of an interface, such as a button, and a state is how that component looks because a condition has changed. Two other kinds of state can be on at the same time. A [selection state](selection-state.md) shows a choice that stays, such as a switch that is on. A [validation state](validation-state.md) shows whether the information someone entered passed a check.
 
 ### Why it matters in design systems
 
@@ -61,13 +61,13 @@ These are the states of the strong neutral button in Future Friendly UI, Sam Gor
 | `inactive` | It cannot be used yet, but you can still reach it with the keyboard and find out why | `#1c1e31`, the same as `rest` |
 | `disabled` | It cannot be used, and the keyboard skips it | `#e0e0e0`, a light grey |
 
-The first three come from the person and end when the action ends. The last three are usually set by the product, for example while an account is locked, and stay until the product changes them. They sit in the same list because they answer the same question: what can I do with this right now?
+`hover` and `active` come from the person and end when the action ends. `rest` is what is left when nothing is happening. The last three are usually set by the product, for example while an account is locked, and stay until the product changes them. They sit in the same list because they answer the same question: what can I do with this right now?
 
 Some states share a colour here, and each still has its own token. If the team later wants `active` to look different from `hover`, they change one value and no names.
 
 ### The state matrix
 
-Interaction, selection and validation states can and often do happen at the same time. You can point at a switch that is already on. A state matrix is a grid where the kinds of state cross each other, so you can see every combination that needs a design.
+Interaction, selection and validation states can and often do happen at the same time. You can point at a switch that is already on. A state matrix is a grid where the kinds of state cross each other, so you can see every combination that needs a design. It breaks a big problem into smaller ones.
 
 | Interaction state | Off | On |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ Not every square in the grid is real. A disabled menu cannot be open, so nobody 
 
 ### Also called
 
-You may also read component states, button states or interactive states. IBM's Carbon uses that name for a wider group that includes error and warning,<sup>1</sup> which this glossary calls validation states. In CSS, the language that styles web pages, a state is often reached with a pseudo-class, a keyword such as `:hover` that picks out an element in a specific state.<sup>2</sup>
+You may also read component states, button states or interactive states. IBM's Carbon uses "interactive states" for a wider group that includes error and warning,<sup>1</sup> which this glossary calls validation states. In CSS, the language that styles web pages, a state is often reached with a pseudo-class, a keyword such as `:hover` that picks out an element in a specific state.<sup>2</sup>
 
 The names of the states vary more than the name of the group:
 
