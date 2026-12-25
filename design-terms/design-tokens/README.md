@@ -74,6 +74,28 @@ An alias token has a value referencing another token and a unique name.
 
 
 
+#### How tokens combine
+
+Tokens can hold several values, sit in groups, line up on a scale, and change their names on the way into code.
+
+[**Composite token**](composite-token.md)
+
+If a token is a design decision, a composite token is a composite design decision, meaning its value requires more than just one property.
+
+[**Token group**](token-group.md)
+
+A token group holds related design tokens together, and the periods or dots in a token's name are the notation for it.
+
+[**Scale**](scale.md)
+
+A scale represents a range of design decisions, organized and named to communicate a progressional relationship.
+
+[**Token flattening**](token-flattening.md)
+
+Token flattening is when developers remove the groups from token names as they transform tokens, based on their programming needs and preferences.
+
+
+
 #### From the Design systems section
 
 These terms live in the [Design systems](../design-systems/) section, and the pages above lean on them.
@@ -104,7 +126,7 @@ A breaking change is an update to a design system that requires an engineer to m
 
 These pages are placeholders for terms the pages above lean on. They are the list of what comes next.
 
-[**Composite token**](composite-token.md)
+[**Pure alias**](pure-alias.md)
 
 Entry in progress.
 

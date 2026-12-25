@@ -35,7 +35,7 @@ Ethnologue is a comprehensive reference catalogue of the world's living language
 
 ### Why it matters in design systems
 
-Ethnologue, first issued in 1951 and published by [SIL Global](../../programming-terms/fonts/sil.md),<sup>1</sup> catalogues over 7,000 living [languages](language.md) (7,170 in the 2026 edition)<sup>2</sup> with speaker numbers, geographic distribution, and genetic classification. Its language codes were the base for the [ISO 639-3](iso-639-3.md) standard,<sup>3</sup> so it is a common first stop when you need to identify a language or estimate how many people use it. Two cautions before you rely on it for product decisions. First, a speaker number is only as good as its methodology and date, and it means different things for [L1](l1-speakers.md) than for [L2](l2-speakers.md) populations, so record which you are quoting. Second, since 2019 most of Ethnologue's content sits behind a paywall,<sup>4</sup> so [Glottolog](glottolog.md) is often used as an open complement.
+Ethnologue, first issued in 1951 and published by [SIL Global](../../programming-terms/fonts/sil.md),<sup>1</sup> catalogues over 7,000 living [languages](language.md) (7,170 in the 2026 edition)<sup>2</sup> with speaker numbers, geographic distribution, and genetic classification. Its language codes were the base for the [ISO 639-3](iso-639-3.md) standard,<sup>3</sup><sup>4</sup> so it is a common first stop when you need to identify a language or estimate how many people use it. Two cautions before you rely on it for product decisions. First, a speaker number is only as good as its methodology and date, and it means different things for [L1](l1-speakers.md) than for [L2](l2-speakers.md) populations, so record which you are quoting. Second, since 2019 most of Ethnologue's content sits behind a paywall,<sup>5</sup> so [Glottolog](glottolog.md) is often used as an open complement.
 
 ### Example
 
@@ -53,7 +53,8 @@ Checking how many people use a given language, you can look up its Ethnologue en
 
 ### Sources
 
-1. Ethnologue "was first issued in 1951 and is now published by SIL Global." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
+1. Ethnologue is "the comprehensive reference work that catalogs all known living languages." "The first edition in 1951 was 10 mimeographed pages and included information on 46 languages or groups of languages." [Ethnologue (SIL Global)](https://www.sil.org/resources/publications/ethnologue)
 2. "In 2026, the 29th edition listed a total of 7,170 living languages." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
-3. "Ethnologue codes were used as the base to create the new ISO 639-3 international standard." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
-4. "In 2019, Ethnologue stopped providing free trial views and introduced a hard paywall to cover its nearly $1 million in annual operating costs." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
+3. "The large number of living languages in the initial inventory of ISO 639-3 beyond those already included in ISO 639-2 was derived primarily from Ethnologue (15th edition)." [About ISO 639-3 (SIL)](https://iso639-3.sil.org/about)
+4. "Ethnologue codes were used as the base to create the new ISO 639-3 international standard." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
+5. "In 2019, Ethnologue stopped providing free trial views and introduced a hard paywall to cover its nearly $1 million in annual operating costs." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)

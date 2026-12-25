@@ -54,4 +54,4 @@ Many people speak English as an L2, having learned it after their first language
 ### Sources
 
 1. "A second language (L2) is a language spoken in addition to one's first language (L1)." [Second language (Wikipedia)](https://en.wikipedia.org/wiki/Second_language)
-2. Ethnologue reports that it attempts "to distinguish first-language (L1) users from second-language (L2) users" when giving a language's user population. [Ethnologue: Methodology](https://www.ethnologue.com/methodology/)
+2. Ethnologue's 2026 figures count first-language (L1) and second-language (L2) speakers separately, in millions: English 372 L1 and 1,121 L2; Mandarin Chinese 988 L1 and 194 L2. [List of languages by total number of speakers (Wikipedia)](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers)

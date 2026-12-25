@@ -34,7 +34,7 @@ tags:
 
 ## Definition
 
-An exonym is the name outsiders use for a language, place, or people, different from the name that group uses for itself.<sup>1</sup> It is the flip side of an [autonym](autonym.md), also called an endonym, which is the name a group uses for itself.<sup>2</sup>
+An exonym is the name outsiders use for a language, place, or people, different from the name that group uses for itself.<sup>1</sup><sup>2</sup> It is the flip side of an [autonym](autonym.md), also called an endonym, which is the name a group uses for itself.<sup>3</sup>
 
 ### Why it matters in design systems
 
@@ -58,4 +58,5 @@ English speakers say "German," "Finnish," and "Japanese"; the speakers themselve
 ### Sources
 
 1. An exonym is "a foreign-established, non-native name" for a group of people, a place, a language, or a dialect. [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
-2. "An endonym or autonym is a common, self-chosen, native name of a group of people, an individual person of that group, a geographical place, a language or a dialect." [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
+2. For place names, an exonym is a "Name used in a specific language for a →geographical feature situated outside the area where that language is widely spoken, and differing in its form from the respective →endonym(s)". [UNGEGN Glossary of Terms for the Standardization of Geographical Names](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
+3. "An endonym or autonym is a common, self-chosen, native name for a group of people, an individual person of that group, a geographical place, a language or a dialect." [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)

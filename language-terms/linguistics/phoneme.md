@@ -52,6 +52,6 @@ The tempting shortcut is to treat letters as sounds: one [symbol](../writing-sys
 
 ### Sources
 
-1. "A phoneme is ... the smallest possible phonetic unit ... that helps distinguish one word from another." [Phoneme (Wikipedia)](https://en.wikipedia.org/wiki/Phoneme)
-2. "A pair of words like kátur and gátur that differ only in one phone is called a minimal pair." [Phoneme (Wikipedia)](https://en.wikipedia.org/wiki/Phoneme)
+1. "A phoneme is the smallest contrastive unit in the sound system of a language." [Phoneme (SIL Glossary of Linguistic Terms)](https://glossary.sil.org/term/phoneme)
+2. "A minimal pair is two words that differ in only one sound." [Minimal Pair (SIL Glossary of Linguistic Terms)](https://glossary.sil.org/term/minimal-pair)
 3. "The correspondence between symbols and phonemes in alphabetic writing systems is not necessarily a one-to-one correspondence." [Phoneme (Wikipedia)](https://en.wikipedia.org/wiki/Phoneme)
