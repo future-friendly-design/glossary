@@ -70,7 +70,7 @@ A frame that uses both variables is white with dark text. Switch the frame to `d
 
 Figma: mode, or variable mode · CSS: `prefers-color-scheme`, for light and dark only. People also say "color mode". "Theme" is often used for the same thing, but a theme is wider. It can be made of several modes, and it is still a theme when there is nothing to switch.
 
-A mode is not a variant. In Figma, variants are similar versions of a [component](../component.md), a part you reuse such as a button, grouped into one container.<sup>5</sup> A mode is a set of values for variables.
+A mode is not a [variant](variant.md). In Figma, variants are similar versions of a [component](../component.md), a part you reuse such as a button, grouped into one container.<sup>5</sup> A mode is a set of values for variables.
 
 ### Common mistake
 
@@ -86,7 +86,7 @@ Thinking modes are only for light and dark. The same switch works for anything w
 
 ### Related terms and mentions
 
-[Alias token](../design-tokens/alias-token.md) · [Brand](../design-tokens/brand.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Scale](../design-tokens/scale.md) · [Style](style.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Alias token](../design-tokens/alias-token.md) · [Brand](../design-tokens/brand.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Scale](../design-tokens/scale.md) · [Style](style.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md) · [Variable collection](variable-collection.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 
