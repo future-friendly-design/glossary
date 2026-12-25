@@ -10,7 +10,7 @@ related: [token-structure, option-token, decision-token, alias-token, design-tok
 child_of: token-structure
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors: [sam-gordashko]
 further_reading:
   - title: Design Tokens Format Module 2025.10 (Design Tokens Community Group)
@@ -28,21 +28,50 @@ license: CC-BY-4.0
 
 When it comes to describing token structure (also known as token architecture), component-specific tokens are the last tier, the tokens that tell the system where and when to use your decision tokens.
 
-They come after [option tokens](option-token.md) and [decision tokens](decision-token.md) in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named. You create them once components are built, to be shared with engineers in code.
+They come after [option tokens](option-token.md) and [decision tokens](decision-token.md) in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named. This tier is optional.
 
-A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A [component](../component.md) is a reusable part of an interface, such as a button or a card. This tier is optional. Its tokens get their [values](token-value.md) from the tiers above, because they [reference](alias-token.md) them.
+A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A [component](../component.md) is a reusable part of an interface, such as a button or a card. Component-specific tokens usually get their [values](token-value.md) from the tiers above, by [referencing](alias-token.md) them.
 
 ### Why it matters in design systems
 
-A button looks simple, but it has a background, a text colour, padding (the space inside its edges) and corners, and several of these change when someone hovers over it with a mouse. In code, each of those has to be written down somewhere. People say you don't need component-specific tokens. Technically you don't, but you have to write code for each of those specific properties anyway. With a component-specific token, what you write there is a [token name](token-name.md).
+A button looks simple, but it has a background, a text colour, padding (the space inside its edges) and corners, and several of these change when someone hovers over it with a mouse. In code, each of those has to be written down somewhere. A component-specific token is a name for one of those places. For example, `button-background-hover` could be the token for a button's background while a pointer is over it. (This name is made up.) It is a [design token](../design-token.md), a design decision written down with a name, that is made for one part of a [component](../component.md), a reusable piece such as a button.
 
-Once you build components styled with tokens from the decisions you've made, you can create component-specific tokens to be shared with engineers in code.<sup>1</sup> They are written for developers, and for machines such as build tools and AI models, so each one says exactly where a decision goes. They can also help designers stay consistent.
+Without component-specific tokens, a [design system](../design-system.md), the set of related systems that manage a team's design decisions, can say which colours the team has chosen, but not which one goes on which part of the button. Each developer has to work that out. If a designer later wants to change the background of buttons and nothing else, someone has to find every place in the code that sets it. With component-specific tokens, the answer is already written down, so everyone builds the same button, and a team can change one component without changing the others.
 
-The big benefit is that the name does not change. The name tells the system which component, [interaction state](../design-systems/interaction-state.md) and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>2</sup> A [brand](brand.md) or another [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to change the code by hand. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference.
+They also take work. Every one is another token to write and look after, so a team can decide to have only a few, or none at all.
+
+### How teams do it
+
+These published design systems have tokens for single components. They use them for different amounts of the work.
+
+| Design system | Its name for them | An example | How it uses them |
+| --- | --- | --- | --- |
+| [Spectrum](https://spectrum.adobe.com/page/design-tokens/), by Adobe | component-specific | `tooltip-maximum-width`<sup>1</sup> | Only a few. It prefers tokens that can be reused<sup>2</sup> |
+| [GitLab](https://design.gitlab.com/product-foundations/design-tokens/) | contextual | `avatar.fallback.background.purple`<sup>3</sup> | For components, and also for patterns and experiments<sup>4</sup> |
+| [Anvil](https://anvil.servicetitan.com/blog/posts/2026-04-13-introducing-tier-3-tokens.md), by ServiceTitan | component, or tier 3 | `--a2-button-primary-background-color`<sup>5</sup> | So a team can change one component and nothing else<sup>6</sup> |
+| [Material Web](https://github.com/material-components/material-web/blob/main/docs/theming/README.md), by Google | component | `--md-filled-button-container-shape`<sup>7</sup> | Each one can take its value from another token, or hold a value typed straight in<sup>8</sup> |
+
+### Also called
+
+You may also see component token.<sup>9</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), says component-specific tokens.<sup>10</sup>
+
+"Component" can also be confusing here. In the context of design tokens, it does not always mean what a developer means by a component.<sup>11</sup>
+
+### Common mistake
+
+Starting with them, or assuming every system needs them. This tier does add a lot of tokens that you have to write and maintain. Not every system needs them, and neither does every component or every property. If you are not going into automation, such as a pipeline that moves changes from the design file to the code on its own, you can probably get away with just the top and the middle tiers. Don't start with component-specific tokens.
+
+A good signal that you do want some is when your team keeps asking where to use one decision instead of another.
+
+### Future friendly approach to component-specific tokens
+
+**Add them last, and only where they save work.** Once you build components styled with tokens from the decisions you've made, you can create component-specific tokens to be shared with engineers in code.<sup>12</sup> They are written for developers, and for machines such as build tools and AI models, so each one says exactly where a decision goes. They can also help designers stay consistent.
+
+People say you don't need component-specific tokens. Technically you don't, but you have to write code for each of those specific properties anyway. With a component-specific token, what you write there is a [token name](token-name.md).
+
+The big benefit is that the name does not change. The name tells the system which component, [interaction state](../design-systems/interaction-state.md) and attribute, without describing the value of the decision, so once the component is built the name should never have to change.<sup>13</sup> A [brand](brand.md) or another [theme](../theme.md) can change what happens above it. The developer doesn't have to go in, remove a token and replace it with another one. Removing and replacing is a [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to change the code by hand. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference.
 
 [Token structure](token-structure.md) compares the three tiers to painting a room. In that story, component-specific tokens are the heart drawn on the wall and on the paint can, so the people doing the painting know exactly what goes where.
-
-### Examples
 
 These come from Future Friendly UI, Sam Gordashko's design system.
 
@@ -54,19 +83,7 @@ A second one is about space. `action.button.sm.root.padding-inline` references `
 
 A component-specific token doesn't have to belong to only one component. If you decide every form input has the same corner radius, whether it is a select menu or a number field, and big or really small, one token for that radius can serve all of them. That is totally okay.
 
-### Also called
-
-You may also see component token.<sup>3</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), says component-specific tokens.<sup>4</sup>
-
-"Component" can also be confusing here. In the context of design tokens, it does not always mean what a developer means by a component.<sup>5</sup>
-
-### Common mistake
-
-Starting with them, or assuming every system needs them. This tier does add a lot of tokens that you have to write and maintain. Not every system needs them, and neither does every component or every property. If you are not going into automation, such as a pipeline that moves changes from the design file to the code on its own, you can probably get away with just the top and the middle tiers. Don't start with component-specific tokens.
-
-A good signal that you do want some is when your team keeps asking where to use one decision instead of another.
-
-### In practice
+To try this in your own system, start here.
 
 * **Look for variation before you add any.** Pick one component, such as a button, and look across the top navigation of your website. How many differences do you see? If the answer is none, you probably don't need a component-specific token. If you see a lot of variation, component-specific tokens can act as a playbook, for example by setting how round an outlined button always is.
 * **Use them for what repeats or changes.** As a quick rule, they help with things that are repeated a lot, like cards, where you want fewer inconsistencies, and anywhere the styling changes between brands, products, platforms or tools.
@@ -85,8 +102,16 @@ A good signal that you do want some is when your team keeps asking where to use 
 
 ### Sources
 
-1. "Once I build components styled with tokens from the decisions I've made, I can create component specific tokens to be shared with engineers in code." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-2. "writing a token name that tells the system which component, interaction state, and attribute without describing the value of the decision means once the component is built, the token name should never have to change" - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-3. "Component tokens (or component-specific tokens) map the decision tokens to specific parts of the UI." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied)
-4. "Component-specific tokens represent design decisions that apply to a specific component or implementation." - Design tokens, Spectrum, Adobe [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
-5. "The term component in the context of design tokens does not always map to the technical term component." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied)
+1. "Examples: tooltip-maximum-width divider-thickness-small" - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+2. "Spectrum prioritizes reusable semantic decisions whenever possible, which reduces the need for component-specific tokens." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+3. "the contextual design token avatar.fallback.background.purple references the constant design token color.purple.50" - Design tokens overview, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens/](https://design.gitlab.com/product-foundations/design-tokens/)
+4. "These design tokens are useful for capturing specific design intent for components, patterns, and experiments." - Design tokens overview, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens/](https://design.gitlab.com/product-foundations/design-tokens/)
+5. "Change `--a2-button-primary-background-color` and only Button is affected." - Introducing Tier 3 Design Tokens, Anvil (ServiceTitan) [https://anvil.servicetitan.com/blog/posts/2026-04-13-introducing-tier-3-tokens.md](https://anvil.servicetitan.com/blog/posts/2026-04-13-introducing-tier-3-tokens.md)
+6. "target a single component without affecting anything else" - Introducing Tier 3 Design Tokens, Anvil (ServiceTitan) [https://anvil.servicetitan.com/blog/posts/2026-04-13-introducing-tier-3-tokens.md](https://anvil.servicetitan.com/blog/posts/2026-04-13-introducing-tier-3-tokens.md)
+7. "--md-filled-button-container-shape: 0px;" - Theming, Material Web (Google) [https://github.com/material-components/material-web/blob/main/docs/theming/README.md](https://github.com/material-components/material-web/blob/main/docs/theming/README.md)
+8. "They can be system tokens or concrete values." - Theming, Material Web (Google) [https://github.com/material-components/material-web/blob/main/docs/theming/README.md](https://github.com/material-components/material-web/blob/main/docs/theming/README.md)
+9. "Component tokens (or component-specific tokens) map the decision tokens to specific parts of the UI." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied)
+10. "Component-specific tokens represent design decisions that apply to a specific component or implementation." - Design tokens, Spectrum, Adobe [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+11. "The term component in the context of design tokens does not always map to the technical term component." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied)
+12. "Once I build components styled with tokens from the decisions I've made, I can create component specific tokens to be shared with engineers in code." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+13. "writing a token name that tells the system which component, interaction state, and attribute without describing the value of the decision means once the component is built, the token name should never have to change" - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
