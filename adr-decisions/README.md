@@ -59,3 +59,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0022. Other names for a term are in the frontmatter and shown on the page](0022-other-names-are-shown-on-the-page.md) (proposed)
 - [0023. The Airtable tracker is parked, and the entries are the record](0023-the-airtable-tracker-is-frozen.md)
 - [0024. A check asks each maintainer pull request for its decisions and follow-ups](0024-check-decision-records-and-follow-ups.md)
+- [0025. A native speaker is an expert on their language, and can be the source](0025-a-native-speaker-is-an-expert-on-their-language.md)

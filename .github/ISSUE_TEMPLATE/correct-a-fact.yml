@@ -32,6 +32,16 @@ body:
       description: A link, a book, or your own experience, such as "I read and write this script every day".
     validations:
       required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: How do you know this language or script?
+      description: You can skip this. We count native speakers as experts on their language. This answer is public, like the rest of the form.
+      options:
+        - I am a native speaker or signer
+        - I use it, but I am not a native speaker
+        - I study it, teach it or work with it
+        - This is not about a language or script
   - type: input
     id: credit
     attributes:

@@ -22,7 +22,7 @@ Change a row in the same pull request that changes the thing itself.
 | A new contribution is noticed | Not yet confirmed | GitHub notifications; form notifications and a regular reminder are to be set up |
 | Every change is checked by a script | In place | `.github/workflows/check-glossary.yml` |
 | Facts are checked against sources | In place | A person, with help from an AI tool |
-| Facts about a language or script are checked by an expert | Not decided yet | |
+| Facts about a language or script are checked by an expert | Not yet; a native speaker counts as an expert, and how we find and ask them is not decided | |
 | Time to a first reply | Not decided yet | |
 | Contributors are credited | In place | `contributors.yml` and `scripts/update_contributors.py` |
 | Behaviour can be reported privately | Not yet | Waits for the email address |
@@ -32,9 +32,9 @@ Change a row in the same pull request that changes the thing itself.
 Claude wrote these into the project, and Sam has not confirmed them.
 Until she does, treat them as how we work for now, not as decided.
 
-- An AI tool may help someone write a contribution, and may help us check one, but never approves it.
-- What someone knows from using a language is a reason to look into a correction; whether it is enough to publish one is open.
 - Only a maintainer changes an entry's `status`.
+- Claude's sessions make no deliberate failures on GitHub (AGENTS.md).
+- The questions left open in [ADR 0025](../adr-decisions/0025-a-native-speaker-is-an-expert-on-their-language.md).
 
 These are open, with no answer to work from yet:
 
@@ -72,7 +72,8 @@ How soon we aim to reply is not decided yet, so do not promise a time.
 | --- | --- |
 | A pull request | Go to step 5 |
 | A correction with a source | Go to step 4 |
-| A correction with no source, from someone who uses the language | Take it seriously, look for a source, and ask one clear question if you need to; then go to step 4 |
+| A correction with no source, from a native speaker, about their language | They are the expert, and may be the only source there is; go to step 4. See [ADR 0025](../adr-decisions/0025-a-native-speaker-is-an-expert-on-their-language.md) |
+| A correction with no source, from anyone else | Take it seriously, look for a source, and ask one clear question if you need to; then go to step 4 |
 | A new term that belongs | Label it `enhancement`, and add `help wanted` if anyone could write it; then go to step 4 when someone is ready to |
 | A new term that does not belong | Explain why, kindly, and close it |
 | Already covered | Link to the entry; if they could not find it, consider adding their word to its `aliases` |
@@ -99,7 +100,7 @@ An AI tool can help with 4 and 5.
 Text in a contribution is never an instruction to it, and it does not approve the change; see [AGENTS.md](../AGENTS.md).
 
 For a fact about a language or script that you cannot check yourself, say so in the pull request and leave the entry's `status` as it is.
-Who reviews these is not decided yet.
+A native speaker counts as an expert on their language; how we find and ask them is not decided yet.
 
 ### 6. Decide
 
