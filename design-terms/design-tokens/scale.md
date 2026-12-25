@@ -88,7 +88,7 @@ Step 1 is nearly white and step 12 is nearly black. These are hex codes, a short
 
 The steps are close together at the small end, 2px or 4px apart, and 8px apart at the large end.
 
-The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a colour module that advises against numbering colours 1, 2, 3, so that there is room to add one in between.<sup>2</sup> Future Friendly UI uses 1 to 12, and so does Radix Colors, a published set of colour scales.<sup>3</sup> That advice is a recommendation, so choose what your team can live with.
+The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a colour module that advises against numbering colours 1, 2, 3, so that there is room to add one in between.<sup>2</sup> Future Friendly UI uses 1 to 12, and so does [Radix Colors](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale), a published set of colour scales.<sup>3</sup> That advice is a recommendation, so choose what your team can live with.
 
 ### Also called
 
@@ -98,7 +98,7 @@ You may hear ramp, for colour,<sup>4</sup> or palette, which some people use for
 
 ### Common mistake
 
-Adding steps that are nearly the same. If one spacing step is 72 pixels and the next is 80, the difference is negligible, and people have to choose between two things they can barely tell apart.
+Adding steps to a scale that are nearly the same. If one spacing step is 72 pixels and the next is 80, the difference is negligible, and people have to choose between two things they can barely tell apart.
 
 ### In practice
 

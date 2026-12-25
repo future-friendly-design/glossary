@@ -41,7 +41,7 @@ A decision token could be applied to anything. Anytime you need something that l
 
 [Theming](../theme.md) happens here too. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in light mode it references a dark blue while in dark mode it references a light blue. The name stays the same, but the value changes, and that is what lets the code switch themes.
 
-In the paint store story on [Token structure](token-structure.md), decision tokens are the paint swatches you mark with a heart and a star.
+[Token structure](token-structure.md) compares all this to painting a room. In that story, decision tokens are the paint swatches you mark with a heart and a star.
 
 ### Examples
 
@@ -62,7 +62,7 @@ Decisions are not only about colour. In the same system, `dimension.space.dynami
 
 ### Also called
 
-Other teams call these semantic tokens or system tokens.<sup>3</sup> Adobe's design system, Spectrum, calls this tier semantic tokens.<sup>4</sup>
+Other teams call these semantic tokens or system tokens.<sup>3</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), calls this tier semantic tokens.<sup>4</sup>
 
 Take care with the word semantic. It means that a name has meaning, but the option names and the component-specific names are meaningful too, so decision token is the simpler name for this tier. Some people also call everything in the middle an alias. In this glossary [alias token](alias-token.md) is its own term, for any token that references another, in any tier.
 

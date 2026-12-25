@@ -40,9 +40,9 @@ It is a kind of [design token](../design-token.md), and it is not a tier in a [t
 
 ### Why it matters in design systems
 
-When a colour changes, nobody wants to hunt down every button that uses it. With references you change the value once, high up, and the change flows through the system to every token that references it. Developers don't have to recode every [component](../component.md) that has that token applied. A component is a part you reuse, such as a button or a card.
+When a colour changes, nobody wants to hunt down every button that uses it. With alias tokens you change the value once, high up, and the change flows through the system to every token that references it. Developers don't have to recode every [component](../component.md) that has that token applied. A component is a part you reuse, such as a button or a card.
 
-A reference also lets you trace a value back to where it came from. You can follow the chain from a button's colour up to the palette it was chosen from. The same [token name](token-name.md) can reference a different value in each [theme](../theme.md), the styling decisions for a specific context such as a [brand](brand.md) or [dark mode](../design-systems/mode.md). This is covered in [decision token](decision-token.md).
+An alias token also lets you trace a value back to where it came from. You can follow the chain from a button's colour up to the palette it was chosen from. The same [token name](token-name.md) can reference a different value in each [theme](../theme.md), the styling decisions for a specific context such as a [brand](brand.md) or [dark mode](../design-systems/mode.md). This is covered in [decision token](decision-token.md).
 
 In the [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, a reference is written inside curly braces as the path to the other token, its [group](token-group.md) names and its own name joined by periods, like `{spacing.dynamic.2}`.<sup>1</sup> Tools that follow the format must also support a second way of writing a reference, with a property called `$ref`.<sup>2</sup> A reference can point to another alias, and tools must keep following until they reach a written value.<sup>3</sup> References must not go in a circle.<sup>4</sup>
 
