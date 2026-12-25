@@ -111,7 +111,7 @@ Adding steps that are nearly the same. If one spacing step is 72 pixels and the 
 
 ### Related terms and mentions
 
-[Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Design tokens](./)
+[Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 

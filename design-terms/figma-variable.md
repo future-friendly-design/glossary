@@ -29,4 +29,4 @@ This entry is being written and will appear here soon.
 
 ### Related terms and mentions
 
-[Alias token](design-tokens/alias-token.md) · [Design token](design-token.md) · [Letter spacing](typography/letter-spacing.md) · [Option token](design-tokens/option-token.md)
+[Alias token](design-tokens/alias-token.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Letter spacing](typography/letter-spacing.md) · [Option token](design-tokens/option-token.md) · [Token group](design-tokens/token-group.md)

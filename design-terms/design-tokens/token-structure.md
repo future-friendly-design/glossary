@@ -75,7 +75,7 @@ In the dark theme, the decision token references the dark neutral instead, and t
 
 Token architecture is the technical term for the same thing, and design token architecture means the same. Token structure is the simpler way to say it. You may also read about three layers, as in "a three-layer architecture",<sup>3</sup> or about token tiers.<sup>4</sup>
 
-Watch for one other use. The Design Tokens Community Group's format, a W3C community group's specification for token files, also talks about structure when it means the way groups arrange tokens inside a file.<sup>5</sup>
+Watch for one other use. The Design Tokens Community Group's format, a W3C community group's specification for token files, also talks about structure when it means the way [groups](token-group.md) arrange tokens inside a file.<sup>5</sup>
 
 ### Common mistake
 
@@ -91,7 +91,7 @@ Treating the three tiers as a rule that every system has to fit. Three tiers is 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 
