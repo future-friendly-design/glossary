@@ -43,7 +43,7 @@ Open a spreadsheet, then open a page that sells one pair of shoes. The spreadshe
 
 The same product often needs both. In a dashboard that holds a lot of data, some people want a very dense theme so that they can look at a lot of it at one time. Someone else using the same dashboard once a month may want more room around each thing. Density can be a setting that people choose for themselves, or the team can choose it for one part of the product.
 
-Without a density theme, a team builds a second, smaller table and a second, smaller button, and then looks after both. With one, there is a single [component](../component.md), a part you reuse such as a button, and the spacing inside it changes. Density is also part of how a [brand](brand.md) feels. Some brands are square and formal, and others are round and playful with lots of spacing.
+Without a density theme, a team builds a second, smaller table and a second, smaller button, and then looks after both. With one, there is a single [component](../component.md), a part you reuse such as a button, and the [spacing](spacing.md) inside it changes. Density is also part of how a [brand](brand.md) feels. Some brands are square and formal, and others are round and playful with lots of spacing.
 
 ### Example
 
@@ -81,7 +81,7 @@ Assuming that everyone means the same thing by density. You might think it is on
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

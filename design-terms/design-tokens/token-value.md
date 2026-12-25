@@ -47,7 +47,7 @@ At the top level of a [token structure](token-structure.md), the way tokens are 
 
 If the name stays the same and you only change the value, nothing that asks for the name has to change. So there is no [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to manually update the code. The same idea is what makes [themes](../theme.md) work, the sets of styling decisions for a [brand](brand.md) or for [dark mode](../design-systems/mode.md). [Decision token](decision-token.md) shows it.
 
-The Design Tokens Community Group, a W3C community group, has a format for writing tokens in JSON files, which are text files that software can read. In that format, the value is written under `$value`, and anything with a `$value` is a token.<sup>1</sup> As a requirement, the value must follow the writing rules for the token's type.<sup>2</sup> So each type has its own specific way of describing the decision that the token is capturing.
+The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for writing tokens in JSON files, which are text files that software can read. In that format, the value is written under `$value`, and anything with a `$value` is a token.<sup>1</sup> As a requirement, the value must follow the writing rules for the token's type.<sup>2</sup> So each type has its own specific way of describing the decision that the token is capturing.
 
 ### Example
 
@@ -88,7 +88,7 @@ Take care with the last one. For an alias token, what is written is a reference 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Design tokens](./)
 
 ### Further reading
 

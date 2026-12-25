@@ -118,6 +118,42 @@ Density is how tight or roomy the spacing in an interface is, which decides how 
 
 
 
+#### What tokens describe
+
+These are some of the design decisions that tokens hold.
+
+[**Colour ramp**](colour-ramp.md)
+
+A colour ramp is a scale for one hue, such as blue, narrowed down to a short list of steps you have to choose from.
+
+[**Elevation**](elevation.md)
+
+Elevation is how far something looks lifted off the page, or pressed into it.
+
+[**Spacing**](spacing.md)
+
+Spacing is the empty space between things on a page, and around the things inside a container.
+
+[**Breakpoint**](breakpoint.md)
+
+A breakpoint is the width at which a design changes to suit a smaller or larger screen.
+
+
+
+#### The shared format and the tools
+
+Here are the group behind the shared format for token files, and a tool that turns those files into code.
+
+[**Design Tokens Community Group**](design-tokens-community-group.md)
+
+The Design Tokens Community Group (DTCG) is the group that writes and looks after the common language for design tokens, which people call the spec.
+
+[**Style Dictionary**](style-dictionary.md)
+
+Style Dictionary is a tool engineers use to transform design tokens from their platform-agnostic format into whatever programming needs are required to use them in code.
+
+
+
 #### From the Design systems section
 
 These terms live in the [Design systems](../design-systems/) section, and the pages above lean on them.

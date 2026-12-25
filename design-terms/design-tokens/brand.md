@@ -53,7 +53,7 @@ Brands usually differ in a few places.
 | Colour | The signature colour, which is the one people know the brand by, an accent colour to go with it, and a neutral, such as a grey, for boxes and containers |
 | [Typography](../../terms/typography.md) | The [typeface](../../programming-terms/fonts/typeface.md) and which weights of it are used, such as regular or bold |
 | Shape | How round or square things are. Some brands are round and playful, and others are square, sharp and serious |
-| [Density](density.md) | How tight or roomy the spacing is. It can also be a switch of its own |
+| [Density](density.md) | How tight or roomy the [spacing](spacing.md) is. It can also be a switch of its own |
 
 Your list may be shorter. In some companies every brand has the same shape, and only the colour and the typeface change.
 
@@ -101,7 +101,7 @@ A brand and a [mode](../design-systems/mode.md), such as dark mode, can both be 
 | Brand theme | The set of tokens that make up one brand.<sup>1</sup> |
 | Brand identity | Often used for the visual side of a brand: its colours, type and shape. |
 | Product | Some teams say they have four products and no brands. You can call it either one, as long as everyone on the team agrees. |
-| Context | The word for one option in a theming document by the Design Tokens Community Group, a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>2</sup> |
+| Context | The word for one option in a theming document by the [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>2</sup> |
 
 ### Common mistake
 
@@ -118,7 +118,7 @@ Thinking a brand is one colour. A team swaps the main colour, turns on the new b
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design system](../design-system.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Kerning](../typography/kerning.md) · [Mode](../design-systems/mode.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Option token](option-token.md) · [Script (typeface)](../typography/script-typeface.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Source of truth](../source-of-truth.md) · [Style](../design-systems/style.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Colour ramp](colour-ramp.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design system](../design-system.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Extended collection](../design-systems/extended-collection.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Kerning](../typography/kerning.md) · [Mode](../design-systems/mode.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Option token](option-token.md) · [Script (typeface)](../typography/script-typeface.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Source of truth](../source-of-truth.md) · [Spacing](spacing.md) · [Style](../design-systems/style.md) · [Style Dictionary](style-dictionary.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 

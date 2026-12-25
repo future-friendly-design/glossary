@@ -44,9 +44,9 @@ Think about the phone in your hand. You can turn on dark mode, and you can chang
 
 Products need more of these as a business grows. You want to flip a switch for which [brand](brand.md) is active, see that brand in light or dark mode, and then see a high contrast version of it. Each of those is a separate question with its own list of answers. If you treat them as one long list of themes, you have to make a new theme for every mix.
 
-The mixes add up quickly, because you multiply them. The Design Tokens Community Group, a W3C community group that writes a shared file format for [design tokens](../design-token.md), gives this example: three switches with 4, 3 and 2 options can produce 24 results.<sup>1</sup> Kept as separate switches, that is only 9 sets of decisions to look after.
+The mixes add up quickly, because you multiply them. The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group that writes a shared file format for [design tokens](../design-token.md), gives this example: three switches with 4, 3 and 2 options can produce 24 results.<sup>1</sup> Kept as separate switches, that is only 9 sets of decisions to look after.
 
-Many of these switches are never seen by the person using the product. Dark mode is often theirs to choose. The brand, the platform (such as iOS or Android) and the screen size are usually set by the team or the code.
+Many of these switches are never seen by the person using the product. Dark mode is often theirs to choose. The brand, the platform (such as iOS or Android) and the [screen size](breakpoint.md) are usually set by the team or the code.
 
 ### Examples
 
@@ -57,7 +57,7 @@ Future Friendly UI, Sam Gordashko's design system, has five theme dimensions.
 | Brand | `future-friendly-ui`, `white-label` | Colours, [typefaces](../../programming-terms/fonts/typeface.md) and shape. Here `white-label` is the name of a brand theme, and [White-label](white-label.md) explains the wider term |
 | Colour mode | `light-mode`, `dark-mode` | Which colours are used for each job |
 | Screen size | `mobile`, `desktop` | The size of headings, among other things |
-| [Density](density.md) | `classic` | Spacing. There is one option so far, so there is nothing to switch yet |
+| [Density](density.md) | `classic` | [Spacing](spacing.md). There is one option so far, so there is nothing to switch yet |
 | Language | `en`, `fr`, `de`, `nl`, `uk` | The typeface a language needs, among other things. These are the codes for English, French, German, Dutch and Ukrainian |
 
 Multiply the options, 2 × 2 × 2 × 1 × 5, and you get 40 combinations. Nobody designed 40 versions. The design system holds the 12 options, and the software puts them together.
@@ -87,7 +87,7 @@ Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit 
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md) · [Token type](token-type.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
+[Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token type](token-type.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 
