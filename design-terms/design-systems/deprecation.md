@@ -90,7 +90,7 @@ Say a team has a new date picker to replace an old one. Changing the old one wou
 
 To try this in your own system, start here. If another way suits your team, use it.
 
-* **Give old components a place of their own.** Move them into a frame or a page with "deprecated" in the name. You can even call it the graveyard. Everyone can see what is old, and the rest of the file stays tidy.
+* **Give old components a place of their own.** In the design file, move them into a frame, a box that holds other things, or a page with "deprecated" in the name. You can even call it the graveyard. Everyone can see what is old, and the rest of the file stays tidy.
 * **Add a light red background.** It helps you to notice them, and the word helps everyone, including people who do not see the red.
 * **Answer three questions in the same place.** "Deprecated" tells people what not to use. They also need to know what replaces it, why, and when it will be removed. The component's description is a good place for the answers, because people can see them when they are about to use it.
 * **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>11</sup> [Versioning](versioning.md) explains the numbers.

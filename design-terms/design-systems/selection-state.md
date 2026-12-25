@@ -11,11 +11,12 @@ level: foundational
 depth: deep
 summary: "Selection states define styling changes due to persistent behaviours that require state management between interactions."
 related:
+  - condition
   - component
   - interaction-state
   - validation-state
   - accessibility
-child_of: component
+child_of: condition
 contrasts_with:
   - interaction-state
 status: voice-passed
@@ -36,7 +37,7 @@ license: CC-BY-4.0
 
 Selection states define styling changes due to persistent behaviours that require state management between interactions.
 
-Persistent means that it stays. State management is the work of keeping track of it, so the code remembers your choice after you have moved on to something else. Think of anything with an on and an off, such as a switch for dark mode. A selection state is one of the kinds of state a [component](../component.md), a reusable piece of an interface, can have. An [interaction state](interaction-state.md) is temporary, and shows what someone is doing right now. A [validation state](validation-state.md) shows whether the information they entered passed a check.
+Persistent means that it stays. State management is the work of keeping track of it, so the code remembers your choice after you have moved on to something else. Think of anything with an on and an off, such as a switch for dark mode. A selection state is one of the kinds of state, or [condition](condition.md), a [component](../component.md), a reusable piece of an interface, can have. An [interaction state](interaction-state.md) is temporary, and shows what someone is doing right now. A [validation state](validation-state.md) shows whether the information they entered passed a check.
 
 ### Why it matters in design systems
 
@@ -108,7 +109,7 @@ One word, such as `selected`, can work for all of these too. If that suits your 
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Child component](child-component.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Token name](../design-tokens/token-name.md) · [Validation state](validation-state.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Child component](child-component.md) · [Component](../component.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Token name](../design-tokens/token-name.md) · [Validation state](validation-state.md) · [Design systems](./)
 
 ### Further reading
 

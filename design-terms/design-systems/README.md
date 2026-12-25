@@ -44,6 +44,10 @@ A component property is something you are allowed to change on a component, such
 
 If you have many versions of a component inside of a set, it's called a component set, and each one of the items in the component set is called a variant.
 
+[**Variation**](variation.md)
+
+Variation is a term used to describe an alternate configuration of a component that exists in the design system for a specific use case.
+
 [**Slot**](slot.md)
 
 A slot is a placeholder box inside a component where you can put whatever you need.
@@ -74,6 +78,10 @@ A parent component defines the boundaries and the rules for all the children wit
 
 A child component is created as a dedicated part of a composed component (its parent component).
 
+[**Wrapper**](wrapper.md)
+
+A wrapper is another way to describe a container element that was created to wrap around child elements to become the parent element.
+
 [**Composed component**](composed-component.md)
 
 When a component is built by combining other parts from the system, it is referred to as being composed.
@@ -91,6 +99,10 @@ When a component has many variations, it can be split into sibling components.
 #### How components change, and who can use them
 
 A state is how a component looks because a condition has changed. Accessibility is about whether people with disabilities can use what you make.
+
+[**Condition**](condition.md)
+
+Condition is a term used to describe the current state that an interactive component is in, which determines its visual presentation and behaviour.
 
 [**Interaction state**](interaction-state.md)
 
@@ -155,6 +167,10 @@ A theme is a set of design decisions, and a mode is how you switch between them.
 [**Theme**](../theme.md)
 
 A theme defines the styling decisions applied to the graphic elements of an interface that shape the look and feel of websites and software applications within a specific context, such as a brand, platform, or user preference.
+
+[**Platform**](platform.md)
+
+A platform is a foundational environment or framework to build and run applications and services that have specific requirements.
 
 [**Mode**](mode.md)
 

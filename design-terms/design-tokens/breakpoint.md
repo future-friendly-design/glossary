@@ -102,7 +102,7 @@ Your product may need more than two. To find out, try this.
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Spacing](spacing.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

@@ -101,7 +101,7 @@ Here are some things to try with your own.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Design systems](./)
+[Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Wrapper](wrapper.md) · [Design systems](./)
 
 ### Further reading
 

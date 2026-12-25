@@ -91,8 +91,8 @@ Here it is filled in: `action.button.neutral.strong.hover.root.background-color`
 | --- | --- | --- |
 | `category` | Which kind of component is this? | `action` |
 | `component` | Which component? | `button` |
-| `variation` | Which version of it? | `neutral.strong` |
-| `condition` | In which [state](../design-systems/interaction-state.md)? | `hover` |
+| `variation` | Which [variation](../design-systems/variation.md) of it? | `neutral.strong` |
+| `condition` | In which [condition](../design-systems/condition.md), such as an [interaction state](../design-systems/interaction-state.md)? | `hover` |
 | `child-element` | Which part of the component, in its [anatomy](../design-systems/component-anatomy.md)? | `root` |
 | `property` | Which CSS property? CSS is the language that styles web pages | `background-color` |
 
@@ -110,7 +110,7 @@ To make your own, try this.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Condition](../design-systems/condition.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
 
 ### Further reading
 

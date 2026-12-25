@@ -35,7 +35,7 @@ license: CC-BY-4.0
 
 Token flattening is when developers remove the groups from token names as they transform tokens, based on their programming needs and preferences.
 
-To transform a [design token](../design-token.md), which is a design decision written in a common language, is to turn it into the code that a certain platform or programming language understands. The developers usually set up a tool that does it for them. Flattening is one of the changes made to the [name](token-name.md) on the way: the [token groups](token-group.md) in it, the levels that keep related tokens together, are joined into one long name.<sup>1</sup>
+To transform a [design token](../design-token.md), which is a design decision written in a common language, is to turn it into the code that a certain [platform](../design-systems/platform.md) or programming language understands. The developers usually set up a tool that does it for them. Flattening is one of the changes made to the [name](token-name.md) on the way: the [token groups](token-group.md) in it, the levels that keep related tokens together, are joined into one long name.<sup>1</sup>
 
 ### Why it matters in design systems
 
@@ -100,7 +100,7 @@ To try this in your own system, start here.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Casing](casing.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Casing](casing.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Platform](../design-systems/platform.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

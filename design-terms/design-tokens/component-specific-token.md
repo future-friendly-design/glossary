@@ -77,7 +77,7 @@ These come from Future Friendly UI, Sam Gordashko's design system.
 
 `action.button.neutral.strong.hover.root.background-color`
 
-It references `{mode-color.neutral.on-theme.solid-standard-styling.container}`, a decision token. The curly brackets mean "take the value of the token with this name". Read the name from left to right. `action` is the group of components that make something happen. `button` is the component. `neutral` is the variation, which here is the grey family of colours. `strong` is how much it stands out. `hover` is the state, when a pointer is over it. `root` is the outer part of the button, and `background-color` is the property being set.
+It references `{mode-color.neutral.on-theme.solid-standard-styling.container}`, a decision token. The curly brackets mean "take the value of the token with this name". Read the name from left to right. `action` is the group of components that make something happen. `button` is the component. `neutral` and `strong` are the [variation](../design-systems/variation.md). `neutral` is the grey family of colours, and `strong` is how much it stands out. `hover` is the state, when a pointer is over it. `root` is the outer part of the button, and `background-color` is the property being set.
 
 A second one is about space. `action.button.sm.root.padding-inline` references `{dimension.space.dynamic.sm}`. It sets the space before and after the content of a small (`sm`) button, which is left and right whether the text reads left to right or right to left.
 
@@ -93,7 +93,7 @@ To try this in your own system, start here.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Variation](../design-systems/variation.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 

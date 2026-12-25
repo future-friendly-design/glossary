@@ -47,7 +47,7 @@ Products often need more of these as a business grows. You want to flip a switch
 
 The mixes add up quickly, because you multiply them. The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group that writes a shared file format for [design tokens](../design-token.md), which are named design decisions, gives this example: three switches with 4, 3 and 2 options can produce 24 results.<sup>1</sup> Kept as separate switches, that is only 9 sets of decisions to look after. A new brand is then one more set, and it can mix with the modes you already have.
 
-Many of these switches are never seen by the person using the product. Dark mode is often theirs to choose. The brand, the platform (such as iOS or Android) and the [screen size](breakpoint.md) are usually set by the team or the code.
+Many of these switches are never seen by the person using the product. Dark mode is often theirs to choose. The brand, the [platform](../design-systems/platform.md) (such as iOS or Android) and the [screen size](breakpoint.md) are usually set by the team or the code.
 
 ### How teams do it
 
@@ -101,7 +101,7 @@ When you plan your own switches, try this.
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token type](token-type.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
+[Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token type](token-type.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 
