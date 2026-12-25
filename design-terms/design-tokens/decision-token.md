@@ -29,7 +29,7 @@ When it comes to describing token structure (also known as token architecture), 
 
 These tokens provide meaningful context about your intentions. They sit between [option tokens](option-token.md) and [component-specific tokens](component-specific-token.md) in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named.
 
-A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A decision token usually [references](alias-token.md) another token for its value, instead of holding a value of its own.
+A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A decision token usually [references](alias-token.md) another token for its [value](token-value.md), instead of holding a value of its own.
 
 ### Why it matters in design systems
 
@@ -84,7 +84,7 @@ The other version of this is a name that only makes sense to the person who wrot
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 
