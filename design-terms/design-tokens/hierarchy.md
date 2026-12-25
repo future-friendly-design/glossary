@@ -45,17 +45,17 @@ Hierarchy is the rules of order. Think of a king, a queen and a prince. You only
 
 On a page, hierarchy tells people what to read first and which button is the main one. A [design system](../design-system.md), the set of related systems that manage a team's design decisions, gives teams the buttons and headings to show that order with. It can't set the order itself, because a component, a reusable piece such as a button, doesn't know what it will be placed beside. The people who build the design system can decide how strong each button looks. The designer of the page decides which one is the most important.
 
-So a design system has to keep the two apart. When everyone knows that hierarchy is decided on the page, designers can use any button that fits, and the developer can still tell which action comes first. When the order is built into the button's name instead, you see `secondary` and have to ask: secondary to what? A page can end up with a button called secondary as its main action.
+So it helps to know what a button's name is describing: the order on the page, or how much the button stands out. Hierarchy is the order, and it is decided on the page. When the order is built into the button's name instead, you may see `secondary` and have to ask: secondary to what? A page can end up with a button called secondary as its main action. Some teams accept that and add a rule. Others name the button for how much it stands out.
 
 ### How teams do it
 
-Many published design systems do put the order of importance in the name of a button. They add a rule to keep it true.
+These published design systems put the order of importance in the names of their buttons. Each one adds a rule to keep it true.
 
 | Design system | Its name for the main button | The rule that goes with it |
 | --- | --- | --- |
 | [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | `primary` | A secondary button can only be used together with a primary one<sup>1</sup> |
 | [Atlassian](https://atlassian.design/components/button/usage) | `primary` | A primary button is for the most important action in a group or area<sup>2</sup> |
-| [GOV.UK](https://design-system.service.gov.uk/components/button/), by the UK government | Default | The default button is for the main call to action on a page<sup>3</sup> |
+| [GOV.UK](https://design-system.service.gov.uk/components/button/), by the UK government | Default, and the next one is `secondary` | The default button is for the main call to action on a page<sup>3</sup> |
 
 This works as long as everyone knows the rule.
 
@@ -93,7 +93,7 @@ To try this in your own system, start here.
 
 * **Decide the order on the page.** Mark which action is the main one in the design itself, with a note if you need to, so the developer doesn't have to guess from how the button looks.
 * **Tell an agent which component you mean.** Ask an AI agent (software that does tasks for you) for "the secondary action" in a system that has a secondary button, and you may get that button when you wanted something else. `button strong` and `button subtle` leave a lot less to guess.
-* **Look for hierarchy words before you add a new name.** Put the words to use instead in your [naming convention](naming-convention.md). If your team already calls a [brand](brand.md) colour "primary", that can stay, because there it is a name and not a rank.
+* **Look for hierarchy words before you add a new name.** If you find one, try a word for emphasis, and add it to your [naming convention](naming-convention.md). If your team already calls a [brand](brand.md) colour "primary", that can stay, because there it is a name and not a rank.
 
 ***
 

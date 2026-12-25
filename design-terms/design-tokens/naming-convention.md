@@ -47,9 +47,9 @@ Semantic means to do with meaning. So a naming convention is about the words: wh
 
 Everything in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, has a name. That includes each [design token](../design-token.md), which is a design decision written down, each [component](../component.md), such as a button, and each [property](../design-systems/component-property.md), a setting you can change on a component. Designers, developers and AI tools all find and use those parts by name. A naming convention is the list of words a team has agreed to use in those names, and what each word means.
 
-Take the word `primary`. It could be the main [brand](brand.md) colour. It could be the button for the most important action. It could be how much something stands out from what is around it. Without a naming convention, all three can be true in one design system. A designer picks `primary` because they want the brand colour, and a developer builds the most important button. Both of them followed the name, and the result still doesn't match.
+Take the word `primary`. It could be the main [brand](brand.md) colour. It could be the button for the most important action, which is a matter of [hierarchy](hierarchy.md), the order of importance on a page. It could be how much something stands out from what is around it. Without a naming convention, all three can be true in one design system. A designer picks `primary` because they want the brand colour, and a developer builds the most important button. Both of them followed the name, and the result still doesn't match.
 
-With a naming convention, the team picks one meaning for `primary` and finds other words for the other two. Then everyone reads a name the same way, people can find what they need, and new names made by different people still fit together.
+With a naming convention, the team can pick one meaning for `primary` and find other words for the other two. Then everyone reads a name the same way, people can find what they need, and new names made by different people still fit together.
 
 If the words don't match the way people think, they can't find what they need. That is a naming problem, even when it looks like people are ignoring the design system.
 
@@ -62,7 +62,7 @@ There is no single right set of words. These published design systems have namin
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | `rest`<sup>1</sup> | `muted`, `emphasis`<sup>2</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-reading) | `default`<sup>3</sup> | `subtle`, `strong`<sup>4</sup> |
 | [Atlassian](https://atlassian.design/foundations/color) | No word. The name stops before the state<sup>5</sup> | From `subtlest` to `boldest`<sup>6</sup> |
-| [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | No word. `button-primary` becomes `button-primary-hover` when a pointer is over it<sup>7</sup> | `primary`, `secondary`, `tertiary` |
+| [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | No word. `button-primary` becomes `button-primary-hover` when a pointer is over it<sup>7</sup> | No separate word. Its buttons are ranked `primary`, `secondary` and `tertiary` |
 
 ### Also called
 

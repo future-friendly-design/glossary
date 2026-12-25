@@ -50,13 +50,13 @@ Emphasis is relative. A strong button is strong compared with the rest of the de
 
 ### How teams do it
 
-These published design systems all have levels of emphasis, and each uses different words and a different number of steps.
+These published design systems all have levels of emphasis, and they use different words for them.
 
 | Design system | Its words for emphasis |
 | --- | --- |
 | [Atlassian](https://atlassian.design/foundations/color) | A long range, from `subtlest` to `boldest`<sup>1</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-reading) | `default`, `subtle` and `strong`<sup>2</sup> |
-| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | `muted` for the quieter version of a colour and `emphasis` for the stronger one<sup>3</sup> |
+| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | `default`, then `muted` for the quieter version of a colour and `emphasis` for the stronger one<sup>3</sup> |
 | [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | High, medium and low emphasis when it describes its buttons.<sup>4</sup> The buttons themselves are named `primary`, `secondary` and `tertiary` |
 
 ### Also called

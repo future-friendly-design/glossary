@@ -58,7 +58,7 @@ Without a naming pattern, one person writes `button.hover.label` and another wri
 
 ### How teams do it
 
-There is no single order that everyone uses.<sup>1</sup> These published design systems each have a naming pattern of their own.
+There is no single order that everyone uses.<sup>1</sup> What matters is that your team agrees on one and keeps to it. These published design systems each have a naming pattern of their own.
 
 | Design system | The order of the parts | An example |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ Keeping one pattern for every kind of token as the system grows. While a system 
 
 ### Future friendly approach to naming patterns
 
-**Let each tier have its own naming pattern.** Each tier, or level, of the token structure holds different decisions for different people. [Option tokens](option-token.md), the values you have to choose from, can start with the property,<sup>10</sup> such as `colors.light.gray.12`. The names of [component-specific tokens](component-specific-token.md) can start with the component or its group,<sup>11</sup> such as `action.button`. Then the first word tells you which tier you are in.
+**Let each tier have its own naming pattern.** Each tier, or level, of the token structure holds different decisions for different people. [Option tokens](option-token.md), the values you have to choose from, can start with the property,<sup>10</sup> such as `colors.light.gray.12`. The names of [component-specific tokens](component-specific-token.md), which say where and when a decision is used in a component, can start with the component or its group,<sup>11</sup> such as `action.button`. Then the first word tells you which tier you are in.
 
 In Future Friendly UI, Sam Gordashko's design system, component-specific tokens follow this pattern.
 
@@ -122,7 +122,7 @@ To make your own, try this.
 2. "The full naming pattern includes: [group].[component].[variant/category].[element].[position].[relationship].[property].[type].[scale].[state]" - Authoring design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-authoring](https://design.gitlab.com/product-foundations/design-tokens-authoring)
 3. "only including necessary parts of the pattern" - Authoring design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-authoring](https://design.gitlab.com/product-foundations/design-tokens-authoring)
 4. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
-5. "A design token’s name describes how it should be used, and each part communicates one piece of its usage." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+5. "Additional details about the token’s purpose, such as its color role, emphasis, or interaction state." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
 6. "color.background.selected" - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
 7. "come up with their own token naming template" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 8. "Even simple design tokens exhibit naming patterns via levels." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)

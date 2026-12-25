@@ -137,6 +137,8 @@ matches a raised number, `<sup>1</sup>`, on the claim it backs up in the text ab
 
 Some kinds of entry have their own middle sections, and are marked `depth: core` even though they include "In practice". An entry about one script replaces "Why it matters in design systems" with a profile table and a table of script rules, followed by "In practice" ([Armenian script](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/armenian-script.md) is an example to copy). An entry about a family of scripts uses tables of what its members share and who they are ([Brahmic scripts](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/brahmic-scripts.md)).
 
+The entries about naming, such as [Naming convention](https://github.com/future-friendly-design/glossary/blob/main/design-terms/design-tokens/naming-convention.md), have two more sections. After "Why it matters in design systems" comes **How teams do it**: published design systems side by side, each one linked to the page where you checked it. After "Common mistake" comes **Future friendly approach to** and the topic. It takes the place of "Example" and "In practice", and holds Sam Gordashko's own way of doing it, as something to try. The rest of the entry has to be true for any team ([decision record 0028](adr-decisions/0028-our-own-approach-has-its-own-section.md)).
+
 ### Two depths
 
 * **core** has Definition, Why it matters in design systems, Example, and Also called where it applies. This is enough: a core entry is complete and lookup-ready.

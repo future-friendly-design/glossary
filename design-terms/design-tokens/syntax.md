@@ -60,7 +60,7 @@ Each of these published design systems writes its names in a different syntax, a
 | [Atlassian](https://atlassian.design/foundations/color) | Small letters, with periods between the parts | `color.background.selected`<sup>3</sup> |
 | [Fluent](https://unpkg.com/@fluentui/tokens@1.0.0-alpha.25/lib/alias/lightColor.js), by Microsoft | No separators. A capital letter starts each new word | `colorBrandBackgroundHover`<sup>4</sup> |
 
-There are rules for referring to a [design token](../design-token.md) too. The [Design Tokens Community Group](design-tokens-community-group.md), which publishes a format for token files, has two syntaxes for that.<sup>5</sup> The one people write by hand is the token's whole name in curly brackets.<sup>6</sup> So `{colors.light.gray.12}` means "use the value of the token with this name".
+There are rules for referring to a [design token](../design-token.md) too. The [Design Tokens Community Group](design-tokens-community-group.md), which publishes a format for token files, has two syntaxes for that.<sup>5</sup> The one for a whole token is its full name in curly brackets.<sup>6</sup> So `{colors.light.gray.12}` means "use the value of the token with this name".
 
 ### Also called
 
