@@ -64,7 +64,7 @@ A word that triples in length looks like an extreme case. For a label this short
 | 31 to 50                                 | 140 to 160%                                   |
 | Over 70                                  | 130%                                          |
 
-The published table also has a row for text of 51 to 70 [characters](../text-in-software/character.md). Its figure is a misprint, so that row is left out here.
+The published table also has a row for text of 51 to 70 [characters](../text-in-software/character.md). Its figure does not fit the pattern of the rows around it, so that row is left out here.
 
 The shorter the original text, the more it tends to grow.<sup>8</sup> That is hard on an interface, because the shortest text is exactly the text that gets squeezed into the smallest places: beside a form field, inside a graphic, across a row of tabs.<sup>9</sup> A paragraph has room to absorb its extra third. A four-letter button does not have room to become twelve letters.
 
