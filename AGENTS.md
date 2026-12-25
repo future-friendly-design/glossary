@@ -39,6 +39,8 @@ A `drafted` page may be only a placeholder.
 - Each term is one markdown file named `{slug}.md`, under `language-terms/`, `design-terms/`, `programming-terms/` or `terms/`; the filename is the slug.
 - Those files are the content source of truth.
   Do not rewrite an entry's meaning to make an unrelated change.
+- Pages are also edited in GitBook, and those edits arrive as commits whose messages start with `GITBOOK-`.
+  Before changing a page, run `git fetch` and work from its newest version on `origin/main`.
 - Layout is by topic: most entries are in topic subfolders (for example `language-terms/writing-systems-and-scripts/`) with a `README.md` landing page, some are directly in `design-terms/`, and only a few remain flat in `terms/`.
   This is where the move described in ADR 0011 has reached, and pages keep moving in GitBook, so find a file by its slug rather than assuming its folder; see [adr-decisions/0011](adr-decisions/0011-linguistic-clusters-as-dedicated-sections.md) and `HANDOVER.md` (a maintainer's local file, not in the repo).
   The slug stays stable when a file moves.

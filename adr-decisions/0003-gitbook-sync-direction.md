@@ -6,7 +6,7 @@
 > Revision note (2026-12-25): the first sync ran from GitHub to GitBook, as described here, but editing now goes both ways.
 > Sam edits and moves pages in GitBook, and those changes arrive in Git as commits whose messages start with `GITBOOK-`.
 > So the alternative rejected below, writing in GitBook, is something we do.
-> Git still holds every version, and an agent checks for a newer `GITBOOK-` commit before changing a page.
+> Git still holds every version, and an agent should check for a newer `GITBOOK-` commit before changing a page.
 
 ### What we learned:
 GitBook Git Sync is one-directional on the first synchronization.

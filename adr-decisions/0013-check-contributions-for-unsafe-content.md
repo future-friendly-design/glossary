@@ -8,7 +8,7 @@ Anyone can propose a change to the glossary, and a page can carry things that a 
 AI tools read the same pages, so hidden or cleverly worded text could also try to give them instructions, which is called prompt injection.
 We did not find a statement in GitBook's docs on what it does with raw HTML in a synced page (read 2026-12-25), so we do not rely on it to remove anything.
 Sam asked whether the automatic check would cover "things like prompt injection, or things that may be unsafe to have on the site"; Claude proposed a separate script that runs beside the one in 0012.
-Sam agreed to the check.
+Sam had agreed to an automatic check on every pull request when she asked this; making it a separate script is Claude's choice.
 Claude also proposes, and Sam has not confirmed, that an AI tool never approves someone else's contribution: it reads the very text that may be trying to steer it.
 
 ### Why it matters:

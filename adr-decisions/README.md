@@ -54,7 +54,7 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0017. The site is browsed by section, not from A to Z](0017-navigation-by-section-not-a-to-z.md)
 - [0018. Every link between two entries goes both ways](0018-links-between-entries-go-both-ways.md)
 - [0019. A fact is explained on one page, and other pages link to it](0019-a-fact-lives-on-one-page.md)
-- [0020. Design token and design system entries start from Sam's own teaching](0020-design-system-terms-start-from-sams-teaching.md)
+- [0020. Design token and design system entries start from Sam's own teaching](0020-design-system-terms-start-from-sams-teaching.md) (proposed for design system terms)
 - [0021. A term that other pages need, but that has no page, gets a placeholder page](0021-a-term-with-no-page-gets-a-placeholder.md)
 - [0022. Other names for a term are in the frontmatter and shown on the page](0022-other-names-are-shown-on-the-page.md) (proposed)
 - [0023. The Airtable tracker is parked, and the entries are the record](0023-the-airtable-tracker-is-frozen.md)

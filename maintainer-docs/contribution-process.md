@@ -38,6 +38,7 @@ Until she does, treat them as how we work for now, not as decided.
 - What someone knows from using a language is a reason to look into a correction; whether it is enough to publish one is open.
 - Only a maintainer changes an entry's `status`.
 - What makes a new term belong in the glossary.
+- Whether the code of conduct covers the whole Discord server, or only the glossary's channel.
 
 ## The steps
 

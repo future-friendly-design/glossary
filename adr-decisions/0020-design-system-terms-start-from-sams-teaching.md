@@ -1,6 +1,6 @@
 # 0020. Design token and design system entries start from Sam's own teaching
 
-**Status:** Accepted
+**Status:** Accepted for design tokens; Proposed for the other design system terms
 **Last updated:** 2026-12-25
 
 ### What we learned:

@@ -20,6 +20,7 @@ Claude proposes that an alias means the same thing as the term, and that a broad
 Where another team uses the name for something else, the page says so.
 Claude also proposes that each name has a source.
 CONTRIBUTING.md already asks for an "Also called" section when a term has another name, so if Sam decides against it, that line changes too.
+CONTRIBUTING.md and AGENTS.md also describe aliases as other names for the same thing, and would change if she decides on something wider.
 
 Most older entries do not show their other names yet.
 On 2026-12-25, 137 entries had aliases, and only 31 of those had an "Also called" section.
