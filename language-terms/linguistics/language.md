@@ -40,7 +40,7 @@ The most common category error in interface work is treating a language as if it
 
 ### Example
 
-Serbian is one language written in two scripts: it is a rare case of synchronic digraphia, using both Cyrillic and Latin, so the language stays the same while the script changes.<sup>1</sup> Spoken Mandarin and spoken Cantonese run the other way: they are classified as separate individual languages, both grouped under the Chinese macrolanguage, yet they have historically shared one written form.<sup>2</sup> Neither fact makes sense if "language" and "writing" are treated as the same thing.
+Serbian is one language written in two scripts: it is a rare case of synchronic digraphia, using both Cyrillic and Latin, so the language stays the same while the script changes.<sup>1</sup> Spoken Mandarin and spoken Cantonese run the other way: they are classified as separate individual languages, both grouped under the Chinese macrolanguage,<sup>2</sup> yet they have historically shared one written form.<sup>3</sup> Neither fact makes sense if "language" and "writing" are treated as the same thing.
 
 ### Common mistake
 
@@ -66,3 +66,4 @@ Treating a language as if it were a country or a [locale](../../programming-term
 
 1. "Serbian is a rare example of synchronic digraphia, using both Cyrillic and Latin scripts." [Serbian language (Wikipedia)](https://en.wikipedia.org/wiki/Serbian_language)
 2. Chinese \[zho] is listed as a macrolanguage containing Mandarin Chinese \[cmn] and Yue Chinese (Cantonese) \[yue] as separate individual languages. [ISO 639-3: zho (SIL)](https://iso639-3.sil.org/code/zho)
+3. "There is a common written form used for multiple closely-related languages. For instance, multiple Chinese languages share a common written form." [ISO 639-3: Scope of denotation (SIL)](https://iso639-3.sil.org/about/scope)

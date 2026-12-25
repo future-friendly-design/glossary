@@ -31,15 +31,15 @@ tags:
 
 ## Definition
 
-The UNESCO endangerment scale rates how threatened a language is, from safe through several risk levels to extinct. It sorts [languages](language.md) into named categories, mainly by intergenerational transmission: safe, vulnerable, definitely endangered, severely endangered, critically endangered, and extinct.<sup>1</sup>
+The UNESCO endangerment scale rates how threatened a language is, from safe through several risk levels to extinct. It sorts [languages](language.md) into named categories, mainly by intergenerational transmission: safe, vulnerable, definitely endangered, severely endangered, critically endangered, and extinct.<sup>1</sup><sup>2</sup>
 
 ### Why it matters in design systems
 
-The scale, used in UNESCO's [Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md), gives a shared vocabulary for how threatened a language is, drawn from a framework of nine factors developed to assess language vitality.<sup>2</sup> That shared vocabulary is useful for talking about and prioritizing revitalization and support work. Its limit matters just as much: any single label is a summary, and where a real language sits is a question for the community and specialists, not something to infer from a product's own data. Use the scale to describe degree of risk, not as a ranking of which languages deserve support.
+The scale, used in UNESCO's [Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md), gives a shared vocabulary for how threatened a language is, drawn from a framework of nine factors developed to assess language vitality.<sup>3</sup> That shared vocabulary is useful for talking about and prioritizing revitalization and support work. Its limit matters just as much: any single label is a summary, and where a real language sits is a question for the community and specialists, not something to infer from a product's own data. Use the scale to describe degree of risk, not as a ranking of which languages deserve support.
 
 ### Example
 
-The categories run from "safe" (spoken across all generations) to "extinct" (no speakers remain), with the levels between describing how far intergenerational transmission has narrowed: "vulnerable" (most children speak it, but only in certain domains such as the home), "definitely endangered" (children no longer learn it as a mother tongue), "severely endangered" (spoken mainly by grandparents and older generations), and "critically endangered" (the youngest speakers are grandparents and older, and even they use it only partially or infrequently).<sup>3</sup>
+The categories run from "safe" (spoken across all generations) to "extinct" (no speakers remain), with the levels between describing how far intergenerational transmission has narrowed: "vulnerable" (most children speak it, but it may be restricted to certain domains such as the home), "definitely endangered" (children no longer learn it as a mother tongue), "severely endangered" (spoken mainly by grandparents and older generations), and "critically endangered" (the youngest speakers are grandparents and older, and even they use it only partially or infrequently).<sup>4</sup>
 
 ***
 
@@ -53,6 +53,7 @@ The categories run from "safe" (spoken across all generations) to "extinct" (no 
 
 ### Sources
 
-1. UNESCO grades language endangerment in named categories between "safe" and "extinct", based on intergenerational transfer: vulnerable, definitely endangered, severely endangered, and critically endangered. [Endangered language (Wikipedia)](https://en.wikipedia.org/wiki/Endangered_language)
-2. UNESCO's 2003 "Language Vitality and Endangerment" framework assesses vitality using nine factors, the first of which is intergenerational language transmission. [Endangered language (Wikipedia)](https://en.wikipedia.org/wiki/Endangered_language)
-3. UNESCO's levels: "vulnerable" (not spoken by children outside the home), "definitely endangered" (children no longer learning the language), "severely endangered" (only spoken by older generations), "critically endangered" (youngest speakers are grandparents and older). [Endangered language (Wikipedia)](https://en.wikipedia.org/wiki/Endangered_language)
+1. The category names used in UNESCO's Atlas: safe, vulnerable, definitely endangered, severely endangered, critically endangered, and extinct. [Atlas of the World's Languages in Danger (Wikipedia)](https://en.wikipedia.org/wiki/Atlas_of_the_World's_Languages_in_Danger)
+2. "Six degrees of endangerment may be distinguished with regard to Intergenerational Language Transmission" [Language Vitality and Endangerment (UNESCO Ad Hoc Expert Group, 2003)](https://webarchive.unesco.org/web/20151107062217/http://unesdoc.unesco.org/images/0018/001836/183699E.pdf)
+3. "We identify six factors to evaluate a language's vitality and state of endangerment, two factors to assess language attitudes and one factor to evaluate the urgency of the need for documentation. Taken together, these nine factors are especially useful for characterizing a language's overall sociolinguistic situation." [Language Vitality and Endangerment (UNESCO Ad Hoc Expert Group, 2003)](https://webarchive.unesco.org/web/20151107062217/http://unesdoc.unesco.org/images/0018/001836/183699E.pdf)
+4. "Vulnerable: Most children speak the language, but it may be restricted to certain domains (e.g. home)." "Definitely endangered: Children no longer learn the language as a mother tongue in the home." "Severely endangered: The language is spoken by grandparents and older generations." For critically endangered, the youngest speakers "are grandparents and older, and they speak the language partially and infrequently". [Atlas of the World's Languages in Danger (Wikipedia)](https://en.wikipedia.org/wiki/Atlas_of_the_World's_Languages_in_Danger)

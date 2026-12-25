@@ -39,7 +39,7 @@ The damaging misconception is that a creole is a "broken" or simplified version 
 
 ### Example
 
-Haitian Creole is a French-based creole spoken natively by roughly 13 million people (2020 estimate); it is a co-official language of Haiti alongside French, and its orthography was standardized in 1979.<sup>3</sup>
+Haitian Creole is a French-based creole spoken natively by roughly 13 million people (2020 estimate);<sup>3</sup> it is a co-official language of Haiti alongside French, and its orthography was standardized in 1979.<sup>4</sup>
 
 ***
 
@@ -53,6 +53,7 @@ Haitian Creole is a French-based creole spoken natively by roughly 13 million pe
 
 ### Sources
 
-1. A creole is "a stable form of contact language that develops from the process of different languages simplifying and mixing into a new form (often a pidgin)." [Creole language (Wikipedia)](https://en.wikipedia.org/wiki/Creole_language)
-2. A creole is "a language that developed from a pidgin by expanding its vocabulary and acquiring a more complex grammatical structure"; the same glossary, quoting DeCamp, adds that a creole is "the native language of most of its speakers." [JPCL Glossary of Pidgin and Creole Terms: Creole (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-ac)
-3. Haitian Creole is a French-based creole with about 13 million native speakers (2020); the 1987 Constitution names it and French the official languages, and its orthography was standardized in 1979. [Haitian Creole (Wikipedia)](https://en.wikipedia.org/wiki/Haitian_Creole)
+1. A creole is "a stable form of contact language that develops from the process of different languages simplifying and mixing into a new form (often a pidgin), and then that form expanding and elaborating into a full-fledged language with native speakers". [Creole language (Wikipedia)](https://en.wikipedia.org/wiki/Creole_language)
+2. A creole is "A language that developed from a pidgin by expanding its vocabulary and acquiring a more complex grammatical structure"; the same glossary, quoting DeCamp, adds that "its vocabulary and syntactic devices are, like those of any native language, large enough to meet all the communicative needs of its speakers." [JPCL Glossary of Pidgin and Creole Terms: Creole (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-ac)
+3. Haitian Creole: 13 million native speakers (2020). [Haitian Creole (Wikipedia)](https://en.wikipedia.org/wiki/Haitian_Creole)
+4. "The Haitian Constitution of 1987 granted Haitian Creole the status of an official language next to French". Schooling "opened up to Creole from 1979 onwards. In that year an official phonologically based orthography was implemented for Haitian Creole." [APiCS Online: Haitian Creole](https://apics-online.info/contributions/49)

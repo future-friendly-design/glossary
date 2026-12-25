@@ -35,7 +35,7 @@ A dialect is a regional or social variety of a [language](language.md) with its 
 
 ### Why it matters in design systems
 
-It is tempting to treat one variety as the "correct" language and the rest as deviations, but that ranking does not hold linguistically: standard varieties are just dialects that gained prestige, captured in the linguist Max Weinreich's often-quoted line that "a language is a dialect with an army and navy."<sup>3</sup> For product work this is why choices of spelling, terminology, and regional variant are content and [locale](../../programming-terms/internationalization-and-localization/locale.md) decisions, not questions linguistics settles for you. Let the community's own sense of its language guide the default, and model regional varieties as locale variants rather than as one right answer.
+It is tempting to treat one variety as the "correct" language and the rest as deviations, but that ranking does not hold linguistically: standard varieties are just dialects that gained prestige,<sup>3</sup> captured in an often-quoted line that the linguist Max Weinreich made famous: "a language is a dialect with an army and navy."<sup>4</sup> For product work this is why choices of spelling, terminology, and regional variant are content and [locale](../../programming-terms/internationalization-and-localization/locale.md) decisions, not questions linguistics settles for you. Let the community's own sense of its language guide the default, and model regional varieties as locale variants rather than as one right answer.
 
 ### Example
 
@@ -53,6 +53,7 @@ British and American English are dialects of English that differ in spelling ("c
 
 ### Sources
 
-1. "a variety of language spoken by a particular group of people" [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
-2. The language and dialect distinction is "often subject to debate, with the differentiation between the two classifications often grounded in arbitrary or sociopolitical motives." [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
-3. "A language is a dialect with an army and navy," a quip attributed to the linguist Max Weinreich. [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
+1. "A dialect is a variety of language spoken by a particular group of people." "The dialects of the same language are mainly distinguished from each other by differences in linguistic features such as phonology, morphology, syntax and vocabulary." [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
+2. Where speakers of two varieties can communicate, "the existence of well-established distinct ethnolinguistic identities can be a strong indicator that they should nevertheless be considered to be different languages. This is particularly considered when there are political boundaries separating the language communities." [ISO 639-3: Scope of denotation (SIL)](https://iso639-3.sil.org/about/scope)
+3. In many societies "a particular dialect, often the sociolect of the elite class, comes to be identified as" the standard or proper version of a language. [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
+4. "The witticism was popularized by the sociolinguist and Yiddish scholar Max Weinreich, who heard it from a member of the audience at one of his lectures in the 1940s." [A language is a dialect with an army and navy (Wikipedia)](https://en.wikipedia.org/wiki/A_language_is_a_dialect_with_an_army_and_navy)

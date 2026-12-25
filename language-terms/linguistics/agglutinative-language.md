@@ -40,7 +40,7 @@ The trap is designing layouts to the length of English text. Because an agglutin
 
 ### Example
 
-The Turkish word "arabalarına" ("to their cars") stacks four parts: araba (car) + lar (plural) + ın (possessive) + a (to).<sup>2</sup>
+The Turkish word "arabalarına" ("to your cars") stacks four parts: araba (car) + lar (plural) + ın (your) + a (to).<sup>2</sup><sup>3</sup>
 
 ***
 
@@ -55,5 +55,6 @@ The Turkish word "arabalarına" ("to their cars") stacks four parts: araba (car)
 
 ### Sources
 
-1. An agglutinative language "primarily forms words by stringing together morphemes (word parts), each typically representing a single grammatical meaning, without significant modification to their forms." [Agglutinative language (Wikipedia)](https://en.wikipedia.org/wiki/Agglutinative_language)
-2. Turkish word formation example: araba (car) + lar (plural) + ın (possessive) + a (dative) forms "arabalarına" ("to their cars"). [Agglutinative language (Wikipedia)](https://en.wikipedia.org/wiki/Agglutinative_language)
+1. "An agglutinative language is a language in which words are made up of a linear sequence of distinct morphemes and each component of meaning is represented by its own morpheme." [Agglutinative Language (SIL Glossary of Linguistic Terms)](https://glossary.sil.org/term/agglutinative-language)
+2. Turkish word formation example: araba (car) + lar (plural) + ın (your, said to one person) + a (dative: to) forms arabalarına (to your cars). [Turkish grammar (Wikipedia)](https://en.wikipedia.org/wiki/Turkish_grammar)
+3. In the table of possessive forms of araba: "2nd singular arabana arabalarına". [araba (Wiktionary)](https://en.wiktionary.org/wiki/araba)
