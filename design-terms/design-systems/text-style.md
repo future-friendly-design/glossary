@@ -61,7 +61,7 @@ Colour is a separate decision, so the same style can be dark on a page and white
 
 ### Example
 
-Future Friendly UI, Sam Gordashko's [design system](../design-system.md), names its text styles by the kind of text, then the size, then the emphasis, which is how much it stands out. These are four of its kinds.
+Future Friendly UI, Sam Gordashko's [design system](../design-system.md), names its text styles by the kind of text, then the size, then the [emphasis](../design-tokens/emphasis.md), which is how much it stands out. These are four of its kinds.
 
 | Kind | What it is for | One of its styles |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ Naming text styles `H1`, `H2` and `P`. Those are names for the parts of a web pa
 
 ### Related terms and mentions
 
-[Breakpoint](../design-tokens/breakpoint.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](style.md) · [Theme](../theme.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design systems](./)
+[Breakpoint](../design-tokens/breakpoint.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Emphasis](../design-tokens/emphasis.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Hierarchy](../design-tokens/hierarchy.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](style.md) · [Theme](../theme.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design systems](./)
 
 ### Further reading
 

@@ -47,7 +47,7 @@ A [colour scale](colour-ramp.md) is a set of options, so it sits with the [optio
 
 You can name the steps with numbers or with t-shirt sizes (`sm`, `md`, `lg`). Agree which way the numbers run, for example that `1` is always the smallest and it gets bigger from there, and keep it consistent. Headings run the other way: `H1` is bigger than `H2`. That makes sense if you have worked with web pages or text documents for ages. Other people may not know it, so tell them which way each scale runs.
 
-[Decision tokens](decision-token.md) can use an emphasis scale, words that say how much something stands out, such as `strong`, `standard` and `subtle`. In light and [dark mode](../design-systems/mode.md), the same decision token can reference a different step or a different scale, as part of a [theme](../theme.md).
+[Decision tokens](decision-token.md) can use an [emphasis](emphasis.md) scale, words that say how much something stands out, such as `strong`, `standard` and `subtle`. In light and [dark mode](../design-systems/mode.md), the same decision token can reference a different step or a different scale, as part of a [theme](../theme.md).
 
 ### Examples
 
@@ -110,7 +110,7 @@ Adding steps that are nearly the same. If one spacing step is 72 pixels and the 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

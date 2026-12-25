@@ -126,6 +126,8 @@
   * [Syntax](design-terms/design-tokens/syntax.md)
   * [Separator](design-terms/design-tokens/separator.md)
   * [Casing](design-terms/design-tokens/casing.md)
+  * [Emphasis](design-terms/design-tokens/emphasis.md)
+  * [Hierarchy](design-terms/design-tokens/hierarchy.md)
   * [Composite token](design-terms/design-tokens/composite-token.md)
   * [Token group](design-terms/design-tokens/token-group.md)
   * [Scale](design-terms/design-tokens/scale.md)
