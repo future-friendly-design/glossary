@@ -45,7 +45,7 @@ Figma does it with slashes. When you import a token file, the name `color.accent
 
 If you change the dots to dashes, you have flat names with no groups. What happens to groups when names change for code is covered in [token flattening](token-flattening.md).
 
-A token group is not a token. Think of groups as containers that exist outside of design tokens.<sup>3</sup> That means another token cannot [reference](alias-token.md) a group to get a [value](token-value.md) from it, the way it can reference a token. A [composite token](composite-token.md) is different. It has several parts, and it can be referenced.<sup>4</sup>
+A token group is not a token. Think of groups as containers that exist outside of design tokens.<sup>3</sup> That means another token cannot [reference](alias-token.md) a group to get a [value](token-value.md) from it, the way it can reference a token. A [composite token](composite-token.md) is different from a group. It has several parts, and it can be referenced.<sup>4</sup>
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, publishes a format for token files. In it, a group can carry a default [type](token-type.md), or kind of value, for the tokens inside it that do not declare their own.<sup>5</sup> It can also carry a description of the group's purpose.<sup>6</sup>
 
