@@ -58,7 +58,7 @@ Read the checkbox [token name](../design-tokens/token-name.md) from left to righ
 
 ### Also called
 
-Most people say selected state. Developers may not use one word for all of these, because WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has a separate attribute, a setting written in the code, for each meaning:
+Many people say selected state. Developers may not use one word for all of these, because WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has a separate attribute, a setting written in the code, for each meaning:
 
 | Attribute | What it is for |
 | --- | --- |
@@ -78,7 +78,7 @@ Using one word for two things. "Pressed" can mean that a finger is on the button
 
 * **Make selected a separate setting.** It keeps the list of interaction states short, and it is closer to how code works.
 * **Design both sides.** "Off" is a state as well. Give it a name, such as `not-selected`, so nobody has to guess whether it was forgotten.
-* **Do not rely on colour alone.** This is a requirement of the Web Content Accessibility Guidelines (WCAG) 2.2, at Level A.<sup>7</sup> A check mark, a line under the current tab or a switch that moves to the other side says it without colour. At Level AA, the mark also has to stand out from the colours next to it.<sup>8</sup> That second requirement does not ask the on and off colours to reach a set contrast with each other when they are not side by side.<sup>9</sup> [Accessibility](accessibility.md) has the numbers.
+* **Do not rely on colour alone.** This is a requirement of the Web Content Accessibility Guidelines (WCAG) 2.2, at Level A.<sup>7</sup> A check mark, a line under the current tab or a switch that moves to the other side says it without colour. At Level AA, the mark also has to stand out from the colours next to it, unless the control is disabled.<sup>8</sup> That second requirement does not ask the on and off colours to reach a set contrast with each other when they are not side by side.<sup>9</sup> [Accessibility](accessibility.md) has the numbers.
 
 ***
 

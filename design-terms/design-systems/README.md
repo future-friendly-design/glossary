@@ -24,6 +24,70 @@ A component is a reusable piece of a user interface with specific properties def
 
 
 
+#### How a component is set up and shared
+
+A component has an original, linked copies of it, and settings that people can change. A component library is where a team shares the finished ones.
+
+[**Main component**](main-component.md)
+
+The main component is where you assign the properties that can be configured when someone uses an instance of that component.
+
+[**Instance**](instance.md)
+
+An instance is a linked copy of a component that you can use in your designs.
+
+[**Component property**](component-property.md)
+
+A component property is something you are allowed to change on a component, such as its size, its label or whether it shows an icon.
+
+[**Variant**](variant.md)
+
+If you have many versions of a component inside of a set, it's called a component set, and each one of the items in the component set is called a variant.
+
+[**Slot**](slot.md)
+
+A slot is a placeholder box inside a component where you can put whatever you need.
+
+[**Component library**](component-library.md)
+
+A component library is the part of a design system that holds the components a team publishes for other people to use.
+
+
+
+#### How components fit together
+
+A component is made of parts, and it can be a part of something bigger. These terms name the parts and the ways components relate to each other.
+
+[**Component anatomy**](component-anatomy.md)
+
+Component anatomy is the parts that live inside a component and how we understand the relationships between them.
+
+[**Design element**](design-element.md)
+
+Design elements refer to the anatomic parts used by designers in their tool of choice.
+
+[**Parent component**](parent-component.md)
+
+A parent component defines the boundaries and the rules for all the children within it.
+
+[**Child component**](child-component.md)
+
+A child component is created as a dedicated part of a composed component (its parent component).
+
+[**Composed component**](composed-component.md)
+
+When a component is built by combining other parts from the system, it is referred to as being composed.
+
+[**Nested component**](nested-component.md)
+
+A nested component is any standalone component that is currently being used within a composed component.
+
+[**Sibling component**](sibling-component.md)
+
+When a component has many variations, it can be split into sibling components.
+
+
+
 #### How components change, and who can use them
 
 A state is how a component looks because a condition has changed. Accessibility is about whether people with disabilities can use what you make.

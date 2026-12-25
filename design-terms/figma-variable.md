@@ -71,7 +71,7 @@ Figma's own word is "variable". The full name here keeps it apart from three oth
 | --- | --- |
 | Design token | The design decision itself, which can be used in any tool. Figma says that aliasing variables lets you implement design tokens.<sup>10</sup> |
 | CSS variable | A value set in CSS, the code that styles web pages, and used in the finished product. Its formal name is custom property.<sup>11</sup> |
-| Variant | One version of a Figma [component](component.md), a part you reuse such as a button. Variants of a component are grouped together.<sup>12</sup> The two words look alike and mean different things. |
+| [Variant](design-systems/variant.md) | One version of a Figma [component](component.md), a part you reuse such as a button. Variants of a component are grouped together.<sup>12</sup> The two words look alike and mean different things. |
 
 ### Common mistake
 
@@ -87,7 +87,7 @@ Expecting a Figma variable to be the CSS variable in the code. They can share a 
 
 ### Related terms and mentions
 
-[Alias token](design-tokens/alias-token.md) · [Component](component.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Language](../language-terms/linguistics/language.md) · [Letter spacing](typography/letter-spacing.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Theme](theme.md) · [Token group](design-tokens/token-group.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable collection](design-systems/variable-collection.md) · [Design systems](design-systems/)
+[Alias token](design-tokens/alias-token.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Language](../language-terms/linguistics/language.md) · [Letter spacing](typography/letter-spacing.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Theme](theme.md) · [Token group](design-tokens/token-group.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md) · [Design systems](design-systems/)
 
 ### Further reading
 
