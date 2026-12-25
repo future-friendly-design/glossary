@@ -48,7 +48,7 @@ These published design systems all have a tier like this one. They give it diffe
 
 | Design system | Its name for the tier | An example | What the example's name tells you |
 | --- | --- | --- | --- |
-| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | functional | `bgColor-inset`<sup>1</sup> | It is a background colour, and which kind |
+| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | functional | `borderColor-default`<sup>1</sup> | It is for a border, and it is the usual one |
 | [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | core, for its colours | `$layer-01` | The part of the interface it is for. Carbon groups these tokens that way<sup>2</sup> |
 | [Spectrum](https://spectrum.adobe.com/page/design-tokens/), by Adobe | semantic | `negative-content-color-default`<sup>3</sup> | Its meaning, and what it colours |
 | [Fluent 2](https://fluent2.microsoft.design/design-tokens), by Microsoft | alias<sup>4</sup> | `colorNeutralBackground1`<sup>5</sup> | It is a neutral background colour, and the first in a set |
@@ -75,7 +75,7 @@ The other version of this is a name that only makes sense to the person who wrot
 
 This is the tier that gets shared with cross-functional team members, meaning the people in other roles who work with the design, such as product and marketing. These are the tokens most people use, so the names have to be friendly to the way those people work.
 
-In our approach, a decision token could be applied to anything. Anytime you need something that looks and feels like the brand, you can use it. Other teams tie each one to a part of the interface, as Carbon does.
+In our approach, a decision token could be applied to anything. Anytime you need something that looks and feels like the brand, you can use it. Some teams, such as Carbon, tie each one to a part of the interface.
 
 [Theming](../theme.md) happens here too. You keep one [token name](token-name.md), such as a strong information colour, and in light mode it references a dark blue while in dark mode it references a light blue.
 
@@ -115,7 +115,7 @@ To try this in your own system, start here.
 
 ### Sources
 
-1. "Functional tokens represent global UI patterns. Example functional tokens bgColor-inset" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
+1. "Functional tokens represent global UI patterns. Example functional tokens bgColor-inset borderColor-default" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 2. "Core tokens are global colors that are used across components. They are named and grouped by the common UI element that they are applied to." - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
 3. "Examples: accent-background-color-default negative-content-color-default container-padding-medium group-gap-small" - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
 4. "Alias tokens are Fluent’s second token layer and add semantic meaning to the stored values." - Design tokens, Fluent 2 (Microsoft) [https://fluent2.microsoft.design/design-tokens](https://fluent2.microsoft.design/design-tokens)
