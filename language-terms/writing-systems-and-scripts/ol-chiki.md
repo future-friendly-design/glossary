@@ -35,7 +35,7 @@ tags:
 
 ## Definition
 
-Ol Chiki is a [script](script.md) used to write Santali, a Munda language of India.<sup>1</sup> It is an [alphabet](alphabet.md), with a full letter for every vowel and consonant, and it is written left to right. It was created in 1925 by Pandit Raghunath Murmu,<sup>2</sup> and is used primarily for the southern [dialect](../linguistics/dialect.md) of Santali spoken in the state of Odisha.<sup>3</sup>
+Ol Chiki is a [script](script.md) used to write Santali, a Munda language of India.<sup>1</sup> It is an [alphabet](alphabet.md), with a full letter for every vowel and consonant, and it is written left to right. It was created in the 1920s by Pandit Raghunath Murmu,<sup>2</sup> and is used primarily for the southern [dialect](../linguistics/dialect.md) of Santali spoken in the state of Odisha.<sup>3</sup>
 
 For example, the script's own name ᱚᱞ ᱪᱤᱠᱤ ("Ol Chiki") is written left to right, each vowel and consonant its own full letter.
 
@@ -93,9 +93,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 ### Sources
 
 1. Ol Chiki is an alphabetic script invented in the 20th century to write Santali, a Munda language of India - The Unicode Standard, Version 18.0, Chapter 13: South and Central Asia-II [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/)
-2. Ol Chiki was created in 1925 by Pandit Raghunath Murmu (secondary source, interim pending an upgrade to a primary attribution) - Ol Chiki script (Wikipedia) [https://en.wikipedia.org/wiki/Ol\_Chiki\_script](https://en.wikipedia.org/wiki/Ol_Chiki_script)
+2. was invented by Pandi Raghunath Murmu in the 1920s to provide Santali, spoken by around 6 million people, with a dedicated script - Ol Chiki orthography notes (r12a) [https://r12a.github.io/scripts/olck/sat.html](https://r12a.github.io/scripts/olck/sat.html)
 3. It is used primarily for the southern dialect of Santali spoken in the state of Odisha - The Unicode Standard, Version 18.0, Chapter 13: South and Central Asia-II [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/)
 4. In addition to these, a number of modifier letters are used to indicate tone, nasalization, length, and deglottalization - Michael Everson, Final proposal to encode the Ol Chiki script in the UCS (L2/05-243R, N2984R) [https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf](https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf)
 5. Characters are arranged in a 5 by 6 matrix, named in a conventional way as shown in the names list - Michael Everson, Final proposal to encode the Ol Chiki script in the UCS (L2/05-243R, N2984R) [https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf](https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf)
-6. This annex describes specifications for the positioning of characters in text containing characters flowing from right to left, such as Arabic or Hebrew - Unicode Standard Annex #9: Unicode Bidirectional Algorithm [https://www.unicode.org/reports/tr9/](https://www.unicode.org/reports/tr9/)
-7. Ol Chiki is alphabetic, sharing none of the syllabic properties of the other Indic scripts - Michael Everson, Final proposal to encode the Ol Chiki script in the UCS (L2/05-243R, N2984R) [https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf](https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf)
+6. Without a clear specification, ambiguities can arise in determining the ordering of the displayed characters when the horizontal direction of the text is not uniform. This specification provides for unambiguous handling of bidirectional text - Unicode Standard Annex #9: Unicode Bidirectional Algorithm [https://www.unicode.org/reports/tr9/](https://www.unicode.org/reports/tr9/)
+7. Ol Chiki is alphabetic, sharing none of the syllabic properties of the other Indic scripts ... Ol Chiki presents no implementation problems - Michael Everson, Final proposal to encode the Ol Chiki script in the UCS (L2/05-243R, N2984R) [https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf](https://www.unicode.org/L2/L2005/05243r-n2984-ol-chiki.pdf)
