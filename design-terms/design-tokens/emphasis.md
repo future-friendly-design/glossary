@@ -90,14 +90,14 @@ A [text style](../design-systems/text-style.md), a saved set of choices for text
 When you choose your own levels, try this.
 
 * **Add a fourth step only when you need it.** Tags and badges often do, because they come in so many versions. Future Friendly UI uses `highlight` for some colours. For text its fourth word is `expressive`, which is no heavier than `strong`. In English it stands out by being italic. Not every [script](../../language-terms/writing-systems-and-scripts/script.md) has [italics](../../programming-terms/fonts/faux-italic.md), so another language may need another way to show it.
-* **Pick words that can describe a combination.** `bold` is only about weight, and `large` is only about size. A word for emphasis has to cover all of the decisions together. Write the words and their order into your [naming convention](naming-convention.md).
+* **Pick words that can describe a combination.** `bold` is only about weight, and `large` is only about size. A word for emphasis has to cover all of the decisions together. Write the words and their order into your [controlled vocabulary](controlled-vocabulary.md), the list of words your team has agreed on.
 * **Keep the quiet one readable.** Subtle means it stands out less, not that it is hard to see. Text still needs enough contrast with its background for people to read it. [Colour ramp](colour-ramp.md) covers how much, and [accessibility](../design-systems/accessibility.md) covers why.
 
 ***
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Colour ramp](colour-ramp.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Elevation](elevation.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Hierarchy](hierarchy.md) · [Naming convention](naming-convention.md) · [Scale](scale.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Colour ramp](colour-ramp.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Elevation](elevation.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Hierarchy](hierarchy.md) · [Naming convention](naming-convention.md) · [Scale](scale.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Design tokens](./)
 
 ### Further reading
 

@@ -13,13 +13,14 @@ level: foundational
 depth: deep
 summary: "A naming pattern is the structural template that defines how different parts combine to create a complete name in a consistent, repeatable order."
 related:
+  - controlled-vocabulary
   - naming-convention
   - syntax
   - token-name
   - token-structure
-child_of: token-name
+child_of: naming-convention
 contrasts_with:
-  - naming-convention
+  - controlled-vocabulary
   - syntax
 status: voice-passed
 version_added: 0.1
@@ -42,7 +43,7 @@ license: CC-BY-4.0
 
 A naming pattern is the structural template that defines how different parts combine to create a complete name in a consistent, repeatable order.
 
-A template is a shape you fill in, and here each place in it is for one kind of information, such as the [component](../component.md) or its state. A naming pattern works with two other sets of rules to make a complete name, such as a [token name](token-name.md). The [naming convention](naming-convention.md) defines which words to use and what they mean, and the [syntax](syntax.md) defines how it's formatted.
+A template is a shape you fill in, and here each place in it is for one kind of information, such as the [component](../component.md) or its state. It is one of the three sets of rules in a [naming convention](naming-convention.md), and a complete name, such as a [token name](token-name.md), needs all three. The [controlled vocabulary](controlled-vocabulary.md) defines which words to use and what they mean, and the [syntax](syntax.md) defines how it's formatted.
 
 A naming pattern is often written with each part in curly brackets, to show that a word goes there. The pattern `{component}.{element}` could give you `button.label`. Curly brackets have another job inside a token file, where they refer to another token. [Syntax](syntax.md) shows that one.
 
@@ -68,7 +69,7 @@ There is no single order that everyone uses.<sup>1</sup> What matters is that yo
 
 ### Also called
 
-Naming template, or token naming template,<sup>7</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>8</sup> so you may hear "level" for what this page calls a part.
+Naming template, or token naming template,<sup>7</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>8</sup> so you may hear "level" for what this page calls a part. Some people say position for the place in the pattern, and segment for the word that fills it.
 
 The word "pattern" alone usually means something else in a design system. It is a way of putting components together to solve a problem.
 
@@ -109,7 +110,7 @@ To make your own, try this.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
 
 ### Further reading
 
