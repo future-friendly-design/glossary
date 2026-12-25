@@ -12,7 +12,7 @@ They are intentionally kept out of `SUMMARY.md`, so they live in the repo but no
 ```markdown
 # NNNN. Decision name
 
-**Status:** Accepted          (Proposed | Accepted | Superseded by NNNN)
+**Status:** Accepted          (Proposed | Accepted | Superseded by [NNNN](NNNN-title.md))
 **Last updated:** YYYY-MM-DD
 
 ### What we learned:

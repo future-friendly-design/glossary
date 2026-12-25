@@ -32,7 +32,7 @@ jobs:
         run: python3 scripts/test_check_safety.py
       - if: ${{ !cancelled() }}
         run: python3 scripts/check_records.py ${{ github.event_name == 'pull_request' && '--compare HEAD^1' || '' }}
-      # Only a maintainer can push a branch to this repo, so a contributor's fork is never asked for these lines
+      # A contributor's branch is in their own fork, so they are never asked for these lines
       - if: ${{ !cancelled() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository }}
         run: python3 scripts/check_records.py --pull-request
         env:

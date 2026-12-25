@@ -16,10 +16,10 @@ Writing "none" is fine; it shows that someone thought about it.
 
 ### Implementation notes:
 The script checks that the records are numbered, listed, dated and linked, and that the files they name exist.
-It adds a yellow note when a file that a record names has changed and the record has not.
+It adds a note when a file that a record names has changed and the record has not, apart from `SUMMARY.md` and the README, which change all the time.
 It cannot tell whether a record is still true, whether "none" is honest, or whether a task really is in Linear, because it has no access to Linear.
 Someone still has to look at those from time to time.
-Contributors are not asked for the two lines: the check looks at whether the branch is in this repo, which only maintainers can push to.
+Contributors are not asked for the two lines: the check looks at whether the branch is in this repo, which only people and apps we have given access can push to.
 Pages saved in GitBook go straight to `main`, so nobody is asked about those either.
 
 ### Documented in:

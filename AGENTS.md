@@ -121,9 +121,9 @@ Follow-ups: in Linear
   Write a record when a real alternative was turned down, or when someone would ask later why it is this way.
   Say who proposed it and who decided it.
   If nobody has decided yet, its status is Proposed; never write a suggestion, or your reading of someone's words, as their decision.
-- **Follow-ups:** put work that is left over in the glossary's Linear project first, then write `in Linear`; or give a GitHub issue such as `#12`, or `none`.
+- **Follow-ups:** put work that is left over in the glossary's Linear project first, then write only `in Linear`; or give a GitHub issue such as `#12`, or `none`.
   Leave ticket numbers and private details out, because the repo is public.
-- Read the check's yellow notes: they name records that may be out of date because a file they describe has changed.
+- Read the notes the check prints: they name records that may be out of date because a file they describe has changed.
   Update such a record in the same pull request, with a dated note.
 - Run `python3 scripts/check_records.py` after changing a record; see [adr-decisions/0024](adr-decisions/0024-check-decision-records-and-follow-ups.md).
 

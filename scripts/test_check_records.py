@@ -21,6 +21,10 @@ def problems(one=GOOD, two=TWO, index=INDEX, extra=None):
         return "\n".join(c.check_folder(d)[0])
 
 
+def desc(body):
+    return "\n".join(c.check_description(body, {"0024"}))
+
+
 CASES = [  # what is tested, the result, words expected in it ("" means no problem)
     ("two good records", problems(), ""),
     ("not in the list", problems(index="- [0002. Two](0002-two.md)\n"), "list \"- [0001. A thing]"),
@@ -32,6 +36,10 @@ CASES = [  # what is tested, the result, words expected in it ("" means no probl
     ("names a file that is gone", problems(one=GOOD.replace("kept.md", "gone.md")), "gone.md, which does not exist"),
     ("no Documented in", problems(one=GOOD.replace("### Documented in:", "")), "add a \"### Documented in:\""),
     ("superseded, linked both ways", problems(one=GOOD.replace("Accepted", "Superseded by [0002](0002-two.md)").replace("kept", "gone")), ""),
+    ("superseded by itself", problems(one=GOOD.replace("Accepted", "Superseded by [0001](0001-one.md)")), "link the record that supersedes it"),
+    ("named in plain words", problems(one=GOOD.replace("`kept.md`", "GONE.md (\"Title\")")), "GONE.md, which does not exist"),
+    ("nothing under Documented in", problems(one=GOOD.split("`kept")[0]), "add a \"### Documented in:\""),
+    ("date without hyphens", problems(one=GOOD.replace("2026-12-25", "20261225")), "\"Last updated\" date"),
     ("superseded with no link", problems(one=GOOD.replace("Accepted", "Superseded")), "link the record that supersedes it"),
     ("superseded, no link back", problems(one=GOOD.replace("Accepted", "Superseded by [0002](0002-two.md)"), two=TWO.replace("0001-one.md", "x")), "link back"),
     ("both lines", "\n".join(c.check_description("Text\r\n\r\nDecisions: 0024, 0009\r\nFollow-ups: in Linear\r\n", {"0009", "0024"})), ""),
@@ -40,7 +48,15 @@ CASES = [  # what is tested, the result, words expected in it ("" means no probl
     ("no follow-ups", "\n".join(c.check_description("Decisions: none", set())), "\"Follow-ups:\""),
     ("empty value", "\n".join(c.check_description("Decisions:\nFollow-ups: none", set())), "\"Decisions:\""),
     ("unknown record", "\n".join(c.check_description("Decisions: 0099\nFollow-ups: #12", {"0024"})), "no such record"),
-    ("vague follow-ups", "\n".join(c.check_description("Decisions: none\nFollow-ups: later", set())), "should say in Linear"),
+    ("not in Linear yet", desc("Decisions: none\nFollow-ups: not in Linear yet"), "should say only"),
+    ("none in Linear yet", desc("Decisions: none\nFollow-ups: none in Linear yet, must add"), "should say only"),
+    ("Linear and an issue", desc("Decisions: none\nFollow-ups: in Linear, #12"), ""),
+    ("colon after the bold", desc("**Decisions**: 0024\n**Follow-ups**: in Linear."), ""),
+    ("backticks and a list", desc("1. Decisions: `none`\n2. Follow-ups: `none`"), ""),
+    ("a year is not a record", desc("Decisions: 0024 (accepted 2026-12-25)\nFollow-ups: none"), ""),
+    ("only in a comment", desc("<!-- Decisions: none\nFollow-ups: none -->"), "\"Decisions:\""),
+    ("an example above the real lines", desc("```\nDecisions: 0099\n```\nDecisions: 0024\nFollow-ups: none"), ""),
+    ("vague follow-ups", "\n".join(c.check_description("Decisions: none\nFollow-ups: later", set())), "should say only"),
     ("a named file changed", "\n".join(c.outdated_notes({"a/0001.md": {"x.py"}}, {"x.py"})), "a/0001.md"),
     ("changed together", "\n".join(c.outdated_notes({"a/0001.md": {"x.py"}}, {"x.py", "a/0001.md"})), ""),
 ]
