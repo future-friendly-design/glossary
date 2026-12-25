@@ -64,7 +64,7 @@ These are some of the parts of the `form-text-field` component in Future Friendl
 | `entered-text` | Text | What the person typed |
 | `error` | Container | Holds a message when something is wrong |
 
-You can't see all of them at once. The `error` appears only when the answer is not valid. It is still part of the anatomy.
+You can't see all of them at once. The `error` appears only when the answer is [not valid](validation-state.md). It is still part of the anatomy.
 
 ### Also called
 
@@ -87,7 +87,7 @@ Listing the styling when you were asked for the parts. "Colour, spacing, border,
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Validation state](validation-state.md) · [Design systems](./)
 
 ### Further reading
 

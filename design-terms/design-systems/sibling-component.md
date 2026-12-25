@@ -40,7 +40,7 @@ A variation is an alternate configuration of a [component](../component.md) for 
 
 ### Why it matters in design systems
 
-A phone with a thousand settings on one screen can do everything, and nobody can find anything. A component can grow like that. One button with every colour, every size and every state soon has hundreds of versions.
+A phone with a thousand settings on one screen can do everything, and nobody can find anything. A component can grow like that. One button with every colour, every size and every [state](interaction-state.md) soon has hundreds of versions.
 
 Splitting it helps in three ways.
 
@@ -75,7 +75,7 @@ Splitting things that belong together. The resting look and the hover look of a 
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 

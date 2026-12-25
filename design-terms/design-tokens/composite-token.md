@@ -57,7 +57,7 @@ This border comes from Future Friendly UI, Sam Gordashko's [design system](../de
 
 `form.input.rest.input-group.border`
 
-`form` is the group of [components](../component.md), `input` is the component, `rest` is the state, `input-group` is the box that holds the text and any icons, and `border` is the line around that box. Its type is `border`, and its value has three parts.
+`form` is the group of [components](../component.md), `input` is the component, `rest` is the [state](../design-systems/interaction-state.md), `input-group` is the box that holds the text and any icons, and `border` is the line around that box. Its type is `border`, and its value has three parts.
 
 | Part | What the token holds | What it comes to |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ A composite token is not the same as a [token group](token-group.md). A composit
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Font](../../programming-terms/fonts/font.md) · [Interaction state](../design-systems/interaction-state.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

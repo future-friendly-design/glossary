@@ -77,14 +77,14 @@ Supporting every breakpoint a framework offers. A framework is a ready-made set 
 
 * **Let the content decide the width.** Make the window slowly narrower and watch for the point where the design stops working. The advice from web.dev, Google's guide to building websites, is to choose breakpoints that way and not from popular device sizes.<sup>5</sup>
 * **Don't make everything smaller on mobile.** Large headings can shrink. Text that people read should stay the same size, and so should the label on a button.
-* **Check the narrowest case.** WCAG 2.2, the accessibility guidelines for the web, require that content which scrolls up and down still works at a width of 320 CSS pixels, the pixels used in web code, without scrolling sideways too, at level AA. Content that needs both directions to make sense, such as a map or a data table, is an exception. The same rule helps people who zoom in. A window 1280 pixels wide, zoomed to 400%, acts like one that is 320 wide.<sup>6</sup>
+* **Check the narrowest case.** WCAG 2.2, the [accessibility](../design-systems/accessibility.md) guidelines for the web, require that content which scrolls up and down still works at a width of 320 CSS pixels, the pixels used in web code, without scrolling sideways too, at level AA. Content that needs both directions to make sense, such as a map or a data table, is an exception. The same rule helps people who zoom in. A window 1280 pixels wide, zoomed to 400%, acts like one that is 320 wide.<sup>6</sup>
 * **Ask if the container matters more than the screen.** A card can sit in a wide page or in a narrow side panel on the same screen. On the web, a container query changes a design by the size of the box it sits in, and not the size of the screen.<sup>7</sup>
 
 ***
 
 ### Related terms and mentions
 
-[Decision token](decision-token.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

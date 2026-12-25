@@ -51,7 +51,7 @@ The cost is weight. In Figma, a component brings all of its [variants](variant.m
 
 In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), `form-number-field` is a box for typing a number, with a minus and a plus beside it. The minus and the plus are both the system's icon-only button, placed inside the field. In the field's layers, the named pieces inside it, they are called `decrement` and `increment`, for the job they do there.
 
-They are nested because the icon-only button has a life of its own. It also closes a pop-up window, for example, or sits alone on a page. Each one also keeps its own state, so when the number reaches its limit, the plus can be switched off while the minus still works.
+They are nested because the icon-only button has a life of its own. It also closes a pop-up window, for example, or sits alone on a page. Each one also keeps its own [state](interaction-state.md), so when the number reaches its limit, the plus can be switched off while the minus still works.
 
 ### Also called
 
@@ -61,7 +61,7 @@ Figma: nested instance, because what you place inside is an [instance](instance.
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 
