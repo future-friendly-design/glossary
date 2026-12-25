@@ -18,6 +18,7 @@ What it checks:
 - Every entry in a topic folder: listed in SUMMARY.md under that folder's section.
 - Every entry under a section in SUMMARY.md: linked from that section's landing page.
 - Every other entry: linked from some landing page, unless it is a topic overview (entry_type: overview).
+- No page from adr-decisions/ or maintainer-docs/ in SUMMARY.md, which would publish it.
 - Every section in SUMMARY.md: named in README.md's list of categories, and the other way round.
 - Every link between two entries: the page that is linked lists the other one under
   "Related terms and mentions". A topic overview does not have to list the pages that link to it.
@@ -38,6 +39,8 @@ import yaml
 TAGS_WITHOUT_ENTRY = {"writing-systems-scripts", "shaping-layout", "language-linguistics", "i18n-engineering"}
 # `related` slugs known to have no entry: (page, slug).
 RELATED_WITHOUT_ENTRY = {("terms/reference-sources.md", "i18n-engineering")}
+# Folders that stay in the repo and off the site
+NOT_ON_THE_SITE = ("adr-decisions/", "maintainer-docs/")
 # Placeholder pages, still to be written. Remove one when its entry is written.
 UNFINISHED = {"design-terms/design-tokens/pure-alias.md"}
 SECTIONS = ("## Definition", "### Related terms and mentions", "### Further reading", "### Sources")
@@ -163,6 +166,9 @@ def check(files):
                 section = path if path in section_pages else None
             elif section:
                 section_of[path] = section
+    for path in sorted(listed):
+        if (path + "/").startswith(NOT_ON_THE_SITE):
+            fails.append(f"SUMMARY.md: take out {path}, because it is for maintainers and would be published")
     for p in sorted([*entries, *section_pages]):
         if listed[p] != 1:
             fails.append(f"{p}: listed {listed[p]} times in SUMMARY.md, should be once")
