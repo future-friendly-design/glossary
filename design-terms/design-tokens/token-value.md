@@ -45,7 +45,7 @@ There are two kinds of token value. A hard-coded value is the thing itself, type
 
 At the top level of a [token structure](token-structure.md), the way tokens are organized and named, you are going to see raw, hard-coded values. Lower down, you will mostly see references.
 
-You can change the value and keep the name. Everything that asks for the name then gets the new value, and nothing else has to change. So there is no [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to manually update the code. The same idea is what makes [themes](../theme.md) work, the sets of styling decisions for a [brand](brand.md) or for [dark mode](../design-systems/mode.md). [Decision token](decision-token.md) shows it.
+You can change the value and keep the name, and nothing that asks for the name has to change. So there is no [breaking change](../breaking-change.md), an update to design tokens that requires an engineer to manually update the code. The same idea is what makes [themes](../theme.md) work, the sets of styling decisions for a [brand](brand.md) or for [dark mode](../design-systems/mode.md). [Decision token](decision-token.md) shows it.
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for writing tokens in JSON files, which are text files that software can read. In that format, the value is written under `$value`, and anything with a `$value` is a token.<sup>1</sup> As a requirement, the value must follow the writing rules for the token's type.<sup>2</sup> So each type has its own specific way of describing the decision that the token is capturing.
 

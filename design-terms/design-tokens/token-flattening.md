@@ -38,7 +38,7 @@ To transform a [design token](../design-token.md), which is a design decision wr
 
 ### Why it matters in design systems
 
-The name you agreed on in a design file is often not quite the name a developer types. All token names are modified during the transformation stage, according to what the engineers prefer.<sup>2</sup> That is normal, and these changes are easy for engineers to make with a few lines of code. Token flattening is one of them. When you know about it, you can still match the name in the code to the one in your design file.
+The name you agreed on in a design file is often not quite the name a developer types. All token names are modified during the transformation stage, according to what the engineers prefer.<sup>2</sup> That is normal, and these changes are easy for engineers to make with a few lines of code. Token flattening is one of them. When you know about it, you can usually still match the name in the code to the one in your design file.
 
 Common changes are to the [casing](casing.md) and punctuation, and flattening to remove groups.<sup>3</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
 
