@@ -66,13 +66,13 @@ Figma: library · Penpot: shared library.<sup>5</sup> Nielsen Norman Group also 
 Two neighbours are easy to confuse with it.
 
 * **A pattern library** shows how the single pieces combine into larger groups and layouts.<sup>8</sup> Not everyone separates the two, so ask what a team means.
-* **A design system** is more than its library. It also includes the [design tokens](../design-token.md) (the named design decisions), the documentation, and the decisions about how everything works together.
+* **A design system** is more than its library. It also includes the [design tokens](../design-token.md) (the named design decisions), the [documentation](documentation.md), and the decisions about how everything works together.
 
 ***
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Design systems](./)
+[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component property](component-property.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Figma variable](../figma-variable.md) · [Governance](governance.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Design systems](./)
 
 ### Further reading
 

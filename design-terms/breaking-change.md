@@ -65,7 +65,7 @@ The second row shows the benefit of [component-specific tokens](design-tokens/co
 
 In software you will also read incompatible change, or backward incompatible change. Backward compatible means that work made with the old version still runs with the new one.
 
-The signal for one is often in a version number. Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>1</sup> If a team gives its whole library one version number, say `1.4.0`, and any component has a breaking change, the next version is `2.0.0`.<sup>2</sup>
+The signal for one is often in a [version number](design-systems/versioning.md). Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>1</sup> If a team gives its whole library one version number, say `1.4.0`, and any component has a breaking change, the next version is `2.0.0`.<sup>2</sup>
 
 Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, [typography](../terms/typography.md) and space should count as breaking even when the names stay the same,<sup>3</sup> because new typography can make text wrap or be cut off. If your team agrees, write down which ones.
 
@@ -77,14 +77,14 @@ Tidying up names because you found a better way. It is easy to do. You read a go
 
 * **Plan it as a team.** A breaking change is okay when there is a good reason for it. Agree on the new names, decide when they go out, and line up design and code so they change together.
 * **Say that it is breaking.** Tell people before the update reaches them, and say which names have changed.
-* **Keep the old one for a while.** Mark the old library or token as deprecated, which means it still works but should not be used for new work. Then introduce the new one and give people time to move. Semantic Versioning requires the second number, called the minor version, to go up when something is marked as deprecated.<sup>4</sup>
+* **Keep the old one for a while.** Mark the old library or token as [deprecated](design-systems/deprecation.md), which means it still works but should not be used for new work. Then introduce the new one and give people time to move. Semantic Versioning requires the second number, called the minor version, to go up when something is marked as deprecated.<sup>4</sup>
 * **Write down why.** Record the reason in an [architecture decision record](architecture-decision-record.md), so nobody changes the names back later.
 
 ***
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
 
 ### Further reading
 
