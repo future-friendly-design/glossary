@@ -58,7 +58,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 ### In practice
 
 * **Segment by grapheme cluster, not by code unit:** in JavaScript, `Intl.Segmenter` with `granularity: "grapheme"` iterates user-perceived characters, and it is the default granularity.<sup>10</sup> Most other languages have a UAX #29 [segmentation](segmentation.md) library. See [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter).
-* **Truncation and limits:** when you cap a field at "N characters" or append an ellipsis, cut on grapheme cluster boundaries so you never slice a combined symbol or an emoji in half. Test the limit with a script that stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md), not only with English.
+* **Truncation and limits:** when you cap a field at "N characters" or append an ellipsis, cut on grapheme cluster boundaries so you never slice an accented symbol or an emoji in half. Test the limit with a script that stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md), not only with English.
 * **Agree on the unit across the stack:** decide what "one character" means in your spec, then make the design, the front end, the back end, and the database measure the same way. A limit enforced in three places with three different units is three different limits.
 
 ***
