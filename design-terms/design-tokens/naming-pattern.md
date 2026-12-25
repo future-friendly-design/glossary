@@ -89,7 +89,7 @@ Here it is filled in: `action.button.neutral.strong.hover.root.background-color`
 
 | Part of the pattern | The question it answers | In this name |
 | --- | --- | --- |
-| `category` | Which kind of component is this? | `action` |
+| `category` | Which group of components is it in? | `action` |
 | `component` | Which component? | `button` |
 | `variation` | Which [variation](../design-systems/variation.md) of it? | `neutral.strong` |
 | `condition` | In which [condition](../design-systems/condition.md), such as an [interaction state](../design-systems/interaction-state.md)? | `hover` |

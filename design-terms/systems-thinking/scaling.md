@@ -76,7 +76,7 @@ This is one seed from Future Friendly UI, Sam Gordashko's design system. The com
 
 | Brand | Value of `dimension.radius.button` | What the button looks like |
 | --- | --- | --- |
-| `future-friendly-design` | `9999px` | Fully rounded ends, like a pill |
+| `future-friendly-ui` | `9999px` | Fully rounded ends, like a pill |
 | `white-label` | `6px` | Slightly soft corners |
 
 The button, the split button, the toggle button and the toggle group all use this token. A new brand sets one value, and four components change shape. Nobody builds a second button.

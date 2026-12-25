@@ -65,7 +65,7 @@ In Figma, a [variable](../figma-variable.md) holds a single value, and a [style]
 
 ### Also called
 
-The format says composite token, or composite design token.<sup>17</sup> Composite design decision is another way to say it. In Figma, the closest thing you will work with is a style, such as a text style.
+The format says composite token, or composite design token.<sup>17</sup> Composite design decision is another way to say it. In Figma, the closest thing you will work with is a style, such as a text style. Figma has no border style, so there a border's colour and width are set one at a time.
 
 A composite token is not the same as a [token group](token-group.md). A composite token is one token with one value made of parts. A group is a container that holds separate tokens.
 

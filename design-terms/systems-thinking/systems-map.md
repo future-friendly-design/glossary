@@ -84,7 +84,7 @@ It is only two rows, and it already answers a real question: if the text gets bi
 * **Leave the arrowheads off.** You can read the same map from the top down or from the bottom up, and an arrow tells people that only one direction is right. Developers are often the first to notice when it is wrong.
 * **Map one part at a time.** One huge map of everything gets overwhelming. Make one for colour, one for type and one for spacing, and connect them later.
 * **Start from either end.** If you know what the system is, begin at the top and break it into parts. If you have a heap of parts, begin at the bottom and see what they add up to.
-* **Stack notes for things that switch.** If there are three brands, put three notes in a stack. One note with no stack means that part stays the same everywhere.
+* **Stack notes for things that switch.** If there are three brands, put three notes in a stack. One note with no stack means that part stays the same everywhere. A switch such as brand, or light and dark, is called a [theme dimension](../design-tokens/theme-dimension.md), so a stack shows which parts it reaches.
 * **Test it with a question.** Pick any part and ask "if I change this, can I see what it reaches?" If yes, the map works. If no, move things around.
 
 A map can also be tidy, with rows and columns, or a list in a text file. The right mapping style is the one that works for you and your team.
@@ -93,7 +93,7 @@ A map can also be tidy, with rows and columns, or a list in a text file. The rig
 
 ### Related terms and mentions
 
-[Design system](../design-system.md) · [Relationship](relationship.md) · [Scaling](scaling.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems thinking](systems-thinking.md) · [Systems thinking terms](./)
+[Design system](../design-system.md) · [Relationship](relationship.md) · [Scaling](scaling.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems thinking](systems-thinking.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Systems thinking terms](./)
 
 ### Further reading
 

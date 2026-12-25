@@ -58,7 +58,7 @@ Both of these published design systems write down their rules for names. They co
 
 ### Also called
 
-Teams also say naming rules. Some people use "naming convention" for only one of the three parts. In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>6</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
+Teams also say naming rules. Some people say taxonomy, a word that some standards keep for agreed words arranged from wider to narrower. The [controlled vocabulary](controlled-vocabulary.md) page explains both meanings. Some people use "naming convention" for only one of the three parts. In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>6</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
 
 The wide meaning is also the one in ISO/IEC 11179-5, an international standard for naming data. It calls a naming convention a set of rules for creating names.<sup>7</sup> If you know that standard, watch two of its words. Its "syntactic" rules are about the order of the words, which this glossary calls the naming pattern. Its "lexical" rules cover the list of words and the characters you can use.<sup>8</sup>
 

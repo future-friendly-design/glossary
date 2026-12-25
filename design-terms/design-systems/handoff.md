@@ -75,7 +75,7 @@ Saving the conversation for the end. A new typeface is chosen. The page is desig
 
 ### Future friendly approach to handoff
 
-**Treat the names as an agreement, and start talking early.** The names of a component, its layers and its settings are like a contract that both sides follow, because developers see them and use them in code. If you change one without telling anyone, you have broken the agreement.
+**Treat the names as an agreement, and start talking early.** The names of a component, its layers and its settings are like a contract that both sides follow, because developers see them and use them in code. If you change one without telling anyone, you have broken the agreement. A change like that can be a [breaking change](../breaking-change.md), an update that requires an engineer to manually update the code.
 
 This is one button, handed over in two ways. The token name comes from Future Friendly UI, Sam Gordashko's design system.
 
@@ -98,7 +98,7 @@ To make the next handoff easier, try this. If another way suits your team, use i
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Interaction state](interaction-state.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Sibling component](sibling-component.md) · [Vertical trim](../typography/vertical-trim.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Interaction state](interaction-state.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Sibling component](sibling-component.md) · [Vertical trim](../typography/vertical-trim.md) · [Design systems](./)
 
 ### Further reading
 

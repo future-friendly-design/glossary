@@ -72,7 +72,7 @@ Many people say error state. IBM's [Carbon](https://carbondesignsystem.com/compo
 
 In code, the word is often invalid. WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has `aria-invalid`.<sup>16</sup> CSS, the language that styles web pages, has `:user-invalid`, which waits until the person has interacted with the field.<sup>17</sup>
 
-The words can mean something else on another component. A field moves to `success` by itself, after a check. A green "success" label is a style that someone chose when they made the page, and it stays that way. Ask whether the component changes between the values, or a person picks one.
+The words can mean something else on another component. A field moves to `success` by itself, after a check. A green "success" label is a [variation](variation.md), a style that someone chose when they made the page, and it stays that way. Ask whether the component changes between the values, or a person picks one.
 
 ### Common mistake
 
@@ -105,7 +105,7 @@ When you plan your own, try this.
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Token name](../design-tokens/token-name.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Token name](../design-tokens/token-name.md) · [Variation](variation.md) · [Design systems](./)
 
 ### Further reading
 

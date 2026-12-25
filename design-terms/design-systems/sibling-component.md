@@ -39,7 +39,7 @@ license: CC-BY-4.0
 
 When a component has many variations, it can be split into sibling components.
 
-A [variation](variation.md) is an alternate configuration of a [component](../component.md) for a specific use case, such as a button for deleting things. Sibling components are the separate components you get after the split, and they are still related. They belong to the same family, and their names can show that they go together, such as `button-neutral` and `button-danger`. In a design tool, the versions that stay together in one set are [variants](variant.md). After a split, they are not variants of each other any more, but they are still variations of the same idea.
+A [variation](variation.md) is an alternate configuration of a [component](../component.md) for a specific use case, such as a button for deleting things. Sibling components are the separate components you get after the split, and they are still related. They belong to the same family, and their names can show that they go together, such as `button-neutral` and `button-danger`. In a design tool, the versions that stay together in one set are [variants](variant.md). After a split, they are not variants of each other any more, but they are still variations of the same idea. A [child component](child-component.md) is related in another way. It is made to go inside its parent, while a sibling can be used on its own.
 
 "Sibling component" is our word for this. Other teams split components too, but we haven't found another design system that uses this name for it.
 

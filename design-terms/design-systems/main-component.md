@@ -40,7 +40,7 @@ license: CC-BY-4.0
 
 The main component is where you assign the properties that can be configured when someone uses an instance of that component.
 
-It is the original of a [component](../component.md) in a design tool, and an [instance](instance.md) is a linked copy of it. Properties are the choices the team has set up for you, such as the size, and each one is called a [component property](component-property.md). A design tool may let you change other things on an instance too, such as a colour, but the way the component is built comes from the main component. In Figma, the exception is a [slot](slot.md), an area left open for people to fill.
+It is the original of a [component](../component.md) in a design tool, and an [instance](instance.md) is a linked copy of it. Properties are the choices the team has set up for you, such as the size, and each one is called a [component property](component-property.md). A design tool may let you change other things on an instance too, such as a colour, but the way the component is built comes from the main component. In Figma, the exception is a [slot](slot.md), an area left open for people to fill. People sometimes say "the parent" when they mean the main component, but a [parent component](parent-component.md) is something else, a component that holds other things inside it.
 
 ### Why it matters in design systems
 

@@ -39,7 +39,7 @@ Anatomic parts are the pieces a [component](../component.md), a reusable piece o
 
 ### Why it matters in design systems
 
-Try to give a word round corners. You can't, because corners belong to a box and a word doesn't have any. The box and the word are two design elements, the basic parts a design is made of. A design property is one thing you can decide about how something looks, such as its colour, its size or its round corners. Each type of design element has a limited number of design properties that can be configured to control their styling.
+Try to give a word round corners. You can't, because corners belong to a box and a word doesn't have any. The box and the word are two design elements, the basic parts a design is made of. A design property is one thing you can decide about how something looks, such as its colour, its size or its round corners. Each type of design element has a limited number of design properties that can be configured to control their styling. A design property is not the same as a [component property](component-property.md), which is a choice people can change on a component, such as its size or whether it shows an icon.
 
 That limit is useful. It turns "how should this look?" into a short list of questions. In a design system, the set of related systems that manage a team's design decisions, it can also show you which [design tokens](../design-token.md) you need. A design token is a named design decision, and it only makes sense on an element that can use it. Here are three common kinds.
 
@@ -84,7 +84,7 @@ Try it with one component of your own. Write down every element you can find, al
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Line height](../typography/line-height.md) · [Parent component](parent-component.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Wrapper](wrapper.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component property](component-property.md) · [Composed component](composed-component.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Line height](../typography/line-height.md) · [Parent component](parent-component.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Wrapper](wrapper.md) · [Design systems](./)
 
 ### Further reading
 

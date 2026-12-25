@@ -92,6 +92,8 @@ Naming text styles `H1`, `H2` and `P`. Those are names for the parts of a web pa
 | `body` | Paragraphs and longer reading | `font.body.md-standard` |
 | `label` | Words on parts of the interface, such as a button | `font.label.md-standard` |
 
+The last word of `lg-expressive` is an [emphasis](../design-tokens/emphasis.md) word too. It is no heavier than `strong`, and in English it stands out by being italic.
+
 In English, in its `white-label` brand, `font.statement.2xl-strong` is Inter, semi-bold, with a line height of `1.25`. Its size is `2rem` on mobile and `2.5rem` on desktop, because the size changes at a [breakpoint](../design-tokens/breakpoint.md). `rem` is a unit that grows with the text size a reader has set. The name of the style is the same on both.
 
 To try this with your own text styles, start here.

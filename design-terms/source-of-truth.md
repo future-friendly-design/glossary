@@ -76,7 +76,7 @@ In Future Friendly UI, Sam Gordashko's design system, one token file holds the t
 
 If the team chooses a slightly different grey, they change it in that one token. The button's hover background follows, and so does everything else that references it.
 
-A shared library can work the same way. One team looks after the [brand](design-tokens/brand.md) colour, and other teams reference it, then add their own values where they need something different.
+A shared library can work the same way. One team looks after the [brand](design-tokens/brand.md) colour, and other teams reference it, then add their own values where they need something different. Which place to trust is one question. Who may change what is in it is another, and [governance](design-systems/governance.md), how a team decides who can change a design system, helps answer it.
 
 Whatever you choose, write down which place is the source for each kind of information, for example in an [architecture decision record](architecture-decision-record.md), a note of a decision and why it was made.
 

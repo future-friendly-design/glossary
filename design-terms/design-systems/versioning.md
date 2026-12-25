@@ -93,10 +93,10 @@ In Future Friendly UI, Sam Gordashko's design system, each changelog entry for t
 
 | List | Token |
 | --- | --- |
-| Added | `action.button.subtle.root.background-color` |
-| Removed | `action.button.quiet.root.background-color` |
+| Added | `action.button.neutral.subtle.rest.root.background-color` |
+| Removed | `action.button.neutral.quiet.rest.root.background-color` |
 
-Read together, the two lines show that `quiet` became `subtle`. A developer can see which name to look for and which one to use now.
+Read together, the two lines show that `quiet` became `subtle`. A developer can see which name to look for and which one to use now. Code that asks for the old name has to change, so this is a [breaking change](../breaking-change.md), and in Semantic Versioning the first number goes up.
 
 When you write your own, try to make it easy for a person to read. Say what changed and why, and link to the [architecture decision record](../architecture-decision-record.md), the note that holds the reasons. When a change means work for someone, the reason helps them decide whether it is worth the effort. If another way suits your team, use it.
 

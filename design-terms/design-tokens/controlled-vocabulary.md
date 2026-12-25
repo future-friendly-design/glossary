@@ -63,7 +63,7 @@ There is no single right set of words. These published design systems use differ
 
 ### Also called
 
-Teams also say semantic naming, terminology standards, or just "our words". Design systems writer Nathan Curtis writes about a team forming a controlled vocabulary.<sup>9</sup> The term comes from libraries and data work, where a standard describes it as a list of terms written out one by one<sup>10</sup> and asks for each one to have a clear definition.<sup>11</sup>
+Teams also say semantic naming, terminology standards, or just "our words". Semantic naming is about the words in any name. It is different from semantic tokens, another name for [decision tokens](decision-token.md), which are one tier of tokens. Design systems writer Nathan Curtis writes about a team forming a controlled vocabulary.<sup>9</sup> The term comes from libraries and data work, where a standard describes it as a list of terms written out one by one<sup>10</sup> and asks for each one to have a clear definition.<sup>11</sup>
 
 You may also hear **taxonomy**. Many people, us included, use it for all the guidelines, patterns and decisions a team makes about names, which makes it another word for a naming convention. In that same standard it is narrower, a controlled vocabulary arranged as a hierarchy,<sup>12</sup> with wider terms above narrower ones. `action` above `button` is a small example.
 
@@ -79,7 +79,7 @@ Using one word for several ideas. You can have a button called `button-primary`,
 
 | Word in the name | What the controlled vocabulary says |
 | --- | --- |
-| `strong` | How much the button stands out, which is called [emphasis](emphasis.md). The words are `strong`, `standard` and `subtle`, and never `primary` |
+| `strong` | How much the button stands out, which is called [emphasis](emphasis.md). The main words are `strong`, `standard` and `subtle`, and never `primary` |
 | `hover` | A pointer is over the button, which is an [interaction state](../design-systems/interaction-state.md). When nobody is touching it, the word is `rest`. It isn't `default`, because some components start out in another state, such as inactive |
 | `root` | The outer part of the component. Other components, such as the switch, use the same word for theirs |
 | `background-color` | The name CSS uses for this property. CSS is the language that styles web pages |
@@ -97,7 +97,7 @@ Your words can be different from these. To find yours, try this.
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Design tokens](./)
+[Architecture decision record](../architecture-decision-record.md) · [Brand](brand.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Design tokens](./)
 
 ### Further reading
 

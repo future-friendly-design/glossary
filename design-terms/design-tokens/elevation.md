@@ -92,6 +92,8 @@ Using the same large shadow on everything. A strong shadow made for a big panel 
 
 `interactive` means things you can press, and `on-theme` means it sits on the usual background.
 
+How much a button stands out, called its [emphasis](emphasis.md), matters too. A subtle button, which shows almost no shape behind its label, uses `none` even when nobody has turned it off.
+
 **Three sizes of thing.** Words such as `standard` and `high` can repeat, and each size of thing has its own shadows. The strongest shadow for a button is much smaller than the strongest shadow for a dialog, a box that opens over the whole page.
 
 | Used for | Its strongest token | Largest blur |

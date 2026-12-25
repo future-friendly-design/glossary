@@ -62,7 +62,9 @@ These published design systems all have a way to decide whether something new be
 | [SBB](https://digital.sbb.ch/en/design-system/organisation/contributing/), the Swiss railway | It can be used on many occasions<sup>8</sup> | Components that contain business logic,<sup>9</sup> the rules of one particular service |
 | [GitLab](https://design.gitlab.com/get-started/contribute) | It fits one of two layers. The design system team owns the core layer,<sup>10</sup> and the teams who make extended parts own those<sup>11</sup> | Anything the team classifies as out of scope<sup>12</sup> |
 
-Brad Frost sets the boundary by subject. In his work, a design system handles common interface patterns that can be used across an organization.<sup>13</sup> Brand, content and voice have a close relationship with it, and are looked after somewhere else.
+Brad Frost sets the boundary by subject. In his work, a design system handles common interface patterns that can be used across an organization.<sup>13</sup> Brand, content and voice have a close [relationship](relationship.md) with it, and are looked after somewhere else.
+
+A system boundary is not the same as governance. A boundary says what is inside. [Governance](../design-systems/governance.md) says who decides that, and how someone asks for a change.
 
 ### Also called
 
@@ -79,7 +81,7 @@ In a project, people usually say scope. What is inside the boundary is in scope,
 | Could be | What we can already see coming | A high contrast mode |
 | Unknown | What we have to ask about | Do the charts change too? |
 
-The first two groups ask the same question as distinctions, one of the four patterns in DSRP, the framework by Derek Cabrera and Laura Cabrera that the [systems thinking](systems-thinking.md) page explains. The "could be" group is for the future. You are not building those things today, and knowing about them can change how you build the ones you are.
+The "is" and "is not" groups ask one question: what is it, and what is it not? That question is called distinctions in DSRP, a framework by Derek Cabrera and Laura Cabrera. The [systems thinking](systems-thinking.md) page explains it. The "could be" group is for the future. You are not building those things today, and knowing about them can change how you build the ones you are.
 
 * **Fill in "unknown" honestly.** Each note there is a question, and somebody in the company probably knows the answer.
 * **Do it with more than one group.** Designers, developers and stakeholders often draw the line in different places, so look at where their answers overlap.

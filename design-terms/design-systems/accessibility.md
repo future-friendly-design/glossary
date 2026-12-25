@@ -107,7 +107,7 @@ To try this in your own system, start here.
 * **Show every state.** Draw the focus indicator and the other [interaction states](interaction-state.md) in your design files, along with the [selection](selection-state.md) and [validation](validation-state.md) states. It is easier to scale back later than to find out that nobody designed them.
 * **Read what your code library already does.** Some teams build on a package, which is ready-made code from someone else, that handles the keyboard and the roles. Its documentation tells you what is covered, and what it leaves for you, such as colours and names.
 * **Label your rules.** Write "WCAG 2.2, Level AA" beside a requirement and "our advice" beside a choice your team made. People can then tell what they have to do from what they are being encouraged to do.
-* **Test it, and say what you tested.** Automated checks can find some problems, but the W3C says that they cannot determine accessibility and can only assist.<sup>27</sup> Say what you tested, such as "the text and background were measured in light and dark", and what is left for the team to test. Ask people with disabilities to try the real thing. No table can tell you what that will.
+* **Test it, and say what you tested.** Automated checks can find some problems, but the W3C says that they cannot determine accessibility and can only assist.<sup>27</sup> Say what you tested, such as "the text and background were measured in light and dark", and what is left for the team to test. The component's [documentation](documentation.md) is a good place for that, because people read it when they are choosing the component. Ask people with disabilities to try the real thing. No table can tell you what that will.
 
 ***
 
