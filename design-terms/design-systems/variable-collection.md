@@ -44,7 +44,7 @@ They also decide what switches together. A mode belongs to one collection, so ev
 
 The name matters too. When you choose a mode for a frame, you hover over the name of a collection and then pick one of its modes.<sup>3</sup> A collection called `color-themes` tells people what they are about to change. A collection called `Collection 1` does not.
 
-If you have a map of your [token structure](../design-tokens/token-structure.md), how your design decisions are organized and named, think of each section of the map as a collection. The [option tokens](../design-tokens/option-token.md), the full set of choices, can go in one. The values that change with a [theme](../theme.md), the styling decisions for a specific context such as a brand, can go in others. The tokens for [components](../component.md), the parts you reuse such as buttons, can go in one of their own. This is one way to do it, and Figma does not require it.
+If you have a map of your [token structure](../design-tokens/token-structure.md), how your design decisions are organized and named, think of each section of the map as a collection. The [option tokens](../design-tokens/option-token.md), the full set of choices, can go in one. The values that change with a [theme](../theme.md), the styling decisions for a specific context such as a [brand](../design-tokens/brand.md), can go in others. The tokens for [components](../component.md), the parts you reuse such as buttons, can go in one of their own. This is one way to do it, and Figma does not require it.
 
 Be careful when you tidy up. Deleting a collection also deletes every variable in it.<sup>4</sup>
 
@@ -69,7 +69,7 @@ Figma's own word is "collection". It is not the same as a group, which is a smal
 
 ### Related terms and mentions
 
-[Breakpoint](../design-tokens/breakpoint.md) · [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Mode](mode.md) · [Option token](../design-tokens/option-token.md) · [Scoping](scoping.md) · [Style](style.md) · [Theme](../theme.md) · [Token group](../design-tokens/token-group.md) · [Token structure](../design-tokens/token-structure.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Design systems](./)
+[Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Mode](mode.md) · [Option token](../design-tokens/option-token.md) · [Scoping](scoping.md) · [Style](style.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token group](../design-tokens/token-group.md) · [Token structure](../design-tokens/token-structure.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Design systems](./)
 
 ### Further reading
 

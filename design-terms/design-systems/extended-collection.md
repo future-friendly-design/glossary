@@ -44,7 +44,7 @@ You can only use it on some Figma plans. On 25 December 2026, Figma's help page 
 
 ### Why it matters in design systems
 
-Imagine a company with ten brands that share one [design system](../design-system.md). The buttons, the spacing and the greys are the same, and only the brand colour is different.
+Imagine a company with ten [brands](../design-tokens/brand.md) that share one [design system](../design-system.md). The buttons, the spacing and the greys are the same, and only the brand colour is different.
 
 One way to do this is with [modes](mode.md), sets of values you can switch between. Give each brand a mode in one collection, and it works. The trouble is that everybody sees everything. Someone who only ever works on brand A still has to scroll past the other nine.
 
@@ -80,7 +80,7 @@ Trying to add something new to an extended collection. The names, the modes and 
 
 ### Related terms and mentions
 
-[Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Brand](../design-tokens/brand.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

@@ -59,7 +59,7 @@ These token names come from Future Friendly UI, Sam Gordashko's design system. T
 | One token is taken off a button and a different one is put on, and the button looks the same | Yes | The code has to be changed to use the other name |
 | A layer inside a published button is renamed | Yes | The name was part of the agreement with code |
 
-The second row shows the benefit of [component-specific tokens](design-tokens/component-specific-token.md), which tell the system where and when to use your decision tokens. Whatever changes above them, such as a brand or a [theme](theme.md) (the styling decisions for a context), the name the developer uses stays the same.
+The second row shows the benefit of [component-specific tokens](design-tokens/component-specific-token.md), which tell the system where and when to use your decision tokens. Whatever changes above them, such as a [brand](design-tokens/brand.md) or another [theme](theme.md) (the styling decisions for a context), the name the developer uses stays the same.
 
 ### Also called
 
@@ -84,7 +84,7 @@ Tidying up names because you found a better way. It is easy to do. You read a go
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Design systems](design-systems/)
 
 ### Further reading
 

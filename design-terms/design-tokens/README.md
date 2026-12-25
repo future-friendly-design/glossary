@@ -122,6 +122,28 @@ Token flattening is when developers remove the groups from token names as they t
 
 
 
+#### Brands and theming
+
+These terms build on [Theme](../theme.md), the styling decisions for a specific context. They describe what can be switched, and what a brand brings with it.
+
+[**Theme dimension**](theme-dimension.md)
+
+A theme dimension is one of the switches in a design system's theming, such as which brand is active, light or dark mode, or density.
+
+[**Brand**](brand.md)
+
+In a design system, a brand is an optional theme that brings together the decisions that make a product look and feel unique.
+
+[**White-label**](white-label.md)
+
+A white-label design system is one that could work for any brand, with one set of components that you theme for every new client.
+
+[**Density**](density.md)
+
+Density is how tight or roomy the spacing in an interface is, which decides how much people can see at one time.
+
+
+
 #### What tokens describe
 
 These are some of the design decisions that tokens hold.
