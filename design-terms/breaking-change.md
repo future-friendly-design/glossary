@@ -46,7 +46,7 @@ Teams draw the line in different places, so what counts as a breaking change in 
 
 If a friend changes their phone number and doesn't tell you, your next call doesn't reach them. Nothing is wrong with your phone. The number you saved no longer leads anywhere. A breaking change does the same thing to code. It is an update that a person has to do some work for, or something stops working as it should.
 
-Say a [design system](design-system.md), the set of related systems that manage a team's design decisions, has a colour called `sky`, and somebody renames it `ocean`. The website still asks for `sky`. That name no longer leads anywhere, so the colour is gone from every page that used it, and a developer has to change the code on each one. That is a breaking change. If the name had stayed the same and only the shade had changed, the new shade could have arrived on its own.
+Say a [design system](design-system.md), the set of related systems that manage a team's design decisions, has a colour called `sky`, and somebody renames it `ocean`. The website still asks for `sky`. That name no longer leads anywhere, so the colour is gone from every page that used it, and a developer has to change the code on each one. That is a breaking change, and the connection between the name and everything that uses it is a [relationship](systems-thinking/relationship.md). If the name had stayed the same and only the shade had changed, the new shade could have arrived on its own.
 
 One design system can be used by many teams, so one breaking change can make work for all of them, often at a bad time. When a team knows what counts as a breaking change, it can avoid one that isn't needed. When one is worth it, the team can warn people first and plan the work with them.
 
@@ -102,7 +102,7 @@ When you have to make a breaking change, try this.
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Component](component.md) · [Decision token](design-tokens/decision-token.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Main component](design-systems/main-component.md) · [Relationship](systems-thinking/relationship.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
 
 ### Further reading
 

@@ -95,7 +95,7 @@ It is a choice, not a rule. If one component with all its versions works for you
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Variation](variation.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Relationship](../systems-thinking/relationship.md) · [Variant](variant.md) · [Variation](variation.md) · [Design systems](./)
 
 ### Further reading
 

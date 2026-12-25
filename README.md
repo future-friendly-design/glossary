@@ -27,10 +27,11 @@ The categories in this release:
 3. Typography
 4. Design tokens
 5. Design systems
-6. Font terms
-7. Internationalization & localization terms
-8. Text shaping & layout terms
-9. Text encoding & character terms
+6. Systems thinking
+7. Font terms
+8. Internationalization & localization terms
+9. Text shaping & layout terms
+10. Text encoding & character terms
 
 [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md) groups every entry under its category for navigation, with a few topic overviews listed under "Browse by topic".
 

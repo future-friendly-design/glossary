@@ -50,7 +50,7 @@ A token structure, also called token architecture, sorts the design tokens into 
 
 Sorting design tokens this way helps a design system in three ways.
 
-* **It can grow, which is called scaling.** A second brand arrives, and its colour is purple. For that brand, you tell `main-action` to take its colour from a purple, and every main button follows. Nobody has to rebuild a button. The same works for a new product, or for another [theme](../theme.md), which is the styling for a context such as dark mode.
+* **It can support more without the same amount of extra work, which is called [scaling](../systems-thinking/scaling.md).** A second brand arrives, and its colour is purple. For that brand, you tell `main-action` to take its colour from a purple, and every main button follows. Nobody has to rebuild a button. The same works for a new product, or for another [theme](../theme.md), which is the styling for a context such as dark mode.
 * **Software can do some of the work, which is called automation.** When `main-action` changes, a tool can read the new value and carry it from the design into the code, everywhere the website or app uses it. Nobody has to find and replace the colour by hand.
 * **People use it, which is called adoption.** When the [name](token-name.md) shows which tier a design token is in, people know which one to pick. `green-500` is a colour to choose from, and `main-action` is a choice your team has already made.
 
@@ -123,7 +123,7 @@ To try this with your own system, start here.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Scaling](../systems-thinking/scaling.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
 
 ### Further reading
 

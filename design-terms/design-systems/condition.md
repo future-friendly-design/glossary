@@ -83,11 +83,11 @@ These are from Future Friendly UI, Sam Gordashko's design system.
 | Validation state | Did it pass the check? | An input, a box you type in, can be `invalid` |
 | Interaction state | What is happening to it? | `rest` (nothing), `hover` (a pointer is over it), `active` (it is being pressed), `disabled` (it can't be used) |
 
-In a [naming pattern](../design-tokens/naming-pattern.md), the order of the parts in a name, the condition can have a place of its own, after the variation. When two are true together, we write the one that lasts longer first, and the interaction state last. For a menu that failed its check and is open, `invalid` comes before `open`.
+In a [naming pattern](../design-tokens/naming-pattern.md), the order of the parts in a name, the condition can have a place of its own, after the variation. When two are true together, we write the validation state first, then the selection state, and the interaction state last. Think of a select menu, a field that opens a list to choose from, that failed its check and is open. `invalid` comes before `open`, which is a selection state too, because the menu can close and the field is still invalid.
 
 * `form.checkbox.checked.hover.root.background-color` is the background of a checkbox that is checked, while a pointer is over it.
 * `form.input.invalid.hover.input-group.border` is the border of an input that failed a check, while a pointer is over it.
-* `form.input.hover.input-group.border` has only one condition. Nothing is wrong, so there is nothing to say about it.
+* `form.input.hover.input-group.border` has only one condition. No check has failed, so there is nothing to say about it.
 
 Another order can work too. Pick one, write it down and use it every time.
 

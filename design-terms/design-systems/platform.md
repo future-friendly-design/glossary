@@ -99,7 +99,7 @@ If you have more than one platform to think about, start here.
 ### Sources
 
 1. "On iOS, scrolling past the edge of a scrollable overscrolls with increasing resistance and snaps back." - Automatic platform adaptations, Flutter [https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations](https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations)
-2. "On Android, scrolling past the edge of a scrollable shows an overscroll glow indicator" - Automatic platform adaptations, Flutter [https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations](https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations)
+2. "On Android 11 and earlier, the visual elements display a glow effect." - Animate a scroll gesture, Android Developers [https://developer.android.com/develop/ui/views/touch-and-input/gestures/scroll](https://developer.android.com/develop/ui/views/touch-and-input/gestures/scroll)
 3. "the typography automatically defaults to the font family appropriate for the platform. Android uses the Roboto font. iOS uses the San Francisco font." - Automatic platform adaptations, Flutter [https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations](https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations)
 4. "React Web Components iOS Android Windows" - Develop, Fluent 2 Design System (Microsoft), the list under “Pick your platform” [https://fluent2.microsoft.design/get-started/develop](https://fluent2.microsoft.design/get-started/develop)
 5. "Fluent’s cohesive design language is carried through each platform-specific Fluent UI library" - Develop, Fluent 2 Design System (Microsoft) [https://fluent2.microsoft.design/get-started/develop](https://fluent2.microsoft.design/get-started/develop)

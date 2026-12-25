@@ -97,7 +97,7 @@ Here are some things to try.
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Theme](../theme.md) · [Wrapper](wrapper.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Relationship](../systems-thinking/relationship.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Theme](../theme.md) · [Wrapper](wrapper.md) · [Design systems](./)
 
 ### Further reading
 
