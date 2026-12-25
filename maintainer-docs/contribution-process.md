@@ -34,11 +34,11 @@ Until she does, treat them as how we work for now, not as decided.
 
 - Only a maintainer changes an entry's `status`.
 - Claude's sessions make no deliberate failures on GitHub (AGENTS.md).
-- The questions left open in [ADR 0025](../adr-decisions/0025-a-native-speaker-is-an-expert-on-their-language.md).
 
 These are open, with no answer to work from yet:
 
 - What makes a new term belong in the glossary.
+- The questions listed as open in [ADR 0025](../adr-decisions/0025-a-native-speaker-is-an-expert-on-their-language.md), on native speakers as a source.
 - Whether the code of conduct covers the whole Discord server, or only the glossary's channel.
 
 ## The steps
@@ -72,7 +72,7 @@ How soon we aim to reply is not decided yet, so do not promise a time.
 | --- | --- |
 | A pull request | Go to step 5 |
 | A correction with a source | Go to step 4 |
-| A correction with no source, from a native speaker, about their language | They are the expert, and may be the only source there is; go to step 4. See [ADR 0025](../adr-decisions/0025-a-native-speaker-is-an-expert-on-their-language.md) |
+| A correction with no source, from a native speaker, about their language | They are the expert, and may be the only source there is. Look for a written source as well, then ask Sam how to show the source on the page, because that is still open; then go to step 4. See [ADR 0025](../adr-decisions/0025-a-native-speaker-is-an-expert-on-their-language.md) |
 | A correction with no source, from anyone else | Take it seriously, look for a source, and ask one clear question if you need to; then go to step 4 |
 | A new term that belongs | Label it `enhancement`, and add `help wanted` if anyone could write it; then go to step 4 when someone is ready to |
 | A new term that does not belong | Explain why, kindly, and close it |

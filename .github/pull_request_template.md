@@ -3,6 +3,8 @@
 
 ## Where the facts can be checked
 
+A link, a book, or your own experience. If this is about a language or script, you can tell us how you know it, such as "I am a native speaker".
+
 
 ## Before you send it
 

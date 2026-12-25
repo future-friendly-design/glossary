@@ -36,7 +36,8 @@ body:
     id: language
     attributes:
       label: How do you know this language or script?
-      description: You can skip this. We count native speakers as experts on their language. This answer is public, like the rest of the form.
+      description: You can skip this, or choose more than one. We count native speakers and signers as experts on their language. This answer is public, like the rest of the form.
+      multiple: true
       options:
         - I am a native speaker or signer
         - I use it, but I am not a native speaker
