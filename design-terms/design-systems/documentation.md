@@ -83,7 +83,7 @@ Starting documentation and never keeping it up. Most of us have done it.<sup>3</
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Handoff](handoff.md) · [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md) · [Scoping](scoping.md) · [Source of truth](../source-of-truth.md) · [Token description](../design-tokens/token-description.md) · [Versioning](versioning.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Handoff](handoff.md) · [Scoping](scoping.md) · [Source of truth](../source-of-truth.md) · [Token description](../design-tokens/token-description.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 

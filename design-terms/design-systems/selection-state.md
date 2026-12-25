@@ -72,7 +72,7 @@ Your design file can use other names, as long as you and your developers know wh
 
 ### Common mistake
 
-Putting every combination in one long list. It starts with "hover". Then someone adds "hover selected" and "hover not selected", then the same for every other state, and soon the list is so long that nobody can find the one they need. It works, and it gets out of hand quickly. Keep selected as a setting of its own beside the interaction states, so each list stays short and you can combine them.
+Putting every combination in one long list. It starts with "hover". Then someone adds "hover selected" and "hover not selected", then the same for every other state, and soon the list is so long that nobody can find the one they need. It works, and it gets out of hand quickly. A way around it is to keep selected as a setting of its own beside the interaction states. Each list stays short, you can combine them, and it is closer to how code works.
 
 ### In practice
 

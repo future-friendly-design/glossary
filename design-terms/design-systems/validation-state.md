@@ -71,7 +71,7 @@ It is also closer to code. WAI-ARIA, the W3C specification for describing contro
 
 ### Common mistake
 
-Remembering only the interaction states. They are the ones everybody thinks of, so validation gets added to the same list as `hover` and `disabled`, if it gets added at all. Then a field can be invalid or hovered, but not both, even though people point at an invalid field all the time. Give validation a setting of its own.
+Remembering only the interaction states. They are the ones everybody thinks of, so validation gets added to the same list as `hover` and `disabled`, if it gets added at all. Then a field can be invalid or hovered, but not both, even though people point at an invalid field all the time. One way around it is to give validation a setting of its own.
 
 ### In practice
 

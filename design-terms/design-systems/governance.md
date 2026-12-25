@@ -35,7 +35,7 @@ license: CC-BY-4.0
 
 Governance is how a team decides who can change a design system, and how each change is asked for, approved and shared.
 
-A [design system](../design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, belongs to many people, and sooner or later two of them will want different things from it. Governance is the agreement about what happens then. It covers the whole life of a part: how a new one gets in, how it is numbered when it changes ([versioning](versioning.md)), and how it is retired ([deprecation](deprecation.md)). It can be a page of rules at a large company, or three sentences that a small team agreed on.
+A [design system](../design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, belongs to many people, and sooner or later two of them will want different things from it. Governance is the agreement about what happens then. It covers the whole life of a part: how a new one gets in, how changes to it are numbered ([versioning](versioning.md)), and how it is retired ([deprecation](deprecation.md)). It can be a page of rules at a large company, or three sentences that a small team agreed on.
 
 ### Why it matters in design systems
 
@@ -81,7 +81,7 @@ Governance is not the same as recording decisions. An [architecture decision rec
 
 ### Common mistake
 
-Letting the HIPPO decide. That is the highest paid person's opinion. You finally get everybody into one room, and it is meant to feel collaborative. Then someone senior speaks, and everyone agrees with them, even if they are wrong. Give people quiet time to write down their own ideas first. Then look for what repeats, talk about it, and vote.
+Letting the HIPPO decide. That is the highest paid person's opinion. You finally get everybody into one room, and it is meant to feel collaborative. Then someone senior speaks, and everyone agrees with them, even if they are wrong. Something to try is giving people quiet time to write down their own ideas first. Then look for what repeats, talk about it, and vote.
 
 ### In practice
 
