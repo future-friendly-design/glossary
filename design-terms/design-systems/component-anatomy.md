@@ -87,7 +87,7 @@ Listing the styling when you were asked for the parts. "Colour, spacing, border,
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Validation state](validation-state.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Validation state](validation-state.md) · [Design systems](./)
 
 ### Further reading
 

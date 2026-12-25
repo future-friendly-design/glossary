@@ -37,9 +37,9 @@ A colour code such as `#202020` tells a computer which colour to show, but it te
 
 This is the tier that gets shared with cross-functional team members, meaning the people in other roles who work with the design, such as product and marketing. These are the tokens most people use, so the names have to be friendly to the way those people work.
 
-A decision token could be applied to anything. Anytime you need something that looks and feels like the brand, you can use it.
+A decision token could be applied to anything. Anytime you need something that looks and feels like the [brand](brand.md), you can use it.
 
-This is also where [theming](../theme.md) happens. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in one brand it references a blue while in another brand it references a green. The name stays the same, but the value changes, and that is what lets the code switch themes.
+[Theming](../theme.md) happens here too. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in light mode it references a dark blue while in dark mode it references a light blue. The name stays the same, but the value changes, and that is what lets the code switch themes.
 
 In the paint store story on [Token structure](token-structure.md), decision tokens are the paint swatches you mark with a heart and a star.
 
@@ -77,14 +77,14 @@ The other version of this is a name that only makes sense to the person who wrot
 ### In practice
 
 * **Keep the list small.** Give designers a small range of things they can use. A short list of clear choices is easier to pick from than every colour in the system.
-* **Make your themes switch here.** Light mode can take step 500 of a [scale](scale.md) while dark mode takes step 300, under the same token name, so nothing that uses the token has to change.
+* **Make your modes switch here.** Light mode can take step 500 of a [scale](scale.md) while dark mode takes step 300, under the same token name, so nothing that uses the token has to change.
 * **Ask the people who will use the names.** Work with cross-functional team members to figure out what to call these things in the middle, so it makes sense to everyone else.
 
 ***
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md) · [Design tokens](./)
 
 ### Further reading
 

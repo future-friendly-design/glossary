@@ -46,6 +46,32 @@ The token description is an optional part of a design token, a set of mini instr
 
 
 
+#### How names are written
+
+Three sets of rules work together to make a name. The naming convention is about the words, the naming pattern is about their order, and the syntax is about the formatting. Separators and casing are parts of the syntax.
+
+[**Naming convention**](naming-convention.md)
+
+Naming convention defines the semantic rules and vocabulary choices that ensure names are meaningful, consistent, and aligned with design intent across the system.
+
+[**Naming pattern**](naming-pattern.md)
+
+A naming pattern is the structural template that defines how different parts combine to create a complete name in a consistent, repeatable order.
+
+[**Syntax**](syntax.md)
+
+Syntax defines the technical formatting rules for how names are written and structured in a system.
+
+[**Separator**](separator.md)
+
+A separator is a character used to divide words in multi-word names for readability.
+
+[**Casing**](casing.md)
+
+Casing is the part of syntax that sets how capital and small letters are used in a name, and how its words are joined.
+
+
+
 #### The three tiers
 
 A token structure is usually described as three tiers, with information flowing from the first to the last.
@@ -93,6 +119,28 @@ A scale represents a range of design decisions, organized and named to communica
 [**Token flattening**](token-flattening.md)
 
 Token flattening is when developers remove the groups from token names as they transform tokens, based on their programming needs and preferences.
+
+
+
+#### Brands and theming
+
+These terms build on [Theme](../theme.md), the styling decisions for a specific context. They describe what can be switched, and what a brand brings with it.
+
+[**Theme dimension**](theme-dimension.md)
+
+A theme dimension is one of the switches in a design system's theming, such as which brand is active, light or dark mode, or density.
+
+[**Brand**](brand.md)
+
+In a design system, a brand is an optional theme that brings together the decisions that make a product look and feel unique.
+
+[**White-label**](white-label.md)
+
+A white-label design system is one that could work for any brand, with one set of components that you theme for every new client.
+
+[**Density**](density.md)
+
+Density is how tight or roomy the spacing in an interface is, which decides how much people can see at one time.
 
 
 

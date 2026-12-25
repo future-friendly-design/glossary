@@ -40,7 +40,7 @@ To transform a [design token](../design-token.md), which is a design decision wr
 
 The name you agreed on in a design file is often not quite the name a developer types. All token names are modified during the transformation stage, according to what the engineers prefer.<sup>2</sup> That is normal, and these changes are easy for engineers to make with a few lines of code.
 
-Common changes are to the casing and punctuation, and flattening to remove groups.<sup>3</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
+Common changes are to the [casing](casing.md) and punctuation, and flattening to remove groups.<sup>3</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
 
 In the [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, [translation tools](style-dictionary.md) (the programs that turn tokens into code) are advised to build names from each token's path, because a path is unique within a file.<sup>4</sup> A path is all the group names and then the token's name. The format does not give a rule for how to join those parts into a name for code.
 
@@ -67,13 +67,13 @@ Flattening changes names. Replacing a [reference](alias-token.md) with the [valu
 
 ### Common mistake
 
-Trusting that names which are different in your file will stay different in code. Names have to be unique after flattening, across every kind of token, so naming patterns must prevent collisions, meaning two tokens ending up with one name. Say one token on a [scale](scale.md) is called `15` and another is called `1-5`. If the transformation drops the hyphen, both are `15`.
+Trusting that names which are different in your file will stay different in code. Names have to be unique after flattening, across every kind of token, so [naming patterns](naming-pattern.md) must prevent collisions, meaning two tokens ending up with one name. Say one token on a [scale](scale.md) is called `15` and another is called `1-5`. If the transformation drops the hyphen, both are `15`.
 
 Capital letters can do the same. Token names that differ only in casing are likely to produce identical, unwanted duplicates.<sup>8</sup> The format allows tools to warn you about this, but does not require it.<sup>9</sup>
 
 ### In practice
 
-* **Ask your developers what their tool changes.** Find out which separators and casing it keeps, so you know what your names will look like in code.
+* **Ask your developers what their tool changes.** Find out which [separators](separator.md) and casing it keeps, so you know what your names will look like in code.
 * **Check for collisions after transformation.** Look at the list of names that comes out, not only the one that went in, because that is where two names become one.
 * **Don't rely on one small difference.** If only a capital letter, a hyphen or a period tells two names apart, change one of them.
 
@@ -81,7 +81,7 @@ Capital letters can do the same. Token names that differ only in casing are like
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Scale](scale.md) · [Style Dictionary](style-dictionary.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Casing](casing.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

@@ -55,7 +55,7 @@ The answers do not need to be complicated. They need to be written down where pe
 One team looks after the design system for a whole company. A second team builds on top of it, and it needs a softer border that the system does not have.
 
 1. The second team keeps using what works. Its colours still come from the shared system, which stays the [source of truth](../source-of-truth.md), the place everyone trusts for the current version.
-2. Where it needs something different, it adds a border of its own that references the shared brand colour. Nothing in the shared system changes.
+2. Where it needs something different, it adds a border of its own that references the shared [brand](../design-tokens/brand.md) colour. Nothing in the shared system changes.
 3. It tries the border out in real work.
 4. Later, both teams look at it together. If others need it, it moves into the shared system. If it only makes sense for this one product, it stays where it is. Brad Frost calls a one-off like that a snowflake.<sup>3</sup>
 
@@ -95,7 +95,7 @@ Letting the HIPPO decide. That is the highest paid person's opinion. You finally
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md) · [Design systems](./)
+[Architecture decision record](../architecture-decision-record.md) · [Brand](../design-tokens/brand.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 
