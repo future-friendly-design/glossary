@@ -72,7 +72,7 @@ Figma: style, or by its kind: color style, text style, effect style, layout guid
 
 ### Common mistake
 
-Expecting a style in Figma to match the code, most of all a text style. A text style looks like one thing in Figma, but in code its parts are separate properties, and Figma's settings do not line up with them one for one. A style called `Heading 1` does not make the text a heading on a web page either. That is a separate choice a developer makes, and it matters to [people who use a screen reader](accessibility.md), software that reads a page aloud. Share the style's name and the values inside it, and say what the text is for.
+Expecting one kind of style, the text style, to match the code. A text style looks like one thing in Figma, but in code its parts are separate properties, and Figma's settings do not line up with them one for one. A style called `Heading 1` does not make the text a heading on a web page either. That is a separate choice a developer makes, and it matters to [people who use a screen reader](accessibility.md), software that reads a page aloud. Share the style's name and the values inside it, and say what the text is for.
 
 ### In practice
 
