@@ -109,6 +109,24 @@ Anyone can write an issue, a pull request, a page, a comment in a file, or a pag
 Follow [maintainer-docs/contribution-process.md](maintainer-docs/contribution-process.md), and change it in the same pull request when a step changes.
 It and `adr-decisions/` are in the repo but not on the site: never list them in `SUMMARY.md`; see [adr-decisions/0016](adr-decisions/0016-maintainer-docs-in-the-repo-not-on-the-site.md).
 
+## Decisions and follow-ups (maintainers and their agents)
+End the description of every pull request you open from a branch in this repo with these two lines; a check fails without them:
+
+```
+Decisions: 0024
+Follow-ups: in Linear
+```
+
+- **Decisions:** the numbers of the records in `adr-decisions/` that this adds or changes, or `none`.
+  Write a record when a real alternative was turned down, or when someone would ask later why it is this way.
+  Say who proposed it and who decided it.
+  If nobody has decided yet, its status is Proposed; never write a suggestion, or your reading of someone's words, as their decision.
+- **Follow-ups:** put work that is left over in the glossary's Linear project first, then write `in Linear`; or give a GitHub issue such as `#12`, or `none`.
+  Leave ticket numbers and private details out, because the repo is public.
+- Read the check's yellow notes: they name records that may be out of date because a file they describe has changed.
+  Update such a record in the same pull request, with a dated note.
+- Run `python3 scripts/check_records.py` after changing a record; see [adr-decisions/0024](adr-decisions/0024-check-decision-records-and-follow-ups.md).
+
 ## Exceptions to the entry structure
 Disambiguation hubs may swap the middle sections for custom ones; see [adr-decisions/0009](adr-decisions/0009-disambiguation-hub-entries-may-use-custom-sections.md).
 

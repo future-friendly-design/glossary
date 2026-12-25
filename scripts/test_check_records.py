@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Tests for check_records.py. Run: python3 scripts/test_check_records.py"""
+import os
+import sys
+import tempfile
+
+import check_records as c
+
+GOOD = "# 0001. A thing\n\n**Status:** Accepted\n**Last updated:** 2026-12-25\n\n### Documented in:\n`kept.md`; [two](0002-two.md).\n"
+TWO = "# 0002. Two\n\n**Status:** Accepted\n**Last updated:** 2026-12-25\n\nSee [one](0001-one.md).\n\n### Documented in:\nThis record.\n"
+INDEX = "- [0001. A thing](0001-one.md)\n- [0002. Two](0002-two.md)\n"
+
+
+def problems(one=GOOD, two=TWO, index=INDEX, extra=None):
+    with tempfile.TemporaryDirectory() as d:
+        os.mkdir(f"{d}/adr-decisions")
+        files = {"kept.md": "", "adr-decisions/README.md": index, "adr-decisions/0001-one.md": one, "adr-decisions/0002-two.md": two}
+        for path, text in {**files, **(extra or {})}.items():
+            with open(f"{d}/{path}", "w", encoding="utf-8") as f:
+                f.write(text)
+        return "\n".join(c.check_folder(d)[0])
+
+
+CASES = [  # what is tested, the result, words expected in it ("" means no problem)
+    ("two good records", problems(), ""),
+    ("not in the list", problems(index="- [0002. Two](0002-two.md)\n"), "list \"- [0001. A thing]"),
+    ("listed under an old title", problems(index=INDEX.replace("A thing", "Old")), "list \"- [0001. A thing]"),
+    ("number used twice", problems(extra={"adr-decisions/0002-again.md": TWO}), "already used"),
+    ("heading has another number", problems(one=GOOD.replace("# 0001", "# 0003")), "start it with the heading"),
+    ("no such status", problems(one=GOOD.replace("Accepted", "Done")), "give it a status"),
+    ("impossible date", problems(one=GOOD.replace("12-25", "02-30")), "\"Last updated\" date"),
+    ("names a file that is gone", problems(one=GOOD.replace("kept.md", "gone.md")), "gone.md, which does not exist"),
+    ("no Documented in", problems(one=GOOD.replace("### Documented in:", "")), "add a \"### Documented in:\""),
+    ("superseded, linked both ways", problems(one=GOOD.replace("Accepted", "Superseded by [0002](0002-two.md)").replace("kept", "gone")), ""),
+    ("superseded with no link", problems(one=GOOD.replace("Accepted", "Superseded")), "link the record that supersedes it"),
+    ("superseded, no link back", problems(one=GOOD.replace("Accepted", "Superseded by [0002](0002-two.md)"), two=TWO.replace("0001-one.md", "x")), "link back"),
+    ("both lines", "\n".join(c.check_description("Text\r\n\r\nDecisions: 0024, 0009\r\nFollow-ups: in Linear\r\n", {"0009", "0024"})), ""),
+    ("both none, in bold", "\n".join(c.check_description("**Decisions:** none\n**Follow-ups:** none", set())), ""),
+    ("empty description", "\n".join(c.check_description("", set())), "\"Decisions:\""),
+    ("no follow-ups", "\n".join(c.check_description("Decisions: none", set())), "\"Follow-ups:\""),
+    ("empty value", "\n".join(c.check_description("Decisions:\nFollow-ups: none", set())), "\"Decisions:\""),
+    ("unknown record", "\n".join(c.check_description("Decisions: 0099\nFollow-ups: #12", {"0024"})), "no such record"),
+    ("vague follow-ups", "\n".join(c.check_description("Decisions: none\nFollow-ups: later", set())), "should say in Linear"),
+    ("a named file changed", "\n".join(c.outdated_notes({"a/0001.md": {"x.py"}}, {"x.py"})), "a/0001.md"),
+    ("changed together", "\n".join(c.outdated_notes({"a/0001.md": {"x.py"}}, {"x.py", "a/0001.md"})), ""),
+]
+bad = [(name, want, got) for name, got, want in CASES if (got != "" if want == "" else want not in got)]
+for name, want, got in bad:
+    print(f"FAILED {name}: expected {want or 'no problem'!r}, got {got!r}")
+print(f"{len(CASES)} cases, {len(bad)} failed")
+sys.exit(bool(bad))
