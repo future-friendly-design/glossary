@@ -72,11 +72,11 @@ Your design file can use other names, as long as you and your developers know wh
 
 ### Common mistake
 
-Using one word for two things. "Pressed" can mean that a finger is on the button right now, or that a toggle button is switched on. "Active" can mean held down, or the page you are on. Nielsen Norman Group explains the selected state in its article about buttons for this reason: it gets confused with the pressed state.<sup>6</sup> When both meanings meet in one component, nobody can tell which one a name is asking for. Give each word one job.
+Putting every combination in one long list. It starts with "hover". Then someone adds "hover selected" and "hover not selected", then the same for every other state, and soon the list is so long that nobody can find the one they need. It works, and it gets out of hand quickly. Keep selected as a setting of its own beside the interaction states, so each list stays short and you can combine them.
 
 ### In practice
 
-* **Make selected a separate setting.** It keeps the list of interaction states short, and it is closer to how code works.
+* **Give each word one job.** "Pressed" can mean that a finger is on the button right now, or that a toggle button is switched on. "Active" can mean held down, or the page you are on. Nielsen Norman Group includes the selected state in its article about buttons because it sometimes gets confused with the pressed state.<sup>6</sup> One way to avoid that is to save each word for one meaning and write down which.
 * **Design both sides.** "Off" is a state as well. Give it a name, such as `not-selected`, so nobody has to guess whether it was forgotten.
 * **Do not rely on colour alone.** This is a requirement of the Web Content Accessibility Guidelines (WCAG) 2.2, at Level A.<sup>7</sup> A check mark, a line under the current tab or a switch that moves to the other side says it without colour. At Level AA, the mark also has to stand out from the colours next to it, unless the control is disabled.<sup>8</sup> That second requirement does not ask the on and off colours to reach a set contrast with each other when they are not side by side.<sup>9</sup> [Accessibility](accessibility.md) has the numbers.
 

@@ -97,7 +97,7 @@ If the framework your developers use, the ready-made code they build on, already
 
 Putting focus in the same list as the other states: rest, hover, focused, pressed, disabled. Focus means that the keyboard is on this component right now, and a focus indicator is the visible outline that shows it. Someone can press Tab to reach a button while their mouse is sitting on top of it, so it is focused and hovered together. You can press it while it is focused too. If focus is one more item in the list, you can only choose one of them.
 
-Make it a separate on or off setting instead, so it combines with the others. That is closer to code, where `:focus-visible` applies whenever the browser decides that focus should be shown.<sup>7</sup> The web's accessibility standard requires, at Level AA, that the focus indicator can be seen, and [Accessibility](accessibility.md), the page about making things that people with disabilities can use, has the details.
+A way around it is to make focus a separate on or off setting, so it combines with the others. That is closer to code, where `:focus-visible` applies whenever the browser decides that focus should be shown.<sup>7</sup> The web's accessibility standard requires, at Level AA, that the focus indicator can be seen, and [Accessibility](accessibility.md), the page about making things that people with disabilities can use, has the details.
 
 ### In practice
 

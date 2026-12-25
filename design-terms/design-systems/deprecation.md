@@ -71,13 +71,9 @@ Sunsetting and retiring are used for the same idea, and often for the whole path
 
 Some teams add a step before. Atlassian's design system has a phase for features that are being considered for deprecation,<sup>5</sup> and one for features that will be removed after a set period, with a recommended replacement.<sup>6</sup>
 
-### Common mistake
-
-Adding the label and stopping there. "Deprecated" tells people what not to use. It does not tell them what to use, or how long they have. A mark with no replacement leaves people with a warning and no way to act on it, so they carry on as before.
-
 ### In practice
 
-* **Answer three questions in the same place.** What replaces it, why, and when will it be removed? Put the answers in the component's description, where people will see them when they are about to use it.
+* **Answer three questions in the same place.** "Deprecated" tells people what not to use. They also need to know what replaces it, why, and when it will be removed. Put the answers in the component's description, where people will see them when they are about to use it.
 * **Make it easy to see in the library.** Move the old components into a frame or a page of their own with "deprecated" in the name. A light red background helps you to notice them, and the word helps everyone, including people who do not see the red.
 * **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>7</sup> [Versioning](versioning.md) explains the numbers.
 * **Finish the job.** Decide who checks that nothing uses the old part, and then remove it. A library full of things that were deprecated years ago is as confusing as one with no marks at all.

@@ -87,7 +87,7 @@ Letting the HIPPO decide. That is the highest paid person's opinion. You finally
 
 * **Start from what you have.** Make a list of how things are today, what is working and what is not. It is easier to agree on a change when everyone is looking at the same thing.
 * **Try it small, and set a date to look again.** Everybody is guessing until they start. Agree on something small to test, and on when you will come back to it. Expect to get only part of it right.
-* **Have a way to settle a tie.** When two answers are equally good, choose the one that is closer to the code.
+* **Have a way to settle a tie.** One that you can try: when two answers are equally good, choose the one that is closer to the code.
 * **Put a check before the release.** Let someone else see what was added and what was removed before it reaches everyone. Limit who can edit and publish the shared [component library](component-library.md) to the people who look after it, and tell everyone else how to ask.
 * **Make it your own.** There is no single right way to do this. Brad Frost says the same of his process: it has to fit your organization.<sup>8</sup>
 

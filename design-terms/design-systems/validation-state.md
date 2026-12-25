@@ -71,10 +71,11 @@ It is also closer to code. WAI-ARIA, the W3C specification for describing contro
 
 ### Common mistake
 
-Turning the border red and stopping there. The person can see that something is wrong, but not what, and someone who cannot see the red may not notice at all. The Web Content Accessibility Guidelines (WCAG) 2.2 require, at Level A, that the item with the error is identified and that the error is described in text.<sup>6</sup> At Level AA, when a way to fix it is known, the page has to suggest it, unless that would harm security or the purpose of the content.<sup>7</sup> The GOV.UK Design System gives the same idea as plain advice for writing the message: explain what went wrong and how to fix it.<sup>8</sup> "Enter a full email address" is more help than "Invalid".
+Remembering only the interaction states. They are the ones everybody thinks of, so validation gets added to the same list as `hover` and `disabled`, if it gets added at all. Then a field can be invalid or hovered, but not both, even though people point at an invalid field all the time. Give validation a setting of its own.
 
 ### In practice
 
+* **Write the message, not only the colour.** A red border shows that something is wrong, but not what, and someone who cannot see the red may not notice it. The Web Content Accessibility Guidelines (WCAG) 2.2 require, at Level A, that the item with the error is identified and that the error is described in text.<sup>6</sup> At Level AA, when a way to fix it is known, the page has to suggest it, unless that would harm security or the purpose of the content.<sup>7</sup> The GOV.UK Design System gives the same idea as plain advice for writing the message: explain what went wrong and how to fix it.<sup>8</sup> "Enter a full email address" is more help than "Invalid".
 * **Learn what comes back.** Ask your developers which results the system can return, and when the check runs. Then name the states to match.
 * **Keep what the person typed.** The GOV.UK Design System advises against clearing the fields when the error message appears.<sup>9</sup>
 * **Leave out what cannot happen.** Most fields that have just failed a check are not also disabled, because the person needs to fix them. There are exceptions, such as an account that is locked after too many tries. The [state matrix](interaction-state.md#the-state-matrix) helps you find them.

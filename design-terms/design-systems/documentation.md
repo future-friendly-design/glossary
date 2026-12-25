@@ -67,15 +67,16 @@ Most people say docs. Some teams say guidelines, or call the whole website "the 
 
 ### Common mistake
 
-Making a second copy of a decision and calling it documentation. A page lists the hex code of every colour, someone changes a colour in the tokens, and now the page is wrong. Nobody meant to mislead anyone, but people stop trusting the page. Update the [source of truth](../source-of-truth.md), the place your team trusts for the current version, and let the page take its values from there where it can. Then use the page for what the source cannot say, such as when to choose one option over another.
+Starting documentation and never keeping it up. Most of us have done it.<sup>3</sup> It begins with energy and good intentions, then the system changes, and one day a page says something that is no longer true. After that happens a few times, people stop looking and go back to asking each other. A short page that is right is worth more than a long one that used to be.
 
 ### In practice
 
+* **Write each value once.** If a page repeats the colour codes, it goes out of date the next time someone changes a colour. Take values from the [source of truth](../source-of-truth.md), the place your team trusts for the current version, where you can. Use the page for what the source cannot say, such as when to choose one option over another.
 * **Meet people where they work.** Ask where your users touch the system: the design file, the code, the content tool, the website. Put a short answer there, with a link to the full one.
 * **Keep one full version outside the design file.** Notes in a design tool are helpful. As a team grows, information gets harder to find, and one place to search matters more.
-* **Say what is not covered.** Nielsen Norman Group suggests that the documentation of each component shows clearly where the system's responsibility ends and the team's begins.<sup>3</sup> [Accessibility](accessibility.md), which is about whether people with disabilities can use what you make, is a good place to start.
+* **Say what is not covered.** Nielsen Norman Group suggests that the documentation of each component shows clearly where the system's responsibility ends and the team's begins.<sup>4</sup> [Accessibility](accessibility.md), which is about whether people with disabilities can use what you make, is a good place to start.
 * **Write down the other names.** Someone may search for "pill" when your system calls it a chip. Put both words in the component's description, and show an example of what you mean by it. People and AI agents both look there.
-* **Know which kind of page you are writing.** Diátaxis, a method for organizing documentation, separates tutorials, how-to guides, technical reference and explanation.<sup>4</sup> A page that tries to be all four is hard to use for any of them.
+* **Know which kind of page you are writing.** Diátaxis, a method for organizing documentation, separates tutorials, how-to guides, technical reference and explanation.<sup>5</sup> A page that tries to be all four is hard to use for any of them.
 * **Date it, and give it an owner.** A date tells the reader whether the page is older than the change they are asking about. An owner is someone to tell when it is wrong.
 
 ***
@@ -93,5 +94,6 @@ Making a second copy of a decision and calling it documentation. A page lists th
 
 1. "Your component documentation (that shows the how)" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 2. "That allows you to create UI library usage guidelines, design system sites, and more." - How to document components, Storybook [https://storybook.js.org/docs/writing-docs](https://storybook.js.org/docs/writing-docs)
-3. "Each component's documentation should draw that line explicitly" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
-4. "Diátaxis identifies four distinct needs, and four corresponding forms of documentation - tutorials, how-to guides, technical reference and explanation." - Diátaxis [https://diataxis.fr/](https://diataxis.fr/)
+3. "we've all started documentation that we never kept up with." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+4. "Each component's documentation should draw that line explicitly" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
+5. "Diátaxis identifies four distinct needs, and four corresponding forms of documentation - tutorials, how-to guides, technical reference and explanation." - Diátaxis [https://diataxis.fr/](https://diataxis.fr/)
