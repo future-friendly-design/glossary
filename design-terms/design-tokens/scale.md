@@ -10,11 +10,14 @@ level: foundational
 depth: deep
 summary: "A scale represents a range of design decisions, organized and named to communicate a progressional relationship."
 related:
+  - scaling
   - design-token
   - option-token
   - decision-token
   - token-name
 child_of: design-token
+contrasts_with:
+  - scaling
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25
@@ -126,7 +129,7 @@ To try this in your own system, start here.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Governance](../design-systems/governance.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Governance](../design-systems/governance.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scaling](../systems-thinking/scaling.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

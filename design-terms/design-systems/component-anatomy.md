@@ -38,7 +38,7 @@ license: CC-BY-4.0
 
 Component anatomy is the parts that live inside a component and how we understand the relationships between them.
 
-A [design system](../design-system.md) is a system made of smaller systems, and a [component](../component.md), a reusable piece of an interface such as a button, is one of them. Anatomy is a word for the parts of a body and how they connect. When you zoom in on a component, you see its parts in the same way. Components are made from the same few kinds of parts. In a design file, there is always a container, a box that holds the rest, even when you can't see it. There is often text. Sometimes there are icons or other drawn shapes, and there can be motion. These parts are also known as [design elements](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
+A [design system](../design-system.md) is a [system](../systems-thinking/system.md) made of smaller systems, and a [component](../component.md), a reusable piece of an interface such as a button, is one of them. Anatomy is a word for the parts of a body and how they connect. When you zoom in on a component, you see its parts in the same way. Components are made from the same few kinds of parts. In a design file, there is always a container, a box that holds the rest, even when you can't see it. There is often text. Sometimes there are icons or other drawn shapes, and there can be motion. These parts are also known as [design elements](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
 
 ### Why it matters in design systems
 
@@ -108,7 +108,7 @@ If your code library already has names for the parts, you can start from those.
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Validation state](validation-state.md) · [Wrapper](wrapper.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [System](../systems-thinking/system.md) · [Validation state](validation-state.md) · [Wrapper](wrapper.md) · [Design systems](./)
 
 ### Further reading
 

@@ -91,7 +91,7 @@ When you try this, keep two things in mind.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Option token](../design-tokens/option-token.md) · [Style](style.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Option token](../design-tokens/option-token.md) · [Style](style.md) · [System boundary](../systems-thinking/system-boundary.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

@@ -108,7 +108,7 @@ To set up your own way of deciding, try this.
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Scale](../design-tokens/scale.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md) · [Design systems](./)
+[Architecture decision record](../architecture-decision-record.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Scale](../design-tokens/scale.md) · [Scaling](../systems-thinking/scaling.md) · [Source of truth](../source-of-truth.md) · [System boundary](../systems-thinking/system-boundary.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 
