@@ -59,5 +59,5 @@ Language and country pickers are often built from English names, which quietly t
 
 ### Sources
 
-1. "An endonym or autonym is a common, self-chosen, native name of a group of people, an individual person of that group, a geographical place, a language or a dialect." [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
+1. "An endonym or autonym is a common, self-chosen, native name for a group of people, an individual person of that group, a geographical place, a language or a dialect." [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
 2. An exonym is "a foreign-established, non-native name" for a group of people, a place, a language, or a dialect. [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)

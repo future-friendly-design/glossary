@@ -33,11 +33,11 @@ Glottolog is a free online catalogue of the world's languages, families, and dia
 
 ### Why it matters in design systems
 
-Glottolog is an open-access, versioned catalogue of languoids (families, [languages](language.md), and [dialects](dialect.md)), assigning each a unique glottocode and arranging them in a genealogical tree based on historical-comparative research.<sup>1</sup> It also carries a large bibliographic database of grammars, dictionaries, and word lists, with unusually good coverage of lesser-known languages. For product and [localization](../../programming-terms/internationalization-and-localization/localization.md) work its value is being free and citable: where [Ethnologue](ethnologue.md) sits behind a paywall, Glottolog gives an openly linkable identifier for a language, including small languages that two-letter codes and consumer tools ignore. A glottocode identifies a languoid; it is not itself a [script](../writing-systems-and-scripts/script.md) or a [locale](../../programming-terms/internationalization-and-localization/locale.md), so it answers "which language," not "how to render or format it."
+Glottolog is an open-access, versioned catalogue of languoids (families, [languages](language.md), and [dialects](dialect.md)), assigning each a unique glottocode and arranging them in a genealogical tree based on historical-comparative research.<sup>1</sup><sup>2</sup> It also carries a large bibliographic database of grammars, dictionaries, and word lists, with unusually good coverage of lesser-known languages.<sup>3</sup> For product and [localization](../../programming-terms/internationalization-and-localization/localization.md) work its value is being free and citable: where [Ethnologue](ethnologue.md) sits behind a paywall, Glottolog gives an openly linkable identifier for a language, including small languages that two-letter codes and consumer tools ignore. A glottocode identifies a languoid; it is not itself a [script](../writing-systems-and-scripts/script.md) or a [locale](../../programming-terms/internationalization-and-localization/locale.md), so it answers "which language," not "how to render or format it."
 
 ### Example
 
-The English language carries the glottocode `stan1293`, a stable identifier others can cite to point to the exact same entry rather than relying on an ambiguous name.<sup>2</sup>
+The English language carries the glottocode `stan1293`, a stable identifier others can cite to point to the exact same entry rather than relying on an ambiguous name.<sup>4</sup>
 
 ***
 
@@ -51,5 +51,7 @@ The English language carries the glottocode `stan1293`, a stable identifier othe
 
 ### Sources
 
-1. Glottolog is "an open-access online bibliographic database of the world's languages," assigning each languoid a Glottocode alongside its genealogical classification. [Glottolog (Wikipedia)](https://en.wikipedia.org/wiki/Glottolog)
-2. The glottocode `stan1293` identifies the English language (ISO 639-3 `eng`). [Glottolog: stan1293](https://glottolog.org/resource/languoid/id/stan1293)
+1. "It assigns a unique and stable identifier (the Glottocode) to (in principle) all languoids, i.e. all families, languages, and dialects." "The languoids are organized via a genealogical classification (the Glottolog tree) that is based on available historical-comparative research". [Glottolog](https://glottolog.org/)
+2. "Glottolog 5.4 edited by Hammarström, Harald & Forkel, Robert & Haspelmath, Martin & Bank, Sebastian is licensed under a Creative Commons Attribution 4.0 International License." [About Glottolog](https://glottolog.org/about)
+3. The References section is "a comprehensive collection of bibliographical data for the world's lesser known languages", with "descriptive works such as grammars, dictionaries, word lists, texts etc." [Glottolog](https://glottolog.org/)
+4. The glottocode `stan1293` identifies the English language (ISO 639-3 `eng`). [Glottolog: stan1293](https://glottolog.org/resource/languoid/id/stan1293)

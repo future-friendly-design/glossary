@@ -55,5 +55,5 @@ For someone raised speaking Spanish at home, Spanish is their L1, whatever other
 
 ### Sources
 
-1. A first language (L1) is "the first language a person has been exposed to from birth or within the critical period"; the terms L1, native language, and mother tongue are used synonymously. [First language (Wikipedia)](https://en.wikipedia.org/wiki/First_language)
-2. Ethnologue reports that it attempts "to distinguish first-language (L1) users from second-language (L2) users" when giving a language's user population. [Ethnologue: Methodology](https://www.ethnologue.com/methodology/)
+1. "A first language (L1), native language, native tongue, or mother tongue is a language a person has been exposed to and acquired from birth or within the critical period." [First language (Wikipedia)](https://en.wikipedia.org/wiki/First_language)
+2. Ethnologue's 2026 figures count first-language (L1) and second-language (L2) speakers separately, in millions: English 372 L1 and 1,121 L2; Mandarin Chinese 988 L1 and 194 L2; Modern Standard Arabic 0 L1 and 335 L2. [List of languages by total number of speakers (Wikipedia)](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers)

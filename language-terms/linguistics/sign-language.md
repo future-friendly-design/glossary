@@ -33,7 +33,7 @@ tags:
 
 ## Definition
 
-A sign language is a natural language that uses the visual-manual mode, conveying meaning through manual articulation such as handshape, movement, and location combined with facial expression rather than through sound.<sup>1</sup> Like spoken [languages](language.md), sign languages are full-fledged natural languages with their own grammar and lexicon,<sup>2</sup> not a spoken language expressed in signs and not invented by hearing people.<sup>3</sup> Nor are they an intuitive system of gestures or mime: like spoken words, most signs are conventional and often arbitrary, without a necessary visual link to what they mean.<sup>4</sup> They are also not universal, and each is its own language, distinct from whatever spoken language happens to surround it.<sup>5</sup>
+A sign language is a natural language that uses the visual-manual mode, conveying meaning through manual articulation such as handshape, movement, and location combined with facial expression rather than through sound.<sup>1</sup><sup>2</sup> Like spoken [languages](language.md), sign languages are full-fledged natural languages with their own grammar and lexicon,<sup>3</sup> not a spoken language expressed in signs and not invented by hearing people.<sup>4</sup> Nor are they an intuitive system of gestures or mime: like spoken words, many signs are arbitrary, without a necessary visual link to what they mean.<sup>5</sup> They are also not universal, and each is its own language, distinct from whatever spoken language happens to surround it.<sup>6</sup>
 
 ### Why it matters in design systems
 
@@ -41,7 +41,7 @@ The common misconception is that there is one universal sign language, or that c
 
 ### Example
 
-American Sign Language (ASL) and British Sign Language (BSL) are quite different and mutually unintelligible, even though the hearing people of the United States and the United Kingdom share the same spoken language.<sup>6</sup> ASL, BSL, and French Sign Language (LSF) are each their own language, so "sign language" in the singular is as imprecise as "spoken language" would be. And because sign languages do not have a traditional or formal written form,<sup>7</sup> supporting one is a matter of recording and presenting video, not of translating and rendering strings of text.
+American Sign Language (ASL) and British Sign Language (BSL) are quite different and mutually unintelligible, even though the hearing people of the United States and the United Kingdom share the same spoken language.<sup>7</sup> ASL, BSL, and French Sign Language (LSF) are each their own language, so "sign language" in the singular is as imprecise as "spoken language" would be. And because sign languages do not have a traditional or formal written form,<sup>8</sup> supporting one is a matter of recording and presenting video, not of translating and rendering strings of text.
 
 ### Common mistake
 
@@ -65,10 +65,11 @@ Treating captions in the spoken language as sign-language access. Captions rende
 
 ### Sources
 
-1. "Sign languages (also known as signed languages) are languages that use the visual-manual modality to convey meaning rather than spoken words." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-2. "They are expressed through manual articulation in combination with non-manual markers, and are full-fledged natural languages with their own grammar and lexicon." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-3. "There is a common misconception that sign languages are spoken language expressed in signs, or that they were invented by hearing people." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-4. Sign languages are "not mime"; their signs are "conventional, often arbitrary and do not necessarily have a visual relationship to their referent." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-5. "Sign languages are not universal and are usually not mutually intelligible, although there are similarities among different sign languages." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-6. "British Sign Language (BSL) and American Sign Language (ASL) are quite different and mutually unintelligible, even though the hearing people of the United Kingdom and the United States share the same spoken language." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-7. "Sign languages do not have a traditional or formal written form." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+1. "Sign languages use hand and arm movements, facial expressions, and body positions to convey meaning." [Sign Languages (W3C Web Accessibility Initiative)](https://www.w3.org/WAI/media/av/sign-languages/)
+2. "Sign languages (also known as signed languages) are languages that use the visual-manual modality to convey meaning rather than spoken words." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+3. "They are expressed through manual articulation in combination with non-manual markers, and are full-fledged natural languages with their own grammar and lexicon." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+4. "There is a common misconception that sign languages are spoken language expressed in signs, or that they were invented by hearing people." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+5. Sign languages are "not merely a collection of gestures". "sign languages are not fully iconic. On the one hand, there are also many arbitrary signs in sign languages" [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+6. "There is no universal sign language. Different sign languages are used in different countries or regions." [American Sign Language (NIDCD)](https://www.nidcd.nih.gov/health/american-sign-language)
+7. "British Sign Language (BSL) and American Sign Language (ASL) are quite different and mutually unintelligible, even though the hearing people of the United Kingdom and the United States share the same spoken language." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+8. "Sign languages do not have a traditional or formal written form." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)

@@ -31,7 +31,7 @@ tags:
 
 ## Definition
 
-A pidgin is a simplified contact language that develops so speakers of different languages can communicate, and that nobody speaks as a native language.<sup>1</sup> It has a reduced grammar and a limited vocabulary drawn mostly from a [lexifier](lexifier.md), it is used only in restricted settings such as trade or labour, and it is learned only as a [second language](l2-speakers.md). The absence of [native speakers](l1-speakers.md) is the line that separates it from a [creole](creole.md): if children grow up speaking a pidgin as their first [language](language.md) and it grows a full grammar, it has become a creole.<sup>2</sup>
+A pidgin is a simplified contact language that develops so speakers of different languages can communicate, and that nobody speaks as a native language.<sup>1</sup><sup>2</sup> It has a reduced grammar and a limited vocabulary drawn mostly from a [lexifier](lexifier.md), it is used only in restricted settings such as trade or labour, and it is learned only as a [second language](l2-speakers.md). The absence of [native speakers](l1-speakers.md) is the line that separates it from a [creole](creole.md): if children grow up speaking a pidgin as their first [language](language.md) and it grows a full grammar, it has become a creole.<sup>3</sup>
 
 ### Why it matters in design systems
 
@@ -53,5 +53,6 @@ A trade pidgin lets merchants from different language backgrounds bargain over g
 
 ### Sources
 
-1. "A pidgin is a grammatically simplified form of contact language that develops between two or more groups of people that do not have a language in common"; it "is not the native language of any singular speech community, but can be learned as a second language." [Pidgin (Wikipedia)](https://en.wikipedia.org/wiki/Pidgin)
-2. "Pidgins can become creole languages when a generation of children learn a pidgin as their first language, a process that regularizes speaker-dependent variation in grammar." [Pidgin (Wikipedia)](https://en.wikipedia.org/wiki/Pidgin)
+1. A pidgin "is a grammatically simplified form of contact language that develops between two or more groups of people that do not have a language in common"; it "is not the native language of any singular speech community, but can be learned as a second language." [Pidgin (Wikipedia)](https://en.wikipedia.org/wiki/Pidgin)
+2. A pidgin is "A simplified version of some language, often augmented by features from other languages." "Unlike creoles, pidgins do not have native speakers." [JPCL Glossary of Pidgin and Creole Terms: Pidgin (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-pr)
+3. "Pidgins can become creole languages when a generation of children learn a pidgin as their first language, a process that regularizes speaker-dependent variation in grammar." [Pidgin (Wikipedia)](https://en.wikipedia.org/wiki/Pidgin)
