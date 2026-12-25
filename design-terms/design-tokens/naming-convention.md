@@ -62,13 +62,13 @@ There is no single right set of words. These published design systems have namin
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | `rest`<sup>1</sup> | `muted`, `emphasis`<sup>2</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-reading) | `default`<sup>3</sup> | `subtle`, `strong`<sup>4</sup> |
 | [Atlassian](https://atlassian.design/foundations/color) | No word. The name stops before the state<sup>5</sup> | From `subtlest` to `boldest`<sup>6</sup> |
-| [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | No word. `button-primary` becomes `button-primary-hover` when a pointer is over it<sup>7</sup> | No separate word. Its buttons are ranked `primary`, `secondary` and `tertiary` |
+| [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | No word. `button-primary` becomes `button-primary-hover` when a pointer is over it<sup>7</sup> | `subtle` and `strong`, for borders<sup>8</sup>. Its buttons are ranked `primary`, `secondary` and `tertiary` |
 
 ### Also called
 
-Teams also say naming rules, terminology standards or semantic naming. Nathan Curtis writes about a team forming a controlled vocabulary,<sup>8</sup> which is the list of agreed words. You may also hear taxonomy, a fancy word for all the guidelines, patterns and decisions a team makes about names.
+Teams also say naming rules, terminology standards or semantic naming. Nathan Curtis writes about a team forming a controlled vocabulary,<sup>9</sup> which is the list of agreed words. You may also hear taxonomy, a fancy word for all the guidelines, patterns and decisions a team makes about names.
 
-Many people use "naming convention" for everything about a name. [Primer](https://primer.style/product/primitives/token-names/) uses it for the whole system behind its token names.<sup>9</sup> In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>10</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
+Many people use "naming convention" for everything about a name. [Primer](https://primer.style/product/primitives/token-names/) uses it for the whole system behind its token names.<sup>10</sup> In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>11</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
 
 ### Common mistake
 
@@ -116,6 +116,7 @@ Your words can be different from these. To find yours, try this.
 5. "Not every token has a modifier. For example, color.text is our default body text color." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
 6. "Emphasis can range from subtlest to boldest." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
 7. "$button-primary", "$button-primary-hover", "$button-secondary" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
-8. "These equivalent terms are provided for inspiration as your team forms a controlled vocabulary." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
-9. "This naming convention is broken down into three categories: base, component/pattern, functional." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
-10. "Kebab casing is often used as a variable naming convention." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
+8. "$border-subtle-01", "$border-strong-01" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
+9. "These equivalent terms are provided for inspiration as your team forms a controlled vocabulary." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
+10. "This naming convention is broken down into three categories: base, component/pattern, functional." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
+11. "Kebab casing is often used as a variable naming convention." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)

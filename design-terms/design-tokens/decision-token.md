@@ -12,7 +12,7 @@ contrasts_with:
   - alias-token
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors: [sam-gordashko]
 further_reading:
   - title: Design Tokens Format Module 2025.10 (Design Tokens Community Group)
@@ -30,23 +30,56 @@ license: CC-BY-4.0
 
 When it comes to describing token structure (also known as token architecture), decision tokens are the middle tier, the decisions you make about how you intend things to work in your system once you start to narrow down your options.
 
-These tokens provide meaningful context about your intentions. They sit between [option tokens](option-token.md) and [component-specific tokens](component-specific-token.md) in a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named.
+These tokens provide meaningful context about your intentions. In a [token structure](token-structure.md), which is how the design decisions in a [design system](../design-system.md) are organized and named, they come after [option tokens](option-token.md), the values you have to choose from. Some teams add a tier after them, called [component-specific tokens](component-specific-token.md). In a structure with only two tiers, decision tokens are the second one.
 
 A [design token](../design-token.md) expresses a design decision in a common language that can be shared across disciplines, tools and technologies. A design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. A decision token usually [references](alias-token.md) another token for its [value](token-value.md), instead of holding a value of its own.
 
 ### Why it matters in design systems
 
-A colour code such as `#202020` tells a computer which colour to show, but it tells a person nothing about where to use it. Once you start to narrow down your options and make some decisions about how you intend things to work in your system,<sup>1</sup> you have a smaller group of things, and each one gets a name that has some meaning to the intended use case. Decision tokens provide meaningful context about your intentions.<sup>2</sup>
+A colour code such as `#202020` tells a computer which colour to show, but it tells a person nothing about where to use it. A decision token does. It is a [design token](../design-token.md), a design decision written down with a name, and its name says how you intend a value to be used. For example, `text-subtle` could be the name for the grey you use for less important text. (This name is made up.)
+
+Without decision tokens, a [design system](../design-system.md), the set of related systems that manage a team's design decisions, gives people a list of greys and leaves each person to choose. Two designers pick two different greys for the same kind of text. Later, nobody can tell which greys were chosen on purpose. With decision tokens, the team decides once, and everyone can find that decision by its name.
+
+Decision tokens also let a design change without anyone rebuilding it. In light mode, `text-subtle` takes its value from a dark grey, and in dark mode it takes its value from a light grey. The name stays the same, but the value changes, and that is what lets the code switch [themes](../theme.md). A theme defines the styling decisions for a specific context, such as a [brand](brand.md), platform or user preference.
+
+### How teams do it
+
+These published design systems all have a tier like this one. They give it different names, and they name the tokens in it in different ways.
+
+| Design system | Its name for the tier | An example | What the example's name tells you |
+| --- | --- | --- | --- |
+| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | functional | `borderColor-default`<sup>1</sup> | It is for a border, and it is the usual one |
+| [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | core, for its colours | `$layer-01` | The part of the interface it is for. Carbon groups these tokens that way<sup>2</sup> |
+| [Spectrum](https://spectrum.adobe.com/page/design-tokens/), by Adobe | semantic | `negative-content-color-default`<sup>3</sup> | Its meaning, and what it colours |
+| [Fluent 2](https://fluent2.microsoft.design/design-tokens), by Microsoft | alias<sup>4</sup> | `colorNeutralBackground1`<sup>5</sup> | It is a neutral background colour, and the first in a set |
+
+Spectrum says these tokens are the main way people use its design tokens.<sup>6</sup>
+
+### Also called
+
+Other teams call these semantic tokens or system tokens.<sup>7</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), calls this tier semantic tokens.<sup>8</sup>
+
+Take care with the word semantic. It means that a name has meaning, but the option names and the component-specific names are meaningful too, so decision token is the simpler name for this tier. Some people also call everything in the middle an alias. In this glossary [alias token](alias-token.md) is its own term, for any token that references another, in any tier.
+
+Design decision is another phrase to watch. Every design token records a design decision, but a decision token is only the middle tier.
+
+### Common mistake
+
+Naming a decision token after its value. A token called something like `purple-button` is fine until the theme changes and that button turns green. Then the name is wrong, and someone has to rename it and update every place that used it. Name the intended use instead, so the name stays technically accurate when the design decision changes.
+
+The other version of this is a name that only makes sense to the person who wrote it. If a teammate can't guess what a token is for, they will pick a different one.
+
+### Future friendly approach to decision tokens
+
+**Name what you intend, and keep the list small enough to share.** Once you start to narrow down your options and make some decisions about how you intend things to work in your system,<sup>9</sup> you have a smaller group of things, and each one gets a name that has some meaning to the intended use case. Decision tokens provide meaningful context about your intentions.<sup>10</sup>
 
 This is the tier that gets shared with cross-functional team members, meaning the people in other roles who work with the design, such as product and marketing. These are the tokens most people use, so the names have to be friendly to the way those people work.
 
-A decision token could be applied to anything. Anytime you need something that looks and feels like the [brand](brand.md), you can use it.
+In our approach, a decision token could be applied to anything. Anytime you need something that looks and feels like the brand, you can use it. Some teams, such as Carbon, tie each one to a part of the interface.
 
-[Theming](../theme.md) happens here too. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. You keep one [token name](token-name.md), such as a strong information colour, and in light mode it references a dark blue while in dark mode it references a light blue. The name stays the same, but the value changes, and that is what lets the code switch themes.
+[Theming](../theme.md) happens here too. You keep one [token name](token-name.md), such as a strong information colour, and in light mode it references a dark blue while in dark mode it references a light blue.
 
 [Token structure](token-structure.md) compares the three tiers to painting a room. In that story, decision tokens are the paint swatches you mark with a heart and a star.
-
-### Examples
 
 This one comes from Future Friendly UI, Sam Gordashko's design system.
 
@@ -63,21 +96,7 @@ The curly brackets mean "take the value of the token with this name". The token 
 
 Decisions are not only about colour. In the same system, `dimension.space.dynamic.sm` is a small (`sm`) amount of space that grows with the reader's text size. It references `{spacing.dynamic.2}`.
 
-### Also called
-
-Other teams call these semantic tokens or system tokens.<sup>3</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), calls this tier semantic tokens.<sup>4</sup>
-
-Take care with the word semantic. It means that a name has meaning, but the option names and the component-specific names are meaningful too, so decision token is the simpler name for this tier. Some people also call everything in the middle an alias. In this glossary [alias token](alias-token.md) is its own term, for any token that references another, in any tier.
-
-Design decision is another phrase to watch. Every design token records a design decision, but a decision token is only the middle tier.
-
-### Common mistake
-
-Naming a decision token after its value. A token called something like `purple-button` is fine until the theme changes and that button turns green. Then the name is wrong, and someone has to rename it and update every place that used it. Name the intended use instead, so the name stays technically accurate when the design decision changes.
-
-The other version of this is a name that only makes sense to the person who wrote it. If a teammate can't guess what a token is for, they will pick a different one.
-
-### In practice
+To try this in your own system, start here.
 
 * **Keep the list small.** Give designers a small range of things they can use. A short list of clear choices is easier to pick from than every colour in the system.
 * **Make your modes switch here.** Light mode can take step 500 of a [scale](scale.md) while dark mode takes step 300, under the same token name, so nothing that uses the token has to change.
@@ -96,7 +115,13 @@ The other version of this is a name that only makes sense to the person who wrot
 
 ### Sources
 
-1. "Once I start to narrow down my options and make some decisions about how I intend things to work in my system." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-2. "These tokens provide meaningful context about my intentions." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-3. "Decision tokens (also called semantic tokens or system tokens) specify how those style options should be applied contextually across the UI." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#DecisionTokensDefiningHowStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#DecisionTokensDefiningHowStylesAreApplied)
-4. "Semantic tokens define how design decisions are used throughout the system." - Design tokens, Spectrum, Adobe [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+1. "Functional tokens represent global UI patterns. Example functional tokens bgColor-inset borderColor-default" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
+2. "Core tokens are global colors that are used across components. They are named and grouped by the common UI element that they are applied to." - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
+3. "Examples: accent-background-color-default negative-content-color-default container-padding-medium group-gap-small" - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+4. "Alias tokens are Fluent’s second token layer and add semantic meaning to the stored values." - Design tokens, Fluent 2 (Microsoft) [https://fluent2.microsoft.design/design-tokens](https://fluent2.microsoft.design/design-tokens)
+5. "colorNeutralBackground1 Copy alias name Rest white grey[16]" - Color tokens, Fluent 2 (Microsoft) [https://fluent2.microsoft.design/color-tokens](https://fluent2.microsoft.design/color-tokens)
+6. "Semantic tokens are the primary way consumers interact with Spectrum design tokens." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+7. "Decision tokens (also called semantic tokens or system tokens) specify how those style options should be applied contextually across the UI." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#DecisionTokensDefiningHowStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#DecisionTokensDefiningHowStylesAreApplied)
+8. "Semantic tokens define how design decisions are used throughout the system." - Design tokens, Spectrum, Adobe [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+9. "Once I start to narrow down my options and make some decisions about how I intend things to work in my system." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+10. "These tokens provide meaningful context about my intentions." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)

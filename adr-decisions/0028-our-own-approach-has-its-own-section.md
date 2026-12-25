@@ -1,12 +1,13 @@
 # 0028. Our own approach has its own section, apart from the definition
 
-**Status:** Accepted for the naming entries; Proposed for the other design token and design system entries
+**Status:** Accepted
 **Last updated:** 2026-12-25
 
 ### What we learned:
 Design teams name and organize things in different ways, and the first versions of the naming entries showed only one way: Sam Gordashko's.
 Sam decided on 2026-12-25 to keep the two apart: "I want to be clear that my way of naming isn't the only way, this is where we should be mindful of what is a glossary definition and what is a pro tip they can try for a future friendly approach."
-Claude proposed two sections for it, and Sam approved them for the naming entries.
+Claude proposed two sections for it, and Sam approved them for the naming entries first.
+Asked the same day whether to use the shape for the rest of the design token and design system entries, she said: "Yes, all of them".
 "How teams do it" shows published design systems side by side.
 "Future friendly approach to ..." holds Sam's own way, as something to try, and its title is hers: "Its a play on the brand".
 The alternative was one voice through the whole entry, which reads well but hides which parts are one team's choice.
@@ -28,4 +29,4 @@ Each section has to make sense to someone who reads only that section, and shoul
 Claude tests this by giving a small AI model one section and asking it to explain why the term matters.
 
 ### Documented in:
-`CONTRIBUTING.md` ("Body"); AGENTS.md (the table of page sections); the seven naming entries, such as `design-terms/design-tokens/naming-convention.md`.
+`CONTRIBUTING.md` ("Body"); AGENTS.md (the table of page sections); the entries that already have the shape, such as `design-terms/design-tokens/naming-convention.md`. The others follow in groups.

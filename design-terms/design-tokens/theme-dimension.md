@@ -41,17 +41,45 @@ Each switch has a set of options, and one option is on at a time. A [theme](../t
 
 ### Why it matters in design systems
 
-Think about the phone in your hand. You can turn on dark mode, and you can change the [language](../../language-terms/linguistics/language.md). Neither one cancels the other. Those are two switches, and both are on at the same time.
+Think about the phone in your hand. You can turn on dark mode, and you can change the [language](../../language-terms/linguistics/language.md). Neither one cancels the other. Those are two switches, and both are on at the same time. In a [design system](../design-system.md), the set of related systems that manage a team's design decisions, each switch like that is a theme dimension.
 
-Products need more of these as a business grows. You want to flip a switch for which [brand](brand.md) is active, see that brand in light or dark mode, and then see a high contrast version of it. Each of those is a separate question with its own list of answers. If you treat them as one long list of themes, you have to make a new theme for every mix.
+Products often need more of these as a business grows. You want to flip a switch for which [brand](brand.md) is active, see that brand in light or dark mode, and then see a high contrast version of it. Each of those is a separate question with its own list of answers. If you put all the answers in one long list, and any of them can go together, you have to make a new theme, a full set of styling decisions, for every mix.
 
-The mixes add up quickly, because you multiply them. The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group that writes a shared file format for [design tokens](../design-token.md), gives this example: three switches with 4, 3 and 2 options can produce 24 results.<sup>1</sup> Kept as separate switches, that is only 9 sets of decisions to look after.
+The mixes add up quickly, because you multiply them. The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group that writes a shared file format for [design tokens](../design-token.md), which are named design decisions, gives this example: three switches with 4, 3 and 2 options can produce 24 results.<sup>1</sup> Kept as separate switches, that is only 9 sets of decisions to look after. A new brand is then one more set, and it can mix with the modes you already have.
 
 Many of these switches are never seen by the person using the product. Dark mode is often theirs to choose. The brand, the platform (such as iOS or Android) and the [screen size](breakpoint.md) are usually set by the team or the code.
 
-### Examples
+### How teams do it
 
-Future Friendly UI, Sam Gordashko's design system, has five theme dimensions.
+These published design systems split their theming into different switches. None of these pages uses the words "theme dimension", so the table shows what each one has.
+
+| Design system | Its switches |
+| --- | --- |
+| [Dialtone](https://dialtone.dialpad.com/guides/theme-and-mode/), by Dialpad | Four, which it calls theming tiers: mode, brand, material and contrast.<sup>2</sup> Mode is light or dark, and material changes the tint of the greys |
+| [Spectrum Web Components](https://opensource.adobe.com/spectrum-web-components/tools/theme/), by Adobe | Three: system, which chooses between versions such as `spectrum` and `express`, colour, which is light or dark, and scale, which is medium or large<sup>3</sup> |
+| [Mística](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md), by Telefónica | Skin, which is the brand's look, colour scheme, which is light, dark or automatic, and density, which is `cozy` or `compact`<sup>4</sup> |
+| [Carbon](https://carbondesignsystem.com/elements/color/overview/), by IBM | One list of four ready-made themes. Two are light, White and Gray 10, and two are dark, Gray 90 and Gray 100<sup>5</sup> |
+
+One list, as in Carbon, is simple when there are only a few themes. Separate switches help when the choices have to mix.
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Theme switch | The plainest name, because it says what you do with it. |
+| Layer of theming | Used when you add one switch on top of another, such as high contrast on top of light and dark. |
+| Modifier | The word in the Design Tokens Community Group's document for theming. Each option is called a context.<sup>6</sup> |
+| Variable collection with modes | How it is often set up in Figma. The [collection](../design-systems/variable-collection.md), a group of related variables, is the switch, and each [mode](../design-systems/mode.md) is one option. |
+
+Watch out for the word dimension by itself. In a token file, where design tokens are written down, `dimension` is a [token type](token-type.md) for a distance, such as a width or a height.<sup>7</sup> A dimension token holds a measurement. A theme dimension holds a set of themes.
+
+### Common mistake
+
+Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit in a grid, so it is natural to ask, "Is that just an extra column or an extra row?" The grid works for light and dark. Then you add a second brand, a compact version and another platform, and you can no longer tell where anything goes. The problem has many sides and the grid has two. Draw it as a map first, with one box for each switch and lines to the decisions it changes. Decide where it lives in your tool after that.
+
+### Future friendly approach to theme dimensions
+
+**Give each question its own switch.** Which brand? Light or dark? How big is the screen? Future Friendly UI, Sam Gordashko's design system, has five theme dimensions.
 
 | Theme dimension | Its options | What it changes |
 | --- | --- | --- |
@@ -63,25 +91,10 @@ Future Friendly UI, Sam Gordashko's design system, has five theme dimensions.
 
 Multiply the options, 2 × 2 × 2 × 1 × 5, and you get 40 combinations. Nobody designed 40 versions. The design system holds the 12 options, and the software puts them together.
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Theme switch | The plainest name, because it says what you do with it. |
-| Layer of theming | Used when you add one switch on top of another, such as high contrast on top of light and dark. |
-| Modifier | The word in the Design Tokens Community Group's document for theming. Each option is called a context.<sup>2</sup> |
-| Variable collection with modes | How it is often set up in Figma. The [collection](../design-systems/variable-collection.md), a group of related variables, is the switch, and each [mode](../design-systems/mode.md) is one option. |
-
-Watch out for the word dimension by itself. In a token file, where design tokens are written down, `dimension` is a [token type](token-type.md) for a distance, such as a width or a height.<sup>3</sup> A dimension token holds a measurement. A theme dimension holds a set of themes.
-
-### Common mistake
-
-Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit in a grid, so it is natural to ask, "Is that just an extra column or an extra row?" The grid works for light and dark. Then you add a second brand, a compact version and another platform, and you can no longer tell where anything goes. The problem has many sides and the grid has two. Draw it as a map first, with one box for each switch and lines to the decisions it changes. Decide where it lives in your tool after that.
-
-### In practice
+When you plan your own switches, try this.
 
 * **Write down what each switch is, and what it is not.** Take density. Is it only spacing, or does it change [line height](../typography/line-height.md) too? Two people on the same team will often give different answers. It is cheaper to find that out on a sticky note than in a finished file.
-* **Try to give each decision to one switch.** The Design Tokens Community Group advises this too, because overlap is harder to think about and leads to mistakes.<sup>4</sup> If the brand and the colour mode both set the same button colour, whichever one is applied last wins. A brand can still have its own light and dark colours, as long as only one switch chooses between them.
+* **Try to give each decision to one switch.** The Design Tokens Community Group advises this too, because overlap is harder to think about and leads to mistakes.<sup>8</sup> If the brand and the colour mode both set the same button colour, whichever one is applied last wins. A brand can still have its own light and dark colours, as long as only one switch chooses between them.
 * **Think about who is flipping the switches.** A designer with a deadline wants to turn on their brand and have the colour, typeface and shape all follow. Put the decisions that always change together behind one switch, even if that is more work for the people who maintain it.
 
 ***
@@ -98,6 +111,10 @@ Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit 
 ### Sources
 
 1. "If a document had 3 modifiers with 4, 3, and 2 contexts respectively, that resolver may produce 24 resolutions, or 4 × 3 × 2." - Design Tokens Resolver Module 2025.10, Resolution count [https://www.designtokens.org/tr/2025.10/resolver/#resolution-count](https://www.designtokens.org/tr/2025.10/resolver/#resolution-count)
-2. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10, Contexts [https://www.designtokens.org/tr/2025.10/resolver/#contexts](https://www.designtokens.org/tr/2025.10/resolver/#contexts)
-3. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, Dimension [https://www.designtokens.org/tr/2025.10/format/#dimension](https://www.designtokens.org/tr/2025.10/format/#dimension)
-4. "Making modifiers orthogonal as much as possible reduces cognitive load and reduces user error." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)
+2. "Dialtone has four theming tiers (mode, brand, material, and contrast) overlaid on a core token bundle that loads once." and "Retints the neutral" - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
+3. "System: spectrum, express, spectrum-two" and "Color: light, dark" and "Scale: medium, large" - Theme, Spectrum Web Components (Adobe) [https://opensource.adobe.com/spectrum-web-components/tools/theme/](https://opensource.adobe.com/spectrum-web-components/tools/theme/)
+4. "determines the look and feel used by the lib (colors, font weight, etc)." and "used to enable/disable the dark mode support." and "The compact density uses smaller spacing, text presets and border radii." - Theme config, Mística (Telefónica) [https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md)
+5. "There are two default light themes and two default dark themes. The light themes are based on White and Gray 10 backgrounds, and the dark themes use Gray 100 and Gray 90 backgrounds." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
+6. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10, Contexts [https://www.designtokens.org/tr/2025.10/resolver/#contexts](https://www.designtokens.org/tr/2025.10/resolver/#contexts)
+7. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, Dimension [https://www.designtokens.org/tr/2025.10/format/#dimension](https://www.designtokens.org/tr/2025.10/format/#dimension)
+8. "Making modifiers orthogonal as much as possible reduces cognitive load and reduces user error." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)

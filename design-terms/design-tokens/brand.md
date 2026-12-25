@@ -43,9 +43,11 @@ A [theme](../theme.md) is the styling decisions for one context, and a brand is 
 
 ### Why it matters in design systems
 
-Cover the logo on an app you use every day, and you can probably still tell whose app it is. The colour gives it away, or the typeface, or how round the buttons are. Those are design decisions, and a design system has to keep them somewhere.
+Cover the logo on an app you use every day, and you can probably still tell whose app it is. The colour gives it away, or the typeface, or how round the buttons are. In a [design system](../design-system.md), the set of related systems that manage a team's design decisions, those choices are the brand. They are design decisions, and a design system has to keep them somewhere.
 
-With one brand, it is easy not to notice them. They are simply how things look. Then the company buys another company, or your agency takes on a new client, and you need to know which decisions belong to the brand and which belong to everyone. You don't want to make a button for brand A and a button for brand B. You want one button, and to turn on the theme for brand A or brand B.
+With one brand, it is easy not to notice them. They are simply how things look. Then the company buys another company, or your agency takes on a new client, and you need to know which decisions belong to the brand and which belong to everyone. If nobody knows, a team can end up making a button for brand A and another button for brand B, and looking after both.
+
+When the design system keeps each brand's decisions together, you only need one button. You turn on brand A or brand B, and the button takes on that brand's look. A new brand is then a new set of decisions, not a new set of buttons.
 
 Brands usually differ in a few places.
 
@@ -58,7 +60,41 @@ Brands usually differ in a few places.
 
 Your list may be shorter. In some companies every brand has the same shape, and only the colour and the typeface change.
 
-### Examples
+### How teams do it
+
+These published design systems can all take on the look of a brand. They use different words for it, and they let a brand change different things.
+
+| Design system | Its word for it | What a brand can change |
+| --- | --- | --- |
+| [Dialtone](https://dialtone.dialpad.com/guides/theme-and-mode/), by Dialpad | Brand. It is a layer that goes on top of a base set of tokens, which are named design decisions | The colour palette and what Dialtone calls the identity<sup>1</sup> |
+| [Mística](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md), by Telefónica | Skin | The look and feel, such as colours and font weight<sup>2</sup> |
+| [Halstack](https://developer.assure.dxc.com/halstack/16/guidelines/themes/), by DXC Technology | Theme | Decisions such as colours and logos<sup>3</sup> |
+| [Cloudscape](https://cloudscape.design/foundation/visual-foundation/theming/), by Amazon Web Services | Theme | Colours, typography and how round the corners are<sup>4</sup> |
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Brand theme | The set of tokens that make up one brand.<sup>5</sup> |
+| Brand identity | Often used for the visual side of a brand: its colours, type and shape. |
+| Product | Some teams say they have four products and no brands. You can call it either one, as long as everyone on the team agrees. |
+| Context | The word for one option in a theming document by the [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>6</sup> |
+
+Brand, theme and product get mixed up. A brand is one kind of theme, and a brand can have products.
+
+| Word | What it means | Example |
+| --- | --- | --- |
+| Brand | One context, and the decisions that make it unique | A company that sells plants |
+| Theme | The styling decisions for any context. A brand is one, and so is dark mode | The plant company's colours, or its dark mode |
+| Product | Something a brand offers. A brand can have several, and each can have its own look | The plant company's ordering app, its website and its stock system |
+
+### Common mistake
+
+Thinking a brand is one colour. A team swaps the main colour, turns on the new brand, and it still looks like the old one wearing a different shirt. The greys are still the old greys, and the corners are still the old corners. Before you build, make two lists for each brand: what is unique to it, and what stays the same as the others. The first list is your brand. The second list belongs to everyone.
+
+### Future friendly approach to brands
+
+**Put everything that makes a brand unique behind one switch.** The person using your system wants to turn on their brand and have it work. They should not have to know that the brand includes a colour, a typeface and a shape.
 
 These choices belong to the Future Friendly brand in Future Friendly UI, Sam Gordashko's design system. The second brand is made up, to show the switch.
 
@@ -70,9 +106,7 @@ These choices belong to the Future Friendly brand in Future Friendly UI, Sam Gor
 
 The curly brackets mean "take the value of the token with this name". The names on the left are the same in both brands, and only the values change. That is why nobody has to touch the button when the brand is switched. [White-label](white-label.md) follows one of these choices all the way to a button.
 
-### Where a brand sits in the token structure
-
-Not every design system needs a brand theme. When one does, the brand sits in the first tier of the [token structure](token-structure.md), which is how design decisions are organized and named. That is the tier of [option tokens](option-token.md), all the options you have to choose from.
+**Where the brand sits.** Not every design system needs a brand theme. When one does, we put the brand in the first tier of the [token structure](token-structure.md), which is how design decisions are organized and named. That is the tier of [option tokens](option-token.md), all the options you have to choose from. Other teams may place it somewhere else, and if another way suits your team, use it.
 
 Token structure tells a story about painting a room, and the brand has a place in it. At the store you could choose from every palette on the wall. You take home only a few that you like, and those are your brand's options. You have narrowed things down, but you have not yet decided which colour goes on which wall. Those are the decisions, and they come next, in the [decision tokens](decision-token.md).
 
@@ -83,36 +117,12 @@ A brand can be set up in two ways, and it can depend on the token. Both use the 
 
 Light mode and dark mode are themes too, but they sit in the decision tier. A token such as `mode-color.neutral.on-theme.solid-standard-styling.container` takes its colour from whichever brand is turned on. In the Future Friendly brand it is a very dark grey in light mode and a very light grey in dark mode.
 
-### Brand, theme and product
+A brand and a [mode](../design-systems/mode.md), such as dark mode, can both be on at once. A company that sells plants still has its own green in dark mode. It may be a different green, chosen to work on a dark background. We keep brand and colour mode as two separate [theme dimensions](theme-dimension.md), or switches, and each has its own options.
 
-These three words get mixed up. A brand is one kind of theme, and a brand can have products.
+When you set up your own brands, try this.
 
-| Word | What it means | Example |
-| --- | --- | --- |
-| Brand | One context, and the decisions that make it unique | A company that sells plants |
-| Theme | The styling decisions for any context. A brand is one, and so is dark mode | The plant company's colours, or its dark mode |
-| Product | Something a brand offers. A brand can have several, and each can have its own look | The plant company's ordering app, its website and its stock system |
-
-A brand and a [mode](../design-systems/mode.md), such as dark mode, can both be on at once. The plant company still has its own green in dark mode. It may be a different green, chosen to work on a dark background. Brand and colour mode are two separate [theme dimensions](theme-dimension.md), or switches, and each has its own options.
-
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Brand theme | The set of tokens that make up one brand.<sup>1</sup> |
-| Brand identity | Often used for the visual side of a brand: its colours, type and shape. |
-| Product | Some teams say they have four products and no brands. You can call it either one, as long as everyone on the team agrees. |
-| Context | The word for one option in a theming document by the [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>2</sup> |
-
-### Common mistake
-
-Thinking a brand is one colour. A team swaps the main colour, turns on the new brand, and it still looks like the old one wearing a different shirt. The greys are still the old greys, and the corners are still the old corners. Before you build, make two lists for each brand: what is unique to it, and what stays the same as the others. The first list is your brand. The second list belongs to everyone.
-
-### In practice
-
-* **Name the role, not the colour.** Call it `signature`, `accent` or `neutral`, and use the same names in every brand. A [token name](token-name.md) such as `purple` is wrong as soon as the second brand arrives, and [Theme](../theme.md) explains why a brand's own name in the token causes the same trouble.
+* **Name the role, not the colour.** Call it `signature`, `accent` or `neutral`, and use the same names in every brand. If the [name](token-name.md) of a brand's main colour is `purple`, it is wrong as soon as the second brand arrives. An option token such as `colors.light.iris.9` can keep its colour name, because it only says which colour it is. [Theme](../theme.md) explains why a brand's own name in the token causes the same trouble.
 * **Find where the brand shows.** The signature colour usually lands on buttons and switches, on tags and badges, and on navigation and menus. Look at those first, because they are the parts most likely to change.
-* **Make it one switch.** The person using your system wants to turn on their brand and have it work. They should not have to know that the brand includes a colour, a typeface and a shape.
 * **Check contrast again for every brand.** Contrast is the difference in lightness between text and its background. White text that is easy to read on one brand's purple may be hard to read on another brand's yellow.
 
 ***
@@ -128,5 +138,9 @@ Thinking a brand is one colour. A team swaps the main colour, turns on the new b
 
 ### Sources
 
-1. "A set of unique tokens that make up a unique brand theme." - Designing with tokens for a flexible multi-brand design system, Clearleft [https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system)
-2. "A brand modifier has the values brandA and brandB." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)
+1. "Controls the color palette and identity layer applied on top of the base tokens" - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
+2. "determines the look and feel used by the lib (colors, font weight, etc)." - Theme config, Mística (Telefónica) [https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md)
+3. "These properties allow you to adapt core visual decisions such as colors and logos" - Themes, Halstack (DXC Technology) [https://developer.assure.dxc.com/halstack/16/guidelines/themes/](https://developer.assure.dxc.com/halstack/16/guidelines/themes/)
+4. "There are three categories of design tokens: typography, colors, and border radii." - Theming, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/theming/](https://cloudscape.design/foundation/visual-foundation/theming/)
+5. "A set of unique tokens that make up a unique brand theme." - Designing with tokens for a flexible multi-brand design system, Clearleft [https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system)
+6. "A brand modifier has the values brandA and brandB." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)
