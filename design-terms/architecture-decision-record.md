@@ -103,7 +103,7 @@ To start your own, try this.
 
 ### Related terms and mentions
 
-[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
+[Breaking change](breaking-change.md) · [Component](component.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
 
 ### Further reading
 

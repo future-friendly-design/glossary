@@ -11,14 +11,15 @@ level: foundational
 depth: deep
 summary: "Syntax defines the technical formatting rules for how names are written and structured in a system."
 related:
+  - controlled-vocabulary
   - naming-convention
   - naming-pattern
   - separator
   - casing
   - token-name
-child_of: token-name
+child_of: naming-convention
 contrasts_with:
-  - naming-convention
+  - controlled-vocabulary
   - naming-pattern
 status: voice-passed
 version_added: 0.1
@@ -38,7 +39,7 @@ license: CC-BY-4.0
 
 Syntax defines the technical formatting rules for how names are written and structured in a system.
 
-Syntax covers which [characters](../../programming-terms/text-in-software/character.md) you can use, the [casing](casing.md) (capital and small letters, and how words are joined), the [separators](separator.md) between words and parts, and how one name refers to another. It works with two other sets of rules to make a complete name, such as a [token name](token-name.md). The [naming pattern](naming-pattern.md) defines what goes where, and the [naming convention](naming-convention.md) defines which words to use and what they mean.
+Syntax covers which [characters](../../programming-terms/text-in-software/character.md) you can use, the [casing](casing.md) (capital and small letters, and how words are joined), the [separators](separator.md) between words and parts, and how one name refers to another. It is one of the three sets of rules in a [naming convention](naming-convention.md), and a complete name, such as a [token name](token-name.md), needs all three. The [controlled vocabulary](controlled-vocabulary.md) defines which words to use and what they mean, and the [naming pattern](naming-pattern.md) defines what goes where.
 
 ### Why it matters in design systems
 
@@ -99,7 +100,7 @@ To set your own rules, try this.
 
 ### Related terms and mentions
 
-[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 
