@@ -38,7 +38,7 @@ To transform a [design token](../design-token.md), which is a design decision wr
 
 ### Why it matters in design systems
 
-The name you agreed on in a design file is often not quite the name a developer types. All token names are modified during the transformation stage, according to what the engineers prefer.<sup>2</sup> That is normal, and these changes are easy for engineers to make with a few lines of code. Token flattening is one of them.
+The name you agreed on in a design file is often not quite the name a developer types. All token names are modified during the transformation stage, according to what the engineers prefer.<sup>2</sup> That is normal, and these changes are easy for engineers to make with a few lines of code.
 
 Common changes are to the [casing](casing.md) and punctuation, and flattening to remove groups.<sup>3</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
 
@@ -67,7 +67,7 @@ Flattening changes names. Replacing a [reference](alias-token.md) with the [valu
 
 ### Common mistake
 
-Trusting that names which are different in your file will stay different in code after token flattening. Names have to be unique after flattening. In CSS, the language that styles web pages, that means across every kind of token, so [naming patterns](naming-pattern.md) must prevent collisions, meaning two tokens ending up with one name. Say one token on a [scale](scale.md) is called `15` and another is called `1-5`. If the transformation drops the hyphen, both are `15`.
+Trusting that names which are different in your file will stay different in code. Names have to be unique after flattening. In CSS, the language that styles web pages, that means across every kind of token, so [naming patterns](naming-pattern.md) must prevent collisions, meaning two tokens ending up with one name. Say one token on a [scale](scale.md) is called `15` and another is called `1-5`. If the transformation drops the hyphen, both are `15`.
 
 Capital letters can do the same. Token names that differ only in casing are likely to produce identical, unwanted duplicates.<sup>8</sup> The format allows tools to warn you about this, but does not require it.<sup>9</sup>
 
