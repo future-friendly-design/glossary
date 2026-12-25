@@ -43,11 +43,11 @@ A [theme](../theme.md) is the styling decisions for one context, and a brand is 
 
 ### Why it matters in design systems
 
-Cover the logo on an app you use every day, and you can probably still tell whose app it is. The colour gives it away, or the typeface, or how round the buttons are. In a [design system](../design-system.md), the set of related systems that manage a team's design decisions, those choices are the brand, and they have to be kept somewhere.
+Cover the logo on an app you use every day, and you can probably still tell whose app it is. The colour gives it away, or the typeface, or how round the buttons are. In a [design system](../design-system.md), the set of related systems that manage a team's design decisions, those choices are what brand means, and they have to be kept somewhere.
 
 With one brand, it is easy not to notice them. They are simply how things look. Then the company buys another company, or your agency takes on a new client, and you need to know which decisions belong to the brand and which belong to everyone. If nobody knows, a team can end up making a button for brand A and another button for brand B, and looking after both.
 
-When the brand's decisions are kept together as a [theme](../theme.md), a set of styling decisions you can turn on, you only need one button. You turn on brand A or brand B, and the button takes on that look.
+When the design system keeps each brand's decisions together, you only need one button. You turn on brand A or brand B, and the button takes on that brand's look. A new brand is then a new set of decisions, not a new set of buttons. A set of styling decisions you can turn on is called a [theme](../theme.md), and a brand is one kind of theme.
 
 Brands usually differ in a few places.
 
