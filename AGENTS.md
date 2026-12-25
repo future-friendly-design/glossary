@@ -52,46 +52,21 @@ One malformed file fails the entire sync, not just that page.
 - **Author frontmatter values on one line** (especially `summary`).
   Note: GitBook itself re-folds `summary` into a `>-` block scalar on every editor save, and those pages render and register fine, so a folded `>-` summary is harmless and not worth chasing (flattening it just gets undone on the next GitBook edit).
   What to still avoid is a genuinely multi-line *literal* (`|`) value or a folded value that a strict YAML loader can't parse; keep the value semantically single-line.
-- **Validate before opening a PR:** every file's frontmatter parses under a strict YAML loader, no `[[` remains in any body, and every relative link resolves to a real file.
-  Run the script below from the repo root; it needs Python with PyYAML, covers every entry in every folder (new files included), and exits with an error if anything fails.
+- **Validate before opening a PR:** run `python3 scripts/check_glossary.py` from the repo root and fix every problem it prints.
+  It needs Python with PyYAML, and it covers every entry in every folder, new files included.
+  GitHub runs the same check on every pull request; see [adr-decisions/0012](adr-decisions/0012-check-new-entries-with-a-github-action.md).
 
-```bash
-python3 - <<'PY'
-import os, posixpath, re, subprocess, sys, urllib.parse, yaml
-out = subprocess.run(["git", "ls-files", "-coz", "--exclude-standard"], capture_output=True, check=True).stdout
-files = {f for f in out.decode("utf-8").split("\0") if f and os.path.isfile(f)}
-folders = {posixpath.dirname(f) for f in files if posixpath.basename(f) == "README.md"}
-# skill.md is GitBook's own syntax reference, so its links are only examples
-pages = sorted(f for f in files if f.endswith(".md") and f != "skill.md")
-slugs, fails = {}, []
-for p in pages:
-    s = open(p, encoding="utf-8").read()
-    # An entry is any page in a *-terms/ or terms/ folder that is not a landing page
-    entry = p.split("/")[0].endswith("terms") and posixpath.basename(p) != "README.md"
-    if entry or s.startswith("---\n"):
-        m = re.match(r"---\n(.*?)\n---(?:\n|$)", s, re.S)
-        try: data = yaml.safe_load(m.group(1)) if m else None
-        except yaml.YAMLError as e: data = None; fails.append(f"YAML FAIL {p}: {e}")
-        else:
-            if not isinstance(data, dict): fails.append(f"NO FRONTMATTER {p}")
-        if entry and isinstance(data, dict):
-            slug = data.get("slug")
-            if slug != posixpath.basename(p)[:-3]: fails.append(f"SLUG IS NOT THE FILENAME {p}: {slug}")
-            if slug in slugs: fails.append(f"SLUG USED TWICE {p}: {slugs[slug]}")
-            slugs[slug] = p
-    body = re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[ \t]*$", "", s, flags=re.S | re.M)
-    body = re.sub(r"`[^`\n]*`", "", body)
-    if "[[" in body: fails.append(f"WIKILINK LEFT {p}")
-    links = re.findall(r"\]\(\s*<?([^\s)>]+)", body) + re.findall(r"\b(?:href|src|url)=\"([^\"]+)\"", body)
-    for link in links:
-        if re.match(r"[a-z][a-z0-9+.-]*:|//|#", link, re.I): continue
-        target = urllib.parse.unquote(re.split(r"[?#]", link)[0])
-        path = posixpath.normpath(posixpath.join(posixpath.dirname(p), target))
-        if path not in files and ("" if path == "." else path) not in folders: fails.append(f"BROKEN LINK {p}: {link}")
-print("\n".join(fails + [f"{len(slugs)} entries and {len(pages)} pages checked, {len(fails)} problems"]))
-sys.exit(bool(fails) or not slugs)
-PY
-```
+## When you add an entry, update these too
+The check above fails until these are done:
+- `SUMMARY.md` lists the entry, once.
+- The landing page (`README.md`) of its section links to it.
+- Every entry it links to lists it under "Related terms and mentions", and it lists them.
+- Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
+- For a new section, "The categories in this release" in the root `README.md` names it, spelled as in `SUMMARY.md`.
+
+The check cannot see these, so do them by reading:
+- Other pages that already mention the new term in plain words link to it.
+- The count and list of categories in `CONTRIBUTING.md` match, when a section is added.
 
 ## Links between entries
 - Use relative markdown links, never Obsidian-style `[[wiki-links]]` (GitBook renders those as literal text).
