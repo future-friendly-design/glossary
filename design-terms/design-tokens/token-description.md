@@ -18,7 +18,7 @@ related:
 child_of: design-token
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors:
   - sam-gordashko
 further_reading:
@@ -38,21 +38,42 @@ A [design token](../design-token.md) has four main parts, and the [name](token-n
 
 ### Why it matters in design systems
 
-You have probably opened a file, found two things that look the same and wondered which one to use. A token description is a short note that answers that, something like "use this for that".
+You have probably opened a file, found two things that look the same and wondered which one to use. A token description answers that. It is a short note stored with a [design token](../design-token.md), which is a design decision written down with a name, such as a colour or a border thickness. The token description says something like "use this for that".
+
+Say a [design system](../design-system.md), the set of related systems that manage a team's design decisions, has two border thicknesses. One is `1px` and the other is `4px`. The numbers don't tell you when to pick the thicker one. A token description can: "For selected items." Without it, people guess, or ask someone, or use the wrong one, and the borders in the product stop matching.
+
+A token description helps more than one kind of reader. Designers and developers can read it while they are choosing a token. An AI tool that turns designs into code can read it as a small set of instructions. And in a tool that searches descriptions, people can find a token by a word that isn't in its name.
+
+### How teams do it
+
+These teams all write down what a token is for. They keep the note in different places.
+
+| Who | What they do | An example |
+| --- | --- | --- |
+| [Polaris](https://github.com/Shopify/polaris/blob/main/polaris-tokens/README.md), by Shopify | Stores a description with the token, in the code | "For use as a background color, in components such as Page and Frame backgrounds."<sup>1</sup> |
+| [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | Prints a short "Role" beside each colour token on its website | `$layer-01`: "Container color on $background"<sup>2</sup> |
+| [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | Lists usage descriptions with its tokens,<sup>3</sup> and asks people to choose by the name and the description<sup>4</sup> | |
+| [Penpot](https://help.penpot.app/user-guide/design-systems/design-tokens/), a design tool | Lets you add a description to a token if you want one<sup>5</sup> | |
+
+The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for token files that writes the description as `$description`. It is optional plain text explaining the token's purpose.<sup>6</sup> What happens to it next depends on the tool. The format says design tools may show it where tokens are picked,<sup>7</sup> and a tool that turns tokens into code may write it into the code as a comment, a note for people that the computer skips.<sup>8</sup> A [group](token-group.md), a folder-like set of tokens that belong together, can have a description too.<sup>9</sup>
+
+### Also called
+
+In a token file, a description is labelled `$description`. People call it a description, or a design token description. It is not the same as a code comment, although a tool may turn it into one.
+
+### Common mistake
+
+Repeating the name or the value in the token description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as [dark mode](../design-systems/mode.md). A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
+
+### Future friendly approach to token descriptions
+
+**Write what a person or an agent needs beyond the name and the value.** That could be how to use the token, or a word people will search for. If there is nothing like that to say, leave it empty.
 
 If you are working towards an AI-assisted design-to-development workflow, where AI tools help turn designs into code, descriptions come in super handy. They work like a set of mini instructions for the LLM (large language model, the kind of AI that reads and writes text). Before those workflows, you used descriptions for things you wanted surfaced to developers, designers and the other people on your team who use these tokens. That still matters.
 
 A description can also help people search. Say one colour is always used for the confetti when someone finishes something. You may not have a token with "confetti" in its name. But if you put it in the description, then in a tool that searches descriptions, someone looking for the confetti colour will find it.
 
-The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for token files that writes the description as `$description`. It is optional plain text explaining the token's purpose.<sup>1</sup> What happens to it next depends on the tool. The format says design tools may show it where tokens are picked,<sup>2</sup> and a tool that turns tokens into code may write it into the code as a comment, a note for people that the computer skips.<sup>3</sup>
-
-A [group](token-group.md) can have a description too.<sup>4</sup> A group is a folder-like set of tokens that belong together. Descriptions at the group level could help agents (software that does tasks for you) and developers without cluttering the experience for designers in Figma.
-
-A description only helps when it says something that a person or an agent needs beyond the name and the value, such as how to use the token. If there is nothing like that to say, leave it empty.
-
-### Examples
-
-These come from Future Friendly UI, Sam Gordashko's [design system](../design-system.md), a set of related systems that manage shared design decisions. The descriptions are quoted exactly as stored.
+These come from Future Friendly UI, Sam Gordashko's design system. The descriptions are quoted exactly as stored.
 
 | Token name | Its description |
 | --- | --- |
@@ -63,19 +84,11 @@ These come from Future Friendly UI, Sam Gordashko's [design system](../design-sy
 
 The first two are both border thicknesses. One is `1px` and the other is `4px`. The numbers alone don't tell you when to pick the thicker one, and the descriptions do. The third says which [components](../component.md), the parts you reuse such as a menu, the shadow is meant for. The last one is an [option token](option-token.md), one of all the colours there are to choose from, and it has nothing extra to say.
 
-### Also called
-
-In a token file, a description is labelled `$description`. People call it a description, or a design token description. It is not the same as a code comment, although a tool may turn it into one.
-
-### Common mistake
-
-Repeating the name or the value in the token description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as [dark mode](../design-systems/mode.md). A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
-
-### In practice
+To try this in your own system, start here.
 
 * **Write how to use it.** Keep it short and about that one token, and choose the words people will search by.
 * **Use the same words for the same use.** If two tokens are used the same way, give them the same description, so nobody hunts for a difference that isn't there.
-* **Put shared notes on the group.** When something is true for every token in a group, write it once on the group and keep each token's note for what is special about it.
+* **Put shared notes on the group.** When something is true for every token in a group, write it once on the group and keep each token's note for what is special about it. Descriptions at the group level could help agents (software that does tasks for you) and developers without cluttering the experience for designers in Figma.
 
 ***
 
@@ -89,7 +102,12 @@ Repeating the name or the value in the token description. "Small space, 0.5rem" 
 
 ### Sources
 
-1. "A plain text description explaining the token's purpose can be provided via the optional $description property." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
-2. "Design tools MAY display the description as a tooltip or alongside tokens wherever they can be selected" - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
-3. "Translation tools MAY render the description to a source code comment alongside the variable or constant they export." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
-4. "A plain JSON string describing the group's purpose" - Design Tokens Format Module 2025.10, 6.3 Group Properties [https://www.designtokens.org/tr/2025.10/format/#x6-3-group-properties](https://www.designtokens.org/tr/2025.10/format/#x6-3-group-properties)
+1. "For use as a background color, in components such as Page and Frame backgrounds." - Polaris Tokens README, Polaris (Shopify) [https://github.com/Shopify/polaris/blob/main/polaris-tokens/README.md](https://github.com/Shopify/polaris/blob/main/polaris-tokens/README.md)
+2. "$layer-01 Container color on $background" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
+3. "Find all of our available design tokens and their usage descriptions in all tokens" - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+4. "Use design tokens with names and descriptions that fit your specific situation." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+5. "Description: You can also choose to add a description to your token." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
+6. "A plain text description explaining the token's purpose can be provided via the optional $description property." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
+7. "Design tools MAY display the description as a tooltip or alongside tokens wherever they can be selected" - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
+8. "Translation tools MAY render the description to a source code comment alongside the variable or constant they export." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
+9. "A plain JSON string describing the group's purpose" - Design Tokens Format Module 2025.10, 6.3 Group Properties [https://www.designtokens.org/tr/2025.10/format/#x6-3-group-properties](https://www.designtokens.org/tr/2025.10/format/#x6-3-group-properties)
