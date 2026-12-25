@@ -16,6 +16,10 @@ related:
   - naming-convention
   - scale
   - component
+  - design-system
+child_of: design-system
+contrasts_with:
+  - hierarchy
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25
@@ -38,13 +42,38 @@ A focal point is the place your eye goes first. The decisions that work together
 
 ### Why it matters in design systems
 
-A [design system](../design-system.md), the set of related systems that manage a team's design decisions, needs more than one version of a button. If everything on a page is loud, nothing stands out. So you make a small set of versions that go from quiet to loud, and you name them.
+A [design system](../design-system.md), the set of related systems that manage a team's design decisions, needs more than one version of a button. If every button on a page is loud, nothing stands out, and people don't know where to look first. Emphasis is how you decide which ones are loud and which ones are quiet.
 
-Three words are often enough: `subtle`, `standard` and `strong`. Your team can choose others. They are a [scale](scale.md), a range of steps in order. The words describe how much something stands out, and that stays true wherever you put it. Words like `primary` and `secondary` describe importance, and importance changes with what is around them. [Hierarchy](hierarchy.md) shows what goes wrong when the two get mixed up.
+When a design system has levels of emphasis with names, such as a strong button and a subtle one, a designer can choose the right one without inventing a new style. Each level can bring its colour, border and shadow with it, so two designers who both choose "strong" get the same button. Without named levels, every team makes its own loud button, and a product ends up with several that don't match.
 
-Emphasis is relative. A strong button is strong compared with the rest of the system, and against the background it is made for.
+Emphasis is relative. A strong button is strong compared with the rest of the design system, and against the background it is made for.
 
-### Example
+### How teams do it
+
+These published design systems all have levels of emphasis, and they use different words for them.
+
+| Design system | Its words for emphasis |
+| --- | --- |
+| [Atlassian](https://atlassian.design/foundations/color) | A long range, from `subtlest` to `boldest`<sup>1</sup> |
+| [GitLab](https://design.gitlab.com/product-foundations/design-tokens-reading) | `default`, `subtle` and `strong`<sup>2</sup> |
+| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | `default`, then `muted` for the quieter version of a colour and `emphasis` for the stronger one<sup>3</sup> |
+| [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | High, medium and low emphasis when it describes its buttons.<sup>4</sup> The buttons themselves are named `primary`, `secondary` and `tertiary` |
+
+### Also called
+
+You may hear visual emphasis or visual prominence. [Carbon](https://carbondesignsystem.com/components/button/usage/) uses "visual prominence" when it compares its buttons.<sup>5</sup> Some people say visual hierarchy, which can also mean the order of a whole page. [Hierarchy](hierarchy.md) covers that.
+
+When `emphasis` is itself a word in a name, as it is in Primer, it can be hard to read on its own. Someone may guess that it means italics, or that it is the name of a [brand](brand.md).
+
+In HTML, the language that structures web pages, the `em` element is also about emphasis. It means stress emphasis,<sup>6</sup> the way you say one word more strongly in a sentence. Moving it changes the meaning of the sentence,<sup>7</sup> not only how it looks.
+
+### Common mistake
+
+Naming the level for how it looks. A `solid` button and a `ghost` button are easy to picture, but the look can change. In one brand, the strong button may be a solid fill. In another, it may be a soft tint, because that is what stands out there. If the name is `strong`, a [theme](../theme.md), which sets the styling for a context such as a brand, can change the look, and the name stays true. If you only have one brand and the look is never going to vary, names like `solid`, `outlined` and `ghost` can work. Agree on it with your developers and write it down.
+
+### Future friendly approach to emphasis
+
+**Start with three steps, and name them for how much they stand out.** We use `subtle`, `standard` and `strong`. They are a [scale](scale.md), a range of steps in order. The words stay true wherever you put the button. Words like `primary` and `secondary` describe importance, and importance changes with what is around them. [Hierarchy](hierarchy.md) shows what goes wrong when the two get mixed up.
 
 These are three versions of the neutral button in Future Friendly UI, Sam Gordashko's design system, when nobody is touching them. The last two columns are parts of the names of the [decision tokens](decision-token.md) behind them, the choices the team has already made and named.
 
@@ -58,19 +87,9 @@ One word, such as `strong`, brings a fill, a border, a text colour and a shadow 
 
 A [text style](../design-systems/text-style.md), a saved set of choices for text, can use the same words. `font.body.md-standard` and `font.body.md-strong` are the same size, and the second one stands out more. It doesn't matter whether the typeface gives you semi-bold, bold or black for it. The name still says that it is the stronger one.
 
-### Also called
+When you choose your own levels, try this.
 
-You may hear visual emphasis or visual prominence. Carbon, IBM's design system, uses "visual prominence" when it compares its buttons,<sup>1</sup> and it talks about high-emphasis, medium-emphasis and low-emphasis ones.<sup>2</sup> Some people say visual hierarchy, which can also mean the order of a whole page. [Hierarchy](hierarchy.md) covers that. In Primer, GitHub's design system, `emphasis` is itself a word in a token name, for a stronger version of a colour.<sup>3</sup> On its own, that word can be hard to read. Someone may guess that it means italics, or that it is the name of a [brand](brand.md).
-
-In HTML, the language that structures web pages, the `em` element is also about emphasis. It means stress emphasis,<sup>4</sup> the way you say one word more strongly in a sentence. Moving it changes the meaning of the sentence,<sup>5</sup> not only how it looks.
-
-### Common mistake
-
-Naming the level for how it looks. A `solid` button and a `ghost` button are easy to picture, but the look can change. In one brand, the strong button may be a solid fill. In another, it may be a soft tint, because that is what stands out there. If the name is `strong`, a [theme](../theme.md), which sets the styling for a context such as a brand, can change the look, and the name stays true. If you only have one brand and the look is never going to vary, names like `solid`, `outlined` and `ghost` can work. Agree on it with your developers and write it down.
-
-### In practice
-
-* **Start with three steps.** Add a fourth, stronger than strong, only when you need it. Tags and badges often do, because they come in so many versions. Future Friendly UI uses `highlight` for some colours. For text its fourth word is `expressive`, which is no heavier than `strong`. In English it stands out by being italic. Not every [script](../../language-terms/writing-systems-and-scripts/script.md) has [italics](../../programming-terms/fonts/faux-italic.md), so another language may need another way to show it.
+* **Add a fourth step only when you need it.** Tags and badges often do, because they come in so many versions. Future Friendly UI uses `highlight` for some colours. For text its fourth word is `expressive`, which is no heavier than `strong`. In English it stands out by being italic. Not every [script](../../language-terms/writing-systems-and-scripts/script.md) has [italics](../../programming-terms/fonts/faux-italic.md), so another language may need another way to show it.
 * **Pick words that can describe a combination.** `bold` is only about weight, and `large` is only about size. A word for emphasis has to cover all of the decisions together. Write the words and their order into your [naming convention](naming-convention.md).
 * **Keep the quiet one readable.** Subtle means it stands out less, not that it is hard to see. Text still needs enough contrast with its background for people to read it. [Colour ramp](colour-ramp.md) covers how much, and [accessibility](../design-systems/accessibility.md) covers why.
 
@@ -86,8 +105,10 @@ Naming the level for how it looks. A `solid` button and a `ghost` button are eas
 
 ### Sources
 
-1. "Although secondary buttons have less visual prominence because they are less saturated than their primary counterparts, they are still tonally heavy." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
-2. "A high-emphasis button can be accompanied by medium- and low-emphasis buttons that perform less important actions." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
-3. "The opposite of "muted", emphasis is a stronger color variant." - Token names, Primer (GitHub) [https://primer.style/foundations/primitives/token-names](https://primer.style/foundations/primitives/token-names)
-4. "The em element represents stress emphasis of its contents." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
-5. "The placement of stress emphasis changes the meaning of the sentence." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
+1. "Emphasis can range from subtlest to boldest." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
+2. "Example ordinal scale are default, subtle, strong and sm, md, lg." - Reading design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-reading](https://design.gitlab.com/product-foundations/design-tokens-reading)
+3. "The secondary color variant for a given token." and "The opposite of "muted", emphasis is a stronger color variant." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
+4. "A high-emphasis button can be accompanied by medium- and low-emphasis buttons that perform less important actions." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
+5. "Although secondary buttons have less visual prominence because they are less saturated than their primary counterparts, they are still tonally heavy." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
+6. "The em element represents stress emphasis of its contents." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
+7. "The placement of stress emphasis changes the meaning of the sentence." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
