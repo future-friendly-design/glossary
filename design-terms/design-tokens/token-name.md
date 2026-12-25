@@ -55,7 +55,7 @@ These published design systems all build a token name from parts in a set order.
 | Design system | What comes first | An example |
 | --- | --- | --- |
 | [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | The kind of decision, such as colour or space<sup>1</sup> | `color.icon.success`<sup>2</sup> |
-| [Cloudscape](https://cloudscape.design/foundation/visual-foundation/design-tokens/), by AWS | The category, and then it gets more specific | `color > background > input > disabled`<sup>3</sup> |
+| [Cloudscape](https://cloudscape.design/foundation/visual-foundation/design-tokens/), by Amazon Web Services | The category, and then it gets more specific | `color > background > input > disabled`<sup>3</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-authoring) | The group or the component<sup>4</sup> | `avatar.fallback.background.purple`<sup>5</sup> |
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | For a component's token, the component or pattern | `button-primary-bgColor-hover`<sup>6</sup> |
 

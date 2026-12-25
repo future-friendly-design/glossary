@@ -54,7 +54,7 @@ These published scales all put steps in order. The numbers in their names mean d
 | --- | --- | --- |
 | [Radix Colors](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale) | Colour, in 12 steps<sup>1</sup> | Its job. Each step was made for at least one use,<sup>2</sup> such as step 1 for the background of an app<sup>3</sup> |
 | [USWDS](https://designsystem.digital.gov/design-tokens/color/overview/), the U.S. government's design system | Colour | How light or dark it is, from 0 for white to 100 for black<sup>4</sup> |
-| [Primer](https://primer.style/product/getting-started/foundations/color-usage/), by GitHub | Greys, one scale for light and one for dark | Its place in the order. The light scale starts with white, and the dark scale starts with black<sup>5</sup> |
+| [Primer](https://primer.style/product/getting-started/foundations/color-usage/), by GitHub | Greys, one scale for light and one for dark | Its place in the order. The light scale starts with white, and the dark scale starts with black.<sup>5</sup> [Colour ramp](colour-ramp.md) shows what some of the steps are for |
 | [Atlassian](https://atlassian.design/foundations/spacing) | Space | Its size, as a percentage of 8 pixels. `space.200` is 16 pixels<sup>6</sup> |
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a colour module that advises against numbering colours 1, 2, 3, so that there is room to add one in between.<sup>7</sup> That advice is a recommendation, and Radix Colors uses 1 to 12. Choose what your team can live with.

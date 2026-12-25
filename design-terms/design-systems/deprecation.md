@@ -39,25 +39,28 @@ license: CC-BY-4.0
 
 Deprecation is marking a part of a design system as no longer recommended while it still works, so people have time to move to its replacement.
 
-The part can be a [component](../component.md), a reusable piece of the interface, a [design token](../design-token.md), a design decision written down with a name, or a whole [component library](component-library.md), which is where a team shares its components. In a [design system](../design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, other people have built things with that part, so taking it away without warning breaks their work. Deprecated does not mean deleted. MDN Web Docs, a reference for web developers, uses the word for a technology that is no longer recommended and may still work.<sup>1</sup> Removing it later is a [breaking change](../breaking-change.md), an update that requires an engineer to manually update the code.
+The part can be a [component](../component.md), a reusable piece of the interface, a [design token](../design-token.md), a design decision written down with a name, or a whole [component library](component-library.md), which is where a team shares its components. In a [design system](../design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, other people have built things with that part, so taking it away without warning can break their work. Deprecated does not mean deleted. MDN Web Docs, a reference for web developers, uses the word for a technology that is no longer recommended and may still work.<sup>1</sup> Removing it later is a [breaking change](../breaking-change.md), an update that requires an engineer to manually update the code.
 
 ### Why it matters in design systems
 
-The corner shop puts up a sign: "We are moving on March 1. Find us at number 40." For a few weeks both addresses work, and nobody arrives at a locked door. Deprecation is that sign.
+The corner shop puts up a sign: "We are moving on March 1. Find us at number 40." For a few weeks both addresses work, and nobody arrives at a locked door. Deprecation is that sign, for a part of a design system.
 
-Design systems collect old things. There may be two buttons because one replaced the other, and new people cannot tell which is which. A clear mark helps them choose the right one today, and gives everyone else a plan. Brad Frost lists several reasons for retiring a part. One is simply that nobody has used it for ages.<sup>2</sup>
+A design system, the shared set of parts and decisions behind a team's products, collects old things. There may be two buttons because one replaced the other, and new people cannot tell which is which. If the old one simply disappears, every page that uses it can break. If it stays with no mark, people keep building with it.
 
-### Example
+Deprecation avoids both. A clear mark helps people choose the right button today, and gives everyone else time to plan the move. Brad Frost lists several reasons for retiring a part. One is simply that nobody has used it for ages.<sup>2</sup>
 
-A team has a new date picker to replace an old one. Changing the old one would break the pages that use it, so the team leaves it alone and adds the new one beside it. The example is made up.
+### How teams do it
 
-| Step | The old date picker | The new date picker |
-| --- | --- | --- |
-| Before | In use | Being built |
-| Deprecated | Still works, and is marked "Deprecated. Use the new one." | Ready to use |
-| Removed | Gone, in a release that everyone was told about | In use |
+Teams draw the line in different places. These published design systems differ in what "deprecated" promises, and in how long the old part stays.
 
-Design tokens can carry the mark in the file itself. The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md)'s format, a community group's specification for token files, has an optional `$deprecated` property, and it can hold the reason.<sup>3</sup> The token in this example is made up.
+| Design system | What happens to a deprecated part |
+| --- | --- |
+| [Atlassian](https://atlassian.design/release-phases) | It has two phases. In the first, a feature is being considered for deprecation.<sup>3</sup> In the second, it is no longer supported and will be removed after a set period, with a recommended replacement<sup>4</sup> |
+| [USWDS](https://designsystem.digital.gov/components/lifecycle/), the U.S. government's design system | It stays in the code and gets no more updates.<sup>5</sup> When it is taken out of the code, it is called retired |
+| [Forma 36](https://github.com/contentful/forma-36/blob/HEAD/DEPRECATION.md), by Contentful | It keeps working for at least one major version or six months, whichever is longer<sup>6</sup> |
+| [GitLab](https://design.gitlab.com/get-started/uik-breaking-changes), for its design files | It stays for at least one milestone, a set period of work.<sup>7</sup> Its page gets "DEPRECATED" in the name and a red background<sup>8</sup> |
+
+Design tokens can carry the mark in the file itself. The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md)'s format, a community group's specification for token files, has an optional `$deprecated` property, and it can hold the reason.<sup>9</sup> The token in this example is made up.
 
 ```json
 {
@@ -71,15 +74,26 @@ Design tokens can carry the mark in the file itself. The [Design Tokens Communit
 
 ### Also called
 
-Sunsetting and retiring are used for the same idea, and often for the whole path to removal. Obsolete is an older word that some people use for a thing that is already gone. MDN stopped using it, because the difference was not very helpful.<sup>4</sup>
+Sunsetting and retiring are used for the same idea, and often for the whole path to removal. Obsolete is an older word that some people use for a thing that is already gone. MDN stopped using it, because the difference was not very helpful.<sup>10</sup>
 
-Teams draw the line in different places. Atlassian's design system has two phases, one for features that are being considered for deprecation,<sup>5</sup> and one for features that are no longer supported and will be removed after a set period, with a recommended replacement.<sup>6</sup>
+### Future friendly approach to deprecation
 
-### In practice
+**Keep the old one working, put the new one beside it, and make the old one easy to spot.** People can finish what they are working on, and use the new one from now on.
 
-* **Answer three questions in the same place.** "Deprecated" tells people what not to use. They also need to know what replaces it, why, and when it will be removed. Put the answers in the component's description, where people will see them when they are about to use it.
-* **Make it easy to see in the library.** Move the old components into a frame or a page of their own with "deprecated" in the name. A light red background helps you to notice them, and the word helps everyone, including people who do not see the red.
-* **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>7</sup> [Versioning](versioning.md) explains the numbers.
+Say a team has a new date picker to replace an old one. Changing the old one would break the pages that use it, so the team leaves it alone and adds the new one beside it. The example is made up.
+
+| Step | The old date picker | The new date picker |
+| --- | --- | --- |
+| Before | In use | Being built |
+| Deprecated | Still works, and is marked "Deprecated. Use the new one." | Ready to use |
+| Removed | Gone, in a release that everyone was told about | In use |
+
+To try this in your own system, start here. If another way suits your team, use it.
+
+* **Give old components a place of their own.** Move them into a frame or a page with "deprecated" in the name. You can even call it the graveyard. Everyone can see what is old, and the rest of the file stays tidy.
+* **Add a light red background.** It helps you to notice them, and the word helps everyone, including people who do not see the red.
+* **Answer three questions in the same place.** "Deprecated" tells people what not to use. They also need to know what replaces it, why, and when it will be removed. The component's description is a good place for the answers, because people can see them when they are about to use it.
+* **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>11</sup> [Versioning](versioning.md) explains the numbers.
 * **Finish the job.** Decide who checks that nothing uses the old part, and then remove it. A library full of things that were deprecated years ago is as confusing as one with no marks at all.
 
 ***
@@ -97,8 +111,12 @@ Teams draw the line in different places. Atlassian's design system has two phase
 
 1. "The term deprecated on MDN Web Docs is used to mark an API or technology that is no longer recommended." and "may still work" - Experimental, deprecated, and obsolete, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete)
 2. "Patterns can be deprecated for a number of reasons." and "Perhaps a pattern sat there unused by any application for ages." - Brad Frost, Atomic Design, chapter 5 [https://atomicdesign.bradfrost.com/chapter-5/](https://atomicdesign.bradfrost.com/chapter-5/)
-3. "The $deprecated property MAY be used to mark a token as deprecated, and optionally explain the reason." - Design Tokens Format Module 2025.10, Deprecated (optional) [https://www.designtokens.org/tr/2025.10/format/](https://www.designtokens.org/tr/2025.10/format/)
-4. "Because the distinction between obsolete and deprecated is not very helpful, we do not use the term obsolete on MDN Web Docs anymore." - Experimental, deprecated, and obsolete, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete)
-5. "This feature is being considered for deprecation." - Release phases, Atlassian Design System [https://atlassian.design/release-phases](https://atlassian.design/release-phases)
-6. "This feature is no longer supported and will be removed after the deprecation period ends. We have provided a recommended solution to replace it and communicated how to move to it." - Release phases, Atlassian Design System [https://atlassian.design/release-phases](https://atlassian.design/release-phases)
-7. "there should be at least one minor release that contains the deprecation so that users can smoothly transition to the new API." - Semantic Versioning 2.0.0, How should I handle deprecating functionality? (advice) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+3. "This feature is being considered for deprecation." - Release phases, Atlassian Design System [https://atlassian.design/release-phases](https://atlassian.design/release-phases)
+4. "This feature is no longer supported and will be removed after the deprecation period ends. We have provided a recommended solution to replace it and communicated how to move to it." - Release phases, Atlassian Design System [https://atlassian.design/release-phases](https://atlassian.design/release-phases)
+5. "The component is still available in the code base, but it will not receive any updates." and "Retired The component is removed from the code base." - USWDS component lifecycle, U.S. Web Design System [https://designsystem.digital.gov/components/lifecycle/](https://designsystem.digital.gov/components/lifecycle/)
+6. "Feature remains fully functional" and "At least one major version cycle or 6 months, whichever is longer" - Deprecation Process, Forma 36 (Contentful) [https://github.com/contentful/forma-36/blob/HEAD/DEPRECATION.md](https://github.com/contentful/forma-36/blob/HEAD/DEPRECATION.md)
+7. "When a component or style is deprecated it should remain available for at least one milestone before fully being removed from the UI kit." - Breaking changes, GitLab Pajamas [https://design.gitlab.com/get-started/uik-breaking-changes](https://design.gitlab.com/get-started/uik-breaking-changes)
+8. "Append (⚠️ DEPRECATED) to the page name." and "Deprecated pages have a color.red.100 background color" - Breaking changes, GitLab Pajamas [https://design.gitlab.com/get-started/uik-breaking-changes](https://design.gitlab.com/get-started/uik-breaking-changes)
+9. "The $deprecated property MAY be used to mark a token as deprecated, and optionally explain the reason." - Design Tokens Format Module 2025.10, Deprecated (optional) [https://www.designtokens.org/tr/2025.10/format/](https://www.designtokens.org/tr/2025.10/format/)
+10. "Because the distinction between obsolete and deprecated is not very helpful, we do not use the term obsolete on MDN Web Docs anymore." - Experimental, deprecated, and obsolete, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete)
+11. "there should be at least one minor release that contains the deprecation so that users can smoothly transition to the new API." - Semantic Versioning 2.0.0, How should I handle deprecating functionality? (advice) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)

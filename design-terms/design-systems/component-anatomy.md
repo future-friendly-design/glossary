@@ -38,23 +38,49 @@ license: CC-BY-4.0
 
 Component anatomy is the parts that live inside a component and how we understand the relationships between them.
 
-A design system is a system made of smaller systems, and a [component](../component.md) is one of them. Anatomy is a word for the parts of a body and how they connect. When you zoom in on a component, you see its parts in the same way. Every component is made from the same few kinds of parts. In a design file, it always has a container, a box that holds the rest, even when you can't see it. It often has text. It sometimes has icons or other drawn shapes, and it can have motion. These parts are also known as [design elements](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
+A [design system](../design-system.md) is a system made of smaller systems, and a [component](../component.md), a reusable piece of an interface such as a button, is one of them. Anatomy is a word for the parts of a body and how they connect. When you zoom in on a component, you see its parts in the same way. Components are made from the same few kinds of parts. In a design file, there is always a container, a box that holds the rest, even when you can't see it. There is often text. Sometimes there are icons or other drawn shapes, and there can be motion. These parts are also known as [design elements](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
 
 ### Why it matters in design systems
 
-When something looks wrong on a button, the first question is where. Is it the box, the words or the icon? You can only answer that if the parts have names, and if everyone uses the same ones.
+When something looks wrong on a button, the first question is where. Is it the box, the words or the icon? Those parts, and how they fit together, are the button's component anatomy. You can only answer the question if the parts have names, and if everyone uses the same ones.
 
-Names for the parts connect three things.
+In a [design system](../design-system.md), the set of related systems that manage a team's design decisions, names for the parts connect three things.
 
-* **The design file.** The layers, the named pieces inside a component, carry these names, so a teammate can find the one to change.
+* **The design file.** The layers, the named pieces inside a component, can carry these names, so a teammate can find the one to change.
 * **The code.** Developers have names for the parts too. When the two match, nobody has to translate.
-* **The [design tokens](../design-token.md).** A token is a named design decision, and a token made for one component often says which part it is for. In `action.button.neutral.strong.rest.label.color`, `label` is the part.
+* **The [design tokens](../design-token.md).** A token is a named design decision, and a token made for one component can say which part it is for. In a name such as `button.label.color`, `label` is the part.
 
 Knowing the parts also tells you which decisions are possible. Text can have a colour and a [font](../../programming-terms/fonts/font.md). A container can have a background, a border and [spacing](../design-tokens/spacing.md). Neither can take everything.
 
-### Example
+### How teams do it
 
-These are some of the parts of the `form-text-field` component in Future Friendly UI, Sam Gordashko's [design system](../design-system.md). It is where someone types a short answer.
+A text field is where someone types a short answer. These published libraries of code all have one, and most of its parts are the same. The names are not.
+
+| Library | The words that say what to type | The extra help | The message when something is wrong |
+| --- | --- | --- | --- |
+| [Base UI](https://base-ui.com/react/components/field) | `Field.Label` | `Field.Description` | `Field.Error`<sup>1</sup> |
+| [Primer](https://primer.style/product/components/form-control/), by GitHub | `FormControl.Label` | `FormControl.Caption` | `FormControl.Validation`<sup>2</sup> |
+| [shadcn/ui](https://ui.shadcn.com/docs/components/base/field) | `FieldLabel` | `FieldDescription` | `FieldError`<sup>3</sup> |
+
+Teams also show the anatomy in different ways. [React Aria](https://react-aria.adobe.com/TextField), by Adobe, has a picture with labels that point to the parts.<sup>4</sup> [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM, puts a letter on each part of a button and lists what the letters mean.<sup>5</sup>
+
+In code, the outermost part isn't always a box. In [Base UI](https://base-ui.com/react/components/dialog), the outer part of a dialog, a window that opens on top of the page, groups the other parts and adds nothing to the page itself.<sup>6</sup>
+
+### Also called
+
+People also say component parts, or component architecture. Libraries of ready-made components for developers use the word anatomy as well. The documentation for Base UI has an "Anatomy" section that shows the parts to assemble,<sup>7</sup> and Radix Primitives does the same.<sup>8</sup>
+
+[Angular](https://angular.dev/guide/components), a set of tools for building web applications, uses "anatomy of a component" for something else. It means the pieces of code a component is written with, such as its class and its template.<sup>9</sup>
+
+Some of the names differ from a design file. The outermost part is often called `root` in code. In a design file it is the component itself, so people know it by the component's name.
+
+### Common mistake
+
+Listing the styling when you were asked for the parts. "Colour, spacing, border, shadow" is a list of decisions. It is not wrong, it is one level deeper than the question. Find the parts first, then decide what each one can take. If you start with the styling, it is easy to miss a part or to give a decision to a part that can't use it.
+
+### Future friendly approach to component anatomy
+
+**Name the parts first, then decide what each one can take.** These are some of the parts of the `form-text-field` component in Future Friendly UI, Sam Gordashko's design system. It is where someone types a short answer.
 
 | Part | What kind it is | What it does |
 | --- | --- | --- |
@@ -67,22 +93,16 @@ These are some of the parts of the `form-text-field` component in Future Friendl
 
 You can't see all of them at once. The `error` appears only when the answer is [not valid](validation-state.md). It is still part of the anatomy.
 
-### Also called
+The names of the parts are used in the tokens too. In `action.button.neutral.strong.rest.label.color`, which is the colour of the words on a button, `label` is the part.
 
-People also say component parts, or component architecture. Libraries of ready-made components for developers use the word anatomy as well. The documentation for Base UI has an "Anatomy" section that shows the parts to assemble,<sup>1</sup> and Radix Primitives does the same.<sup>2</sup>
-
-Some of the names differ from a design file. The outermost part is often called `root` in code. In a design file it is the component itself, so people know it by the component's name.
-
-### Common mistake
-
-Listing the styling when you were asked for the parts. "Colour, spacing, border, shadow" is a list of decisions. It is not wrong, it is one level deeper than the question. Find the parts first, then decide what each one can take. If you start with the styling, it is easy to miss a part or to give a decision to a part that can't use it.
-
-### In practice
+To name the parts of your own components, try this.
 
 * **Name a part for its job.** An icon that people may change can be called `icon`. The check mark inside a checkbox should never become a star, so a more specific name tells people not to change it.
 * **Give each part its own name.** `icon`, `label`, `icon` is hard to read for a developer or a machine. `icon-start`, `label`, `icon-end` is clear.
 * **Ask the people who build it.** Developers can often tell you what a part is called in code, and what it can't be called.
 * **Look for the same part everywhere.** If the words on a button are called `label`, the words on a checkbox can be called `label` too.
+
+If your code library already has names for the parts, you can start from those.
 
 ***
 
@@ -97,5 +117,12 @@ Listing the styling when you were asked for the parts. "Colour, spacing, border,
 
 ### Sources
 
-1. "Import the component and assemble its parts:" - Accordion, Base UI documentation [https://base-ui.com/react/components/accordion](https://base-ui.com/react/components/accordion)
-2. "Import all parts and piece them together." - Dialog, Radix Primitives documentation [https://www.radix-ui.com/primitives/docs/components/dialog](https://www.radix-ui.com/primitives/docs/components/dialog)
+1. "`<Field.Label />`", "`<Field.Description />`", "`<Field.Error />`" - Field, Base UI documentation [https://base-ui.com/react/components/field](https://base-ui.com/react/components/field)
+2. "`<FormControl.Label>`", "`<FormControl.Caption>`", "`<FormControl.Validation`" - FormControl, Primer (GitHub) [https://primer.style/product/components/form-control/](https://primer.style/product/components/form-control/)
+3. "`<FieldLabel`", "`<FieldDescription>`", "`<FieldError>`" - Field, shadcn/ui documentation [https://ui.shadcn.com/docs/components/base/field](https://ui.shadcn.com/docs/components/base/field)
+4. "Shows a text field component with labels pointing to its parts, including the input, and label elements." - TextField, React Aria documentation (Adobe) [https://react-aria.adobe.com/TextField](https://react-aria.adobe.com/TextField)
+5. "Anatomy of buttons 1. Button A. Label B. Container C. Icon (optional)" - Button, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
+6. "Groups all parts of the dialog. Doesn’t render its own HTML element." - Dialog, Base UI documentation [https://base-ui.com/react/components/dialog](https://base-ui.com/react/components/dialog)
+7. "Import the component and assemble its parts:" - Accordion, Base UI documentation [https://base-ui.com/react/components/accordion](https://base-ui.com/react/components/accordion)
+8. "Import all parts and piece them together." - Dialog, Radix Primitives documentation [https://www.radix-ui.com/primitives/docs/components/dialog](https://www.radix-ui.com/primitives/docs/components/dialog)
+9. "Every component must have: A TypeScript class with behaviors such as handling user input and fetching data from a server" - Anatomy of a component, Angular documentation [https://angular.dev/guide/components](https://angular.dev/guide/components)

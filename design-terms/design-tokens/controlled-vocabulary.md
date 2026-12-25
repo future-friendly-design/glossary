@@ -65,7 +65,7 @@ There is no single right set of words. These published design systems use differ
 
 Teams also say semantic naming, terminology standards, or just "our words". Design systems writer Nathan Curtis writes about a team forming a controlled vocabulary.<sup>9</sup> The term comes from libraries and data work, where a standard describes it as a list of terms written out one by one<sup>10</sup> and asks for each one to have a clear definition.<sup>11</sup>
 
-You may also hear **taxonomy**. Many people, us included, use it for all the guidelines, patterns and decisions a team makes about names. In that same standard it is narrower, a controlled vocabulary arranged as a hierarchy,<sup>12</sup> with wider terms above narrower ones. `action` above `button` is a small example.
+You may also hear **taxonomy**. Many people, us included, use it for all the guidelines, patterns and decisions a team makes about names, which makes it another word for a naming convention. In that same standard it is narrower, a controlled vocabulary arranged as a hierarchy,<sup>12</sup> with wider terms above narrower ones. `action` above `button` is a small example.
 
 ### Common mistake
 

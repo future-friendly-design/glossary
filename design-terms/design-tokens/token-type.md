@@ -51,13 +51,13 @@ With a token type, a [design system](../design-system.md), the set of related sy
 
 ### How teams do it
 
-The format records the kind of value in the type. Some teams also put it in the name, and some leave it out of the name.
+The Design Tokens Community Group's format, a shared way to write token files, records the kind of value in the type. Some teams also put it in the name, and some leave it out of the name.
 
 | Who | Where the kind is recorded | An example |
 | --- | --- | --- |
 | [Design Tokens Community Group](https://www.designtokens.org/tr/2025.10/format/#x8-types), a W3C community group with a format for token files | In the type. Every token must use one of the format's types<sup>1</sup> | `$type`, such as `color` |
 | [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | At the start of the name<sup>2</sup> | `color.icon.success`<sup>3</sup> |
-| [Cloudscape](https://cloudscape.design/foundation/visual-foundation/design-tokens/), by AWS | At the start of the name, as the category<sup>4</sup> | `color > background > input > disabled`<sup>5</sup> |
+| [Cloudscape](https://cloudscape.design/foundation/visual-foundation/design-tokens/), by Amazon Web Services | At the start of the name, as the category<sup>4</sup> | `color > background > input > disabled`<sup>5</sup> |
 | [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | Not in its colour names, which start with the part of the interface | `$layer-01`<sup>6</sup> |
 
 The format of the [Design Tokens Community Group](design-tokens-community-group.md) writes the type as `$type`. As a requirement, tools must not guess the type by looking at the value.<sup>7</sup> Writing `$type` on each token is optional,<sup>8</sup> and [Design token](../design-token.md) explains where the type comes from when it is left off. [Tools that turn tokens into code](style-dictionary.md) may convert them differently depending on their type.<sup>9</sup>

@@ -53,7 +53,7 @@ Both of these published design systems write down their rules for names. They co
 
 | Design system | The words | The order | How it is written |
 | --- | --- | --- | --- |
-| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | A short list for colour, such as `default`, `muted` and `emphasis`<sup>1</sup> | The component comes before the property, and the state comes last, as in `control-danger-borderColor-rest`<sup>2</sup> | One character between the parts, which is a dash in CSS and a dot in JavaScript<sup>3</sup> |
+| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | A short list for colour, such as `default`, `muted` and `emphasis`<sup>1</sup> | In names for components, the component comes before the property, and the state comes last, as in `control-danger-borderColor-rest`<sup>2</sup> | One character between the parts, which is a dash in CSS and a dot in JavaScript<sup>3</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-authoring) | Words such as `default`, `subtle` and `strong`, in [its guide to reading tokens](https://design.gitlab.com/product-foundations/design-tokens-reading)<sup>4</sup> | Ten possible parts, from the group to the state<sup>5</sup> | Periods in the design token's name, such as `text.color.heading` |
 
 ### Also called
