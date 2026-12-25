@@ -20,9 +20,11 @@ What the page sections hold (a page has only the ones it needs, and some add the
 | Definition | What the term is; `summary` in the frontmatter is a short version |
 | Why it matters in design systems | Where it shows up in real work |
 | Example | A concrete case |
+| How teams do it | Published design systems side by side, each linked to its source |
 | Also called | What tools and specs call it |
 | Common mistake | The pitfall practitioners hit |
 | In practice | What to do about it in design, code and content |
+| Future friendly approach to ... | How Sam Gordashko does it, as something to try; it is one way, not the definition |
 | Related terms and mentions | Links to connected entries |
 | Further reading | Pages to learn more from |
 | Sources | The numbered sources behind the small raised numbers in the text, most with the quoted words and a link |
