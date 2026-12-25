@@ -66,7 +66,7 @@ This is a shortened piece of a token file from Future Friendly UI, Sam Gordashko
 }
 ```
 
-In a token file, each pair of curly braces holds what is inside one thing. These are not the braces around a token name, which make a reference. `spacing` is a group. `dynamic` is a group inside it, for the spacing that grows with the text size a reader has set. `1` and `2` are tokens, because they have a `$value`. A group does not.<sup>8</sup> `$type` says each value is a `dimension`, a size, and `rem` is a unit based on the reader's text size.
+In a token file, each pair of curly braces holds what is inside one thing. These are not the braces around a token name, which make a reference. `spacing` is a group. `dynamic` is a group inside it, for the [spacing](spacing.md) that grows with the text size a reader has set. `1` and `2` are tokens, because they have a `$value`. A group does not.<sup>8</sup> `$type` says each value is a `dimension`, a size, and `rem` is a unit based on the reader's text size.
 
 The two full names are `spacing.dynamic.1` and `spacing.dynamic.2`.
 
@@ -84,7 +84,7 @@ The two full names are `spacing.dynamic.1` and `spacing.dynamic.2`.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

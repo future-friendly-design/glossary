@@ -69,3 +69,7 @@ Scoping is a setting on a Figma variable that limits where it shows up, so that 
 [**Style**](style.md)
 
 A style is a set of properties or attributes that you define once in Figma and reuse across your design.
+
+[**Text style**](text-style.md)
+
+A text style combines a lot of different properties and attributes into one composite style for text.

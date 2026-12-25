@@ -125,6 +125,10 @@
   * [Token group](design-terms/design-tokens/token-group.md)
   * [Scale](design-terms/design-tokens/scale.md)
   * [Token flattening](design-terms/design-tokens/token-flattening.md)
+  * [Colour ramp](design-terms/design-tokens/colour-ramp.md)
+  * [Elevation](design-terms/design-tokens/elevation.md)
+  * [Spacing](design-terms/design-tokens/spacing.md)
+  * [Breakpoint](design-terms/design-tokens/breakpoint.md)
   * [Pure alias](design-terms/design-tokens/pure-alias.md)
 * [Design systems](design-terms/design-systems/README.md)
   * [Design system](design-terms/design-system.md)
@@ -138,6 +142,7 @@
   * [Variable collection](design-terms/design-systems/variable-collection.md)
   * [Scoping](design-terms/design-systems/scoping.md)
   * [Style](design-terms/design-systems/style.md)
+  * [Text style](design-terms/design-systems/text-style.md)
 
 ## Programming Terms
 
