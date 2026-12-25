@@ -84,7 +84,7 @@ Turning the border red and stopping there. The person can see that something is 
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Token name](../design-tokens/token-name.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Token name](../design-tokens/token-name.md) · [Design systems](./)
 
 ### Further reading
 

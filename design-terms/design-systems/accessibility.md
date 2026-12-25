@@ -61,7 +61,7 @@ Each row starts from a requirement in the Web Content Accessibility Guidelines (
 | You can see where the keyboard is (AA)<sup>8</sup> | One focus indicator, the outline that shows where the keyboard is, shared by every component | Whether something on the page covers it or cuts it off |
 | Targets, the areas you click or tap, are at least 24 by 24 CSS pixels, with exceptions (AA)<sup>9</sup> | A large enough area around small controls | How close you place them to each other |
 | Software can read the name and the role of each control, and can tell when its state changes (A)<sup>10</sup> | The role, such as "button", and a place to write the name | The words. Only you know what your icon means |
-| Text can be enlarged to 200 percent and nothing is lost, except for captions and pictures of text (AA)<sup>11</sup> | Text and spacing that grow together | Whether your longest text still fits |
+| Text can be enlarged to 200 percent and nothing is lost, except for captions and pictures of text (AA)<sup>11</sup> | Text and [spacing](../design-tokens/spacing.md) that grow together | Whether your longest text still fits |
 
 ### Example
 
@@ -91,7 +91,7 @@ Saying that a component "passes WCAG". The standard is met by whole pages, not b
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Measure](../typography/measure.md) · [Mode](mode.md) · [Readability](../typography/readability.md) · [Selection state](selection-state.md) · [Style](style.md) · [Theme](../theme.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Validation state](validation-state.md) · [Design systems](./)
+[Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Design system](../design-system.md) · [Elevation](../design-tokens/elevation.md) · [Interaction state](interaction-state.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Measure](../typography/measure.md) · [Mode](mode.md) · [Readability](../typography/readability.md) · [Selection state](selection-state.md) · [Spacing](../design-tokens/spacing.md) · [Style](style.md) · [Theme](../theme.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Validation state](validation-state.md) · [Design systems](./)
 
 ### Further reading
 

@@ -42,7 +42,7 @@ The name you agreed on in a design file is often not quite the name a developer 
 
 Common changes are to the casing and punctuation, and flattening to remove groups.<sup>3</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
 
-In the Design Tokens Community Group's format, a W3C community group's specification for token files, translation tools (the programs that turn tokens into code) are advised to build names from each token's path, because a path is unique within a file.<sup>4</sup> A path is all the group names and then the token's name. The format does not give a rule for how to join those parts into a name for code.
+In the [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, [translation tools](style-dictionary.md) (the programs that turn tokens into code) are advised to build names from each token's path, because a path is unique within a file.<sup>4</sup> A path is all the group names and then the token's name. The format does not give a rule for how to join those parts into a name for code.
 
 ### Examples
 
@@ -81,7 +81,7 @@ Capital letters can do the same. Token names that differ only in casing are like
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Scale](scale.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Scale](scale.md) · [Style Dictionary](style-dictionary.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

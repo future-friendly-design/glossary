@@ -84,7 +84,7 @@ Using one word for two things. "Pressed" can mean that a finger is on the button
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Token name](../design-tokens/token-name.md) · [Validation state](validation-state.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Child component](child-component.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Token name](../design-tokens/token-name.md) · [Validation state](validation-state.md) · [Design systems](./)
 
 ### Further reading
 
@@ -99,5 +99,5 @@ Using one word for two things. "Pressed" can mean that a finger is on the button
 5. "Indicates whether a grouping element owned or controlled by this element is expanded or collapsed." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-expanded [https://www.w3.org/TR/wai-aria-1.2/#aria-expanded](https://www.w3.org/TR/wai-aria-1.2/#aria-expanded)
 6. "Note that this state is not a button state, but we include it here because sometimes it is confused with the button pressed state." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
 7. "Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element." - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.1 Use of Color (a requirement, Level A) [https://www.w3.org/TR/WCAG22/#use-of-color](https://www.w3.org/TR/WCAG22/#use-of-color)
-8. "non-text indicators such as the check in a checkbox, or an arrow graphic indicating a menu is selected or open must have sufficient contrast to the adjacent colors." - Understanding Success Criterion 1.4.11: Non-text Contrast, W3C, explaining a Level AA requirement [https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
+8. "non-text indicators such as the check in a checkbox, or an arrow graphic indicating a menu is selected or open must have sufficient contrast to the adjacent colors." and "does not apply to inactive user interface components" - Understanding Success Criterion 1.4.11: Non-text Contrast, W3C, explaining a Level AA requirement [https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
 9. "This success criterion does not require that changes in color that differentiate between states of an individual component meet the 3:1 contrast ratio when they do not appear next to each other." - Understanding Success Criterion 1.4.11: Non-text Contrast, W3C (an explanation, not a requirement) [https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)

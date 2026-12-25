@@ -69,7 +69,7 @@ Figma's own word is "collection". It is not the same as a group, which is a smal
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Mode](mode.md) · [Option token](../design-tokens/option-token.md) · [Scoping](scoping.md) · [Style](style.md) · [Theme](../theme.md) · [Token group](../design-tokens/token-group.md) · [Token structure](../design-tokens/token-structure.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Design systems](./)
+[Breakpoint](../design-tokens/breakpoint.md) · [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Mode](mode.md) · [Option token](../design-tokens/option-token.md) · [Scoping](scoping.md) · [Style](style.md) · [Theme](../theme.md) · [Token group](../design-tokens/token-group.md) · [Token structure](../design-tokens/token-structure.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Design systems](./)
 
 ### Further reading
 

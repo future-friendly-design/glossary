@@ -3,7 +3,6 @@ term: Style
 slug: style
 aliases:
   - Figma style
-  - text style
   - color style
   - effect style
 tags:
@@ -55,7 +54,7 @@ You don't have to choose one or the other. A style can hold values you type in, 
 
 ### Example
 
-This is one text style from Future Friendly UI, Sam Gordashko's [design system](../design-system.md). It is written as a composite token named `font.body.md-standard`, and each part references another token. The values below come from its brand named `white-label`.
+This is one [text style](text-style.md) from Future Friendly UI, Sam Gordashko's [design system](../design-system.md). It is written as a composite token named `font.body.md-standard`, and each part references another token. The values below come from its brand named `white-label`.
 
 | Part | What it references | What it comes to in English |
 | --- | --- | --- |
@@ -85,7 +84,7 @@ Expecting a text style to match the code. A text style looks like one thing in F
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component library](component-library.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component library](component-library.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](../design-tokens/elevation.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Text style](text-style.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 
