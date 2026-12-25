@@ -47,7 +47,7 @@ A source of truth is not a promise that nothing will change. Brad Frost calls it
 
 ### Example
 
-In Future Friendly UI, Sam Gordashko's design system, one token file holds the token `colors.light.gray.12` with the value `#202020`, a very dark grey. No other colour token has to repeat that value. In the light theme, the background of a strong neutral button, when the pointer is over it, gets its colour by following references from one token to the next until it reaches `colors.light.gray.12`. A reference is a token pointing to another token by name.
+In Future Friendly UI, Sam Gordashko's design system, one token file holds the token `colors.light.gray.12` with the value `#202020`, a very dark grey. No other colour token has to repeat that value. In the light [theme](theme.md), which is one set of styling decisions, the background of a strong neutral button, when the pointer is over it, gets its colour by following references from one token to the next until it reaches `colors.light.gray.12`. A reference is a token pointing to another token by name.
 
 If the team chooses a slightly different grey, they change it in that one token. The button follows, and so does everything else that references it.
 
@@ -68,7 +68,7 @@ These can all be true for one team, because they answer different questions. Tok
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Figma variable](figma-variable.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Figma variable](figma-variable.md) · [Theme](theme.md) · [Design systems](design-systems/)
 
 ### Further reading
 

@@ -54,7 +54,7 @@ These token names come from Future Friendly UI, Sam Gordashko's design system. T
 | The change | Breaking? | Why |
 | --- | --- | --- |
 | `colors.light.gray.12` goes from `#202020` to a slightly lighter grey | No | The name is the same, so the new value flows through |
-| `action.button.neutral.strong.hover.root.background-color` references a different decision token | No | The button still uses the same name. Developers should know about it, but have nothing to fix |
+| `action.button.neutral.strong.hover.root.background-color` references a different [decision token](design-tokens/decision-token.md) | No | The button still uses the same name. Developers should know about it, but have nothing to fix |
 | `subtle` is renamed to `quiet` in every button token | Yes | Code that asks for the old name finds nothing |
 | One token is taken off a button and a different one is put on, and the button looks the same | Yes | The code has to be changed to use the other name |
 | A layer inside a published button is renamed | Yes | The name was part of the agreement with code |
@@ -67,7 +67,7 @@ In software you will also read incompatible change, or backward incompatible cha
 
 The signal for one is often in a version number. Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>1</sup> If a design system library is at `1.4.0` and any component has a breaking change, the next version is `2.0.0`.<sup>2</sup>
 
-Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, typography and space should count as breaking even when the names stay the same,<sup>3</sup> because a new size can push a layout out of place. If your team agrees, write down which ones.
+Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, [typography](../terms/typography.md) and space should count as breaking even when the names stay the same,<sup>3</sup> because a new size can push a layout out of place. If your team agrees, write down which ones.
 
 ### Common mistake
 
@@ -84,7 +84,7 @@ Tidying up names because you found a better way. It is easy to do: you read a go
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Design systems](design-systems/)
 
 ### Further reading
 
