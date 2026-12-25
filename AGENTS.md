@@ -127,9 +127,10 @@ Follow-ups: in Linear
   Leave ticket numbers and private details out, because the repo is public.
 - Read the notes the check prints: they name records that may be out of date because a file they describe has changed.
   Update such a record in the same pull request, with a dated note.
-- Never make a check fail on GitHub on purpose, because GitHub emails the maintainer about every failed run.
+- Do not make a check fail on GitHub on purpose, because a failed run started from a maintainer's account can email them, and they cannot tell a test from a real problem.
+  (Sam asked to be told which failures are intentional; not making them at all is Claude's proposal.)
   Try a failure on your own computer instead; for the description check, run `PR_BODY="..." python3 scripts/check_records.py --pull-request`.
-  If a run does fail, say so in your report: what failed, whether it is fixed, and that its email can be deleted.
+  If a run does fail, say so in your report: what failed, whether it was on purpose, whether it is fixed, and whether its email can be deleted or needs action.
 - Run `python3 scripts/check_records.py` after changing a record; see [adr-decisions/0024](adr-decisions/0024-check-decision-records-and-follow-ups.md).
 
 ## Exceptions to the entry structure
