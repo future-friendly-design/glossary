@@ -61,7 +61,7 @@ These tokens come from Future Friendly UI, Sam Gordashko's design system.
 
 The last one is the background of a switch that is turned on. Its curly brackets hold the name of a decision token, so the switch takes whatever colour that decision gives it.
 
-The amount of space is a `dimension`, which is a number plus a unit. The format allows `px` (pixels) or `rem`.<sup>3</sup> A `rem` is a unit based on the default text size, which a reader may be able to change.<sup>4</sup> Here is how `spacing.dynamic.2` is written in its file:
+The amount of space in `spacing.dynamic.2` is a `dimension`, which is a number plus a unit. The format allows `px` (pixels) or `rem`.<sup>3</sup> A `rem` is a unit based on the default text size, which a reader may be able to change.<sup>4</sup> Here is how `spacing.dynamic.2` is written in its file:
 
 ```json
 "2": {

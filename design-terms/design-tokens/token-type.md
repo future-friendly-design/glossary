@@ -42,7 +42,7 @@ A [design token](../design-token.md) has up to four parts, and its [name](token-
 
 One hex code, a short code for a colour, could end up in many places. If its type is `color`, then regardless of what the name is, the type tells the system that it can be used for anything that colour can be applied to, such as a background, some text or a border.
 
-A token started with only a name and a value,<sup>1</sup> which is very similar to a CSS variable, a named value in the language that styles web pages. The type came later, along with the description, which is optional.
+At first, a token had only a name and a value,<sup>1</sup> which is very similar to a CSS variable, a named value in the language that styles web pages. The type came later, along with the description, which is optional.
 
 Back then, the name had to say something about the type of thing you were using it for. When you have hundreds or thousands of tokens sitting in front of a developer, they need a way to organize them. So the best practice was to put `color` at the beginning of the name, so people and tools could sort and group all the colour tokens together.<sup>2</sup> That is why, in older systems, all the colours start with the word `color`, and you can't really tell from the name where any of them live.
 
