@@ -64,3 +64,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0027. Two fields say how terms connect](0027-fields-say-how-terms-connect.md)
 - [0028. Our own approach has its own section, apart from the definition](0028-our-own-approach-has-its-own-section.md)
 - [0029. A naming convention is the full set of rules, and the words are the controlled vocabulary](0029-a-naming-convention-is-the-full-set-of-rules.md) (proposed)
+- [0030. Older entries are reread when new ones arrive](0030-older-entries-are-reread-when-new-ones-arrive.md)
