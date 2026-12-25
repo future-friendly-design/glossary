@@ -17,12 +17,13 @@ With a name of its own, the list of words is easier to talk about, because it is
 
 ### Implementation notes:
 The three ideas are the same as before.
-Two words changed meaning: "naming convention" and "taxonomy".
+One word changed meaning, "naming convention", and "taxonomy" gained a second one.
 Sam's sentence for the words is now the Definition of Controlled vocabulary, with only its subject changed, and her common mistake moved there with it.
 The first sentence of Naming convention was built by Claude.
 Naming pattern and Syntax keep her sentences, and sit under Naming convention.
 Sam's teaching uses "taxonomy" for all the guidelines, patterns and decisions about names.
-Claude proposed the narrower meaning in ANSI/NISO Z39.19, a controlled vocabulary arranged as a hierarchy, and Sam has not confirmed it.
+The entry keeps that meaning and adds the narrower one in ANSI/NISO Z39.19, a controlled vocabulary arranged as a hierarchy.
+Claude proposed adding it, and Sam has not confirmed it.
 To undo this, revert the pull request that added this record.
 
 ### Documented in:

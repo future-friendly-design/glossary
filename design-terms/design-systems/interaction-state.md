@@ -98,7 +98,7 @@ Not every square in the grid is real. A disabled menu cannot be open, so nobody 
 
 In a design file, each kind of state can be its own [component property](component-property.md), which is a setting on the component. The other way is one long list, such as "hover selected, hover not selected", and it gets longer with every state you add.
 
-These are the states of the strong neutral button in Future Friendly UI, Sam Gordashko's design system, with its background colour in the light [theme](../theme.md), one set of styling decisions. The full name of the first token is `action.button.neutral.strong.rest.root.background-color`.
+These are the states of the strong neutral button in Future Friendly UI, Sam Gordashko's design system, with its background colour in the `future-friendly-design` brand and the light [theme](../theme.md), one set of styling decisions. The full name of the first token is `action.button.neutral.strong.rest.root.background-color`.
 
 | State | What is happening | Background |
 | --- | --- | --- |

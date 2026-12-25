@@ -80,7 +80,7 @@ Two neighbours are easy to confuse with it.
 
 ### Future friendly approach to component libraries
 
-**Keep the design library and the code library telling the same story, and make the right component easy to find.** Material Design is a good one to look at. It is Google's design system, and it has a component library.<sup>13</sup> The version of it in Figma represents a package of code that is available to developers. If you make a screen for an Android app from those components, and don't change them very much, a developer can use the matching code to build it.
+**Keep the design library and the code library telling the same story, and make the right component easy to find.** Material Design is a good one to look at. It is Google's design system, and [Nielsen Norman Group](https://www.nngroup.com/articles/design-systems-101/) describes its component library.<sup>13</sup> The version of it in Figma represents a package of code that is available to developers. If you make a screen for an Android app from those components, and don't change them very much, a developer can use the matching code to build it.
 
 To try this with your own library, start here.
 

@@ -76,12 +76,6 @@ Design tokens can carry the mark in the file itself. The [Design Tokens Communit
 
 Sunsetting and retiring are used for the same idea, and often for the whole path to removal. Obsolete is an older word that some people use for a thing that is already gone. MDN stopped using it, because the difference was not very helpful.<sup>10</sup>
 
-### In practice
-
-* **Answer three questions in the same place.** "Deprecated" tells people what not to use. They also need to know what replaces it, why, and when it will be removed. The component's description is a good place for the answers, because people can see them when they are about to use it.
-* **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>11</sup> [Versioning](versioning.md) explains the numbers.
-* **Finish the job.** Decide who checks that nothing uses the old part, and then remove it. A library full of things that were deprecated years ago is as confusing as one with no marks at all.
-
 ### Future friendly approach to deprecation
 
 **Keep the old one working, put the new one beside it, and make the old one easy to spot.** People can finish what they are working on, and use the new one from now on.
@@ -94,10 +88,13 @@ Say a team has a new date picker to replace an old one. Changing the old one wou
 | Deprecated | Still works, and is marked "Deprecated. Use the new one." | Ready to use |
 | Removed | Gone, in a release that everyone was told about | In use |
 
-In the design library, try this. If another way suits your team, use it.
+To try this in your own system, start here. If another way suits your team, use it.
 
 * **Give old components a place of their own.** Move them into a frame or a page with "deprecated" in the name. You can even call it the graveyard. Everyone can see what is old, and the rest of the file stays tidy.
 * **Add a light red background.** It helps you to notice them, and the word helps everyone, including people who do not see the red.
+* **Answer three questions in the same place.** "Deprecated" tells people what not to use. They also need to know what replaces it, why, and when it will be removed. The component's description is a good place for the answers, because people can see them when they are about to use it.
+* **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>11</sup> [Versioning](versioning.md) explains the numbers.
+* **Finish the job.** Decide who checks that nothing uses the old part, and then remove it. A library full of things that were deprecated years ago is as confusing as one with no marks at all.
 
 ***
 

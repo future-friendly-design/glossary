@@ -66,7 +66,7 @@ These published design systems and libraries draw the line in different places. 
 | [shadcn/ui](https://ui.shadcn.com/docs/components/base/button), a library of code | A variant of the same button, `destructive`<sup>6</sup> | A size of the same button, `icon`<sup>7</sup> |
 | [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | A variant of the same button<sup>8</sup> | On the same page, as one of the kinds of button<sup>9</sup> |
 
-None of these four splits off the button for deleting things. Two of them split off the icon button, which has different parts inside.
+None of these four splits off the button for deleting things. At least two of them make the icon button, which has different parts inside, a component of its own.
 
 ### Also called
 

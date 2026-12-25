@@ -78,17 +78,12 @@ A jump to 2.0.0 does not have to be exciting. In product news, a big number mean
 
 ### Also called
 
-People often just say version or version number. SemVer is the short name for one set of rules, the one in the example. Two others sound close and are different:
+People often just say version or version number. SemVer is short for Semantic Versioning, which is one set of rules. Two others sound close and are different:
 
 * **Version history** is the record a tool keeps of a file. Figma has one for the changes you make to a file.<sup>13</sup> It helps you go back to an earlier one. When you publish a library, Figma also lets you describe the changes for the people who use it.<sup>14</sup> A changelog can hold the full story.
 * **Calendar Versioning**, or CalVer, bases the number on the release calendar and not on the kind of change.<sup>15</sup>
 
-"Version" is also not a good word for a small or a red button. Those are variations of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. Keep "version" for releases.
-
-### In practice
-
-* **Use the same number in design and code, if you can.** When the design library and the code library are released together, showing the number in both places helps people compare them. If each package has its own number, say which one the design library matches.
-* **Agree on what counts.** Decide with your developers whether a new colour value is a patch or something bigger, and write the answer in your [documentation](documentation.md).
+"Version" is also not a good word for a small or a red button. Those are variations of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. This glossary keeps "version" for releases.
 
 ### Future friendly approach to versioning
 
@@ -104,6 +99,11 @@ In Future Friendly UI, Sam Gordashko's design system, each changelog entry for t
 Read together, the two lines show that `quiet` became `subtle`. A developer can see which name to look for and which one to use now.
 
 When you write your own, try to make it easy for a person to read. Say what changed and why, and link to the [architecture decision record](../architecture-decision-record.md), the note that holds the reasons. When a change means work for someone, the reason helps them decide whether it is worth the effort. If another way suits your team, use it.
+
+Two more things to try:
+
+* **Use the same number in design and code, if you can.** When the design library and the code library are released together, showing the number in both places helps people compare them. If each package has its own number, say which one the design library matches.
+* **Agree on what counts.** Decide with your developers whether a new colour value is a patch or something bigger, and write the answer in your [documentation](documentation.md).
 
 ***
 
