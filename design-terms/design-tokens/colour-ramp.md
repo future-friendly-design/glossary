@@ -94,7 +94,7 @@ Expecting a step number to mean the same thing in light and dark when there is o
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Design tokens](./)
 
 ### Further reading
 

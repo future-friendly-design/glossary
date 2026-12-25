@@ -53,7 +53,7 @@ This is a shortened record from Future Friendly UI, Sam Gordashko's design syste
 
 | Heading | What it says |
 | --- | --- |
-| Decision name and date | No hierarchy words in design tokens or components. Last updated 2024-11-15 |
+| Decision name and date | No [hierarchy](design-tokens/hierarchy.md) words in design tokens or components. Last updated 2024-11-15 |
 | What we learned | Avoid `primary`, `secondary`, `tertiary` and `quaternary` as names for tokens or components. They describe importance, and importance changes with context |
 | Why it matters | A "tertiary" button that is alone on a page becomes the main action, so its name is no longer true. `strong`, `standard` and `subtle` describe how much something stands out, and that does not change |
 | Implementation notes | Use `action.button.brand.strong`, not `action.button.primary`. Exception: if a team already calls its logo colour "brand primary", that is fine |
@@ -82,7 +82,7 @@ Planning to write it down later. While you are deciding, the reasons feel obviou
 
 ### Related terms and mentions
 
-[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
+[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
 
 ### Further reading
 

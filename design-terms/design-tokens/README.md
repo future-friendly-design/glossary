@@ -72,6 +72,20 @@ Casing is the part of syntax that sets how capital and small letters are used in
 
 
 
+#### What stands out, and what comes first
+
+These two are easy to mix up, and names are often where it happens. Emphasis is defined for a component. Hierarchy is decided on the page it is used on.
+
+[**Emphasis**](emphasis.md)
+
+In design systems, emphasis refers to a combination of design decisions that draws attention to a specific part of the design to create a focal point that guides user behaviour.
+
+[**Hierarchy**](hierarchy.md)
+
+In design systems, hierarchy defines the order of importance of each element, guiding users through related content in a meaningful order.
+
+
+
 #### The three tiers
 
 A token structure is usually described as three tiers, with information flowing from the first to the last.

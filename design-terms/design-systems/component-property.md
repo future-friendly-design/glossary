@@ -41,7 +41,7 @@ license: CC-BY-4.0
 
 A component property is something you are allowed to change on a component, such as its size, its label or whether it shows an icon.
 
-Each property has a name, such as `emphasis` (how much something stands out), and a value, such as `strong`. The person who builds the [component](../component.md) sets the properties up on the [main component](main-component.md), the original that every copy is linked to. The people who use it change the values on an [instance](instance.md), which is one of those copies.
+Each property has a name, such as `emphasis` ([how much something stands out](../design-tokens/emphasis.md)), and a value, such as `strong`. The person who builds the [component](../component.md) sets the properties up on the [main component](main-component.md), the original that every copy is linked to. The people who use it change the values on an [instance](instance.md), which is one of those copies.
 
 ### Why it matters in design systems
 
@@ -85,7 +85,7 @@ Using the tool's own words as names. If a text property called "text" changes a 
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Casing](../design-tokens/casing.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Naming convention](../design-tokens/naming-convention.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
+[Breaking change](../breaking-change.md) · [Casing](../design-tokens/casing.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Naming convention](../design-tokens/naming-convention.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 

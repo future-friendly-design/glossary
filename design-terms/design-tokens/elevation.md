@@ -99,7 +99,7 @@ Using the same large shadow on everything. A strong shadow made for a big panel 
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Design tokens](./)
 
 ### Further reading
 

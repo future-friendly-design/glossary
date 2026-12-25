@@ -78,7 +78,7 @@ Here are four weight [tokens](../../design-terms/design-token.md) meeting two fo
 | semibold | 600              | 600                             | 700, the same as bold      |
 | bold     | 700              | 700                             | 700                        |
 
-Four levels of emphasis in one script have become two in the other, and nobody chose that.
+Four levels of [emphasis](../../design-terms/design-tokens/emphasis.md) in one script have become two in the other, and nobody chose that.
 
 A [variable font](variable-font.md) works differently, because one file holds a range of weights and any number inside the range can be used, not only the hundreds.<sup>16</sup>
 
@@ -96,7 +96,7 @@ Figma: the style menu in the Typography section, which has no label of its own o
 
 ### Related terms and mentions
 
-[Case mapping](../internationalization-and-localization/case-mapping.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Composite token](../../design-terms/design-tokens/composite-token.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Scale](../../design-terms/design-tokens/scale.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Token type](../../design-terms/design-tokens/token-type.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Variable font](variable-font.md) · [Font terms](./)
+[Case mapping](../internationalization-and-localization/case-mapping.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Composite token](../../design-terms/design-tokens/composite-token.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Scale](../../design-terms/design-tokens/scale.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Token type](../../design-terms/design-tokens/token-type.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Variable font](variable-font.md) · [Font terms](./)
 
 ### Further reading
 
