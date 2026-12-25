@@ -86,7 +86,7 @@ Thinking modes are only for light and dark. The same switch works for anything w
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Style](style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Alias token](../design-tokens/alias-token.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Style](style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

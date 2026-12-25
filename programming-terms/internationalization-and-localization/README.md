@@ -8,7 +8,7 @@ For example, the order a date appears in its numeric form is different between t
 
 ### Why it matters
 
-Almost none of this is translation. A design system supporting several languages has to decide what a text style does when the same label arrives three times as long, what a sort order means when the [alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) is not the one the code was written for, how a person types a language whose [characters](../text-in-software/character.md) outnumber the keys on their keyboard, and which of a date, a number, a name order, and a currency are allowed to be assumptions.
+Almost none of this is translation. A design system supporting several languages has to decide what a text [style](../../design-terms/design-systems/style.md) does when the same label arrives three times as long, what a sort order means when the [alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) is not the one the code was written for, how a person types a language whose [characters](../text-in-software/character.md) outnumber the keys on their keyboard, and which of a date, a number, a name order, and a currency are allowed to be assumptions.
 
 Those are design decisions with visible consequences, made long before a translator sees a string.
 

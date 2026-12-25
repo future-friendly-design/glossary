@@ -133,7 +133,11 @@
   * [Architecture decision record](design-terms/architecture-decision-record.md)
   * [Breaking change](design-terms/breaking-change.md)
   * [Theme](design-terms/theme.md)
+  * [Mode](design-terms/design-systems/mode.md)
   * [Figma variable](design-terms/figma-variable.md)
+  * [Variable collection](design-terms/design-systems/variable-collection.md)
+  * [Scoping](design-terms/design-systems/scoping.md)
+  * [Style](design-terms/design-systems/style.md)
 
 ## Programming Terms
 

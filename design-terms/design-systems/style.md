@@ -85,7 +85,7 @@ Expecting a text style to match the code. A text style looks like one thing in F
 
 ### Related terms and mentions
 
-[Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

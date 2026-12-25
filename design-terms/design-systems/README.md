@@ -42,14 +42,30 @@ A breaking change is an update to a design system that requires an engineer to m
 
 
 
-#### Terms being written
+#### Themes and how Figma switches them
 
-These pages are placeholders for terms the pages above lean on. They are the list of what comes next.
+A theme is a set of design decisions. The other terms are the Figma features used to store those decisions and switch between them.
 
 [**Theme**](../theme.md)
 
-Entry in progress.
+A theme defines the styling decisions applied to the graphic elements of an interface that shape the look and feel of websites and software applications within a specific context, such as a brand, platform, or user preference.
+
+[**Mode**](mode.md)
+
+A mode is one of the sets of values you can switch between, where the names stay the same and the values change.
 
 [**Figma variable**](../figma-variable.md)
 
-Entry in progress.
+A Figma variable is a named, reusable value in Figma that can change based on a condition, such as light or dark mode.
+
+[**Variable collection**](variable-collection.md)
+
+A variable collection is a group of related variables in Figma.
+
+[**Scoping**](scoping.md)
+
+Scoping is a setting on a Figma variable that limits where it shows up, so that people don't see it when they don't need it.
+
+[**Style**](style.md)
+
+A style is a set of properties or attributes that you define once in Figma and reuse across your design.

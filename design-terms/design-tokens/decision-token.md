@@ -49,7 +49,7 @@ This one comes from Future Friendly UI, Sam Gordashko's design system.
 
 `mode-color.neutral.on-theme.solid-standard-styling.container`
 
-The name reads from left to right. `mode-color` is a colour that changes between light and dark mode. `neutral` is the grey family. `on-theme` means it is for use on the theme's usual background. `solid-standard-styling` is a filled style at standard strength. `container` is the box behind the content, such as the fill of a button.
+The name reads from left to right. `mode-color` is a colour that changes between light and [dark mode](../design-systems/mode.md). `neutral` is the grey family. `on-theme` means it is for use on the theme's usual background. `solid-standard-styling` is a filled style at standard strength. `container` is the box behind the content, such as the fill of a button.
 
 | Theme | What its value references                  |
 | ----- | ------------------------------------------ |
@@ -84,7 +84,7 @@ The other version of this is a name that only makes sense to the person who wrot
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

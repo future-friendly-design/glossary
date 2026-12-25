@@ -122,18 +122,24 @@ A breaking change is an update to a design system that requires an engineer to m
 
 
 
+#### Where tokens are used
+
+These terms live in the [Design systems](../design-systems/) section.
+
+[**Theme**](../theme.md)
+
+A theme defines the styling decisions applied to the graphic elements of an interface that shape the look and feel of websites and software applications within a specific context, such as a brand, platform, or user preference.
+
+[**Figma variable**](../figma-variable.md)
+
+A Figma variable is a named, reusable value in Figma that can change based on a condition, such as light or dark mode.
+
+
+
 #### Terms being written
 
 These pages are placeholders for terms the pages above lean on. They are the list of what comes next.
 
 [**Pure alias**](pure-alias.md)
-
-Entry in progress.
-
-[**Theme**](../theme.md)
-
-Entry in progress.
-
-[**Figma variable**](../figma-variable.md)
 
 Entry in progress.
