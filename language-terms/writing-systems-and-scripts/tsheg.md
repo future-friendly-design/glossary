@@ -39,7 +39,7 @@ For example, the dot between the syllables in [Tibetan](tibetan-script.md) `བ�
 
 Tibetan does not put spaces between words. Instead a tsheg marks the boundary between syllables, and the unit of text between two tshegs is called a tsheg-bar.<sup>1</sup> Because many Tibetan words are a single syllable, the tsheg often behaves much like a space.
 
-So for a [design system](../../design-terms/design-system.md), the tsheg is what line breaking and word finding have to key on instead of a space. A non-breaking variant also exists, so the layout engine has to treat the two differently when deciding where a line may break. That makes Tibetan another case where [segmentation](../../programming-terms/text-in-software/segmentation.md) cannot follow Latin assumptions, part of [complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md).
+So for a [design system](../../design-terms/design-system.md), the tsheg is what line breaking has to key on instead of a space; it marks syllables, so it does not show where words end. A non-breaking variant also exists, so the layout engine has to treat the two differently when deciding where a line may break. That makes Tibetan another case where [segmentation](../../programming-terms/text-in-software/segmentation.md) cannot follow Latin assumptions, part of [complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md).
 
 ***
 
@@ -53,4 +53,4 @@ So for a [design system](../../design-terms/design-system.md), the tsheg is what
 
 ### Sources
 
-1. Tibetan words comprise units called tsheg-bar, basically phonological syllables, separated using the character U+0F0B (Unicode name: Tibetan Mark Intersyllabic Tsheg) - Tibetan Script Resources (W3C) [https://www.w3.org/TR/tibt-lreq/](https://www.w3.org/TR/tibt-lreq/)
+1. "Words boundaries are not indicated. However, Tibetan words are made up of one or more units called tsheg-bar which are basically equivalent to phonological syllables. The tsheg-bar units are separated using ་ U+0F0B TIBETAN MARK INTERSYLLABIC TSHEG." - Tibetan Script Resources (W3C) [https://www.w3.org/TR/tibt-lreq/](https://www.w3.org/TR/tibt-lreq/)

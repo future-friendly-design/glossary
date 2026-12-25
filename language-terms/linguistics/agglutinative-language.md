@@ -56,5 +56,5 @@ The Turkish word "arabalarına" ("to your cars") stacks four parts: araba (car) 
 ### Sources
 
 1. "An agglutinative language is a language in which words are made up of a linear sequence of distinct morphemes and each component of meaning is represented by its own morpheme." [Agglutinative Language (SIL Glossary of Linguistic Terms)](https://glossary.sil.org/term/agglutinative-language)
-2. Turkish word formation example: araba (car) + lar (plural) + ın (your, said to one person) + a (dative: to) forms arabalarına (to your cars). [Turkish grammar (Wikipedia)](https://en.wikipedia.org/wiki/Turkish_grammar)
+2. The Turkish endings used here: lar (plural), ın (your, said to one person) and a (dative: to). [Turkish grammar (Wikipedia)](https://en.wikipedia.org/wiki/Turkish_grammar)
 3. In the table of possessive forms of araba: "2nd singular arabana arabalarına". [araba (Wiktionary)](https://en.wiktionary.org/wiki/araba)

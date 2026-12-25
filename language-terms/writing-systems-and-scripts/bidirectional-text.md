@@ -22,7 +22,7 @@ contributors:
   - sam-gordashko
 further_reading:
   - title: unicode-bidi (MDN)
-    url: https://developer.mozilla.org/en-US/docs/Web/CSS/unicode-bidi
+    url: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/unicode-bidi
     type: code
   - title: Unicode Bidirectional Algorithm basics (W3C)
     url: https://www.w3.org/International/articles/inline-bidi-markup/uba-basics
@@ -69,8 +69,8 @@ Assuming that marking the block right to left is enough, and the algorithm will 
 
 ### In practice
 
-* **Set base direction; do not fight the algorithm:** use the HTML `dir` attribute (or `dir="auto"` for data whose direction you do not know) and the CSS `direction` property, the text direction concept. Avoid manually overriding `unicode-bidi`, which MDN flags as not intended for web authors.
-* **Isolate embedded runs:** wrap inserted opposite- or unknown-direction content (user names, brands, paths) in a `<bdi>` element<sup>5</sup> or `unicode-bidi: isolate`<sup>6</sup> so it cannot disturb the surrounding text.
+* **Set base direction; do not fight the algorithm:** use the HTML `dir` attribute (or `dir="auto"` for data whose direction you do not know), not the CSS `direction` property, to set the text direction.<sup>5</sup> Avoid manually overriding `unicode-bidi`, which MDN flags as not intended for web authors.
+* **Isolate embedded runs:** wrap inserted opposite- or unknown-direction content (user names, brands, paths) in a `<bdi>` element<sup>6</sup> or `unicode-bidi: isolate`<sup>7</sup> so it cannot disturb the surrounding text.
 * **Use logical CSS properties:** `margin-inline`, `text-align: start`, and the like let a layout flip correctly between left-to-right and right-to-left instead of being pinned to physical sides. This is part of complex text layout. Confirm right-to-left behaviour with readers of those [languages](../linguistics/language.md).
 
 ***
@@ -81,15 +81,16 @@ Assuming that marking the block right to left is enough, and the algorithm will 
 
 ### Further reading
 
-* Code & specs: [unicode-bidi (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/unicode-bidi)
+* Code & specs: [unicode-bidi (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/unicode-bidi)
 * Foundations: [Unicode Bidirectional Algorithm basics (W3C)](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
 ### Sources
 
-1. The order of characters in memory (logical order) is not the same as the order in which they are displayed (visual order); a neutral character between two strong characters of the same direction assumes that direction and extends the run, while a neutral between opposite-direction runs is treated as having the prevailing base direction - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
-2. When an Arabic phrase such as مفتاح معايير الويب is embedded in a left-to-right sentence, the Arabic runs right to left while the surrounding text runs left to right - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
-3. A comma added after the last Arabic character is regarded as left to right (the base direction) and is therefore displayed to the right of the Arabic text, as part of the right-hand directional run - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
-4. An exclamation mark ending an Arabic title is treated just like that comma and ends up to the right of the Arabic by default, rather than at the left edge where it belongs - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
-5. The `bdi` element tells the bidirectional algorithm to treat the text it contains in isolation, so its direction neither influences nor is influenced by the surrounding text - bdi (MDN) [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi)
-6. The `unicode-bidi: isolate` value calculates the element's directionality without considering its content, isolating it from its siblings - unicode-bidi (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/unicode-bidi](https://developer.mozilla.org/en-US/docs/Web/CSS/unicode-bidi)
+1. "the order of characters in memory (logical) is not the same as the order in which they are displayed (visual)." ... "each character in Unicode has an associated directional property." ... "When the bidi algorithm encounters characters with neutral directional properties (such as spaces and punctuation) it works out how to handle them by looking at the surrounding characters." ... "In such a case the neutral character (or characters) will be treated as if they have the same directionality as the prevailing base direction." - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
+2. "A sequence of strongly-typed RTL characters will be displayed from right to left. This is independent of the surrounding base direction." ... "the order in which directional runs are displayed across the page depends on the prevailing base direction." - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
+3. "if we add a comma after the last Arabic character in the example above it will be regarded as LTR (the direction of the base direction) and will therefore be displayed to the right of the Arabic text, ie. as part of the right-hand directional run." - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
+4. "Punctuation that trails embedded RTL text needs to appear on the left." ... "The exclamation mark will be treated just like the comma, and will end up in the same location, ie. to the right of the Arabic title." - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
+5. "Do not use CSS to apply base direction in HTML pages." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+6. "The \<bdi> element is used to wrap a span of text and instructs the bidirectional algorithm to treat this text in isolation from its surroundings." - bdi (MDN) [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi)
+7. "This keyword indicates that the element's container directionality should be calculated without considering the content of this element. The element is therefore isolated from its siblings." - unicode-bidi (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/unicode-bidi](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/unicode-bidi)

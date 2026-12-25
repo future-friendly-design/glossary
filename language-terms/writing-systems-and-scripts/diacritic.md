@@ -43,7 +43,7 @@ For example, the cedilla mark under the `c` in `façade` is a diacritic.
 
 A diacritic is a kind of [mark](mark.md), it attaches to a [symbol](symbol.md) within a [script](script.md) rather than standing on its own. Placed above, below, or through the symbol, it can signal stress, a different vowel sound, or [tone](tone-mark.md), and it can tell apart two words that would otherwise look the same.
 
-Like all marks, when a diacritic is added to a symbol, the individual piece of text takes up more space. When working with digital text, [fonts](../../programming-terms/fonts/font.md) supporting symbols with diacritic marks may require larger [line height](../../design-terms/typography/line-height.md) values to avoid clipping.
+Like all marks, when a diacritic is added to a symbol, the individual piece of text often takes up more space. When working with digital text, [fonts](../../programming-terms/fonts/font.md) supporting symbols with diacritic marks may require larger [line height](../../design-terms/typography/line-height.md) values to avoid clipping.
 
 For software, there are known issues with the way accented text is stored. [Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every [character](../../programming-terms/text-in-software/character.md) (their term for a symbol) a unique number, describes accented text as being stored as a [precomposed character](../../programming-terms/text-in-software/precomposed-character.md), or as the plain letter plus a separate [combining mark](../../programming-terms/text-in-software/combining-mark.md).
 
@@ -61,5 +61,5 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 ### Sources
 
-1. Unicode defines a diacritic as a mark applied to a symbol, not only a letter - Unicode Glossary: Diacritic [https://www.unicode.org/glossary/#diacritic](https://www.unicode.org/glossary/#diacritic)
-2. Normalization is a process of removing alternate representations of equivalent sequences from text, converting it into a form that can be binary-compared for equivalence - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
+1. "A mark applied or attached to a symbol to create a new symbol that represents a modified or new value." - Unicode Glossary: Diacritic [https://www.unicode.org/glossary/#diacritic](https://www.unicode.org/glossary/#diacritic)
+2. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence." - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)

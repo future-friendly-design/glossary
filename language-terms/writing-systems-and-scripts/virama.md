@@ -45,7 +45,7 @@ For example, in [Devanagari](devanagari.md) `क` (ka) plus a virama gives `क�
 
 ### Why it matters in design systems
 
-A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consonant carries a built-in vowel, and the virama (called halant in Hindi) strips that vowel to leave a bare consonant. It also does double duty: placed between two consonants, it asks the [shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) software to join them into a [conjunct](conjunct.md) form.<sup>1</sup> Depending on the [font](../../programming-terms/fonts/font.md) and context, the virama may show as a small visible stroke or be absorbed into the combined conjunct shape. That makes it the small but pivotal control behind much Devanagari conjunct formation and [reordering](../../programming-terms/text-shaping-and-layout/reordering.md).
+A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consonant carries a built-in vowel, and the virama (called halant in Hindi) strips that vowel to leave a bare consonant. In scripts such as Devanagari it also does double duty: placed between two consonants, it asks the [shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) software to join them into a [conjunct](conjunct.md) form.<sup>1</sup> Depending on the [font](../../programming-terms/fonts/font.md) and context, the virama may show as a small visible stroke or be absorbed into the combined conjunct shape. That makes it the small but pivotal control behind much Devanagari conjunct formation and [reordering](../../programming-terms/text-shaping-and-layout/reordering.md).
 
 ***
 
@@ -59,4 +59,4 @@ A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consona
 
 ### Sources
 
-1. The halant (virama) is the character used after a consonant to strip it of its inherent vowel, and Consonant + Halant sequences drive conjunct (half-form or ligature) formation during shaping - Microsoft: Developing OpenType Fonts for Devanagari Script [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
+1. "Halant (Virama) - The character used after a consonant to "strip" it of it's inherent vowel." ... "A syllable containing halant characters may be shaped with no visible halant signs by using different consonant forms or conjuncts instead." - Microsoft: Developing OpenType Fonts for Devanagari Script [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)

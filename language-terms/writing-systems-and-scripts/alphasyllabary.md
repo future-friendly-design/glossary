@@ -29,7 +29,7 @@ tags:
 
 ## Definition
 
-Alphasyllabary is a near-synonym for [abugida](abugida.md), a type of [script](script.md) where each consonant carries a built-in vowel that added marks change.<sup>1</sup> The two terms come from different scholars: Peter Daniels proposed "abugida", and William Bright proposed "alphasyllabary". Most references use them interchangeably, but their definitions are not identical. "Abugida" names the vowel built into each consonant, while "alphasyllabary" names writing the other vowels as attached [marks](mark.md) ([matras](matra.md)), so the two labels do not cover exactly the same set of scripts.<sup>2</sup>
+Alphasyllabary is a near-synonym for [abugida](abugida.md), a type of [script](script.md) where each consonant carries a built-in vowel that added marks change.<sup>1</sup> The two terms come from different scholars: Peter Daniels proposed "abugida", and William Bright used "alphasyllabary". Most references use them interchangeably, but their definitions are not identical. "Abugida" names the vowel built into each consonant, while "alphasyllabary" names writing the other vowels as attached [marks](mark.md) ([matras](matra.md)), so the two labels do not cover exactly the same set of scripts.<sup>2</sup>
 
 This glossary uses abugida as the main entry. See [abugida](abugida.md) for the full definition, the Devanagari example, and what it means for [shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) and layout.
 
@@ -45,5 +45,5 @@ This glossary uses abugida as the main entry. See [abugida](abugida.md) for the 
 
 ### Sources
 
-1. An abugida's base letters carry an inherent vowel that additional distinguishing marks change - Unicode Glossary: Abugida [https://www.unicode.org/glossary/#abugida](https://www.unicode.org/glossary/#abugida)
-2. Bright distinguishes alphasyllabary (non-inherent vowels written as dependent marks) from abugida (an inherent vowel in the base consonant), so the two categories do not contain exactly the same scripts - William Bright, "A Matter of Typology: Alphasyllabaries and Abugidas," Written Language & Literacy 2:1 (1999), 45-55 [https://doi.org/10.1075/wll.2.1.03bri](https://doi.org/10.1075/wll.2.1.03bri)
+1. "A writing system in which consonants are indicated by letters that have an inherent vowel, and in which vowels other than the inherent one are indicated by vowel marks or additional distinguishing marks." - Unicode Glossary: Abugida [https://www.unicode.org/glossary/#abugida](https://www.unicode.org/glossary/#abugida)
+2. "it has sometimes been called an alphasyllabary, sometimes an abugida (borrowing an Ethiopic term). These terms can be distinguished in several Asian writing systems, depending on whether priority is given to the presence of an inherent vowel or to the graphic arrangement of symbols." (from the abstract) - William Bright, "A Matter of Typology: Alphasyllabaries and Abugidas," Written Language & Literacy 2:1 (1999), 45-55 [https://doi.org/10.1075/wll.2.1.03bri](https://doi.org/10.1075/wll.2.1.03bri)

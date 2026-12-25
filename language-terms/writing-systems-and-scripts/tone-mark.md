@@ -39,7 +39,7 @@ For example, in Hanyu Pinyin (Mandarin written in the Latin [alphabet](alphabet.
 
 A tone mark is a specialized kind of [diacritic](diacritic.md), used where the pitch of a syllable changes a word's meaning, as in Mandarin Chinese and Vietnamese.
 
-Vietnamese can stack a tone mark on a vowel letter that already carries a diacritic, so one vowel may carry two diacritics at once. That stack rises higher than a single accent, so it needs more room between lines. How many [marks](mark.md) pile on a letter is set by the [language](../linguistics/language.md)'s [orthography](orthography.md), not the shared [script](script.md), which is why the same Latin letters need more [line height](../../design-terms/typography/line-height.md) for Vietnamese than for most languages.<sup>1</sup>
+Vietnamese can stack a tone mark on a vowel letter that already carries a diacritic, so one vowel may carry two diacritics at once.<sup>1</sup> That stack rises higher than a single accent, so it needs more room between lines. How many [marks](mark.md) pile on a letter is set by the [language](../linguistics/language.md)'s [orthography](orthography.md), not the shared [script](script.md), which is why the same Latin letters need more [line height](../../design-terms/typography/line-height.md) for Vietnamese, to leave room for the stacked marks.<sup>2</sup>
 
 ***
 
@@ -53,4 +53,5 @@ Vietnamese can stack a tone mark on a vowel letter that already carries a diacri
 
 ### Sources
 
-1. In the Vietnamese alphabet a vowel letter and a tone mark stack on one base letter, stored either as one combined character or as separate combining marks - The Unicode Standard 18.0, Chapter 7 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+1. "In the modern Vietnamese alphabet, there are 12 vowel letters and 5 tone marks" ... "U+1EA8 Ẩ LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND HOOK ABOVE. Normalization Form D decomposes this combination into the combining character sequence" - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+2. "This can lead to very loose line heights if the bounding box is exceedingly tall. This mainly occurs in families featuring Vietnamese, Devanagari, Arabic, or other tall scripts." ... "typo/hheaAscender value should leave open room for stacked diacritics." - Google Fonts Guide: Vertical metrics [https://googlefonts.github.io/gf-guide/metrics.html](https://googlefonts.github.io/gf-guide/metrics.html)

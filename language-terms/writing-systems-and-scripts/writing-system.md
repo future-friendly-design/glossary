@@ -92,7 +92,7 @@ When a language has more than one writing system, let the reader choose instead 
 
 ### Sources
 
-1. Japanese script overview - W3C [https://www.w3.org/TR/jpan-lreq/#h\_script\_overview](https://www.w3.org/TR/jpan-lreq/#h_script_overview)
-2. Serbian Unicode CLDR - [https://cldr.unicode.org/translation/displaynames/script-names](https://cldr.unicode.org/translation/displaynames/script-names)
-3. Vietnamese vowel and tone stacking - W3C [https://www.w3.org/International/questions/qa-html-css-normalization.en.html](https://www.w3.org/International/questions/qa-html-css-normalization.en.html)
-4. Vietnamese needs more vertical space - Google Fonts Knowledge [https://fonts.google.com/knowledge/using\_type/language\_support\_in\_fonts](https://fonts.google.com/knowledge/using_type/language_support_in_fonts)
+1. "For example, the modern Japanese writing system uses four scripts: Han ideographs, Hiragana, Katakana and Latin (Romaji)." - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)
+2. "For example, Serbian is written in both Cyrillic and Latin script" - Unicode CLDR: Script Names [https://cldr.unicode.org/translation/displaynames/script-names](https://cldr.unicode.org/translation/displaynames/script-names)
+3. "In the modern Vietnamese alphabet, there are 12 vowel letters and 5 tone marks" ... "U+1EA8 Ẩ LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND HOOK ABOVE. Normalization Form D decomposes this combination into the combining character sequence" - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+4. "typo/hheaAscender value should leave open room for stacked diacritics." ... "This can lead to very loose line heights if the bounding box is exceedingly tall. This mainly occurs in families featuring Vietnamese, Devanagari, Arabic, or other tall scripts." - Google Fonts Guide: Vertical metrics [https://googlefonts.github.io/gf-guide/metrics.html](https://googlefonts.github.io/gf-guide/metrics.html)

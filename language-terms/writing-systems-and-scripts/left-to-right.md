@@ -19,7 +19,7 @@ contributors:
   - sam-gordashko
 further_reading:
   - title: dir (MDN HTML global attribute)
-    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/dir
+    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir
     type: code
   - title: Structural markup and right-to-left text in HTML (W3C)
     url: https://www.w3.org/International/questions/qa-html-dir
@@ -42,9 +42,9 @@ For example, the [Latin](latin-script.md) script used for English runs left to r
 
 ### Why it matters in design systems
 
-Most of the world's [scripts](script.md) run left to right, and on the web left to right is the default [base direction](text-direction.md) when none is set.<sup>1</sup> Because it is the default, LTR rarely asks you to make a decision, which is exactly why it is easy to bake in by accident.
+Most of the world's [scripts](script.md) run left to right,<sup>1</sup> and on the web left to right is the default [base direction](text-direction.md) when none is set.<sup>2</sup> Because it is the default, LTR rarely asks you to make a decision, which is exactly why it is easy to bake in by accident.
 
-So for a [design system](../../design-terms/design-system.md), the risk is building as if LTR is the only direction. A layout pinned to the left edge breaks the moment it meets a [right-to-left](right-to-left.md) script. Setting direction with logical CSS properties (such as `text-align: start` and `margin-inline`) lets the same layout serve both directions, so supporting LTR is necessary but not sufficient on its own.
+So for a [design system](../../design-terms/design-system.md), the risk is building as if LTR is the only direction. A layout pinned to the left edge breaks the moment it meets a [right-to-left](right-to-left.md) script. Building the layout with logical CSS properties (such as `text-align: start` and `margin-inline`) lets the same layout serve both directions, so supporting LTR is necessary but not sufficient on its own.
 
 ***
 
@@ -54,10 +54,11 @@ So for a [design system](../../design-terms/design-system.md), the risk is build
 
 ### Further reading
 
-* Code & specs: [dir (MDN HTML global attribute)](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/dir)
+* Code & specs: [dir (MDN HTML global attribute)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir)
 * Foundations: [Structural markup and right-to-left text in HTML (W3C)](https://www.w3.org/International/questions/qa-html-dir)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
 ### Sources
 
-1. In the absence of a `dir` attribute, the base direction of text is left-to-right - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+1. "When text is presented in horizontal lines, most scripts display characters from left to right." - Unicode Standard Annex #9: Unicode Bidirectional Algorithm [https://www.unicode.org/reports/tr9/](https://www.unicode.org/reports/tr9/)
+2. "In HTML the base direction is either (a) set explicitly by the nearest parent element that uses the dir attribute (which could be the html element), or, (b) in the absence of such an attribute, left-to-right (LTR)." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
