@@ -43,9 +43,9 @@ Most often, a [design token](design-token.md) touching a [component](component.m
 
 If a friend changes their phone number and doesn't tell you, your next call doesn't reach them. Nothing is wrong with your phone. The number you saved no longer leads anywhere.
 
-Names in a design system work like that number. Code uses the name of a token to find the design decision, so the name is a pathway between design and code. If the name stays the same and only the value changes, the new value flows through and developers can accept a quick update. If the name changes, the pathway is broken, and someone has to go into the code and connect it again.
+Names in a design system work like that number. Code uses the name of a token to find the design decision, so the name is a pathway between design and code. If the name stays the same and only the value changes, the new value flows through and developers can accept a quick update. If the name changes, the pathway is broken, and someone has to go into the code and connect it again. That is a breaking change.
 
-Programmers call this an agreement, or contract. When you share a component, you are promising that its names will keep working for the people who build with it. When you know what counts as breaking, you can avoid it, or plan the work with the people it affects.
+Programmers call this an agreement, or contract. When you share a component, you are promising that its names will keep working for the people who build with it. When you know what counts as a breaking change, you can avoid one, or plan the work with the people it affects.
 
 ### Example
 
@@ -71,7 +71,7 @@ Some people use the term more widely. Nathan Curtis proposes that certain change
 
 ### Common mistake
 
-Tidying up names because you found a better way. It is easy to do. You read a good article about naming, rename every token in one afternoon and send the update to the code. The names really are better, and everything that used the old ones is now broken. The same thing can happen when you rename a few layers and publish the library, which sends the update to everyone who uses it. The new names may still be worth it, but they are a release to plan with your developers, not a clean-up.
+Making a breaking change by accident, when you tidy up names because you found a better way. It is easy to do. You read a good article about naming, rename every token in one afternoon and send the update to the code. The names really are better, and everything that used the old ones is now broken. The same thing can happen when you rename a few layers and publish the library, which sends the update to everyone who uses it. The new names may still be worth it, but they are a release to plan with your developers, not a clean-up.
 
 ### In practice
 

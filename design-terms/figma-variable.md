@@ -40,9 +40,9 @@ It is a way to use a [design token](design-token.md) in Figma, and it is not the
 
 ### Why it matters in design systems
 
-Picture a card drawn in light mode that also has to work in dark mode. With colours typed in by hand, you copy the card and recolour every part. With variables, you apply each one once and switch the frame, and the card changes.
+Picture a card drawn in light mode that also has to work in dark mode. With colours typed in by hand, you copy the card and recolour every part. With Figma variables, you apply each one once and switch the frame, and the card changes.
 
-Theme switching is the main super power of variables. A [theme](theme.md) is the styling decisions for a specific context, such as a [brand](design-tokens/brand.md) or a user preference. In Figma, you need variables to switch between themes.<sup>1</sup> You need a Professional, Education, Organization, Government or Enterprise plan to use modes.<sup>2</sup> If your work never needs to switch themes, you don't have to start with variables. A [style](design-systems/style.md), a set of properties you save and reuse, may be enough.
+Theme switching is the main super power of Figma variables. A [theme](theme.md) is the styling decisions for a specific context, such as a [brand](design-tokens/brand.md) or a user preference. In Figma, you need variables to switch between themes.<sup>1</sup> You need a Professional, Education, Organization, Government or Enterprise plan to use modes.<sup>2</sup> If your work never needs to switch themes, you don't have to start with variables. A [style](design-systems/style.md), a set of properties you save and reuse, may be enough.
 
 Figma has six types of variable.<sup>3</sup>
 
@@ -75,7 +75,7 @@ Figma's own word is "variable". The full name here keeps it apart from three oth
 
 ### Common mistake
 
-Expecting a Figma variable to be the CSS variable in the code. They can share a name and a value, but nothing in the design file runs in the product. Figma has a setting called code syntax, where you type the name a developer should see when they inspect the design.<sup>14</sup> That setting shows a name. It does not create the variable in the code or keep the two values the same, so someone, or some tool, still has to do that.
+Expecting a Figma variable to be the CSS variable in the code. They can share a name and a value, but nothing in the design file runs in the product. A Figma variable has a setting called code syntax, where you type the name a developer should see when they inspect the design.<sup>14</sup> That setting shows a name. It does not create the variable in the code or keep the two values the same, so someone, or some tool, still has to do that.
 
 ### In practice
 
