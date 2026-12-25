@@ -77,7 +77,7 @@ These come from Future Friendly UI, Sam Gordashko's design system.
 
 `action.button.neutral.strong.hover.root.background-color`
 
-It references `{mode-color.neutral.on-theme.solid-standard-styling.container}`, a decision token. The curly brackets mean "take the value of the token with this name". Read the name from left to right. `action` is the group of components that make something happen. `button` is the component. `neutral` is the [variation](../design-systems/variation.md), which here is the grey family of colours. `strong` is how much it stands out. `hover` is the state, when a pointer is over it. `root` is the outer part of the button, and `background-color` is the property being set.
+It references `{mode-color.neutral.on-theme.solid-standard-styling.container}`, a decision token. The curly brackets mean "take the value of the token with this name". Read the name from left to right. `action` is the group of components that make something happen. `button` is the component. `neutral` and `strong` are the [variation](../design-systems/variation.md). `neutral` is the grey family of colours, and `strong` is how much it stands out. `hover` is the state, when a pointer is over it. `root` is the outer part of the button, and `background-color` is the property being set.
 
 A second one is about space. `action.button.sm.root.padding-inline` references `{dimension.space.dynamic.sm}`. It sets the space before and after the content of a small (`sm`) button, which is left and right whether the text reads left to right or right to left.
 

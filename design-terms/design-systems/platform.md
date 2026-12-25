@@ -40,7 +40,7 @@ A [design system](../design-system.md), the set of related systems that manage a
 
 ### Why it matters in design systems
 
-Scroll past the end of a list on an iPhone, and the list moves a little further and snaps back.<sup>1</sup> On an Android phone, you may see a glow at the edge.<sup>2</sup> Even the letters can differ. The usual [typeface](../../programming-terms/fonts/typeface.md) is Roboto on Android and San Francisco on iOS.<sup>3</sup> These are two platforms, the systems that apps are built for and run on, and people get used to how theirs behaves.
+Scroll past the end of a list on an iPhone, and the list moves a little further and snaps back.<sup>1</sup> On an older Android phone, you may see a glow at the edge instead.<sup>2</sup> Even the letters can differ. The usual [typeface](../../programming-terms/fonts/typeface.md) is Roboto on Android and San Francisco on iOS.<sup>3</sup> These are two platforms, the systems that apps are built for and run on, and people get used to how theirs behaves.
 
 So a design made for one platform doesn't always fit another. A team that draws a button for the web and hands it to the people who build the iPhone app has left them with questions: which parts have to look the same, and which parts should follow the phone?
 
