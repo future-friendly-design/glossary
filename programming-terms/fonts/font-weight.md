@@ -45,7 +45,7 @@ Regular and bold are two weights. A [typeface](typeface.md) may come in nine of 
 
 ### Why it matters in design systems
 
-Bold text looks darker than the text around it, and that difference is weight. Design systems use it all the time, because a change of weight is the simplest way to show that one piece of text matters more than another.
+Bold text looks darker than the text around it, and that difference is weight. [Design systems](../../design-terms/design-system.md) use it all the time, because a change of weight is the simplest way to show that one piece of text matters more than another.
 
 In software, weight is written as a number. The usual scale runs from 100 to 900 in steps of 100, and each step is at least as dark as the one before it.<sup>5</sup> Regular sits at 400, where a family may call it Regular, Book or Roman, and bold sits at 700.<sup>6</sup> These are the names that usually go with the numbers:<sup>7</sup>
 
@@ -96,7 +96,7 @@ Figma: the style menu in the Typography section, which has no label of its own o
 
 ### Related terms and mentions
 
-[Case mapping](../internationalization-and-localization/case-mapping.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design token](../../design-terms/design-token.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Variable font](variable-font.md) · [Font terms](./)
+[Case mapping](../internationalization-and-localization/case-mapping.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Variable font](variable-font.md) · [Font terms](./)
 
 ### Further reading
 

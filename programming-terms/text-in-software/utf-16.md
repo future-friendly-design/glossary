@@ -44,13 +44,13 @@ Which characters get one slot and which get two is not arbitrary. [Unicode](unic
 
 That assumption is baked into a lot of software. JavaScript strings are UTF-16, and a string's length is a count of UTF-16 code units rather than characters,<sup>5</sup> so anything outside the BMP counts double. Emoji are the familiar case, but so are historic scripts and recently encoded ones, including scripts that living [language](../../language-terms/linguistics/language.md) communities are actively working to bring into digital use.<sup>6</sup>
 
-For a design system, the takeaway is not to avoid UTF-16, which is rarely your choice to make. It is to stop trusting `length` as a character count in any user-facing rule. Count in [grapheme clusters](grapheme-cluster.md) when a person will see the number, and reserve code-unit counts for storage limits, where they actually mean something.
+For a [design system](../../design-terms/design-system.md), the takeaway is not to avoid UTF-16, which is rarely your choice to make. It is to stop trusting `length` as a character count in any user-facing rule. Count in [grapheme clusters](grapheme-cluster.md) when a person will see the number, and reserve code-unit counts for storage limits, where they actually mean something.
 
 ***
 
 ### Related terms and mentions
 
-[Character](character.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Grapheme cluster](grapheme-cluster.md) · [Language](../../language-terms/linguistics/language.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-8](utf-8.md) · [Text encoding & character terms](./)
+[Character](character.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Design system](../../design-terms/design-system.md) · [Grapheme cluster](grapheme-cluster.md) · [Language](../../language-terms/linguistics/language.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-8](utf-8.md) · [Text encoding & character terms](./)
 
 ### Further reading
 

@@ -67,7 +67,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 ### In practice
 
-* **Name a font for every script you support.** Put it in the list on purpose, so that step 3 is rarely reached. In a design system this means the [font family](typeface.md) value is a list, not one name. For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif`. The [Noto fonts](noto-fonts.md) are a free collection with a family for many scripts.
+* **Name a font for every script you support.** Put it in the list on purpose, so that step 3 is rarely reached. In a [design system](../../design-terms/design-system.md) this means the [font family](typeface.md) value is a list, not one name. For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif`. The [Noto fonts](noto-fonts.md) are a free collection with a family for many scripts.
 * **End the list with a generic name.** Names such as `sans-serif` mean "any font of this general kind", and adding one as the last item is the recommended safety net.<sup>12</sup> It is not a design choice, though. What a generic name gives you can change with the character, the language of the text and the person's own settings.<sup>13</sup>
 * **Choose fallbacks that sit well beside the main font.** Compare them in a real mixed-script line, at the sizes you use. Look at [weight](font-weight.md), apparent size and the height of the line, and adjust the fallback, not the main font.
 * **Check that the fallback is correct, not only present.** A font can hold every character of a script and still lack the instructions it needs for connecting or stacking its shapes. [Font coverage](font-coverage.md) explains how to test for that.
@@ -76,7 +76,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [x-height](../../design-terms/typography/x-height.md) · [Font terms](./)
+[Character](../text-in-software/character.md) · [Design system](../../design-terms/design-system.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [x-height](../../design-terms/typography/x-height.md) · [Font terms](./)
 
 ### Further reading
 

@@ -2,7 +2,7 @@
 
 ## Fonts provide the shapes of written content
 
-When your design system chooses a [typeface](typeface.md), it is choosing the visual identity of written content. In programming, each typeface comes as one or more font files, which software loads and then reads during [text shaping](../text-shaping-and-layout/text-shaping.md). Text needs both: the font, and a [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that uses it.
+When your [design system](../../design-terms/design-system.md) chooses a [typeface](typeface.md), it is choosing the visual identity of written content. In programming, each typeface comes as one or more font files, which software loads and then reads during [text shaping](../text-shaping-and-layout/text-shaping.md). Text needs both: the font, and a [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that uses it.
 
 A [font](font.md) is a file that holds the shape for each [character](../text-in-software/character.md) of text, called a [glyph](glyph.md), plus instructions for how to swap and place those glyphs during the text shaping process. A font has a limited number of glyphs specific to the script or scripts it was designed to support.
 

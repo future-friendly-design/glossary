@@ -2,7 +2,7 @@
 
 ## Internationalization and localization for multi-language support
 
-When your design system has to support multiple [languages](../../language-terms/linguistics/language.md), the internationalization and localization work makes that possible. Internationalization (i18n) is the design and development work that prepares a product to be adapted to other languages and places. Localization (l10n) is the work of adapting a product to one particular language and place, with consideration for regional differences in reading and writing.
+When your [design system](../../design-terms/design-system.md) has to support multiple [languages](../../language-terms/linguistics/language.md), the internationalization and localization work makes that possible. Internationalization (i18n) is the design and development work that prepares a product to be adapted to other languages and places. Localization (l10n) is the work of adapting a product to one particular language and place, with consideration for regional differences in reading and writing.
 
 For example, the order a date appears in its numeric form is different between the US and the UK, even though both use English: the US puts the month first and the UK puts the day first.
 
@@ -42,7 +42,7 @@ Pseudolocalization is a testing technique that swaps a product's text for a fake
 
 #### Describing a language and a place
 
-A product needs a way to say which language and which regional conventions it is using, and a source of truth for what those conventions actually are. Language tags and locales are the same kind of code doing two jobs: a language tag says what language the content is in, and a locale says what the reader expects.
+A product needs a way to say which language and which regional conventions it is using, and a [source of truth](../../design-terms/source-of-truth.md) for what those conventions actually are. Language tags and locales are the same kind of code doing two jobs: a language tag says what language the content is in, and a locale says what the reader expects.
 
 [**CLDR**](cldr.md)
 

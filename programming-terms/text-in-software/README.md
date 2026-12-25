@@ -8,7 +8,7 @@ Nothing in that trip is one to one. What a reader counts as one character may be
 
 ### Why it matters
 
-Almost every text problem a design system runs into is a layer confusion: a name field that cuts an accented letter in half, a search that fails to match two spellings that look identical, a character limit that counts one emoji as four. Knowing which layer you are standing on tells you which tool fixes the problem.
+Almost every text problem a [design system](../../design-terms/design-system.md) runs into is a layer confusion: a name field that cuts an accented letter in half, a search that fails to match two spellings that look identical, a character limit that counts one emoji as four. Knowing which layer you are standing on tells you which tool fixes the problem.
 
 #### The layers, from writing to bytes
 

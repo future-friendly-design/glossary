@@ -54,7 +54,7 @@ The larger limit is the idea of space between letters itself. What a script does
 
 Tracking also has its own unit. It is usually counted in thousandths of an em,<sup>17</sup> and an em is a length equal to the size the text is set at.<sup>18</sup> A tracking value of 50 is 50 thousandths of the text size, which CSS writes as `0.05em`.<sup>19</sup> Because the value is a share of the text size, it keeps its look when the text gets bigger or smaller.
 
-For a design system, settle tracking once as part of each text style, or in the [design tokens](../design-token.md) behind it, and do not leave it to each designer. In Latin text, capitals and small labels usually want a small positive value and body text usually wants none. Then make the decision again for every other script the product uses, starting from what that script does with space. A value chosen for Latin capitals describes nothing in Arabic or Japanese.
+For a [design system](../design-system.md), settle tracking once as part of each text style, or in the [design tokens](../design-token.md) behind it, and do not leave it to each designer. In Latin text, capitals and small labels usually want a small positive value and body text usually wants none. Then make the decision again for every other script the product uses, starting from what that script does with space. A value chosen for Latin capitals describes nothing in Arabic or Japanese.
 
 ### Example
 
@@ -68,7 +68,7 @@ Figma: Letter spacing · CSS: `letter-spacing`. Typographers also write lettersp
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Kerning](kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typography](../../terms/typography.md) · [Typography](./)
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Kerning](kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typography](../../terms/typography.md) · [Typography](./)
 
 ### Further reading
 

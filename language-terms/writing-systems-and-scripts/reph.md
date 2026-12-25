@@ -38,7 +38,7 @@ For example, in [Devanagari](devanagari.md) `कर्म` (karma), the ra that 
 
 ### Why it matters in design systems
 
-On a multi-language website, a Devanagari word is stored in the order its [characters](../../programming-terms/text-in-software/character.md) are typed (क, र, [virama](virama.md), म), but it is not shown in that order: the reph moves up to sit above म. So a design system supporting Devanagari can't treat the stored order of text as the displayed order of text.
+On a multi-language website, a Devanagari word is stored in the order its [characters](../../programming-terms/text-in-software/character.md) are typed (क, र, [virama](virama.md), म), but it is not shown in that order: the reph moves up to sit above म. So a [design system](../../design-terms/design-system.md) supporting Devanagari can't treat the stored order of text as the displayed order of text.
 
 Displaying a reph correctly on a website requires both a [font](../../programming-terms/fonts/font.md) that includes the reph form of the ra symbol and a [shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) that performs the [glyph](../../programming-terms/fonts/glyph.md) substitution and reorders the cluster of [symbols](symbol.md) to position the reph.
 
@@ -48,7 +48,7 @@ It's important to remember that supporting another [language](../linguistics/lan
 
 ### Related terms and mentions
 
-[Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+[Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Joining](joining.md) · [Language](../linguistics/language.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
 
 ### Further reading
 

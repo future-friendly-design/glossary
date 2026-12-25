@@ -1,0 +1,31 @@
+---
+term: Theme
+slug: theme
+aliases: []
+tags: []
+level: foundational
+depth: core
+summary: Entry in progress.
+related: []
+status: drafted
+version_added: 0.1
+updated: 2026-12-24
+contributors:
+  - sam-gordashko
+further_reading: []
+license: CC-BY-4.0
+---
+
+# Theme
+
+## Definition
+
+{% hint style="info" %}
+This entry is being written and will appear here soon.
+{% endhint %}
+
+***
+
+### Related terms and mentions
+
+[Alias token](design-tokens/alias-token.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Option token](design-tokens/option-token.md) · [Token structure](design-tokens/token-structure.md)
