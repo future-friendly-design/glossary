@@ -35,7 +35,7 @@ tags:
 
 Reordering is a step in displaying text in which software shows some symbols in a different order from the order they are stored in.<sup>1</sup>
 
-Reordering is one part of [text shaping](text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](shaping-engine.md), the software that does this job, does the reordering by rules it holds for each [script](../../language-terms/writing-systems-and-scripts/script.md).<sup>2</sup> The instructions in an OpenType font are not meant to do it.<sup>3</sup>
+Reordering is one part of [text shaping](text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](shaping-engine.md), the software that does this job, does the reordering by rules it holds for each [script](../../language-terms/writing-systems-and-scripts/script.md).<sup>2</sup> For Devanagari, for example, the instructions in an OpenType font are not meant to do it.<sup>3</sup>
 
 The stored order is usually the order in which the text is typed and spoken.<sup>4</sup> For example, the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) syllable कि (ki) is stored as the consonant क followed by a vowel mark, but the vowel mark appears first, on the left.<sup>5</sup>
 
