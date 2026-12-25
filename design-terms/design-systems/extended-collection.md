@@ -17,6 +17,9 @@ related:
   - figma-variable
   - theme
   - scoping
+child_of: variable-collection
+contrasts_with:
+  - theme
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

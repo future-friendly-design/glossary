@@ -14,6 +14,7 @@ related:
   - option-token
   - decision-token
   - token-name
+child_of: design-token
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

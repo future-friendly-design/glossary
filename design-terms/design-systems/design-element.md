@@ -16,6 +16,7 @@ related:
   - component
   - design-token
   - parent-component
+child_of: component-anatomy
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

@@ -18,6 +18,10 @@ related:
   - component-specific-token
   - alias-token
   - token-name
+  - design-system
+child_of: design-token
+contrasts_with:
+  - alias-token
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

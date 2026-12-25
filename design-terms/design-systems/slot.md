@@ -20,6 +20,7 @@ related:
   - instance
   - main-component
   - variant
+child_of: component-property
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

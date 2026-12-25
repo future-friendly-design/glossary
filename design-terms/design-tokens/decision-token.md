@@ -7,6 +7,9 @@ level: foundational
 depth: deep
 summary: "When it comes to describing token structure (also known as token architecture), decision tokens are the middle tier, the decisions you make about how you intend things to work in your system once you start to narrow down your options."
 related: [token-structure, option-token, component-specific-token, alias-token, design-token, theme]
+child_of: token-structure
+contrasts_with:
+  - alias-token
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

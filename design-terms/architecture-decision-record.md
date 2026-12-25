@@ -16,6 +16,10 @@ related:
   - design-token
   - source-of-truth
   - breaking-change
+  - governance
+child_of: design-system
+contrasts_with:
+  - governance
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

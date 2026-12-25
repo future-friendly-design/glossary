@@ -16,6 +16,10 @@ related:
   - theme
   - token-structure
   - scoping
+  - token-group
+child_of: figma-variable
+contrasts_with:
+  - token-group
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

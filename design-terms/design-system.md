@@ -16,6 +16,9 @@ related:
   - source-of-truth
   - architecture-decision-record
   - breaking-change
+  - component-library
+contrasts_with:
+  - component-library
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24
