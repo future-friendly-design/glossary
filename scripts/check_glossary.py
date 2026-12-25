@@ -167,7 +167,7 @@ def check(files):
             elif section:
                 section_of[path] = section
     for path in sorted(listed):
-        if path.startswith(NOT_ON_THE_SITE):
+        if (path + "/").startswith(NOT_ON_THE_SITE):
             fails.append(f"SUMMARY.md: take out {path}, because it is for maintainers and would be published")
     for p in sorted([*entries, *section_pages]):
         if listed[p] != 1:

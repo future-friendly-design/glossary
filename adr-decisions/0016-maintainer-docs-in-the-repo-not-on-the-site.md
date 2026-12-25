@@ -14,7 +14,8 @@ The rejected alternative is a separate private repo, which would hide the reason
 The documents change in the same pull request as the thing they describe, and the site stays a glossary.
 
 ### Implementation notes:
-Off the site does not mean private: the repo is public, so nothing confidential goes in either folder; see [0001](0001-internal-artifacts-stay-local.md).
+Off the site does not mean private: the repo is public, so nothing confidential goes in either folder.
+This differs from [0001](0001-internal-artifacts-stay-local.md), which keeps drafts and private notes out of the repo altogether; these documents are written to be read by anyone.
 `scripts/check_glossary.py` fails if `SUMMARY.md` lists a page from either folder.
 Pages on the site link to these files by their full GitHub address, because a relative link would lead to a page the site does not have.
 Not yet seen on the published site, because it is not published.
