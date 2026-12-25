@@ -40,7 +40,7 @@ Platform agnostic means not tied to any one tool or programming language. To tra
 
 ### Why it matters in design systems
 
-Say your brand's blue is used on a website, in an iPhone app and in an Android app. Each one is built in a different programming language, and each language writes a colour its own way. Copy the blue by hand three times and sooner or later one of them will be wrong.
+Say your [brand](brand.md)'s blue is used on a website, in an iPhone app and in an Android app. Each one is built in a different programming language, and each language writes a colour its own way. Copy the blue by hand three times and sooner or later one of them will be wrong.
 
 With a tool in the middle, there is one set of tokens, and each platform gets its own version made from it.<sup>3</sup> When the blue changes, you change it once and run the tool again. The token files stay the [source of truth](../source-of-truth.md), the one place everyone trusts for the current answer.
 
@@ -85,7 +85,7 @@ Thinking designers have to run it. Style Dictionary is a developer tool, and it 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Source of truth](../source-of-truth.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Source of truth](../source-of-truth.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Design tokens](./)
 
 ### Further reading
 

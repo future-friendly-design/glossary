@@ -63,7 +63,7 @@ Watch out for reference token. Some people use it for this first tier. The [Desi
 
 ### Common mistake
 
-Applying an option token straight to a design. It is easy to do, because the colour you want is right there. But `colors.light.gray.12` only says which grey it is. It does not say why you used it, so nobody can tell whether it was meant for body text or a border, and a [theme](../theme.md) has nothing to switch, because themes switch in the decision tier. A theme defines the styling decisions for a specific context, such as a brand, platform or user preference. Make the choice into a decision token first, then apply that.
+Applying an option token straight to a design. It is easy to do, because the colour you want is right there. But `colors.light.gray.12` only says which grey it is. It does not say why you used it, so nobody can tell whether it was meant for body text or a border, and a [theme](../theme.md) has nothing to switch, because this token has the same value in every theme. A theme defines the styling decisions for a specific context, such as a [brand](brand.md), platform or user preference. Make the choice into a decision token first, then apply that.
 
 ### In practice
 
@@ -75,7 +75,7 @@ Applying an option token straight to a design. It is easy to do, because the col
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Scale](scale.md) · [Scoping](../design-systems/scoping.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Scale](scale.md) · [Scoping](../design-systems/scoping.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

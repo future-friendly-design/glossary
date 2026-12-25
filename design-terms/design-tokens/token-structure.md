@@ -44,7 +44,7 @@ If you have to look at one list of a few hundred things, with primitive [values]
 
 It also shapes the [names](token-name.md). Think about this as tiers of design decisions captured as design tokens.<sup>1</sup> Each tier holds different design decisions, with different uses and purposes, so the names in each tier can be written to suit it.<sup>2</sup> That way a name tells you where the token lives in the [design system](../design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. The name becomes self-addressing, like an address you can read.
 
-The three words in the definition are the goals. Scaling means the system can grow to more brands, products and [themes](../theme.md), which are the styling decisions for a specific context, such as a brand, platform or user preference. Automation means software can carry a change from design into code. Adoption means people on your team actually use it.
+The three words in the definition are the goals. Scaling means the system can grow to more [brands](brand.md), products and [themes](../theme.md), which are the styling decisions for a specific context, such as a brand, platform or user preference. Automation means software can carry a change from design into code. Adoption means people on your team actually use it.
 
 ### Examples
 
@@ -63,13 +63,13 @@ The palettes in the store are your option tokens. The marked paints are your dec
 | Step in the chain | Token name | Its value |
 | --- | --- | --- |
 | Option token | `colors.light.gray.12` | `#202020`, a hard-coded colour (a primitive) |
-| The brand's choice | `brand-identity.colors.light.neutral.12` | `{colors.light.gray.12}` |
+| Option token, the brand's choice | `brand-identity.colors.light.neutral.12` | `{colors.light.gray.12}` |
 | Decision token | `mode-color.neutral.on-theme.solid-standard-styling.container` | `{brand-identity.colors.light.neutral.12}` in the light theme |
 | Component-specific token | `action.button.neutral.strong.hover.root.background-color` | `{mode-color.neutral.on-theme.solid-standard-styling.container}` |
 
 Read the last name one part at a time. `action` is the group of [components](../component.md), `button` is the component, `neutral` is the variation, `strong` is how much it stands out, `hover` is the moment the pointer is over it, `root` is the button's outer part, and `background-color` is what gets coloured. In the decision token's name, `mode-color` is the set of colours that change between light and dark, `neutral` is the greys, `on-theme` means it is used on the theme's usual background, `solid-standard-styling` is a solid fill at standard strength, and `container` is the shape being filled.
 
-In the dark theme, the decision token references the dark neutral instead, and the chain ends at `colors.dark.gray.12`, which is `#eeeeee`. The button's token does not change at all. In this system the chain has one more step, for the brand's choice, which is one way the three tiers are a simplification.
+In the dark theme, the decision token references the dark neutral instead, and the chain ends at `colors.dark.gray.12`, which is `#eeeeee`. The button's token does not change at all. In this system the first tier has two steps, the primitive and the brand's choice, which is one way the three tiers are a simplification.
 
 ### Also called
 
@@ -79,7 +79,7 @@ Watch for one other use. The [Design Tokens Community Group](design-tokens-commu
 
 ### Common mistake
 
-Treating the three tiers as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several brands or themes may need extra layers in the middle. Start from the decisions your team has to make, then check whether the three tiers describe them.
+Treating the three tiers as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several themes may need extra layers in the middle. One with several brands may need an extra layer in the first tier, for each brand's choices. Start from the decisions your team has to make, then check whether the three tiers describe them.
 
 ### In practice
 
@@ -91,7 +91,7 @@ Treating the three tiers as a rule that every system has to fit. Three tiers is 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 
