@@ -76,11 +76,11 @@ You may discover that a language has more than one writing system, and instead o
 
 #### Examples
 
-English, French, Vietnamese, and Turkish are all written with the same script (Latin)<sup>1</sup> but are different languages. While you could use a typeface that has [font coverage](../../programming-terms/fonts/font-coverage.md) for all four, looking at each language's writing system would tell you that the quotation marks used for English are different from French.<sup>2</sup>\
+English, French, Vietnamese, and Turkish are all written with the same script (Latin)<sup>1</sup><sup>2</sup> but are different languages. While you could use a typeface that has [font coverage](../../programming-terms/fonts/font-coverage.md) for all four, looking at each language's writing system would tell you that the quotation marks used for English are different from French.<sup>3</sup>\
 \
-Serbian can be written in both Cyrillic and Latin scripts.<sup>3</sup> They both share a script rule of left to right text direction, meaning the layout of the design system does not have to change when a user changes between the two script options.
+Serbian can be written in both Cyrillic and Latin scripts.<sup>4</sup> They both share a script rule of left to right text direction, meaning the layout of the design system does not have to change when a user changes between the two script options.
 
-Punjabi is one language written in two scripts: Gurmukhi in India, which runs left to right, and Shahmukhi, an Arabic-based script used in Pakistan, which runs right to left.<sup>4</sup> This would require a layout change based on which script was selected. While you could infer which script to load based on the location of the person using a website, providing a setting to choose between the two would be an ideal user experience.
+Punjabi is one language written in two scripts: Gurmukhi in India, which runs left to right, and Shahmukhi, an Arabic-based script used in Pakistan, which runs right to left.<sup>5</sup><sup>6</sup> This would require a layout change based on which script was selected. While you could infer which script to load based on the location of the person using a website, providing a setting to choose between the two would be an ideal user experience.
 
 ### Common mistake
 
@@ -109,7 +109,9 @@ When the new language uses a different script, the scope of work is larger. The 
 
 ### Sources
 
-1. A script serves multiple languages - Unicode Glossary: Script [https://www.unicode.org/glossary/#script](https://www.unicode.org/glossary/#script)
-2. French and English use different quotation marks - W3C: Quote marks [https://www.w3.org/Style/2013/quote-marks](https://www.w3.org/Style/2013/quote-marks)
-3. Serbian script names - Unicode CLDR [https://cldr.unicode.org/translation/displaynames/script-names](https://cldr.unicode.org/translation/displaynames/script-names)
-4. Punjabi scripts (Gurmukhi and Shahmukhi) - W3C i18n [https://r12a.github.io/scripts/guru/pa.html](https://r12a.github.io/scripts/guru/pa.html)
+1. "The Latin script is used to write or transliterate texts in a wide variety of languages." ... "the Latin Extended-A block supports Afrikaans, Basque, Breton, Croatian, Czech, Esperanto, Estonian, French, Frisian, Greenlandic, Hungarian, Latin, Latvian, Lithuanian, Maltese, Polish, Provençal, Rhaeto-Romanic, Romanian, Romany, Sámi, Slovak, Slovenian, Sorbian, Turkish, Welsh, and many others." ... "comprises vowel letters of the modern Vietnamese alphabet (quốc ngữ)" - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+2. "Subtag: en Description: English Added: 2005-10-16 Suppress-Script: Latn" - Language Subtag Registry (IANA) [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+3. "Dutch, English, Italian, Portuguese, Spanish, and Turkish use a left quotation mark and a right quotation mark for opening and closing quotations, respectively." ... "French, Greek, Russian, and Slovenian, among others, use the guillemets" - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)
+4. "For example, Serbian is written in both Cyrillic and Latin script" - Unicode CLDR: Script Names [https://cldr.unicode.org/translation/displaynames/script-names](https://cldr.unicode.org/translation/displaynames/script-names)
+5. "The Gurmukhi script ( ਗੁਰਮੁਖੀ ) is used in the Punjab in India, where it is the official script of the Punjabi language." ... "Muslim speakers of Punjabi in Pakistan use a Persian version of the Arabic script (called shahmukhi)." ... "Gurmukhi script runs left to right in horizontal lines." - Gurmukhi/Punjabi Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/guru/pa.html](https://r12a.github.io/scripts/guru/pa.html)
+6. "The Arabic script is written from right to left." - The Unicode Standard, Version 18.0, Chapter 9: Middle East-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)

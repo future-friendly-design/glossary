@@ -65,7 +65,7 @@ If you suspect your design system will support languages with more than one text
 
 #### Typography and font styling
 
-For typography and font styling, it's generally a good idea to choose a [typeface](../../programming-terms/fonts/typeface.md) that explicitly supports the script you are working in, so its script rules, like text direction, are handled by the font. For example, a typeface built specifically for the Latin script won't have the [glyphs](../../programming-terms/fonts/glyph.md) required to support Arabic [symbols](symbol.md), and vice versa.
+For typography and font styling, it's generally a good idea to choose a [typeface](../../programming-terms/fonts/typeface.md) that explicitly supports the script you are working in, so the symbol shapes and shaping instructions its script rules call for are in the font. For example, a typeface built specifically for the Latin script won't have the [glyphs](../../programming-terms/fonts/glyph.md) required to support Arabic [symbols](symbol.md), and vice versa.
 
 Once you have script-specific typefaces, font styling also has to account for how spacing changes with direction. In a horizontal script the space between lines runs vertically ([line height](../../design-terms/typography/line-height.md)); set the same text top to bottom and that [line spacing](../../design-terms/typography/leading.md) runs horizontally instead, as the gap between columns. So the axis your spacing applies to flips with the direction.
 
@@ -77,13 +77,13 @@ Icons that communicate direction, like arrows and chevrons, need to be considere
 
 For example, an arrow communicating the next step in a user onboarding flow appears to the right of the label in a left-to-right direction, pointing right: `Save and continue →`. Translate the label to a right-to-left language and the arrow has to flip to ← and move to the other side of the label; leave it as → and it now points backward, reading as "go back" instead of "continue."
 
-So mirror icons whose direction tracks reading order, but leave icons whose direction is a fixed convention, like a media player's play and pause buttons ⏯️, which keep the same orientation in every text direction.<sup>1</sup>
+So mirror icons whose direction tracks reading order,<sup>1</sup> but leave icons whose direction is a fixed convention, like a media player's fast-forward and rewind buttons ⏩ ⏪, which keep the same orientation in both left-to-right and right-to-left layouts.<sup>2</sup>
 
 #### Components, patterns, and page layouts
 
 Zooming out from individual elements to components, patterns, and whole pages, text direction sets the reading flow, which in turn influences where key interface elements sit across a layout: navigation, forms, buttons, and icons.
 
-When naming design system components, patterns, and design elements, prefer logical names like `icon-start` or `padding-end` over physical names like `icon-left` and `padding-right`, so a component follows the reading direction instead of being pinned to one side.
+When naming design system components, patterns, and design elements, prefer logical names like `icon-start` or `padding-end` over physical names like `icon-left` and `padding-right`, and build them on logical CSS properties, so a component follows the reading direction instead of being pinned to one side.
 
 Zoom out further to the content itself, and a single line can hold more than one direction at once, known as [bidirectional text](bidirectional-text.md). For example, an Arabic sentence (RTL) that mentions an English brand name or a number (LTR).
 
@@ -93,20 +93,20 @@ Be sure to consider the language-specific requirements, known as the [orthograph
 
 #### Code and functional systems
 
-In code, declaring the language or script does not set the text direction. A `lang="ar"` attribute, even one carrying a script subtag such as `-Arab`, has no effect on how the text is ordered, and the browser will not infer direction from the content. A script gives its [characters](../../programming-terms/text-in-software/character.md) an inherent direction, but the base direction of an element, the setting that makes bidirectional text resolve correctly, is something a developer declares on purpose. Leave it unset and right-to-left text can lay out left to right and align to the wrong edge.<sup>2</sup>
+In code, declaring the language or script does not set the text direction. A `lang="ar"` attribute, even one carrying a script subtag such as `-Arab`, has no effect on how the text is ordered, and the browser will not infer direction from the content. A script gives its [characters](../../programming-terms/text-in-software/character.md) an inherent direction, but the base direction of an element, the setting that makes bidirectional text resolve correctly, is something a developer declares on purpose. Leave it unset and right-to-left text can lay out left to right and align to the wrong edge.<sup>3</sup>
 
 On the web you set base direction with the HTML `dir` attribute or the CSS `direction` property.
 
-Base direction is what makes mixed text (like an English brand name in an Arabic sentence) come out right. When one line holds both right-to-left and left-to-right text, the [Unicode](../../programming-terms/text-in-software/unicode.md) Bidirectional Algorithm uses the base direction to work out the visual order and to resolve neutral characters like spaces and punctuation.<sup>3</sup>
+Base direction is what makes mixed text (like an English brand name in an Arabic sentence) come out right. When one line holds both right-to-left and left-to-right text, the [Unicode](../../programming-terms/text-in-software/unicode.md) Bidirectional Algorithm uses the base direction to work out the visual order and to resolve neutral characters like spaces and punctuation that fall between the two directions.<sup>4</sup>
 
-Direction is not only horizontal. Some scripts run top to bottom in vertical columns: Japanese, Chinese, and Korean can be set this way (the traditional Japanese mode is [tategaki](tategaki.md)), and traditional [Mongolian](mongolian-script.md) is written vertically. On the web this is the CSS `writing-mode` property, where `vertical-rl` sets the columns of [CJK](cjk.md) text to advance right to left and `vertical-lr` advances them left to right for Mongolian.<sup>4</sup>
+Direction is not only horizontal. Some scripts run top to bottom in vertical columns: Japanese, Chinese, and Korean can be set this way (the traditional Japanese mode is [tategaki](tategaki.md)), and traditional [Mongolian](mongolian-script.md) is written vertically. On the web this is the CSS `writing-mode` property, where `vertical-rl` sets the columns of [CJK](cjk.md) text to advance right to left and `vertical-lr` advances them left to right for Mongolian.<sup>5</sup>
 
 Direction is just one of a script's [script rules](script-rules.md), and the same cross-level cascade applies to each of them, so check the others a script you support might have, such as [joining](joining.md) and [stacking](stacking-script.md). And on top of the script rules, each language that uses the script has its own orthography, the spelling and punctuation conventions that can add further requirements.
 
 ### In practice
 
 * **Set base direction explicitly, do not rely on the language:** use the HTML `dir` attribute (or `dir="auto"` for content whose direction you do not know) or the CSS `direction` property. A `lang` attribute, even with a script subtag, does not set direction. The mixed-direction case is [bidirectional text](bidirectional-text.md).
-* **Build layouts with logical CSS properties:** properties like `margin-inline` and `text-align: start` follow the text's direction instead of being pinned to the left or right edge, so one layout flips correctly between left to right and right to left.<sup>5</sup>
+* **Build layouts with logical CSS properties:** properties like `margin-inline` and `text-align: start` follow the text's direction instead of being pinned to the left or right edge, so one layout flips correctly between left to right and right to left.<sup>6</sup>
 * **Test every direction you support with real content:** include a right-to-left paragraph with an embedded left-to-right run such as a brand name or a URL, and if you support vertical text, test the whole component in `writing-mode: vertical-rl`, not just the body copy. Confirm right-to-left and vertical behaviour with readers of those languages.
 
 ***
@@ -123,8 +123,9 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 ### Sources
 
-1. In right-to-left layouts, directional UI icons such as back and forward are mirrored, while some elements such as charts can keep their left-to-right orientation - Bidirectionality and RTL (Material Design 3) [https://m3.material.io/foundations/layout/bidirectionality-rtl](https://m3.material.io/foundations/layout/bidirectionality-rtl)
-2. Most scripts are left to right, while Adlam, Arabic, Hebrew, N'Ko, Syriac, and Thaana are right to left; a language declaration does not set directionality, "even if the language declaration has a script subtag", so the base direction must be declared with the `dir` attribute - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
-3. The Unicode Bidirectional Algorithm reorders text for display from the prevailing base direction, which also resolves neutral characters such as spaces and punctuation - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
-4. Vertical text is set with the CSS `writing-mode` property: `vertical-rl` lays out lines top to bottom with columns advancing right to left, and `vertical-lr` advances columns left to right; Chinese, Japanese, Korean, and Mongolian are written vertically - writing-mode (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/writing-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/writing-mode)
-5. Logical properties such as `margin-inline` and `text-align: start` are direction-relative, so a layout built with them adapts when the writing direction changes instead of being pinned to a physical side - CSS logical properties and values (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical\_properties\_and\_values](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)
+1. "Icons that communicate direction, like arrows, are mirrored" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
+2. "Note that not all images and icons should be mirrored. For example, common icons such as the fast-forward and rewind icons in media players, use the same orientation in both LTR and RTL layouts" - Mirroring (Microsoft Learn, Globalization) [https://learn.microsoft.com/en-us/globalization/fonts-layout/mirroring](https://learn.microsoft.com/en-us/globalization/fonts-layout/mirroring)
+3. "Even if the language declaration has a script subtag it won't affect the directionality of the text in the user agent. You must always declare the directionality using the dir attribute." ... "in the absence of such an attribute, left-to-right (LTR)" - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+4. "the order in which directional runs are displayed across the page depends on the prevailing base direction." ... "In such a case the neutral character (or characters) will be treated as if they have the same directionality as the prevailing base direction." - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
+5. "The primary mechanism for vertical layout is the CSS writing-mode property: use vertical-rl for Chinese/Japanese/Korean (lines top-to-bottom; columns progress right-to-left) and vertical-lr for Mongolian (columns progress left-to-right)." - Vertical text (W3C Internationalization) [https://www.w3.org/International/articles/vertical-text/](https://www.w3.org/International/articles/vertical-text/)
+6. "The logical properties defined in this module enable defining properties relative to the content's writing direction, rather than a physical direction." - CSS logical properties and values (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical\_properties\_and\_values](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)

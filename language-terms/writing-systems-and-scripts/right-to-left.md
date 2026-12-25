@@ -21,7 +21,7 @@ contributors:
   - sam-gordashko
 further_reading:
   - title: dir (MDN HTML global attribute)
-    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/dir
+    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir
     type: code
   - title: Structural markup and right-to-left text in HTML (W3C)
     url: https://www.w3.org/International/questions/qa-html-dir
@@ -56,10 +56,10 @@ So for a [design system](../../design-terms/design-system.md), supporting RTL is
 
 ### Further reading
 
-* Code & specs: [dir (MDN HTML global attribute)](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/dir)
+* Code & specs: [dir (MDN HTML global attribute)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir)
 * Foundations: [Structural markup and right-to-left text in HTML (W3C)](https://www.w3.org/International/questions/qa-html-dir)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
 ### Sources
 
-1. Declaring the `dir` attribute is essential to support languages that use right-to-left scripts such as Adlam, Arabic, Hebrew, N'Ko, Syriac, and Thaana; a language declaration does not set directionality - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+1. "It is essential to support languages that use right-to-left scripts such as Adlam, Arabic, Hebrew, N'Ko, Syriac, and Thaana." ... "Even if the language declaration has a script subtag it won't affect the directionality of the text in the user agent. You must always declare the directionality using the dir attribute." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)

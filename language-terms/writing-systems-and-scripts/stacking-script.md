@@ -37,7 +37,7 @@ A stacking script follows a script rule that vertically arranges the symbols wit
 
 For example, the Tibetan script writes the word རྒྱུད (rgyud, "string") as an initial stack of three consonants read top to bottom: ra on top, the main consonant ga in the middle, and ya below, with the vowel u beneath the stack and a suffix consonant da to the right. The stack is vertical, yet the line runs left to right.<sup>1</sup>
 
-Like all script rules, stacking applies to any [language](../linguistics/language.md) using the [script](script.md) in its [writing system](writing-system.md).
+Like all script rules, stacking is available to any [language](../linguistics/language.md) using the [script](script.md) in its [writing system](writing-system.md).
 
 While this glossary doesn't cover every script, here are some to be aware of that have a stacking script rule. You can select a linked term to navigate to its glossary page.
 
@@ -45,7 +45,7 @@ While this glossary doesn't cover every script, here are some to be aware of tha
 | ---------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | [Tibetan](tibetan-script.md) | Tibetan, Dzongkha  | Subjoined consonant forms pile below a root consonant, and a superscript consonant can sit above it.                            | རྒྱུད   |
 | Khmer                        | Khmer, Pali        | A second consonant takes a subscript form, called coeng, written below the base consonant.                                      | ស្ន     |
-| Myanmar                      | Burmese, Mon, Shan | A second consonant is written below the first to mark a cluster with no vowel between them, mostly in words borrowed from Pali. | ဗុဒ္ဓ   |
+| Myanmar                      | Burmese, Mon       | A second consonant is written below the first to mark a cluster with no vowel between them, mostly in words borrowed from Pali. | ဗុဒ္ဓ   |
 
 ### Why it matters in design systems
 
@@ -69,5 +69,5 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 
 ### Sources
 
-1. A Tibetan stack places a superscript consonant above the root consonant and a subjoined consonant below it, and Tibetan text runs left to right in horizontal lines - Tibetan script notes (r12a.github.io) [https://r12a.github.io/scripts/tibt/bo.html](https://r12a.github.io/scripts/tibt/bo.html)
-2. Stacks are assembled at display time: in Khmer the stacking behaviour is driven by a control character (U+17D2) that has no visual form of its own, which the rendering system uses to write the following consonant as a subscript below the base, so the font must supply those subscript glyph forms - Khmer script notes (r12a.github.io) [https://r12a.github.io/scripts/khmr/km.html](https://r12a.github.io/scripts/khmr/km.html)
+1. "A syllable with an initial stack of three consonants plus a vowel sign. followed by a suffix consonant (to the right)." ... "Tibetan text runs left to right in horizontal lines." - Tibetan script notes (r12a.github.io) [https://r12a.github.io/scripts/tibt/bo.html](https://r12a.github.io/scripts/tibt/bo.html)
+2. "Code point before a consonant or independent vowel, which causes the formation of the subscript form of that letter." ... "Apply feature 'blwf' to get below based ligatures or below base RegShift." ... "The Uniscribe Khmer shaping engine processes text in stages." - Developing OpenType Fonts for Khmer Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/khmer](https://learn.microsoft.com/en-us/typography/script-development/khmer)

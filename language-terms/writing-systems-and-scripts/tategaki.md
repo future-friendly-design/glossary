@@ -20,7 +20,7 @@ contributors:
   - sam-gordashko
 further_reading:
   - title: writing-mode (MDN)
-    url: https://developer.mozilla.org/en-US/docs/Web/CSS/writing-mode
+    url: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/writing-mode
     type: code
   - title: Vertical text (W3C Internationalization)
     url: https://www.w3.org/International/articles/vertical-text/
@@ -53,10 +53,10 @@ Setting it is more than turning a horizontal block ninety degrees. Digits and sh
 
 ### Further reading
 
-* Code & specs: [writing-mode (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/writing-mode)
+* Code & specs: [writing-mode (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/writing-mode)
 * Foundations: [Vertical text (W3C Internationalization)](https://www.w3.org/International/articles/vertical-text/)
 
 ### Sources
 
-1. In vertical text, ordinary number digits lie on their side by default whereas fullwidth digits and enclosed alphanumerics are upright by default, and short horizontal runs (tate-chu-yoko) are produced with `text-combine-upright` - Vertical text (W3C Internationalization) [https://www.w3.org/International/articles/vertical-text/](https://www.w3.org/International/articles/vertical-text/)
-2. In Japanese, Chinese, and Korean the lines run right to left, set in CSS with `writing-mode: vertical-rl` - Vertical text (W3C Internationalization) [https://www.w3.org/International/articles/vertical-text/](https://www.w3.org/International/articles/vertical-text/)
+1. "There are three ways to arrange Latin alphanumerics in vertical writing mode:" ... "Set horizontally without changing orientation (called tate-chu-yoko, which means horizontal-in-vertical composition)" - W3C: Requirements for Japanese Text Layout [https://www.w3.org/TR/jlreq/](https://www.w3.org/TR/jlreq/)
+2. "The primary mechanism for vertical layout is the CSS writing-mode property: use vertical-rl for Chinese/Japanese/Korean (lines top-to-bottom; columns progress right-to-left) and vertical-lr for Mongolian (columns progress left-to-right)." - Vertical text (W3C Internationalization) [https://www.w3.org/International/articles/vertical-text/](https://www.w3.org/International/articles/vertical-text/)
