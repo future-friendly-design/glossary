@@ -120,7 +120,7 @@ A breakpoint is the width at which a design changes to suit a smaller or larger 
 
 #### The shared format and the tools
 
-These are the format that token files are written in, and a tool that turns them into code.
+Here are the group behind the shared format for token files, and a tool that turns those files into code.
 
 [**Design Tokens Community Group**](design-tokens-community-group.md)
 

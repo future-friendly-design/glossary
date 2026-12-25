@@ -67,19 +67,19 @@ All three stand for the same decision, `0.5rem`, which is 8 pixels at the usual 
 
 ### Also called
 
-Style Dictionary is the name of one tool. The group that writes the shared format for tokens calls this kind of tool a translation tool.<sup>5</sup> Terrazzo is another one.
+Style Dictionary is the name of one tool. The group that writes the shared format for tokens calls this kind of tool a translation tool.<sup>5</sup> Terrazzo is another one.<sup>6</sup>
 
-It is easy to mix up with Storybook. Style Dictionary turns tokens into code. Storybook is a place to build and look at the finished [components](../component.md), a website where designers and developers can also read about them.<sup>6</sup>
+It is easy to mix up with Storybook. Style Dictionary turns tokens into code. Storybook is a place to build and look at the finished [components](../component.md), a website where designers and developers can also read about them.<sup>7</sup>
 
 ### Common mistake
 
-Thinking designers have to run it. Style Dictionary is a developer tool, and it is set up with configuration files, which tell it what to read and what to make.<sup>7</sup> If you look after a Figma library, you probably don't need it yourself. What you do need is a conversation with your developers about what happens to your tokens after they leave the design file.
+Thinking designers have to run it. Style Dictionary is a developer tool, and it is set up with configuration files, which tell it what to read and what to make.<sup>8</sup> If you look after a Figma library, you probably don't need it yourself. What you do need is a conversation with your developers about what happens to your tokens after they leave the design file.
 
 ### In practice
 
 * **Ask to see one token at both ends.** Pick a token, and ask a developer to show you what it is called in the code. If you can't recognize it, agree on what may change and write it down. [Token flattening](token-flattening.md), which removes the groups from a name, is one change to ask about.
-* **Leave the references in when you can.** By default the finished CSS holds only the final values. A setting can keep the references from one token to another,<sup>8</sup> which makes it easier to trace a value back to where it came from.
-* **Check which version of the format it reads.** It has supported the shared token format since version 4. On 25 December 2026, its own documentation said that support for the newest version of that format, 2025.10, was not complete yet.<sup>9</sup> Test a few of your real tokens, such as a shadow and a colour, before you rely on it.
+* **Leave the references in when you can.** By default the finished CSS holds only the final values. A setting can keep the references from one token to another,<sup>9</sup> which makes it easier to trace a value back to where it came from.
+* **Check which version of the format it reads.** It has supported the shared token format since version 4. On 25 December 2026, its own documentation said that support for the newest version of that format, 2025.10, was not complete yet.<sup>10</sup> Test a few of your real tokens, such as a shadow and a colour, before you rely on it.
 
 ***
 
@@ -99,7 +99,8 @@ Thinking designers have to run it. Style Dictionary is a developer tool, and it 
 3. "to parse and transform your design tokens to then export them to any platform:" - Getting started, Style Dictionary [https://styledictionary.com/getting-started/installation/](https://styledictionary.com/getting-started/installation/)
 4. "Style Dictionary takes all the files it found and performs a deep merge." - Architecture, Style Dictionary [https://styledictionary.com/info/architecture/](https://styledictionary.com/info/architecture/)
 5. "Design token translation tools translate token data from one format to another." - Design Tokens Format Module 2025.10, 3.4 Translation tool [https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool](https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool)
-6. "Storybook is a frontend workshop for building UI components and pages in isolation." and "Thousands of teams use it for UI development, testing, and documentation." - Get started with Storybook, Storybook docs [https://storybook.js.org/docs/](https://storybook.js.org/docs/)
-7. "Style Dictionary is a configuration based framework, you tell it what to do in a configuration file." - Architecture, Style Dictionary [https://styledictionary.com/info/architecture/#1-parse-the-config](https://styledictionary.com/info/architecture/#1-parse-the-config)
-8. "Whether or not to keep references (a -> b -> c) in the output. Defaults to false." - Built-in formats, css/variables, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables](https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables)
-9. "As of version 4, Style Dictionary has first-class support for the DTCG format." and "the latest format 2025.10 does not have full support yet in Style Dictionary" and "This is a work in progress in v5" - Design Tokens Community Group, Style Dictionary (read 25 December 2026) [https://styledictionary.com/info/dtcg/](https://styledictionary.com/info/dtcg/)
+6. "Terrazzo takes DTCG design token JSON and generates code for any platform" - Getting Started, Terrazzo [https://terrazzo.app/docs/](https://terrazzo.app/docs/)
+7. "Storybook is a frontend workshop for building UI components and pages in isolation." and "Thousands of teams use it for UI development, testing, and documentation." - Get started with Storybook, Storybook docs [https://storybook.js.org/docs/](https://storybook.js.org/docs/)
+8. "Style Dictionary is a configuration based framework, you tell it what to do in a configuration file." - Architecture, Style Dictionary [https://styledictionary.com/info/architecture/#1-parse-the-config](https://styledictionary.com/info/architecture/#1-parse-the-config)
+9. "Whether or not to keep references (a -> b -> c) in the output. Defaults to false." - Built-in formats, css/variables, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables](https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables)
+10. "As of version 4, Style Dictionary has first-class support for the DTCG format." and "the latest format 2025.10 does not have full support yet in Style Dictionary" and "This is a work in progress in v5" - Design Tokens Community Group, Style Dictionary (read 25 December 2026) [https://styledictionary.com/info/dtcg/](https://styledictionary.com/info/dtcg/)

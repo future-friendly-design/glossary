@@ -71,7 +71,7 @@ Trying to add something new to an extended collection. The names, the modes and 
 
 ### In practice
 
-* **Check your plan first.** If your company is not on one of those plans, you can use modes. Check how many you can have, because the number depends on your plan. On 25 December 2026 it was up to 10 in each collection on Professional and up to 20 on Organization.<sup>5</sup>
+* **Check your plan first.** If your company is not on one of those plans, you can use modes on a paid plan. Check how many you can have, because the number depends on your plan. On 25 December 2026 it was up to 10 in each collection on Professional and up to 20 on Organization.<sup>5</sup>
 * **Compare how much really changes.** If a second brand only has a different colour, extending fits well. If nearly every value is different, there is not much left to follow, and a separate collection may be easier to understand.
 * **Watch colours that are partly see-through.** In an override, a colour and its opacity count as one value. If you change only the opacity, that variable stops following the parent's colour as well.<sup>6</sup>
 * **Plan the move.** If your brands are already set up as modes, moving them clears the modes that were set on your designs once people accept the library update, and they have to be chosen again.<sup>7</sup> Pick a quiet week and tell the people who use the library.
