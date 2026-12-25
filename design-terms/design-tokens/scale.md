@@ -110,7 +110,7 @@ Adding steps that are nearly the same. If one spacing step is 72 pixels and the 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Governance](../design-systems/governance.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

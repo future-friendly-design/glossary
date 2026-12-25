@@ -38,7 +38,7 @@ license: CC-BY-4.0
 
 A naming pattern is the structural template that defines how different parts combine to create a complete name in a consistent, repeatable order.
 
-A template is a shape you fill in, and here each place in it is for one kind of information, such as the [component](../component.md) or its state. A pattern works with two other sets of rules to make a complete name, such as a [token name](token-name.md). The [naming convention](naming-convention.md) defines which words to use and what they mean, and the [syntax](syntax.md) defines how it's formatted.
+A template is a shape you fill in, and here each place in it is for one kind of information, such as the [component](../component.md) or its [state](../design-systems/interaction-state.md). A pattern works with two other sets of rules to make a complete name, such as a [token name](token-name.md). The [naming convention](naming-convention.md) defines which words to use and what they mean, and the [syntax](syntax.md) defines how it's formatted.
 
 A pattern is often written with each part in curly brackets, to show that a word goes there. The pattern `{component}.{element}` could give you `button.label`. Curly brackets have another job inside a token file, where they refer to another token. [Syntax](syntax.md) shows that one.
 
@@ -91,7 +91,7 @@ Keeping one pattern for every kind of token as the system grows. While a system 
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
 
 ### Further reading
 

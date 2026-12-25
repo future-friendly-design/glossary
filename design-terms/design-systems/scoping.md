@@ -50,7 +50,7 @@ What is left in the list are the choices you want people to make. This can work 
 
 Scoping is not a lock. It only limits what the picker shows, and a variable can still be applied outside its scopes in other ways, such as by a plugin.<sup>3</sup> Use it to guide people, and still check the finished file.
 
-A scope only changes what Figma shows. It says nothing about where a [design token](../design-token.md) may be used in code, so write that guidance in the token's description or your documentation.
+A scope only changes what Figma shows. It says nothing about where a [design token](../design-token.md) may be used in code, so write that guidance in the token's description or your [documentation](documentation.md).
 
 ### Example
 
@@ -75,7 +75,7 @@ Figma: scope a variable, or scopes. In code, "scope" means something else. For a
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Design token](../design-token.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Option token](../design-tokens/option-token.md) · [Style](style.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Option token](../design-tokens/option-token.md) · [Style](style.md) · [Variable collection](variable-collection.md) · [Design systems](./)
 
 ### Further reading
 

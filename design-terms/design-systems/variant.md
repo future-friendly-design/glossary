@@ -79,7 +79,7 @@ Naming a property "variant". A developer asks for the name used in code, so the 
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Design systems](./)
+[Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 

@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 An architecture decision record (ADR) is a living decision log (basically a "why we did this" diary) and template you (or an LLM) can complete each time you make a decision about a part of your design system.
 
-An LLM, or large language model, is the kind of AI that writes and answers in ordinary language. Architecture here means how the parts of your [design system](design-system.md) are organized and connected, and a design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. Three things in a design system work together. [Design tokens](design-token.md) show what you decided, the documentation for a [component](component.md), a reusable piece of an interface, shows how to use it, and the record shows why.<sup>1</sup>
+An LLM, or large language model, is the kind of AI that writes and answers in ordinary language. Architecture here means how the parts of your [design system](design-system.md) are organized and connected, and a design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. Three things in a design system work together. [Design tokens](design-token.md) show what you decided, the [documentation](design-systems/documentation.md) for a [component](component.md), a reusable piece of an interface, shows how to use it, and the record shows why.<sup>1</sup>
 
 ### Why it matters in design systems
 
@@ -82,7 +82,7 @@ Planning to write it down later. While you are deciding, the reasons feel obviou
 
 ### Related terms and mentions
 
-[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [Design systems](design-systems/)
+[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
 
 ### Further reading
 
