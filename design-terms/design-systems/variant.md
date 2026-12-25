@@ -9,7 +9,7 @@ tags:
   - design-system
 level: intermediate
 depth: deep
-summary: "A variant is one combination of a component's property values, such as a strong button at rest, that you can choose from a set."
+summary: "If you have many versions of a component inside of a set, it's called a component set, and each one of the items in the component set is called a variant."
 tool_names:
   figma: Variant
 related:
@@ -33,9 +33,9 @@ license: CC-BY-4.0
 
 ## Definition
 
-A variant is one combination of a component's property values, such as a strong button at rest, that you can choose from a set.
+If you have many versions of a component inside of a set, it's called a component set, and each one of the items in the component set is called a variant.
 
-A [component](../component.md) is a reusable piece of a user interface, and a variant is one version of it. Each thing you can choose, such as the size, is a [component property](component-property.md), and each choice inside it, such as small or medium, is a value. Not every property makes variants. The ones that do are called variant properties. In Figma, all the variants of one component are kept together in a container called a component set.<sup>1</sup> When you place a copy of the component in a design, called an [instance](instance.md), you pick the variant you need.
+A [component](../component.md) is a reusable piece of a user interface, such as a button. Each variant has its own combination of choices, such as a small button that is switched off. A thing you can choose, such as the size, is a [component property](component-property.md), and each choice inside it, such as small or medium, is a value. Not every property makes variants. The ones that do are called variant properties. The set is a feature of design tools such as Figma.<sup>1</sup> When you place a copy of the component in a design, called an [instance](instance.md), you pick the variant you need.
 
 ### Why it matters in design systems
 
@@ -60,7 +60,7 @@ Figma: variant · Penpot: variant, also defined as one unique combination of val
 
 Two other uses are easy to mix up with this one.
 
-* **Variation** is the wider idea. It is an alternate configuration of a component for a specific use case. A variation can be built as a variant, or as a separate component of the same family, so the two words are not the same.
+* **Variation** is the idea, and variant is what a design tool calls the item in the set. A variation is an alternate configuration of a component for a specific use case, such as a button for deleting things. In Figma, that one variation can be several variants, one for each state. It can also be a separate component of the same family, and then it is not a variant any more.
 * **`variant` in code** is often the name of a single property. In Material UI, a library of ready-made components for developers who use React, a common way of building interfaces, `variant` on a button only chooses between `text`, `contained` and `outlined`.<sup>5</sup> In Figma's sense, that is one property with three values.
 
 A variant is not a [Figma variable](../figma-variable.md) either. A variable stores a value, such as a colour. A variant is a version of a component.

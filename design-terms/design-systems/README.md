@@ -42,7 +42,7 @@ A component property is something you are allowed to change on a component, such
 
 [**Variant**](variant.md)
 
-A variant is one combination of a component's property values, such as a strong button at rest, that you can choose from a set.
+If you have many versions of a component inside of a set, it's called a component set, and each one of the items in the component set is called a variant.
 
 [**Slot**](slot.md)
 

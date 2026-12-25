@@ -47,7 +47,7 @@ Think about how many times one button appears in a product. If each one was an o
 
 The link is also what makes people fast. Designers, product managers and others take instances of the [components](../component.md) a design systems team has made and customize what they need for the screen they are working on.
 
-Being linked means being limited. In Figma you can change the text, the colours and the effects of an instance, but not the order or the position of the layers, the pieces inside it.<sup>2</sup> If something won't move, check whether you are inside an instance. The exception is a [slot](slot.md), an area that the team has left open for your own content.
+Being linked means being limited. In Figma you can change the text, the colours and the effects of an instance, but you can't move the layers (the pieces inside it) or change their order.<sup>2</sup> If something won't move, check whether you are inside an instance. The exception is a [slot](slot.md), an area that the team has left open for your own content.
 
 You can break the link, which is called detaching. In Figma, a detached instance becomes a regular frame, a plain box with layers in it, and no longer receives changes made to the component.<sup>3</sup> Detaching is not bad. People need a safe space to try things. But when the same component is detached again and again, it is telling you something. The component may not fit the work people are doing, its names may not be clear, or it may have a bug.
 

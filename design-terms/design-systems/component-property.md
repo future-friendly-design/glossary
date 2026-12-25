@@ -73,7 +73,7 @@ A component property is not a CSS property. CSS, the code that styles web pages,
 
 ### Common mistake
 
-Using the tool's own words as names. If a text property called "text" changes a text layer called "text", you can't explain to a teammate or an agent which one you mean. Figma already has text layers and text properties, so the word tells nobody anything new. Name the property for the thing it changes, such as `label-copy`, the copy (the words) of the label.
+Using the tool's own words as names. If a text property called "text" changes a text layer called "text", you can't explain to a teammate or an agent which one you mean. Figma already has text layers and text properties, so the word tells nobody anything new. Name the property for the thing it changes, such as `label-copy`. Copy is what writers call the words in a design, so this is the words of the label.
 
 ### In practice
 

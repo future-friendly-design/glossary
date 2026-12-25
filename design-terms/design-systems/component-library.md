@@ -40,7 +40,7 @@ license: CC-BY-4.0
 
 A component library is the part of a design system that holds the components a team publishes for other people to use.
 
-A [design system](../design-system.md) is a set of related systems, and the library is one of its parts. A [component](../component.md) is a reusable piece of a user interface, such as a button. There are often two libraries that belong together. One is in a design tool, for people who draw screens, and the other is a package of code that developers install, for people who build them. The one in the design tool is meant to represent the one in code.
+A [design system](../design-system.md) is a set of related systems, and the library is one of its parts. A [component](../component.md) is a reusable piece of a user interface, such as a button. There are often two libraries that belong together. One is in a design tool, for people who draw screens, and the other is a package of code that developers install, for people who build them. The one in the design tool is meant to represent the one in code. Some teams make their own, and others build on a library that someone else has made.
 
 ### Why it matters in design systems
 
@@ -61,7 +61,7 @@ In a design tool, a library can hold more than components. A Figma library is a 
 
 ### Also called
 
-Figma: library · Penpot: shared library.<sup>5</sup> Nielsen Norman Group also uses the name design library.<sup>6</sup> Brad Frost lists UI library as another name, and he counts pattern library as one more.<sup>7</sup>
+Figma: library · Penpot: shared library.<sup>5</sup> Nielsen Norman Group also uses the name design library.<sup>6</sup> Brad Frost uses pattern library as the main name, and gives UI library and component library as other names for it.<sup>7</sup>
 
 Two neighbours are easy to confuse with it.
 

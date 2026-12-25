@@ -36,7 +36,7 @@ license: CC-BY-4.0
 
 The main component is where you assign the properties that can be configured when someone uses an instance of that component.
 
-It is the original of a [component](../component.md) in a design tool, and an [instance](instance.md) is a linked copy of it. Properties are the choices the team has set up for you, such as the size, and each one is called a [component property](component-property.md). A design tool may let you change other things on an instance too, such as a colour, but the way the component is built stays the same as the main component.
+It is the original of a [component](../component.md) in a design tool, and an [instance](instance.md) is a linked copy of it. Properties are the choices the team has set up for you, such as the size, and each one is called a [component property](component-property.md). A design tool may let you change other things on an instance too, such as a colour, but the way the component is built stays the same as the main component. The exception is a [slot](slot.md), an area left open for people to fill.
 
 ### Why it matters in design systems
 
@@ -44,7 +44,7 @@ If you have ever edited a shared document and seen it change for everyone, you a
 
 It is also where the design systems team makes its promises. Making a main component is like telling every designer who will use it "these are the things you're allowed to change". You decide which [variants](variant.md) exist, which text can be edited, and which icons can be swapped in. A good set of choices makes the component quick to customize. A missing choice sends people looking for a way around it.
 
-Because so many designs are linked to it, take care when you change one. Renaming a component, or the layers inside it, can be a [breaking change](../breaking-change.md), an update that makes someone else fix their work by hand. Try the change in a copy of the file first.
+Because so many designs are linked to it, take care when you change one. Renaming the layers inside it can undo the changes people have already made to their instances. That makes it a [breaking change](../breaking-change.md), an update that makes someone else fix their work by hand. Try the change in a copy of the file first.
 
 ### Example
 

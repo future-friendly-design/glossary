@@ -68,7 +68,7 @@ The way you write it is different in each one, but the goal is the same.<sup>6</
 
 ### Common mistake
 
-Using a slot for everything. A slot is a good place for content that is designed somewhere else. It is a poor place for something the component has to style. If the icon in a button should turn blue when the button turns blue, and the icon is in a slot, it may keep its old colour when you switch to another variant and swap the icon. Figma also says that component properties can't be applied to layers inside a slot.<sup>7</sup> Use an instance swap property for the icon. It changes which icon is shown and leaves the styling to the component.
+Using a slot for everything. A slot is a good place for content that is designed somewhere else. It is a poor place for something the component has to style. Say the icon in a button should turn blue when the button turns blue. If the icon is in a slot and you swap it for another one, the new icon may keep its old colour when you switch the button to a different variant. Figma also says that component properties can't be applied to layers inside a slot.<sup>7</sup> Use an instance swap property for the icon. It changes which icon is shown and leaves the styling to the component.
 
 ### In practice
 
