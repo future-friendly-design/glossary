@@ -47,7 +47,7 @@ If you change the dots to dashes, you have flat names with no groups. What happe
 
 A group is not a token. Think of groups as containers that exist outside of design tokens.<sup>3</sup> That means another token cannot [reference](alias-token.md) a group to get a [value](token-value.md) from it, the way it can reference a token. A [composite token](composite-token.md) has several parts and can be referenced, but a group cannot.<sup>4</sup>
 
-The Design Tokens Community Group, a W3C community group, publishes a format for token files. In it, a group can carry a default [type](token-type.md), or kind of value, for the tokens inside it that do not declare their own.<sup>5</sup> It can also carry a description of the group's purpose.<sup>6</sup>
+The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, publishes a format for token files. In it, a group can carry a default [type](token-type.md), or kind of value, for the tokens inside it that do not declare their own.<sup>5</sup> It can also carry a description of the group's purpose.<sup>6</sup>
 
 Apart from a default type written on the group, tools must not guess a special meaning or type for a token just because of the group it happens to be in.<sup>7</sup> A group named `color` is only a name. What a tool can rely on is the type that is written down.
 
@@ -84,7 +84,7 @@ The two full names are `spacing.dynamic.1` and `spacing.dynamic.2`.
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

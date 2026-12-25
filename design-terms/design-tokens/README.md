@@ -118,6 +118,20 @@ A breakpoint is the width at which a design changes to suit a smaller or larger 
 
 
 
+#### The shared format and the tools
+
+Here are the group behind the shared format for token files, and a tool that turns those files into code.
+
+[**Design Tokens Community Group**](design-tokens-community-group.md)
+
+The Design Tokens Community Group (DTCG) is the group that writes and looks after the common language for design tokens, which people call the spec.
+
+[**Style Dictionary**](style-dictionary.md)
+
+Style Dictionary is a tool engineers use to transform design tokens from their platform-agnostic format into whatever programming needs are required to use them in code.
+
+
+
 #### From the Design systems section
 
 These terms live in the [Design systems](../design-systems/) section, and the pages above lean on them.

@@ -51,7 +51,7 @@ The word means something slightly different at each level.
 | Level | What a mode is there |
 | --- | --- |
 | Everyday talk | A look you can turn on, such as dark mode. |
-| Token files | One set of values for the same [design token](../design-token.md) names. The Design Tokens Community Group, a W3C community group, calls this a context and gives light mode and dark mode as examples.<sup>3</sup> |
+| Token files | One set of values for the same [design token](../design-token.md) names. The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md), a W3C community group, calls this a context and gives light mode and dark mode as examples.<sup>3</sup> |
 | Figma | A column of values in a variable collection. |
 | CSS, the code that styles web pages | The reader's own preference for light or dark, which a website can detect with `prefers-color-scheme`.<sup>4</sup> |
 
@@ -86,7 +86,7 @@ Thinking modes are only for light and dark. The same switch works for anything w
 
 ### Related terms and mentions
 
-[Alias token](../design-tokens/alias-token.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Design token](../design-token.md) · [Elevation](../design-tokens/elevation.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Scale](../design-tokens/scale.md) · [Spacing](../design-tokens/spacing.md) · [Style](style.md) · [Theme](../theme.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md) · [Variable collection](variable-collection.md) · [Variant](variant.md) · [Design systems](./)
+[Alias token](../design-tokens/alias-token.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Elevation](../design-tokens/elevation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Scale](../design-tokens/scale.md) · [Spacing](../design-tokens/spacing.md) · [Style](style.md) · [Theme](../theme.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md) · [Variable collection](variable-collection.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 

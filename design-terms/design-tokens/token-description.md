@@ -43,7 +43,7 @@ If you are working towards an AI-assisted design-to-development workflow, where 
 
 A description can also help people search. Say one colour is always used for the confetti when someone finishes something. You may not have a token with "confetti" in its name. But if you put it in the description, then in a tool that searches descriptions, someone looking for the confetti colour will find it.
 
-The Design Tokens Community Group, a W3C community group, has a format for token files that writes the description as `$description`. It is optional plain text explaining the token's purpose.<sup>1</sup> What happens to it next depends on the tool. The format says design tools may show it where tokens are picked,<sup>2</sup> and a tool that turns tokens into code may write it into the code as a comment, a note for people that the computer skips.<sup>3</sup>
+The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for token files that writes the description as `$description`. It is optional plain text explaining the token's purpose.<sup>1</sup> What happens to it next depends on the tool. The format says design tools may show it where tokens are picked,<sup>2</sup> and a tool that turns tokens into code may write it into the code as a comment, a note for people that the computer skips.<sup>3</sup>
 
 A [group](token-group.md) can have a description too.<sup>4</sup> A group is a folder-like set of tokens that belong together. Descriptions at the group level could help agents (software that does tasks for you) and developers without cluttering the experience for designers in Figma.
 
@@ -80,7 +80,7 @@ Repeating the name or the value in the description. "Small space, 0.5rem" on a s
 
 ### Related terms and mentions
 
-[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
+[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 
