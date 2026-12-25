@@ -40,7 +40,7 @@ A [design token](../design-token.md) has four main parts, and its [name](token-n
 
 ### Why it matters in design systems
 
-One hex code, a short code for a colour, could end up in many places. If its token type is `color`, then regardless of what the name is, the type tells the system that it can be used for anything that colour can be applied to, such as a background, some text or a border.
+One hex code, a short code for a colour, could end up in many places. If the token type is `color`, then regardless of what the name is, the type tells the system that it can be used for anything that colour can be applied to, such as a background, some text or a border.
 
 Many early tokens had only a name and a value,<sup>1</sup> which is very similar to a CSS variable, a named value in the language that styles web pages. In some tools the type was there early. In 2015, Theo, a tool from Salesforce that turned tokens into code, already required one.<sup>2</sup> For many teams the type came later, along with the description, which is optional.
 

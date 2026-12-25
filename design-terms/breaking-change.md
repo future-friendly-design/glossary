@@ -45,7 +45,7 @@ If a friend changes their phone number and doesn't tell you, your next call does
 
 Names in a design system work like that number. Code uses the name of a token to find the design decision, so the name is a pathway between design and code. If the name stays the same and only the value changes, the new value flows through and developers can accept a quick update. If the name changes, the pathway is broken. That is a breaking change, and someone has to go into the code and connect it again.
 
-Programmers call shared names like these an agreement, or contract. When you share a component, you are promising that its names will keep working for the people who build with it. When you know what counts as a breaking change, you can avoid one, or plan the work with the people it affects.
+Shared names like these are part of what programmers call an agreement, or contract. When you share a component, you are promising that its names will keep working for the people who build with it. When you know what counts as a breaking change, you can avoid one, or plan the work with the people it affects.
 
 ### Example
 
