@@ -76,7 +76,7 @@ Token path, or just path, is what the format calls the group names and the token
 
 ### Common mistake
 
-Treating a rename as tidying up. Anything that asks for the old name can't find it any more, which makes a rename a [breaking change](../breaking-change.md), an update to your design tokens that requires an engineer to manually update the code. Renaming a token that is used in the automated steps between design and development can break a live website. Ask the people who look after that code first.
+Treating a change to a token name as tidying up. Anything that asks for the old name can't find it any more, which makes a rename a [breaking change](../breaking-change.md), an update to your design tokens that requires an engineer to manually update the code. Renaming a token that is used in the automated steps between design and development can break a live website. Ask the people who look after that code first.
 
 ### In practice
 

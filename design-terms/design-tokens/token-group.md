@@ -39,13 +39,13 @@ Notation means the written marks that show something. A [design token](../design
 
 ### Why it matters in design systems
 
-A [design system](../design-system.md) can hold hundreds of decisions, and one long list of them is hard to read. Periods between the parts of a name create groups, so you get a sort of expand and collapse. You open the part you need and leave the rest closed.
+A [design system](../design-system.md) can hold hundreds of decisions, and one long list of them is hard to read. Periods between the parts of a name create token groups, so you get a sort of expand and collapse. You open the part you need and leave the rest closed.
 
 Figma does it with slashes. When you import a token file, the name `color.accent.light` becomes `color/accent/light`.<sup>2</sup> In a narrow panel, you might think a deeply nested [variable](../figma-variable.md) is just called `2`, when its full name is `spacing/dynamic/2`.
 
 If you change the dots to dashes, you have flat names with no groups. What happens to groups when names change for code is covered in [token flattening](token-flattening.md).
 
-A group is not a token. Think of groups as containers that exist outside of design tokens.<sup>3</sup> That means another token cannot [reference](alias-token.md) a group to get a [value](token-value.md) from it, the way it can reference a token. A [composite token](composite-token.md) has several parts and can be referenced, but another token cannot take its value from a group.<sup>4</sup>
+A token group is not a token. Think of groups as containers that exist outside of design tokens.<sup>3</sup> That means another token cannot [reference](alias-token.md) a group to get a [value](token-value.md) from it, the way it can reference a token. A [composite token](composite-token.md) is different. It has several parts, and it can be referenced.<sup>4</sup>
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, publishes a format for token files. In it, a group can carry a default [type](token-type.md), or kind of value, for the tokens inside it that do not declare their own.<sup>5</sup> It can also carry a description of the group's purpose.<sup>6</sup>
 
