@@ -9,9 +9,9 @@ There are two ways to help:
 
 ## How terms are organized
 
-Each term is its own markdown file under [`terms/`](https://github.com/future-friendly-design/glossary/blob/main/terms/README.md). The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, so it can be linked to as a stable address. One concept, one file.
+Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
 
-A term belongs to one or more categories. This release covers seven (typography; characters & encoding; shaping & layout; internationalization; reference sources; writing systems & scripts; language & linguistics), and the set will expand as the glossary grows into a broader design-system reference. Each category also has an **overview** entry that introduces the area and links its member terms.
+A term belongs to one or more categories. This release covers nine (writing systems & scripts; language & linguistics; typography; design tokens; design systems; fonts; internationalization & localization; text shaping & layout; text encoding & characters), and the set will expand as the glossary grows into a broader design-system reference. Each category also has an **overview** page, the `README.md` in its folder, that introduces the area and links its member terms.
 
 ## Entry format
 
@@ -27,10 +27,16 @@ aliases: []                  # other names for the same thing; [] if none
 tags: [typography]           # broader concepts this term is "about"
 level: foundational          # foundational | intermediate | advanced
 depth: deep                  # core | deep (see "Two depths" below)
-summary: >                   # one standalone sentence; this is the Definition
-  Line height is the distance from one baseline to the next in a block of text.
-related: [leading, baseline] # peer terms, by slug
+# summary is one standalone sentence on one line; it is the first sentence of the Definition
+summary: Line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
+tool_names:                  # what tools and specs call it; leave out if there is none
+  figma: Line height
+  css: line-height
+related: [leading, vertical-trim, measure] # peer terms, by slug
 status: drafted              # drafted | voice-passed | expert-reviewed | published
+version_added: 0.1
+updated: 2026-06-18
+contributors: [sam-gordashko] # who has worked on the entry
 further_reading:             # typed list; see "Further reading" below
   - title: "line-height (MDN)"
     url: https://developer.mozilla.org/en-US/docs/Web/CSS/line-height
@@ -39,45 +45,56 @@ license: CC-BY-4.0
 ---
 ```
 
-**Tags and related must be defined terms.** Both `tags` and `related` point to other entries by slug. If you want to tag or relate a term to a concept that does not yet have its own entry, note it in your pull request so it can be added rather than left dangling.
+**Tags and related must be defined terms.** Both `tags` and `related` point to other entries by slug. If you want to tag or relate a term to a concept that does not yet have its own entry, note it in your pull request so it can be added rather than left dangling. Four topic tags already in use do not have their own entry yet (`writing-systems-scripts`, `shaping-layout`, `language-linguistics`, `i18n-engineering`); you can still tag a term with them.
 
 ### Body
 
-Sections run in this fixed order. The first three plus the two closing sections are on every entry; the last two ("Common mistake" and "In practice") are added only for **deep** entries that have real practitioner value to add.
+Sections run in this fixed order. Definition and the closing sections are on every entry, and most also have "Why it matters in design systems". "Common mistake" and "In practice" are added only for **deep** entries that have real practitioner value to add. Only Definition is a `##` heading; every other section is `###`.
 
 ```markdown
-## Definition
-One or two sentences. Neutral, self-contained, and quotable. Matches `summary`.
+# Line height            (the term's display name)
 
-## Why it matters
+## Definition
+One or two sentences. Neutral, self-contained, and quotable. The first matches `summary`.
+Then place the term among its neighbours, with links.
+
+### Why it matters in design systems
 Where this shows up in real design or engineering work and why a practitioner cares.
 
-## Example
+### Example              (a single short example can go in the Definition instead)
 Concrete and specific. Briefly gloss any jargon you name.
 
-## Also called          (only when a design tool or spec has its own name for it)
+### Also called          (only when the term has another name)
 What tools and specs call this, e.g. "Figma: Line height. CSS: line-height."
 
-## Common mistake        (deep entries only)
+### Common mistake       (deep entries only)
 The pitfall practitioners actually hit.
 
-## In practice           (deep entries only)
+### In practice          (deep entries only)
 What this means for the reader's work: connections to design tools, design tokens,
 accessibility, and language or script support. Link a source that shows it, not just
 tells it.
 
-## Related terms         (every entry)
-Links to the related terms.
+***
 
-## Further reading        (every entry)
+### Related terms and mentions   (every entry)
+Links to the related terms, every glossary term the entry mentions, and its category page.
+
+### Further reading      (every entry)
 The typed source links from frontmatter, rendered out.
+
+### Sources              (every entry)
+A numbered list: the quoted words, the page they come from, and its link. Each number
+matches a raised number, `<sup>1</sup>`, on the claim it backs up in the text above.
 ```
 
-**Related terms** and **Further reading** are mandatory on every entry. An entry without them is incomplete.
+**Related terms and mentions**, **Further reading** and **Sources** are mandatory on every entry. An entry without them is incomplete.
+
+Some kinds of entry have their own middle sections. An entry about one script replaces "Why it matters in design systems" with a profile table and a table of script rules, followed by "In practice" ([Armenian script](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/armenian-script.md) is an example to copy). An entry about a family of scripts uses tables of what its members share and who they are ([Brahmic scripts](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/brahmic-scripts.md)).
 
 ### Two depths
 
-* **core** has Definition, Why it matters, Example, and Also called where it applies. This is enough: a core entry is complete and lookup-ready.
+* **core** has Definition, Why it matters in design systems, Example, and Also called where it applies. This is enough: a core entry is complete and lookup-ready.
 * **deep** adds Common mistake and In practice. Use it only when there is genuine practitioner value to add (a tool or token connection, an accessibility or language consideration, a real pitfall). Do not pad the deep sections with filler.
 
 ### Further reading
@@ -118,4 +135,4 @@ The reasoning behind non-obvious project decisions (licensing, how the content i
 
 ## License
 
-By contributing, you agree that your contributions are licensed under [CC BY 4.0](https://github.com/future-friendly-design/glossary/blob/main/LICENSE/README.md), the same license as the rest of the project.
+By contributing, you agree that your contributions are licensed under [CC BY 4.0](https://github.com/future-friendly-design/glossary/blob/main/LICENSE), the same license as the rest of the project.
