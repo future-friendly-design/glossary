@@ -41,7 +41,7 @@ Each of those three has a page of its own. The [controlled vocabulary](controlle
 
 ### Why it matters in design systems
 
-Everything in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, has a name. That includes each [design token](../design-token.md), which is a design decision written down, each [component](../component.md), such as a button, and each [property](../design-systems/component-property.md), a setting you can change on a component. Designers, developers and AI tools all find and use those parts by name.
+Everything in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, has a name. That includes each [design token](../design-token.md), which is a design decision written down, each [component](../component.md), such as a button, and each [property](../design-systems/component-property.md), a setting you can change on a component. Designers, developers and AI tools all find and use those parts by name. A naming convention is the set of rules that decides which words go into those names, in what order, and how they are written.
 
 Without a naming convention, everyone names things in their own way. One person calls a colour `button-background-hover`, another calls it `hoverBtnBg`, and a third makes a new one because they found neither. All three mean the same thing, and the design system now has three names to look after.
 
