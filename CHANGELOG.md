@@ -6,7 +6,6 @@
 internationalization; reference sources; writing systems & scripts; language &
 linguistics) plus 7 category overviews.
 
-This is a **draft pending expert review.** Definitions are complete but not yet verified
-by subject-matter experts; the writing-systems and language clusters in particular are
-awaiting review by the SILICON language cohort. Treat specifics (speaker data, script and
+This is a **draft that has not been expert-reviewed.** Definitions are complete but not yet
+verified by subject-matter experts. Treat specifics (speaker data, script and
 language details, sources) as provisional.

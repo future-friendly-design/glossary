@@ -9,12 +9,12 @@ AI tools read the same pages, so hidden or cleverly worded text could also try t
 We did not find a statement in GitBook's docs on what it does with raw HTML in a synced page (read 2026-12-25), so we do not rely on it to remove anything.
 Sam asked whether the automatic check would cover "things like prompt injection, or things that may be unsafe to have on the site"; Claude proposed a separate script that runs beside the one in 0012.
 Sam had agreed to an automatic check on every pull request when she asked this; making it a separate script is Claude's choice.
-Claude also proposes, and Sam has not confirmed, that an AI tool never approves someone else's contribution: it reads the very text that may be trying to steer it.
+Claude also proposes, and Sam has not confirmed in those words, that an AI tool never approves someone else's contribution: it reads the very text that may be trying to steer it.
 
 ### Why it matters:
 Allowing a short list of harmless tags and refusing the rest is safer than trying to name every harmful one.
 The script catches the common cases, not every one, and it cannot tell whether a claim is true, hurtful or persuasive.
-Claude proposes that a person still reads every contribution from outside.
+A person reviews every contribution: Sam agreed on 2026-12-25 "that a human will review all contributions".
 
 ### Implementation notes:
 The script turns each page into HTML with a markdown library and checks the result; an earlier draft searched the raw text, and an independent review found many ways to hide content from it.

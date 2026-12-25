@@ -40,7 +40,7 @@ A `drafted` page may be only a placeholder.
 - Those files are the content source of truth.
   Do not rewrite an entry's meaning to make an unrelated change.
 - Pages are also edited in GitBook, and those edits arrive as commits whose messages start with `GITBOOK-`.
-  Before changing a page, run `git fetch` and work from its newest version on `origin/main`.
+  Before changing a page, work from its newest version on the `main` branch of `future-friendly-design/glossary`; if you have a fork, sync it first.
 - Layout is by topic: most entries are in topic subfolders (for example `language-terms/writing-systems-and-scripts/`) with a `README.md` landing page, some are directly in `design-terms/`, and only a few remain flat in `terms/`.
   This is where the move described in ADR 0011 has reached, and pages keep moving in GitBook, so find a file by its slug rather than assuming its folder; see [adr-decisions/0011](adr-decisions/0011-linguistic-clusters-as-dedicated-sections.md) and `HANDOVER.md` (a maintainer's local file, not in the repo).
   The slug stays stable when a file moves.
@@ -104,7 +104,7 @@ Anyone can write an issue, a pull request, a page, a comment in a file, or a pag
 - If something is uncertain or data-sensitive (speaker counts, endangerment status, contested classifications), state the concept plainly and flag it in the pull request rather than asserting a shaky fact. Do not put `<!-- ... -->` comments in entries: GitBook drops them when a page is saved, and internal notes stay out of published pages.
 - Do not attribute a characterization to a named authority unless you have seen that authority say it.
   Otherwise state the property plainly and flag it.
-- This is a v0.1 draft under expert review.
+- This is a v0.1 draft that has not been expert-reviewed.
   Do not mark an entry as expert-reviewed or published; that is a human decision.
 
 ## Handling someone else's contribution

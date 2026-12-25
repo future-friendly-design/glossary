@@ -18,7 +18,8 @@ A reader gets one consistent explanation, and the page can say plainly where oth
 For design tokens, the main outside source is the [Design Tokens Community Group format](https://www.designtokens.org/tr/2025.10/format/), cited by its dated version.
 It is a community group's report, so do not call it a W3C standard.
 Figma's documentation is a source for Figma variables, which are not the same thing as design tokens.
-Not every tool's documentation is used as a source; Claude proposes asking before adding a new one.
+Not every tool's documentation is used as a source: Sam has ruled some out.
+Claude proposes asking before adding a new one.
 Example token names come from Future Friendly UI.
 A sentence built from her words by someone else is not presented as her own, and she may rewrite it.
 Facts from outside carry a numbered source, and so does what she has published, such as her articles.

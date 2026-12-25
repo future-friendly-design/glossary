@@ -6,9 +6,9 @@ This first release covers typography and the multilingual text, script, and lang
 
 Licensed under [CC BY 4.0](https://github.com/future-friendly-design/glossary/blob/main/LICENSE). You are free to share and adapt the material, including commercially, as long as you give appropriate credit.
 
-> ## Status: v0.1 draft, under expert review
+> ## Status: v0.1 draft, not yet expert-reviewed
 >
-> Definitions are complete, apart from any page that says it is still being written, but **not yet verified by subject-matter experts**. The writing-systems and language clusters in particular are pending review by the SILICON language cohort. Treat specifics (speaker data, script and language details, sources) as **provisional** until they are marked reviewed. Corrections are welcome; see [CONTRIBUTING](CONTRIBUTING.md).
+> Definitions are complete, apart from any page that says it is still being written, but **not yet verified by subject-matter experts**. Treat specifics (speaker data, script and language details, sources) as **provisional** until they are marked reviewed. Corrections are welcome; see [CONTRIBUTING](CONTRIBUTING.md).
 
 ## What this is
 

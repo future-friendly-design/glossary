@@ -24,7 +24,7 @@ No one is listed here yet.
 
 ## Expert reviewers
 
-The writing-systems and language entries are pending review by the SILICON language cohort.
+No entry has been reviewed by a subject-matter expert yet.
 Reviewers will be credited here, with their permission, as reviews are completed.
 
 No one is listed here yet.

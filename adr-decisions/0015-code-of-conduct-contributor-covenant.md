@@ -1,12 +1,13 @@
 # 0015. The code of conduct is the Contributor Covenant, version 3.0
 
-**Status:** Proposed; Sam agreed to adapt a standard code of conduct, and has not yet approved this one or the promises in it
+**Status:** Accepted
 **Last updated:** 2026-12-25
 
 ### What we learned:
 Inviting strangers to work together needs shared expectations and a way to report a problem.
 We use the Contributor Covenant 3.0 and changed only its reporting instructions.
 Claude proposed adapting a widely used standard one, and Sam agreed; Claude chose this one and its version.
+Sam agreed to it, promises included, on 2026-12-25.
 The rejected alternative is writing our own, which is easy to get wrong and has not been tested by other communities.
 
 ### Why it matters:

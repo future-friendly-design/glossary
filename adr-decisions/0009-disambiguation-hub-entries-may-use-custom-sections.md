@@ -5,7 +5,7 @@
 
 > Revision note (2026-12-25): the example below is out of date.
 > Mark was rewritten with the standard sections on 2026-06-24 and is now at `language-terms/writing-systems-and-scripts/mark.md`.
-> No entry uses this exception today; whether to keep it is open.
+> No entry uses this exception today; whether to keep it is open, and it still applies until then.
 
 ### What we learned:
 The canonical entry scaffold (Definition, Why it matters, Example, optional Common mistake and In practice for deep entries, Related terms, Further reading) assumes a term that names one thing.
