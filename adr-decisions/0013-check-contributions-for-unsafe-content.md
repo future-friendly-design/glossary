@@ -9,7 +9,8 @@ AI tools read the same pages, so hidden or cleverly worded text could also try t
 We did not find a statement in GitBook's docs on what it does with raw HTML in a synced page (read 2026-12-25), so we do not rely on it to remove anything.
 Sam asked whether the automatic check would cover "things like prompt injection, or things that may be unsafe to have on the site"; Claude proposed a separate script that runs beside the one in 0012.
 Sam had agreed to an automatic check on every pull request when she asked this; making it a separate script is Claude's choice.
-Claude also proposes, and Sam has not confirmed in those words, that an AI tool never approves someone else's contribution: it reads the very text that may be trying to steer it.
+An AI tool may help, and it never approves a contribution: Claude proposed this, because the tool reads the very text that may be trying to steer it.
+Sam agreed on 2026-12-25: "may have AI help with the process but approvals should be done by humans in the loop."
 
 ### Why it matters:
 Allowing a short list of harmless tags and refusing the rest is safer than trying to name every harmful one.

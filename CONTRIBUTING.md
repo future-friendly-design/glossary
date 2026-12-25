@@ -17,7 +17,7 @@ All of these need a [free GitHub account](https://github.com/signup). **If you d
 * Email: **[EMAIL ADDRESS TO COME]**
 * The contributions channel on our Discord server: **[DISCORD LINK TO COME]**
 
-You do not have to write perfect English, know the format, or have a finished answer. "This is not how we write it" is useful on its own, especially from someone who uses the language.
+You do not have to write perfect English, know the format, or have a finished answer. "This is not how we write it" is useful on its own, especially from someone who uses the language. If you are a native speaker, we count you as an expert on your language, and you may be the source we are missing.
 
 By taking part you agree to follow our [code of conduct](https://github.com/future-friendly-design/glossary/blob/main/CODE_OF_CONDUCT.md).
 
