@@ -72,7 +72,7 @@ Two neighbours are easy to confuse with it.
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Design systems](./)
+[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Design systems](./)
 
 ### Further reading
 
