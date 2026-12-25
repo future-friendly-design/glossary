@@ -42,7 +42,7 @@ A [design system](../design-system.md) is a set of related systems that manage t
 
 You may have bought a store's own brand of cereal that was made by another company. The box has the store's name on it, and the maker is not mentioned. In business, white-label describes products made by one company and sold under another company's name.<sup>1</sup> Software is sold this way too. A company might make mortgage software for banks, and each bank wants it to look like the bank.<sup>2</sup>
 
-Agencies and freelancers have the same need from the other side. A new client arrives, and you want the exact same set of components with a different set of business requirements around it. Without a white-label system, you copy the last project and change it by hand. When you find a problem in the button, you fix it once for every client you ever copied it to.
+Agencies and freelancers have the same need from the other side. A new client arrives, and you want the exact same set of components with a different set of business requirements around it. Without a white-label system, you copy the last project and change it by hand. When you find a problem in the button, you have to fix it again in every copy.
 
 This is theming at its most useful. You do more with the same amount of resources, because a new client means a new set of decisions and not a new set of components.
 

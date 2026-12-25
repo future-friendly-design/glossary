@@ -63,13 +63,13 @@ The palettes in the store are your option tokens. The marked paints are your dec
 | Step in the chain | Token name | Its value |
 | --- | --- | --- |
 | Option token | `colors.light.gray.12` | `#202020`, a hard-coded colour (a primitive) |
-| The brand's choice | `brand-identity.colors.light.neutral.12` | `{colors.light.gray.12}` |
+| Option token, the brand's choice | `brand-identity.colors.light.neutral.12` | `{colors.light.gray.12}` |
 | Decision token | `mode-color.neutral.on-theme.solid-standard-styling.container` | `{brand-identity.colors.light.neutral.12}` in the light theme |
 | Component-specific token | `action.button.neutral.strong.hover.root.background-color` | `{mode-color.neutral.on-theme.solid-standard-styling.container}` |
 
 Read the last name one part at a time. `action` is the group of [components](../component.md), `button` is the component, `neutral` is the variation, `strong` is how much it stands out, `hover` is the moment the pointer is over it, `root` is the button's outer part, and `background-color` is what gets coloured. In the decision token's name, `mode-color` is the set of colours that change between light and dark, `neutral` is the greys, `on-theme` means it is used on the theme's usual background, `solid-standard-styling` is a solid fill at standard strength, and `container` is the shape being filled.
 
-In the dark theme, the decision token references the dark neutral instead, and the chain ends at `colors.dark.gray.12`, which is `#eeeeee`. The button's token does not change at all. In this system the chain has one more step, for the brand's choice, which is one way the three tiers are a simplification.
+In the dark theme, the decision token references the dark neutral instead, and the chain ends at `colors.dark.gray.12`, which is `#eeeeee`. The button's token does not change at all. In this system the first tier has two steps, the primitive and the brand's choice, which is one way the three tiers are a simplification.
 
 ### Also called
 
@@ -79,7 +79,7 @@ Watch for one other use. The Design Tokens Community Group's format, a W3C commu
 
 ### Common mistake
 
-Treating the three tiers as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several themes may need extra layers in the middle. One with several brands may need a layer for each brand's choices, beside the options. Start from the decisions your team has to make, then check whether the three tiers describe them.
+Treating the three tiers as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several themes may need extra layers in the middle. One with several brands may need an extra layer in the first tier, for each brand's choices. Start from the decisions your team has to make, then check whether the three tiers describe them.
 
 ### In practice
 

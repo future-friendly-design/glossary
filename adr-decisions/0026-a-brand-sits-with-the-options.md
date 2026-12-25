@@ -17,7 +17,9 @@ It also means that a theme can switch in more than one tier, so no page should s
 Claude's reading of the two forms is this.
 "A split from primitives" means that the brand has its own tokens, which reference the primitives.
 "It is the primitives" means that the brand's tokens hold the values themselves, as in a system with one brand.
+Claude also reads "depending on the tokens" as meaning that one system can use both forms, token by token.
 Three older pages were changed to match: Option token, Decision token and Token structure.
+Two more, Breaking change and Component-specific token, now say "a brand or another theme".
 
 ### Documented in:
 `design-terms/design-tokens/brand.md`; [0020](0020-design-system-terms-start-from-sams-teaching.md) for why her newest teaching is the reference.

@@ -59,7 +59,7 @@ These token names come from Future Friendly UI, Sam Gordashko's design system. T
 | One token is taken off a button and a different one is put on, and the button looks the same | Yes | The code has to be changed to use the other name |
 | A layer inside a published button is renamed | Yes | The name was part of the agreement with code |
 
-The second row shows the benefit of [component-specific tokens](design-tokens/component-specific-token.md), which tell the system where and when to use your decision tokens. Whatever changes above them, such as a [brand](design-tokens/brand.md) or a [theme](theme.md) (the styling decisions for a context), the name the developer uses stays the same.
+The second row shows the benefit of [component-specific tokens](design-tokens/component-specific-token.md), which tell the system where and when to use your decision tokens. Whatever changes above them, such as a [brand](design-tokens/brand.md) or another [theme](theme.md) (the styling decisions for a context), the name the developer uses stays the same.
 
 ### Also called
 

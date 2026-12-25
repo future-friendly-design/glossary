@@ -54,7 +54,7 @@ Future Friendly UI, Sam Gordashko's design system, has five theme dimensions.
 
 | Theme dimension | Its options | What it changes |
 | --- | --- | --- |
-| Brand | `future-friendly-ui`, `white-label` | Colours, [typefaces](../../programming-terms/fonts/typeface.md) and shape |
+| Brand | `future-friendly-ui`, `white-label` | Colours, [typefaces](../../programming-terms/fonts/typeface.md) and shape. Here `white-label` is the name of a brand theme, and [White-label](white-label.md) explains the wider term |
 | Colour mode | `light-mode`, `dark-mode` | Which colours are used for each job |
 | Screen size | `mobile`, `desktop` | The size of headings, among other things |
 | [Density](density.md) | `classic` | Spacing. There is one option so far, so there is nothing to switch yet |

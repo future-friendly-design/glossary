@@ -38,7 +38,7 @@ license: CC-BY-4.0
 
 In a design system, a brand is an optional theme that brings together the decisions that make a product look and feel unique.
 
-A [theme](../theme.md) is the styling decisions for one context, and a brand is one of those contexts, like a platform or a user preference. It is optional because some systems have only one look and never need to switch it. A [design system](../design-system.md) is a set of related systems that manage design decisions, and it can hold one brand or many. Outside design systems, brand is a much bigger word. It takes in a company's name, its reputation and the way it speaks. Here it means the part of that you can see and feel in the interface.
+A [theme](../theme.md) is the styling decisions for one context, and a brand is one of those contexts, like a platform or a user preference. It is optional because a system with only one look may not need a separate set of brand tokens. A [design system](../design-system.md) is a set of related systems that manage design decisions, and it can hold one brand or many. Outside design systems, brand is a much bigger word. It takes in a company's name, its reputation and the way it speaks. Here it means the part of that you can see and feel in the interface.
 
 ### Why it matters in design systems
 
@@ -73,14 +73,14 @@ The curly brackets mean "take the value of the token with this name". The names 
 
 Not every design system needs a brand theme. When one does, the brand sits in the first tier of the [token structure](token-structure.md), which is how design decisions are organized and named. That is the tier of [option tokens](option-token.md), all the options you have to choose from.
 
-Token structure tells a story about painting a room, and the brand has a place in it. At the store you could choose any purple palette on the wall, and you take one home because you like it. That palette is the brand. You have narrowed down your options, but you have not yet decided which purple goes on which wall. Those are the decisions, and they come next, in the [decision tokens](decision-token.md).
+Token structure tells a story about painting a room, and the brand has a place in it. At the store you could choose from every palette on the wall. You take home only a few that you like, and those are your brand's options. You have narrowed things down, but you have not yet decided which colour goes on which wall. Those are the decisions, and they come next, in the [decision tokens](decision-token.md).
 
 A brand can be set up in two ways, and it can depend on the token. Both use the word primitive, which means a token with its value typed straight in.
 
 * **Split from the primitives.** The brand has its own tokens, and they reference the primitives. In the table above, `brand-identity.colors.light.signature.9` references `colors.light.iris.9`. This gives you room to add more brands.
-* **The brand is the primitives.** With one brand and no plans for more, you can name the primitives for the brand, as in `colors.primary.500`, and leave out the extra step. One token can also work this way inside a bigger system. In Future Friendly UI, `brand-identity.focus-indicator.outline-width` is simply `2px`. It is the thickness of the ring around the item you have reached with a keyboard, and there is no primitive behind it.
+* **The brand is the primitives.** With one brand and no plans for more, you can name the primitives by their role in the brand, as in `colors.primary.500`, and leave out the extra step. One token can also work this way inside a bigger system. In Future Friendly UI, `brand-identity.focus-indicator.outline-width` is simply `2px`. It is the thickness of the ring around the item you have reached with a keyboard, and there is no primitive behind it.
 
-Light mode and dark mode are themes too, but they sit in the decision tier. A token such as `mode-color.signature.on-theme.solid-standard-styling.container` takes its colour from whichever brand is turned on, and it changes between light and dark.
+Light mode and dark mode are themes too, but they sit in the decision tier. A token such as `mode-color.neutral.on-theme.solid-standard-styling.container` takes its colour from whichever brand is turned on. In the Future Friendly brand it is a very dark grey in light mode and a very light grey in dark mode.
 
 ### Brand, theme and product
 
