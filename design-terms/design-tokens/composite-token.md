@@ -14,6 +14,9 @@ related:
   - alias-token
   - token-group
   - token-type
+child_of: design-token
+contrasts_with:
+  - token-group
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

@@ -14,6 +14,11 @@ related:
   - token-name
   - token-flattening
   - composite-token
+  - variable-collection
+child_of: design-token
+contrasts_with:
+  - composite-token
+  - variable-collection
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

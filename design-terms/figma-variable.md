@@ -18,6 +18,13 @@ related:
   - scoping
   - alias-token
   - theme
+  - design-system
+  - variant
+child_of: design-system
+contrasts_with:
+  - design-token
+  - style
+  - variant
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

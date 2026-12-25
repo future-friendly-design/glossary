@@ -7,6 +7,7 @@ level: foundational
 depth: deep
 summary: "When it comes to describing token structure (also known as token architecture), option tokens are the first tier, the options you have to choose from when working on a project."
 related: [token-structure, decision-token, component-specific-token, alias-token, design-token]
+child_of: token-structure
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

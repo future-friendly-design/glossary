@@ -18,6 +18,10 @@ related:
   - component
   - component-property
   - component-library
+  - parent-component
+child_of: component
+contrasts_with:
+  - parent-component
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

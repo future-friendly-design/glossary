@@ -70,7 +70,7 @@ summary: Line height is the property in CSS and design tools that sets how much 
 tool_names:                  # what tools and specs call it; leave out if there is none
   figma: Line height
   css: line-height
-related: [leading, vertical-trim, measure] # peer terms, by slug
+related: [leading, vertical-trim, measure, typography] # connected terms, by slug
 child_of: typography         # the one term it is nested under; leave out if you are not sure
 contrasts_with: [leading]    # terms it is easily confused with; leave out if there is none
 status: drafted              # always drafted for a new entry; a maintainer changes it
@@ -89,8 +89,10 @@ license: CC-BY-4.0
 
 **Two fields say how terms connect.** `related` says that two terms are connected; these say in what way. Both are optional, and an entry can be published without them.
 
-* `child_of` is the one term this one is nested under, because it is a kind of it, a part of it, or belongs with it. It is a single slug, not a list. If two terms could be the parent, choose one and put the other in `related`.
+* `child_of` is the one term this one is nested under, because it is a kind of it, a part of it, or belongs under it. It is a single slug, not a list. The parent needs an entry of its own, so the four topic tags without one cannot be a parent yet. If two terms could be the parent, choose one and put the other in `related`.
 * `contrasts_with` lists terms that people easily mix up with this one, but that mean something different. It goes both ways: when Line height lists Leading, Leading lists Line height. Another name for the same thing goes in `aliases`.
+
+Put the parent and the contrasted terms in `related` as well.
 
 ### Body
 

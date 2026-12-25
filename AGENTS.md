@@ -78,12 +78,14 @@ The check cannot see these, so do them by reading:
 ## How terms connect: `child_of` and `contrasts_with`
 These frontmatter fields say in what way two terms are connected, so the glossary can be read as a map; see [adr-decisions/0027](adr-decisions/0027-fields-say-how-terms-connect.md).
 Both are optional, so never hold an entry back because it has none.
-- `child_of: design-token` names the one term this one is nested under: a kind of it, a part of it, or something that belongs with it.
+- `child_of: design-token` names the one term this one is nested under: a kind of it, a part of it, or something that belongs under it.
   Take it from what the page says, not from its folder or its `tags`: `child_of` sets the hierarchy, and `tags` only filter.
   When two terms could be the parent, choose one, put the other in `related`, and name the choice in the pull request.
+  When no term is clearly the parent, use the main term of the section, such as `design-token` or `design-system`.
 - `contrasts_with: [theme]` lists terms that people easily mix up with this one.
-  Add it to both entries, and only when the pages say how the two differ.
-- Do not type `content_type` on an entry, because every page here is a term and a script can fill it in.
+  Add it to both entries, and only when one of the pages says how the two differ.
+- Put the parent and every contrasted term in `related` too, so a tool that reads only `related` misses nothing; the check does not look for this.
+- Do not type `content_type` on an entry, because a script can fill it in: a page here is a term unless its `entry_type` says otherwise.
   Do not use `covers` either; it is for guides and articles in other repos, to say which terms they teach.
 
 ## Links between entries

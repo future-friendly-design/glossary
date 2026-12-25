@@ -15,6 +15,9 @@ related:
   - variant
   - component-library
   - child-component
+child_of: component
+contrasts_with:
+  - variant
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

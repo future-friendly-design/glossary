@@ -17,6 +17,9 @@ related:
   - child-component
   - parent-component
   - component
+child_of: component
+contrasts_with:
+  - child-component
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-25

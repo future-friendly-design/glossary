@@ -15,6 +15,10 @@ related:
   - token-structure
   - decision-token
   - figma-variable
+child_of: design-token
+contrasts_with:
+  - decision-token
+  - token-structure
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24

@@ -17,6 +17,11 @@ related:
   - variable-collection
   - figma-variable
   - design-token
+  - variant
+child_of: variable-collection
+contrasts_with:
+  - theme
+  - variant
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-24
