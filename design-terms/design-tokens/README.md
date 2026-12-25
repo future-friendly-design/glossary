@@ -46,6 +46,32 @@ The token description is an optional part of a design token, a set of mini instr
 
 
 
+#### How names are written
+
+Three sets of rules work together to make a name. The naming convention is about the words, the naming pattern is about their order, and the syntax is about the formatting. Separators and casing are parts of the syntax.
+
+[**Naming convention**](naming-convention.md)
+
+Naming convention defines the semantic rules and vocabulary choices that ensure names are meaningful, consistent, and aligned with design intent across the system.
+
+[**Naming pattern**](naming-pattern.md)
+
+A naming pattern is the structural template that defines how different parts combine to create a complete name in a consistent, repeatable order.
+
+[**Syntax**](syntax.md)
+
+Syntax defines the technical formatting rules for how names are written and structured in a system.
+
+[**Separator**](separator.md)
+
+A separator is a character used to divide words in multi-word names for readability.
+
+[**Casing**](casing.md)
+
+Casing is the part of syntax that sets how capital and small letters are used in a name, and how its words are joined.
+
+
+
 #### The three tiers
 
 A token structure is usually described as three tiers, with information flowing from the first to the last.

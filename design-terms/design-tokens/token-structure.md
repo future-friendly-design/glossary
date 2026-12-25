@@ -84,14 +84,14 @@ Treating the three tiers as a rule that every system has to fit. Three tiers is 
 ### In practice
 
 * **Draw the map before you add more tokens.** Mapping is the easier way to understand how your system is structured, and it shows where the middle is getting crowded. Look at the shape of your map. If it looks more like a column, you probably don't need component-specific tokens. The more it looks like a diamond, the more likely you do, because so many things are changing and switching.
-* **Let the name show the tier.** When each tier has its own naming pattern, a person can tell from the name alone where to look and whether they are meant to use it.
+* **Let the name show the tier.** When each tier has its own [naming pattern](naming-pattern.md), a person can tell from the name alone where to look and whether they are meant to use it.
 * **Agree on the words.** If your team calls a tier something else, that is okay, as long as everyone agrees, knows what each part is called and knows how to find it.
 
 ***
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 

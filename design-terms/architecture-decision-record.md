@@ -82,7 +82,7 @@ Planning to write it down later. While you are deciding, the reasons feel obviou
 
 ### Related terms and mentions
 
-[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Source of truth](source-of-truth.md) · [Design systems](design-systems/)
+[Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [Design systems](design-systems/)
 
 ### Further reading
 
