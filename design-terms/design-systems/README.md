@@ -24,6 +24,36 @@ A component is a reusable piece of a user interface with specific properties def
 
 
 
+#### How a component is set up and shared
+
+A component has an original, linked copies of it, and settings that people can change. A component library is where a team shares the finished ones.
+
+[**Main component**](main-component.md)
+
+The main component is where you assign the properties that can be configured when someone uses an instance of that component.
+
+[**Instance**](instance.md)
+
+An instance is a linked copy of a component that you can use in your designs.
+
+[**Component property**](component-property.md)
+
+A component property is something you are allowed to change on a component, such as its size, its label or whether it shows an icon.
+
+[**Variant**](variant.md)
+
+A variant is one combination of a component's property values, such as a strong button at rest, that you can choose from a set.
+
+[**Slot**](slot.md)
+
+A slot is a placeholder box inside a component where you can put whatever you need to.
+
+[**Component library**](component-library.md)
+
+A component library is the part of a design system that holds the components a team publishes for other people to use.
+
+
+
 #### Looking after a design system
 
 These terms are about where decisions live, why they were made and what happens when they change.
