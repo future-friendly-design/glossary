@@ -9,7 +9,7 @@ There are two ways to help:
 
 ## How terms are organized
 
-Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
+Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation, and a link on the category's overview page. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
 
 A term belongs to one or more categories. This release covers nine (writing systems & scripts; language & linguistics; typography; design tokens; design systems; fonts; internationalization & localization; text shaping & layout; text encoding & characters), and the set will expand as the glossary grows into a broader design-system reference. Each category also has an **overview** page, the `README.md` in its folder, that introduces the area and links its member terms.
 
@@ -28,6 +28,7 @@ tags: [typography]           # broader concepts this term is "about"
 level: foundational          # foundational | intermediate | advanced
 depth: deep                  # core | deep (see "Two depths" below)
 # summary is one standalone sentence on one line; it is the first sentence of the Definition
+# (put it in double quotes if it contains a colon)
 summary: Line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
 tool_names:                  # what tools and specs call it; leave out if there is none
   figma: Line height
@@ -45,7 +46,7 @@ license: CC-BY-4.0
 ---
 ```
 
-**Tags and related must be defined terms.** Both `tags` and `related` point to other entries by slug. If you want to tag or relate a term to a concept that does not yet have its own entry, note it in your pull request so it can be added rather than left dangling. Four topic tags already in use do not have their own entry yet (`writing-systems-scripts`, `shaping-layout`, `language-linguistics`, `i18n-engineering`); you can still tag a term with them.
+**Tags and related must be defined terms.** Both `tags` and `related` point to other entries by slug. If you want to tag or relate a term to a concept that does not yet have its own entry, note it in your pull request so it can be added rather than left dangling. Four topic tags already in use do not have their own entry yet (`writing-systems-scripts`, `shaping-layout`, `language-linguistics`, `i18n-engineering`); you can still tag a term with them. If you are not sure which tag to use, copy the tags of a similar entry in the same folder.
 
 ### Body
 
@@ -90,7 +91,7 @@ matches a raised number, `<sup>1</sup>`, on the claim it backs up in the text ab
 
 **Related terms and mentions**, **Further reading** and **Sources** are mandatory on every entry. An entry without them is incomplete.
 
-Some kinds of entry have their own middle sections. An entry about one script replaces "Why it matters in design systems" with a profile table and a table of script rules, followed by "In practice" ([Armenian script](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/armenian-script.md) is an example to copy). An entry about a family of scripts uses tables of what its members share and who they are ([Brahmic scripts](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/brahmic-scripts.md)).
+Some kinds of entry have their own middle sections, and are marked `depth: core` even though they include "In practice". An entry about one script replaces "Why it matters in design systems" with a profile table and a table of script rules, followed by "In practice" ([Armenian script](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/armenian-script.md) is an example to copy). An entry about a family of scripts uses tables of what its members share and who they are ([Brahmic scripts](https://github.com/future-friendly-design/glossary/blob/main/language-terms/writing-systems-and-scripts/brahmic-scripts.md)).
 
 ### Two depths
 
