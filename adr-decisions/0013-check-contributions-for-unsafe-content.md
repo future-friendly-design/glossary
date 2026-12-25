@@ -14,7 +14,7 @@ Claude also proposes, and Sam has not confirmed in those words, that an AI tool 
 ### Why it matters:
 Allowing a short list of harmless tags and refusing the rest is safer than trying to name every harmful one.
 The script catches the common cases, not every one, and it cannot tell whether a claim is true, hurtful or persuasive.
-A person reviews every contribution: Sam agreed on 2026-12-25 "that a human will review all contributions".
+A person reviews every contribution from outside: Sam agreed on 2026-12-25 "that a human will review all contributions".
 
 ### Implementation notes:
 The script turns each page into HTML with a markdown library and checks the result; an earlier draft searched the raw text, and an independent review found many ways to hide content from it.

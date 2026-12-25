@@ -51,7 +51,7 @@ Treating endangerment as a number, or assuming "few speakers" means "not worth s
 
 * **Digital support is part of revitalization:** encoding, [fonts](../../programming-terms/fonts/font.md), keyboards, and input methods determine whether a language can be written and read on modern devices at all. Several [scripts](../writing-systems-and-scripts/script.md) in this glossary write languages under pressure (see [Ol Chiki](../writing-systems-and-scripts/ol-chiki.md), [Warang Citi](../writing-systems-and-scripts/warang-citi.md), [Wancho script](../writing-systems-and-scripts/wancho-script.md), [Syloti Nagri](../writing-systems-and-scripts/syloti-nagri.md), and [Canadian Aboriginal Syllabics](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md)), and [Unicode](../../programming-terms/text-in-software/unicode.md) encoding plus real [font coverage](../../programming-terms/fonts/font-coverage.md) is what makes them usable in products.
 * **Follow the community's lead:** decisions about [orthography](../writing-systems-and-scripts/orthography.md), naming, and representation belong to speakers and the people working with them. Treat language status, [autonym](autonym.md)s, and vitality as expert- and community-verified, never assumed.
-* **State no figures you have not sourced:** speaker counts and endangerment classifications are easy to get wrong and consequential when wrong. Cite a specialist source or leave it to the cohort.
+* **State no figures you have not sourced:** speaker counts and endangerment classifications are easy to get wrong and consequential when wrong. Cite a specialist source or leave the figure out.
 
 ***
 
