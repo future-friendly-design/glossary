@@ -59,7 +59,7 @@ These published design systems and tools all have a way to offer more than one k
 | --- | --- | --- |
 | [Semantic UI](https://semantic-ui.com/introduction/glossary.html), a library of code | Variation | Qualities such as size or colour.<sup>1</sup> States, such as loading or disabled, are a separate group<sup>2</sup> |
 | [WordPress](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-variations/), a tool for making websites | Variation | A version of a block, which is a piece of a page.<sup>3</sup> One block for showing content from other websites has a variation for each kind, such as YouTube<sup>4</sup> |
-| [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | Variant | On a button, each one has its own function, and its look tells people what that is<sup>5</sup> |
+| [Carbon](https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines), by IBM | Variant | On a button, each one has its own function, and its look tells people what that is<sup>5</sup> |
 | [GitLab](https://design.gitlab.com/components/button) | Category and variant | Two choices on one button. The category is about emphasis,<sup>6</sup> and the variant is about the type of action<sup>7</sup> |
 
 ### Also called
@@ -111,7 +111,7 @@ To try this with a component of your own, start here.
 2. "States are modifications to an element that help indicate a change in affordances. Common states include loading, disabled, and active." - Glossary, Semantic UI [https://semantic-ui.com/introduction/glossary.html](https://semantic-ui.com/introduction/glossary.html)
 3. "The Block Variations API allows you to define multiple versions (variations) of a block." - Variations, WordPress Block Editor Handbook [https://developer.wordpress.org/block-editor/reference-guides/block-api/block-variations/](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-variations/)
 4. "This block contains numerous variations for each type of embeddable content (WordPress, Youtube, etc.)." - Variations, WordPress Block Editor Handbook [https://developer.wordpress.org/block-editor/reference-guides/block-api/block-variations/](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-variations/)
-5. "Each button variant has a particular function and its design signals that function to the user." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
+5. "Each button variant has a particular function and its design signals that function to the user." - Button usage, Carbon Design System (IBM) [https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines](https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines)
 6. "Use categories to bring varying action hierarchy and emphasis that guide the user when performing tasks." - Button, GitLab Pajamas [https://design.gitlab.com/components/button](https://design.gitlab.com/components/button)
 7. "Use the visual style (variant) in combination with an icon or label to identify the type of action performed" - Button, GitLab Pajamas [https://design.gitlab.com/components/button](https://design.gitlab.com/components/button)
 8. `appearance="primary"` - Button, Atlassian Design System [https://atlassian.design/components/button/examples](https://atlassian.design/components/button/examples)

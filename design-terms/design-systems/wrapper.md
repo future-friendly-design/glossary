@@ -53,7 +53,7 @@ The word is used at different sizes, from a whole page to a single component.
 
 | Who | What a wrapper goes around |
 | --- | --- |
-| [GOV.UK Design System](https://design-system.service.gov.uk/styles/layout/), by the UK government | The page. Its layout starts with two wrappers.<sup>1</sup> The first one only limits how wide the content can get<sup>2</sup> |
+| [GOV.UK Design System](https://design-system.service.gov.uk/styles/layout/), by the UK government | The page. Its layout starts with two wrappers.<sup>1</sup> The first one limits how wide the content can get<sup>2</sup> |
 | [React](https://react.dev/learn/passing-props-to-a-component), a common way of building interfaces | Any content. Its guide calls panels and grids visual wrappers<sup>3</sup> |
 | [Material UI](https://mui.com/material-ui/guides/composition/), a library of code | One finished component, to add something to it<sup>4</sup> |
 

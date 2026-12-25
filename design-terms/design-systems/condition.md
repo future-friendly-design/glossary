@@ -44,7 +44,7 @@ A [component](../component.md) is a reusable piece of an interface, and an inter
 * A [selection state](selection-state.md) shows a choice that stays, such as a checkbox that is checked.
 * A [validation state](validation-state.md) shows whether the information someone entered passed a check.
 
-A condition is not the same as a [variation](variation.md), which is a version that someone picks when they make the page.
+A condition is not the same as a [variation](variation.md), which is a way of setting up a component that someone picks when they make the page.
 
 ### Why it matters in design systems
 
@@ -62,7 +62,7 @@ Design systems and tools don't agree on how much the word covers.
 | --- | --- |
 | [Spectrum](https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md), by Adobe, in the draft rules for its design data | The reason a component looks different from its starting look. Once it has a name, it is called a state<sup>1</sup> |
 | [React Spectrum](https://react-spectrum.adobe.com/styling), Adobe's library of code | Wider. A style can depend on a state such as hover, and also on the size of the screen or on the variant<sup>2</sup> |
-| [Panda CSS](https://panda-css.com/docs/concepts/conditional-styles), a tool for styling web pages | Wider too. It counts the width of the screen, a state such as hover, and extra information written in the code<sup>3</sup> |
+| [Panda CSS](https://panda-css.com/docs/styling/conditional-styles), a tool for styling web pages | Wider too. It counts the width of the screen, a state such as hover, and extra information written in the code<sup>3</sup> |
 | [Figma](https://help.figma.com/hc/en-us/articles/15253220891799-Multiple-actions-and-conditionals), a design tool, in its prototypes (designs you can click through) | A test. If it is met, the prototype does something<sup>4</sup> |
 
 ### Also called
@@ -83,7 +83,7 @@ These are from Future Friendly UI, Sam Gordashko's design system.
 | Validation state | Did it pass the check? | An input, a box you type in, can be `invalid` |
 | Interaction state | What is happening to it? | `rest` (nothing), `hover` (a pointer is over it), `active` (it is being pressed), `disabled` (it can't be used) |
 
-In a [naming pattern](../design-tokens/naming-pattern.md), the order of the parts in a name, the condition can have a place of its own, after the variation. When two are true together, we write the selection state first, then the validation state, and the interaction state last.
+In a [naming pattern](../design-tokens/naming-pattern.md), the order of the parts in a name, the condition can have a place of its own, after the variation. When two are true together, we write the one that lasts longer first, and the interaction state last. For a menu that failed its check and is open, `invalid` comes before `open`.
 
 * `form.checkbox.checked.hover.root.background-color` is the background of a checkbox that is checked, while a pointer is over it.
 * `form.input.invalid.hover.input-group.border` is the border of an input that failed a check, while a pointer is over it.
@@ -111,5 +111,5 @@ To try this with a component of your own, start here.
 
 1. "A component state is a named condition under which a component's visual presentation differs from its baseline." - State model, Spectrum Design Data (Adobe), a draft specification [https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md](https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md)
 2. "Define conditional values such as media queries, UI states (e.g. hover, press), and style variants as objects." - Styling, React Spectrum (Adobe) [https://react-spectrum.adobe.com/styling](https://react-spectrum.adobe.com/styling)
-3. "you might need to apply specific changes depending on a specific condition, whether it's based on breakpoint, css pseudo state, media query or custom data attributes" - Conditional Styles, Panda CSS [https://panda-css.com/docs/concepts/conditional-styles](https://panda-css.com/docs/concepts/conditional-styles)
+3. "you might need to apply specific changes depending on a specific condition, whether it's based on breakpoint, css pseudo state, media query or custom data attributes" - Conditional Styles, Panda CSS [https://panda-css.com/docs/styling/conditional-styles](https://panda-css.com/docs/styling/conditional-styles)
 4. "Check if a condition is met before performing an action by using an if/else conditional statement" - Multiple actions and conditionals, Figma Learn [https://help.figma.com/hc/en-us/articles/15253220891799-Multiple-actions-and-conditionals](https://help.figma.com/hc/en-us/articles/15253220891799-Multiple-actions-and-conditionals)
