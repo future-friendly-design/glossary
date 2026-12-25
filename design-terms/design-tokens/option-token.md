@@ -34,7 +34,7 @@ A [design token](../design-token.md) expresses a design decision in a common lan
 
 ### Why it matters in design systems
 
-There are more colours, sizes and [fonts](../../programming-terms/fonts/font.md) in the world than any product could use. Option tokens are the values that are available in your [design system](../design-system.md), the set of related systems that manage a team's design decisions. Each option token is a name with a value, such as `blue-500` for one blue. You may also hear them called primitive tokens.
+There are more colours, sizes and [fonts](../../programming-terms/fonts/font.md) in the world than any product could use. Option tokens hold the values that are available in your [design system](../design-system.md), the set of related systems that manage a team's design decisions. Each option token is a name with a value, such as `blue-500` for one blue. You may also hear them called primitive tokens.
 
 Without option tokens, people type values in by hand. One designer uses `#0066cc` for a blue, and another uses `#0067cd`. The two look the same, and nobody knows which one is right or why there are two. When everything starts from the same option tokens, there is one blue with one name, and one place where the actual value lives. If that blue has to change, you change it once.
 

@@ -46,13 +46,13 @@ Each decision is written down as a [design token](../design-token.md), and cross
 
 A [design system](../design-system.md), the set of related systems that manage a team's design decisions, can have hundreds of design tokens. Each one is a design decision written down with a name, such as a colour or a size. Without a token structure, they all sit in one long list: every colour you could choose, the colours your team did choose, and the ones made for a single button. It becomes very overwhelming. A designer looking for a background colour has to guess, and two people can pick two different ones.
 
-A token structure, also called token architecture, sorts the design tokens into tiers, or levels. Say your [brand](brand.md) colour is green. One tier holds every green you could use, such as `green-500`. The next tier holds what your team decided, such as a token called `main-action`, for the background of the main buttons, that takes its colour from `green-500`. (These names are made up.)
+A token structure, also called token architecture, sorts the design tokens into tiers, or levels. Say your [brand](brand.md) colour is green. One tier holds every green you could use, such as `green-500`. The next tier holds what your team decided, such as a token called `main-action`. It is for the background of the main buttons, and it takes its colour from `green-500`. (These names are made up.)
 
 Sorting design tokens this way helps a design system in three ways.
 
-* **It can grow.** A second brand arrives, and its colour is purple. For that brand, you tell `main-action` to take its colour from a purple, and every main button follows. Nobody has to rebuild a button. The same works for a new product, or for another [theme](../theme.md), which is the styling for a context such as dark mode.
-* **Software can do some of the work.** When `main-action` changes, a tool can read the new value and carry it from the design into the code, everywhere the website or app uses it. Nobody has to find and replace the colour by hand.
-* **People use it.** When the [name](token-name.md) shows which tier a design token is in, people know which one to pick. `green-500` is a colour to choose from, and `main-action` is a choice your team has already made.
+* **It can grow, which is called scaling.** A second brand arrives, and its colour is purple. For that brand, you tell `main-action` to take its colour from a purple, and every main button follows. Nobody has to rebuild a button. The same works for a new product, or for another [theme](../theme.md), which is the styling for a context such as dark mode.
+* **Software can do some of the work, which is called automation.** When `main-action` changes, a tool can read the new value and carry it from the design into the code, everywhere the website or app uses it. Nobody has to find and replace the colour by hand.
+* **People use it, which is called adoption.** When the [name](token-name.md) shows which tier a design token is in, people know which one to pick. `green-500` is a colour to choose from, and `main-action` is a choice your team has already made.
 
 ### How teams do it
 
