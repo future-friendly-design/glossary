@@ -49,7 +49,7 @@ A [design system](../design-system.md), the set of related systems that manage a
 
 Think of the slides that people use for presentations. They have the logo, the colours and the type in them. Does the design system team make the slide templates, or does somebody else? Either answer is fine. The trouble starts when nobody has decided. One person waits for a template that nobody is making, and another makes one that doesn't match.
 
-With a boundary, a team knows what it has to look after, and other people know what they can expect from it. The things outside still matter. If the brand's colours are chosen by the marketing team, those colours are outside the boundary, and a change to them still reaches every button.
+With a boundary, a team knows what it has to look after, and other people know what they can expect from it. A system boundary also shows a team who it needs to talk to. Say the marketing team chooses the brand's colours. That choice is made outside the boundary, and it still changes every button, because the buttons use those colours. The design system team doesn't make the decision, so it has to ask to hear about it early.
 
 ### How teams do it
 

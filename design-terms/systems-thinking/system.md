@@ -43,7 +43,7 @@ The word "system" is half of the name "[design system](../design-system.md)", an
 
 Say a team has a beautiful set of buttons in a design file, a different set in the code and a guide that describes a third. Every part exists, and each one may be good. They don't work together, so the people who build the product still have to guess which one is right.
 
-Seeing the system changes the question you ask. You stop asking only "is this button good?" and also ask "does this button work with everything it is connected to?"
+When a team sees all of this as one system, it checks the connections as well as the parts. It asks "is this button good?" and also "is it the same button in the design file, in the code and in the written guide?" Problems like the three buttons show up earlier, and a fix is made in every place that needs it.
 
 ### Also called
 
