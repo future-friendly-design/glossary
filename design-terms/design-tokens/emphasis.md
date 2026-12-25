@@ -13,7 +13,7 @@ depth: deep
 summary: "In design systems, emphasis refers to a combination of design decisions that draws attention to a specific part of the design to create a focal point that guides user behaviour."
 related:
   - hierarchy
-  - naming-convention
+  - controlled-vocabulary
   - scale
   - component
   - design-system

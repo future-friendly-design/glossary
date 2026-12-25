@@ -12,7 +12,7 @@ depth: deep
 summary: "In design systems, hierarchy defines the order of importance of each element, guiding users through related content in a meaningful order."
 related:
   - emphasis
-  - naming-convention
+  - controlled-vocabulary
   - component
   - token-group
   - design-system

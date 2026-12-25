@@ -49,16 +49,16 @@ With a naming convention, a name can be worked out. People who know the rules ca
 
 ### How teams do it
 
-These published design systems all write down their rules for names. They cover the same three things in different ways.
+Both of these published design systems write down their rules for names. They cover the same three things in different ways.
 
 | Design system | The words | The order | How it is written |
 | --- | --- | --- | --- |
-| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | A short list for colour, such as `default`, `muted` and `emphasis`<sup>1</sup> | One set of parts, used in three categories: base, component/pattern and functional<sup>2</sup> | One character between the parts, which is a dash in CSS and a dot in JavaScript<sup>3</sup> |
+| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | A short list for colour, such as `default`, `muted` and `emphasis`<sup>1</sup> | The component comes before the property, and the state comes last, as in `control-danger-borderColor-rest`<sup>2</sup> | One character between the parts, which is a dash in CSS and a dot in JavaScript<sup>3</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-authoring) | Words such as `default`, `subtle` and `strong`, in [its guide to reading tokens](https://design.gitlab.com/product-foundations/design-tokens-reading)<sup>4</sup> | Ten possible parts, from the group to the state<sup>5</sup> | Periods in the design token's name, such as `text.color.heading` |
 
 ### Also called
 
-Teams also say naming rules. Some people use "naming convention" for only one of the three parts. In programming, it often means how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>6</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
+Teams also say naming rules. Some people use "naming convention" for only one of the three parts. In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>6</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
 
 The wide meaning is also the one in ISO/IEC 11179-5, an international standard for naming data. It calls a naming convention a set of rules for creating names.<sup>7</sup> If you know that standard, watch two of its words. Its "syntactic" rules are about the order of the words, which this glossary calls the naming pattern. Its "lexical" rules cover the list of words and the characters you can use.<sup>8</sup>
 
@@ -96,7 +96,7 @@ To write your own naming convention, try this.
 ### Sources
 
 1. "The secondary color variant for a given token." and "The opposite of "muted", emphasis is a stronger color variant." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
-2. "This naming convention is broken down into three categories: base, component/pattern, functional." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
+2. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 3. "use the - dash character for CSS variables and . dot character for JavaScript" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 4. "Example ordinal scale are default, subtle, strong and sm, md, lg." - Reading design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-reading](https://design.gitlab.com/product-foundations/design-tokens-reading)
 5. "The full naming pattern includes: [group].[component].[variant/category].[element].[position].[relationship].[property].[type].[scale].[state]" - Authoring design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-authoring](https://design.gitlab.com/product-foundations/design-tokens-authoring)
