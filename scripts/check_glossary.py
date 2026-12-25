@@ -41,8 +41,10 @@ RELATED_HEADING = re.compile(r"^#{2,3} Related terms and mentions[ \t]*$", re.M)
 
 def list_files():
     """Every file in the repo, new ones included, leaving out what git ignores."""
-    out = subprocess.run(["git", "ls-files", "-coz", "--exclude-standard"], capture_output=True, check=True).stdout
-    return {f for f in out.decode("utf-8").split("\0") if f and os.path.isfile(f)}
+    out = subprocess.run(["git", "ls-files", "-coz", "--exclude-standard"], capture_output=True)
+    if out.returncode:
+        sys.exit("git could not list the files: run this from the glossary repo root")
+    return {f for f in out.stdout.decode("utf-8").split("\0") if f and os.path.isfile(f)}
 
 
 def without_code(text):
