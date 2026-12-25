@@ -39,7 +39,7 @@ Touch points are the places where people meet that decision, such as design file
 
 Most people have opened a folder with three copies of the same file and wondered which one is the latest. Design decisions have the same problem. The grey for your text can be in a design file, in the code of a website, in an app and in a guide for new team members. When each place keeps its own copy, someone has to update all of them by hand, and it is easy to miss one.
 
-With one source of truth, the decision is changed once and the other places get it from there. When that source is a set of design tokens in code, designers don't have to write code to produce engineer-ready code, and engineers can build [components](component.md), the reusable pieces of an interface, with the same tokens. Plugins or automations bring the tokens into design tools. Think of the design file as the place where the tokens are applied. The tokens themselves live in code and can do a whole lot more.
+With one source of truth, the decision is changed once and the other places get it from there. When that source is a set of design tokens in code, designers don't have to write code to produce engineer-ready code, and engineers can build [components](component.md), the reusable pieces of an interface, with the same tokens. An import, a plugin or an automation brings the tokens into the design tool. Think of the design file as the place where the tokens are applied. The tokens themselves live in code and can do a whole lot more.
 
 Working only with [Figma variables](figma-variable.md), the reusable values that Figma stores,<sup>1</sup> is valid too. What matters is that everyone knows which place to trust.
 

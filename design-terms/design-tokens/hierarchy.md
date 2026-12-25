@@ -73,7 +73,7 @@ Hierarchy can also mean things that sit inside other things, like folders. The [
 
 ### Common mistake
 
-Choosing a heading level for how it looks. H1 and H2 say where a heading comes in the order of the page, and screen readers, software that reads a page aloud, use that order to help people get around. Say you are designing a small sign-up form, and the biggest heading style is too big for it. You can use a smaller one. The title is still the first heading on the page, so it is still the H1. Tell the developer, because the design alone won't show it. [Text style](../design-systems/text-style.md) explains how to name styles so that the look and the order stay apart.
+Choosing a heading level for how it looks. H1 and H2 say where a heading comes in the order of the page, and screen readers, software that reads a page aloud, use that order to help people get around. Say you are designing a page that is only a small sign-up form, and the biggest heading style is too big for it. You can use a smaller one. The title is still the first heading on the page, so it is still the H1. Tell the developer, because the design alone won't show it. [Text style](../design-systems/text-style.md) explains how to name styles so that the look and the order stay apart.
 
 ### In practice
 

@@ -69,7 +69,7 @@ The second and third are alias tokens. `rem` is a unit that grows with the text 
 | Token reference | Also used for the curly brace way of writing it.<sup>7</sup> |
 | Aliasing (Figma) | A [Figma variable](../figma-variable.md), Figma's own stored value, can reference another one, and Figma calls this aliasing.<sup>8</sup> |
 
-Two names can be confusing. "Reference token" is one article's other name for an [option token](option-token.md), a token at the very top of the structure that the others reference.<sup>9</sup> "Alias token" is also used as the name of the middle of three kinds of token, between primitive and component-specific.<sup>10</sup> Here it means any token that references another, because [component-specific tokens](component-specific-token.md) are aliasing too. That is why the middle tier is called decision tokens.
+Two names can be confusing. "Reference token" is another name some people use for an [option token](option-token.md), a token at the very top of the structure that the others reference.<sup>9</sup> "Alias token" is also used as the name of the middle of three kinds of token, between primitive and component-specific.<sup>10</sup> Here it means any token that references another, because [component-specific tokens](component-specific-token.md) are aliasing too. That is why the middle tier is called decision tokens.
 
 ***
 

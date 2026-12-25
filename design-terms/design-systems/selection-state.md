@@ -65,7 +65,7 @@ Many people say selected state. Developers may not use one word for all of these
 | `aria-checked` | Checkboxes, radio buttons and similar controls<sup>1</sup> |
 | `aria-pressed` | Toggle buttons<sup>2</sup> |
 | `aria-current` | The current item in a set, such as the page you are on<sup>3</sup> |
-| `aria-selected` | The selected state of various other controls<sup>4</sup> |
+| `aria-selected` | The tab that is showing, in a set of tabs, and the selected state of similar controls<sup>4</sup> |
 | `aria-expanded` | Whether a group is expanded or collapsed<sup>5</sup> |
 
 Your design file can use other names, as long as you and your developers know which one matches which.
@@ -95,7 +95,7 @@ Putting every combination in one long list. It starts with "hover". Then someone
 1. "Indicates the current "checked" state of checkboxes, radio buttons, and other widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-checked [https://www.w3.org/TR/wai-aria-1.2/#aria-checked](https://www.w3.org/TR/wai-aria-1.2/#aria-checked)
 2. "Indicates the current "pressed" state of toggle buttons." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-pressed [https://www.w3.org/TR/wai-aria-1.2/#aria-pressed](https://www.w3.org/TR/wai-aria-1.2/#aria-pressed)
 3. "Indicates the element that represents the current item within a container or set of related elements." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
-4. "Indicates the current "selected" state of various widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-selected [https://www.w3.org/TR/wai-aria-1.2/#aria-selected](https://www.w3.org/TR/wai-aria-1.2/#aria-selected)
+4. "Indicates the current "selected" state of various widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-selected [https://www.w3.org/TR/wai-aria-1.2/#aria-selected](https://www.w3.org/TR/wai-aria-1.2/#aria-selected). On tabs: "in a tablist, aria-selected is used on a tab to indicate the currently-displayed tabpanel" - aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
 5. "Indicates whether a grouping element owned or controlled by this element is expanded or collapsed." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-expanded [https://www.w3.org/TR/wai-aria-1.2/#aria-expanded](https://www.w3.org/TR/wai-aria-1.2/#aria-expanded)
 6. "Note that this state is not a button state, but we include it here because sometimes it is confused with the button pressed state." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
 7. "Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element." - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.1 Use of Color (a requirement, Level A) [https://www.w3.org/TR/WCAG22/#use-of-color](https://www.w3.org/TR/WCAG22/#use-of-color)

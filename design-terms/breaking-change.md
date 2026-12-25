@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 A breaking change is an update to a design system that requires an engineer to manually update the code.
 
-Most often, a [design token](design-token.md) touching a [component](component.md) has been replaced or had its name changed. A design token is a design decision written down with a name, and a component is a reusable piece of an interface, such as a button. Renaming a component, or the layers inside it (its named pieces in a design file), is a breaking change too, and it can affect designers as well as engineers, because changes they have made to their own copies of that component may be lost. In a [design system](design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, one update can reach everyone who uses that part.
+Most often, a [design token](design-token.md) touching a [component](component.md) has been replaced or had its name changed. A design token is a design decision written down with a name, and a component is a reusable piece of an interface, such as a button. Renaming a component, or the layers inside it (its named pieces in a design file), is a breaking change too. It can affect designers as well as engineers, because when layers are renamed, changes they have made to their own copies of that component may be lost. In a [design system](design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, one update can reach everyone who uses that part.
 
 ### Why it matters in design systems
 

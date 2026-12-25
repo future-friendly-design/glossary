@@ -79,7 +79,8 @@ Thinking modes are only for light and dark. The same switch works for anything w
 ### In practice
 
 * **Put the usual one first.** In Figma the left-most column is the default mode.<sup>9</sup> A design uses it until someone chooses another, so moving the columns around can change designs that nobody touched.
-* **Know what a layer is following.** In Figma a layer is set to Auto at first, which means it takes the mode of the container it sits in.<sup>10</sup> If one card stays light on a dark page, check whether a mode was set on the card itself.
+* **Check your Figma plan.** You need a Professional, Education, Organization, Government or Enterprise plan to use modes in Figma.<sup>10</sup>
+* **Know what a layer is following.** In Figma a layer is set to Auto at first, which means it takes the mode of the container it sits in.<sup>11</sup> If one card stays light on a dark page, check whether a mode was set on the card itself.
 * **Name each mode for what people are choosing.** `light-mode` and `dark-mode` tell you which one is active. `Mode 1` and `Mode 2` do not.
 
 ***
@@ -104,4 +105,5 @@ Thinking modes are only for light and dark. The same switch works for anything w
 7. "Different languages to see how copy flows in designs" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
 8. "Account for multiple device sizes, like watch, mobile, and desktop, to see how elements respond to varying spacing and padding sizes using number variables" - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 9. "From the variables view, the default mode of a variable collection is the left-most column." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-10. "Objects with variables have their modes set to Auto by default. This means they take on the mode of their parent container." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+10. "Professional, Education, Organization, Government, and Enterprise plans" - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+11. "Objects with variables have their modes set to Auto by default. This means they take on the mode of their parent container." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)

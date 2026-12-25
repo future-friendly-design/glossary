@@ -36,7 +36,7 @@ license: CC-BY-4.0
 
 The token type is the part of a design token that tells the system what design property the decision can be applied to.
 
-A [design token](../design-token.md) has up to four parts, and its [name](token-name.md), [value](token-value.md) and [description](token-description.md) are the other three. A design property is something you can set on a design, such as colour or [spacing](spacing.md). The system means your [design system](../design-system.md), a set of related systems that manage shared design decisions, and the tools that read it.
+A [design token](../design-token.md) has four main parts, and its [name](token-name.md), [value](token-value.md) and [description](token-description.md) are the other three. A design property is something you can set on a design, such as colour or [spacing](spacing.md). The system means your [design system](../design-system.md), a set of related systems that manage shared design decisions, and the tools that read it.
 
 ### Why it matters in design systems
 

@@ -57,7 +57,7 @@ Think of a list of settings, where each row has a label and a switch.
 2. The list is also a parent. It says that the rows go one below the other, and that each row fills the width of the list.
 3. So each row is a child of the list and a parent to what is inside it.
 
-A row can't go past the boundaries the list gives it. Inside those boundaries, it sets its own rules.
+A row is meant to stay inside the boundaries the list gives it. Inside those boundaries, it sets its own rules.
 
 ### Also called
 
