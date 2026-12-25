@@ -52,30 +52,30 @@ The answers do not need to be complicated. They need to be written down where pe
 
 ### Example
 
-One team looks after the design system for a whole company. A second team builds on top of it, and it needs a softer border that the system does not have.
+This example is made up. One team looks after the design system for a whole company. A second team builds on top of it, and its tables need shorter rows than the system has.
 
-1. The second team keeps using what works. Its colours still come from the shared system, which stays the [source of truth](../source-of-truth.md), the place everyone trusts for the current version.
-2. Where it needs something different, it adds a border of its own that references the shared [brand](../design-tokens/brand.md) colour. Nothing in the shared system changes.
-3. It tries the border out in real work.
-4. Later, both teams look at it together. If others need it, it moves into the shared system. If it only makes sense for this one product, it stays where it is. Brad Frost calls a one-off like that a snowflake.<sup>3</sup>
+1. The second team keeps using what works. Its colours and buttons still come from the shared system, which stays the [source of truth](../source-of-truth.md), the place everyone trusts for the current version.
+2. Where it needs something different, it adds a row height of its own, using a size from the shared [scale](../design-tokens/scale.md), the range of sizes the system already has. Nothing in the shared system changes.
+3. It tries the shorter rows out in real work.
+4. Later, both teams look at it together. If others need it, it moves into the shared system. If it only makes sense for this one product, it stays where it is. Brad Frost calls a one-off component like that a snowflake.<sup>3</sup>
 
-Each team can keep moving, and they both know when they will talk. If the border does move in, it is documented, released with a new version number and announced.
+Each team can keep moving, and they both know when they will talk. If the shorter rows do move in, they are documented, released with a new version number and announced.
 
 ### Who decides
 
-It depends on which part of the system you are talking about. Ask who touches that part. The full list of colour options is mostly for the people who work on the system, so they can choose how to name it with their developers. The colours that marketing puts on slides are shared by many more people, so marketing has something to say about those. Someone who never touches a part does not have to be in the meeting, and can send their thoughts another way.
+It depends on which part of the system you are talking about. Ask who touches that part. The full list of colour options is mostly for the people who work on the system and their developers, though someone who draws illustrations may want a say in it. Colours chosen for a use, such as a page background, concern many more people. Someone who never touches a part does not have to be in the meeting, and can still send their thoughts another way.
 
 Nathan Curtis has names for three ways that a company can share the deciding.
 
 | Model | Who decides | What to watch for |
 | --- | --- | --- |
 | Solitary | One team makes the system for its own needs, and others may use it<sup>4</sup> | Other teams' needs come second |
-| Centralized | A dedicated group makes decisions and parts for everyone else<sup>5</sup> | The group may not build products itself, so it can be far from the daily work |
+| Centralized | A dedicated group makes decisions and parts for everyone else<sup>5</sup> | The group may not design any products itself, so it can be far from the daily work |
 | Federated | A chosen group of designers and leaders from different teams decides together<sup>6</sup> | Everyone in it also has another job |
 
 ### Also called
 
-You may also read governance model or governance process. A contribution model is one part of it. It says how people outside the core team can add or fix something, and a contribution is a step of that work that you can point to when it is done.<sup>7</sup>
+You may also read governance model or governance process. A contribution model is one part of it. It says how people outside the team that looks after the system can add or fix something, and a contribution is a step of that work that you can point to when it is done.<sup>7</sup>
 
 Governance is not the same as recording decisions. An [architecture decision record](../architecture-decision-record.md) keeps what was decided and why. Governance is about who gets to decide, and how. You will want both.
 
@@ -95,7 +95,7 @@ Letting the HIPPO decide. That is the highest paid person's opinion. You finally
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Brand](../design-tokens/brand.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md) · [Design systems](./)
+[Architecture decision record](../architecture-decision-record.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Scale](../design-tokens/scale.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 

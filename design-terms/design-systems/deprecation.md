@@ -47,21 +47,23 @@ Design systems collect old things. There may be two buttons because one replaced
 
 ### Example
 
-A team replaces a set of icons. Changing the layers inside the old ones would break the designs that use them, so the team leaves them alone and adds the new set beside them.
+A team has a new date picker to replace an old one. Changing the old one would break the pages that use it, so the team leaves it alone and adds the new one beside it. The example is made up.
 
-| Step | The old icons | The new icons |
+| Step | The old date picker | The new date picker |
 | --- | --- | --- |
-| Before | In use | Being drawn |
-| Deprecated | Still work, and are marked "Deprecated. Use the new set." | Ready to use |
+| Before | In use | Being built |
+| Deprecated | Still works, and is marked "Deprecated. Use the new one." | Ready to use |
 | Removed | Gone, in a release that everyone was told about | In use |
 
 Design tokens can carry the mark in the file itself. The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md)'s format, a community group's specification for token files, has an optional `$deprecated` property, and it can hold the reason.<sup>3</sup> The token in this example is made up.
 
 ```json
-"border-subtle": {
-  "$type": "color",
-  "$value": "{colors.light.gray.6}",
-  "$deprecated": "Use border-quiet instead."
+{
+  "border-subtle": {
+    "$type": "color",
+    "$value": "{colors.light.gray.6}",
+    "$deprecated": "Use border-quiet instead."
+  }
 }
 ```
 
@@ -69,7 +71,7 @@ Design tokens can carry the mark in the file itself. The [Design Tokens Communit
 
 Sunsetting and retiring are used for the same idea, and often for the whole path to removal. Obsolete is an older word that some people use for a thing that is already gone. MDN stopped using it, because the difference was not very helpful.<sup>4</sup>
 
-Some teams add a step before. Atlassian's design system has a phase for features that are being considered for deprecation,<sup>5</sup> and one for features that will be removed after a set period, with a recommended replacement.<sup>6</sup>
+Teams draw the line in different places. Atlassian's design system has two phases, one for features that are being considered for deprecation,<sup>5</sup> and one for features that are no longer supported and will be removed after a set period, with a recommended replacement.<sup>6</sup>
 
 ### In practice
 
