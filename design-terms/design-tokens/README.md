@@ -24,6 +24,28 @@ Token structure is how your design decisions are organized and named to support 
 
 
 
+#### The parts of a token
+
+A design token has up to four parts.
+
+[**Token name**](token-name.md)
+
+The token name is the most important part of a design token, because it is the ID of the design decision.
+
+[**Token value**](token-value.md)
+
+The token value is the part of a design token that tells us what was actually decided.
+
+[**Token type**](token-type.md)
+
+The token type is the part of a design token that tells the system what design property the decision can be applied to.
+
+[**Token description**](token-description.md)
+
+The token description is an optional part of a design token, a set of mini instructions baked into the design decision.
+
+
+
 #### The three tiers
 
 A token structure is usually described as three tiers, with information flowing from the first to the last.
@@ -77,14 +99,6 @@ Token flattening is when developers remove the groups from token names as they t
 #### Terms being written
 
 These pages are placeholders for terms the pages above lean on. They are the list of what comes next.
-
-[**Token name**](token-name.md)
-
-Entry in progress.
-
-[**Token type**](token-type.md)
-
-Entry in progress.
 
 [**Pure alias**](pure-alias.md)
 

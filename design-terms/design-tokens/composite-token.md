@@ -35,7 +35,7 @@ license: CC-BY-4.0
 
 If a token is a design decision, a composite token is a composite design decision, meaning its value requires more than just one property.
 
-Composite means made of several parts. A composite token is a kind of [design token](../design-token.md), which is a design decision written in a common language that can be shared across disciplines, tools and technologies. It has one [name](token-name.md), and its value is made up of several named parts,<sup>1</sup> each one its own design decision, mapped together.
+Composite means made of several parts. A composite token is a kind of [design token](../design-token.md), which is a design decision written in a common language that can be shared across disciplines, tools and technologies. It has one [name](token-name.md), and its [value](token-value.md) is made up of several named parts,<sup>1</sup> each one its own design decision, mapped together.
 
 ### Why it matters in design systems
 
@@ -79,7 +79,7 @@ A composite token is not the same as a [token group](token-group.md). A composit
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

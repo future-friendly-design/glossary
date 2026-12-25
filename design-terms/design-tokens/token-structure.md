@@ -40,7 +40,7 @@ Each decision is written down as a [design token](../design-token.md), and cross
 
 ### Why it matters in design systems
 
-If you have to look at one list of a few hundred things, with primitive values (values typed straight in, such as a colour code), decisions and choices for single components all mixed in, it becomes very overwhelming. Structure is what sorts that list, so each person can find the part that is meant for them.
+If you have to look at one list of a few hundred things, with primitive [values](token-value.md) (values typed straight in, such as a colour code), decisions and choices for single components all mixed in, it becomes very overwhelming. Structure is what sorts that list, so each person can find the part that is meant for them.
 
 It also shapes the [names](token-name.md). Think about this as tiers of design decisions captured as design tokens.<sup>1</sup> Each tier holds different design decisions, with different uses and purposes, so the names in each tier can be written to suit it.<sup>2</sup> That way a name tells you where the token lives in the [design system](../design-system.md), a set of related systems that manage the design decisions shared across teams, tools and technologies. The name becomes self-addressing, like an address you can read.
 
@@ -91,7 +91,7 @@ Treating the three tiers as a rule that every system has to fit. Three tiers is 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 

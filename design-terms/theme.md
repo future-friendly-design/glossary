@@ -28,4 +28,4 @@ This entry is being written and will appear here soon.
 
 ### Related terms and mentions
 
-[Alias token](design-tokens/alias-token.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Token group](design-tokens/token-group.md) · [Token structure](design-tokens/token-structure.md)
+[Alias token](design-tokens/alias-token.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Token description](design-tokens/token-description.md) · [Token group](design-tokens/token-group.md) · [Token structure](design-tokens/token-structure.md) · [Token value](design-tokens/token-value.md)

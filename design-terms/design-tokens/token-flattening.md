@@ -63,7 +63,7 @@ People also say flattening names, or call the result flat names.
 
 The same word means other things, so ask which one is meant. The format uses it when talking about lists of values placed inside other lists,<sup>6</sup> and its Resolver module, which covers combining token files, uses it for merging them into one structure.<sup>7</sup>
 
-Flattening changes names. Replacing a [reference](alias-token.md) with the value it comes to is a different step, called resolving.
+Flattening changes names. Replacing a [reference](alias-token.md) with the [value](token-value.md) it comes to is a different step, called resolving.
 
 ### Common mistake
 
@@ -81,7 +81,7 @@ Capital letters can do the same. Token names that differ only in casing are like
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Scale](scale.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Scale](scale.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
 
 ### Further reading
 
