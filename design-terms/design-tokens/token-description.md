@@ -46,7 +46,7 @@ A token description helps more than one kind of reader. Designers and developers
 
 ### How teams do it
 
-These teams all write down what a token is for. They keep the note in different places.
+These design systems write down what a token is for, and they keep the note in different places. A design tool can have a place for it too.
 
 | Who | What they do | An example |
 | --- | --- | --- |

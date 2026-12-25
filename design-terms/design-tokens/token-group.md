@@ -48,20 +48,21 @@ A [design system](../design-system.md), the set of related systems that manage a
 
 Say all the spaces are in a token group called `spacing`. Someone who needs a space opens that group and sees only those. Without token groups, they scroll past every colour and every shadow to find it, and they may add a new space because they didn't see that one was already there.
 
-Token groups also keep names short where people read them. Inside `spacing`, a token can be called `2`. Its full name, with the group in it, is `spacing.2`, so nobody mixes it up with step 2 of something else.
+Token groups also keep names short where people read them. Inside `spacing`, a token can be called `2`. Its full name, with the group in it, is `spacing.2`, which keeps it apart from step 2 of something else.
 
 ### How teams do it
 
-A token group has to be written down somehow, and these tools and design systems do it with different marks.
+A token group has to be written down somehow, and this format and these tools use different marks for it.
 
 | Who | The mark between the parts of a name | An example |
 | --- | --- | --- |
 | [Design Tokens Community Group](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction), a W3C community group with a format for token files | Period, when the full name is written out<sup>2</sup> | `color.accent.light` |
 | [Penpot](https://help.penpot.app/user-guide/design-systems/design-tokens/), a design tool | Period. It makes the groups from the periods on its own<sup>3</sup> | `button.primary.default.background-color`<sup>4</sup> |
 | [Figma](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables), a design tool | Slash. It changes the periods when you import a token file | `color/accent/light`<sup>5</sup> |
-| [Primer](https://primer.style/product/primitives/token-names/), by GitHub | Hyphen in CSS, the language that styles web pages, and period in JavaScript<sup>6</sup> | `button-primary-bgColor-hover`<sup>7</sup> |
 
 In a narrow panel in Figma, you might think a deeply nested [variable](../figma-variable.md) is just called `2`, when its full name is `spacing/dynamic/2`.
+
+Hyphens don't make groups. For CSS, the language that styles web pages, [Primer](https://primer.style/product/primitives/token-names/), GitHub's design system, writes a hyphen between the parts of a name,<sup>6</sup> as in `button-primary-bgColor-hover`.<sup>7</sup> The result is one flat name.
 
 A token group is not a token. In the format of the [Design Tokens Community Group](design-tokens-community-group.md), you can think of groups as containers that exist outside of design tokens.<sup>8</sup> That means another token cannot [reference](alias-token.md) a group to get a [value](token-value.md) from it, the way it can reference a token. A [composite token](composite-token.md) is different from a group. It has several parts, and it can be referenced.<sup>9</sup>
 

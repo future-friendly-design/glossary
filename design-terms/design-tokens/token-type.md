@@ -78,7 +78,7 @@ Still putting the token type at the front of every name because older systems ha
 
 **Let the type say what kind of value it is, so the name can say where it lives.** Back when a token had only a name and a value, the name had to say something about the type of thing you were using it for. When you have hundreds or thousands of tokens sitting in front of a developer, they need a way to organize them. So the best practice was to put `color` at the beginning of the name, so people and tools could sort and group all the colour tokens together.<sup>14</sup> In systems named that way, all the colours start with the word `color`, and you can't really tell from the start of the name where any of them live.
 
-Now that the token type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>15</sup> The name can still allude to it (hint at it). If your team starts its names with `color`, as Atlassian and Cloudscape do, that works too.
+Now that the token type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>15</sup> The name can still allude to it (hint at it). If your team chose to start its names with `color`, as Atlassian and Cloudscape do, that can work too.
 
 This is a selection of types from Future Friendly UI, Sam Gordashko's design system, not the full list.
 

@@ -63,7 +63,7 @@ The [Design Tokens Community Group](design-tokens-community-group.md), a W3C com
 
 ### Also called
 
-Token path, or just path, is what the format calls the group names and the token's name joined by periods.<sup>11</sup> The two uses of "name" collide here. When most people say "token name", they mean the whole thing, like the switch name above. In the format, the name is only the label on the token itself,<sup>12</sup> which here is `background-color`. The same name can be used in different groups.<sup>13</sup>
+Token path, or just path, is what the format calls the group names and the token's name joined by periods.<sup>11</sup> The two uses of "name" collide here. When most people say "token name", they mean the whole thing, like `color.icon.success`. In the format, the name is only the label on the token itself,<sup>12</sup> which there is `success`. The same name can be used in different groups.<sup>13</sup>
 
 ### Common mistake
 
