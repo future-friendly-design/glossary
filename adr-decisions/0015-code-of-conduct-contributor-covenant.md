@@ -7,11 +7,13 @@
 Inviting strangers to work together needs shared expectations and a way to report a problem.
 We use the Contributor Covenant 3.0 and changed only its reporting instructions.
 Claude proposed adapting a widely used standard one, and Sam agreed; Claude chose this one and its version.
+Sam agreed to it, promises included, on 2026-12-25.
 The rejected alternative is writing our own, which is easy to get wrong and has not been tested by other communities.
 
 ### Why it matters:
 Many contributors will recognize it, and it names language and cultural difference directly, which fits a multilingual project.
-It also makes a promise: maintainers look into every report.
+It also makes promises for the maintainers: to look into every report, to try to answer in good time, and to keep reports private.
+Today that means Sam alone.
 
 ### Implementation notes:
 The text keeps its own spelling and its CC BY-SA 4.0 license, which is separate from the glossary's CC BY 4.0.

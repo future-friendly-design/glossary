@@ -15,11 +15,12 @@ Teams and languages use different words for the same thing, and someone may arri
 Seeing it on the page tells them they are in the right place.
 
 ### Implementation notes:
-An alias means the same thing as the term.
-A broader, narrower or merely related word is not an alias; it gets a link or its own entry.
+How close in meaning a word has to be is open.
+Claude proposes that an alias means the same thing as the term, and that a broader, narrower or related word gets a link or its own entry.
 Where another team uses the name for something else, the page says so.
 Claude also proposes that each name has a source.
 CONTRIBUTING.md already asks for an "Also called" section when a term has another name, so if Sam decides against it, that line changes too.
+CONTRIBUTING.md and AGENTS.md also describe aliases as other names for the same thing, and would change if she decides on something wider.
 
 Most older entries do not show their other names yet.
 On 2026-12-25, 137 entries had aliases, and only 31 of those had an "Also called" section.

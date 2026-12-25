@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve the Future Friendly Glossary. This is a v0.1 draft under expert review, so corrections and fact-checks are especially valuable, above all from people who speak, write, and work with the languages and scripts covered here.
+Thank you for helping improve the Future Friendly Glossary. This is a v0.1 draft that has not been expert-reviewed yet, so corrections and fact-checks are especially valuable, above all from people who speak, write, and work with the languages and scripts covered here.
 
 Pick the way in that suits you. You do not need to read this whole page to fix a fact or suggest a term.
 
