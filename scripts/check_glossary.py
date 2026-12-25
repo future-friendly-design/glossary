@@ -14,6 +14,8 @@ What it checks:
 - Every entry: the frontmatter parses, with no field twice, and the slug is the filename and is used once.
 - Every entry: the closing sections are there, and Definition (see UNFINISHED; a topic overview has its own sections).
 - Every entry: each `related` and `tags` slug has an entry (see TAGS_WITHOUT_ENTRY).
+- `child_of`, when an entry has it: one slug that has an entry, and following the parents up never comes back round.
+- `contrasts_with`, when an entry has it: each slug has an entry, and that entry lists this one too.
 - Every entry and landing page: listed in SUMMARY.md, once.
 - Every entry in a topic folder: listed in SUMMARY.md under that folder's section.
 - Every entry under a section in SUMMARY.md: linked from that section's landing page.
@@ -94,6 +96,50 @@ def as_list(value):
     return value if isinstance(value, list) else [] if value is None else [value]
 
 
+def check_connections(entries, by_slug):
+    """Problems with `child_of` and `contrasts_with`. Both are optional, so an entry without them passes."""
+    fails, parent, contrasts = [], {}, {}
+    for slug, p in by_slug.items():
+        data = entries[p]
+        value = data.get("child_of")
+        if isinstance(value, list) and len(value) > 1:
+            fails.append(f"{p}: child_of has {len(value)} parents; keep one, and put the others in related")
+        elif value is not None and not isinstance(value, str):
+            fails.append(f"{p}: child_of should be one slug, written as plain text, but it holds {value!r}")
+        elif value is not None and value not in by_slug:
+            fails.append(f"{p}: child_of names {value!r}, which has no entry")
+        elif value is not None:
+            parent[slug] = value
+
+        contrasts[slug] = set()
+        for other in as_list(data.get("contrasts_with")):
+            if not isinstance(other, str):
+                fails.append(f"{p}: contrasts_with should be a plain list of slugs, but it holds {other!r}")
+            elif other not in by_slug:
+                fails.append(f"{p}: contrasts_with names {other!r}, which has no entry")
+            elif other == slug:
+                fails.append(f"{p}: contrasts_with names the entry itself")
+            else:
+                contrasts[slug].add(other)
+
+    for slug, others in contrasts.items():
+        for other in sorted(others):
+            if slug not in contrasts.get(other, ()):
+                fails.append(f"{by_slug[other]}: add {slug!r} to contrasts_with, because {by_slug[slug]} contrasts with it")
+
+    done = set()
+    for start in sorted(parent):
+        path, slug = [], start
+        while slug in parent and slug not in done and slug not in path:
+            path.append(slug)
+            slug = parent[slug]
+        if slug in path:
+            loop = path[path.index(slug):] + [slug]
+            fails.append(f"{by_slug[slug]}: child_of goes round in a loop: {' > '.join(loop)}")
+        done.update(path)
+    return fails
+
+
 def check(files):
     fails, link_backs = [], []
     landing = {posixpath.dirname(f): f for f in files if posixpath.basename(f) == "README.md"}
@@ -154,6 +200,8 @@ def check(files):
                     continue
                 else:
                     fails.append(f"{p}: {field} names {slug!r}, which has no entry")
+
+    fails += check_connections(entries, by_slug)
 
     # The site's navigation: how often each page is listed, and under which section
     section_pages = [f for d, f in landing.items()
