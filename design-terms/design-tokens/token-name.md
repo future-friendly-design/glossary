@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 The token name is the most important part of a design token, because it is the ID of the design decision.
 
-A [design token](../design-token.md) has up to four parts, and the [value](token-value.md), the [type](token-type.md) and the [description](token-description.md) are the other three. An ID is the label that picks out one thing and nothing else.
+A [design token](../design-token.md) has four main parts, and the [value](token-value.md), the [type](token-type.md) and the [description](token-description.md) are the other three. An ID is the label that picks out one thing and nothing else.
 
 ### Why it matters in design systems
 

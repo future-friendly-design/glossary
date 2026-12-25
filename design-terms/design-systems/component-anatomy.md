@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 Component anatomy is the parts that live inside a component and how we understand the relationships between them.
 
-A design system is a system made of smaller systems, and a [component](../component.md) is one of them. Anatomy is a word for the parts of a body and how they connect. When you zoom in on a component, you see its parts in the same way. Every component is made from the same few kinds of parts. It always has a container, a box that holds the rest, even when you can't see it. It often has text. It sometimes has icons or other drawn shapes, and it can have motion. These parts are also known as [design elements](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
+A design system is a system made of smaller systems, and a [component](../component.md) is one of them. Anatomy is a word for the parts of a body and how they connect. When you zoom in on a component, you see its parts in the same way. Every component is made from the same few kinds of parts. In a design file, it always has a container, a box that holds the rest, even when you can't see it. It often has text. It sometimes has icons or other drawn shapes, and it can have motion. These parts are also known as [design elements](design-element.md). The container is the parent and what it holds are its children, in the same way that a [parent component](parent-component.md) holds a [child component](child-component.md).
 
 ### Why it matters in design systems
 

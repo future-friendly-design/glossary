@@ -26,7 +26,7 @@ Token structure is how your design decisions are organized and named to support 
 
 #### The parts of a token
 
-A design token has up to four parts.
+A design token has four main parts.
 
 [**Token name**](token-name.md)
 

@@ -53,7 +53,7 @@ This token comes from Future Friendly UI, Sam Gordashko's design system.
 | Syntax rule | In this name |
 | --- | --- |
 | Small letters only | `action`, not `Action` |
-| A period between the parts, which makes [groups](token-group.md) | `action.button` |
+| A period between the parts, which marks the [groups](token-group.md) | `action.button` |
 | A hyphen between words that belong together | `background-color` is one part |
 | No spaces, emojis or other symbols | Only letters, periods and hyphens here |
 

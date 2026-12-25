@@ -33,7 +33,7 @@ license: CC-BY-4.0
 
 The token description is an optional part of a design token, a set of mini instructions baked into the design decision.
 
-A [design token](../design-token.md) has up to four parts, and the [name](token-name.md), [value](token-value.md) and [type](token-type.md) are the other three. Optional means you can leave it out and still have a token. Baked in means the note is stored with the token, so it can travel wherever the token goes.
+A [design token](../design-token.md) has four main parts, and the [name](token-name.md), [value](token-value.md) and [type](token-type.md) are the other three. Optional means you can leave it out and still have a token. Baked in means the note is stored with the token, so it can travel wherever the token goes.
 
 ### Why it matters in design systems
 

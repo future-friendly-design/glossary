@@ -35,7 +35,7 @@ license: CC-BY-4.0
 
 The token value is the part of a design token that tells us what was actually decided.
 
-A [design token](../design-token.md) has up to four parts, and the [name](token-name.md), the [type](token-type.md) and the [description](token-description.md) make up the other three. The name says which decision you are looking at, and the value holds the answer, such as which colour or how much space.
+A [design token](../design-token.md) has four main parts, and the [name](token-name.md), the [type](token-type.md) and the [description](token-description.md) make up the other three. The name says which decision you are looking at, and the value holds the answer, such as which colour or how much space.
 
 ### Why it matters in design systems
 

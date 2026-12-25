@@ -40,13 +40,13 @@ Separators are part of [syntax](syntax.md), the rules for how names are written.
 
 ### Why it matters in design systems
 
-A separator can do more than make a name easier to read. A period in the name of a [design token](../design-token.md) makes a [group](token-group.md), a bit like a folder. A hyphen doesn't. If you change the periods to hyphens, you have flat names with no groups.
+A separator can do more than make a name easier to read. When you write out a [design token](../design-token.md)'s full name, each period marks a [group](token-group.md), a bit like a folder. A hyphen doesn't. If you change the periods to hyphens, you have flat names with no groups.
 
 So it helps to give each separator one job. In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), a period goes between parts you might want to filter by, and a hyphen joins words that always stay together. You might look for everything that is `hover`, so it has a period on each side. You would never look for the `background` half of `background-color`, so those two words share a hyphen.
 
 The separator changes what people see, too. In Figma, a [component](../component.md) named with slashes often shows only its last part, so a designer sees `neutral` where a developer sees `button/neutral`. A hyphen keeps the whole name together, as in `button-neutral`.
 
-Giving the period one job is also why it can't be a decimal point. A token called `spacing.1.5` is not one and a half. It is a token called `5`, in a group called `1`. Future Friendly UI writes the step halfway between `1` and `2` as `1-50`.
+Giving the period one job is also why it can't be a decimal point. `spacing.1.5` is not one and a half. It is a token called `5`, in a group called `1`. Future Friendly UI writes the step halfway between `1` and `2` as `1-50`.
 
 ### Example
 

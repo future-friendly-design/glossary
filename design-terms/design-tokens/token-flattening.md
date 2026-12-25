@@ -67,7 +67,7 @@ Flattening changes names. Replacing a [reference](alias-token.md) with the [valu
 
 ### Common mistake
 
-Trusting that names which are different in your file will stay different in code. Names have to be unique after flattening, across every kind of token, so [naming patterns](naming-pattern.md) must prevent collisions, meaning two tokens ending up with one name. Say one token on a [scale](scale.md) is called `15` and another is called `1-5`. If the transformation drops the hyphen, both are `15`.
+Trusting that names which are different in your file will stay different in code. Names have to be unique after flattening. In CSS, the language that styles web pages, that means across every kind of token, so [naming patterns](naming-pattern.md) must prevent collisions, meaning two tokens ending up with one name. Say one token on a [scale](scale.md) is called `15` and another is called `1-5`. If the transformation drops the hyphen, both are `15`.
 
 Capital letters can do the same. Token names that differ only in casing are likely to produce identical, unwanted duplicates.<sup>8</sup> The format allows tools to warn you about this, but does not require it.<sup>9</sup>
 

@@ -44,11 +44,11 @@ If you have ever edited a shared document and seen it change for everyone, you a
 
 It is also where the design systems team makes its promises. Making a main component is like telling every designer who will use it "these are the things you're allowed to change". You decide which [variants](variant.md) exist, which text can be edited, and which icons can be swapped in. A good set of choices makes the component quick to customize. A missing choice sends people looking for a way around it.
 
-Because so many designs are linked to it, take care when you change one. Renaming it, or the layers inside it, can undo the changes people have already made to their instances. That makes it a [breaking change](../breaking-change.md), an update that someone else has to fix in the code or in their designs. Try the change in a copy of the file first.
+Because so many designs are linked to it, take care when you change one. Renaming the layers inside it can undo the changes people have already made to their instances. That makes it a [breaking change](../breaking-change.md), an update that someone else has to fix in the code or in their designs. Try the change in a copy of the file first.
 
 ### Example
 
-A team makes an avatar, the small round picture that stands for a person. In the main component they set up three properties. The shape can be round or square, it can have a border or no border, and it has three sizes. Two times two times three makes 12 versions, and together they are the original. In Figma, each of those versions is called a main component too.
+A team makes an avatar, the small round picture that stands for a person. In the main component they set up three properties. The shape can be round or square, it can have a border or no border, and it has three sizes. Two times two times three makes 12 versions, and together they are the original. In Figma, each of those versions is called a variant.
 
 A designer who needs an avatar never has to open the main component. They add an instance, then choose round, no border and small from the menus. If something looks wrong with the avatar itself, they can go from the instance to the main component. In Figma, right-click the instance and select "Go to main component".<sup>1</sup>
 

@@ -75,7 +75,7 @@ Both themes can be on at once. Someone can read in Ukrainian in dark mode, so th
 | --- | --- |
 | Theming | The work of making themes and switching between them. |
 | Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. |
-| Color scheme | The name in CSS, the code that styles web pages, for a person's choice of light or dark only.<sup>4</sup> |
+| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>4</sup> |
 | Context | The word in the community group's document for one alternative set of tokens.<sup>5</sup> |
 
 ### Common mistake
