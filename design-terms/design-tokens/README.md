@@ -74,7 +74,7 @@ Casing is the part of syntax that sets how capital and small letters are used in
 
 #### What stands out, and what comes first
 
-These two are easy to mix up, and names are often where it happens. Emphasis belongs to a component. Hierarchy belongs to the page it is used on.
+These two are easy to mix up, and names are often where it happens. Emphasis is defined for a component. Hierarchy is decided on the page it is used on.
 
 [**Emphasis**](emphasis.md)
 

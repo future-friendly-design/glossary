@@ -65,7 +65,7 @@ Some systems keep the ranked names and add rules to protect them. Carbon, IBM's 
 
 ### Also called
 
-Visual hierarchy is the common name in design. Nielsen Norman Group uses it for organizing the elements on a page so that the eye takes in each one in the order of intended importance.<sup>2</sup> People also use it for how much a single thing draws the eye. In this glossary, that is emphasis.
+Visual hierarchy is a common name in design. Nielsen Norman Group uses it for organizing the elements on a page so that the eye takes in each one in the order of intended importance.<sup>2</sup> People also use it for how much a single thing draws the eye. In this glossary, that is emphasis.
 
 Headings have ranks. On a web page, the most important heading has rank 1 and the least important has rank 6.<sup>3</sup>
 
@@ -78,7 +78,7 @@ Choosing a heading level for how it looks. H1 and H2 say where a heading comes i
 ### In practice
 
 * **Decide the order on the page.** Mark which action is the main one in the design itself, with a note if you need to, so the developer doesn't have to guess from how the button looks.
-* **Tell an agent which component you mean.** Ask an AI agent for "the secondary action" in a system that has a secondary button, and you may get that button when you wanted something else. `button strong` and `button subtle` leave a lot less to guess.
+* **Tell an agent which component you mean.** Ask an AI agent (software that does tasks for you) for "the secondary action" in a system that has a secondary button, and you may get that button when you wanted something else. `button strong` and `button subtle` leave a lot less to guess.
 * **Keep hierarchy words out of new names.** Put that in your [naming convention](naming-convention.md), with the words to use instead. If your team already calls a brand colour "primary", that can stay, because there it is a name and not a rank.
 
 ***

@@ -43,7 +43,7 @@ Semantic means to do with meaning. So a naming convention is about the words: wh
 
 A name in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, is a few words put together, and each word brings its meaning with it. If the words don't match the way people think, they can't find what they need. That is a naming problem, even when it looks like people are ignoring the system.
 
-Take the word `primary`. It could be the main brand colour. It could be the button for the most important action, which is [hierarchy](hierarchy.md). It could be how much something stands out. All three can be true in one system, and then nobody can tell which one a name is talking about.
+Take the word `primary`. It could be the main brand colour. It could be the button for the most important action, which is a matter of [hierarchy](hierarchy.md). It could be how much something stands out. All three can be true in one system, and then nobody can tell which one a name is talking about.
 
 A naming convention gives each word one job. Then a designer, a developer and an agent (software that does tasks for you) can all look up a word and get the same answer. This is true for every name in the system, from a [design token](../design-token.md), which writes down a design decision, to a [component](../component.md), a reusable piece of the interface, and its [properties](../design-systems/component-property.md).
 
