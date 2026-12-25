@@ -60,7 +60,7 @@ In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), `fo
 | Can you use it alone? | Yes | No, it needs the list around it |
 | Which choices does it have? | Whether the list is open, for example | Whether this answer is the selected one |
 
-The last row shows why the two are separate. Being selected belongs to one answer, not to the whole field, so that choice lives on the child.
+The last row shows why the two are separate. Being [selected](selection-state.md) belongs to one answer, not to the whole field, so that choice lives on the child.
 
 ### Also called
 
@@ -83,7 +83,7 @@ Hiding the children so that nobody uses them by accident. In Figma, you can add 
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Design systems](./)
+[Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Design systems](./)
 
 ### Further reading
 

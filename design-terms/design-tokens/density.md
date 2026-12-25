@@ -73,7 +73,7 @@ Assuming that everyone means the same thing by density. You might think it is on
 ### In practice
 
 * **Agree on one word and one meaning.** Decide as a team what your density theme changes, and write it down. Then use the same words for the options everywhere, so `compact` means the same thing for a table and for a badge.
-* **Leave enough room to tap.** Smaller spacing brings buttons closer together. WCAG 2.2, the web accessibility standard, has a requirement at level AA for this. A target, meaning something you can tap or click, has to be at least 24 by 24 CSS pixels, or have enough space around it, with a few other exceptions.<sup>4</sup> A CSS pixel is the unit websites are measured in, not one dot on the screen. Check your tightest density against it first.
+* **Leave enough room to tap.** Smaller spacing brings buttons closer together. WCAG 2.2, the web [accessibility](../design-systems/accessibility.md) standard, has a requirement at level AA for this. A target, meaning something you can tap or click, has to be at least 24 by 24 CSS pixels, or have enough space around it, with a few other exceptions.<sup>4</sup> A CSS pixel is the unit websites are measured in, not one dot on the screen. Check your tightest density against it first.
 * **Let people choose.** This is advice, not a rule in a standard. Cloudscape warns that its compact mode can be harder to read, and says people should always be able to switch back to comfortable.<sup>5</sup>
 * **Keep density apart from screen size.** They are easy to mix up, because both can change spacing. Density answers "how much do I want to see at once?" and screen size answers "how much room is there?" Someone on a very large screen may still want a compact table.
 
@@ -81,7 +81,7 @@ Assuming that everyone means the same thing by density. You might think it is on
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

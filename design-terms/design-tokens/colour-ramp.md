@@ -87,14 +87,14 @@ Expecting a step number to mean the same thing in light and dark when there is o
 ### In practice
 
 * **Borrow a ramp before you build one.** If working out colour is not your thing, use a published set that is free to use. If you already have a [brand](brand.md) colour, a tool such as Radix's custom palette can build a ramp from it.<sup>6</sup>
-* **Measure the contrast of every pair you use.** Contrast is how different two colours are in brightness. The Web Content Accessibility Guidelines (WCAG) 2.2 require at least 4.5:1 between text and its background, or 3:1 for large text, at level AA. Large means at least 18 point, about 24 pixels, or 14 point if it is bold. There are some exceptions, such as logos, decoration, and the text on a control that is turned off.<sup>7</sup> In the light ramp above, step 11 on step 3 measures 4.55:1, so it passes. On step 4 it measures 4.28:1, so it does not. White text on step 9 measures 3.26:1, so it passes only for large text.
+* **Measure the [contrast](../design-systems/accessibility.md) of every pair you use.** Contrast is how different two colours are in brightness. The Web Content Accessibility Guidelines (WCAG) 2.2 require at least 4.5:1 between text and its background, or 3:1 for large text, at level AA. Large means at least 18 point, about 24 pixels, or 14 point if it is bold. There are some exceptions, such as logos, decoration, and the text on a control that is turned off.<sup>7</sup> In the light ramp above, step 11 on step 3 measures 4.55:1, so it passes. On step 4 it measures 4.28:1, so it does not. White text on step 9 measures 3.26:1, so it passes only for large text.
 * **Ask how a ramp's contrast was measured.** Radix promises that its text steps are readable on step 2, and it measures that with a newer method called APCA.<sup>8</sup> That is useful extra guidance. It is not what WCAG 2.2 requires, so check both.
 
 ***
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Design tokens](./)
+[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Design tokens](./)
 
 ### Further reading
 
