@@ -3,7 +3,6 @@ term: Casing
 slug: casing
 aliases:
   - case style
-  - naming case
   - kebab-case
   - kebab case
   - camelCase
@@ -65,7 +64,7 @@ In version 2 of Future Friendly UI, Sam Gordashko's design system, every [design
 
 `action.button.neutral.strong.hover.root.background-color`
 
-The periods divide the parts of the name. Only the last part has two words in it, and those are joined in kebab case.
+The periods divide the name into its parts. Only `background-color` joins two words without a period, and it does that in kebab case.
 
 ### Also called
 

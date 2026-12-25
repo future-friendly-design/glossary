@@ -68,7 +68,7 @@ Now change one word: `action.button.neutral.primary.hover.root.background-color`
 
 Teams also say naming rules, terminology standards or semantic naming. Nathan Curtis writes about a team forming a controlled vocabulary,<sup>1</sup> which is the list of agreed words.
 
-Many people use "naming convention" for everything about a name. Primer, GitHub's design system, uses it for the whole system behind its token names.<sup>2</sup> In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (`background-color`) is often used as a naming convention for variables, the named values in code.<sup>3</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. You may also hear taxonomy, a fancy word for all the guidelines, patterns and decisions a team makes about names. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
+Many people use "naming convention" for everything about a name. Primer, GitHub's design system, uses it for the whole system behind its token names.<sup>2</sup> In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>3</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. You may also hear taxonomy, a fancy word for all the guidelines, patterns and decisions a team makes about names. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
 
 ### Common mistake
 

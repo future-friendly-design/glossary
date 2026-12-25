@@ -42,7 +42,7 @@ How you write a name is just as important as what the name means. You can think 
 
 A person sees `icon-start` and `iconStart` and knows they are the same thing. A computer sees two different names. It can also go the other way. Two names that look different to you can turn into the same name when a tool rewrites them for code, and then one can overwrite the other. [Token flattening](token-flattening.md) explains how that happens.
 
-Some of these rules are not yours to choose. The file format, the design tool and the programming language each allow some characters and refuse others. Emojis are the ones people are most surprised by. Brackets, slashes and colons can cause trouble too, because code uses them for other jobs. [Token name](token-name.md) lists the ones that are not allowed in a token file.
+Some of these rules are not yours to choose. The file format, the design tool and the programming language each allow some characters and refuse others. Emojis are the biggest offenders. Brackets, slashes and colons can cause trouble too, because code uses them for other jobs. [Token name](token-name.md) lists the few that a token file refuses.
 
 ### Example
 
@@ -74,7 +74,7 @@ Choosing the rules in the design file and finding out later that the code can't 
 ### In practice
 
 * **Ask about restricted characters first.** Find out which characters and which casing the code, the build tools and the design tool can handle.
-* **Use as few rules as you can.** One syntax for everything is the easiest to remember. If you do need a second one, give it a reason, such as marking the properties that only developers use.
+* **Use as few rules as you can.** One syntax for everything is the easiest to remember. If you do need a second one, give it a reason, such as marking the properties the code requires.
 * **Let something else do the checking.** Not everyone notices a stray capital letter, and that is okay. Ask a tool, an agent or a teammate who enjoys it to look for names that break the rules.
 * **Agree on what happens in the design file.** Three developers may want three different formats, and all of them can be valid in code. Settle on one for the design file, and let each codebase change it into what it needs.
 
