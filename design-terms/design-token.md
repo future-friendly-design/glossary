@@ -73,7 +73,7 @@ People say "token" for short,<sup>8</sup> and "design tokens" for more than one.
 
 ### Common mistake
 
-Treating a design token and a Figma variable as the same thing. A design token is the decision itself, and it does not belong to any one tool. A Figma variable or [style](design-systems/style.md) is a way to use a design token in Figma, and it is not the token. Figma describes variables as a way to implement design tokens.<sup>10</sup> The two can hold different things, so check what each tool supports before you assume a value will arrive unchanged in code.
+Treating a design token and a Figma variable as the same thing. A design token does not belong to any one tool. A Figma variable or [style](design-systems/style.md) is a way to use a design token in Figma, and it is not the token. Figma describes variables as a way to implement design tokens.<sup>10</sup> The two can hold different things, so check what each tool supports before you assume a value will arrive unchanged in code.
 
 ### In practice
 
