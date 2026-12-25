@@ -50,7 +50,7 @@ A source of truth is not a promise that nothing will change. Brad Frost calls it
 
 ### How teams do it
 
-People disagree about which thing deserves the name.
+People give the name to different things, and teams keep their decisions in different places.
 
 | Who | What they trust |
 | --- | --- |
@@ -58,7 +58,7 @@ People disagree about which thing deserves the name.
 | [Brad Frost](https://bradfrost.com/blog/post/the-design-system-ecosystem/), who writes about design systems | For a whole design system, the library of coded components. A [design library](design-systems/component-library.md) is helpful but is not the true source.<sup>3</sup> For the tokens, the files in the code<sup>4</sup> |
 | [Primer](https://github.com/primer/primitives/blob/main/README.md), by GitHub | It keeps its design tokens in files with its code, and a tool builds the rest from those files.<sup>5</sup> The page doesn't use the words "source of truth" |
 
-They can all be useful to one team. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) is talking about one decision, and Brad Frost is talking about the whole system.
+They can all be useful to one team. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) is talking about one decision, and Brad Frost's coded components are the answer for a whole system.
 
 ### Also called
 

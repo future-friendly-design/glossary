@@ -51,7 +51,7 @@ You have probably looked at something you made a few months ago and asked, "Why 
 
 A [design system](design-system.md), the set of related systems that manage a team's design decisions, is full of decisions like that. A design token, a decision written down with a name and a value, captures what was decided: this colour, this amount of space. It cannot tell you that the team tried two other options first, or that an engineer explained why one of them would not work. An architecture decision record keeps the why. Without it, the next person may undo a good decision by accident, or spend an afternoon working out something you already knew.
 
-With an architecture decision record, a team can look up the reason and move on, or see that the reason is no longer true and change its mind on purpose. It helps new team members, people who work at a different time of day from you, AI agents (software that does tasks for you), and your future self.
+With an architecture decision record, a team can look up the reason and move on, or see that the reason is no longer true and change its mind on purpose. A record helps new team members, people who work at a different time of day from you, AI agents (software that does tasks for you), and your future self.
 
 ### How teams do it
 

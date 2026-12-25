@@ -53,13 +53,13 @@ With a design system, the button is designed and built once, and every team uses
 
 ### How teams do it
 
-These published design systems hold different things, and they serve different people.
+These published design systems hold different things, and different people make them or use them.
 
 | Design system | What it says it holds | Who makes it or uses it |
 | --- | --- | --- |
 | [Carbon](https://carbondesignsystem.com/getting-started/about-carbon), by IBM | Working code, design tools and resources, guidelines and a community of contributors<sup>2</sup> | IBM made it for its own needs, and anyone can use it<sup>3</sup> |
 | [GOV.UK Design System](https://design-system.service.gov.uk/), by the UK government | Styles, components and patterns<sup>4</sup> | Teams that make government services, so they don't repeat work that is already done<sup>5</sup> |
-| [USWDS](https://designsystem.digital.gov/documentation/getting-started-for-designers/), the U.S. government's design system | Components, design tokens,<sup>6</sup> and design files for two design tools<sup>7</sup> | An open community of government engineers, content specialists and designers<sup>8</sup> |
+| [USWDS](https://designsystem.digital.gov/documentation/getting-started-for-designers/), the U.S. government's design system | Among other things, components, design tokens<sup>6</sup> and design files for two design tools<sup>7</sup> | An open community of government engineers, content specialists and designers<sup>8</sup> |
 
 ### Also called
 
