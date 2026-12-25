@@ -89,7 +89,7 @@ Naming the sides left and right. The start of a line is not always on the left.<
 ### In practice
 
 * **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. You might start with 4, 8, 12, 16 and 24 pixels, and take bigger steps as things get larger. You can add a half step, such as 2 pixels, for very small gaps.
-* **Start with one scale for everything.** You don't have to make separate spacing for pages and for components. If designers need help choosing, give them a small range of [decision tokens](decision-token.md), tokens named for how they are used, for small things and another for large things.
+* **Start with one scale for everything.** You don't have to make separate spacing for pages and for components. If designers need help choosing, give them two small ranges of [decision tokens](decision-token.md), tokens named for how they are used, one for small things and one for large things.
 * **Leave room to press.** WCAG 2.2, the accessibility guidelines for the web, require a target such as a button to be at least 24 by 24 CSS pixels, the pixels used in web code, at level AA. There are some exceptions. One is that a smaller target can pass if there is enough space around it.<sup>9</sup>
 
 ***
