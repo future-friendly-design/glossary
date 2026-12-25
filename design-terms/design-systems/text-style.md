@@ -61,7 +61,7 @@ Colour is a separate decision, so the same style can be dark on a page and white
 
 ### Example
 
-Future Friendly UI, Sam Gordashko's [design system](../design-system.md), names its text styles by the kind of text, then the size, then the emphasis, which is how much it stands out.
+Future Friendly UI, Sam Gordashko's [design system](../design-system.md), names its text styles by the kind of text, then the size, then the emphasis, which is how much it stands out. These are four of its kinds.
 
 | Kind | What it is for | One of its styles |
 | --- | --- | --- |

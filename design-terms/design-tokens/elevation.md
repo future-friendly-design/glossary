@@ -69,7 +69,7 @@ These come from Future Friendly UI, Sam Gordashko's design system.
 
 `interactive` means things you can press, and `on-theme` means it sits on the usual background.
 
-**Three sizes of thing.** The words `standard` and `high` repeat, and each size of thing has its own shadows for them. The strongest shadow for a button is much smaller than the strongest shadow for a dialog, a box that opens over the whole page.
+**Three sizes of thing.** Words such as `standard` and `high` can repeat, and each size of thing has its own shadows. The strongest shadow for a button is much smaller than the strongest shadow for a dialog, a box that opens over the whole page.
 
 | Used for | Its strongest token | Largest blur |
 | --- | --- | --- |
@@ -92,14 +92,14 @@ Using the same large shadow on everything. A strong shadow made for a big panel 
 ### In practice
 
 * **Skip the shadow when there is no visible shape.** A button with no background, only text, should stay flat. Give it a shadow and the text looks as if it is hovering over the page.
-* **Don't let a shadow do the work alone.** Shadows are soft, and some people will not see them. WCAG 2.2, the accessibility guidelines for the web, require at least 3:1 contrast for the visual information people need to identify a control and its state, such as pressed, measured against the colours next to it, at level AA.<sup>6</sup> If the shadow is the only thing that shows where a control is, or that it is pressed, add a border or a background that meets it.
+* **Don't let a shadow do the work alone.** Shadows are soft, and some people will not see them. WCAG 2.2, the accessibility guidelines for the web, require at least 3:1 contrast for the visual information people need to identify a control and its state, such as pressed, measured against the colours next to it, at level AA.<sup>6</sup> Controls that are turned off are an exception, and so are controls that keep the browser's own look. If the shadow is the only thing that shows where a control is, or that it is pressed, add a border or a background that meets it.
 * **Name levels in words that can stay true.** `low`, `standard` and `high` still fit after you redraw the shadows. A name such as `shadow-4px` does not.
 
 ***
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Design tokens](./)
 
 ### Further reading
 

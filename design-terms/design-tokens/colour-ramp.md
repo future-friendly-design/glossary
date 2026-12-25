@@ -57,7 +57,7 @@ Both work. With one ramp there is less to set up, and every decision about colou
 
 ### Example
 
-This is the blue ramp from Future Friendly UI, Sam Gordashko's design system. The light steps are named `colors.light.blue.1` to `colors.light.blue.12`, and the dark steps are named the same way with `dark`.
+These are the two blue ramps from Future Friendly UI, Sam Gordashko's design system, one for light and one for dark. The light steps are named `colors.light.blue.1` to `colors.light.blue.12`, and the dark steps are named the same way with `dark`.
 
 | Step | Light | Dark | What it is for |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ This is the blue ramp from Future Friendly UI, Sam Gordashko's design system. Th
 | 11 | `#016fc9` | `#70b8ff` | Quieter text |
 | 12 | `#113264` | `#c2e6ff` | Strongest text |
 
-The jobs in the last column come from Radix Colors, which this ramp is based on.<sup>3</sup> Backgrounds are at one end and text is at the other, in both modes. Step 9 is the same in both. It is the purest version of the hue, with the least white or black mixed in.<sup>4</sup>
+The jobs in the last column come from Radix Colors, which these ramps are based on.<sup>3</sup> Backgrounds are at one end and text is at the other, in both modes. Steps 9 and 10 are the same in both. Step 9 is the purest version of the hue, with the least white or black mixed in.<sup>4</sup>
 
 ### Also called
 
@@ -87,14 +87,14 @@ Expecting a step number to mean the same thing in light and dark when there is o
 ### In practice
 
 * **Borrow a ramp before you build one.** If working out colour is not your thing, use a published set that is free to use. If you already have a brand colour, a tool such as Radix's custom palette can build a ramp from it.<sup>6</sup>
-* **Measure the contrast of every pair you use.** Contrast is how different two colours are in brightness. The Web Content Accessibility Guidelines (WCAG) 2.2 require at least 4.5:1 between text and its background, or 3:1 for large text, at level AA. Large means at least 18 point, about 24 pixels, or 14 point if it is bold.<sup>7</sup> In the light ramp above, step 11 on step 3 measures 4.55:1, so it passes. On step 4 it measures 4.28:1, so it does not. White text on step 9 measures 3.26:1, so it passes only for large text.
+* **Measure the contrast of every pair you use.** Contrast is how different two colours are in brightness. The Web Content Accessibility Guidelines (WCAG) 2.2 require at least 4.5:1 between text and its background, or 3:1 for large text, at level AA. Large means at least 18 point, about 24 pixels, or 14 point if it is bold. There are some exceptions, such as logos, decoration, and the text on a control that is turned off.<sup>7</sup> In the light ramp above, step 11 on step 3 measures 4.55:1, so it passes. On step 4 it measures 4.28:1, so it does not. White text on step 9 measures 3.26:1, so it passes only for large text.
 * **Ask how a ramp's contrast was measured.** Radix promises that its text steps are readable on step 2, and it measures that with a newer method called APCA.<sup>8</sup> That is useful extra guidance. It is not what WCAG 2.2 requires, so check both.
 
 ***
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Design tokens](./)
+[Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Design tokens](./)
 
 ### Further reading
 
@@ -109,5 +109,5 @@ Expecting a step number to mean the same thing in light and dark when there is o
 4. "In other words, it's the purest step, the step mixed with the least amount of white or black." - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
 5. "Color ramp for light neutrals, and a separate color ramp for dark neutrals." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
 6. "Use the custom color palette tool to generate a Radix Colors scale based just on a couple reference colors." - Custom palettes, Radix Colors [https://www.radix-ui.com/colors/docs/overview/custom-palettes](https://www.radix-ui.com/colors/docs/overview/custom-palettes)
-7. "The visual presentation of text and images of text has a contrast ratio of at least 4.5:1, except for the following:" and "Large-scale text and images of large-scale text have a contrast ratio of at least 3:1;" and "with at least 18 point or 14 point bold" - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.3 Contrast (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#contrast-minimum](https://www.w3.org/TR/WCAG22/#contrast-minimum)
+7. "The visual presentation of text and images of text has a contrast ratio of at least 4.5:1, except for the following:" and "Large-scale text and images of large-scale text have a contrast ratio of at least 3:1;" and "with at least 18 point or 14 point bold" and "Text that is part of a logo or brand name has no contrast requirement." - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.3 Contrast (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#contrast-minimum](https://www.w3.org/TR/WCAG22/#contrast-minimum)
 8. "Steps 11 and 12" and "which are designed for text" and "are guaranteed to Lc 60 and Lc 90 APCA contrast ratio on top of a step 2 background from the same scale." - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)

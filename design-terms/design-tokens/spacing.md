@@ -74,7 +74,7 @@ This is the space inside a text input from Future Friendly UI, Sam Gordashko's d
 | `form.input.input-group.padding-block` | `dimension.space.dynamic.half` | `0.125rem` (2px) |
 | `form.input.input-group.gap` | `dimension.space.dynamic.sm` | `0.5rem` (8px) |
 
-`input-group` is the box that holds the text and any icons. In English, `padding-inline` is the space on the left and right of the text, and `padding-block` is the space above and below it. `gap` is the space between the text and an icon. The pixels in brackets are at the usual text size of 16px.
+`input-group` is the box that holds the text and any icons. In English, `padding-inline` is the space on the left and right of what is inside the box, and `padding-block` is the space above and below it. `gap` is the space between the text and an icon. The pixels in brackets are at the usual text size of 16px.
 
 `dynamic` means the space is measured in `rem`, a unit that grows with the text size a reader has set. The same scale also exists as `dimension.space.fixed`, measured in pixels, which stays the same. Use the first for space around text, so the space grows with the words. Use the second for things that should never change size, such as a gap of one pixel.
 
@@ -88,15 +88,15 @@ Naming the sides left and right. The start of a line is not always on the left.<
 
 ### In practice
 
-* **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. You might start with 4, 8, 12, 16 and 24 pixels, and take bigger steps as things get larger.
-* **Start with one scale for everything.** You don't have to make separate spacing for pages and for components. If designers need help choosing, give them a small range of decision tokens for small things and another for large things.
+* **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. You might start with 4, 8, 12, 16 and 24 pixels, and take bigger steps as things get larger. You can add a half step, such as 2 pixels, for very small gaps.
+* **Start with one scale for everything.** You don't have to make separate spacing for pages and for components. If designers need help choosing, give them a small range of [decision tokens](decision-token.md), tokens named for how they are used, for small things and another for large things.
 * **Leave room to press.** WCAG 2.2, the accessibility guidelines for the web, require a target such as a button to be at least 24 by 24 CSS pixels, the pixels used in web code, at level AA. There are some exceptions. One is that a smaller target can pass if there is enough space around it.<sup>9</sup>
 
 ***
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Breakpoint](breakpoint.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Scale](scale.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token type](token-type.md) · [Vertical trim](../typography/vertical-trim.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Breakpoint](breakpoint.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Scale](scale.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token type](token-type.md) · [Vertical trim](../typography/vertical-trim.md) · [Design tokens](./)
 
 ### Further reading
 
