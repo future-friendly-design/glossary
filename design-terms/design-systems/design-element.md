@@ -34,7 +34,7 @@ license: CC-BY-4.0
 
 Design elements refer to the anatomic parts used by designers in their tool of choice.
 
-Anatomic parts are the pieces a [component](../component.md) is made of, and together they are its [component anatomy](component-anatomy.md). The main kinds are containers (boxes that hold other things), text, icons and other shapes. A finished component can be a design element too, when it is placed inside a bigger one.
+Anatomic parts are the pieces a [component](../component.md) is made of, and together they are its [component anatomy](component-anatomy.md). The main kinds are containers (boxes that hold other things), text, icons and other shapes. Some components have motion too. A finished component can be a design element too, when it is placed inside a bigger one.
 
 ### Why it matters in design systems
 
