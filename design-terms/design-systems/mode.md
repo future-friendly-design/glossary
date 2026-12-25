@@ -24,7 +24,7 @@ contrasts_with:
   - variant
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,24 +43,49 @@ license: CC-BY-4.0
 
 A mode is one of the sets of values you can switch between, where the names stay the same and the values change.
 
-Light mode and dark mode are the ones most people know. A mode is how you switch, and a [theme](../theme.md) is the styling decisions you switch to. In Figma, a mode is part of a [variable collection](variable-collection.md), a group of related variables, and it holds one value for each [variable](../figma-variable.md) in that collection.<sup>1</sup>
+Light mode and dark mode are the ones most people know. The word is close to [theme](../theme.md), which means the styling decisions for one context, and some teams use the two words for the same thing. In Figma, a mode is part of a [variable collection](variable-collection.md), a group of related variables, and it holds one value for each [variable](../figma-variable.md) in that collection.<sup>1</sup>
 
 ### Why it matters in design systems
 
-Phones and computers have a setting for light or dark. Turn it on and every app that supports it changes, while the buttons and the words stay where they are. To design for that, each colour needs a name that stays put and two values behind it.
+Phones and computers have a setting for light or dark. Turn it on and every app that supports it changes, while the buttons and the words stay where they are. Each of those two looks is a mode. To design for them, each colour needs a name that stays put and two values behind it, one for each mode.
 
-Without modes you would draw every screen twice. With them you draw it once and switch it. A new mode does not arrive ready, though. Figma copies the values from the first column into it,<sup>2</sup> so someone on the team has to choose what changes.
+Without modes, you would draw every screen twice, once for light and once for dark, and every later change would have to be made in both. With modes, you draw the screen once and switch it. The names on the screen stay the same, and the values behind them change.
 
-The word means something slightly different at each level.
+For a design system, the set of related systems that manage a team's design decisions, that means one button can work in light mode and in dark mode. A mode still takes work. Someone on the team has to choose the value for each name in each mode, such as which grey the text uses on a dark page.
+
+### How teams do it
+
+These published design systems all offer light and dark. They describe it in different ways.
+
+| Design system | How it describes light and dark |
+| --- | --- |
+| [Primer](https://primer.style/product/getting-started/figma/), by GitHub | As a light mode and a dark mode<sup>2</sup> |
+| [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | As modes that are examples of theming, along with high contrast<sup>3</sup> |
+| [Dialtone](https://dialtone.dialpad.com/guides/theme-and-mode/), by Dialpad | Mode is one of four kinds of theming,<sup>4</sup> and it is the one for light and dark<sup>5</sup> |
+| [Carbon](https://carbondesignsystem.com/elements/themes/overview/), by IBM | As four themes with names of their own: White, Gray 10, Gray 90 and Gray 100<sup>6</sup> |
+
+The word also means something slightly different at each level.
 
 | Level | What a mode is there |
 | --- | --- |
 | Everyday talk | A look you can turn on, such as dark mode. |
-| Token files | One set of values for the same [design token](../design-token.md) names. The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md), a W3C community group, calls this a context and gives light mode and dark mode as examples.<sup>3</sup> |
+| Token files | One set of values for the same [design token](../design-token.md) names. The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md), a W3C community group, calls this a context and gives light mode and dark mode as examples.<sup>7</sup> |
 | Figma | A column of values in a variable collection. |
-| CSS, the code that styles web pages | The reader's own preference for light or dark, which a website can detect with `prefers-color-scheme`.<sup>4</sup> |
+| CSS, the code that styles web pages | The reader's own preference for light or dark, which a website can detect with `prefers-color-scheme`.<sup>8</sup> |
 
-### Example
+### Also called
+
+Figma: mode, or variable mode · CSS: `prefers-color-scheme`, for light and dark only. People also say "color mode". "Theme" is often used for the same thing, but a theme is wider. It can be made of several modes, and it is still a theme when there is nothing to switch.
+
+A mode is not a [variant](variant.md). In Figma, variants are similar versions of a [component](../component.md), a part you reuse such as a button, grouped into one container.<sup>9</sup> A mode is a set of values for variables.
+
+### Common mistake
+
+Thinking that modes are only for light and dark. The same switch works for anything where the names stay the same and the values change. Figma's own suggestions include [high contrast colours](accessibility.md),<sup>10</sup> text in different [languages](../../language-terms/linguistics/language.md),<sup>11</sup> and [spacing](../design-tokens/spacing.md) for different device sizes.<sup>12</sup> If you only plan for light and dark, you may put every value in one collection. Then each new language or [screen size](../design-tokens/breakpoint.md) has to be multiplied by light and dark. Keep things that switch separately in separate collections.
+
+### Future friendly approach to modes
+
+**Think of a mode as how you switch, and a [theme](../theme.md) as the styling decisions you switch to.** If your team uses one word for both, that can work too, as long as everyone knows which one you mean.
 
 Here is a made-up collection in Figma with two modes. Each row is a variable and each mode is a column.
 
@@ -71,21 +96,13 @@ Here is a made-up collection in Figma with two modes. Each row is a variable and
 
 A frame that uses both variables is white with dark text. Switch the frame to `dark-mode` and it is almost black with light text. The names `page/background` and `page/text` did not change, so nothing in the frame had to be edited.
 
-### Also called
+A new mode does not arrive ready, though. Figma copies the values from the first column into it,<sup>13</sup> so someone on the team has to choose what changes.
 
-Figma: mode, or variable mode · CSS: `prefers-color-scheme`, for light and dark only. People also say "color mode". "Theme" is often used for the same thing, but a theme is wider. It can be made of several modes, and it is still a theme when there is nothing to switch.
+To try this in your own file, start here.
 
-A mode is not a [variant](variant.md). In Figma, variants are similar versions of a [component](../component.md), a part you reuse such as a button, grouped into one container.<sup>5</sup> A mode is a set of values for variables.
-
-### Common mistake
-
-Thinking that modes are only for light and dark. The same switch works for anything where the names stay the same and the values change. Figma's own suggestions include [high contrast colours](accessibility.md),<sup>6</sup> text in different [languages](../../language-terms/linguistics/language.md),<sup>7</sup> and [spacing](../design-tokens/spacing.md) for different device sizes.<sup>8</sup> If you only plan for light and dark, you may put every value in one collection. Then each new language or [screen size](../design-tokens/breakpoint.md) has to be multiplied by light and dark. Keep things that switch separately in separate collections.
-
-### In practice
-
-* **Put the usual one first.** In Figma the left-most column is the default mode.<sup>9</sup> A design uses it until someone chooses another, so moving the columns around can change designs that nobody touched.
-* **Check your Figma plan.** You need a Professional, Education, Organization, Government or Enterprise plan to use modes in Figma.<sup>10</sup>
-* **Know what a layer is following.** In Figma a layer is set to Auto at first, which means it takes the mode of the container it sits in.<sup>11</sup> If one card stays light on a dark page, check whether a mode was set on the card itself.
+* **Put the usual one first.** In Figma the left-most column is the default mode.<sup>14</sup> A design uses it until someone chooses another, so moving the columns around can change designs that nobody touched.
+* **Check your Figma plan.** You need a Professional, Education, Organization, Government or Enterprise plan to use modes in Figma.<sup>15</sup>
+* **Know what a layer is following.** In Figma a layer is set to Auto at first, which means it takes the mode of the container it sits in.<sup>16</sup> If one card stays light on a dark page, check whether a mode was set on the card itself.
 * **Name each mode for what people are choosing.** `light-mode` and `dark-mode` tell you which one is active. `Mode 1` and `Mode 2` do not.
 
 ***
@@ -102,13 +119,18 @@ Thinking that modes are only for light and dark. The same switch works for anyth
 ### Sources
 
 1. "A mode is a list of values for a variable in a collection, storing one value per variable." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-2. "Figma duplicates values from the first column to the new one." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-3. "describes a method to work with design tokens in multiple contexts (such as “light mode” and “dark mode” color themes)" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
-4. "The prefers-color-scheme CSS media feature is used to detect if a user has requested light or dark color themes." - prefers-color-scheme, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
-5. "Variants allow you to group and organize similar components into a single container." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
-6. "Create accessible color themes, like high contrast mode or different themes for color blindness, using color variables" - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-7. "Different languages to see how copy flows in designs" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-8. "Account for multiple device sizes, like watch, mobile, and desktop, to see how elements respond to varying spacing and padding sizes using number variables" - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-9. "From the variables view, the default mode of a variable collection is the left-most column." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-10. "Professional, Education, Organization, Government, and Enterprise plans" - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-11. "Objects with variables have their modes set to Auto by default. This means they take on the mode of their parent container." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+2. "Primer Web provides light mode and dark mode using figma variables." - Primer in Figma, Primer (GitHub) [https://primer.style/product/getting-started/figma/](https://primer.style/product/getting-started/figma/)
+3. "Light mode, dark mode, and high-contrast mode are all examples of theming." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
+4. "Dialtone has four theming tiers (mode, brand, material, and contrast)" - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
+5. "Controls the light/dark appearance of your interface" - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
+6. "To use the Gray 10, Gray 90, or Gray 100 theme as your default instead of White" - Themes, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/themes/overview/](https://carbondesignsystem.com/elements/themes/overview/)
+7. "describes a method to work with design tokens in multiple contexts (such as “light mode” and “dark mode” color themes)" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
+8. "The prefers-color-scheme CSS media feature is used to detect if a user has requested light or dark color themes." - prefers-color-scheme, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
+9. "Variants allow you to group and organize similar components into a single container." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
+10. "Create accessible color themes, like high contrast mode or different themes for color blindness, using color variables" - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+11. "Different languages to see how copy flows in designs" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+12. "Account for multiple device sizes, like watch, mobile, and desktop, to see how elements respond to varying spacing and padding sizes using number variables" - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+13. "Figma duplicates values from the first column to the new one." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+14. "From the variables view, the default mode of a variable collection is the left-most column." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+15. "Professional, Education, Organization, Government, and Enterprise plans" - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+16. "Objects with variables have their modes set to Auto by default. This means they take on the mode of their parent container." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)

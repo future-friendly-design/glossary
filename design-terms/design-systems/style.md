@@ -24,7 +24,7 @@ contrasts_with:
   - figma-variable
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-24
+updated: 2026-12-25
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,23 +42,47 @@ A style is a set of properties or attributes that you define once in Figma and r
 
 You can create styles for colour, text, effects such as shadows, and layout guides. Figma also has animation styles, which work only in Figma Motion, its animation feature.<sup>1</sup> A style can hold several values at once,<sup>2</sup> and that is the main difference from a [Figma variable](../figma-variable.md), a named and reusable value that shows one value at a time.<sup>3</sup>
 
+You don't have to choose one or the other. A style can hold values you type in, or it can use variables for some of them.<sup>4</sup> Using variables inside a style is what lets it change with a [mode](mode.md), one of the sets of values you can switch between. It does not work the other way around. A style cannot be used inside another style or a variable.<sup>5</sup>
+
 ### Why it matters in design systems
 
-Think of a heading. It has a [typeface](../../programming-terms/fonts/typeface.md), a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md), and they only look right together. If you don't save that as a style, you are asking designers to recreate those settings by hand every single time.
+Think of a heading. It has a [typeface](../../programming-terms/fonts/typeface.md), a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md), and they only look right together. A style saves all of those settings under one name in Figma, a design tool, so a designer can apply the whole set at once.
 
-A value made of several values is called composite. In a token file the same idea is a [composite token](../design-tokens/composite-token.md), a [design token](../design-token.md) made up of several named values.<sup>4</sup> For text settings and shadows, a style is the way to bring one into Figma, because a single variable cannot hold the whole set. As with a variable, the style is a way to use the token in Figma, and it is not the token.
+If you don't save that as a style, you are asking designers to recreate those settings by hand every single time. Someone gets the size right and forgets the line height, and now the product has two headings that almost match.
 
-You don't have to choose one or the other. A style can hold values you type in, or it can use variables for some of them.<sup>5</sup> Using variables inside a style is what lets it change with a [mode](mode.md), one of the sets of values you can switch between. It does not work the other way around. A style cannot be used inside another style or a variable.<sup>6</sup>
+With a style, every heading that uses it is the same. If the team changes the style, the headings that use it change too. That helps a [design system](../design-system.md), the set of related systems that manage a team's design decisions, stay consistent across many files and many people. The same is true for a shadow, which also has several settings that belong together.
 
-| You want to save | Use |
+### How teams do it
+
+Design tools save sets of settings in similar ways, and teams differ on what they use styles for.
+
+| Who | What it does |
+| --- | --- |
+| [Primer](https://primer.style/product/getting-started/figma/), by GitHub, in Figma | Uses styles for text and shadows for now, and wants to move everything to variables<sup>6</sup> |
+| [Penpot](https://help.penpot.app/user-guide/design-systems/assets/), another design tool | Saves typography styles for text.<sup>7</sup> It also has a token that groups several text settings<sup>8</sup> |
+| [Sketch](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/), another design tool | Has Text Styles for text and Layer Styles for shapes.<sup>9</sup> You choose whether a text style includes colour and alignment<sup>10</sup> |
+
+### Also called
+
+Figma: style, or by its kind: color style, text style, effect style, layout guide style, animation style. An effect style that holds a shadow is usually a box shadow in CSS, the code that styles web pages, so "box shadow" is the clearer name to use with developers. In everyday talk "style" can also mean the whole look of something. In CSS, developers use it for any rule that changes how a page looks. This page covers only the Figma sense.
+
+### Common mistake
+
+Expecting a text style to match the code. A text style looks like one thing in Figma, but in code its parts are separate properties, and Figma's settings do not line up with them one for one. A style called `Heading 1` does not make the text a heading on a web page either. That is a separate choice a developer makes, and it matters to [people who use a screen reader](accessibility.md), software that reads a page aloud. Share the style's name and the values inside it, and say what the text is for.
+
+### Future friendly approach to styles
+
+**Save a style when the settings belong together.** This table is one way to decide. Styles for a single colour work too.
+
+| You want to save | Try |
 | --- | --- |
 | One colour, or one number such as a space or a corner | A variable |
 | Text settings, a shadow or a gradient | A style |
 | Text settings or a shadow that change with a [theme](../theme.md), the styling decisions for a specific context such as a [brand](../design-tokens/brand.md) | A style that uses variables |
 
-### Example
+A value made of several values is called composite. In a token file the same idea is a [composite token](../design-tokens/composite-token.md), a [design token](../design-token.md) made up of several named values.<sup>11</sup> For text settings and shadows, a style is the way to bring one into Figma, because a single variable cannot hold the whole set. As with a variable, the style is a way to use the token in Figma, and it is not the token.
 
-This is one [text style](text-style.md) from Future Friendly UI, Sam Gordashko's [design system](../design-system.md). It is written as a composite token named `font.body.md-standard`, and each part references another token. The values below come from its brand named `white-label`.
+This is one [text style](text-style.md) from Future Friendly UI, Sam Gordashko's design system. It is written as a composite token named `font.body.md-standard`, and each part references another token. The values below come from its brand named `white-label`.
 
 | Part | What it references | What it comes to in English |
 | --- | --- | --- |
@@ -70,15 +94,7 @@ This is one [text style](text-style.md) from Future Friendly UI, Sam Gordashko's
 
 A designer picks one style and gets all five settings. When the [language](../../language-terms/linguistics/language.md) is switched to Ukrainian, the font family becomes Noto Sans and the designer does not have to pick a new style. `rem` is a unit that grows with the text size a reader has set, and `em` is a unit equal to the font size of the text.
 
-### Also called
-
-Figma: style, or by its kind: color style, text style, effect style, layout guide style, animation style. An effect style that holds a shadow is usually a box shadow in CSS, the code that styles web pages, so "box shadow" is the clearer name to use with developers. In everyday talk "style" can also mean the whole look of something. In CSS, developers use it for any rule that changes how a page looks. This page covers only the Figma sense.
-
-### Common mistake
-
-Expecting a text style to match the code. A text style looks like one thing in Figma, but in code its parts are separate properties, and Figma's settings do not line up with them one for one. A style called `Heading 1` does not make the text a heading on a web page either. That is a separate choice a developer makes, and it matters to [people who use a screen reader](accessibility.md), software that reads a page aloud. Share the style's name and the values inside it, and say what the text is for.
-
-### In practice
+To try this in your own file, start here.
 
 * **Save it when the settings belong together.** If you would never change the font size without looking at the line height, that is a style. A single value on its own usually works better as a variable.
 * **Name the job, not the look.** `body/md-standard` still makes sense after the typeface changes. `inter-16-regular` does not.
@@ -99,6 +115,11 @@ Expecting a text style to match the code. A text style looks like one thing in F
 1. "Animation styles can only be applied to objects while in Figma Motion." - Guide to styles in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360039238753-Guide-to-styles-in-Figma](https://help.figma.com/hc/en-us/articles/360039238753-Guide-to-styles-in-Figma)
 2. "Styles are built to hold a combination of values, where all values get expressed all at once." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
 3. "Variables are built to hold one or more single, reusable values, but only one value can be expressed at a time." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
-4. "A design token whose value is made up of multiple, named child values." - Design Tokens Format Module 2025.10, 3.9 Composite (design) token [https://www.designtokens.org/tr/2025.10/format/#x3-9-composite-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-9-composite-design-token)
-5. "variables can be applied to styles and other variables" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-6. "styles cannot be used in other styles or variables" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+4. "variables can be applied to styles and other variables" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+5. "styles cannot be used in other styles or variables" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+6. "Our goal is to move everything over to variables, but at the moment only color and size tokens are supported. This is why we still provide text and shadow tokens using styles." - Primer in Figma, Primer (GitHub) [https://primer.style/product/getting-started/figma/](https://primer.style/product/getting-started/figma/)
+7. "Penpot allows you to save typography styles with a set of reusable properties." - Assets, Penpot [https://help.penpot.app/user-guide/design-systems/assets/](https://help.penpot.app/user-guide/design-systems/assets/)
+8. "Typography tokens are composite entities that group several text properties into a single token definition." - Design tokens, Penpot [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
+9. "Layer Styles work in exactly the same way as Text Styles. The only difference is that they work with shape layers, while Text Styles work with text layers." - Layer Styles, Sketch [https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/)
+10. "you can choose whether to include color and alignment as part of the style." - Text Styles, Sketch [https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/)
+11. "A design token whose value is made up of multiple, named child values." - Design Tokens Format Module 2025.10, 3.9 Composite (design) token [https://www.designtokens.org/tr/2025.10/format/#x3-9-composite-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-9-composite-design-token)
