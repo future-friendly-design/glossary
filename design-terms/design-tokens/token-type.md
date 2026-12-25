@@ -40,13 +40,13 @@ A [design token](../design-token.md) has four main parts, and its [name](token-n
 
 ### Why it matters in design systems
 
-One hex code, a short code for a colour, could end up in many places. If its type is `color`, then regardless of what the name is, the type tells the system that it can be used for anything that colour can be applied to, such as a background, some text or a border.
+One hex code, a short code for a colour, could end up in many places. If the token type is `color`, then regardless of what the name is, the type tells the system that it can be used for anything that colour can be applied to, such as a background, some text or a border.
 
-Many early tokens had only a name and a value,<sup>1</sup> which is very similar to a CSS variable, a named value in the language that styles web pages. In other tools the type was there early. In 2015, Theo, a tool from Salesforce that turned tokens into code, already required one.<sup>2</sup> For many teams the type came later, along with the description, which is optional.
+Many early tokens had only a name and a value,<sup>1</sup> which is very similar to a CSS variable, a named value in the language that styles web pages. In some tools the type was there early. In 2015, Theo, a tool from Salesforce that turned tokens into code, already required one.<sup>2</sup> For many teams the type came later, along with the description, which is optional.
 
 Back then, the name had to say something about the type of thing you were using it for. When you have hundreds or thousands of tokens sitting in front of a developer, they need a way to organize them. So the best practice was to put `color` at the beginning of the name, so people and tools could sort and group all the colour tokens together.<sup>3</sup> That is why, in older systems, all the colours start with the word `color`, and you can't really tell from the name where any of them live.
 
-Now that the type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>4</sup> The name can still allude to it (hint at it).
+Now that the token type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>4</sup> The name can still allude to it (hint at it).
 
 The type also changes how a token is written in the shared language. A [typography](../../terms/typography.md) token is written very differently from a duration for an animation. [Tools that turn tokens into code](style-dictionary.md) may convert them differently depending on their type.<sup>5</sup>
 
@@ -77,7 +77,7 @@ Watch the word category, though. The format also uses it for a [group](token-gro
 
 ### Common mistake
 
-Still putting the type at the front of every name because older systems had to. It costs you the start of the name, the most useful space. Let the type do the sorting, and use the start of the name for where the decision sits in your system. [Option tokens](option-token.md) can still start with the property, such as `colors` or `dimension`.
+Still putting the token type at the front of every name because older systems had to. It costs you the start of the name, the most useful space. Let the type do the sorting, and use the start of the name for where the decision sits in your system. [Option tokens](option-token.md) can still start with the property, such as `colors` or `dimension`.
 
 ### In practice
 

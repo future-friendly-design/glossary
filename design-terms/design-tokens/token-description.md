@@ -37,7 +37,7 @@ A [design token](../design-token.md) has four main parts, and the [name](token-n
 
 ### Why it matters in design systems
 
-You have probably opened a file, found two things that look the same and wondered which one to use. A description is a short note that answers that, something like "use this for that".
+You have probably opened a file, found two things that look the same and wondered which one to use. A token description is a short note that answers that, something like "use this for that".
 
 If you are working towards an AI-assisted design-to-development workflow, where AI tools help turn designs into code, descriptions come in super handy. They work like a set of mini instructions for the LLM (large language model, the kind of AI that reads and writes text). Before those workflows, you used descriptions for things you wanted surfaced to developers, designers and the other people on your team who use these tokens. That still matters.
 
@@ -68,7 +68,7 @@ In a token file, a description is labelled `$description`. People call it a desc
 
 ### Common mistake
 
-Repeating the name or the value in the description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as [dark mode](../design-systems/mode.md). A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
+Repeating the name or the value in the token description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as [dark mode](../design-systems/mode.md). A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
 
 ### In practice
 
