@@ -8,7 +8,7 @@ aliases:
 tags:
   - design-system
 level: foundational
-depth: deep
+depth: core
 summary: "Versioning is giving each release of a design system its own number, so people know which snapshot in time they are using."
 related:
   - breaking-change
