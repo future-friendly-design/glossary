@@ -36,7 +36,7 @@ It is one document set in four parts: the core specification, the code charts, t
 
 ### Why it matters in design systems
 
-Those four parts do different jobs, and knowing which one answers your question saves a lot of searching. The core specification gives the general principles, requirements for conformance, and guidelines for implementers. The code charts show representative [glyphs](../fonts/glyph.md) for all the Unicode [characters](character.md). The annexes, each a separate numbered document covering one aspect of text in detail, supply the information that anyone building software is required to follow. The Character Database supplies the normative and informative data implementers need.<sup>2</sup>
+Those four parts do different jobs, and knowing which one answers your question saves a lot of searching. The core specification gives the general principles, requirements for conformance, and guidelines for implementers. The code charts show representative [glyphs](../fonts/glyph.md) for all the Unicode [characters](character.md). The annexes, each a separate numbered document covering one aspect of text in detail, supply the information that anyone building conforming software is required to follow. The Character Database supplies the normative and informative data implementers need.<sup>2</sup>
 
 When an entry here explains how text is segmented, normalized, or laid out in two directions at once, it is citing an annex, and those annexes are the closest thing the field has to a shared rulebook. If you ever need to settle an argument about how text should behave, this is where the answer lives.
 
@@ -60,4 +60,4 @@ The Unicode Consortium was founded in 1988 and incorporated in 1991.<sup>5</sup>
 2. "The core specification gives the general principles, requirements for conformance, and guidelines for implementers. The code charts show representative glyphs for all the Unicode characters. The Unicode Standard Annexes supply detailed normative information about particular aspects of the standard. The Unicode Character Database supplies normative and informative data for implementers to allow them to implement the Unicode Standard" - Unicode 18.0.0, Technical Overview [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
 3. "Unicode® 18.0.0 / 2026 September 16" - Unicode 18.0.0 [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
 4. "Unicode 18.0 adds 13,007 characters, for a total of 172,808 characters" - Unicode 18.0.0 [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
-5. "Founded in 1988, incorporated in 1991" - About the Unicode Consortium [https://home.unicode.org/about-unicode/](https://home.unicode.org/about-unicode/)
+5. "Founded in 1988, incorporated in 1991" - About Unicode, Unicode Consortium [https://home.unicode.org/about/](https://home.unicode.org/about/)

@@ -55,7 +55,7 @@ Comparing, searching, or deduplicating user text without normalizing first. Two 
 
 ### In practice
 
-* **Normalize at the boundary:** pick a form (NFC is the common choice for storage)<sup>4</sup> and normalize text as it enters your system, so everything downstream compares consistently. In JavaScript that is `String.prototype.normalize()`. See [String.prototype.normalize() (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize).
+* **Normalize at the boundary:** pick a form (NFC is the form W3C recommends for content)<sup>4</sup> and normalize text as it enters your system, so everything downstream compares consistently. In JavaScript that is `String.prototype.normalize()`. See [String.prototype.normalize() (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize).
 * **Compatibility forms (NFKC/NFKD) are stronger and lossy:** they fold variants like [full-width](full-width.md) forms and ligatures together, which is useful for search and matching but wrong for storage where you must preserve the exact input.<sup>5</sup> Choose deliberately per use.
 * **Consistency across the stack:** the front end, back end, and database should agree on one normalization form, or a value stored one way will not match the same value queried another way.
 
