@@ -35,21 +35,21 @@ license: CC-BY-4.0
 
 If a token is a design decision, a composite token is a composite design decision, meaning its value requires more than just one property.
 
-Composite means made of several parts. A composite token is a kind of [design token](../design-token.md), which is a design decision written in a common language that can be shared across disciplines, tools and technologies. It has one [name](token-name.md), and its value holds several named parts.<sup>1</sup>
+Composite means made of several parts. A composite token is a kind of [design token](../design-token.md), which is a design decision written in a common language that can be shared across disciplines, tools and technologies. It has one [name](token-name.md), and its value is made up of several named parts,<sup>1</sup> each one its own design decision, mapped together.
 
 ### Why it matters in design systems
 
-Think of one text style. In Figma it looks like one thing, but when you break it open, it has a lot of design decisions inside it. A font family, a [font weight](../../programming-terms/fonts/font-weight.md) and a font size, at the very least, have to work in harmony in order to define a [font](../../programming-terms/fonts/font.md). That is why a text style is a composite.
+Think of one text style, the saved look of a piece of text such as a heading. In Figma it looks like one thing, but when you break it open, it has a lot of design decisions inside it. At the very least, a font family, a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md) have to work in harmony in order to define a [font](../../programming-terms/fonts/font.md) style. That is why a text style is a composite.
 
 A colour is not a composite, for the most part. It is one little piece of a design decision, and it works on its own.
 
 Shadows are composites too, because they have many decisions within them. A border is a composite because it includes what colour, what width and what style. Corner radius, meaning how round the corners are, is its own token. You can apply it without a border.
 
-The Design Tokens Community Group, a W3C community group, publishes a format for token files. It defines composite [types](token-type.md), or kinds of value, for border,<sup>2</sup> shadow,<sup>3</sup> gradient,<sup>4</sup> [typography](../../terms/typography.md) (text styles),<sup>5</sup> transition (how a change is animated)<sup>6</sup> and stroke style (solid, dashed and so on).<sup>7</sup> A text style in this format also needs [letter spacing](../typography/letter-spacing.md) and [line height](../typography/line-height.md).<sup>8</sup>
+The Design Tokens Community Group, a W3C community group, publishes a format for token files. It defines composite [types](token-type.md), or kinds of value, for border,<sup>2</sup> shadow,<sup>3</sup> gradient,<sup>4</sup> [typography](../../terms/typography.md) (text styles),<sup>5</sup> transition (how a change is animated)<sup>6</sup> and stroke style (solid, dashed and so on).<sup>7</sup> In this format, a typography token must hold all five of the parts named above.<sup>8</sup>
 
-In Figma, a [variable](../figma-variable.md) stores a single value, and a style stores a composite of different values.<sup>9</sup>
+In Figma, a [variable](../figma-variable.md) holds a single value, and a style holds a combination of values.<sup>9</sup>
 
-Where do you use composites? Primitives, the values typed straight in, are usually defined on their own, such as a font family by itself. The shared [decision tokens](decision-token.md), and especially [component-specific tokens](component-specific-token.md), use composites.
+Where do you use composites? Primitives, the values typed straight in as [option tokens](option-token.md), are usually defined on their own, such as a font family by itself. The shared [decision tokens](decision-token.md), and especially [component-specific tokens](component-specific-token.md), use composites.
 
 ### Example
 
@@ -79,7 +79,7 @@ A composite token is not the same as a [token group](token-group.md). A composit
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 
@@ -95,7 +95,7 @@ A composite token is not the same as a [token group](token-group.md). A composit
 5. "The $type property MUST be set to the string typography." - Design Tokens Format Module 2025.10, 9.8 Typography (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
 6. "The $type property MUST be set to the string transition." - Design Tokens Format Module 2025.10, 9.5 Transition (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-5-transition](https://www.designtokens.org/tr/2025.10/format/#x9-5-transition)
 7. "The $type property MUST be set to the string strokeStyle." - Design Tokens Format Module 2025.10, 9.3 Stroke style (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-3-stroke-style](https://www.designtokens.org/tr/2025.10/format/#x9-3-stroke-style)
-8. "letterSpacing: The horizontal spacing between characters. The value of this property MUST be a valid dimension value or a reference to a dimension token. lineHeight: The vertical spacing between lines of typography." - Design Tokens Format Module 2025.10, 9.8 Typography (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
-9. "A variable stores raw, reusable values. Styles stores a composite of different values." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
+8. "The value MUST be an object with the following properties:" and, in the list that follows, "letterSpacing: The horizontal spacing between characters. The value of this property MUST be a valid dimension value or a reference to a dimension token. lineHeight: The vertical spacing between lines of typography." - Design Tokens Format Module 2025.10, 9.8 Typography (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
+9. "Variables can store single, raw values." and "Styles are built to hold a combination of values, where all values get expressed all at once." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
 10. "Sub-values may be explicit values (e.g. color values) or references to other design tokens that have the sub-value's type" - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
 11. "A design token whose type happens to be a composite type is sometimes also called a composite (design) token." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)

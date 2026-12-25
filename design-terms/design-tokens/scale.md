@@ -40,15 +40,15 @@ A progressional relationship means there is an order you move through step by st
 
 ### Why it matters in design systems
 
-A scale narrows endless choices down to a shortlist. Every spacing value and every blue is possible, and you pick a few that work together, with enough space between them that you can create some rules. That is what gives a layout its visual rhythm.
+A scale narrows endless choices down to a shortlist. Every spacing value and every blue is possible, and you pick a few that work together, with enough space between them that you can create some rules. With spacing, that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
 
 In a user interface, you need tighter shifts between small numbers. As things get larger, you can take bigger steps between the spots on the scale.
 
 A colour scale is a set of options, so it sits with the [option tokens](option-token.md). Each step is an option you can choose from.<sup>1</sup>
 
-You can name the steps with numbers or with t-shirt sizes (`sm`, `md`, `lg`). Agree that `1` is always the smallest and that it gets bigger from there, and keep it consistent. Headings run the other way: `H1` is bigger than `H2`. That works well if you have worked with web pages or text documents for ages, so tell people which way each scale runs.
+You can name the steps with numbers or with t-shirt sizes (`sm`, `md`, `lg`). Agree which way the numbers run, for example that `1` is always the smallest and it gets bigger from there, and keep it consistent. Headings run the other way: `H1` is bigger than `H2`. That makes sense if you have worked with web pages or text documents for ages. Other people may not know it, so tell them which way each scale runs.
 
-[Decision tokens](decision-token.md) can use emphasis words, which say how much something stands out, such as `strong`, `standard` and `subtle`. In light and dark mode, the same decision token can reference a different step or a different scale, as part of a [theme](../theme.md).
+[Decision tokens](decision-token.md) can use an emphasis scale, words that say how much something stands out, such as `strong`, `standard` and `subtle`. In light and dark mode, the same decision token can reference a different step or a different scale, as part of a [theme](../theme.md).
 
 ### Examples
 
@@ -73,9 +73,9 @@ These come from Future Friendly UI, Sam Gordashko's [design system](../design-sy
 
 Step 1 is nearly white and step 12 is nearly black. These are hex codes, a short way of writing colours for screens. `colors.dark.gray` is a separate scale for dark mode.
 
-**A spacing scale.** `dimension.space.dynamic` is named with t-shirt sizes. `dimension` means a size, `space` means spacing, and `dynamic` means it grows with the text size a reader has set.
+**A spacing scale.** `dimension.space.dynamic` is mostly named with t-shirt sizes, short names like the ones on clothing, plus `half` and `none`. `dimension` means a size, `space` means spacing, and `dynamic` means it grows with the text size a reader has set. These are decision tokens, and each one except `none` [references](alias-token.md) a step of the option scale `spacing.dynamic`.
 
-| Step | Value (pixels at the usual 16px text size) |
+| Step | What it comes to (pixels at the usual 16px text size) |
 | --- | --- |
 | `3xl` | `2.5rem` (40px) |
 | `2xl` | `2rem` (32px) |
@@ -93,7 +93,7 @@ The Design Tokens Community Group, a W3C community group, has a colour module th
 
 ### Also called
 
-You may hear ramp, for colour,<sup>4</sup> or palette.<sup>5</sup> Palette often means several colour scales together, though some people use it for one. The members of a scale are its steps.
+You may hear ramp, for colour,<sup>4</sup> or palette, which some people use for one scale and others for several scales together. The members of a scale are its steps.
 
 "To scale" a design system is something else: it means to grow it.
 
@@ -104,14 +104,14 @@ Adding steps that are nearly the same. If one spacing step is 72 pixels and the 
 ### In practice
 
 * **Start with few steps.** A short list is easier to choose from. If a design needs something in between, ask your team whether you can introduce a half step, and agree on how to name it.
-* **Check the gaps by eye.** Put neighbouring steps side by side. If you can't see why both exist, keep one.
+* **Use a tool to work out the numbers.** There are tools that create [typography](../../terms/typography.md) scales and spacing scales from well-known number patterns, such as harmonic ones, which help to create visual rhythm.
 * **Write down which way the scale runs.** Say which end is smallest or weakest, so nobody has to guess from the names. If `1` is the smallest in one place and the biggest in another, someone will pick the wrong end.
 
 ***
 
 ### Related terms and mentions
 
-[Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 
@@ -124,4 +124,3 @@ Adding steps that are nearly the same. If one spacing step is 72 pixels and the 
 2. "We recommend not using sequential numbers (ex: 1, 2, 3, 4) for scalability in case future colors need to be added in between two existing colors." - Design Tokens Color Module 2025.10, Ordered scales (a recommendation) [https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales](https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales)
 3. "There are 12 steps in each scale." - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
 4. "Color ramp for light neutrals, and a separate color ramp for dark neutrals." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
-5. "They define things like color palettes, spacing/sizing scales or font families." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#OptionTokensDefiningWhatDesignOptionsAreProvided](https://martinfowler.com/articles/design-token-based-ui-architecture.html#OptionTokensDefiningWhatDesignOptionsAreProvided)

@@ -70,7 +70,7 @@ A scale represents a range of design decisions, organized and named to communica
 
 [**Token flattening**](token-flattening.md)
 
-Token flattening is what developers do to token names when they transform tokens based on their programming needs and preferences.
+Token flattening is when developers remove the groups from token names as they transform tokens, based on their programming needs and preferences.
 
 
 
