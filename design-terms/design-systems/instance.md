@@ -65,7 +65,7 @@ In code, the same idea is using a component. A developer writes the button once 
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Main component](main-component.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
+[Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 
