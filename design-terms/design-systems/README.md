@@ -126,6 +126,26 @@ An architecture decision record (ADR) is a living decision log (basically a "why
 
 A breaking change is an update to a design system that requires an engineer to manually update the code.
 
+[**Documentation**](documentation.md)
+
+Documentation is the part of a design system that shows people how to use it.
+
+[**Handoff**](handoff.md)
+
+Handoff is when a design goes from the people who designed it to the people who will build it.
+
+[**Versioning**](versioning.md)
+
+Versioning is giving each release of a design system its own number, so people know which snapshot in time they are using.
+
+[**Deprecation**](deprecation.md)
+
+Deprecation is marking a part of a design system as no longer recommended while it still works, so people have time to move to its replacement.
+
+[**Governance**](governance.md)
+
+Governance is how a team decides who can change a design system, and how each change is asked for, approved and shared.
+
 
 
 #### Themes and how Figma switches them

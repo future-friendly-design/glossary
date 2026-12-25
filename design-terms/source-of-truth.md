@@ -33,7 +33,7 @@ license: CC-BY-4.0
 
 A source of truth is the place a team trusts for the current version of a design decision, shared across all the touch points for the team.
 
-Touch points are the places where people meet that decision, such as design files, code and documentation. If two of them disagree, the source of truth is the one to follow. A [design system](design-system.md) is a set of related systems that manage design decisions shared across teams, tools and technologies. When it uses [design tokens](design-token.md), they become a source of truth that lives in code. A design token expresses one design decision, such as a colour, in a language that many tools can use.
+Touch points are the places where people meet that decision, such as design files, code and [documentation](design-systems/documentation.md). If two of them disagree, the source of truth is the one to follow. A [design system](design-system.md) is a set of related systems that manage design decisions shared across teams, tools and technologies. When it uses [design tokens](design-token.md), they become a source of truth that lives in code. A design token expresses one design decision, such as a colour, in a language that many tools can use.
 
 ### Why it matters in design systems
 
@@ -68,7 +68,7 @@ They can all be useful to one team. Write down which place is the source for eac
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Figma variable](figma-variable.md) · [Main component](design-systems/main-component.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Theme](theme.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component library](design-systems/component-library.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Documentation](design-systems/documentation.md) · [Figma variable](figma-variable.md) · [Governance](design-systems/governance.md) · [Main component](design-systems/main-component.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Theme](theme.md) · [Design systems](design-systems/)
 
 ### Further reading
 

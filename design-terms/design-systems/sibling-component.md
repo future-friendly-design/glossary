@@ -75,7 +75,7 @@ Splitting things that belong together. The resting look and the hover look of a 
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 
