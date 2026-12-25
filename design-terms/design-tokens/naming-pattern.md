@@ -58,7 +58,7 @@ Without a naming pattern, one person writes `button.hover.label` and another wri
 
 ### How teams do it
 
-There is no single order that everyone uses.<sup>1</sup> What matters is that your team agrees on one and keeps to it. These published design systems each have a naming pattern of their own.
+There is no single order that everyone uses.<sup>1</sup> What matters is that your team writes down the order it uses and follows it. These published design systems each have a naming pattern of their own.
 
 | Design system | The order of the parts | An example |
 | --- | --- | --- |

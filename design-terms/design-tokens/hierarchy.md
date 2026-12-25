@@ -45,7 +45,7 @@ Hierarchy is the rules of order. Think of a king, a queen and a prince. You only
 
 On a page, hierarchy tells people what to read first and which button is the main one. A [design system](../design-system.md), the set of related systems that manage a team's design decisions, gives teams the buttons and headings to show that order with. It can't set the order itself, because a component, a reusable piece such as a button, doesn't know what it will be placed beside. The people who build the design system can decide how strong each button looks. The designer of the page decides which one is the most important.
 
-So it helps to know what a button's name is describing: the order on the page, or how much the button stands out. Hierarchy is the order, and it is decided on the page. When the order is built into the button's name instead, you may see `secondary` and have to ask: secondary to what? A page can end up with a button called secondary as its main action. Some teams accept that and add a rule. Others name the button for how much it stands out.
+So it helps to know what a button's name is describing: the order on the page, or how much the button stands out. Hierarchy is the order, and it is decided on the page. When the order is built into the button's name instead, you may see `secondary` and have to ask: secondary to what? A page can end up with a button called secondary as its main action. Some teams add a rule to prevent that. Others name the button for how much it stands out.
 
 ### How teams do it
 

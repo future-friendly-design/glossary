@@ -16,8 +16,10 @@ A reader whose team works another way can still trust the definition.
 A reader who wants a recommendation knows where to find one, and whose it is.
 
 ### Implementation notes:
+Sam asked for the source links and said where common mistakes come from; the other choices below are Claude's.
+This adds to [0020](0020-design-system-terms-start-from-sams-teaching.md): Sam's teaching still gives the definition, and "How teams do it" also shows names from other published design systems.
 Definition and "Why it matters in design systems" have to hold for any team.
-Every published design system that is named links to the page where the words were checked, which Sam asked for.
+Every published design system that is named links to the page where the words were checked.
 "Common mistake" is not a tip.
 It comes from what Future Friendly Design has seen first-hand in its work, so it is stated plainly.
 In these entries, the example and the advice from "In practice" move into the approach section.

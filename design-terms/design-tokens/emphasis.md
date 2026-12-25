@@ -44,7 +44,7 @@ A focal point is the place your eye goes first. The decisions that work together
 
 A [design system](../design-system.md), the set of related systems that manage a team's design decisions, needs more than one version of a button. If every button on a page is loud, nothing stands out, and people don't know where to look first. Emphasis is how you decide which ones are loud and which ones are quiet.
 
-When a design system has levels of emphasis with names, such as a strong button and a subtle one, a designer can choose the right one without inventing a new style. Each level brings its colour, border and shadow with it, so two designers who both choose "strong" get the same button. Without named levels, every team makes its own loud button, and a product ends up with several that don't match.
+When a design system has levels of emphasis with names, such as a strong button and a subtle one, a designer can choose the right one without inventing a new style. Each level can bring its colour, border and shadow with it, so two designers who both choose "strong" get the same button. Without named levels, every team makes its own loud button, and a product ends up with several that don't match.
 
 Emphasis is relative. A strong button is strong compared with the rest of the design system, and against the background it is made for.
 
