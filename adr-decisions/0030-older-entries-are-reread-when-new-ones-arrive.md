@@ -4,14 +4,14 @@
 **Last updated:** 2026-12-25
 
 ### What we learned:
-After a group of related entries is added, the older entries they relate to are read again beside them, and improved.
+As new entries are added, the older entries they relate to are read again beside them, and improved.
 Sam decided this on 2026-12-25: "as we add more docs, we need to go back through them and make they help strengthen the other concepts they are related to."
-The alternative was to add only the links both ways, as [0018](0018-links-between-entries-go-both-ways.md) asks.
+Until now, only the links both ways were added, as [0018](0018-links-between-entries-go-both-ways.md) asks.
 Links show that two entries are connected, but not how.
 
 ### Why it matters:
 An older entry was written before its neighbours existed, so it can be vaguer than it needs to be, or disagree with them.
-On the first pass, over 77 entries, four readers found about 55 places to improve.
+On the first pass, over 77 entries, four AI readers found about 55 places to improve.
 In one of them, the same brand had two names.
 
 ### Implementation notes:
