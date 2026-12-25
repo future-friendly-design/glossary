@@ -47,9 +47,9 @@ When a team knows how its token names will be flattened, people can match a name
 
 ### How teams do it
 
-These published names have all been squashed into one piece of text, and each team does it in its own way.
+These published names are all one piece of text, and each team puts the parts together in its own way.
 
-| Who | What happens to the parts | The name in code |
+| Who | How the parts are joined | The name in code |
 | --- | --- | --- |
 | [Atlassian](https://unpkg.com/@atlaskit/tokens@20.17.0/dist/esm/artifacts/token-names.js) | Hyphens replace the periods. The word `color` is dropped, and `ds` is added to the front | `color.background.brand.bold.hovered` becomes `--ds-background-brand-bold-hovered`<sup>2</sup> |
 | [Primer](https://unpkg.com/@primer/primitives@11.10.1/dist/css/functional/themes/light.css), by GitHub | A hyphen goes between the parts, and a capital letter starts a new word inside a part<sup>3</sup> | `--button-primary-bgColor-rest`<sup>4</sup> |

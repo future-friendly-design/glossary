@@ -45,13 +45,13 @@ One type can fit many properties. A token with the type `color` can be used for 
 
 A [design token](../design-token.md) is a design decision written down with a name and a value. Look at the value `16`. Is it 16 pixels of space, a text size, or a plain number to multiply by? A person can guess. A tool can't, and it shouldn't. The token type answers the question. It is a label on the token that says what kind of value it holds, such as `color`, `dimension` (a size or a distance) or `duration` (a length of time).
 
-Without a token type, a design tool can't tell which tokens belong in the colour picker, so it may offer you a size when you want a colour, or nothing at all. The tools that turn tokens into code don't know how to write the value either, because a colour and a length of time are written very differently.
+Without a token type, a design tool can't tell which tokens belong in the colour picker, so it may offer you a size when you want a colour, or nothing at all. The tools that turn tokens into code may not know how to write the value either, because a colour and a length of time are written very differently.
 
 With a token type, a [design system](../design-system.md), the set of related systems that manage a team's design decisions, can have hundreds of tokens and still be easy to sort. People and tools can ask for all the colours at once, whatever the tokens are called. And if the type is `color`, then regardless of what the name is, the token can be used for anything that takes a colour, such as a background, some text or a border.
 
 ### How teams do it
 
-Teams record the kind of value in different places: in the token's type, in its name, or in both.
+Teams record the kind of value in different places. Some put it in the name, and some leave it out of the name.
 
 | Who | Where the kind is recorded | An example |
 | --- | --- | --- |

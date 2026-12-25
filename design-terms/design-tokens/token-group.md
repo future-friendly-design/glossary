@@ -52,7 +52,7 @@ Token groups also keep names short where people read them. Inside `spacing`, a t
 
 ### How teams do it
 
-A token group has to be written down somehow, and this format and these tools use different marks for it.
+A token group has to be written down somehow, and the format and the tools in this table use different marks for it.
 
 | Who | The mark between the parts of a name | An example |
 | --- | --- | --- |
