@@ -34,13 +34,13 @@ license: CC-BY-4.0
 
 Design elements refer to the anatomic parts used by designers in their tool of choice.
 
-Anatomic parts are the pieces a [component](../component.md) is made of, and together they are its [component anatomy](component-anatomy.md). The main kinds are containers (boxes that hold other things), text, icons and other shapes. Some components have motion too. A finished component can be a design element too, when it is placed inside a bigger one.
+Anatomic parts are the pieces a [component](../component.md) is made of, and together they are its [component anatomy](component-anatomy.md). The main kinds are containers (boxes that hold other things), text, icons and other shapes. Motion is one as well, when a component moves. A finished component can be a design element too, when it is placed inside a bigger one.
 
 ### Why it matters in design systems
 
 Try to give a word round corners. You can't, because corners belong to a box and a word doesn't have any. Each kind of element has a limited number of things you can decide about it.
 
-That limit is useful. It turns "how should this look?" into a short list of questions, and it tells you which [design tokens](../design-token.md) you need. A design token is a named design decision, and it only makes sense on an element that can use it.
+That limit is useful. It turns "how should this look?" into a short list of questions, and it tells you which [design tokens](../design-token.md) you need. A design token is a named design decision, and it only makes sense on an element that can use it. These are the three kinds people talk about most.
 
 | Element | What you can usually decide |
 | --- | --- |

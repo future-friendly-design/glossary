@@ -36,7 +36,7 @@ license: CC-BY-4.0
 
 When a component has many variations, it can be split into sibling components.
 
-A variation is an alternate configuration of a [component](../component.md) for a specific use case, such as a button for deleting things. Sibling components are the separate components you get after the split, and they are still related. They belong to the same family, and their names start the same way, such as `button-neutral` and `button-danger`, so anyone can see that they go together. In a design tool, the versions that stay together in one set are [variants](variant.md). After a split, they are not variants of each other any more, but they are still variations of the same idea.
+A variation is an alternate configuration of a [component](../component.md) for a specific use case, such as a button for deleting things. Sibling components are the separate components you get after the split, and they are still related. They belong to the same family, and they are named so that anyone can see they go together. Often the names start the same way, such as `button-neutral` and `button-danger`. In a design tool, the versions that stay together in one set are [variants](variant.md). After a split, they are not variants of each other any more, but they are still variations of the same idea.
 
 ### Why it matters in design systems
 
