@@ -76,7 +76,7 @@ Looking for the one correct casing. One developer writes in camel case, another 
 
 ### In practice
 
-* **Pick one casing for each kind of thing.** All tokens one way, and all component properties one way. They can be the same way, which is simpler.
+* **Pick one casing for each kind of thing.** All tokens one way, and all [component properties](../design-systems/component-property.md) one way. They can be the same way, which is simpler.
 * **Follow the library you build on.** If the code library your components come from already has a casing for its names and values, use that.
 * **Show it, don't debate it.** Write the names for one simple component and one complicated component in each casing. Show them to a few designers and developers, and ask which one they can read.
 
@@ -84,7 +84,7 @@ Looking for the one correct casing. One developer writes in camel case, another 
 
 ### Related terms and mentions
 
-[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Design tokens](./)
+[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 

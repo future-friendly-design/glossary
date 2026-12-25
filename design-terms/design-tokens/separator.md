@@ -44,7 +44,7 @@ A separator can do more than make a name easier to read. A period in the name of
 
 So it helps to give each separator one job. In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), a period goes between parts you might want to filter by, and a hyphen joins words that always stay together. You might look for everything that is `hover`, so it has a period on each side. You would never look for the `background` half of `background-color`, so those two words share a hyphen.
 
-The separator changes what people see, too. In Figma, a component named with slashes often shows only its last part, so a designer sees `neutral` where a developer sees `button/neutral`. A hyphen keeps the whole name together, as in `button-neutral`.
+The separator changes what people see, too. In Figma, a [component](../component.md) named with slashes often shows only its last part, so a designer sees `neutral` where a developer sees `button/neutral`. A hyphen keeps the whole name together, as in `button-neutral`.
 
 Giving the period one job is also why it can't be a decimal point. A token called `spacing.1.5` is not one and a half. It is a token called `5`, in a group called `1`. Future Friendly UI writes the step halfway between `1` and `2` as `1-50`.
 
@@ -70,7 +70,7 @@ A separator is also something you can see on a screen. On the web, it is the nam
 
 ### Related terms and mentions
 
-[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 

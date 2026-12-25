@@ -45,7 +45,7 @@ A name in a [design system](../design-system.md), the set of related systems tha
 
 Take the word `primary`. It could be the main brand colour. It could be the button for the most important action. It could be how much something stands out. All three can be true in one system, and then nobody can tell which one a name is talking about.
 
-A naming convention gives each word one job. Then a designer, a developer and an agent (software that does tasks for you) can all look up a word and get the same answer. This is true for every name in the system, from a [design token](../design-token.md), which writes down a design decision, to a [component](../component.md), a reusable piece of the interface, and its properties.
+A naming convention gives each word one job. Then a designer, a developer and an agent (software that does tasks for you) can all look up a word and get the same answer. This is true for every name in the system, from a [design token](../design-token.md), which writes down a design decision, to a [component](../component.md), a reusable piece of the interface, and its [properties](../design-systems/component-property.md).
 
 ### Example
 
@@ -85,7 +85,7 @@ Using one word for several ideas. You can have a button called `button-primary`,
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Casing](casing.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token name](token-name.md) · [Design tokens](./)
+[Architecture decision record](../architecture-decision-record.md) · [Casing](casing.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 

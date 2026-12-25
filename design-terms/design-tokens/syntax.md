@@ -42,7 +42,7 @@ How you write a name is just as important as what the name means. You can think 
 
 A person sees `icon-start` and `iconStart` and knows they are the same thing. A computer sees two different names. It can also go the other way. Two names that look different to you can turn into the same name when a tool rewrites them for code, and then one can overwrite the other. [Token flattening](token-flattening.md) explains how that happens.
 
-Some of these rules are not yours to choose. The file format, the design tool and the programming language each allow some characters and refuse others. Emojis are the biggest offenders. Brackets, slashes and colons can cause trouble too, because code uses them for other jobs. [Token name](token-name.md) lists the few that a token file refuses.
+Some of these rules are not yours to choose. The file format, the design tool and the programming language each allow some characters and refuse others. Emojis are the biggest offenders for breaking code. Brackets, slashes and colons can cause trouble too, because code uses them for other jobs. [Token name](token-name.md) lists the few that a token file refuses.
 
 ### Example
 

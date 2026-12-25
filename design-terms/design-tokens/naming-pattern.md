@@ -64,10 +64,10 @@ Here it is filled in: `action.button.neutral.strong.hover.root.background-color`
 | `component` | Which component? | `button` |
 | `variation` | Which version of it? | `neutral.strong` |
 | `condition` | In which state? | `hover` |
-| `child-element` | Which part of the component? | `root` |
+| `child-element` | Which part of the component, in its [anatomy](../design-systems/component-anatomy.md)? | `root` |
 | `property` | Which CSS property? CSS is the language that styles web pages | `background-color` |
 
-A part can take more than one word, the way `variation` does here. A part can also be left out when it does not apply. `action.button.root.border-radius` has no variation and no condition, because every button in the system has the same rounded corners. If your team would rather fill every place in every name, that works too. Write down which one you chose, and do it the same way each time.
+A part can take more than one word, the way `variation` does here, with a period between them. A part can also be left out when it does not apply. `action.button.root.border-radius` has no variation and no condition, because every button in the system has the same rounded corners. If your team would rather fill every place in every name, that works too. Write down which one you chose, and do it the same way each time.
 
 Now move one word: `action.button.hover.neutral.strong.root.background-color`. The words are the right words, and the name is still written the right way. Only the pattern is broken.
 
@@ -91,7 +91,7 @@ Keeping one pattern for every kind of token as the system grows. While a system 
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
+[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Design tokens](./)
 
 ### Further reading
 
