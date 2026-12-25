@@ -4,7 +4,8 @@
 **Last updated:** 2026-12-25
 
 ### What we learned:
-Every entry is listed once in `SUMMARY.md`, under the section for its subject, such as Typography or Font terms.
+Every entry is listed once in `SUMMARY.md`, nearly all under the section for their subject, such as Typography or Font terms.
+Three topic overviews are listed under "Browse by topic".
 Inside a section the sidebar is one flat list, and the headings that group the terms are on the section's landing page.
 Claude proposed the flat list for Typography and Sam decided it on 2026-12-24; the sections drawn since follow it.
 The A to Z list in 0008 was taken out earlier, step by step, as Sam reorganized the site in GitBook between June and August 2026.

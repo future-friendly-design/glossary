@@ -27,4 +27,4 @@ Use the exception sparingly, only when a term genuinely carries multiple indepen
 The custom sections should still read in voice and gloss their jargon like any other beat.
 
 ### Documented in:
-`terms/mark.md` (exemplar); `glossary-canonical-entry-format.md`; the `glossary-entry` authoring standard.
+No entry at present; `glossary-canonical-entry-format.md`; the `glossary-entry` authoring standard.

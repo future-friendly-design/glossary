@@ -19,4 +19,4 @@ A page still explains an unfamiliar word in a few words where it appears, even i
 Gaps in what the glossary covers are expected, and a missing language is not a reason to put its facts on another page.
 
 ### Documented in:
-This record; [0018](0018-links-between-entries-go-both-ways.md) for how links work; CONTRIBUTING.md (writing rules).
+This record; [0018](0018-links-between-entries-go-both-ways.md) for how links work.

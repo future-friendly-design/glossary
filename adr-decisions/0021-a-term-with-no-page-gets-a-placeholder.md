@@ -5,8 +5,8 @@
 
 ### What we learned:
 When a new entry relies on a term with no page yet, we make a short placeholder page for it and link to that.
-Sam decided this on 2026-12-24: "You can always create the stub pages which ends up being a to-do list of whats next."
-Two alternatives were rejected: leaving the word as plain text until the entry is written, and avoiding the term.
+Sam suggested this on 2026-12-24, asked whether a tag has to be a term with a page: "You can always create the stub pages which ends up being a to-do list of whats next."
+She then asked for every mention of those terms to be linked at once, not left until the entries are written, because later it might be forgotten.
 
 ### Why it matters:
 Links to the term are made while the pages are being written, so nobody has to come back and find every mention later.
@@ -14,6 +14,7 @@ The placeholders are also the list of what to write next.
 
 ### Implementation notes:
 A placeholder has `status: drafted`, the summary "Entry in progress." and a note that the entry is being written.
+Add its path to `UNFINISHED` in `scripts/check_glossary.py`, or the check fails on the missing sections; take it out when the entry is written.
 It is listed in `SUMMARY.md` and on its section's landing page like any other entry, and has a "Related terms and mentions" section as soon as a page links to it.
 Someone contributing from outside does not have to make one; naming the missing term in the pull request is enough.
 A placeholder says nothing about the term's meaning, so nobody can mistake it for a definition.

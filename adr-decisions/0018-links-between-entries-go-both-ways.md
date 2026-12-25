@@ -11,7 +11,7 @@ Two alternatives were rejected: linking back only when the other page states a f
 
 ### Why it matters:
 The glossary works as a graph, and a page nothing links to is hard to find, however good it is.
-When the Typography section was first merged its own links were complete, and 263 links back to it were missing on 58 other pages.
+When the Typography section was first merged its own links were complete, but about 260 links back to it were missing on other pages.
 
 ### Implementation notes:
 A new entry is not finished until pages that already mention its term link to it.
