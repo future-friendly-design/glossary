@@ -49,7 +49,7 @@ Names for the parts connect three things.
 * **The code.** Developers have names for the parts too. When the two match, nobody has to translate.
 * **The [design tokens](../design-token.md).** A token is a named design decision, and a token made for one component often says which part it is for. In `action.button.neutral.strong.rest.label.color`, `label` is the part.
 
-Knowing the parts also tells you which decisions are possible. Text can have a colour and a [font](../../programming-terms/fonts/font.md). A container can have a background, a border and spacing. Neither can take everything.
+Knowing the parts also tells you which decisions are possible. Text can have a colour and a [font](../../programming-terms/fonts/font.md). A container can have a background, a border and [spacing](../design-tokens/spacing.md). Neither can take everything.
 
 ### Example
 
@@ -87,7 +87,7 @@ Listing the styling when you were asked for the parts. "Colour, spacing, border,
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Design systems](./)
 
 ### Further reading
 

@@ -3,7 +3,6 @@ term: Scale
 slug: scale
 aliases:
   - token scale
-  - ramp
   - palette
 tags:
   - design-token
@@ -40,11 +39,11 @@ A progressional relationship means there is an order you move through step by st
 
 ### Why it matters in design systems
 
-A scale narrows endless choices down to a shortlist. Every spacing value and every blue is possible, and you pick a few that work together, with enough space between them that you can create some rules. With spacing, that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
+A scale narrows endless choices down to a shortlist. Every spacing value and every blue is possible, and you pick a few that work together, with enough space between them that you can create some rules. With [spacing](spacing.md), that is what gives a layout its visual rhythm, a regular, repeated pattern of space.
 
 In a user interface, you need tighter shifts between small numbers. As things get larger, you can take bigger steps between the spots on the scale.
 
-A colour scale is a set of options, so it sits with the [option tokens](option-token.md). Each step is an option you can choose from.<sup>1</sup>
+A [colour scale](colour-ramp.md) is a set of options, so it sits with the [option tokens](option-token.md). Each step is an option you can choose from.<sup>1</sup>
 
 You can name the steps with numbers or with t-shirt sizes (`sm`, `md`, `lg`). Agree which way the numbers run, for example that `1` is always the smallest and it gets bigger from there, and keep it consistent. Headings run the other way: `H1` is bigger than `H2`. That makes sense if you have worked with web pages or text documents for ages. Other people may not know it, so tell them which way each scale runs.
 
@@ -111,7 +110,7 @@ Adding steps that are nearly the same. If one spacing step is 72 pixels and the 
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
 
 ### Further reading
 

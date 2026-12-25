@@ -96,6 +96,28 @@ Token flattening is when developers remove the groups from token names as they t
 
 
 
+#### What tokens describe
+
+These are some of the design decisions that tokens hold.
+
+[**Colour ramp**](colour-ramp.md)
+
+A colour ramp is a scale for one hue, such as blue, narrowed down to a short list of steps you have to choose from.
+
+[**Elevation**](elevation.md)
+
+Elevation is how far something looks lifted off the page, or pressed into it.
+
+[**Spacing**](spacing.md)
+
+Spacing is the empty space between things on a page, and around the things inside a container.
+
+[**Breakpoint**](breakpoint.md)
+
+A breakpoint is the width at which a design changes to suit a smaller or larger screen.
+
+
+
 #### From the Design systems section
 
 These terms live in the [Design systems](../design-systems/) section, and the pages above lean on them.

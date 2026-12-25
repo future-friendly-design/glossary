@@ -33,7 +33,7 @@ A [design token](../design-token.md) expresses a design decision in a common lan
 
 ### Why it matters in design systems
 
-There are more colours, sizes and [fonts](../../programming-terms/fonts/font.md) in the world than any product could use. You could think of every blue there is, in the whole colour space, as a primitive. A numeric [scale](scale.md), such as blue from step 1 to step 12, is a shortlist of those. You narrow them down a little bit and call this colour scale the primitives that you have to choose from.
+There are more colours, sizes and [fonts](../../programming-terms/fonts/font.md) in the world than any product could use. You could think of every blue there is, in the whole colour space, as a primitive. A numeric [scale](scale.md), such as blue from step 1 to step 12, is a shortlist of those. You narrow them down a little bit and call this [colour scale](colour-ramp.md) the primitives that you have to choose from.
 
 When you work on a project, these are the options you have to choose from.<sup>1</sup> They are not yet a choice about where anything goes. An option token does not describe an intended use. It only says that this value is available. Choosing what a value is for happens in the next tier.
 
@@ -49,7 +49,7 @@ These come from Future Friendly UI, Sam Gordashko's design system.
 | ---------------------- | --------- | ------------------------------------------------- |
 | `colors.light.gray.12` | `#202020` | Colours, the light palette, grey, step 12         |
 | `colors.dark.gray.12`  | `#eeeeee` | Colours, the dark palette, grey, step 12          |
-| `spacing.dynamic.2`    | `0.5rem`  | Spacing, the set that grows with text size, step 2 |
+| `spacing.dynamic.2`    | `0.5rem`  | [Spacing](spacing.md), the set that grows with text size, step 2 |
 
 `#202020` is a hex code, a short way of writing a colour for screens. It is a very dark grey, and `#eeeeee` is a very light one. A `rem` is a unit based on the reader's base text size, so `0.5rem` is half of that size.
 
@@ -75,7 +75,7 @@ Applying an option token straight to a design. It is easy to do, because the col
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Scale](scale.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+[Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Scale](scale.md) · [Scoping](../design-systems/scoping.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
 
 ### Further reading
 
