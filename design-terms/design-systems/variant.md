@@ -60,7 +60,7 @@ Figma: variant · Penpot: variant, also defined as one unique combination of val
 
 Two other uses are easy to mix up with this one.
 
-* **Variation** is the idea, and variant is what a design tool calls the item in the set. A variation is an alternate configuration of a component for a specific use case, such as a button for deleting things. In Figma, that one variation can be several variants, one for each state. It can also be a [separate component of the same family](sibling-component.md), and then it is not a variant any more.
+* **Variation** is the idea, and variant is what a design tool calls the item in the set. A variation is an alternate configuration of a component for a specific use case, such as a button for deleting things. In Figma, that one variation can be several variants, one for each [state](interaction-state.md). It can also be a [separate component of the same family](sibling-component.md), and then it is not a variant any more.
 * **`variant` in code** is often the name of a single property. In Material UI, a library of ready-made components for developers who use React, a common way of building interfaces, `variant` on a button only chooses between `text`, `contained` and `outlined`.<sup>5</sup> In Figma's sense, that is one property with three values.
 
 A variant is not a [Figma variable](../figma-variable.md) either. A variable stores a value, such as a colour. A variant is a version of a component.
@@ -79,7 +79,7 @@ Naming a property "variant". A developer asks for the name used in code, so the 
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Design systems](./)
+[Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Design systems](./)
 
 ### Further reading
 
