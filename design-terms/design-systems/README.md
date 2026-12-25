@@ -46,7 +46,7 @@ A variant is one combination of a component's property values, such as a strong 
 
 [**Slot**](slot.md)
 
-A slot is a placeholder box inside a component where you can put whatever you need to.
+A slot is a placeholder box inside a component where you can put whatever you need.
 
 [**Component library**](component-library.md)
 

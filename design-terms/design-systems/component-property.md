@@ -41,17 +41,17 @@ license: CC-BY-4.0
 
 A component property is something you are allowed to change on a component, such as its size, its label or whether it shows an icon.
 
-Each property has a name, such as `emphasis`, and a value, such as `strong`. The person who builds the [component](../component.md) sets the properties up on the [main component](main-component.md), the original that every copy is linked to. The people who use it change the values on an [instance](instance.md), which is one of those copies.
+Each property has a name, such as `emphasis` (how much something stands out), and a value, such as `strong`. The person who builds the [component](../component.md) sets the properties up on the [main component](main-component.md), the original that every copy is linked to. The people who use it change the values on an [instance](instance.md), which is one of those copies.
 
 ### Why it matters in design systems
 
-A washing machine has a few buttons and dials on the front, and you never have to open it to wash your clothes. Component properties do that for a component. Everything you are meant to change is in one place, and you don't need to dig through the layers to find it.
+A washing machine has a few dials on the front, and you never have to open it to wash your clothes. Component properties do that for a component. Everything you are meant to change is in one place, and you don't need to dig through the layers, the named pieces in a design file, to find it.
 
-The names matter as much as the choices. The way we name components, their properties and their layers is what we share with developers, with machines and with agents, which are software that does tasks for you. When the property in the design file and the one in code have the same name, nobody has to translate. When they differ, write down which one matches which.
+The names matter as much as the choices. The way we name components, their properties and their layers is what we share with developers, and with the AI agents that read our files. When the property in the design file and the one in code have the same name, nobody has to translate. When they differ, write down which one matches which.
 
 ### Example
 
-These are some of the properties of `button-neutral` in Future Friendly UI, Sam Gordashko's [design system](../design-system.md). Figma has five types of property,<sup>1</sup> and this button uses all of them.
+These are some of the properties of `button-neutral` in Future Friendly UI, Sam Gordashko's [design system](../design-system.md). In Figma, component properties come in different types.<sup>1</sup> There are five at the moment, and this button uses all of them.
 
 | Type | What it lets you change | In this button |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ Look at how the names work together. The layer that holds the text is called `la
 
 Figma: component property. People often say "prop" for short. **Props** is also the word in code. In React, a common way of building interfaces, props are described as "knobs" that you can adjust.<sup>2</sup>
 
-The two do not always match one to one. A property such as hover may exist only in the design file, because in code the browser already knows when someone is pointing at the button. A prop in code may have nothing to see, so it has no property in the design file.
+The two do not always match one to one. A value such as `hover` may be something you choose only in the design file, because in code the browser already knows when someone is pointing at the button. A prop in code may change nothing you can see, so the design file may leave it out.
 
 A component property is not a CSS property. CSS, the code that styles web pages, has properties such as `color`, and each one controls a single part of how something looks.
 
