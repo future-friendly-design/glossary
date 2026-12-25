@@ -50,7 +50,7 @@ A container is a box that holds other things, such as a card or a button. In a [
 
 Look at a card with a title, a line of text and a button. You know the title belongs to the text because they sit close together. When things are placed close together, people assume they are related.<sup>1</sup> Space does that work without a line or a colour.
 
-Spacing also gives things enough room that you can understand what is going on as you look at them. When the same few amounts come back again and again, the page has a visual rhythm, much like a beat in music.
+Spacing also gives things enough room that you can understand what is going on as you look at them. When the same few amounts come back again and again, the page has a steady rhythm.
 
 There are three kinds to know.
 
@@ -58,9 +58,11 @@ There are three kinds to know.
 | --- | --- |
 | Gap | Between the items in a container<sup>2</sup> |
 | Padding | Inside a container, between its edge and its content<sup>3</sup> |
-| Margin | Outside something, between it and what is next to it |
+| Margin | Outside something, between it and what is next to it<sup>4</sup> |
 
-In CSS, the code that styles web pages, all three exist. In Figma's auto layout, the feature that arranges layers for you, you set the gap and the padding on the container.
+In CSS, the code that styles web pages, all three exist. In Figma's auto layout, the feature that arranges layers for you, you set the gap and the padding on the container.<sup>5</sup> There is no margin, so designers add padding to a container instead. If you do that, you can still name the token `margin`, so developers know what you mean.
+
+These kinds add up. If a [component](../component.md), a reusable piece of an interface, has padding built into it, that space is added to the gap around it, and things can end up further apart than you planned.
 
 ### Example
 
@@ -72,23 +74,23 @@ This is the space inside a text input from Future Friendly UI, Sam Gordashko's d
 | `form.input.input-group.padding-block` | `dimension.space.dynamic.half` | `0.125rem` (2px) |
 | `form.input.input-group.gap` | `dimension.space.dynamic.sm` | `0.5rem` (8px) |
 
-`input-group` is the box that holds the text and any icons. `padding-inline` is the space at the start and end of the line of text, `padding-block` is the space above and below it, and `gap` is the space between the text and an icon. The pixels in brackets are at the usual text size of 16px.
+`input-group` is the box that holds the text and any icons. In English, `padding-inline` is the space on the left and right of the text, and `padding-block` is the space above and below it. `gap` is the space between the text and an icon. The pixels in brackets are at the usual text size of 16px.
 
-`dynamic` means the space is measured in `rem`, a unit that grows with the text size a reader has set. The same scale also exists as `dimension.space.fixed`, measured in pixels, which stays the same. Use the first for space around text, so the space grows with the words. Use the second for things that should never change size, such as a hairline gap.
+`dynamic` means the space is measured in `rem`, a unit that grows with the text size a reader has set. The same scale also exists as `dimension.space.fixed`, measured in pixels, which stays the same. Use the first for space around text, so the space grows with the words. Use the second for things that should never change size, such as a gap of one pixel.
 
 ### Also called
 
-Designers also say white space or whitespace. White space does not have to be white. It is any empty area. In token files, the [token type](token-type.md), the kind of value a token holds, is `dimension`, which is an amount of distance in one direction.<sup>4</sup>
+Designers also say white space or whitespace. White space does not have to be white. It is any empty area. In token files, the [token type](token-type.md), the kind of value a token holds, is `dimension`, which is an amount of distance in one direction.<sup>6</sup>
 
 ### Common mistake
 
-Naming the sides left and right. The start of a line is not always on the left.<sup>5</sup> Arabic and Hebrew are written from right to left, so space made for the left of a word ends up on the wrong side when the page is [localized](../../programming-terms/internationalization-and-localization/localization.md), which means adapted for a language and place. Say start and end, or `inline` and `block` as CSS does, and the space follows the [text direction](../../language-terms/writing-systems-and-scripts/text-direction.md).<sup>6</sup>
+Naming the sides left and right. The start of a line is not always on the left.<sup>7</sup> Arabic and Hebrew are written from right to left, so space made for the left of a word ends up on the wrong side when the page is [localized](../../programming-terms/internationalization-and-localization/localization.md), which means adapted for a language and place. Say start and end, or `inline` and `block` as CSS does, and the space follows the [text direction](../../language-terms/writing-systems-and-scripts/text-direction.md).<sup>8</sup>
 
 ### In practice
 
-* **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. Four, 8, 12, 16 and 24 pixels cover most small spaces, and you can take bigger steps as things get larger.
+* **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. You might start with 4, 8, 12, 16 and 24 pixels, and take bigger steps as things get larger.
 * **Start with one scale for everything.** You don't have to make separate spacing for pages and for components. If designers need help choosing, give them a small range of decision tokens for small things and another for large things.
-* **Leave room to press.** WCAG 2.2, the accessibility guidelines for the web, require a target such as a button to be at least 24 by 24 CSS pixels at level AA. A smaller one can still pass if there is enough space around it.<sup>7</sup>
+* **Leave room to press.** WCAG 2.2, the accessibility guidelines for the web, require a target such as a button to be at least 24 by 24 CSS pixels, the pixels used in web code, at level AA. There are some exceptions. One is that a smaller target can pass if there is enough space around it.<sup>9</sup>
 
 ***
 
@@ -106,8 +108,10 @@ Naming the sides left and right. The start of a line is not always on the left.<
 
 1. "elements that are placed close to one another are assumed to be related." - Spacing, Atlassian Design System [https://atlassian.design/foundations/spacing](https://atlassian.design/foundations/spacing)
 2. "The gap CSS shorthand property sets the gaps (also called gutters) between rows and columns on multi-column, flex, and grid containers." - gap, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap)
-3. "Padding is the empty or white space between the edge of a parent auto layout frame and its objects." - Guide to auto layout in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma)
-4. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, 8.2 Dimension [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
-5. "The start of a line is not always the left side of a line." - CSS logical properties and values, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)
-6. "The padding-inline CSS shorthand property defines the logical inline start and end padding of an element, which maps to physical padding properties depending on the element's writing mode, directionality, and text orientation." - padding-inline, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline)
-7. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when:" and "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target;" - Web Content Accessibility Guidelines (WCAG) 2.2, 2.5.8 Target Size (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
+3. "The padding area, bounded by the padding edge, extends the content area to include the element's padding." - Introduction to the CSS box model, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Introduction](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Introduction)
+4. "The margin area, bounded by the margin edge, extends the border area to include an empty area used to separate the element from its neighbors." - Introduction to the CSS box model, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Introduction](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Introduction)
+5. "Set padding and gap" and "Padding is the empty or white space between the edge of a parent auto layout frame and its objects." - Guide to auto layout in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma)
+6. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, 8.2 Dimension [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
+7. "The start of a line is not always the left side of a line." - CSS logical properties and values, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)
+8. "The padding-inline CSS shorthand property defines the logical inline start and end padding of an element, which maps to physical padding properties depending on the element's writing mode, directionality, and text orientation." - padding-inline, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline)
+9. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when:" and "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target;" - Web Content Accessibility Guidelines (WCAG) 2.2, 2.5.8 Target Size (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
