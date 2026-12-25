@@ -40,7 +40,7 @@ An extended collection is a variable collection in Figma that keeps its connecti
 
 A [variable collection](variable-collection.md) is a group of related [variables](../figma-variable.md), named values you can reuse. When you extend a collection, the new one starts with everything the parent has. A value you change is called an override. Everything you leave alone keeps following the parent.<sup>1</sup>
 
-You can only use it on some Figma plans. On 25 December 2026, those were Enterprise, Education (K-12) and Government.<sup>2</sup>
+You can only use it on some Figma plans. On 25 December 2026, Figma's help page listed Enterprise, Education (K-12) and Government.<sup>2</sup>
 
 ### Why it matters in design systems
 
@@ -48,7 +48,7 @@ Imagine a company with ten brands that share one [design system](../design-syste
 
 One way to do this is with [modes](mode.md), sets of values you can switch between. Give each brand a mode in one collection, and it works. The trouble is that everybody sees everything. Someone who only ever works on brand A still has to scroll past the other nine.
 
-With extended collections, each brand gets a collection of its own. The people on brand A see brand A. When the shared grey changes in the parent, all ten brands get the new grey, and each keeps its own brand colour.
+With extended collections, each brand gets a collection of its own. The people on brand A only need to look at brand A's. When the shared grey changes in the parent, all ten brands get the new grey, and each keeps its own brand colour.
 
 ### Example
 
@@ -67,14 +67,14 @@ Figma's help pages say extended collection, and its developer documentation says
 
 ### Common mistake
 
-Trying to add something new to an extended collection. The names, the modes and the order all come from the parent, and you cannot add a variable or a mode of your own.<sup>4</sup> If Brand B needs a variable that Brand A doesn't have, it has to be added to the parent, and then every brand gets it. So work out what all the brands have in common before you decide which collection is the parent.
+Trying to add something new to an extended collection. The names, the modes and the order all come from the parent, and you cannot add a variable or a mode of your own. You can't change a variable's description or its [scoping](scoping.md) either, the setting that limits where it shows up.<sup>4</sup> If Brand B needs a variable that Brand A doesn't have, it has to be added to the parent, and then every brand gets it. So work out what all the brands have in common before you decide which collection is the parent.
 
 ### In practice
 
-* **Check your plan first.** If your company is not on one of those plans, use modes. Many teams do, and it is a good way to work.
+* **Check your plan first.** If your company is not on one of those plans, you can use modes. Check how many you can have, because the number depends on your plan. On 25 December 2026 it was up to 10 in each collection on Professional and up to 20 on Organization.<sup>5</sup>
 * **Compare how much really changes.** If a second brand only has a different colour, extending fits well. If nearly every value is different, there is not much left to follow, and a separate collection may be easier to understand.
-* **Watch colours that are partly see-through.** In an override, a colour and its opacity count as one value. If you change only the opacity, that variable stops following the parent's colour as well.<sup>5</sup>
-* **Plan the move.** If your brands are already set up as modes, moving them clears the modes that were set on your designs, and they have to be chosen again.<sup>6</sup> Pick a quiet week and tell the people who use the library.
+* **Watch colours that are partly see-through.** In an override, a colour and its opacity count as one value. If you change only the opacity, that variable stops following the parent's colour as well.<sup>6</sup>
+* **Plan the move.** If your brands are already set up as modes, moving them clears the modes that were set on your designs once people accept the library update, and they have to be chosen again.<sup>7</sup> Pick a quiet week and tell the people who use the library.
 
 ***
 
@@ -93,5 +93,6 @@ Trying to add something new to an extended collection. The names, the modes and 
 2. "Education (K-12), Government, and Enterprise plans" - Extend a variable collection, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
 3. "click Reset change to revert the override back to the parent collection’s values." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
 4. "You cannot add additional variables or modes, or change a variable’s description or scope from an extended collection." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
-5. "For color variables, the color value and opacity are considered a single entity when it comes to overrides in extended collections." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
-6. "Accepting the library updates will remove any previously set variable modes from your designs." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
+5. "Up to 10 modes per collection" and "Up to 20 modes per collection" - Figma plans and features, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/360040328273-Figma-plans-and-features](https://help.figma.com/hc/en-us/articles/360040328273-Figma-plans-and-features)
+6. "For color variables, the color value and opacity are considered a single entity when it comes to overrides in extended collections." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
+7. "Accepting the library updates will remove any previously set variable modes from your designs." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
