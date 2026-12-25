@@ -35,7 +35,7 @@ tags:
 
 Reordering is a step in displaying text in which software shows some symbols in a different order from the order they are stored in.<sup>1</sup>
 
-Reordering is one part of [text shaping](text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](shaping-engine.md), the software that does this job, does the reordering by rules it holds for each [script](../../language-terms/writing-systems-and-scripts/script.md).<sup>2</sup> The instructions in the font do not do it.<sup>3</sup>
+Reordering is one part of [text shaping](text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](shaping-engine.md), the software that does this job, does the reordering by rules it holds for each [script](../../language-terms/writing-systems-and-scripts/script.md).<sup>2</sup> The instructions in an OpenType font do not do it.<sup>3</sup>
 
 The stored order is usually the order in which the text is typed and spoken.<sup>4</sup> For example, the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) syllable कि (ki) is stored as the consonant क followed by a vowel mark, but the vowel mark appears first, on the left.<sup>5</sup>
 
@@ -58,7 +58,7 @@ Whether a script reorders has to be checked one script at a time. This glossary 
 
 The Thai row is there on purpose. Thai is a relative of the other two scripts, and it handles its left-side vowels in a different way from them.<sup>12</sup> Other relatives differ again: Telugu and Kannada have no vowel mark that is written on the left at all.<sup>13</sup> So a rule you have learned for one script cannot be carried over to the scripts related to it.
 
-In Devanagari and Tamil, reordering is not stored in the font. A [font](../fonts/font.md) is a file of shapes, called [glyphs](../fonts/glyph.md), together with instructions for swapping those glyphs and placing them. Changing the order is a different kind of work. It is done by the shaping engine, the software that chooses and places a font's glyphs, using rules it holds for each script.<sup>14</sup> A Devanagari font in the [OpenType](../fonts/opentype.md) format is expected to leave the order alone: its instructions are written for glyphs that are already in the order they appear in, and instructions for reordering do not belong in it.<sup>15</sup>
+In Devanagari and Tamil, reordering is not stored in an OpenType font. A [font](../fonts/font.md) is a file of shapes, called [glyphs](../fonts/glyph.md), together with instructions for swapping those glyphs and placing them. Changing the order is a different kind of work. It is done by the shaping engine, the software that chooses and places a font's glyphs, using rules it holds for each script.<sup>14</sup> A Devanagari font in the [OpenType](../fonts/opentype.md) format is expected to leave the order alone: its instructions are written for glyphs that are already in the order they appear in, and instructions for reordering do not belong in it.<sup>15</sup>
 
 This explains a failure that looks like a font problem and is not one. If the vowel mark in कि appears on the right of the consonant, changing the font will not help. The text has passed through a tool that did not shape it.
 
