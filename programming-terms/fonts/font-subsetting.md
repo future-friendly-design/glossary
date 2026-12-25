@@ -18,7 +18,7 @@ contributors:
   - sam-gordashko
 further_reading:
   - title: unicode-range (MDN)
-    url: https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/unicode-range
+    url: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/unicode-range
     type: code
   - title: Incremental Font Transfer (W3C)
     url: https://www.w3.org/TR/IFT/
@@ -74,7 +74,7 @@ Both failures are invisible to the team that caused them, because the team's own
 
 ### Further reading
 
-* Code & specs: [unicode-range (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/unicode-range)
+* Code & specs: [unicode-range (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/unicode-range)
 * Foundations: [Incremental Font Transfer (W3C)](https://www.w3.org/TR/IFT/)
 
 ### Sources
@@ -82,7 +82,7 @@ Both failures are invisible to the team that caused them, because the team's own
 1. "A font subset is a modified version of a font file" "that contains only the data needed to render a subset of: the code points, layout features, and design-variation space" - Incremental Font Transfer, W3C Candidate Recommendation Draft, section 3.1 [https://www.w3.org/TR/IFT/#font-subset-dfn](https://www.w3.org/TR/IFT/#font-subset-dfn)
 2. "A font subsetter produces a font subset from an input font based on a desired font subset definition" - Incremental Font Transfer, W3C Candidate Recommendation Draft, section 7.1 [https://www.w3.org/TR/IFT/#encoding-considerations](https://www.w3.org/TR/IFT/#encoding-considerations)
 3. "For example, a font which supports Latin, Greek, and Cyrillic can be split into three subsets; typically only one will be downloaded. Google Fonts uses this approach extensively" - Progressive Font Enrichment: Evaluation Report, W3C Working Group Note, section 2.5 [https://www.w3.org/TR/PFE-evaluation/](https://www.w3.org/TR/PFE-evaluation/)
-4. "If the page doesn't use any character in this range, the font is not downloaded; if it uses at least one, the whole font is downloaded" - unicode-range, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/unicode-range](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/unicode-range)
+4. "If the page doesn't use any character in this range, the font is not downloaded; if it uses at least one, the whole font is downloaded" - unicode-range, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/unicode-range](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/unicode-range)
 5. "User agents must not download or use the font for codepoints outside this set" - CSS Fonts Module Level 3, W3C Recommendation, section 4.5 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 6. "If no matching face exists or the matched face does not contain a glyph for the character to be rendered, the next family name is selected and the previous three steps repeated" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 7. "Specify (=), add to (+=) or exclude from (-=) the comma-separated set of OpenType layout feature tags that will be preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)

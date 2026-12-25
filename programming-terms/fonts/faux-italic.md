@@ -63,7 +63,7 @@ A [design system](../../design-terms/design-system.md) usually writes the Englis
 
 ### Common mistake
 
-Thinking italic and slanted are the same thing. Type has two words for leaning text. Italic is the redrawn, handwriting-like style, and oblique is the regular shapes sloped.<sup>16</sup> A faux italic is always an oblique, whatever the menu calls it. This matters when choosing a [typeface](typeface.md). Some families have a real italic, some have a drawn oblique, and some have neither. A browser, and some design tools, will still show an "italic" for a family with neither, made by the software, and nothing on screen says so. Check the list of font files, not the preview.
+Thinking italic and slanted are the same thing. Type has two words for leaning text. Italic is the redrawn, handwriting-like style, and oblique is the regular shapes sloped.<sup>16</sup> A faux italic is always an oblique, whatever the menu calls it. This matters when choosing a [typeface](typeface.md). Some families have a real italic, some have a drawn oblique, and some have neither. A browser will still show an "italic" for a family with neither, made by the software, and nothing on screen says so. Check the list of font files, not the preview.
 
 ### In practice
 

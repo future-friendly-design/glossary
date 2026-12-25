@@ -66,7 +66,7 @@ Inside the font, a feature points to instructions kept in two places. [GSUB](gsu
 
 Designers meet features in two places. In a design tool they are the switches described above. In Figma, they are on the Details tab of the Type menu, and a feature the font does not have is greyed out.<sup>16</sup> On the web they are set in CSS, the code that styles web pages, and CSS offers two routes. One is a set of settings with plain names, such as `font-variant-numeric: tabular-nums` for tabular figures.<sup>17</sup> The other is `font-feature-settings`, which takes raw tags like `"tnum"` and is meant for the rare feature that has no plain-named setting.<sup>18</sup>
 
-Whichever route you use, a feature can only do something if the font has it. Ask for tabular figures from a font without them and the web shows the text as if you had not asked. No error appears.<sup>19</sup> Small caps are the exception. When the font has none, a browser makes its own by shrinking capital letters.<sup>20</sup> That matters most in a product with several [languages](../../language-terms/linguistics/language.md), where each script is usually shown in a different font and each font has its own list of features.
+Whichever route you use, a feature can only do something if the font has it. Ask for tabular figures from a font without them and the web shows the text as if you had not asked. No error appears.<sup>19</sup> Small caps are one exception. When the font has none, a browser makes its own by shrinking capital letters.<sup>20</sup> That matters most in a product with several [languages](../../language-terms/linguistics/language.md), where each script is usually shown in a different font and each font has its own list of features.
 
 ### Common mistake
 

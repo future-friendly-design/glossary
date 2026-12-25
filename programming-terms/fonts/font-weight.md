@@ -22,7 +22,7 @@ contributors:
   - sam-gordashko
 further_reading:
   - title: font-weight (MDN)
-    url: https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight
+    url: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-weight
     type: code
   - title: Explore text properties (Figma Learn)
     url: >-
@@ -100,7 +100,7 @@ Figma: the style menu in the Typography section, which has no label of its own o
 
 ### Further reading
 
-* Code & specs: [font-weight (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight)
+* Code & specs: [font-weight (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-weight)
 * Design tools: [Explore text properties (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 
 ### Sources

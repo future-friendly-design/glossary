@@ -39,7 +39,7 @@ Tofu is what you see when every [font](font.md) available, the files that hold t
 
 For example, the Amharic greeting ሰላም ("selam", "peace") is written with three [characters](../text-in-software/character.md) of [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). On a device with no font for Ethiopic, the same word appears as three empty boxes, as in the image below.
 
-<figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a Latin-script font that has none, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a font that has none, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
 
 ### Why it matters in design systems
 
