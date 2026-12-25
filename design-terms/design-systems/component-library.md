@@ -51,7 +51,7 @@ Two things decide how well it works.
 * **The two sides match.** When a screen is made with components that also exist in code, a developer can recognize them and build it quickly. When a component exists on one side only, someone finds out late.
 * **People can find what they need.** A library is for the people who use it, not only for those who build it. Put the finished components where people look first, and keep the small internal pieces out of the way. Add the other names people might search for in the component's description, so a search for "pill" can find the component your team calls a chip, a small rounded label.
 
-Publishing is a step of its own. In Figma, a change to a published component reaches other files only after you publish it again,<sup>1</sup> and the people who use the library can then accept or ignore the update.<sup>2</sup> That is why a [breaking change](../breaking-change.md), an update that makes other people fix their work by hand, needs a warning before it goes out.
+Publishing is a step of its own. In Figma, a change to a published component reaches other files only after you publish it again,<sup>1</sup> and the people who use the library can then accept or ignore the update.<sup>2</sup> That is why a [breaking change](../breaking-change.md), an update that other people have to fix in the code or in their designs, needs a warning before it goes out.
 
 ### Example
 
