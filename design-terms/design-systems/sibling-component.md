@@ -52,7 +52,7 @@ The split is mostly for the design tool. In code, the whole family may be one co
 
 ### Example
 
-In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), there are two fields for choosing from a list that come without a label, `select-standard` and `select-subtle`. They do the same job. The first always shows its box, which suits a panel full of settings. The second shows its box only when you point at it, which suits a toolbar. A designer picks one for the place it will be in, and doesn't swap them later.
+In Future Friendly UI, Sam Gordashko's [design system](../design-system.md), there are two fields for choosing from a list that come without a label, `select-standard` and `select-subtle`. They do the same job. The first always shows its box, which suits a panel full of settings. The second stays plain until you point at it or open it, which suits a toolbar. A designer picks one for the place it will be in, and doesn't swap them later.
 
 The icon-only button is a sibling of the button with a label. It has different parts inside, because there are no words to show. In code, the two are one button, and they share the same colours.
 
@@ -75,7 +75,7 @@ Splitting things that belong together. The resting look and the hover look of a 
 
 ### Related terms and mentions
 
-[Component library](component-library.md) · [Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design system](../design-system.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
+[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
 
 ### Further reading
 
