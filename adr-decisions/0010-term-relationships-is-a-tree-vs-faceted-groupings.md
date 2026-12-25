@@ -1,6 +1,6 @@
 # 0010. Term relationships: Parent/Child is the nesting hierarchy; Groupings are faceted views
 
-**Status:** Accepted for how terms relate; the tracker it describes is parked, see [0023](0023-the-airtable-tracker-is-frozen.md)
+**Status:** Accepted for how terms relate; the tracker it describes is parked, see [0023](0023-the-airtable-tracker-is-frozen.md), and the parent moves to a field on each entry, see [0027](0027-entries-say-how-they-connect.md)
 **Last updated:** 2026-12-25
 
 > Revision note: this record originally defined Parent/Child as a strict "is-a" taxonomy. We broadened it to "nested under" (broader/narrower) because strict is-a kept blocking legitimate nestings: a reference source like Ethnologue is not "a kind of language", but it clearly belongs nested under the Language domain. The two-structure decision (one hierarchy in Parent/Child, facets in Groupings) is unchanged; only the meaning of the hierarchy edge is broadened.
