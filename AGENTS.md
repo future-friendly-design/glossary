@@ -65,11 +65,24 @@ One malformed file fails the entire sync, not just that page.
 - The entry has its Definition, Related terms and mentions, Further reading and Sources sections.
 - Every entry it links to lists it under "Related terms and mentions", and it lists them.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
+- If the entry has `child_of`, it is one slug with an entry, and the parents do not loop.
+- If the entry has `contrasts_with`, each slug has an entry that lists this one back.
 - For a new section, "The categories in this release" in the root `README.md` names it, spelled as in `SUMMARY.md`.
 
 The check cannot see these, so do them by reading:
 - Other pages that already mention the new term in plain words link to it.
 - The count and list of categories in `CONTRIBUTING.md` match, when a section is added.
+
+## How terms connect: `child_of` and `contrasts_with`
+These frontmatter fields say in what way two terms are connected, so the glossary can be read as a map; see [adr-decisions/0027](adr-decisions/0027-fields-say-how-terms-connect.md).
+Both are optional, so never hold an entry back because it has none.
+- `child_of: design-token` names the one term this one is nested under: a kind of it, a part of it, or something that belongs with it.
+  Take it from what the page says, not from its folder or its `tags`: `child_of` sets the hierarchy, and `tags` only filter.
+  When two terms could be the parent, choose one, put the other in `related`, and name the choice in the pull request.
+- `contrasts_with: [theme]` lists terms that people easily mix up with this one.
+  Add it to both entries, and only when the pages say how the two differ.
+- Do not type `content_type` on an entry, because every page here is a term and a script can fill it in.
+  Do not use `covers` either; it is for guides and articles in other repos, to say which terms they teach.
 
 ## Links between entries
 - Use relative markdown links, never Obsidian-style `[[wiki-links]]` (GitBook renders those as literal text).

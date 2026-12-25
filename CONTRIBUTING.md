@@ -71,6 +71,8 @@ tool_names:                  # what tools and specs call it; leave out if there 
   figma: Line height
   css: line-height
 related: [leading, vertical-trim, measure] # peer terms, by slug
+child_of: typography         # the one term it is nested under; leave out if you are not sure
+contrasts_with: [leading]    # terms it is easily confused with; leave out if there is none
 status: drafted              # always drafted for a new entry; a maintainer changes it
 version_added: 0.1           # leave as it is
 updated: 2026-06-18          # the date you wrote it
@@ -84,6 +86,11 @@ license: CC-BY-4.0
 ```
 
 **Tags and related must be defined terms.** Both `tags` and `related` point to other entries by slug. If you want to tag or relate a term to a concept that does not yet have its own entry, note it in your pull request so it can be added rather than left dangling. Four topic tags already in use do not have their own entry yet (`writing-systems-scripts`, `shaping-layout`, `language-linguistics`, `i18n-engineering`); you can still tag a term with them. If you are not sure which tag to use, copy the tags of a similar entry in the same folder.
+
+**Two fields say how terms connect.** `related` says that two terms are connected; these say in what way. Both are optional, and an entry can be published without them.
+
+* `child_of` is the one term this one is nested under, because it is a kind of it, a part of it, or belongs with it. It is a single slug, not a list. If two terms could be the parent, choose one and put the other in `related`.
+* `contrasts_with` lists terms that people easily mix up with this one, but that mean something different. It goes both ways: when Line height lists Leading, Leading lists Line height. Another name for the same thing goes in `aliases`.
 
 ### Body
 

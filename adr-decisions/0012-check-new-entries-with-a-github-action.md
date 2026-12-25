@@ -22,6 +22,7 @@ A failing check does not block a merge by itself.
 We did not make it a required check in GitHub's branch settings, because GitBook writes straight to `main` and a required check could stop those writes; this was not tested.
 Two lists in the script hold known gaps: topic tags and one `related` slug with no entry yet.
 Remove an item when its entry is written.
+On 2026-12-25 the script also began to check the `child_of` and `contrasts_with` fields; see [0027](0027-fields-say-how-terms-connect.md).
 
 ### Documented in:
 `scripts/check_glossary.py`; `.github/workflows/check-glossary.yml`; AGENTS.md ("When you add an entry, update these too").
