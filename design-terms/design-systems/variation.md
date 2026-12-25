@@ -49,7 +49,7 @@ Ask three people for "the red button", "the delete button" and "the danger one",
 
 Without that, a [design system](../design-system.md), the set of related systems that manage a team's design decisions, collects versions that nobody can explain. A designer finds two blue buttons, can't tell them apart and makes a third.
 
-It also helps to have a word for the idea that doesn't belong to one tool. A design tool may keep all the variations of a button together in one set, or a team may split them into separate components. In code, they may be settings on one button. The variations are the same in all three.
+"Variation" also gives designers and developers one word to share. A design tool may keep all the variations of a button together in one group, or a team may split them into separate components. In code, they may be options on one button. The delete button is the same variation in all three, so everyone can talk about it by the same name.
 
 ### How teams do it
 

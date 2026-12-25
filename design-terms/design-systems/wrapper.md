@@ -41,11 +41,11 @@ In code, it can also mean something that goes around a finished [component](../c
 
 ### Why it matters in design systems
 
-Look at a form field: a label, a line of help text and a box to type in. The label and the help text belong together, so they should sit close to each other, with more space before the box. If all three share one container with one space setting, every gap is the same. Put a second container around the label and the help text, and that pair can have its own spacing. That second container is a wrapper.
+Look at a form field: a label, a line of help text and a box to type in. The label and the help text belong together, so they should sit close to each other, with more space before the box. If all three share one container, a box that holds other things, with one setting for the space between them, every gap is the same. Put a second container around the label and the help text, and that pair can have its own spacing. That second container is a wrapper.
 
 Without it, someone may move the text by hand until it looks right, and the space can be wrong again as soon as the label gets longer.
 
-Wrappers also have a cost. Each one is an extra layer, a named piece in the design file, that someone has to click through and that a developer has to understand. In a [design system](../design-system.md), the set of related systems that manage a team's design decisions, a clear name saves people from asking what that extra box is for.
+Wrappers also have a cost. Each one is an extra layer, a named piece in the design file, that someone has to click through and that a developer has to understand. So give each one a clear name, to save people from asking what the extra box is for. That matters most in a [design system](../design-system.md), the set of related systems that manage a team's design decisions, because many people open the same files.
 
 ### How teams do it
 

@@ -44,7 +44,7 @@ Scroll past the end of a list on an iPhone, and the list moves a little further 
 
 So a design made for one platform doesn't always fit another. A team that draws a button for the web and hands it to the people who build the iPhone app has left them with questions: which parts have to look the same, and which parts should follow the phone?
 
-A design system can answer that once. When it says which platforms it serves, and what may change between them, a product can feel like itself everywhere and still feel at home on each device. When it doesn't, each platform slowly gets a design of its own.
+A design system, the set of related systems that manage a team's design decisions, can answer those questions once for everyone. When it says which platforms it serves, and what may change between them, a product can feel like itself everywhere and still feel at home on each device. When it doesn't, each platform slowly gets a design of its own.
 
 ### How teams do it
 

@@ -52,7 +52,7 @@ Think of the box where you type your password. You point at it, and its border g
 
 If a [design system](../design-system.md), the set of related systems that manage a team's design decisions, only plans for one kind, there are gaps. The hover look is designed and the error look is designed, and nobody has thought about both together. The developer has to guess.
 
-One word for all of them helps a team ask the whole question: what can be true about this component, and what can be true at the same time?
+Calling all of them conditions helps a team ask the whole question before anyone builds: what can be true about this component, and what can be true at the same time? Then each answer, and each pair, can get a design of its own.
 
 ### How teams do it
 
