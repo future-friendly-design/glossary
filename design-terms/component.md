@@ -36,15 +36,15 @@ license: CC-BY-4.0
 
 A component is a reusable piece of a user interface with specific properties defined to support its function.
 
-A user interface is the part of a product that people see and use, and properties are the settings a component comes with, such as its size. Components are often referred to as the building blocks of a [design system](design-system.md), because they can be combined to create larger, more complex parts of a product. A button, a text field and a card are all components. The design decisions inside one, such as its colours and spacing, can each be written down as a [design token](design-token.md).
+A user interface is the part of a product that people see and use, and properties are the settings a component comes with, such as its size. Components are often referred to as the building blocks of a [design system](design-system.md) that can be combined to create larger, more complex parts of the system or application. A design system is a set of related systems that manage design decisions shared across teams, tools and technologies. A button, a text field and a card are all components. The design decisions inside one, such as its colours and spacing, can each be written down as a [design token](design-token.md), which expresses a design decision in a common language.
 
 ### Why it matters in design systems
 
 You press the same kind of button many times a day, and you expect it to look and work the same way each time. A component is how a team makes that happen. The button is designed and built once, then reused.
 
-For that to work, designers and developers need the same names. The names of a component, its properties and its parts become an API, an agreed set of names that lets one piece of software ask another for something. That agreement is shared with developers, with machines and with agents, which are software that does tasks for you. If a design file says one thing and the code says another, someone has to translate every time.
+For that to work, designers and developers need the same names. The names of a component, its properties and its parts become part of an API, the agreed way one piece of software asks another for something. That agreement is shared with developers, with machines and with agents, which are software that does tasks for you. If a design file says one thing and the code says another, someone has to translate every time.
 
-Components also sit at the end of the flow of decisions. They are always getting their information from what is happening above them. A [theme](theme.md), the styling decisions for a context such as a brand, can change a colour, and the component picks it up without being rebuilt. A [component-specific token](design-tokens/component-specific-token.md) is the token that says where in the component a decision goes.
+Components also sit at the end of the flow of decisions. They are always getting their information from what is happening above them. A [theme](theme.md), the styling decisions for a context such as a brand, can change a colour, and the component picks it up without being rebuilt. A [component-specific token](design-tokens/component-specific-token.md) is a token that tells the system where and when to use your decision tokens.
 
 ### Example
 
@@ -58,21 +58,21 @@ This is the `button` component in Future Friendly UI, Sam Gordashko's design sys
 | Its size | `sm`, `md` (small and medium) |
 | Its state | `rest`, `hover`, `active`, `loading`, `inactive`, `disabled` |
 
-The parts are called its anatomy, and they have a family relationship. The `root` is the parent, a container that sets the rules for what is inside it, such as the space between the icon and the text. The `label` and the `icon` are its children, and they provide the content. When a component does not behave the way you expect, look here first. Most of the time, the rules set by the parent are not cooperating with the children.
+The parts are called its anatomy, and they have a family relationship. The `root` is the parent, a container that sets the rules for what is inside it, such as the space between the icon and the text. The `label`, the `icon` and the `loader` are its children, and they provide the content. When a component does not behave the way you expect, look here first. Most of the time, the rules set by the parent are not cooperating with the children.
 
-The other rows are choices. Each combination is a variation, which is an alternate configuration of the component for a specific use case.
+The rows for colour, how much it stands out and size are choices. A combination of them, such as a small neutral subtle button, is a variation, which is an alternate configuration of the component for a specific use case. State is different. It shows how one variation changes as it is used.
 
 ### Also called
 
 The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
 
-* **Pattern** is a close neighbour. Nathan Curtis separates the two: a component is how something does work, and a pattern describes how something should work.<sup>1</sup>
+* **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>1</sup>
 * **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>2</sup> molecules are simple groups of them,<sup>3</sup> and organisms are relatively complex components made of those smaller pieces.<sup>4</sup>
 * **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>5</sup> A component does not have to be built with them.
 
 ### Common mistake
 
-Naming a component for how it looks. "Pill" describes a shape, not what the component is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that means someone has to fix their work by hand. Name it for its job instead.
+Naming a component for how it looks. "Pill" describes a shape, not what the component is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that requires an engineer to manually update the code. Name it for its job instead.
 
 ### In practice
 

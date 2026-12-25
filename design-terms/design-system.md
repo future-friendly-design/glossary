@@ -36,15 +36,15 @@ A design system is a set of related systems that support an organization's growt
 
 A system is a set of related parts that work together within a specific context to achieve a goal. That makes a design system a system of systems. [Design tokens](design-token.md), [themes](theme.md), [components](component.md), code, documentation and the way you name things each have parts of their own, and they all have to work together. A design decision is a choice about how something looks or behaves, such as which grey is used for text. A design token writes one of those decisions down, a theme is a set of styling decisions for a specific context, such as a brand, and a component is a reusable piece of the interface, such as a button.
 
-Three more terms describe how a design system is looked after. A [source of truth](source-of-truth.md) is the place a team trusts for the current version of a decision, an [architecture decision record](architecture-decision-record.md) keeps the reasons behind a decision, and a [breaking change](breaking-change.md) is an update that means someone has to fix their work by hand.
+Three more terms describe how a design system is looked after. A [source of truth](source-of-truth.md) is the place a team trusts for the current version of a decision, an [architecture decision record](architecture-decision-record.md) keeps the reasons behind a decision, and a [breaking change](breaking-change.md) is an update that requires an engineer to manually update the code.
 
 ### Why it matters in design systems
 
-Organizations grow. There are more people, more products and more screens, and every one of them needs design decisions. Growth like that is linear: to get more out, you put more time, people or money in.
+Organizations grow. There are more people, more products and more screens, and every one of them needs design decisions. Growth like that is linear. To get more out, you put more time, people or money in.
 
-Scaling is different. It means doing more to support that growth with the same resources you have now, or even fewer. Design systems are here to enable you to scale. Theming is what unlocks that, because the same components, and the code under the hood that supports them, can serve another brand or product. Design tokens are what help you scale the theming.
+Scaling is different. It means doing more to support that growth with the same resources you have now, or even fewer. Design systems are here to enable you to scale. Theming is what unlocks that, especially with components and the code under the hood that supports them. Design tokens are what help you scale the theming.
 
-This also changes who you are designing for. The users of a design system are not only the people who use the finished product. They include anyone who touches the system, what goes into it or what comes out of it.
+It also matters who you are designing for. The users of a design system are not only the people who use the finished product. They include anyone who touches the system, what goes into it or what comes out of it.
 
 ### Example
 
@@ -55,17 +55,17 @@ Future Friendly UI is Sam Gordashko's design system. These are some of the syste
 | Design tokens | Write down the decisions | `colors.light.gray.12` holds the value `#202020`, a very dark grey |
 | Themes | Switch a set of decisions together | A light colour theme and a dark one |
 | Components | Put the decisions to use in an interface | A button, a select menu, a tooltip |
-| Naming | Connects the other systems | `action.button.neutral.strong` gives the group (`action`), the component (`button`), the colour family (`neutral`) and how much it stands out (`strong`) |
+| Naming | Connects the other systems | The start of a token name, `action.button.neutral.strong`, gives the group (`action`), the component (`button`), the colour family (`neutral`) and how much it stands out (`strong`) |
 
-Each row is a system of its own. Theming, for example, has its own tokens, its own code and its own rules for names. A change in one row can reach the others, so it helps to see them together.
+Each row is a system of its own. Theming, for example, is its own system, with code and other things around it. A change in one row can reach the others, so it helps to see them together.
 
 ### Also called
 
-People often use the name of one part for the whole. Nielsen Norman Group describes the design system as the parent, with style guides, pattern libraries and component libraries as its children.<sup>1</sup> In that group's terms, a component library specifies individual elements of an interface, and a pattern library shows how those elements combine.<sup>2</sup> Brad Frost lists pattern library, front-end style guide, UI library and component library as names for the same thing.<sup>3</sup> Teams do use these words differently, so ask what is included before you compare two of them.
+People often use the name of one part for the whole. Nielsen Norman Group describes the design system as the parent, with style guides, pattern libraries and component libraries as its children.<sup>1</sup> In that group's terms, a component library specifies individual elements of an interface, and a pattern library shows how those elements combine.<sup>2</sup> Even the names of one part vary. Brad Frost writes that pattern libraries are also known as front-end style guides, UI libraries or component libraries.<sup>3</sup> Teams use these words differently, so ask what is included before you compare two of them.
 
 ### Common mistake
 
-Thinking that one part is the whole system. A design system is not just the design files, or the code, or the documentation. It is all of those things coming together and working together. A library of components with no agreement on names, no record of the decisions and no link to the code is one part, still waiting for the others. It is a common mix-up, most often with component libraries.<sup>4</sup>
+Thinking that one part is the whole system. A design system is not just the design files, or the code, or the documentation. It is all of those things coming together and working together. A library of components with no agreement on names, no record of the decisions and no link to the code is one part, still waiting for the others. Design systems are often confused with component libraries.<sup>4</sup>
 
 ### In practice
 

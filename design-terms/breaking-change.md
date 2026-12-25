@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 A breaking change is an update to a design system that requires an engineer to manually update the code.
 
-Most often, a [design token](design-token.md) touching a [component](component.md) has been replaced or had its name changed. A design token is a design decision written down with a name, and a component is a reusable piece of an interface, such as a button. Renaming a component or the layers inside it is a breaking change too, and it can affect designers as well as engineers, because changes they have made to their own copies of that component may be lost. In a [design system](design-system.md), a set of related systems that manage design decisions shared across teams, one update can reach everyone who uses that part.
+Most often, a [design token](design-token.md) touching a [component](component.md) has been replaced or had its name changed. A design token is a design decision written down with a name, and a component is a reusable piece of an interface, such as a button. Renaming a component, or the layers inside it (its named pieces in a design file), is a breaking change too, and it can affect designers as well as engineers, because changes they have made to their own copies of that component may be lost. In a [design system](design-system.md), a set of related systems that manage design decisions shared across teams, tools and technologies, one update can reach everyone who uses that part.
 
 ### Why it matters in design systems
 
@@ -45,7 +45,7 @@ If a friend changes their phone number and doesn't tell you, your next call does
 
 Names in a design system work like that number. Code uses the name of a token to find the design decision, so the name is a pathway between design and code. If the name stays the same and only the value changes, the new value flows through and developers can accept a quick update. If the name changes, the pathway is broken, and someone has to go into the code and connect it again.
 
-Programmers call this an agreement, or contract. When you share a component, you are promising that its names will keep working for the people who build with it. This is why knowing what counts as breaking is a design skill. You can choose the safer route, or plan the work with the people it affects.
+Programmers call this an agreement, or contract. When you share a component, you are promising that its names will keep working for the people who build with it. When you know what counts as breaking, you can avoid it, or plan the work with the people it affects.
 
 ### Example
 
@@ -59,25 +59,25 @@ These token names come from Future Friendly UI, Sam Gordashko's design system. T
 | One token is taken off a button and a different one is put on, and the button looks the same | Yes | The code has to be changed to use the other name |
 | A layer inside a published button is renamed | Yes | The name was part of the agreement with code |
 
-The first two rows show the benefit of [component-specific tokens](design-tokens/component-specific-token.md), which name one decision in one place on a component. Whatever changes above them, such as a brand or a [theme](theme.md) (the styling decisions for a context), the name the developer uses stays the same.
+The second row shows the benefit of [component-specific tokens](design-tokens/component-specific-token.md), which tell the system where and when to use your decision tokens. Whatever changes above them, such as a brand or a [theme](theme.md) (the styling decisions for a context), the name the developer uses stays the same.
 
 ### Also called
 
 In software you will also read incompatible change, or backward incompatible change. Backward compatible means that work made with the old version still runs with the new one.
 
-The signal for one is often in a version number. Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>1</sup> If a design system library is at `1.4.0` and any component has a breaking change, the next version is `2.0.0`.<sup>2</sup>
+The signal for one is often in a version number. Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>1</sup> If a team gives its whole library one version number, say `1.4.0`, and any component has a breaking change, the next version is `2.0.0`.<sup>2</sup>
 
-Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, [typography](../terms/typography.md) and space should count as breaking even when the names stay the same,<sup>3</sup> because a new size can push a layout out of place. If your team agrees, write down which ones.
+Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, [typography](../terms/typography.md) and space should count as breaking even when the names stay the same,<sup>3</sup> because new typography can make text wrap or be cut off. If your team agrees, write down which ones.
 
 ### Common mistake
 
-Tidying up names because you found a better way. It is easy to do: you read a good article about naming, rename every token in one afternoon and send the update to the code. The names really are better, and everything that used the old ones is now broken. The same thing can happen when you rename a few layers and publish the library. The new names may still be worth it, but they are a release to plan with your developers, not a clean-up.
+Tidying up names because you found a better way. It is easy to do. You read a good article about naming, rename every token in one afternoon and send the update to the code. The names really are better, and everything that used the old ones is now broken. The same thing can happen when you rename a few layers and publish the library, which sends the update to everyone who uses it. The new names may still be worth it, but they are a release to plan with your developers, not a clean-up.
 
 ### In practice
 
 * **Plan it as a team.** A breaking change is okay when there is a good reason for it. Agree on the new names, decide when they go out, and line up design and code so they change together.
-* **Say that it is breaking.** Tell people before the update reaches them, and list each old name beside its new one so nobody has to guess.
-* **Keep the old one for a while.** Mark the old library or token as deprecated, which means it still works but should not be used for new work. Then introduce the new one and give people time to move. In Semantic Versioning, marking something as deprecated is not a breaking change on its own, and it raises the second number instead of the first.<sup>4</sup>
+* **Say that it is breaking.** Tell people before the update reaches them, and say which names have changed.
+* **Keep the old one for a while.** Mark the old library or token as deprecated, which means it still works but should not be used for new work. Then introduce the new one and give people time to move. Semantic Versioning requires the second number, called the minor version, to go up when something is marked as deprecated.<sup>4</sup>
 * **Write down why.** Record the reason in an [architecture decision record](architecture-decision-record.md), so nobody changes the names back later.
 
 ***
@@ -95,5 +95,5 @@ Tidying up names because you found a better way. It is easy to do: you read a go
 
 1. "Major version X (X.y.z | X > 0) MUST be incremented if any backward incompatible changes are introduced to the public API." - Semantic Versioning 2.0.0, rule 8 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
 2. "if any component has a breaking change, the entire library increments the major number from 1.4.0 to 2.0.0." - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
-3. "In this article, I propose that at least Color, Typography, and Space warrant criteria that constitute breaking change." - Nathan Curtis, Visual Breaking Change in Design Systems [https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4](https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4)
+3. "In this article, I propose that at least Color, Typography, and Space warrant criteria that constitute breaking change." and "If you adjust system typography, their elements may wrap or crop in unexpected ways." - Nathan Curtis, Visual Breaking Change in Design Systems [https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4](https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4)
 4. "It MUST be incremented if any public API functionality is marked as deprecated." - Semantic Versioning 2.0.0, rule 7, on the minor version (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)

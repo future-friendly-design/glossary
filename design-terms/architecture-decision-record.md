@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 An architecture decision record (ADR) is a living decision log (basically a "why we did this" diary) and template you (or an LLM) can complete each time you make a decision about a part of your design system.
 
-An LLM, or large language model, is the kind of AI that writes and answers in ordinary language. Architecture here means how the parts of your [design system](design-system.md) are organized and connected, and a design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. Three things in a design system work together. [Design tokens](design-token.md) show what you decided, the documentation for a [component](component.md) shows how to use it, and the record shows why.<sup>1</sup>
+An LLM, or large language model, is the kind of AI that writes and answers in ordinary language. Architecture here means how the parts of your [design system](design-system.md) are organized and connected, and a design system is a set of related systems that manage the design decisions shared across teams, tools and technologies. Three things in a design system work together. [Design tokens](design-token.md) show what you decided, the documentation for a [component](component.md), a reusable piece of an interface, shows how to use it, and the record shows why.<sup>1</sup>
 
 ### Why it matters in design systems
 
@@ -49,7 +49,7 @@ Developers have used these records for years.<sup>2</sup> Michael Nygard describ
 
 ### Example
 
-This is a shortened record from Future Friendly UI, Sam Gordashko's design system.<sup>4</sup> It uses five headings.
+This is a shortened record from Future Friendly UI, Sam Gordashko's design system.<sup>4</sup> It uses five headings. It is shown as written in 2024, and some token names have changed since.
 
 | Heading | What it says |
 | --- | --- |
@@ -74,8 +74,8 @@ Planning to write it down later. While you are deciding, the reasons feel obviou
 ### In practice
 
 * **Start with a note.** Write what you did, why you did it and, ideally, who helped you decide. A sticky note on the page of a design file counts. When you have a few, move them into one document.
-* **Keep it where people can find it.** A shared document or a Markdown file (plain text with simple formatting) in the code repository, the shared folder where the code is kept, both work. Make sure you can search it quickly.
-* **Decide how you handle a change of mind.** One way is to update the date and add notes about what evolved, and to remove something only when it is truly obsolete or would confuse people.<sup>9</sup> Another, common in software teams, is to number each record, keep the old one and mark it as superseded, which means replaced by a newer one.<sup>10</sup> Choose one and tell your team.
+* **Keep it where people can find it.** Either a shared document or a Markdown file (plain text with simple formatting) in the code repository, the shared folder where the code is kept, works. Make sure you can search it quickly.
+* **Decide how you handle a change of mind.** One way is to update the date and add notes about what evolved, and to remove something only when it is truly obsolete or would confuse people.<sup>9</sup> Another, from Michael Nygard, is to number each record, keep the old one and mark it as superseded, which means replaced by a newer one.<sup>10</sup> Choose one and tell your team.
 * **Point your AI tools to it.** Ask an agent to read the records before it starts. You don't have to keep repeating yourself, and it can tell you what you decided and why.
 
 ***
@@ -91,13 +91,13 @@ Planning to write it down later. While you are deciding, the reasons feel obviou
 
 ### Sources
 
-1. "Your design tokens (that shows the what) Your component documentation (that shows the how)" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+1. "Your design tokens (that shows the what) Your component documentation (that shows the how)" and "So for design systems, the ADR captures the reasoning behind your decisions" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 2. "One of the best tools to prevent it is something developers have been using for years: Architecture Decision Records (ADR)." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-3. "An architecture decision record is a short text file in a format similar to an Alexandrian pattern." - Michael Nygard, Documenting Architecture Decisions [https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-4. "No Hierarchy Words in Design Tokens or Components" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+3. "An architecture decision record is a short text file in a format similar to an Alexandrian pattern." and "Each record describes a set of forces and a single decision in response to those forces." - Michael Nygard, Documenting Architecture Decisions [https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+4. "Let me show you an example from my Future Friendly UI system to make this concrete:" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 5. "An Architectural Decision Record (ADR) captures a single AD and its rationale" - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
 6. "ADR usage can be extended to design and other decisions ("any decision record")." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
 7. "The collection of ADRs created and maintained in a project constitute its decision log." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
 8. "The moment you're discussing "should this be X or Y?" - that's when you document it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-9. "When a pattern changes, update the date and add notes about what evolved." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+9. "When a pattern changes, update the date and add notes about what evolved." and "But if something is truly obsolete or conflicting information that could cause more confusion than clarity, go ahead and remove it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 10. "ADRs will be numbered sequentially and monotonically. Numbers will not be reused. If a decision is reversed, we will keep the old one around, but mark it as superseded." - Michael Nygard, Documenting Architecture Decisions [https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)

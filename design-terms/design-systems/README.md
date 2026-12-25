@@ -30,7 +30,7 @@ These terms are about where decisions live, why they were made and what happens 
 
 [**Source of truth**](../source-of-truth.md)
 
-A source of truth is the one place a team trusts for the current version of its design decisions, shared across all the touch points for the team.
+A source of truth is the place a team trusts for the current version of a design decision, shared across all the touch points for the team.
 
 [**Architecture decision record**](../architecture-decision-record.md)
 
