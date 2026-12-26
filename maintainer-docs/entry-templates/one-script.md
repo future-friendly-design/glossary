@@ -82,7 +82,7 @@ Three columns: `| Rule or feature | How it works in {Script} | Design systems |`
 - Sort the rows A to Z by the words in the first column, and link each name.
 - Every cell in the last column says something. A row that changes nothing in the design work belongs in the profile table.
 - Each fact is in one cell only. Other cells point to it, as in "see OpenType above". To test this, correct one fact: it should take one edit.
-- Number the claims in reading order, from the Definition through both tables. When you add or move a row, renumber the claims and the Sources list. For a simple script, the OpenType and Text shaping cells usually need no source.
+- Number the claims in reading order, from the Definition through both tables. When you add or move a row, renumber the claims and the list of sources. For a simple script, the OpenType and Text shaping cells usually need no source.
 - Show a feature that can be seen, with the real letters, such as كَتَبَ beside كتب, and not only in words.
 
 **Rows on every script page.** They are there even when the answer is "not required", so that a missing row never looks like something nobody checked.

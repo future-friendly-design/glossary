@@ -129,7 +129,7 @@ def check_connections(entries, by_slug):
 
 
 def check(files):
-    fails, link_backs, waiting = [], [], 0
+    fails, link_backs, waiting, loose = [], [], 0, 0
     landing = {posixpath.dirname(f): f for f in files if posixpath.basename(f) == "README.md"}
     # skill.md is GitBook's own syntax reference, so its links are only examples
     pages = sorted(f for f in files if f.endswith(".md") and f != "skill.md")
@@ -265,21 +265,25 @@ def check(files):
         for p in newer:
             link_backs += site.problems(p)
     for p in sorted(layout):
-        link_backs += references.problems(p, entries[p], {q: text[q] for q in entries}, by_slug)[0]
+        more, look = references.problems(p, entries[p], {q: text[q] for q in entries}, by_slug)
+        link_backs += more
+        loose += len(look)
 
-    return fails, sorted(set(link_backs)), waiting, len(entries), len(pages)
+    return fails, sorted(set(link_backs)), waiting, loose, len(entries), len(pages)
 
 
 def main():
     parser = argparse.ArgumentParser(description="Check the glossary's entries and the pages that list them.")
     parser.add_argument("--link-backs-warn", action="store_true", help="print missing link-backs without failing")
     args = parser.parse_args()
-    fails, link_backs, waiting, entries, pages = check(list_files())
+    fails, link_backs, waiting, loose, entries, pages = check(list_files())
     if not entries:
         sys.exit("no entries found: run this from the repo root")
     if waiting:
         print(f"reminder: {waiting} links from pages with the References layout have no link back yet, because the other page has "
               "the older list. Leave them: converting that page adds them")
+    if loose:
+        print(f"reminder: {loose} terms that a text links are in no group. To see them, run: python3 scripts/references.py")
     if args.link_backs_warn:
         for line in link_backs:
             print("reminder:", printable(line))

@@ -37,7 +37,8 @@ PARTS = ("## References", "### Related terms and mentions", "### Further learnin
 OLDER = {"### Also called": "**Also called:**, a line under ## References", "### Further reading": "### Further learning",
          "### Sources": "## Cited sources"}
 START = re.compile(r"^## References(?:[ \t]|&#x20;|<a\b[^<]*</a>)*$", re.M)
-HAS_IT = re.compile(r"^(?:#{1,6} |\*\*)(?:References|Cited sources|Further learning)\b|^\*\*(?:Parent|Also called):?\*\*", re.M | re.I)
+HAS_IT = re.compile(r"^(?:#{1,6} (?:References|Cited sources|Further learning):?|\*\*(?:References|Cited sources|Further learning):?\*\*:?)"
+                    r"(?:[ \t]|&#x20;|<a\b[^<]*</a>)*$|^\*\*(?:Parent:|Also called:)\*\*", re.M | re.I)
 GROUP = re.compile(r"<details\b[^>]*>\s*<summary>\s*(.*?)\s*</summary>(.*?)</details>", re.S | re.I)
 LABEL = re.compile(r"(.+?): (.+\?) \((\d+)\)", re.S)
 ITEM = re.compile(r"[*+-][ \t]+\[((?:\\.|[^\]\\])+)\]\(([^()\s]+)\)(.*)")
@@ -128,6 +129,13 @@ def problems(page, data, entries, paths):
     elif len(re.findall(r"^\*\*\*[ \t]*$", above, re.M)) > 1:
         fails.append(f"{page}: it has more than one ***. Keep the one before \"## References\"")
 
+    end = re.split(r"^### Further learning\b.*$", clean(without_code(text)), maxsplit=1, flags=re.M)[-1]
+    for name, part in zip(PARTS[2:], re.split(r"^## Cited sources\b.*$", end, maxsplit=1, flags=re.M)):
+        if not part.strip():
+            fails.append(f"{page}: there is nothing under \"{name}\"")
+        elif re.search(r"</?(?:details|summary)\b", part, re.I):
+            fails.append(f"{page}: move the closed block under \"{name}\" to \"Related terms and mentions\"")
+
     # Parent
     parent = data.get("child_of")
     parent = paths.get(parent) if isinstance(parent, str) else None  # check_glossary.py reports a parent with no entry
@@ -175,6 +183,8 @@ def problems(page, data, entries, paths):
                          f"\"To choose a font: will it fit? (3)\", and it is: {short(goal)}")
         elif int(count) != len(items):
             fails.append(f"{page}: the group \"{goal}\" says ({count}), and it has {len(items)} terms")
+        elif not items:
+            fails.append(f"{page}: the group \"{goal}\" has no terms")
         for line in odd:
             fails.append(f"{page}: in the group \"{goal}\", a line is not \"* [Term](path.md): reason\": {short(line)}")
         for name, path, reason in items:

@@ -167,7 +167,7 @@ The names a reader might search for are in `aliases`. GitBook's search does not 
 
 ### Related terms and mentions
 
-This is the full map of the term: every term the page links, and the ones a reader would go to next.
+This is the full map of the term: every term the page links apart from the parent, and the ones a reader would go to next.
 A term that a table on the page links is in a group too.
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.

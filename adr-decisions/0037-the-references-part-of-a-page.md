@@ -34,7 +34,7 @@ A list of terms does not say how they are connected, and a reason does.
 With a group and a reason on every link, a script can list every relationship in the glossary in one table.
 
 ### Implementation notes:
-The groups are the full map, so a term that a table on the page already links is in a group too.
+The groups are the full map, so a term that a table on the page already links is in a group too. The parent has its own line, and needs no group.
 This replaces the rule in [0036](0036-groups-of-related-terms-and-a-backlinks-block.md) that a group leaves those out, and its groups that are always visible.
 
 These details are Claude's choices:

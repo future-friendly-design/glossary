@@ -70,7 +70,7 @@ One malformed file fails the entire sync, not just that page.
 - `SUMMARY.md` lists the entry once, under its section.
 - The landing page (`README.md`) of its section links to it.
 - The entry has its Definition, and everything below the `***` in the layout of [every-page.md, "References"](maintainer-docs/entry-templates/every-page.md#references). `python3 scripts/references.py PAGE` says what to change. Its other sections are in the [template](maintainer-docs/entry-templates/README.md) for its kind of page.
-- Every entry it links to is in one of its groups, with a reason.
+- Every entry it links to, apart from its parent, is in one of its groups, with a reason. When the other entry links back, the check only prints a reminder, so also read what `references.py` prints: only a term that the page names to say that it means something else may stay out.
 - Every entry it links to lists it under "Related terms and mentions". The check only reminds you when that entry still has the older one-line list, because converting that page adds it.
   When that entry has a Backlinks block, do not type the link: run `python3 scripts/backlinks.py PAGE`, which writes the block and nothing else. `--check` changes nothing.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.

@@ -102,6 +102,10 @@ BAD = [
     ("the heading in bold", change("## References", "**References**"), 'exactly "## References"'),
     ("the heading with code", change("## References", "## References `x`"), 'exactly "## References"'),
     ("another heading below it", change("### Further learning", "#### More\n\n### Further learning"), "and no others"),
+    ("a group with no terms", {**good(), S: PAGE.replace("<summary>Backlinks", "<summary>To rest: where? (0)</summary>\n\n</details>\n\n<details>\n\n<summary>Backlinks")}, "has no terms"),
+    ("nothing under Further learning", change("### Further learning\n\n* None\n", "### Further learning\n"), 'nothing under "### Further learning"'),
+    ("nothing under Cited sources", change("1. None\n", ""), 'nothing under "## Cited sources"'),
+    ("a group in the wrong place", change("### Further learning\n", f"### Further learning\n\n{FIRST}\n"), "move the closed block"),
     ("a second ***", change("# Script\n\n## Definition", "# Script\n\n***\n\n## Definition"), "more than one ***"),
     ("no parent", change("**Parent:** [Mark](mark.md)\n\n", ""), "should read **Parent:** [Mark](mark.md)"),
     ("another parent", change("**Parent:** [Mark](mark.md)", f"**Parent:** [Kerning]({KERNING})"), "should read **Parent:** [Mark](mark.md)"),
@@ -167,6 +171,18 @@ class References(unittest.TestCase):
         code, out, _ = run(files, references)
         self.assertEqual(code, 0, out)
         self.assertIn("reminder: " + S + ": its text links Mark, which is in no group", out, "it is only in the Backlinks")
+
+    def test_words_that_only_look_like_the_layout(self):
+        for text in ("**References that point in a circle.** They never end.", "### References between tokens", "**Cited sources are old.** Look again."):
+            files = site()
+            files[M] = files[M].replace("Part of a", text + "\n\nPart of a")
+            code, out, _ = run(files, check_glossary)
+            self.assertEqual(code, 0, (text, out))
+
+    def test_the_big_check_counts_the_reminders(self):
+        files = change("child_of: mark\n", "")
+        files[S] = files[S].replace("**Parent:** [Mark](mark.md)\n\n", "")
+        self.assertIn("reminder: 1 terms that a text links", run(files, check_glossary)[1])
 
     def test_older_pages_are_left_alone(self):
         code, out, _ = run(site(), references)

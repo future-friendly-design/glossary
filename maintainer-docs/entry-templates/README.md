@@ -53,7 +53,7 @@ To see the reminders for every page, run `python3 scripts/check_templates.py`.
 
 Proposed by Claude, after a draft that was too long and repeated itself. Sam approved the check of the advice on 2026-12-26; the others wait for her. Sam, 2026-12-26: "this page is super long. Why?"
 
-- [ ] The page matches its template, the [References](every-page.md#references) included, and `python3 scripts/references.py PAGE` finds no problem. A fresh reviewer has compared the reason beside each term with that term's page.
+- [ ] The page matches its template, the [References](every-page.md#references) included, and `python3 scripts/references.py PAGE` finds no problem, and you have decided each reminder it prints. A fresh reviewer has compared the reason beside each term with that term's page.
 - [ ] Every piece of advice has been compared with Sam's own decision records, newest first, apart from the check of the facts. If one disagrees, the page does not go to her yet. A recording of a workshop shows how she explains something, and does not say what her method is.
 - [ ] No point appears twice.
 - [ ] A fresh reader with no other context can say why the term matters in a design system, and when to pay attention.

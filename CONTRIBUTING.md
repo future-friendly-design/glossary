@@ -149,7 +149,7 @@ A numbered list: the quoted words, the page they come from, and its link. Each n
 matches a raised number, `<sup>1</sup>`, on the claim it backs up in the text above.
 ```
 
-**References**, **Related terms and mentions**, **Further learning** and **Cited sources** are mandatory on every entry. An entry without them is incomplete. Every glossary term that the entry links goes in one of the groups. A script adds one more closed block, called Backlinks, for the pages that link to yours; you do not have to write it. [Line height](https://github.com/future-friendly-design/glossary/blob/main/design-terms/typography/line-height.md) shows all of this on a real page, and [the shared template](https://github.com/future-friendly-design/glossary/blob/main/maintainer-docs/entry-templates/every-page.md#references) explains each part.
+**References**, **Related terms and mentions**, **Further learning** and **Cited sources** are mandatory on every entry. An entry without them is incomplete. Every glossary term that the entry links, apart from the parent, goes in one of the groups. A script adds one more closed block, called Backlinks, for the pages that link to yours; you do not have to write it. [Line height](https://github.com/future-friendly-design/glossary/blob/main/design-terms/typography/line-height.md) shows all of this on a real page, and [the shared template](https://github.com/future-friendly-design/glossary/blob/main/maintainer-docs/entry-templates/every-page.md#references) explains each part.
 
 Most older entries still have an earlier version of this part, with the headings Also called, Further reading and Sources. When you edit one of those, leave its headings as they are.
 
