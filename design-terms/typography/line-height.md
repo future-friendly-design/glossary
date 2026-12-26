@@ -55,26 +55,33 @@ Line height decides how much room text gets, and text is in almost every part of
 | [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
 | [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, line height is changed in one place, and it still follows the font size on every screen. A theme can change it for a language. |
 
-For scripts with tall marks, start higher than you would for English. Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses about `1.69` on 16px text for Arabic, Hindi, Thai and Vietnamese.<sup>10</sup> Some fonts need more. When we measured the traditional looped style of Thai, it needed `1.85`, and Arabic with many marks can need more still.
+For scripts with tall marks, start higher than you would for English. Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses about `1.69` on 16px text for Arabic, Hindi, Thai and Vietnamese.<sup>10</sup> Some fonts need more. When we measured the traditional looped style of Thai, in the font Noto Sans Thai Looped, it needed `1.85`, and Arabic with many marks can need more still.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Test each language with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
-| Check headings as well as paragraphs, because their lines are often tighter. | Fix the paragraphs and stop there. |
+| Test the line height in each language, with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
+| Check the line height of headings as well as paragraphs, because the lines of a heading are often tighter. | Fix the paragraphs and stop there. |
 
 ### Common mistake
 
 **Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup>
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>12</sup> Raise the line height, and let buttons, rows and fields grow taller with their text.
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>12</sup> Check these, in this order:
 
-**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>13</sup> So check each text style again with the new font.
+1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is marked as Thai.<sup>13</sup> Another rule on the same text can override it, so check the result. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
+2. **The box.** Give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.
+3. **[Vertical trim](vertical-trim.md).** Turn it off, or leave room for the marks outside the box.
+4. **The font.** If the marks are cut off in one app and not in another, the [limits stored in the font](../../programming-terms/fonts/ascent-and-descent.md) may be the cause.
+
+**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>14</sup> So check each text style again with the new font.
 
 ### Future friendly approach to line height
 
 **Work out a percentage, so that you never need a fixed number of pixels.** This is how Future Friendly UI, Sam Gordashko's design system, does it for these [kinds of text](../design-systems/text-style.md). First choose the line height in pixels. Then save it as a percentage in Figma, and as a number with no unit in the token and the code.
+
+These values do not cover text with taller marks, such as Vietnamese, Thai or Arabic. For those, see the higher numbers under "Why it matters in design systems", and test with real words.
 
 | Kind of text | How the line height is chosen | Example | In Figma | Why |
 | --- | --- | --- | --- | --- |
@@ -82,7 +89,7 @@ For scripts with tall marks, start higher than you would for English. Google's [
 | `body`, in the interface | About 1.33 times the font size, rounded up to an even pixel | 16px text, 22px line | `137.5%` | Short text, such as a note or a message, reads well with less space |
 | `body`, for long reading | 1.5 times the font size | 16px text, 24px line | `150%` | An article may need more space between lines |
 | `statement`, a heading | Font size plus 8px, and at least 120% of the font size | 24px text, 32px line | `133.34%` | Below 120%, accents can touch the line above |
-| `display`, very large text | At least 120% of the font size, and usually more if the font's accents need it | 88px text, 110px line | `125%` | Accents reach high, and large headlines go onto a second line on small screens |
+| `display`, very large text | At least 120% of the font size, and more if the font's accents need it | 88px text, 110px line | `125%` | Accents reach high, and large headlines go onto a second line on small screens |
 
 To work out your own:
 
@@ -101,7 +108,7 @@ If another way suits your team, use it.
 **Also called:**
 
 * `line-height`: the name in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height), the code that styles web pages
-* Line spacing: also used in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing), the accessibility standard<sup>14</sup>
+* Line spacing: also used in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing), the accessibility standard<sup>15</sup>
 * Leading: an older word, from [metal type](https://fonts.google.com/knowledge/glossary/line_height_leading). It has a second meaning, so it has [its own page](leading.md)
 
 ### Related terms and mentions
@@ -172,7 +179,7 @@ If another way suits your team, use it.
 <summary>To space text well: which other spacing words will you meet? (3)</summary>
 
 * [Leading](leading.md): an older word for it, which can also mean only the extra space between lines
-* [Measure](measure.md): how long a line runs, and longer lines need more space between them
+* [Measure](measure.md): how long a line runs, and longer lines usually need more space between them
 * [Vertical trim](vertical-trim.md): removes the extra space above and below text, so that the label in a button can look centred
 
 </details>
@@ -221,5 +228,6 @@ If another way suits your team, use it.
 10. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
 11. "using a unitless value ensures that the line height will scale proportionately" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
 12. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
-13. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-14. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+13. "The :lang() CSS pseudo-class matches elements based on the language they are determined to be in" - :lang(), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:lang](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang)
+14. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+15. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)

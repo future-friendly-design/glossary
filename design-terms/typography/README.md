@@ -46,7 +46,7 @@ In typography, an ascender is the part of a glyph that rises above the x-height,
 
 [**Descender**](descender.md)
 
-In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters are lined up on.
+In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters such as x sit on.
 
 
 
@@ -74,7 +74,7 @@ Line height is how much space each line takes up, including the text. Leading is
 
 [**Leading**](leading.md)
 
-In typography, leading is the distance from one line of text to the next, usually measured from one baseline to the next.
+In typography, leading is an older word for line height, which is the distance from one line of text to the next, usually measured from one baseline to the next.
 
 [**Line height**](line-height.md)
 
@@ -114,7 +114,7 @@ In typography, small caps are glyphs shaped like capital letters but shorter, de
 
 [**Figure styles**](figure-styles.md)
 
-In typography, figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
+In typography, figure styles are the different designs a font can hold for a whole set of digits, such as lining or oldstyle shapes and tabular or proportional widths.
 
 [**Script (typeface)**](script-typeface.md)
 
