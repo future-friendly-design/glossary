@@ -18,5 +18,7 @@ Sam suggested another way to help people who arrive with a project: "We could ad
 It is not built, and the field's name and its list of types are not decided.
 GitBook's documentation does not say whether an AI tool that reads the published site sees a page's frontmatter, so that has to be checked first.
 
+**Added 2026-12-26:** the points no longer each open with one thing the term affects, because the section now follows how a change travels ([0038](0038-why-it-matters-shows-how-a-change-travels.md)). Not grouping by project still holds.
+
 ### Documented in:
-`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems"), moved there on 2026-12-26 from `maintainer-docs/how-the-glossary-works.md`; `language-terms/linguistics/phoneme.md` is the first example.
+`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems"), moved there on 2026-12-26 from `maintainer-docs/how-the-glossary-works.md`; `language-terms/linguistics/phoneme.md` was the first example.
