@@ -72,7 +72,7 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 * [Design system](../design-system.md): decides how much room there is below a line of text. Look at that decision again when the typeface or the language changes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Its "descender" number tells software how much room to leave below the baseline
-* [Line height](line-height.md): how much space each line takes up. If it is too tight, descenders can touch the ascenders in the next line
+* [Line height](line-height.md): how much space each line takes up. If it is too tight, descenders can touch the next line, or be cut off by the edge of a box
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has longer descenders, check each text style again
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. Some typefaces have longer descenders than others, so the old line height can be too tight
 * [Vertical trim](vertical-trim.md): can cut the text box at the baseline. Then the tail of a p hangs below the box, and the padding under it looks tighter
@@ -81,12 +81,13 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>To add a language: what changes below the line? (5)</summary>
+<summary>To add a language: what changes below the line? (6)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean fonts can store a "descender" number that has nothing to do with the tail of a letter
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `gyp` above `ÉÀ`
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): letters and marks can reach well below Latin descenders, so test the line height with real Thai words
 * [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. In Chinese, Japanese and Korean fonts that are made for vertical and horizontal text, the "descender" number marks the bottom of each glyph's box
 
 </details>

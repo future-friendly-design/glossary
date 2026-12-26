@@ -77,7 +77,7 @@ Thinking about a multi-language design system, it's important to remember that t
 * [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md): a type of script in which marks change the vowel of a consonant. The type does not tell you the baseline: Devanagari hangs from a top line, and Tamil sits on a bottom one
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols fill a square and line up by its edges, not on a letter baseline
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols hang from a top line, not from the bottom baseline that Latin letters sit on
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. The symbols hang from a top line, not from the bottom baseline that Latin letters sit on
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): rests on a baseline like Latin. It has one case, so there is no cap height or x-height to measure from the baseline
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters sit on the alphabetic baseline, and descenders drop below it. Other scripts can work differently
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): the symbols sit on a bottom baseline, so a line that mixes Tamil and Latin shares one
