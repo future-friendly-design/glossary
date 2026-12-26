@@ -49,11 +49,13 @@ A person can have more than one L1. Statistics Canada, for example, counts two o
 
 ### Why it matters in design systems
 
-The idea of an L1, a first language, turns up in two places: in the speaker count of a report and in a question on a form. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages. It affects:
+The idea of an L1, a first language, turns up in the speaker count of a report, in a question on a form and in the words of the product itself. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages.
 
-* **Speaker counts in research.** "Number of speakers" has no clear meaning until you know who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2, a language they learned later.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse.
-* **Form fields that ask about language.** A field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field [component](../../design-terms/component.md).
-* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup>
+A speaker count depends on who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2, a language they learned later.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse. So the count that a team picks can move a language up or down its list, and that can change which translations are made.
+
+On a form, the same idea changes a [component](../../design-terms/component.md). Some people have more than one L1, so a field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field. The data behind the field then has to hold a list instead of one value.
+
+L1 speakers also affect the wording. They have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup>
 
 ### Do and don't
 
@@ -61,8 +63,9 @@ This table is advice, not a requirement from a standard.
 
 | Do | Don't |
 | --- | --- |
-| Write down whether a number counts L1 speakers, L2 speakers or both, with its source and its year. Keep that note in your [documentation](../../design-terms/design-systems/documentation.md). | Quote a "number of speakers" on its own, or compare two numbers that count different people. |
-| Ask people who read the language as their L1 to check translated text on the finished screen. | Treat a translation as finished when nobody who reads the language has seen it in place. |
+| Write down whether a number counts L1 speakers (first language), L2 speakers (a language learned later) or both, with its source and its year. Keep that note in your [documentation](../../design-terms/design-systems/documentation.md). | Quote a "number of speakers" on its own, or compare two numbers that count different people. |
+| Let people give more than one first language. | Build a form that expects everybody to have one L1. |
+| Ask people who read the language as their L1 to check translated text on the finished screen. | Treat a translation as finished when no L1 speaker has seen it in place. |
 
 ### Common mistake
 

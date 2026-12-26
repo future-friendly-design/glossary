@@ -44,20 +44,23 @@ The name that people use for themselves is the [autonym](autonym.md). An autonym
 
 ### Why it matters in design systems
 
-Exonyms, the names that outsiders use, matter most when a product names a language or a place for somebody who does not speak that language. The reader needs the word they already know, in the language they are reading. That can happen in a form, a translation tool, a search box or a map. Here is what it affects:
+An exonym, the name that outsiders use for a language or a place, matters most when a product shows that name to somebody who does not speak the language. The name can be in a form, a translation tool, a search box or on a map. The reader needs the word they already know, so the right exonym depends on the language of the page.
 
-* **Hints beside a name.** In a translation tool, people choose languages they may not be able to read. A label such as `日本語 (Japanese)` helps them.<sup>7</sup> The word in brackets is the exonym. On a French page it changes, and the label is `日本語 (japonais)`.<sup>8</sup> Leave room for that in the [component](../../design-terms/component.md), because the words differ in length (see [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)).
-* **Search and filters.** People type the name they know. Store the autonym, the name that speakers use themselves, together with the exonyms, so that `Deutsch`, `German` and `allemand` all find the same language.
-* **Names that change.** An outsiders' name can stay in software after a community's own name is recognized. Tłı̨chǫ is a language of the Northwest Territories in Canada, and the territorial government calls "Dogrib" its historic English exonym, a name that some speakers use too.<sup>9</sup> The [ISO 639-3](iso-639-3.md) list of language codes used "Dogrib" as the main name until 2024, when it changed to "Tlicho", without the marks in Tłı̨chǫ.<sup>10</sup> [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that many products use, still had "Dogrib" for English in version 49.1.<sup>11</sup> CLDR is a good place for a [localization](../../programming-terms/internationalization-and-localization/localization.md) team to start, but check the names it gives you.
+When the language of the page changes, every exonym on it changes too. In a translation tool, the label `日本語 (Japanese)` helps people who cannot read `日本語`.<sup>7</sup> The word in brackets is the exonym, and on a French page it becomes `japonais`.<sup>8</sup> The new word can be longer or shorter, which is called [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md), so the [component](../../design-terms/component.md) that holds the label needs room for each language of the product.
+
+Search depends on the same names. People may type "German", `allemand` or `Deutsch`, the [autonym](autonym.md) that its own speakers use, and all three have to lead to one language.
+
+An exonym can also go out of date, when the people it names want another name. Tłı̨chǫ is a language of the Northwest Territories in Canada, and the territorial government calls "Dogrib" its historic English exonym, a name that some speakers use too.<sup>9</sup> The [ISO 639-3](iso-639-3.md) list of language codes used "Dogrib" as the main name until 2024. The main name is now "Tlicho", without the marks in Tłı̨chǫ.<sup>10</sup> But [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that many products use, still had "Dogrib" for English in version 49.1.<sup>11</sup> So a product that takes its names from CLDR can go on showing the older name until a [localization](../../programming-terms/internationalization-and-localization/localization.md) team corrects it.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| In a form, translate the list of languages into each language your product is in. | Leave the names in English on every page. |
-| Ask which name a community prefers. Write it in your [documentation](../../design-terms/design-systems/documentation.md), with the date and who told you. | Assume that a name in a standard is the preferred one. SIL, which looks after ISO 639-3, says that its reference names do not imply this.<sup>12</sup> |
-| Update a name when the community changes it. Some exonyms are offensive to the people they name.<sup>13</sup> | Copy a list of names once and never check it again. |
-| Use a code as the ID for a language in your data. | Use the name as the ID, because the name can change. |
+| In a form that asks about languages, show the name of each one in the language of the page. Japanese is "Japanese" on an English page and `japonais` on a French one. Both words are exonyms. | Leave the exonyms in English on every page, or use the same list for the picker that changes the language of the page. People need the autonym there. |
+| Let search find a language by its autonym and by its exonyms. | Show "no results" because somebody typed an exonym from another language. |
+| Ask which name a community prefers, because some exonyms are offensive to the people they name.<sup>12</sup> Write the answer in your [documentation](../../design-terms/design-systems/documentation.md), with the date and who told you. | Assume that a name in a standard is the preferred one. SIL, which looks after ISO 639-3, says that its reference names do not imply this.<sup>13</sup> |
+| Check your list of exonyms again when the data it came from has a new version. | Copy the list once and never look at it again. |
+| Use a code as the ID for a language in your data. | Use an exonym as the ID, because the name can change. |
 
 All of this is advice, not a requirement of a standard.
 
@@ -98,7 +101,7 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 <summary>To fit the names on the screen: how long is each one in another language? (2)</summary>
 
-* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. Leave room for a hint in brackets, as in `日本語 (Japanese)`, because the hint changes with the language of the page
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. Leave room for the exonym in brackets, as in `日本語 (Japanese)`, because the exonym changes with the language of the page
 * [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): the growth in space that translated text needs. "German" is `allemand` in French, which is longer, so do not size a picker to fit only one language
 
 </details>
@@ -133,6 +136,6 @@ Ask what the person is choosing. If they are choosing the language they want to 
 9. "Speakers may refer to Tłı̨chǫ itself, Tłı̨chǫ Yatıì, or its historic English exonym Dogrib" - Tłı̨chǫ Resources, Government of Northwest Territories [https://gnwt.ca/arts-culture-and-languages/indigenous-languages/tlicho-resources](https://gnwt.ca/arts-culture-and-languages/indigenous-languages/tlicho-resources). The spelling Tłı̨chǫ follows the community's own site, the Tłı̨chǫ History Project [https://www.tlichohistory.ca/en](https://www.tlichohistory.ca/en)
 10. The page records change request 2019-052, adopted on 3 April 2024, which changed the reference name from "Dogrib" to "Tlicho" - 639 Identifier Documentation: dgr, SIL Global [https://iso639-3.sil.org/code/dgr](https://iso639-3.sil.org/code/dgr). The request asked for "Tłı̨chǫ" and says that it "is the name used for the Dogrib language by native speakers of the language" [https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2019/2019-052.pdf](https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2019/2019-052.pdf)
 11. `"dgr": "Dogrib"` - CLDR 49.1, language names in English, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/en/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/en/languages.json)
-12. "does not imply it is to be preferred in any application to any other name" - ISO 639-3 Downloads, SIL Global [https://iso639-3.sil.org/code_tables/download_tables](https://iso639-3.sil.org/code_tables/download_tables)
-13. "Be aware that in some cases exonyms are considered slurs" - Indigenous Peoples: Terminology, Towson University Libraries [https://towson.libguides.com/indigenous-peoples/terminology](https://towson.libguides.com/indigenous-peoples/terminology)
+12. "Be aware that in some cases exonyms are considered slurs" - Indigenous Peoples: Terminology, Towson University Libraries [https://towson.libguides.com/indigenous-peoples/terminology](https://towson.libguides.com/indigenous-peoples/terminology)
+13. "does not imply it is to be preferred in any application to any other name" - ISO 639-3 Downloads, SIL Global [https://iso639-3.sil.org/code_tables/download_tables](https://iso639-3.sil.org/code_tables/download_tables)
 14. "if you are filling in a form and selecting your country of residence or language from a list, then the selection list should be all in the language of the current page" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)
