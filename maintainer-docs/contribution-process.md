@@ -84,7 +84,7 @@ How soon we aim to reply is not decided yet, so do not promise a time.
 
 An issue only describes a change; a pull request makes it.
 A maintainer, or whoever takes on a `help wanted` issue, edits or writes the entry as `CONTRIBUTING.md` describes and opens a pull request.
-A maintainer ends its description with the "Decisions" and "Follow-ups" lines described in [AGENTS.md](../AGENTS.md).
+A maintainer ends its description with the "Decisions", "Follow-ups" and "Maintainer review" lines described in [AGENTS.md](../AGENTS.md).
 Write `Closes #` and the issue's number in it, so that the issue closes when it merges.
 Then it goes through step 5 like any other.
 

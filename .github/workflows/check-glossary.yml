@@ -34,7 +34,7 @@ jobs:
         run: python3 scripts/check_records.py ${{ github.event_name == 'pull_request' && '--compare HEAD^1' || '' }}
       # A contributor's branch is in their own fork, so they are never asked for these lines
       - if: ${{ !cancelled() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository }}
-        run: python3 scripts/check_records.py --pull-request
+        run: python3 scripts/check_records.py --pull-request --compare HEAD^1
         env:
           PR_BODY: ${{ github.event.pull_request.body }}
       - if: ${{ !cancelled() }}

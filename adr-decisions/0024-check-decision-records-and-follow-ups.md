@@ -1,7 +1,7 @@
 # 0024. A check asks each maintainer pull request for its decisions and follow-ups
 
 **Status:** Accepted
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 
 ### What we learned:
 Decisions and leftover work get lost when writing them down depends on someone remembering.
@@ -21,6 +21,7 @@ It cannot tell whether a record is still true, whether "none" is honest, or whet
 Someone still has to look at those from time to time.
 Contributors are not asked for the two lines: the check looks at whether the branch is in this repo, which only people and apps we have given access can push to.
 Pages saved in GitBook go straight to `main`, so nobody is asked about those either.
+**Added 2026-12-26:** a pull request that adds or changes an entry has a third line, "Maintainer review:"; see [0033](0033-the-record-of-what-the-maintainer-has-read-is-in-each-entry.md).
 
 ### Documented in:
-`scripts/check_records.py`; `scripts/test_check_records.py`; `.github/workflows/check-glossary.yml`; AGENTS.md ("Decisions and follow-ups").
+`scripts/check_records.py`; `scripts/test_check_records.py`; `.github/workflows/check-glossary.yml`; AGENTS.md ("Decisions, follow-ups and reading list").

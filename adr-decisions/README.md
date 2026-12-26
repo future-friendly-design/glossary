@@ -67,3 +67,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0030. Older entries are reread when new ones arrive](0030-older-entries-are-reread-when-new-ones-arrive.md)
 - [0031. Each round of work maps the relationships, at both ends](0031-each-round-maps-relationships-at-both-ends.md)
 - [0032. One page says why the glossary exists and how it works, for people and agents](0032-one-page-says-how-the-glossary-works.md)
+- [0033. The record of what the maintainer has read is in each entry, and the to-do list is in Linear](0033-the-record-of-what-the-maintainer-has-read-is-in-each-entry.md)
