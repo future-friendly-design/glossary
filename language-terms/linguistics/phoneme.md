@@ -37,7 +37,7 @@ tags:
 
 A phoneme is the smallest unit of sound in a language that can distinguish one word from another.<sup>1</sup>
 
-The English words `pat` and `bat` differ only in their first sound.<sup>2</sup> Change that one sound and you have a different word, so the two sounds are two phonemes of English. Some linguists also use the idea for [sign languages](sign-language.md), where the units are not sounds but parts of a sign, such as the handshape, the movement and the location.<sup>3</sup>
+The English words `pat` and `bat` differ only in their first sound.<sup>2</sup> Change that one sound and you have a different word, so the two sounds are two phonemes of English. Some linguists also use the idea for [sign languages](sign-language.md), where the units are not sounds but parts of a sign, such as the handshape, the movement and the location, though linguists differ on which parts count as phonemes.<sup>3</sup>
 
 In writing, the matching idea is the [grapheme](../../programming-terms/text-in-software/grapheme.md), the smallest unit of a [writing system](../writing-systems-and-scripts/writing-system.md). The two do not always line up. English `read` sounds like "reed" in "I will read the book" and like "red" in "I have read the book".<sup>4</sup>
 
@@ -45,16 +45,16 @@ In writing, the matching idea is the [grapheme](../../programming-terms/text-in-
 
 When we zoom in and look at how a phoneme is connected to other parts of a [design system](../../design-terms/design-system.md), the relationships are strongest when a product, website or tool supports text that is read out loud, or speech-to-text features, which need to consider how words are pronounced. For example:
 
-* **Text that is read out loud.** A screen reader, software that reads a page aloud, works out the sounds of each word and can get a word or a name wrong. When people need the pronunciation, show it on the page. HTML has an element for this called `ruby`, which puts small text above, below or beside a word.<sup>5</sup> Give it room in the [line height](../../design-terms/typography/line-height.md). The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 asks for a way to find the pronunciation when the meaning depends on it. That is a requirement at Level AAA, the strictest of its three levels.<sup>6</sup>
-* **Hidden labels for screen readers.** Do not respell a word there to make it sound right. The same label goes to a braille display, a device that shows text as raised dots, so people would read the wrong spelling.<sup>7</sup>
-* **Speech-to-text.** Software that turns speech into text matches sounds to words it knows. Surnames and business names may need their pronunciation added.<sup>8</sup> Keep a list of the names your product uses and how they are said, give it to the developers, and let people correct the text.
+* **Text that is read out loud.** A screen reader, software that reads a page aloud, works out the sounds of each word and can get a word or a name wrong. When people need the pronunciation, show it on the page. In East Asian writing, this is often small text above or beside a word, called `ruby` in HTML.<sup>5</sup> It takes up space between the lines, so set a larger [line height](../../design-terms/typography/line-height.md) for text that uses it. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 asks for a way to find the pronunciation when the meaning depends on it. That is a requirement at Level AAA, the strictest of its three levels.<sup>6</sup>
+* **Labels for screen readers.** A hidden label is text in the code that a screen reader reads and the page does not show. Keep the normal spelling in it. The same label goes to a braille display, a device that shows text as raised dots, where people read the spelling itself.<sup>7</sup>
+* **Speech-to-text.** Software that turns speech into text matches sounds to words it knows. Surnames and business names may need their pronunciation added.<sup>8</sup> Keep a list of the names your product uses and how they are said, for developers to add where the speech software allows it, and let people correct the text.
 * **Forms that ask for a name.** If your product supports Japanese, plan a second field in the name [component](../../design-terms/component.md) where people type how their name is said. Japanese names are often written in [Han characters](../writing-systems-and-scripts/han-characters.md), called kanji in Japanese, which can usually be said in more than one way.<sup>9</sup>
 
 ### Example
 
 The Japanese family name 東海林 can be said Tōkairin or Shōji.<sup>10</sup> The characters are the same, and the sounds are not.
 
-A sign-up form with one name field saves only 東海林. Lists of Japanese names are usually sorted by how the names are said,<sup>11</sup> so the contact list has to guess where this person belongs, and the support team has to guess what to call them. With a second field for the pronunciation, the person answers both questions once. The rules a [language](language.md) uses for sorting are called [collation](../../programming-terms/internationalization-and-localization/collation.md).
+A sign-up form with one name field saves only 東海林. Lists of Japanese names are usually sorted by how the names are said,<sup>11</sup> so the contact list has to guess where this person belongs, and the support team has to guess what to call them. With a second field for the pronunciation, the person answers both questions once, and the team can sort the list by that field. The rules a [language](language.md) uses for sorting are called its [collation](../../programming-terms/internationalization-and-localization/collation.md).
 
 ***
 
