@@ -31,7 +31,6 @@ from pages import RELATED_SECTION, links_in, list_files, printable, without_code
 
 START = re.compile(r"<details\b[^>]*>\s*<summary>\s*Backlinks\b", re.I)
 BLOCK = re.compile(r"<details\b[^>]*>\s*<summary>\s*(Backlinks\b[^<]*?)\s*</summary>(.*?)</details>", re.S | re.I)
-GROUP = re.compile(r"^[ \t]*[*+-][ \t]+(?:\*\*|__)", re.M)
 PARAGRAPH = re.compile(r"^\*\*([^\[\]<>*_`]+) \((\d+)\):\*\*(.*)$")  # a section's name is plain text
 LINK = re.compile(r"\[((?:\\.|[^\]\\])+)\]\(([^()\s]+)\)")
 
@@ -78,10 +77,10 @@ def broken(part):
 
 
 def is_newer(text):
-    """Whether the page has the newer shape, or the start of it: groups of terms, or a block that opens and closes."""
+    """Whether the page has the closed blocks of the References layout, or the start of one."""
     span = related(text)
     part = masked(text)[slice(*span)] if span else ""
-    return bool(GROUP.search(part) or re.search(r"</?(?:details|summary)\b", part, re.I))
+    return bool(re.search(r"</?(?:details|summary)\b", part, re.I))
 
 
 def block_span(text):
@@ -255,7 +254,7 @@ class Site:
 
 
 def load():
-    """(the site, the pages that have the newer shape, the line ending of each page, or None when it mixes them)"""
+    """(the site, the pages that have closed blocks, the line ending of each page, or None when it mixes them)"""
     files = list_files()
     entries, ends = {}, {}
     for p in sorted(files):
@@ -276,7 +275,7 @@ def main():
     parser = argparse.ArgumentParser(description="Write or check the Backlinks on glossary pages.")
     parser.add_argument("pages", nargs="*", metavar="PAGE")
     parser.add_argument("--check", action="store_true", help="say what is wrong, and change nothing")
-    parser.add_argument("--all", action="store_true", help="every page that already has the newer shape")
+    parser.add_argument("--all", action="store_true", help="every page that already has closed blocks")
     args = parser.parse_args()
     if args.all and args.pages:
         parser.error("give pages or --all, not both")
@@ -290,7 +289,7 @@ def main():
     fails, changed = [], 0
     for p in pages:
         if args.check:
-            fails += site.problems(p) if is_newer(site.text[p]) else [f"{p}: it does not have the newer shape yet"]
+            fails += site.problems(p) if is_newer(site.text[p]) else [f"{p}: it has no closed blocks yet"]
             if site.out_of_date(p):
                 print(f"note: {printable(p)}: its Backlinks are complete, but a name, a section or the order has changed "
                       f"since they were written. Writing them again is optional")

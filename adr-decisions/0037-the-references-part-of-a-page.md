@@ -52,6 +52,11 @@ On 2026-12-26 Line height has this layout, and so do Thai script and Diacritic, 
 
 **Added 2026-12-26:** all 60 pages of Writing systems & scripts were converted later the same day.
 
+**Added 2026-12-26, later:** all 21 pages of Language & linguistics were converted too.
+No page has the always visible groups of 0036 any more, so the templates and the checks no longer know that shape.
+A page with a closed block and none of the layout's headings is a problem now, because it is a mix of two shapes.
+The one A to Z list still passes.
+
 **Open:** a page with a parent no longer links the landing page of its section. Whether it should is not decided.
 
 ### Documented in:

@@ -12,7 +12,7 @@ import unittest.mock
 import backlinks
 import check_glossary
 import references
-from test_backlinks import K, L, M, S, T, run, site
+from test_backlinks import K, L, M, MARKS, S, T, entry, run, site
 
 KERNING, LEADING, TEXT = "../../design-terms/type/kerning.md", "../../design-terms/type/leading.md", "../../terms/text.md"
 PAGE = f"""---
@@ -181,15 +181,11 @@ class References(unittest.TestCase):
         self.assertIn("here: table, old list", rows["Leading"])
         for name in ("Text", "Leading"):
             self.assertTrue(rows[name].endswith("goes in: a group"), rows[name])
-        only = {**files, S: files[S].replace("A script has a [mark](mark.md).", "A script.").replace("[Mark](mark.md)\n\nThis page", f"[Leading]({LEADING})\n\nThis page")}
+        only = {**files, S: files[S].replace("A script has a [mark](mark.md).", "A script.").replace(MARKS + "\n\n", "")}
         self.assertIn(f"[Mark](mark.md)", only[S], "still in the Backlinks")
         self.assertRegex(run(only, references, "--terms", M)[1], r"Script \(.*\n.*lasts: no")
 
-    def test_an_older_group_does_not_last(self):
-        """Script has Mark only in a group of the older shape, and converting Script can take it out."""
-        files = site()
-        files[S] = files[S].replace("A script has a [mark](mark.md).", "A script.")
-        self.assertRegex(run(files, references, "--terms", M)[1], r"Script \(.*\n.*lasts: no")
+    def test_a_group_lasts(self):
         files = good()
         files[L] = files[L].replace("[Type]", "[Script](../../language-terms/scripts/script.md) · [Type]")
         self.assertRegex(run(files, references, "--terms", L)[1], r"Script \(.*\n.*lasts: yes", "a group in the layout lasts")
@@ -233,9 +229,10 @@ class References(unittest.TestCase):
         self.assertIn("reminder: 1 terms that a text links", run(files, check_glossary)[1])
 
     def test_older_pages_are_left_alone(self):
-        code, out, _ = run(site(), references)
+        files = {**site(), S: entry("script", "A script.", "[Scripts](./)")}
+        code, out, _ = run(files, references)
         self.assertEqual((code, "0 pages checked" in out), (0, True), out)
-        self.assertIn("does not have the layout yet", run(site(), references, M)[1])
+        self.assertIn("does not have the layout yet", run(files, references, M)[1])
 
     def test_spacing_from_gitbook_passes(self):
         files = good()
