@@ -3,7 +3,7 @@ term: Phoneme
 slug: phoneme
 aliases: []
 level: intermediate
-depth: core
+depth: deep
 summary: A phoneme is the smallest unit of sound in a language that can distinguish one word from another.
 related:
   - grapheme
@@ -46,25 +46,27 @@ In writing, the matching idea is the [grapheme](../../programming-terms/text-in-
 When we zoom in and look at how a phoneme is connected to other parts of a [design system](../../design-terms/design-system.md), the relationships are strongest when a product, website or tool supports text that is read out loud, or speech-to-text features, which need to consider how words are pronounced. For example:
 
 * **A voice assistant, or any app people talk to.** Speech-to-text software matches the sounds it hears to words it knows. Surnames and business names may need their pronunciation added,<sup>5</sup> so the names in your product are part of the design work.
-* **An app or website that reads text out loud.** This includes every website, because some people use a screen reader, software that reads a page aloud. It works out the sounds of each word and can get a word or a name wrong. When people need the pronunciation, the page can show it. In East Asian writing, this is often small text above or beside a word, called `ruby` in HTML,<sup>6</sup> which changes the [line height](../../design-terms/typography/line-height.md) you need.
+* **Any app or website with text.** Some people use a screen reader, software that reads a page aloud. It works out the sounds of each word and can get a word or a name wrong. Where a page shows how a word is said, East Asian writing often uses small text above or beside the word, called `ruby` in HTML,<sup>6</sup> which needs a larger [line height](../../design-terms/typography/line-height.md).
 * **A sign-up form or a contact list with Japanese names.** These names are often written in [Han characters](../writing-systems-and-scripts/han-characters.md), called kanji in Japanese, which can usually be said in more than one way.<sup>7</sup> That affects the name [component](../../design-terms/component.md) and how a list is sorted.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Keep a list of the names your product uses and how they are said, and give it to the developers. | Expect speech software to know every surname and business name. |
+| List the names your product uses, with how each one is said. Give the list to the developers. | Expect speech software to know every surname and business name. |
 | Let people correct the text when the app hears a word wrong. | Make people say the same word again as their only way to fix it. |
-| Show the pronunciation on the page when the meaning depends on it. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires a way to find it at Level AAA, the strictest of its three levels.<sup>8</sup> | Respell a word in a hidden label, the text in the code that only a screen reader gets. The same label goes to a braille display, a device that shows text as raised dots, so people read the wrong spelling.<sup>9</sup> |
+| Show the pronunciation on the page when the meaning depends on it. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires a way to find it at Level AAA, the strictest of its three levels.<sup>8</sup> | Leave readers to guess between two words that are written the same way. |
 | Add a second field where people type how their name is said, if your product supports Japanese. | Guess how a name is said from its characters. |
 
-All of these are advice, except the one marked as a requirement.
+### Common mistake
+
+Respelling a word in a hidden label so that a screen reader says it correctly. A hidden label is text in the code that the page does not show. The same label also goes to a braille display, a device that shows text as raised dots, so people read the wrong spelling.<sup>9</sup> On a button or a field, the label also has to contain the words people see, which is a requirement at Level A in WCAG 2.2.<sup>10</sup> Keep the normal spelling, even when a screen reader says it wrong.
 
 ### Example
 
-The Japanese family name 東海林 can be said Tōkairin or Shōji.<sup>10</sup> The characters are the same, and the sounds are not.
+The Japanese family name 東海林 can be said Tōkairin or Shōji.<sup>11</sup> The characters are the same, and the sounds are not.
 
-A sign-up form with one name field saves only 東海林. Lists of Japanese names are usually sorted by how the names are said,<sup>11</sup> so the contact list has to guess where this person belongs, and the support team has to guess what to call them. With a second field for the pronunciation, the person answers both questions once, and the team can sort the list by that field. The rules a [language](language.md) uses for sorting are called its [collation](../../programming-terms/internationalization-and-localization/collation.md).
+A sign-up form with one name field saves only 東海林. Lists of Japanese names are usually sorted by how the names are said,<sup>12</sup> so the contact list has to guess where this person belongs, and the support team has to guess what to call them. With a second field for the pronunciation, the person answers both questions once, and the team can sort the list by that field. The rules a [language](language.md) uses for sorting are called its [collation](../../programming-terms/internationalization-and-localization/collation.md).
 
 ***
 
@@ -88,5 +90,6 @@ A sign-up form with one name field saves only 東海林. Lists of Japanese names
 7. "Ideographic characters in Japanese names can typically be pronounced in more than one way" - Personal names around the world, W3C [https://www.w3.org/International/questions/qa-personal-names](https://www.w3.org/International/questions/qa-personal-names)
 8. "A mechanism is available for identifying specific pronunciation of words where meaning of the words, in context, is ambiguous without knowing the pronunciation" - Success Criterion 3.1.6 Pronunciation (Level AAA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#pronunciation](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#pronunciation)
 9. "a hinted pronunciation intended only for a text to speech synthesizer to also appears on the braille display" - Pronunciation Gap Analysis and Use Cases, W3C [https://www.w3.org/TR/pronunciation-gap-analysis-and-use-cases/](https://www.w3.org/TR/pronunciation-gap-analysis-and-use-cases/)
-10. "the family name of 東海林賢蔵 (ie. the first three ideographic characters on the left) may be transcribed or pronounced as either Tōkairin or Shōji" - Personal names around the world, W3C [https://www.w3.org/International/questions/qa-personal-names](https://www.w3.org/International/questions/qa-personal-names)
-11. "automatic sorting and retrieval of names, which is typically done on the basis of how the name is pronounced" - Personal names around the world, W3C [https://www.w3.org/International/questions/qa-personal-names](https://www.w3.org/International/questions/qa-personal-names)
+10. "For user interface components with labels that include text or images of text, the name contains the text that is presented visually" - Success Criterion 2.5.3 Label in Name (Level A), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#label-in-name](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#label-in-name)
+11. "the family name of 東海林賢蔵 (ie. the first three ideographic characters on the left) may be transcribed or pronounced as either Tōkairin or Shōji" - Personal names around the world, W3C [https://www.w3.org/International/questions/qa-personal-names](https://www.w3.org/International/questions/qa-personal-names)
+12. "automatic sorting and retrieval of names, which is typically done on the basis of how the name is pronounced" - Personal names around the world, W3C [https://www.w3.org/International/questions/qa-personal-names](https://www.w3.org/International/questions/qa-personal-names)
