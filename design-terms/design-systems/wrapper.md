@@ -65,7 +65,7 @@ The word is used at different sizes, from a whole page to a single component.
 
 ### Future friendly approach to wrappers
 
-**Use the word as a message to your developer.** When a container is there only for spacing and alignment, put "wrapper" in its name. It says: this box is here to give its children some rules. If they can build it in a better way, they should.
+**Use the word as a message to your developer.** When a container is there only for spacing and alignment, put "wrapper" in its name. It says: this box is here to give its children some rules. If your developer can build it in a better way, they should.
 
 **Some wrappers are only for the design tool, and some translate into code.** Design tools and code don't always align, so sometimes we have to add extra wrappers in Figma, for rules that aren't required in code. An `icon-wrapper` is one of those. It makes sure that an icon lines up with the text it sits next to. A `text-wrapper` is different. It sets the spacing and alignment of the text inside it, so it translates into code.
 
