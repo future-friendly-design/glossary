@@ -34,7 +34,7 @@ These parts are still Claude's proposals:
 - A common other name can also be in the Definition, when it helps somebody understand the term.
 
 The section moved on 85 pages in one pull request, and its wording did not change. Its source numbers did, so that they still go up in reading order.
-Line height is being rewritten in a pull request of its own, and gets both changes there.
+Line height was rewritten the same day, and its section moved then.
 Most older entries that have aliases do not have the section yet.
 
 ### Documented in:

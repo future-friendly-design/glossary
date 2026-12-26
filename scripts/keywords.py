@@ -22,8 +22,6 @@ import yaml
 from pages import list_files, printable
 
 MOST, LONGEST = 20, 100
-# Being rewritten in a pull request of its own. Take a page out when that is merged.
-WAITING = {"design-terms/typography/line-height.md"}
 TOP = re.compile(r"\A---\n(.*?\n)---(?:\n|\Z)", re.S)
 
 
@@ -57,8 +55,6 @@ def wanted(data):
 
 def problem(page, data):
     """What is wrong with an entry's keywords, or None."""
-    if page in WAITING:
-        return None
     want, have = wanted(data), [str(k) for k in as_list(data.get("keywords"))]
     if len(want) > MOST or any(len(k) > LONGEST for k in want):
         return f"{page}: GitBook takes {MOST} keywords of up to {LONGEST} characters each, so shorten `aliases`"
@@ -135,8 +131,6 @@ def main():
         with open(p, "w", encoding="utf-8", newline=end) as f:
             f.write(new)
         changed += 1
-    for p in sorted(WAITING & set(pages)):
-        print(f"note: {p} is left out until its own pull request is merged; see WAITING in scripts/keywords.py")
     for line in fails:
         print("PROBLEM:", printable(line))
     print(f"{len(pages)} entries {'checked' if args.check else f'read, {changed} changed'}, {len(fails)} problems")
