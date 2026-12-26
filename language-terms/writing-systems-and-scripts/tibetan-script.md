@@ -118,8 +118,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To wrap, search and shorten text: where can it be split? (2)</summary>
+<summary>To wrap, search and shorten text: where can it be split? (3)</summary>
 
+* [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. Tibetan puts a dot between syllables, not a space between words, so software cannot find a word by looking for spaces
 * [Truncation](../../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit its space. Cut Tibetan after a whole syllable, not in the middle of a stack
 * [Tsheg](tsheg.md): the dot between syllables in Tibetan, as in བོད་ཡིག. Lines break mainly at this dot, because Tibetan does not put spaces between words
 
@@ -135,7 +136,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A Tibetan consonant has a different form when it goes below another one, so test whole stacks, not single consonants
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Serif Tibetan for Tibetan text
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the instructions for building Tibetan stacks, so check
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The ones to look for in Tibetan build the stacks, and place vowel marks above and below them
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. For Tibetan, a font needs the instructions that build the stacks, so check that yours has them
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Tibetan text
 
 </details>
@@ -157,7 +158,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside Tibetan text, so one line can hold two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Tibetan text around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Tibetan text around it
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Tibetan runs in, so Tibetan text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Tibetan. A product that adds a language with this direction has to mirror its layout, not only the text
@@ -190,9 +191,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 36 pages that link to Tibetan script</summary>
+<summary>Backlinks: 27 pages that link to Tibetan script</summary>
 
-**Writing systems & script terms (15):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tsheg](tsheg.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (6):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Tsheg](tsheg.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

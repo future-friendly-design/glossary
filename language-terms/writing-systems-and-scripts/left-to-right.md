@@ -50,17 +50,57 @@ So for a [design system](../../design-terms/design-system.md), the risk is build
 
 ***
 
+## References
+
+**Also called:**
+
+* LTR: the short form, used in code as the value `ltr`. [W3C](https://www.w3.org/International/questions/qa-html-dir) gives both the short form and the full name
+
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Cyrillic script](cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Ol Chiki script](ol-chiki.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (2)</summary>
+
+* [Script](script.md): most of the world's scripts run left to right, but their other rules can differ. Devanagari has this direction, and its text still needs more shaping work than Latin
+* [Text direction](text-direction.md): the script rule that says which way text runs. The web uses left to right when no direction is set, so a missing setting is easy to overlook
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (4)</summary>
+
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. A left-to-right page gets it as soon as someone types an Arabic or Hebrew name
+* [Design system](../../design-terms/design-system.md): left to right is the default, so nobody has to decide on it. That is how layouts fixed to the left edge get built in by accident
+* [Latin script](latin-script.md): runs left to right, as in English. A design tested with Latin text alone will not show which parts depend on that direction
+* [Right-to-left](right-to-left.md): breaks a layout that is fixed to the left edge. Use start and end in place of left and right, and the same layout can serve both directions
+
+</details>
+
+<details>
+
+<summary>Backlinks: 36 pages that link to Left-to-right</summary>
+
+**Writing systems & script terms (27):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Ol Chiki script](ol-chiki.md) · [Right-to-left](right-to-left.md) · [Script rules](script-rules.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+
+**Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Internationalization & localization terms (4):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [dir (MDN HTML global attribute)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir)
 * Foundations: [Structural markup and right-to-left text in HTML (W3C)](https://www.w3.org/International/questions/qa-html-dir)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
-### Sources
+## Cited sources
 
 1. "When text is presented in horizontal lines, most scripts display characters from left to right." - Unicode Standard Annex #9: Unicode Bidirectional Algorithm [https://www.unicode.org/reports/tr9/](https://www.unicode.org/reports/tr9/)
 2. "In HTML the base direction is either (a) set explicitly by the nearest parent element that uses the dir attribute (which could be the html element), or, (b) in the absence of such an attribute, left-to-right (LTR)." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)

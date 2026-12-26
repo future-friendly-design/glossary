@@ -49,16 +49,64 @@ Setting it is more than turning a horizontal block ninety degrees. Digits and sh
 
 ***
 
+## References
+
+**Also called:**
+
+* 縦書き: the name in Japanese. W3C uses it in its [requirements for Japanese text layout](https://www.w3.org/TR/jlreq/)
+
 ### Related terms and mentions
 
-[Baseline](../../design-terms/typography/baseline.md) · [CJK](cjk.md) · [Component](../../design-terms/component.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Script](script.md) · [Script rules](script-rules.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (3)</summary>
+
+* [CJK](cjk.md): a name for Chinese, Japanese and Korean writing together. All three can be set in columns like this, but "tategaki" is the Japanese name
+* [Script](script.md): a set of symbols, marks and rules for writing. Latin letters and digits inside tategaki have their own rules, such as a short number set upright across the column
+* [Vertical text](../../terms/vertical-text.md): tategaki is one kind. Its columns go from right to left, and those of traditional Mongolian go from left to right, so a setting for one is wrong for the other
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (2)</summary>
+
+* [Component](../../design-terms/component.md): turning a box ninety degrees is not enough. Scrolling, form controls and line breaks have to change with the text, so test the whole component
+* [Text direction](text-direction.md): Japanese can run in tategaki or in horizontal lines, and the content decides which fits. Ask your readers which they expect
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (2)</summary>
+
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font can cover every Japanese character and still lack the vertical forms that columns need, so test a real column
+* [Full-width](../../programming-terms/text-in-software/full-width.md): describes a character that fills one square cell. Japanese is traditionally set on a grid of these, so digits and letters mixed in need a width that fits it
+
+</details>
+
+<details>
+
+<summary>Backlinks: 10 pages that link to Tategaki</summary>
+
+**Writing systems & script terms (6):** [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Script rules](script-rules.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
+
+**Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
+
+**Design systems (1):** [Component](../../design-terms/component.md)
+
+**Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+**Text encoding & character terms (1):** [Full-width](../../programming-terms/text-in-software/full-width.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [writing-mode (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/writing-mode)
 * Foundations: [Vertical text (W3C Internationalization)](https://www.w3.org/International/articles/vertical-text/)
 
-### Sources
+## Cited sources
 
 1. "There are three ways to arrange Latin alphanumerics in vertical writing mode:" ... "Set horizontally without changing orientation (called tate-chu-yoko, which means horizontal-in-vertical composition)" - W3C: Requirements for Japanese Text Layout [https://www.w3.org/TR/jlreq/](https://www.w3.org/TR/jlreq/)
 2. "The primary mechanism for vertical layout is the CSS writing-mode property: use vertical-rl for Chinese/Japanese/Korean (lines top-to-bottom; columns progress right-to-left) and vertical-lr for Mongolian (columns progress left-to-right)." - Vertical text (W3C Internationalization) [https://www.w3.org/International/articles/vertical-text/](https://www.w3.org/International/articles/vertical-text/)

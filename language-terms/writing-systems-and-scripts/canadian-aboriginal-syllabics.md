@@ -170,7 +170,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): an Arabic name keeps its own right-to-left direction inside a line of Canadian Aboriginal Syllabics, and its letters still have to join
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Canadian Aboriginal Syllabics text around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Canadian Aboriginal Syllabics text around it
 * [Hebrew script](hebrew-script.md): Hebrew words keep their right-to-left direction inside a line of Canadian Aboriginal Syllabics, but a number among those words still runs left to right
 * [Left-to-right](left-to-right.md): the direction Canadian Aboriginal Syllabics runs in, and the default on the web. That makes it easy to fix a layout to the left edge, which breaks in a right-to-left language
 * [Right-to-left](right-to-left.md): the opposite direction to Canadian Aboriginal Syllabics. A language that runs this way needs the whole layout mirrored, not only the text
@@ -190,9 +190,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 36 pages that link to Canadian Aboriginal Syllabics script</summary>
+<summary>Backlinks: 25 pages that link to Canadian Aboriginal Syllabics script</summary>
 
-**Writing systems & script terms (13):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Featural script](featural-alphabet.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (2):** [Featural script](featural-alphabet.md) · [Syllabary](syllabary.md)
 
 **Language & linguistic terms (2):** [Language](../linguistics/language.md) · [Macrolanguage](../linguistics/macrolanguage.md)
 

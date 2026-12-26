@@ -45,14 +45,61 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Armenian script](armenian-script.md) · [Bidirectional text](bidirectional-text.md) · [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Diacritic](diacritic.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../linguistics/language.md) · [Mark](mark.md) · [Measure](../../design-terms/typography/measure.md) · [Orthography](orthography.md) · [Script](script.md) · [Symbol](symbol.md) · [Tsheg](tsheg.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (3)</summary>
+
+* [Diacritic](diacritic.md): a small mark added to another symbol, such as the accent in `é`. A punctuation mark is not added to a symbol
+* [Mark](mark.md): a symbol that changes or goes with another symbol. A punctuation mark shares the word "mark", but it stands alone
+* [Symbol](symbol.md): one visual element of a script. A punctuation mark is a symbol that structures text and does not stand for a sound
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (5)</summary>
+
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. A punctuation mark there can land on the wrong side, so test an Arabic phrase that ends in an exclamation mark inside an English sentence
+* [Language](../linguistics/language.md): a system of words and grammar that a community uses. Each one can have its own punctuation, such as the `¿` that opens a question in Spanish
+* [Orthography](orthography.md): the rules one language has for using a script. Punctuation is part of these rules, such as how quotation marks look
+* [Script](script.md): a set of symbols, marks and rules for writing. Many scripts have their own quotation marks, so punctuation is not one fixed set
+* [Tsheg](tsheg.md): the punctuation symbol that separates syllables in Tibetan. Lines mainly break at it, so it does a job that a space does in English
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (4)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Unicode gives each punctuation character a number, as it does for letters
+* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. A punctuation mark does not attach to another character
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The punctuation that ends a sentence can have a different glyph in another language
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It puts punctuation in a group of its own, apart from letters and combining marks
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Punctuation mark</summary>
+
+**Writing systems & script terms (3):** [Armenian script](armenian-script.md) · [Mark](mark.md) · [Tsheg](tsheg.md)
+
+**Typography (1):** [Measure](../../design-terms/typography/measure.md)
+
+**Font terms (2):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md)
+
+**Text encoding & character terms (5):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Unicode Standard Annex #44: General Category Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
 
-### Sources
+## Cited sources
 
 1. Unicode sorts punctuation into its own General Category group (P), separate from letters (L) and marks (M) - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)

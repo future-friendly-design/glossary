@@ -85,11 +85,9 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Sign language</summary>
+<summary>Backlinks: 13 pages that link to Sign language</summary>
 
 **Language & linguistic terms (5):** [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md)
-
-**Writing systems & script terms (2):** [Text direction](../writing-systems-and-scripts/text-direction.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
 
 **Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 

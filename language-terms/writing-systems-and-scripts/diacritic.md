@@ -78,7 +78,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <summary>To show it on screen: what does it need to look right? (2)</summary>
 
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of letters and marks. Check that yours has the diacritics your languages use
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of letters and marks. It needs the diacritics your languages use, and the instructions for placing them, so test real words
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. With too little, a diacritic can be cut off
 
 </details>
@@ -97,9 +97,9 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <details>
 
-<summary>Backlinks: 36 pages that link to Diacritic</summary>
+<summary>Backlinks: 34 pages that link to Diacritic</summary>
 
-**Writing systems & script terms (14):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Harakat](harakat.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Punctuation mark](punctuation-mark.md) · [Script](script.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md)
+**Writing systems & script terms (12):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Harakat](harakat.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Punctuation mark](punctuation-mark.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md)
 
 **Typography (6):** [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 

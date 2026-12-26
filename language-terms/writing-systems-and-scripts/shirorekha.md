@@ -77,15 +77,94 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 
 ***
 
+## References
+
+**Also called:**
+
+* Head stroke: the [Unicode Standard](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/) writes it as one word, "headstroke"
+* Headline: a name used by type designers, as in this [guide to Devanagari typography](https://www.alphabettes.org/devanagari-typography-101-a-guide-for-typesetting-with-latin/). The same word is used for the title of an article
+
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [Conjunct](conjunct.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Hanging baseline](hanging-baseline.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tracking](../../design-terms/typography/tracking.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (7)</summary>
+
+* [Bengali-Assamese script](bengali-assamese.md): a script with a shirorekha. It joins the letters along the top, and the hanging baseline is based on it
+* [Conjunct](conjunct.md): a joined form of two or more consonants. The shirorekha has to continue across a conjunct, or the word looks broken
+* [Devanagari script](devanagari.md): a script with a shirorekha. In `नमस्ते`, it is the line across the top of the word
+* [Mark](mark.md): a symbol that changes or goes with another symbol. A shirorekha is not a mark, because it is part of the shape of each letter
+* [Matra](matra.md): a vowel mark added to a consonant. A matra writes a vowel, while the shirorekha is part of the shape of the letters
+* [Script](script.md): a set of symbols, marks and rules for writing. Some scripts have a shirorekha, such as Devanagari, Bengali-Assamese and Gurmukhi
+* [Script rules](script-rules.md): say how the symbols of a script behave. Whether a script has a shirorekha, and how it joins the letters, is one of these rules
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (2)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font can have every letter and still not join the shirorekha correctly
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each script with a shirorekha, then look at the line in real words
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (8)</summary>
+
+* [Arabic script](arabic-script.md): a script where most letters connect. Extra letter spacing breaks those connections, just as it breaks a shirorekha
+* [Baseline](../../design-terms/typography/baseline.md): the line that symbols are placed on. Latin letters sit on a bottom line, and most letters with a shirorekha hang from the top
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. When Devanagari text is spaced out on purpose, the space goes after each syllable, not after each character
+* [Hanging baseline](hanging-baseline.md): an invisible line at the top that symbols hang from. The shirorekha is the visible stroke that runs along it
+* [Latin script](latin-script.md): a script that sits on a bottom baseline. When Latin and Devanagari share a line, their top lines differ, so check how they look together
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. Adding more can break the shirorekha, so the word looks split
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. Marks can stack above and below the shirorekha, so a value for Latin may cut them off
+* [Tracking](../../design-terms/typography/tracking.md): the typographer's word for changing the space between all the characters in a text. A value that suits Latin can break a shirorekha
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (2)</summary>
+
+* [Language](../linguistics/language.md): a system of words and grammar that a community uses. If a script has a shirorekha, every language written in that script uses it
+* [Orthography](orthography.md): the rules one language has for using a script. The shirorekha comes from the script, so check the spelling and punctuation of each language separately
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. A shirorekha affects its choices for spacing, alignment and fonts
+* [Design token](../../design-terms/design-token.md): saves one design decision. Keep one letter spacing token, and let it hold another value for a language whose script has a shirorekha
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Shirorekha</summary>
+
+**Writing systems & script terms (6):** [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Script rules](script-rules.md) · [Tamil script](tamil-script.md)
+
+**Typography (3):** [Baseline](../../design-terms/typography/baseline.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Tracking](../../design-terms/typography/tracking.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Developing OpenType Fonts for Devanagari Script (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
 
-### Sources
+## Cited sources
 
 1. "Within a Hindi word, spacing glyphs are typically joined together at the top bar (shirorekha)." ... "some letters create a gap in the line (while still joining at either side)" - Devanagari Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
 2. "The hanging baseline is based on the top bar that joins the letters." - Bengali/Bangla Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/beng/bn.html](https://r12a.github.io/scripts/beng/bn.html)

@@ -46,14 +46,52 @@ So for a [design system](../../design-terms/design-system.md), the tsheg is what
 
 ***
 
+## References
+
+**Also called:**
+
+* Tsek: another way to write the Tibetan name in Latin letters. [Unicode](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/) uses it, and gives "tsheg" beside it
+
 ### Related terms and mentions
 
-[Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Punctuation mark](punctuation-mark.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Tibetan script](tibetan-script.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (3)</summary>
+
+* [Punctuation mark](punctuation-mark.md): a symbol that structures text and stands alone. The tsheg is one, but it often behaves like a space, because many Tibetan words are one syllable
+* [Stacking script](stacking-script.md): a script that puts some consonants in a vertical stack, such as Tibetan. The dot separates syllables, so a stack stays whole when lines break there
+* [Tibetan script](tibetan-script.md): puts this dot between syllables, as in བོད་ཡིག, and no spaces between words. Software that looks for spaces will not find where to wrap
+
+</details>
+
+<details>
+
+<summary>To wrap, search and shorten text: where can it be split? (3)</summary>
+
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it, such as Tibetan. Breaking lines is a separate job, so test both
+* [Design system](../../design-terms/design-system.md): write down that Tibetan lines break mainly at the tsheg. There is a second kind of tsheg that does not allow a break, so developers need to know about both
+* [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. The tsheg shows where a syllable ends but not where a word ends, so do not use it to count words
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Tsheg</summary>
+
+**Writing systems & script terms (5):** [Brahmic scripts](brahmic-scripts.md) · [Punctuation mark](punctuation-mark.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Tibetan script](tibetan-script.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
+
+**Text encoding & character terms (1):** [Segmentation](../../programming-terms/text-in-software/segmentation.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Tibetan Script Resources (W3C)](https://www.w3.org/TR/tibt-lreq/)
 
-### Sources
+## Cited sources
 
 1. "Words boundaries are not indicated. However, Tibetan words are made up of one or more units called tsheg-bar which are basically equivalent to phonological syllables. The tsheg-bar units are separated using ་ U+0F0B TIBETAN MARK INTERSYLLABIC TSHEG." - Tibetan Script Resources (W3C) [https://www.w3.org/TR/tibt-lreq/](https://www.w3.org/TR/tibt-lreq/)

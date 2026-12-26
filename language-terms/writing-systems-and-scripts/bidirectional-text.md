@@ -78,17 +78,89 @@ Assuming that marking the block right to left is enough, and the algorithm will 
 
 ***
 
+## References
+
+**Also called:**
+
+* Bidi: the short form, used in "bidi text" and "bidi algorithm". The [Unicode glossary](https://www.unicode.org/glossary/#BIDI) gives it as an abbreviation of bidirectional
+
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Character](../../programming-terms/text-in-software/character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](../../design-terms/component.md) · [Cyrillic script](cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Punctuation mark](punctuation-mark.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Slot](../../design-terms/design-systems/slot.md) · [Spacing](../../design-terms/design-tokens/spacing.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): Arabic digits run left to right inside right-to-left text, so an Arabic line with a price or a date in it is bidirectional even with no English
+* [Hebrew script](hebrew-script.md): a line of Hebrew often holds a web address or a brand name. Test with real ones, because Hebrew words alone will not show a problem with the order
+* [Latin script](latin-script.md): an English product can have bidirectional text too. One Arabic or Hebrew name in a list is enough, so test for it before you add a new language
+* [Left-to-right](left-to-right.md): what a web page uses when no direction is set. A right-to-left line with English in it can then come out in the wrong order
+* [Right-to-left](right-to-left.md): setting this for a whole page is not enough. A name or a web address inside the line can still move the text around it, so isolate each of those in the code
+* [Text direction](text-direction.md): the script rule that says which way text runs. In a mixed line, the main direction decides where spaces and punctuation go, so a wrong setting moves them
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (3)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The stored order and the order on screen are different here, so text that looks scrambled can still be saved correctly
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Putting two directions in order is a separate job, so test both
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Its steps for ordering mixed text need to know the main direction of the line, which a developer has to set
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (3)</summary>
+
+* [Language](../linguistics/language.md): naming the language in the code does not set the direction. Developers have to set both, and a reader of the language should check the result
+* [Script](script.md): brings its own direction with it. Any place that shows names people type in can receive a script you did not plan for
+* [Script rules](script-rules.md): say how the symbols of a script behave. Direction is just one of them, so Arabic in the right order can still have letters that do not join
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (4)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a table row or a tag. Review it with mixed text inside, because text in one direction hides the problem
+* [Design system](../../design-terms/design-system.md): the place to write down which parts of the product show names, prices or web addresses, so that each team tests them with mixed text
+* [Slot](../../design-terms/design-systems/slot.md): an open space inside a component. You may not know what text goes in it, so ask for its direction to be worked out from the content
+* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. Name its sides start and end, not left and right, so that one layout works for both directions
+
+</details>
+
+<details>
+
+<summary>Backlinks: 44 pages that link to Bidirectional text</summary>
+
+**Writing systems & script terms (29):** [Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Punctuation mark](punctuation-mark.md) · [Right-to-left](right-to-left.md) · [Script rules](script-rules.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
+
+**Design systems (3):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Slot](../../design-terms/design-systems/slot.md)
+
+**Font terms (1):** [OpenType](../../programming-terms/fonts/opentype.md)
+
+**Internationalization & localization terms (2):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (3):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [unicode-bidi (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/unicode-bidi)
 * Foundations: [Unicode Bidirectional Algorithm basics (W3C)](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
-### Sources
+## Cited sources
 
 1. "the order of characters in memory (logical) is not the same as the order in which they are displayed (visual)." ... "each character in Unicode has an associated directional property." ... "When the bidi algorithm encounters characters with neutral directional properties (such as spaces and punctuation) it works out how to handle them by looking at the surrounding characters." ... "In such a case the neutral character (or characters) will be treated as if they have the same directionality as the prevailing base direction." - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
 2. "A sequence of strongly-typed RTL characters will be displayed from right to left. This is independent of the surrounding base direction." ... "the order in which directional runs are displayed across the page depends on the prevailing base direction." - Unicode Bidirectional Algorithm basics (W3C) [https://www.w3.org/International/articles/inline-bidi-markup/uba-basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)

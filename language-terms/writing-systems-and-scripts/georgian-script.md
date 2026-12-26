@@ -166,7 +166,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Georgian sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Georgian text around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Georgian text around it
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Georgian runs in, so Georgian text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Georgian. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -188,9 +188,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 37 pages that link to Georgian script (Mkhedruli)</summary>
+<summary>Backlinks: 26 pages that link to Georgian script (Mkhedruli)</summary>
 
-**Writing systems & script terms (13):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Bidirectional text](bidirectional-text.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (2):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

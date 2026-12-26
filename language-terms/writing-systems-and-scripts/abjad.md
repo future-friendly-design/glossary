@@ -58,15 +58,81 @@ For example, the Arabic script writes Arabic as an abjad, with short vowels omit
 
 ***
 
+## References
+
+**Also called:**
+
+* Consonant alphabet: a longer name that says what the letters stand for, sometimes written "consonantal alphabet". [Microsoft](https://learn.microsoft.com/en-us/globalization/fonts-layout/writing-systems) uses it beside "abjad"
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Bidirectional text](bidirectional-text.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Diacritic](diacritic.md) · [Font](../../programming-terms/fonts/font.md) · [Harakat](harakat.md) · [Hebrew script](hebrew-script.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (6)</summary>
+
+* [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel, and marks can change it. In an abjad, short vowels are usually left out
+* [Alphabet](alphabet.md): a type of script with separate letters for consonants and vowels. An abjad has letters for the consonants and usually leaves short vowels out
+* [Arabic script](arabic-script.md): an abjad when it writes Arabic. In Kashmiri and Uyghur every vowel is written, so there it works as an alphabet: check the language, not only the script
+* [Hebrew script](hebrew-script.md): an abjad whose letters do not join. Vowels can be shown with points added to the consonants, so check that your font can place them if your text uses them
+* [Script](script.md): a set of symbols, marks and rules for writing. An abjad is one type of script, but the name does not tell you which way the text runs or if the letters join
+* [Writing system](writing-system.md): how one language is written. "Abjad" describes a script inside one writing system, so the same script can be an alphabet in another
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (5)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. Plan for an abjad as new work in typography, code and layout, not as one more font
+* [Language](../linguistics/language.md): a font that works for one language can fail for another in the same abjad. For example, a font made for Arabic may not have every letter Urdu needs
+* [Latin script](latin-script.md): an alphabet, and where most projects start. Adding another alphabet with the same direction is often close to a font change, but adding an abjad is often not
+* [Orthography](orthography.md): the rules one language has for using a script. Whether the vowels are written can change with the language, so check these rules and not only the word "abjad"
+* [Script rules](script-rules.md): say how the symbols of a script behave. Two abjads can differ: Arabic letters join and Hebrew letters do not
+
+</details>
+
+<details>
+
+<summary>To show it on screen: what does it need to look right? (4)</summary>
+
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Arabic needs it to join letters and Hebrew to place vowel points, so right-to-left support is not enough
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. It can have every letter of an abjad and still not have the instructions to join letters or place vowel marks
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One drawn only for Latin has nothing to offer Arabic, so choose a companion typeface with someone who reads the script
+* [Typography](../../terms/typography.md): the work of deciding how written text looks. Decide again for an abjad: Arabic letters tend to reach further up and down than Latin ones, so test the line height with Arabic text
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (3)</summary>
+
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line, such as a Latin brand name inside Arabic. Isolate names that people type, so that they cannot change the order of the text around them
+* [Component](../../design-terms/component.md): a reusable piece of a user interface. For Arabic and Hebrew its layout is often mirrored, so say "start" and "end" in your decisions, not "left" and "right"
+* [Text direction](text-direction.md): the script rule that says which way text runs. It is right to left for Arabic and Hebrew, so their text aligns to the right by default
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Abjad</summary>
+
+**Writing systems & script terms (7):** [Abugida](abugida.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Harakat](harakat.md) · [Hebrew script](hebrew-script.md) · [Script](script.md) · [Symbol](symbol.md)
+
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Unicode Glossary: Abjad](https://www.unicode.org/glossary/#abjad)
 
-### Sources
+## Cited sources
 
 1. "An abjad is a writing system in which consonant sounds are written but short vowel sounds are typically omitted. The main letters are all consonants (or long vowels)" - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)
 2. "A writing system that consists of letters for the writing of both consonants and vowels is called an alphabet." - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)

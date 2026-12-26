@@ -55,15 +55,69 @@ For type and product work the defining consequence is scale. A logographic scrip
 
 ***
 
+## References
+
+**Also called:**
+
+* Logogram: the word for one symbol of a logographic script. The [Unicode glossary](https://www.unicode.org/glossary/#logograph) gives it as another word for "logograph"
+* Logography: a name for writing with logograms, used by researchers, as in this [paper from the University of Sheffield](https://eprints.whiterose.ac.uk/id/eprint/91110/). The word is also used for an old way of printing
+
 ### Related terms and mentions
 
-[Alphabet](alphabet.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](cjk.md) · [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Language](../linguistics/language.md) · [Logosyllabary](logosyllabary.md) · [Pictographic](pictographic.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (10)</summary>
+
+* [Alphabet](alphabet.md): a type of script whose letters stand for sounds, with separate letters for consonants and vowels. In a logographic script, a symbol stands for a word or a unit of meaning
+* [Character](../../programming-terms/text-in-software/character.md): the usual name for one symbol of a logographic script. In software the same word means any stored unit of text, so say which one you mean
+* [Han characters script](han-characters.md): the main logographic script today. The same character can need a different shape in Chinese, Japanese and Korean, so set the language of the text
+* [Ideographic](ideographic.md): describes a symbol that stands for an idea. Han characters are often called this, but write "logographic", because each one stands for a word
+* [Language](../linguistics/language.md): a logographic symbol is tied to a word in a language. It is not a picture that everyone can understand
+* [Logosyllabary](logosyllabary.md): a more exact name for a logographic script like Chinese, where each character also stands for a syllable
+* [Script](script.md): a set of symbols, marks and rules for writing. Logographic is a rare type of script, but Chinese and Japanese text both use it
+* [Syllabary](syllabary.md): a type of script where each symbol stands for a syllable. Everyday Japanese mixes two syllabaries with logographic characters on one line
+* [Symbol](symbol.md): one visual element of a script. A logographic script has thousands, and an alphabet has a few dozen, so plan for far more from the start
+* [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md): the published document that defines Unicode. It quotes a dictionary that calls Han characters "logographic", but its own name for them is "ideographs", so expect to meet both words
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (3)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For a logographic script it can be very large, so plan how it loads
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font by leaving shapes out. This matters for a logographic script with thousands of them, but a name with a character you left out will not show in your font
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has no glyph for a Han character, the reader sees an empty box or a shape from another font
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (1)</summary>
+
+* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns typed sounds or shapes into characters. Do not react to each key press, because the person is still choosing the character
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Logographic</summary>
+
+**Writing systems & script terms (8):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Logosyllabary](logosyllabary.md) · [Pictographic](pictographic.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md)
+
+**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md)
+
+**Internationalization & localization terms (1):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Unicode Glossary: Logograph](https://www.unicode.org/glossary/#logograph)
 
-### Sources
+## Cited sources
 
 1. "Any symbol that primarily represents a word (or morpheme) in contrast to a sound or pronunciation." - Unicode Glossary: Logograph [https://www.unicode.org/glossary/#logograph](https://www.unicode.org/glossary/#logograph)
 2. "They are logographic (each character represents a word, not just a sound) characters that developed from pictographic and ideographic principles." (Chapter 18 reproduces this from the dictionary Kōjien) - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)

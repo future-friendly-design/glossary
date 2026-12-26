@@ -105,7 +105,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Alphabet](alphabet.md): the type of script traditional Mongolian is. Consonants and vowels each have their own letters
 * [Joining](joining.md): the script rule that makes letters connect. Most Mongolian letters change shape for the start, middle or end of a word, or for standing alone
 * [Mark](mark.md): a symbol that is added to another symbol. The Mongolian script has no vowel marks, because its vowels are letters
-* [Script](script.md): a set of symbols, marks and rules for writing. Mongolian has two in use, traditional Mongolian and Cyrillic, so ask which one your readers use
+* [Script](script.md): a set of symbols, marks and rules for writing. The Mongolian language has two in use, traditional Mongolian and Cyrillic, so ask which one your readers use
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as how Mongolian letters join and which way Mongolian runs
 * [Symbol](symbol.md): one visual element of a script. In the Mongolian script, the letters are its symbols
 * [Tone mark](tone-mark.md): a mark that shows the tone of a syllable. The Mongolian script has none
@@ -117,7 +117,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. A vertical column can still hold an Arabic name, so test one, because the two scripts run in different directions
-* [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Mongolian text around them
+* [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Mongolian text around it
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Right-to-left](right-to-left.md): the direction of scripts such as Arabic and Hebrew. Mongolian does not run this way: its text runs down, and its columns go from left to right
 * [Text direction](text-direction.md): the script rule that says which way text runs. Traditional Mongolian runs from top to bottom, so a layout made for horizontal lines cannot simply be reused
@@ -187,9 +187,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 32 pages that link to Mongolian script (traditional)</summary>
+<summary>Backlinks: 23 pages that link to Mongolian script (traditional)</summary>
 
-**Writing systems & script terms (13):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Joining](joining.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (4):** [Alphabet](alphabet.md) · [Joining](joining.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

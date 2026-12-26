@@ -54,15 +54,51 @@ The practical consequence is the unit of layout. Because Hangul builds syllable 
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Alphabet](alphabet.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Font](../../programming-terms/fonts/font.md) · [Hangul script](hangul.md) · [Language](../linguistics/language.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (8)</summary>
+
+* [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. Canadian Aboriginal Syllabics is sometimes called a featural abugida, but this glossary lists it as a syllabary
+* [Alphabet](alphabet.md): a type of script with separate letters for consonants and vowels. In an ordinary alphabet, the shape of a letter is not based on its sound
+* [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md): a syllabary that is often described as featural. Turning a symbol changes its vowel, so a symbol shown the wrong way round is a different syllable
+* [Hangul script](hangul.md): the Korean script, and the best-known example. Its letters are grouped into square blocks, so do not plan for a simple row of letters
+* [Script](script.md): a set of symbols, marks and rules for writing. "Featural" describes how the shapes were designed, and does not tell you how the text is laid out
+* [Syllabary](syllabary.md): a type of script with one symbol for a whole syllable. Most give each syllable its own unrelated symbol, but in a featural script related sounds look related
+* [Symbol](symbol.md): one visual element of a script. In Hangul, ㄴ (n) gains a stroke to become ㄷ (d), so one small stroke changes the sound
+* [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md): the published document that defines Unicode. It says that Hangul "may be considered a featural syllabic script", so you can meet more than one name for its type
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (2)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font for Hangul has to fit the letters of each syllable into an even square, so judge whole blocks and not single letters
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. It is drawn for particular scripts, so a typeface chosen for Latin text may have no Hangul at all
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Featural script</summary>
+
+**Writing systems & script terms (5):** [Alphabet](alphabet.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Hangul script](hangul.md) · [Script](script.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Featural writing system (Wikipedia)](https://en.wikipedia.org/wiki/Featural_writing_system)
 
-### Sources
+## Cited sources
 
 1. "Korean Hangul may be considered a featural syllabic script." - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
 2. "By adding strokes to these 5 basic consonant characters depending on the intensity of the sound, a total of 17 consonant characters were created. For example, from the basic consonant ㄴ[n], a stronger sound is represented by ㄷ[d], and an even stronger sound by ㅌ[t]." - The spirit and principles behind Hangeul's creation (Korean Cultural Center) [https://www.koreanculture.org/gallery-korea/2024/04/07/hangeul](https://www.koreanculture.org/gallery-korea/2024/04/07/hangeul)

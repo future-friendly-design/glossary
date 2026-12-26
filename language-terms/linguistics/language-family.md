@@ -78,11 +78,11 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Language family</summary>
+<summary>Backlinks: 16 pages that link to Language family</summary>
 
 **Language & linguistic terms (7):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
 
-**Writing systems & script terms (8):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Script](../writing-systems-and-scripts/script.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
+**Writing systems & script terms (5):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 

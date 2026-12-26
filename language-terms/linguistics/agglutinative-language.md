@@ -81,11 +81,9 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Agglutinative language</summary>
+<summary>Backlinks: 10 pages that link to Agglutinative language</summary>
 
 **Language & linguistic terms (2):** [Language](language.md) · [Language family](language-family.md)
-
-**Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
 
 **Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 

@@ -54,14 +54,60 @@ A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consona
 
 ***
 
+## References
+
+**Also called:**
+
+* Halant: the name often used in Hindi. It can mean the consonant that has lost its vowel as well as the mark. See the [Unicode Standard](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
+* Halanta: the name Unicode gives to this mark in some scripts, such as [Dives Akuru](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-15/)
+* Hasanta: the name used for this mark in the Syloti Nagri script, as on [Omniglot](https://www.omniglot.com/writing/syloti.htm)
+* Pulli: the name used in Tamil, given in the [Unicode glossary](https://www.unicode.org/glossary/#virama)
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Reph](reph.md) · [Script](script.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (5)</summary>
+
+* [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. A virama removes that vowel and leaves only the consonant
+* [Brahmic scripts](brahmic-scripts.md): a family of related scripts, and many of them use a virama. In Tamil it usually stays visible as a dot, and in Devanagari it often joins two consonants
+* [Devanagari script](devanagari.md): a script where a virama can join consonants. `क` with a virama is `क्`, and adding `त` makes `क्त`
+* [Mark](mark.md): a symbol that changes or goes with another symbol. A virama is the kind of mark that cancels a built-in vowel
+* [Matra](matra.md): a mark that changes the vowel built into a consonant to a different one. A virama removes that vowel and does not add another
+
+</details>
+
+<details>
+
+<summary>To show it on screen: what does it need to look right? (6)</summary>
+
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Tools differ in how well they do it, so test a word with a virama early
+* [Conjunct](conjunct.md): a joined form of two or more consonants. In scripts such as Devanagari, a virama between two consonants asks software to make one
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Depending on the font, a virama may be a small visible stroke or disappear into a conjunct
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Devanagari, a virama after the consonant ra can lead to this, as in `कर्म`
+* [Reph](reph.md): a small hook that the consonant ra can become in some Indic scripts. In Devanagari `कर्म`, a virama is stored after the ra, but the reader sees only the hook
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. The font can have a conjunct, but software has to act on the virama to show it
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Virama</summary>
+
+**Writing systems & script terms (9):** [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Reph](reph.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md)
+
+**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
+
+**Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Developing OpenType Fonts for Devanagari Script (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
 
-### Sources
+## Cited sources
 
 1. "Halant (Virama) - The character used after a consonant to "strip" it of it's inherent vowel." ... "A syllable containing halant characters may be shaped with no visible halant signs by using different consonant forms or conjuncts instead." - Microsoft: Developing OpenType Fonts for Devanagari Script [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)

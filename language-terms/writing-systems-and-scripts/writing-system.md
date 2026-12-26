@@ -81,16 +81,73 @@ When a language has more than one writing system, let the reader choose instead 
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Logosyllabary](logosyllabary.md) · [Mark](mark.md) · [Measure](../../design-terms/typography/measure.md) · [Mongolian script (traditional)](mongolian-script.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Phoneme](../linguistics/phoneme.md) · [Pictographic](pictographic.md) · [Readability](../../design-terms/typography/readability.md) · [Reph](reph.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Sign language](../linguistics/sign-language.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Tone mark](tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (5)</summary>
+
+* [Language](../linguistics/language.md): a system of words and grammar. One language can have more than one writing system, as Serbian does, so let readers choose instead of guessing from their location
+* [Orthography](orthography.md): the rules one language has for using a script. This is the half of a writing system that a font check misses, such as the quotation marks in French
+* [Script](script.md): a set of symbols, marks and rules for writing. It is one half of a writing system, so supporting the script is not the same as supporting the language
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as which way they run. You can plan these once, because they stay the same in every writing system that uses the script
+* [Symbol](symbol.md): one visual element of a script. Two writing systems can share the same symbols and use them for different purposes, so check each language
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (4)</summary>
+
+* [Alphabet](alphabet.md): a type of script with separate letters for consonants and vowels. "We support the Latin alphabet" does not mean that you support Vietnamese
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. For each language, write down which text settings have to change, starting with line height
+* [Han characters script](han-characters.md): called kanji in Japanese. The Japanese writing system mixes them with hiragana, katakana and Latin, so one line of text can need four scripts
+* [Latin script](latin-script.md): shared by the writing systems of English, French, Vietnamese and many more. A design tested only in English can still fail in the others
+
+</details>
+
+<details>
+
+<summary>To show it on screen: what does it need to look right? (5)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. It can draw every symbol of a script, and still does not know the spelling or number formats of a language
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When all the glyphs appear, the language looks supported, but marks can still run into the line above
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value set for English or French can be too small for Vietnamese, so do not save one fixed number for every language
+* [Mark](mark.md): a symbol that is added to another symbol. How many can stack on a letter depends on the writing system: one in French, more than one in Vietnamese
+* [Typography](../../terms/typography.md): the work of deciding how written text looks. A value that works for French can cut off Vietnamese, although both use the Latin script, so check it for each language
+
+</details>
+
+<details>
+
+<summary>Backlinks: 62 pages that link to Writing system</summary>
+
+**Writing systems & script terms (38):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Logosyllabary](logosyllabary.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Pictographic](pictographic.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+
+**Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Phoneme](../linguistics/phoneme.md)
+
+**Typography (5):** [Figure styles](../../design-terms/typography/figure-styles.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (6):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md)
+
+**Text encoding & character terms (7):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Internationalization Glossary: writing system (W3C)](https://www.w3.org/TR/i18n-glossary/)
 * Resource library: [Language support in fonts (Google Fonts Knowledge)](https://fonts.google.com/knowledge/using_type/language_support_in_fonts)
 
-### Sources
+## Cited sources
 
 1. "For example, the modern Japanese writing system uses four scripts: Han ideographs, Hiragana, Katakana and Latin (Romaji)." - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)
 2. "For example, Serbian is written in both Cyrillic and Latin script" - Unicode CLDR: Script Names [https://cldr.unicode.org/translation/displaynames/script-names](https://cldr.unicode.org/translation/displaynames/script-names)

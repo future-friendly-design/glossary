@@ -126,7 +126,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Hindi, the script is called देवनागरी
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses Devanagari
 * [Language](../linguistics/language.md): Devanagari is used to write many, such as Hindi, Marathi, Sanskrit and Nepali
-* [Language family](../linguistics/language-family.md): languages that share an origin. English and Hindi are in one family, but Hindi needs a font for Devanagari, so do not choose fonts by family
+* [Language family](../linguistics/language-family.md): languages that share an origin. English and Hindi are in one family, but Hindi needs a font for Devanagari, so do not choose fonts by language family
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With it, software can look up what is usual for Hindi or for Nepali, which share Devanagari
 * [Orthography](orthography.md): the rules one language has for using a script, so two languages that share Devanagari can have different rules
 * [Writing system](writing-system.md): a script together with the orthography of one language. Devanagari can be part of more than one
@@ -150,10 +150,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The Devanagari syllable कि is two characters, a consonant and a vowel mark
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Devanagari is one of them, although it runs left to right like English
+* [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md): a unit of writing that a reader sees as one, such as क्ष, which is stored as several characters. Count these units in a field with a length limit
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In कि, the vowel mark is stored after the consonant and appears before it
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It moves the left-side vowel mark, and uses the font's instructions to form Devanagari conjuncts
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Devanagari looks wrong even with the right font
@@ -200,9 +201,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 66 pages that link to Devanagari script</summary>
+<summary>Backlinks: 57 pages that link to Devanagari script</summary>
 
-**Writing systems & script terms (26):** [Abugida](abugida.md) · [Alphasyllabary](alphasyllabary.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Hanging baseline](hanging-baseline.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (17):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (3):** [Autonym](../linguistics/autonym.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md)
 

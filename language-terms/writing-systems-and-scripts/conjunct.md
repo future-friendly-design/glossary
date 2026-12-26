@@ -52,15 +52,68 @@ So for a [design system](../../design-terms/design-system.md), a font that conta
 
 ***
 
+## References
+
+**Also called:**
+
+* Conjunct consonant: a longer name, used by [Omniglot](https://www.omniglot.com/writing/devanagari.htm) and other pages about Indic scripts
+
 ### Related terms and mentions
 
-[Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Language](../linguistics/language.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Mark](mark.md) · [Matra](matra.md) · [Ol Chiki script](ol-chiki.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Virama](virama.md) · [Warang Citi script](warang-citi.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (7)</summary>
+
+* [Devanagari script](devanagari.md): one of the scripts that use conjuncts. In the word हिन्दी ("Hindi"), two consonants join into the conjunct न्द
+* [Language](../linguistics/language.md): a system of words and grammar that a community uses. Which consonants join into a conjunct can depend on the language, as well as the font
+* [Mark](mark.md): a symbol that changes or goes with another symbol. One mark, the virama, shows that there is no vowel between the consonants of a conjunct
+* [Reph](reph.md): a form the consonant ra can take when it comes first in a group of consonants. In `कर्म`, ra becomes a small hook above म, not a full letter beside it
+* [Script](script.md): a set of symbols, marks and rules for writing. Indic scripts do not all use conjuncts in the same way: Tamil has very few, so check each script
+* [Stacking script](stacking-script.md): a script that arranges the consonants of a cluster from top to bottom. Some conjuncts are drawn as a stack too
+* [Virama](virama.md): a mark that cancels the vowel built into a consonant. In Devanagari, `क`, a virama and `ष` make the conjunct `क्ष`
+
+</details>
+
+<details>
+
+<summary>To show it on screen: what does it need to look right? (10)</summary>
+
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Forming conjuncts is a main part of that work
+* [Design system](../../design-terms/design-system.md): where teams share design decisions, such as which font to use. For conjuncts, the font and the shaping software both have to be right
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font can have all the consonants and still not have the conjuncts
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font can cover every Devanagari letter and still not form the conjuncts, so test real words
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. In a conjunct, two or more consonants appear as one combined shape
+* [Matra](matra.md): a mark that changes the vowel of a consonant. To test a font and a tool, type a Devanagari word that has both a conjunct and a left-side matra, such as हिन्दी
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. Its rules tell software which conjuncts to make
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Different tools can use different engines, so check that conjuncts form in every tool your team uses
+* [Shirorekha](shirorekha.md): the line along the top of a word in Devanagari and related scripts. It has to stay joined across a conjunct
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, the consonants do not join into a conjunct
+
+</details>
+
+<details>
+
+<summary>Backlinks: 26 pages that link to Conjunct</summary>
+
+**Writing systems & script terms (13):** [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Devanagari script](devanagari.md) · [Matra](matra.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Virama](virama.md) · [Warang Citi script](warang-citi.md)
+
+**Typography (1):** [Letter spacing](../../design-terms/typography/letter-spacing.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (7):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (1):** [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Developing OpenType Fonts for Devanagari Script (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
 
-### Sources
+## Cited sources
 
 1. "Consonant conjuncts (aka 'conjuncts') - Ligatures of two or more consonants." ... "Halant (Virama) - The character used after a consonant to “strip” it of it's inherent vowel." - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
 2. "Apply OpenType GSUB font features to get the correct glyph shape" ... "Apply feature 'cjct' to substitute conjunct forms." - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)

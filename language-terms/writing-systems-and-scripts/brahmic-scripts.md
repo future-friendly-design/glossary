@@ -133,7 +133,7 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <summary>To choose a font: does it have everything the script needs? (6)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one for each Brahmic script you support, or readers whose device has none see empty boxes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Put one in the list for each Brahmic script you support, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Choose one for the exact Brahmic script you need, not for a related script
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check each language too, because languages that share a Brahmic script can use different symbols
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. For a Brahmic script with conjuncts, the font needs glyphs for them too
@@ -184,9 +184,9 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <details>
 
-<summary>Backlinks: 42 pages that link to Brahmic scripts</summary>
+<summary>Backlinks: 33 pages that link to Brahmic scripts</summary>
 
-**Writing systems & script terms (23):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script](script.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md) · [Virama](virama.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (14):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script](script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
 
 **Typography (2):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md)
 

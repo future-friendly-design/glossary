@@ -105,11 +105,12 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <details>
 
-<summary>To support more languages and scripts: what changes when you add one? (4)</summary>
+<summary>To support more languages and scripts: what changes when you add one? (5)</summary>
 
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Plan for it with CJK text, because a keyboard cannot have one key for each character
 * [Language](../linguistics/language.md): CJK covers written Chinese, Japanese and Korean. Set the language of the text, so that Han characters appear in the right regional shapes
-* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Chinese, Japanese and Korean each need their own
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a code that says which language a text is in. Chinese, Japanese and Korean share many characters, so use the tag to choose the font list with the right shapes
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Do not use one for all Chinese text, because Simplified and Traditional Chinese need different fonts
 * [Writing system](writing-system.md): the symbols and rules for writing one language. CJK is a name for those of China, Japan and Korea together
 
 </details>
@@ -118,7 +119,7 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <summary>To choose a font: does it have everything the script needs? (8)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one for each CJK language you support, or the device chooses, and the result can differ
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the next font in the list, for characters yours does not have. Make a list for each CJK language. In one shared list the first font wins, and Japanese can get Chinese shapes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. Choose a CJK font made for the language of your text, not one font for all of them
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each CJK script you need, not for CJK as a whole
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. CJK fonts are very large, so plan for this
@@ -134,7 +135,7 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 <summary>To store and show the text: how is it saved, and what happens before it appears? (4)</summary>
 
 * [Code point](../../programming-terms/text-in-software/code-point.md): the number Unicode gives to a character. Chinese, Japanese and Korean can share one number for a Han character, so the number does not say which shape to show
-* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Most CJK text does not need it, but Hangul stored as separate letters does
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Most CJK text does not need it, but older Korean spelling, called Old Hangul, does
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. CJK text appears in the order it is stored in
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Its advice is to show each language in a CJK font that is intended for that language
 
@@ -153,16 +154,16 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
 
-* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. The token for body text can hold a different typeface for Chinese, Japanese and Korean, under the same name
-* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for each CJK language can bring its own typeface, so you do not need a second set of components
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Under one name, the token for body text can hold a typeface for Simplified Chinese, Traditional Chinese, Japanese and Korean
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. Each language can have a theme with its own typeface, and Simplified and Traditional Chinese need one each, but the components stay the same
 
 </details>
 
 <details>
 
-<summary>Backlinks: 42 pages that link to CJK</summary>
+<summary>Backlinks: 36 pages that link to CJK</summary>
 
-**Writing systems & script terms (14):** [Featural script](featural-alphabet.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Orthography](orthography.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (8):** [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Script](script.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Typography (7):** [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 
