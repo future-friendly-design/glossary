@@ -78,29 +78,35 @@ This table is advice, not a requirement.
 
 In a product, this can look like a form that marks a local word as a spelling error, or a picker that puts a community's language under the heading "Dialects". Both can tell people that the way they speak is wrong. When you choose one form for your own text, call it a choice and not the correct form.
 
-### Which dialect to write in for an international audience
+### Future friendly approach to dialects
 
-If your readers use three kinds of English, choose one for your main text and use it everywhere. A mix of all three looks like a series of mistakes. Choose for a reason:
+**Record which dialect you write in, and list the exceptions.** Three people on one team can write "colour", "color" and `color` on the same page, and each of them has a reason. Choosing a dialect for your content is a decision about your design system, so give it an [architecture decision record](../../design-terms/architecture-decision-record.md), a note that keeps the reasons. The moment to write one is when the team is discussing "should this be X or Y?"<sup>20</sup> When somebody asks "why is this spelled differently?", the answer is already written down.
 
-1. **Check if the choice is already made.** A client, a government or your organization's style guide may ask for one.
-2. **Look at who reads it.** If most of your readers are in one place, use the dialect of that place.
-3. **If no single place has most of your readers, choose one dialect and say which.** American English is common in technical writing for readers around the world. The W3C, which writes web standards,<sup>20</sup> MDN, a reference site for web developers,<sup>21</sup> and Google's developer documentation<sup>22</sup> all use it, and it is close to the spelling used in code. A Canadian team can also choose Canadian English, as this glossary does.
-4. **Make a separate version only when it helps.** Offer a second [locale](../../programming-terms/internationalization-and-localization/locale.md), such as `en-GB`, when readers there would misunderstand a word, or when they expect their own spelling, dates and prices.
+This is what a record could say for a team that writes its [documentation](../../design-terms/design-systems/documentation.md) in UK English. The team is made up.
 
-To keep it consistent:
+| Heading | What it says |
+| --- | --- |
+| Decision name and date | We write our documentation in UK English. Last updated 2026-12-26 |
+| What we learned | Our writers use British, Canadian and American English, and the same word was spelled in different ways on different pages |
+| Why it matters | Most of our readers are in the United Kingdom. One spelling makes the documentation easier to search and to trust |
+| Implementation notes | Use one named dictionary. Set the spelling checker and the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) to `en-GB`. Exceptions: code (`color`, `center`), the names of tokens and components, product names, and quotations |
+| Documented in | The style guide, with a list of the words we use most |
 
-* **Write the choice down.** Name the dialect and one dictionary in your [documentation](../../design-terms/design-systems/documentation.md), with a short list of the words you use most.
-* **Set the tools to match.** Use the same dialect in the spelling checker, in the design tool and in the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) of the page, such as `en-CA`.
-* **List the exceptions.** Code, product names and quotations keep their own spelling.
+**If your audience is international,** and you have to choose between three kinds of English, try these in order.
+
+* **Check if the choice is already made.** A client, a government or your organization's style guide may ask for one.
+* **Look at who reads it.** If most of your readers are in one place, use the dialect of that place.
+* **If no single place has most of your readers, choose one and say which.** American English is common in technical writing for readers around the world. The [W3C](https://www.w3.org/guide/manual-of-style/), which writes web standards,<sup>21</sup> [MDN](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide), a reference site for web developers,<sup>22</sup> and [Google's developer documentation](https://developers.google.com/style/translation)<sup>23</sup> all use it.
 * **Use words that people everywhere know.** When a word is different from place to place, choose another one or explain it the first time.
+* **Make a second version only when it helps.** Offer another [locale](../../programming-terms/internationalization-and-localization/locale.md), such as `en-CA`, when readers there would misunderstand a word, or expect their own spelling, dates and prices.
 
-These steps are advice, not a requirement.
+If another way suits your team, use it. What helps with any of them is that the choice and its exceptions are written in one place, where people and AI tools can find them.
 
 ***
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Phoneme](phoneme.md) · [Language & linguistics](./)
+[Architecture decision record](../../design-terms/architecture-decision-record.md) · [Autonym](autonym.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Phoneme](phoneme.md) · [Language & linguistics](./)
 
 ### Further reading
 
@@ -128,6 +134,7 @@ These steps are advice, not a requirement.
 17. "The color CSS property sets the foreground color value of an element's text" - color, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/color](https://developer.mozilla.org/en-US/docs/Web/CSS/color)
 18. "a so-called ‘standard language’ is not better in any linguistic way; it’s just the dialect that has more social prestige associated with it" - Language varies, Essentials of Linguistics, 2nd edition [https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/)
 19. "The witticism was popularized by the sociolinguist and Yiddish scholar Max Weinreich" - A language is a dialect with an army and navy (Wikipedia) [https://en.wikipedia.org/wiki/A\_language\_is\_a\_dialect\_with\_an\_army\_and\_navy](https://en.wikipedia.org/wiki/A_language_is_a_dialect_with_an_army_and_navy)
-20. "W3C uses U.S. English" - Manual of Style, W3C [https://www.w3.org/guide/manual-of-style/](https://www.w3.org/guide/manual-of-style/)
-21. "Use American-English spelling" - Writing style guide, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide)
-22. "We write our developer documentation in US English" - Write for a global audience, Google developer documentation style guide [https://developers.google.com/style/translation](https://developers.google.com/style/translation)
+20. "The moment you're discussing "should this be X or Y?" - that's when you document it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+21. "W3C uses U.S. English" - Manual of Style, W3C [https://www.w3.org/guide/manual-of-style/](https://www.w3.org/guide/manual-of-style/)
+22. "Use American-English spelling" - Writing style guide, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide)
+23. "We write our developer documentation in US English" - Write for a global audience, Google developer documentation style guide [https://developers.google.com/style/translation](https://developers.google.com/style/translation)
