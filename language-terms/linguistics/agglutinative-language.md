@@ -42,17 +42,17 @@ Other languages build words in other ways. In a fusional language, one ending ca
 
 ### Why it matters in design systems
 
-When we look at how an agglutinative language, one that builds words from many small parts, is connected to other parts of a [design system](../../design-terms/design-system.md), the relationships are strongest where a short piece of text sits in a small space: a button, a tab, a menu item or a table header.
+An agglutinative language builds words from many small parts, so its words can get long. That matters most to a [design system](../../design-terms/design-system.md) where a short piece of text sits in a small space: a button, a tab, a menu item, a table header or a narrow column.
 
 Three short words in one language can be one long word in another. Text often needs more room after it is translated, which is called [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md), and a long word needs that room on one line. In the Latin script, which Turkish and Finnish use, a line normally breaks at the spaces between words. One long word has no spaces, so it may not wrap onto a second line by itself.<sup>8</sup> Then the [component](../../design-terms/component.md) has to grow, or the word has to break.
 
-Breaking the word depends on the code. A browser can break a long word with a hyphen for you, if the code turns that on, the page says which language the text is in, and the browser has hyphenation rules for that language.<sup>9</sup> So the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code for the language of a text, is part of the layout. If the component cannot grow and the word cannot break, the product may cut the word off, which is called [truncation](../../programming-terms/internationalization-and-localization/truncation.md). Turkish adds its parts at the end of the word, so when `evlerim` is cut after `ev`, "my houses" becomes "house".
+Breaking the word depends on the code. A browser can break a long word with a hyphen for you, if the code turns that on, the page says which language the text is in, and the browser has hyphenation rules for that language.<sup>9</sup> So the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the label that says which language a text is in, can affect the layout. If the component cannot grow and the word cannot break, the product may cut the word off, which is called [truncation](../../programming-terms/internationalization-and-localization/truncation.md). Turkish adds its parts at the end of the word, so when `evlerim` is cut after `ev`, "my houses" becomes "house".
 
 The added parts affect search as well. The word somebody types may not be the form on the page: a search for whole words finds `ev` and misses `evlerim`.
 
-A test with extra short words does not show these problems, because short words can still wrap. [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md), which tests a design with fake translated text, needs one long word with no spaces.
+A test with extra short words may not show the wrapping problem, because short words can still wrap. [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md), which tests a design with fake translated text, needs one long word with no spaces.
 
-German needs the same care with long words. It is grouped with the fusional languages, in which one ending can hold several meanings,<sup>10</sup> and it joins whole nouns into one long word.<sup>11</sup> Other writing systems can break a line in other places: Japanese can break inside a word,<sup>12</sup> and Korean can break between any two syllables or mainly at spaces.<sup>13</sup>
+German needs the same care with long words. It is grouped with the fusional languages,<sup>10</sup> and it joins whole nouns into one long word.<sup>11</sup> Other writing systems can break a line in other places: Japanese can break inside a word,<sup>12</sup> and Korean can break between any two syllables or mainly at spaces.<sup>13</sup>
 
 ### Do and don't
 
