@@ -58,7 +58,7 @@ The whole step does not start at a baseline everywhere. Japanese typesetting has
 
 ### Example
 
-Take 16px text with 24px from one baseline to the next. That is 150% of the size of the type, a little above the 120% to 145% in the advice above.
+Take 16px text with 24px from one baseline to the next. That is 150% of the size of the type.
 
 Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of those 24 for its letters. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above the letters and 2.5px below. Both people are describing the same paragraph.
 
