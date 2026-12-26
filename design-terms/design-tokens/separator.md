@@ -88,7 +88,7 @@ Try it with one name from your own system. Mark every separator in it, and ask w
 
 ### Related terms and mentions
 
-[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
 
 ### Further reading
 

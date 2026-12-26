@@ -47,7 +47,7 @@ A template is a shape you fill in, and here each place in it is for one kind of 
 
 A naming pattern is often written with each part in curly brackets, to show that a word goes there. The pattern `{component}.{element}` could give you `button.label`. Curly brackets have another job inside a token file, where they refer to another token. [Syntax](syntax.md) shows that one.
 
-Two words help you talk about a name and its pattern. Position is where a word sits in the naming pattern, such as first or last. A segment is the section of a token name we are referring to, between the dots. In `button.label`, `button` is the segment in the first position.
+Two words help you talk about a name and its pattern. Position is where a word sits in the naming pattern, such as first or last. A segment is the section of a token name we are referring to, between the dots. In `button.label`, `button` is the segment in the first position and `label` is the one in the last. One part of a pattern can fill more than one segment, as in `neutral.strong`, where two words describe one version of a button. Some teams use another [separator](separator.md), such as a hyphen, in place of the dots.
 
 ### Why it matters in design systems
 
@@ -112,7 +112,7 @@ To make your own, try this.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Condition](../design-systems/condition.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
+[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Condition](../design-systems/condition.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
 
 ### Further reading
 
