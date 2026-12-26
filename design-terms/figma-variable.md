@@ -27,7 +27,7 @@ contrasts_with:
   - variant
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -101,7 +101,7 @@ The value is `8` and not `8px`, because a number variable holds only the number.
 To try this in your own file, start here.
 
 * **Remap before you delete.** When a variable should have a different value, change what it references instead of deleting it. The layers that use it keep following it.
-* **Check the unit on letter spacing.** Figma reads a number variable on [letter spacing](typography/letter-spacing.md) as pixels, not as a percentage.<sup>19</sup> A value meant as a percentage of the font size will come out wrong.
+* **Check the unit on letter spacing.** Figma reads a number variable on [letter spacing](typography/letter-spacing.md) as pixels, not as a percentage.<sup>19</sup> A value meant as a percentage of the font size will come out wrong. So type it into the [text style](design-systems/text-style.md) as a percentage instead.
 * **Hide what people should not pick.** As the list of variables grows, use [scoping](design-systems/scoping.md) to limit where each one shows up, so that people find the right one faster.
 
 ***
