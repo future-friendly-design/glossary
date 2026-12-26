@@ -12,7 +12,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Typography and its partner
 
-Typography is the parent of every term in this section. Some terms are what it measures from, some are spacing decisions or the controls for them, and two are the results it aims for. Typeface is its partner and not one of its parts. A typeface is the design that typography works with, and it lives in Font terms.
+Typography is the parent of most terms in this section. Some are what it measures from, some are decisions about space, and two are the results it aims for. Typeface is its partner and not one of its parts, and it is the parent of small caps, figure styles and script typefaces. A typeface is the design that typography works with, and it lives in Font terms.
 
 [**Typography**](../../terms/typography.md)
 
@@ -52,7 +52,7 @@ In typography, a descender is the part of a glyph that drops below the baseline,
 
 #### Space between letters
 
-Kerning adjusts one pair of letters. Tracking adjusts a whole run of text by the same amount, and letter spacing is the name design tools and CSS give the control for it.
+Kerning adjusts one pair of letters. Tracking adjusts a whole piece of text by the same amount, and letter spacing is another name for it, used in Figma and CSS.
 
 [**Kerning**](kerning.md)
 
@@ -64,7 +64,7 @@ In typography, tracking is the adjustment of the space between all the character
 
 [**Letter spacing**](letter-spacing.md)
 
-In typography, letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a piece of text.
+In typography, letter spacing is another name for tracking, the adjustment of the space between all the characters in a piece of text by the same amount.
 
 
 
