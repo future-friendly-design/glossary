@@ -139,12 +139,13 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (5)</summary>
+<summary>To choose a font: does it have everything the script needs? (6)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. It needs the instructions for joining as well as the letters, and with a font that lacks them, the letters can stand apart
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A list of characters looks complete even when joining is missing, so test with a word, not a table of letters
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One letter can need up to four: alone, start, middle and end
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The name says how the file is arranged, and does not promise that the joined forms are inside
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. In a font for Arabic, the ones called `init`, `medi` and `fina` give a letter its connected shapes
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Check for joined forms before you commit to one, because a typeface drawn for Latin has none for Arabic
 
 </details>

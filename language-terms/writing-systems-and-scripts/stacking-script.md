@@ -73,7 +73,7 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 * [Conjunct](conjunct.md): a shape made when consonants join with no vowel between them, in Indic scripts. Some are drawn as a stack and others side by side, so test real words
 * [Joining](joining.md): a different script rule, where letters connect to the letters beside them. Joining limits letter spacing, and stacking affects line height
 * [Script](script.md): a set of symbols, marks and rules for writing. Scripts stack in different ways, so what works for Tibetan has to be tested again for Khmer
-* [Script rules](script-rules.md): say how the symbols of a script behave. Stacking is one of them, and Tibetan, for example, has a hanging baseline to plan for as well
+* [Script rules](script-rules.md): say how the symbols of a script behave. Stacking is only one of them, so look up the others too, such as which way the script runs
 * [Text direction](text-direction.md): the script rule that says which way text runs. A stack is vertical, but the line is not: Tibetan still runs left to right
 
 </details>

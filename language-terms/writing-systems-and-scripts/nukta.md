@@ -64,7 +64,7 @@ A nukta (the word means "dot") is a small [combining mark](../../programming-ter
 <summary>To support more languages and scripts: what changes when you add one? (4)</summary>
 
 * [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. A nukta lets an abugida such as Devanagari write extra sounds
-* [Brahmic scripts](brahmic-scripts.md): a family of related scripts of South and Southeast Asia. Many of the Indic ones use a nukta, but check each script, because the family differs
+* [Brahmic scripts](brahmic-scripts.md): a family of related scripts of South and Southeast Asia. Many of the scripts of India use a nukta, but not every script in the family does, so check each one
 * [Devanagari script](devanagari.md): one of the scripts that use a nukta, as in `क़` (qa). Its font needs instructions for the nukta as well as shapes for the letters
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Many of the sounds written with a nukta were borrowed from other languages
 

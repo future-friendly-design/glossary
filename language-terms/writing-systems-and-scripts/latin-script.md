@@ -160,7 +160,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Latin vowels are letters of their own, so they appear in the order they are stored
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so test a word such as Tiếng Việt in every one your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. In Latin text, it can join "fi" into one shape or put an accent on its letter
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The basic Latin letters are in one block, but Vietnamese needs characters from at least four
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The basic Latin letters are in one block, but Vietnamese needs characters from several
 
 </details>
 

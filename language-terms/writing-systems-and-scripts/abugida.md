@@ -79,7 +79,7 @@ So most abugidas need real [shaping](../../programming-terms/text-shaping-and-la
 * [Devanagari script](devanagari.md): an abugida used to write Hindi and Marathi. Consonants can merge into one shape, so a font needs those shapes and not only the single letters
 * [Ethiopic script](ethiopic-script.md): an abugida with no separate vowel marks. Each consonant and vowel together is one character, so a font needs hundreds of them
 * [Script](script.md): a set of symbols, marks and rules for writing. An abugida is one type, but two abugidas can place their vowels in very different ways
-* [Syllabary](syllabary.md): a type of script with one symbol for each syllable, and most of those symbols do not share parts. In an abugida, syllables with the same consonant share a base shape
+* [Syllabary](syllabary.md): a type of script with one symbol for each syllable, and most of those symbols do not share parts. In an abugida, syllables with the same consonant look alike
 * [Syloti Nagri script](syloti-nagri.md): an abugida used to write Sylheti, with a built-in "o". A font for Bengali or Latin does not show it at all
 * [Tamil script](tamil-script.md): an abugida where a dot, the pulli, shows that a consonant has no vowel. Do not expect many merged consonants: Tamil forms only a few
 * [Thai script](thai-script.md): an abugida where a tone mark can sit above a vowel mark. Thai needs more line height than Latin, or its marks can be cut off

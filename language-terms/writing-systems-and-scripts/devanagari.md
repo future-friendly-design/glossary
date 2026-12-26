@@ -150,10 +150,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The Devanagari syllable कि is two characters, a consonant and a vowel mark
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Devanagari is one of them, although it runs left to right like English
+* [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md): a unit of writing that a reader sees as one, such as क्ष, which is stored as several characters. Count these units in a field with a length limit
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In कि, the vowel mark is stored after the consonant and appears before it
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It moves the left-side vowel mark, and uses the font's instructions to form Devanagari conjuncts
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Devanagari looks wrong even with the right font

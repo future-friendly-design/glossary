@@ -70,7 +70,7 @@ A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consona
 <summary>To see where it fits: what is it part of, and what kinds are there? (5)</summary>
 
 * [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. A virama removes that vowel and leaves only the consonant
-* [Brahmic scripts](brahmic-scripts.md): the family of scripts that have a virama. In Tamil it usually stays visible as a dot, and in Devanagari it often joins two consonants
+* [Brahmic scripts](brahmic-scripts.md): a family of related scripts, and many of them use a virama. In Tamil it usually stays visible as a dot, and in Devanagari it often joins two consonants
 * [Devanagari script](devanagari.md): a script where a virama can join consonants. `क` with a virama is `क्`, and adding `त` makes `क्त`
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A virama is the kind of mark that cancels a built-in vowel
 * [Matra](matra.md): a mark that changes the vowel built into a consonant to a different one. A virama removes that vowel and does not add another

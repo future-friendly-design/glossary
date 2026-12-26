@@ -83,7 +83,7 @@ It's important to remember that supporting another [language](../linguistics/lan
 
 <summary>To support more languages and scripts: what changes when you add one? (5)</summary>
 
-* [Brahmic scripts](brahmic-scripts.md): a family of related scripts of South and Southeast Asia. Only some of them have a reph, so do not carry its rules from one script to another
+* [Brahmic scripts](brahmic-scripts.md): a family of related scripts of South and Southeast Asia. Only some of them have a reph, so do not expect one in every script
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. One that supports Devanagari cannot expect text to appear in the order it is stored
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. To support a language written in Devanagari, translate the words and check that a reph appears correctly
 * [Orthography](orthography.md): the rules one language has for using a script. Check them as well as the script rules, such as the one for a reph

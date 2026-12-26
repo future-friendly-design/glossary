@@ -133,14 +133,14 @@ When the new language uses a different script, the scope of work is larger. The 
 <summary>To support more languages and scripts: what changes when you add one? (9)</summary>
 
 * [Arabic script](arabic-script.md): used to write Arabic, Persian, Urdu and other languages. A font made for Arabic may not have every letter that Urdu needs
-* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language menu, show it in its own script, such as देवनागरी for Devanagari in Hindi
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language menu, write each language this way, such as `日本語` for Japanese
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Quotation marks in French and English are different characters, so a translation can be right and still look wrong
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Plan for each script before you build components, because changing them later costs much more
 * [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. A script being in Unicode is only the start for its language, because fonts and keyboards still have to follow
 * [Language](../linguistics/language.md): not the same thing as a script. Punjabi is written in two scripts that run in opposite directions, so let people choose which one they read
 * [Latin script](latin-script.md): used to write English, French, Vietnamese and many other languages. What works in English is not proof for the others, or for another script
 * [Orthography](orthography.md): the rules one language has for using a script. A new language in a script you already support can still need different spelling, capitals and punctuation
-* [SILICON](../linguistics/silicon.md): an initiative at Stanford University that supports languages on digital devices. Look there when a script has a place in Unicode but its fonts still need work
+* [SILICON](../linguistics/silicon.md): an initiative at Stanford University that supports languages on digital devices. Some of its projects improve fonts for a script, such as Wancho, that is already in Unicode
 
 </details>
 

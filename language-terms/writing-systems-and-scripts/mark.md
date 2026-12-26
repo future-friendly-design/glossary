@@ -102,14 +102,15 @@ This one is about software, not type. A computer can store the same accented let
 
 <details>
 
-<summary>To support more languages and scripts: what changes when you add one? (7)</summary>
+<summary>To support more languages and scripts: what changes when you add one? (8)</summary>
 
 * [Arabic script](arabic-script.md): a script where short vowel marks, called harakat, are optional. The same word can be stored with or without them, so search has to treat both as one word
 * [Devanagari script](devanagari.md): a script with marks above, below and beside its consonants. A font can have the shapes and still miss the instructions that place them
-* [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Check that every letter and mark it needs can be written in Unicode, because some are a letter followed by marks
+* [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Check that every letter and mark it needs can be written in Unicode. One symbol may need a letter followed by one or more marks
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Two languages can share a script and still need different marks
 * [Latin script](latin-script.md): uses diacritics to extend its basic letters. French puts one mark on a vowel, and Vietnamese can put two
 * [Orthography](orthography.md): the rules one language has for using a script. These rules set how many marks can stack on a letter
+* [Thai script](thai-script.md): has vowel marks above and below the consonant, and a tone mark can stack on top of a vowel mark, so it needs more space between lines than Latin
 * [Writing system](writing-system.md): a script together with the orthography of one language. Look at both to find out which marks a language needs
 
 </details>
@@ -119,12 +120,12 @@ This one is about software, not type. A computer can store the same accented let
 <summary>To show it on screen: what does it need to look right? (7)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols and marks. A font can have every letter a language needs and still miss its marks
-* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font can have every mark and still put some in the wrong place, so test real words
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font can have every mark and still lack the instructions for placing them, so test real words
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. If a font has no glyph for a marked letter, software may borrow one from another font or show an empty box
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. Stacked marks reach higher than a single accent, so they need more
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When a mark appears on the wrong side of its letter, the tool may not be doing this step
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that symbols and marks share. Check the marks in bold and italic too, because those font files can cover less than the regular one
-* [Typography](../../terms/typography.md): the work of deciding how text looks. In typography, a mark is a shape that the font must contain and position
+* [Typography](../../terms/typography.md): the work of deciding how text looks. How many marks stack on a letter depends on the language, so choose sizes and spacing with real words from each one
 
 </details>
 
@@ -135,10 +136,10 @@ This one is about software, not type. A computer can store the same accented let
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores and counts. A mark can count as a character of its own, so test character limits with accented text
 * [Code point](../../programming-terms/text-in-software/code-point.md): the number Unicode gives to a character. A letter with its accent can be stored as one code point or as two
 * [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. Many marks are stored this way, so cutting text by counting characters can remove a mark and leave its letter
-* [Enclosing mark](../../programming-terms/text-in-software/enclosing-mark.md): a combining mark that wraps around its base, such as the box around the digit in `1️⃣`
+* [Enclosing mark](../../programming-terms/text-in-software/enclosing-mark.md): a combining mark that goes around the character before it, such as the box around the digit in `1️⃣`
 * [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form, so that an `é` saved as one character matches an `é` saved with a separate mark
 * [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md): a combining mark that takes up its own width on the line, such as some vowel marks in Indic scripts
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It groups combining marks by how they sit on the base, not by what they do
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It groups combining marks by how they sit on the letter they belong to, not by what they do
 
 </details>
 
@@ -146,8 +147,8 @@ This one is about software, not type. A computer can store the same accented let
 
 <summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
 
-* [Design system](../../design-terms/design-system.md): where teams share design decisions. Language, typography and software each handle marks differently, and a design system has to work with all three
-* [Design token](../../design-terms/design-token.md): saves one design decision, such as a line height with enough room for stacked marks
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. A mark that the font can draw can still go wrong in line height or in search, so check all three
+* [Design token](../../design-terms/design-token.md): saves one design decision. One line height token can hold a taller value for a language whose marks stack, so no second token is needed
 
 </details>
 

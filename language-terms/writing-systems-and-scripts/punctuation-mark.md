@@ -63,11 +63,11 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 <summary>To support more languages and scripts: what changes when you add one? (5)</summary>
 
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. A punctuation mark there can land on the wrong side, so test a sentence that ends in an exclamation mark
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. A punctuation mark there can land on the wrong side, so test an Arabic phrase that ends in an exclamation mark inside an English sentence
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Each one can have its own punctuation, such as the `¿` that opens a question in Spanish
 * [Orthography](orthography.md): the rules one language has for using a script. Punctuation is part of these rules, such as how quotation marks look
 * [Script](script.md): a set of symbols, marks and rules for writing. Many scripts have their own quotation marks, so punctuation is not one fixed set
-* [Tsheg](tsheg.md): the punctuation symbol that separates syllables in Tibetan. Lines break at it, so it does a job that a space does in English
+* [Tsheg](tsheg.md): the punctuation symbol that separates syllables in Tibetan. Lines mainly break at it, so it does a job that a space does in English
 
 </details>
 

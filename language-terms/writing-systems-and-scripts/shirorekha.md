@@ -138,7 +138,7 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 <summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. A shirorekha affects its choices for spacing, alignment and fonts
-* [Design token](../../design-terms/design-token.md): saves one design decision. Letter spacing needs a separate value for scripts with a shirorekha
+* [Design token](../../design-terms/design-token.md): saves one design decision. Keep one letter spacing token, and let it hold another value for a language whose script has a shirorekha
 
 </details>
 

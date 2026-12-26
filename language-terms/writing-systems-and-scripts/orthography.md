@@ -105,19 +105,20 @@ So orthography forks into two layers that must not be mixed. The words a person 
 
 <details>
 
-<summary>To support more languages and scripts: what changes when you add one? (12)</summary>
+<summary>To support more languages and scripts: what changes when you add one? (13)</summary>
 
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language: Turkish `istanbul` becomes `İSTANBUL`, with a dot on the capital
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things. It holds parts of an orthography, such as quotation marks and number formats
 * [Cyrillic script](cyrillic.md): one of the two scripts used to write Serbian. The other is Latin, so the name of the language does not tell you which orthography to use
-* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different. Ask readers what counts as one letter, because software can count differently
+* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. Ask readers what counts as one letter, because software can count differently
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. It can help people type the orthography they want
 * [Latin script](latin-script.md): used by many languages, each with its own orthography. In German every noun has a capital letter, and in English it does not
-* [Lexifier](../linguistics/lexifier.md): the language that gives a pidgin or a creole most of its words. Do not use its spelling checker: French writes créole, and Haitian Creole writes kreyòl
+* [Lexifier](../linguistics/lexifier.md): the language that most words of a creole come from. A creole can have its own orthography: French writes créole and Haitian Creole writes kreyòl, so a French spelling checker can mark correct words as mistakes
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `en-US`. Software uses it to look up many of the rules of an orthography
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): the work of adapting a product to one language and place. This includes its spelling, capital letters and quotation marks
-* [Phoneme](../linguistics/phoneme.md): a sound that tells one word from another. Spelling does not follow sound exactly: `fan` and `phone` start with the same one, so search needs to allow for that
+* [Phoneme](../linguistics/phoneme.md): a sound that tells one word from another. `fan` and `phone` start with the same sound but different letters, so people may search for a word the way it sounds
 * [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. The rules for where a line can break can change with the orthography
-* [SILICON](../linguistics/silicon.md): an initiative at Stanford University that supports languages on digital devices. Its page says to check that a font has every character an orthography uses
+* [SILICON](../linguistics/silicon.md): an initiative at Stanford University that supports languages on digital devices. A script can be in Unicode and still need better fonts, so check that yours has every character the orthography uses
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Text can have all the right characters and still break the spelling rules of a language
 
 </details>

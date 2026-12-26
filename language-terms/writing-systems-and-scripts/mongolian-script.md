@@ -105,7 +105,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Alphabet](alphabet.md): the type of script traditional Mongolian is. Consonants and vowels each have their own letters
 * [Joining](joining.md): the script rule that makes letters connect. Most Mongolian letters change shape for the start, middle or end of a word, or for standing alone
 * [Mark](mark.md): a symbol that is added to another symbol. The Mongolian script has no vowel marks, because its vowels are letters
-* [Script](script.md): a set of symbols, marks and rules for writing. Mongolian has two in use, traditional Mongolian and Cyrillic, so ask which one your readers use
+* [Script](script.md): a set of symbols, marks and rules for writing. The Mongolian language has two in use, traditional Mongolian and Cyrillic, so ask which one your readers use
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as how Mongolian letters join and which way Mongolian runs
 * [Symbol](symbol.md): one visual element of a script. In the Mongolian script, the letters are its symbols
 * [Tone mark](tone-mark.md): a mark that shows the tone of a syllable. The Mongolian script has none

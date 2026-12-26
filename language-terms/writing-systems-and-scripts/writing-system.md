@@ -116,7 +116,7 @@ When a language has more than one writing system, let the reader choose instead 
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When all the glyphs appear, the language looks supported, but marks can still run into the line above
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value set for English or French can be too small for Vietnamese, so do not save one fixed number for every language
 * [Mark](mark.md): a symbol that is added to another symbol. How many can stack on a letter depends on the writing system: one in French, more than one in Vietnamese
-* [Typography](../../terms/typography.md): the work of deciding how written text looks. When you add a language, go through its writing system part by part and decide again
+* [Typography](../../terms/typography.md): the work of deciding how written text looks. A value that works for French can cut off Vietnamese, although both use the Latin script, so check it for each language
 
 </details>
 

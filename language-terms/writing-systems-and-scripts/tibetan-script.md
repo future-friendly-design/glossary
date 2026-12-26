@@ -118,8 +118,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To wrap, search and shorten text: where can it be split? (2)</summary>
+<summary>To wrap, search and shorten text: where can it be split? (3)</summary>
 
+* [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. Tibetan puts a dot between syllables, not a space between words, so software cannot find a word by looking for spaces
 * [Truncation](../../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit its space. Cut Tibetan after a whole syllable, not in the middle of a stack
 * [Tsheg](tsheg.md): the dot between syllables in Tibetan, as in བོད་ཡིག. Lines break mainly at this dot, because Tibetan does not put spaces between words
 

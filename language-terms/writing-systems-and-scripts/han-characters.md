@@ -128,13 +128,14 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (8)</summary>
+<summary>To support a language that uses the script: what is different for each language? (9)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For Han characters, it is written 漢字
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for one of the languages that use Han characters is missing there, people can propose it
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Han characters need it, because there are too many for one key each
 * [Language](../linguistics/language.md): Han characters are used to write Chinese and, in part, Japanese and Korean. Tell software which language the text is in, or readers can see the wrong regional shapes
 * [Language family](../linguistics/language-family.md): languages that share an origin. Japanese and Mandarin Chinese both use Han characters, but are in different families, so a shared script does not mean related languages
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a code that says which language a text is in. Some browsers use it to choose a font with the Chinese, Japanese or Korean shapes, so add one to the text
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Chinese, Japanese and Korean each need their own
 * [Orthography](orthography.md): the rules one language has for using a script. Simplified Chinese, Traditional Chinese, Japanese and Korean differ in which Han characters and forms they use
 * [Writing system](writing-system.md): the symbols and rules for writing one language. The Japanese one mixes Han characters with hiragana, katakana and Latin

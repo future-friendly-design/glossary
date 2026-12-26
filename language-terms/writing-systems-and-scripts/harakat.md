@@ -60,7 +60,7 @@ For the Arabic language, the Arabic script is an [abjad](abjad.md): it writes co
 
 <summary>To see where it fits: what is it part of, and what kinds are there? (4)</summary>
 
-* [Abjad](abjad.md): a type of script that usually leaves vowels out. When Arabic is written this way, harakat are the optional marks that show the short vowels
+* [Abjad](abjad.md): a type of script that usually leaves short vowels out. When Arabic is written this way, harakat are the optional marks that show the short vowels
 * [Arabic script](arabic-script.md): the script that harakat belong to. If your product shows them, test the line height with them, because they add height above and below
 * [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a symbol. Harakat change how a consonant is read, as in `بَ` (ba) and `بِ` (bi)
 * [Mark](mark.md): a symbol that changes or goes with another symbol. Harakat are vowel marks, because they add a short vowel to a consonant

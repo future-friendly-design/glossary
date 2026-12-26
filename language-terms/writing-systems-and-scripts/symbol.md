@@ -89,7 +89,7 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 <summary>To see where it fits: what is it part of, and what kinds are there? (9)</summary>
 
-* [Abjad](abjad.md): a type of script that usually leaves vowels out. Its symbols are called consonant letters, such as ب and ت
+* [Abjad](abjad.md): a type of script that usually leaves short vowels out. Its symbols are called consonant letters, such as ب and ت
 * [Alphabet](alphabet.md): a type of script with letters for consonants and vowels. Its symbols are called letters, such as `A` and `b`
 * [Diacritic](diacritic.md): a small mark added to a symbol to change its sound or meaning. The accent in `é` is one, added to the symbol `e`
 * [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that can tell one meaning from another. `é` is two symbols, a letter and an accent, but one grapheme

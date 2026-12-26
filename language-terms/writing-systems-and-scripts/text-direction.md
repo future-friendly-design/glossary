@@ -142,7 +142,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (9)</summary>
 
-* [Arabic script](arabic-script.md): runs right to left, but an arrow for "next" has to flip and the play button of a media player does not. Decide icon by icon
+* [Arabic script](arabic-script.md): runs right to left, but an arrow for "next" has to flip and the fast-forward button of a media player does not. Decide icon by icon
 * [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate anything a user types, so that it cannot change the order of the text around it
 * [CJK](cjk.md): a name for Chinese, Japanese and Korean writing together. It usually runs in horizontal lines, but traditional text can need columns, so ask your readers
 * [Cyrillic script](cyrillic.md): runs left to right, like Latin. Serbian can be written in either script, and the layout does not have to change between them
@@ -150,7 +150,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 * [Greek script](greek-script.md): runs left to right and needs no special shaping, so a layout built for Latin text does not need a new direction for Greek
 * [Hebrew script](hebrew-script.md): runs right to left, but the numbers inside it run left to right. Test a line that has both
 * [Latin script](latin-script.md): runs left to right. A Latin-script product still needs a plan for direction if people can type names in other scripts
-* [Mongolian script (traditional)](mongolian-script.md): the traditional script runs down the page in columns. Many tools show it in horizontal lines instead, so check yours before you choose it
+* [Mongolian script (traditional)](mongolian-script.md): the traditional script runs down the page in columns. Many tools show it in horizontal lines instead, so check that your tool can set columns
 
 </details>
 
