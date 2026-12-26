@@ -92,7 +92,7 @@ This is what a record could say for a team that writes its [documentation](../..
 | Implementation notes | Use one named dictionary. Set the spelling checker and the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) to `en-GB`. Exceptions: code (`color`, `center`), the names of tokens and components, product names, and quotations |
 | Documented in | The style guide, with a list of the words we use most |
 
-**If your audience is international,** and you have to choose between three kinds of English, try these in order.
+**If your audience is international,** and you have to choose between three kinds of English, try the first three in order. The last two help with any choice.
 
 * **Check if the choice is already made.** A client, a government or your organization's style guide may ask for one.
 * **Look at who reads it.** If most of your readers are in one place, use the dialect of that place.
