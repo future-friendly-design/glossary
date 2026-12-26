@@ -6,6 +6,7 @@
 Each case that must fail is the good site below with one thing changed.
 """
 import unittest
+import unittest.mock
 
 import backlinks
 import check_glossary
@@ -154,10 +155,24 @@ class References(unittest.TestCase):
             code, out, _ = run(change("the space in one pair", reason), check_glossary)
             self.assertEqual(code, 0, (reason, out))
 
+    def test_a_source_that_quotes_a_tag(self):
+        code, out, _ = run(change("1. None", '1. "The \\<details> element"'), check_glossary)
+        self.assertEqual(code, 0, out)
+
     def test_a_term_that_only_a_reason_links(self):
         files = change(PAGE[PAGE.index("<details>\n\n<summary>To read"):PAGE.index("<details>\n\n<summary>Backlinks")], "")
         files[S] = files[S].replace("the space in one pair", f"as in [text]({TEXT})")
         self.assertIn("its text links Text, which is in no group", run(files, references)[1])
+
+    def test_the_text_above_the_line(self):
+        self.assertEqual(references.above("---\nterm: X\n---\n\n# X\n\nOne.\n\n***\n\n## References\n"), "# X\n\nOne.")
+        self.assertIsNone(references.above("# X\n\nOne.\n"))
+        with unittest.mock.patch("references.subprocess.run") as git:
+            git.return_value.returncode, git.return_value.stdout = 0, b"---\nterm: Y\n---\n# X\n\nOne.<sup>1</sup>\n\n***\nold\n"
+            page = "---\nterm: X\n---\n\n# X\n\nOne.<sup>%s</sup>\n\n***\n\nnew\n"
+            self.assertEqual(references.changed_above("main", ["x.md"], {"x.md": page % 1}), [])
+            self.assertIn("first here: One.<sup>2</sup>", references.changed_above("main", ["x.md"], {"x.md": page % 2})[0])
+            self.assertIn("first here: More.", references.changed_above("main", ["x.md"], {"x.md": (page % 1).replace("\n\n***", "\nMore.\n\n***")})[0])
 
     def test_accents(self):
         self.assertEqual(references.in_order(["Zebra", "Éclair", "apple", "Emphasis", "eclair"]), ["apple", "eclair", "Éclair", "Emphasis", "Zebra"])

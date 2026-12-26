@@ -5,6 +5,7 @@ Run from the repo root:
 
     python3 scripts/references.py             check every page that has the layout, and change nothing
     python3 scripts/references.py PAGE ...    check these pages, and change nothing
+    python3 scripts/references.py --above COMMIT PAGE ...    say where the text above the *** differs from COMMIT
 
 scripts/check_glossary.py runs the same check, without the reminders. A page has the layout when it has any heading or line
 that only the layout has, so a mistyped "## References" is a problem and does not switch the check off.
@@ -27,6 +28,7 @@ What it cannot see: whether a reason is true, and whether a goal fits its terms.
 import argparse
 import posixpath
 import re
+import subprocess
 import sys
 import unicodedata
 
@@ -133,7 +135,7 @@ def problems(page, data, entries, paths):
     for name, part in zip(PARTS[2:], re.split(r"^## Cited sources\b.*$", end, maxsplit=1, flags=re.M)):
         if not part.strip():
             fails.append(f"{page}: there is nothing under \"{name}\"")
-        elif re.search(r"</?(?:details|summary)\b", part, re.I):
+        elif re.search(r"(?<!\\)</?(?:details|summary)\b", part, re.I):
             fails.append(f"{page}: move the closed block under \"{name}\" to \"Related terms and mentions\"")
 
     # Parent
@@ -218,10 +220,36 @@ def problems(page, data, entries, paths):
     return fails, notes
 
 
+def above(text):
+    """What comes before the ***, without the frontmatter, or None on a page that has no ***."""
+    body = re.sub(r"\A---\n.*?\n---(?:\n|\Z)", "", text.replace("\r\n", "\n"), count=1, flags=re.S)
+    parts = re.split(r"^\*\*\*[ \t]*$", body, maxsplit=1, flags=re.M)
+    return parts[0].strip() if len(parts) == 2 else None
+
+
+def changed_above(commit, pages, entries):
+    fails = []
+    for p in pages:
+        old = subprocess.run(["git", "show", f"{commit}:{p}"], capture_output=True)
+        if old.returncode:
+            fails.append(f"{p}: git cannot show it at {commit}")
+            continue
+        was, now = above(old.stdout.decode("utf-8")), above(entries[p])
+        if was is None or now is None:
+            fails.append(f"{p}: it has no *** {'now' if now is None else f'at {commit}'}, so there is nothing to compare")
+        elif was != now:
+            line = next((i for i, (a, b) in enumerate(zip(was.split("\n") + [None], now.split("\n") + [None])) if a != b), 0)
+            fails.append(f"{p}: the text above the *** changed, first here: {short((now.split(chr(10)) + ['(the end)'])[line])}")
+    return fails
+
+
 def main():
     parser = argparse.ArgumentParser(description="Check the References part of glossary pages that have the layout.")
     parser.add_argument("pages", nargs="*", metavar="PAGE")
+    parser.add_argument("--above", metavar="COMMIT", help="only compare the text above the *** with this commit")
     args = parser.parse_args()
+    if args.above and not args.pages:
+        parser.error("--above needs the pages to compare")
     from check_glossary import frontmatter  # it imports this file, so not at the top
     entries = backlinks.load()[0].text
     paths = {posixpath.basename(p)[:-3]: p for p in entries}
@@ -230,6 +258,9 @@ def main():
     for p in pages:
         if p not in entries:
             sys.exit(f"not an entry: {printable(p)}. Give its path from the repo root")
+    if args.above:
+        fails = changed_above(args.above, pages, entries)
+    for p in [] if args.above else pages:
         if not has_layout(entries[p]):
             fails.append(f"{p}: it does not have the layout yet, because it has none of its headings")
             continue
