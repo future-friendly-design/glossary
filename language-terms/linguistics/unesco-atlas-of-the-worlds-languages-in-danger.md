@@ -49,9 +49,9 @@ The online Atlas is no longer at its old UNESCO address (checked December 26, 20
 
 A team that wants to add a language often starts by searching for facts about it, and copies what it finds into a plan or a spreadsheet. The UNESCO Atlas of the World's Languages in Danger matters most to a [design system](../../design-terms/design-system.md) at that point, when facts from a reference work become product data.
 
-The name of a language can go from the Atlas into a list, and from the list onto a label that people read. That name may not be the [autonym](autonym.md), the name the community uses. Names also differ between sources, so a team that matches languages by name can add the same language twice. The three-letter code from ISO 639-3, the standard list of language codes, is safer for that.
+The name of a language can go from the Atlas into a list, and from the list onto a label that people read. That name may not be the [autonym](autonym.md), the name the community uses. Names also differ between sources, so a team that matches languages by name can add the same language twice. The three-letter code from ISO 639-3, the standard list of language codes, is a safer match.
 
-The copy gets older while the community changes. An online reference can also move or close, as the online Atlas did, and then the fact is hard to check. So your [source of truth](../../design-terms/source-of-truth.md) needs the edition and the year beside each fact. Keep a copy of the fact in your [documentation](../../design-terms/design-systems/documentation.md), so that you still have it when a link breaks.
+A copied fact gets older while the community changes. An online reference can also move or close, as the online Atlas did, and then the fact is hard to check. So your [source of truth](../../design-terms/source-of-truth.md) needs the edition and the year beside each fact. Keep a copy of the fact in your [documentation](../../design-terms/design-systems/documentation.md), so that you still have it when a link breaks.
 
 The Atlas can tell you other names for an [endangered language](endangered-language.md), where it is spoken and which sources to read next. Its regional chapters explain the history behind the entries. It cannot tell you which characters or fonts the language needs, and its maps do not show whether it has a written form.<sup>5</sup>
 
