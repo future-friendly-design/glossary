@@ -34,11 +34,11 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), an ascender is the part of a glyph that rises above the x-height, which is the height of short lowercase letters such as x.<sup>1</sup>
+In [typography](../../terms/typography.md), an ascender is the part of a [glyph](../../programming-terms/fonts/glyph.md) that rises above the x-height, which is the height of short lowercase letters such as x.<sup>1</sup> A glyph is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit.
 
 Look at the word `bold`. The `b`, the `l` and the `d` each have a tall stroke that rises above the `o`. The part of each stroke above the `o` is an ascender.
 
-A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit. The height of the `o` in `bold` is the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters rest on.
+The `o` in `bold` reaches about the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters rest on.
 
 The word is mostly used for lowercase letters.<sup>2</sup> Capital letters have a measurement of their own, the [cap height](cap-height.md). Digits can have ascenders too. Some fonts hold digits that are designed to look like lowercase letters, a [figure style](figure-styles.md) called oldstyle, and in most typefaces the oldstyle 6 and 8 have ascenders.<sup>3</sup>
 
@@ -48,7 +48,7 @@ Type two lines of text and pull them closer together. At some point, the ascende
 
 * **Line height.** The [line height](line-height.md) you save in a [text style](../design-systems/text-style.md) sets how much space each line gets. If ascenders touch the descenders above them, the line height is too tight.<sup>4</sup>
 * **Spacing around text.** A text box is tall enough for every character in the font, ascenders included.<sup>5</sup> That extra room can make a button label look off-centre, even when the padding is equal. [Vertical trim](vertical-trim.md) removes it.<sup>6</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
-* **Support for more than one script.** The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) has no lowercase letters,<sup>7</sup> but its letters have ascenders too, and they reach much further from the baseline than ascenders in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask someone who reads the [script](../../language-terms/writing-systems-and-scripts/script.md).
+* **Support for more than one script.** The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) has no lowercase letters, so it has no x-height.<sup>7</sup> The word "ascender" is still used for the parts of its letters that reach high above the baseline, and they reach much further than ascenders in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask someone who reads the [script](../../language-terms/writing-systems-and-scripts/script.md).
 
 In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells software how much room to leave above the baseline. It belongs to the whole font, so it does not have to match the ascender of any one glyph.<sup>10</sup> Fonts store different numbers, so text can sit higher or lower in its box after you change the [typeface](../../programming-terms/fonts/typeface.md).
 
