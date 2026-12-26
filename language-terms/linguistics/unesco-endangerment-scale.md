@@ -56,11 +56,13 @@ To look up the level a language was given in 2010, use the [UNESCO Atlas of the 
 
 ### Why it matters in design systems
 
-The six levels of the UNESCO endangerment scale, from safe to extinct, leave the report they came from and turn up in products, on maps, in filters and in plans. Their connection to a [design system](../../design-terms/design-system.md) is strongest when you show a language's status to people, or when you use it to help decide what to build. It affects:
+The six levels of the UNESCO endangerment scale, from safe to extinct, turn up in products, on maps, in filters and in plans. They matter most to a [design system](../../design-terms/design-system.md) when you show a language's status to people, or when you use a level to help decide what to build.
 
-* **Status labels and filters.** A label [component](../../design-terms/component.md) that says "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The First Peoples' Cultural Council in British Columbia used "sleeping" for the pentl’ach language when it had no active speakers.<sup>5</sup>
-* **Maps and charts.** The Atlas marks the levels on its maps with colours.<sup>6</sup> Somebody who cannot tell two of the colours apart cannot tell the levels apart either, unless the map shows them in another way too.
-* **Language data.** Catalogues use different scales. [Glottolog](glottolog.md), a free catalogue, sorts languages with labels such as threatened, shifting and nearly extinct. Some of its ratings came from the Atlas.<sup>7</sup> If your [source of truth](../../design-terms/source-of-truth.md) stores only the label, it can mix two scales.
+A level that is stored in your data becomes something people see. On a label [component](../../design-terms/component.md), "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The First Peoples' Cultural Council in British Columbia used "sleeping" for the pentl’ach language when it had no active speakers.<sup>5</sup>
+
+On a map, the level becomes a colour, as it does in the Atlas.<sup>6</sup> Somebody who cannot tell two of the colours apart cannot tell the levels apart either, unless the map shows them in another way too.
+
+In a filter, the level decides which languages are shown together, and that goes wrong when two scales are mixed. Catalogues do not all use the same one. [Glottolog](glottolog.md), a free catalogue, sorts languages with labels such as threatened, shifting and nearly extinct. Some of its ratings came from the Atlas.<sup>7</sup> If your [source of truth](../../design-terms/source-of-truth.md), the place your team trusts for its data, stores only the label, without the name of its scale, it can mix two scales, so the filter can compare languages that were not measured in the same way.
 
 ### Do and don't
 
@@ -68,9 +70,9 @@ Only the row about colour holds a requirement. The others are advice.
 
 | Do | Don't |
 | --- | --- |
-| In your [documentation](../../design-terms/design-systems/documentation.md), write the level, the name of the scale, the source and the year together. | Write "endangered" with no source, or work out a level yourself. |
+| In your [documentation](../../design-terms/design-systems/documentation.md), write the level, the name of the scale, the source and the year together, such as "vulnerable, UNESCO endangerment scale, UNESCO Atlas, 2010". | Write "endangered" with no source, or work out a level yourself. |
 | Show the level in words as well as colour. WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires at Level A that colour is not the only cue.<sup>8</sup> | Use a scale from green to red with no text. |
-| Ask the community how it describes its own language, and use that word. | Correct a community with a label from a database. |
+| Ask the community how it describes its own language, and use that word. | Correct a community with a level from a database. |
 
 ### Common mistake
 

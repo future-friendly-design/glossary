@@ -47,20 +47,21 @@ It is often compared with [Ethnologue](ethnologue.md), which is where people loo
 
 ### Why it matters in design systems
 
-Glottolog helps most when a two-letter or three-letter language code is not exact enough, or when a team needs to learn about a language that few design resources mention. Here is what it can affect:
+Glottolog, a free catalogue of the world's languages, dialects and language families, helps most when a two-letter or three-letter language code is not exact enough, or when a team needs to learn about a language that few design resources mention.
 
-* **Labels on recordings and archives.** A voice assistant, an oral history site or a museum archive may need to say which dialect a recording is in. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code that tells a browser which language a text is in, can name some regional forms, such as `en-CA` for English as used in Canada. Glottocodes, the IDs that Glottolog gives to its entries, cover many more dialects, so store one beside the tag.
-* **Research before you add a language.** The grammars and dictionaries it lists can show how a language is written, so you can check its [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing it, and your [font coverage](../../programming-terms/fonts/font-coverage.md) before you design. Glottolog pays special attention to lesser-known languages.<sup>8</sup>
-* **Sources in your documentation.** Anyone can open a Glottolog page without paying, and its licence, Creative Commons Attribution 4.0, lets you reuse the data if you give credit.<sup>9</sup> That makes it easy to cite in your [documentation](../../design-terms/design-systems/documentation.md).
-* **The decision about what counts as one language.** Catalogues do not always agree. Ethnologue once listed a language called Yarsun, and Glottolog's editors say there is not enough evidence that it was ever a separate language.<sup>10</sup> If two sources disagree about a language in your product, ask its speakers.
+A voice assistant, an oral history site or a museum archive may have a recording in a dialect, the form of a language that one group of people uses. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code that tells a browser which language a text is in, can name some regional forms, such as `en-CA` for English as used in Canada. Glottocodes, the IDs that Glottolog gives to its entries, cover many more dialects. So the recording may need a glottocode as well as a language tag, and the product's data needs one more field to hold it. With that field, people can filter the recordings by dialect.
+
+Glottolog can also be the first step towards a font. It lists grammars and dictionaries, and those can show how a language is written. The rules for writing it, its [orthography](../writing-systems-and-scripts/orthography.md), tell you which symbols the text needs. Then you can check your [font coverage](../../programming-terms/fonts/font-coverage.md), which is whether your font has them all. Glottolog pays special attention to lesser-known languages.<sup>8</sup>
+
+A mistake in a catalogue can also end up in a product. Ethnologue once listed a language called Yarsun, and Glottolog's editors say there is not enough evidence that it was ever a separate language.<sup>9</sup> So your [documentation](../../design-terms/design-systems/documentation.md) has to say where each fact came from. Glottolog makes this easier, because anyone can open its pages without paying. Its licence, Creative Commons Attribution 4.0, lets you reuse the data if you give credit.<sup>10</sup>
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
 | Keep a glottocode in a field of its own. | Put a glottocode in the `lang` attribute. The value there has to be a language tag.<sup>11</sup> |
-| Write the version you used, such as Glottolog 5.4. | Treat the family tree as final. The editors say that it can change as research continues.<sup>12</sup> |
-| Check the name and the details of a dialect with people who speak it. | Rely on the list of dialects alone. The editors say that it has many errors they have not been able to correct yet.<sup>13</sup> |
+| Write the version of Glottolog you used, such as Glottolog 5.4. | Treat its family tree as final. The editors say that it can change as research continues.<sup>12</sup> |
+| Check what Glottolog says about a dialect with people who speak it. Ask them too when another catalogue disagrees. | Rely on its list of dialects alone. The editors say that it has many errors they have not been able to correct yet.<sup>13</sup> |
 | Look up the [script](../writing-systems-and-scripts/script.md) and the [locale](../../programming-terms/internationalization-and-localization/locale.md) separately. | Expect a glottocode to say how text should look, or how dates and numbers are written. |
 
 The first row follows from the HTML standard. The other rows are advice.
@@ -144,8 +145,8 @@ The first row follows from the HTML standard. The other rows are advice.
 6. "references of descriptive works such as grammars, dictionaries, word lists, texts etc" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
 7. "Glottolog is an initiative of the Max Planck Institute for Evolutionary Anthropology, Leipzig" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
 8. "Comprehensive reference information for the world's languages, especially the lesser known languages" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
-9. "is licensed under a Creative Commons Attribution 4.0 International License" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
-10. "Yarsun was once claimed by Ethnologue to be an Austronesian language of northern New Guinea" and "recent research provided insufficient evidence that such a language ever existed in the sense of being distinct from every other language" - About Languoids, Glottolog 5.4 [https://glottolog.org/glottolog/glottologinformation](https://glottolog.org/glottolog/glottologinformation)
+9. "Yarsun was once claimed by Ethnologue to be an Austronesian language of northern New Guinea" and "recent research provided insufficient evidence that such a language ever existed in the sense of being distinct from every other language" - About Languoids, Glottolog 5.4 [https://glottolog.org/glottolog/glottologinformation](https://glottolog.org/glottolog/glottologinformation)
+10. "is licensed under a Creative Commons Attribution 4.0 International License" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
 11. "Its value must be a valid BCP 47 language tag, or the empty string" - HTML Standard, WHATWG: The lang and xml:lang attributes [https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes](https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes)
 12. "the classifications are subject to change as scholarship and interest in those languages increase" - About Languoids, Glottolog 5.4 [https://glottolog.org/glottolog/glottologinformation](https://glottolog.org/glottolog/glottologinformation)
 13. "contains numerous errors and inconsistencies which we are aware of, but have not yet had the resources to systematically correct" - About Languoids, Glottolog 5.4 [https://glottolog.org/glottolog/glottologinformation](https://glottolog.org/glottolog/glottologinformation)
