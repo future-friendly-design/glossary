@@ -59,7 +59,7 @@ An exonym can also go out of date, when the people it names want another name. T
 | In a form that asks about languages, show the name of each one in the language of the page. Japanese is "Japanese" on an English page and `japonais` on a French one. Both words are exonyms. | Leave the exonyms in English on every page. |
 | Let search find a language by its autonym and by its exonyms. | Show "no results" because somebody typed an exonym from another language. |
 | Ask which name a community prefers, because some exonyms are offensive to the people they name.<sup>12</sup> Write the answer in your [documentation](../../design-terms/design-systems/documentation.md), with the date and who told you. | Assume that a name in a standard is the preferred one. SIL, which looks after ISO 639-3, says that its reference names do not imply this.<sup>13</sup> |
-| Update an exonym when the community changes it, even if your data source has not. | Copy the list once and never look at it again. |
+| Update an exonym when the community changes it, even if your data source has not. | Copy exonyms once and never look at them again. |
 | Use a code as the ID for a language in your data. | Use an exonym as the ID, because the name can change. |
 
 All of this is advice, not a requirement of a standard.
