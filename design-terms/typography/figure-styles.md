@@ -5,6 +5,8 @@ aliases:
   - numeral styles
   - figures
   - tabular figures
+  - tabular numbers
+  - monospace figures
   - oldstyle figures
   - lining figures
   - proportional figures
@@ -12,12 +14,14 @@ keywords:
   - numeral styles
   - figures
   - tabular figures
+  - tabular numbers
+  - monospace figures
   - oldstyle figures
   - lining figures
   - proportional figures
 level: advanced
 depth: core
-summary: In typography, figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
+summary: In typography, figure styles are the different designs a font can hold for a whole set of digits, such as lining or oldstyle shapes and tabular or proportional widths.
 related:
   - small-caps
   - cap-height
@@ -44,11 +48,11 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
+In [typography](../../terms/typography.md), figure styles are the different designs a font can hold for a whole set of digits, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
 
 Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a writing system look and feel cohesive.<sup>2</sup>
 
-"Figure" is the word typographers use for a digit.<sup>3</sup> A figure style is a set of [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) holds, for the same ten [characters](../../programming-terms/text-in-software/character.md), 0 to 9. Choosing a style changes how the digits look and how wide they are. It does not change which characters are in the text.<sup>4</sup>
+"Figure" is the word typographers use for a digit.<sup>3</sup> A figure style is a set of [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) holds, for the same ten [characters](../../programming-terms/text-in-software/character.md), such as 0 to 9. Choosing a style changes how the digits look and how wide they are. It does not change which characters are in the text.<sup>4</sup>
 
 The examples here use the digits 0 to 9, which are used with the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) and with a large variety of other [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md).<sup>5</sup> Many [scripts](../../language-terms/writing-systems-and-scripts/script.md) also have digits of their own,<sup>6</sup> such as the digits ٠ to ٩ used with the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), ० to ९ in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and ๐ to ๙ in the [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md). Those are different characters. Choosing between them and 0 to 9 is a decision about a [language](../../language-terms/linguistics/language.md) and its readers, not a figure style.
 
@@ -77,12 +81,12 @@ The idea also has limits across scripts. Lining and oldstyle are described by co
 
 Three neighbours are easy to mix up with figure styles. A slashed zero is a separate feature that helps tell 0 from a capital O, which is a matter of [legibility](legibility.md).<sup>24</sup> Text in Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) has a further width choice, [full-width](../../programming-terms/text-in-software/full-width.md) forms that fill one square cell, and that is a separate feature as well.<sup>25</sup> And [small caps](small-caps.md) can bring oldstyle figures with them when they are switched on.<sup>26</sup>
 
-For your work, the safe habit is to name the figure style wherever numbers matter. Set it in the text [style](../design-systems/style.md) or the [design token](../design-token.md), a named design decision that tools and code share, for tables, prices, timers and running text. Then the digits do not depend on what one font does by default.
+For your work, the safe habit is to name the figure style wherever numbers matter. Set it in the text [style](../design-systems/style.md) or the [design token](../design-token.md), a named design decision that tools and code share, for tables, prices and timers. Then the digits do not depend on what one font does by default.
 
 ### Examples
 
 1. **A column of prices.** Use tabular lining figures, so the digits and decimal points sit under each other. Figma calls them monospace figures, and calls lining "uppercase".<sup>27</sup> To check whether a font's default figures are tabular, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>28</sup>
-2. **A date inside a sentence.** Use oldstyle proportional figures, so "in 2019" sits in the line like the words around it.
+2. **A date inside a sentence.** The default figures of the font are fine here. If you want the year to blend in, try oldstyle proportional figures, so that "in 2019" sits in the line like the words around it.
 3. **Numbers beside capitals.** Use lining figures. In a heading such as "GATE 42", lining figures come closest to the height of the capitals, which is the [cap height](cap-height.md).<sup>29</sup>
 
 None of these is a rule you must follow. Butterick's Practical Typography says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>30</sup> Change them when the text has a job the default does not do, and a column of numbers is the clearest case.
