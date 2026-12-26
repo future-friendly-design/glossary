@@ -70,6 +70,8 @@ Proposed: try a new shape on one or two real pages first, and settle it before c
 Add a middle section only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
 Definition and the three closing sections are on every entry, and so is Why it matters, except on the pages about one script.
 Common mistake is worth keeping where there is a real one, because agents in earlier tests rated it highly.
+Leave Example out when the points and the Do and don't table already show the case (proposed).
+In one small test on Phoneme (one AI reader for each version), taking out the Example lost little, and taking out the table as well lost much more.
 [CONTRIBUTING.md](../CONTRIBUTING.md) has the standard format in full, and every entry ends with Related terms and mentions, Further reading and Sources.
 
 | Kind of page | Shape | Example | State |
@@ -85,7 +87,7 @@ Common mistake is worth keeping where there is a real one, because agents in ear
 The mental model is the title itself: "the content needs to positively address that".
 Say why the term does matter, and what it affects in a design system, with a link to each of those terms.
 Use the words a team would use, such as "a voice assistant" or "a form field", so that a person or an agent who searches for them finds the term.
-The glossary is not grouped by project: "thats not the point of the glossary" (Sam, 2026-12-26).
+The glossary is not grouped by project: "thats not the point of the glossary" ([record 0034](../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
 What to do and what to avoid go in a section of their own, "Do and don't", because guidance needs both.
 It names the goal, links to the design term it affects, and walks through one real case.
 Its opening says when to pay attention, through systems thinking: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...".

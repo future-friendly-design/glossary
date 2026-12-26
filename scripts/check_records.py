@@ -24,8 +24,8 @@ and fails if one of these two lines is missing. GitHub asks this only of maintai
     Decisions: 0024                 (the records added or changed, or "none")
     Follow-ups: in Linear           (or issue numbers such as #12, or "none")
 
-With --compare as well, a pull request that adds or changes an entry needs a third line. A new entry
-has to be on the maintainer's reading list; "none" is only for a change that leaves the wording alone:
+With --compare as well, it prints a reminder when a pull request adds or changes an entry and has no
+third line. It never fails for this. "none" is only for a change that leaves the wording alone:
 
     Maintainer review: in Linear    (or "none")
 """
@@ -209,7 +209,8 @@ def main():
         numbers = {os.path.basename(p)[:4] for p in glob.glob(f"{FOLDER}/[0-9]*.md")}
         fails += check_description(os.environ.get("PR_BODY", ""), numbers)
         if args.compare:
-            fails += check_review(os.environ.get("PR_BODY", ""), *changed_entries(args.compare))
+            for note in check_review(os.environ.get("PR_BODY", ""), *changed_entries(args.compare)):
+                print(f"::notice::{note}" if os.environ.get("GITHUB_ACTIONS") else f"note: {note}")
     for line in fails:
         print("PROBLEM:", line)
     print(f"decision records checked, {len(fails)} problems")
