@@ -56,7 +56,13 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam, 20
 - [ ] No point appears twice.
 - [ ] A fresh reader with no other context can say why the term matters in a design system, and when to pay attention.
 - [ ] It is no longer than the page it replaces, unless she asked for more.
-- [ ] What was left out has a named place: another page, or the follow-ups.
+- [ ] No section is there only because the template has it. Leave a section out when it would only repeat something.
+- [ ] The pull request lists everything that came off the page, each with one of three outcomes:
+  - **Cut:** it was more than a reader needs, or another page says it. Name that page.
+  - **Moved:** name the page it is on now.
+  - **Waiting:** the follow-up for the page that will hold it has a row for it, with where to find the text and its sources. A file in somebody's working folder is not enough.
+
+The reason for the last two, in Sam's words the same day: "I suspect its also about cutting information that is overkill and making sure we don't repeat just to fill in a template."
 
 ## Writing a brief
 
