@@ -20,6 +20,7 @@ Read [every-page.md](every-page.md) first, then the file for your kind of page.
 | Language and linguistics | [linguistics-term.md](linguistics-term.md) | [Phoneme](../../language-terms/linguistics/phoneme.md) | Still changing |
 | A whole topic, with `entry_type: overview` | [topic-page.md](topic-page.md) | [Characters, encoding & text model](../../terms/characters-encoding.md) | Kept for two pages |
 | A section, in its folder's `README.md` | [landing-page.md](landing-page.md) | [Internationalization & localization](../../programming-terms/internationalization-and-localization/README.md) | Settled |
+| A parent, a child, or half of a pair that people mix up | Its topic's template, then [page-roles.md](page-roles.md) | | Proposed |
 | Another name for a term, a word with several meanings, or a page still to be written | [short-pages.md](short-pages.md) | [Alphasyllabary](../../language-terms/writing-systems-and-scripts/alphasyllabary.md) | Settled, apart from one question |
 
 The folder a page is in decides the kind, apart from three cases.
@@ -43,9 +44,23 @@ Claude proposed these steps, and Sam decided on 2026-12-26 ("Ok, that sounds goo
 When a real alternative was turned down, write a decision record too.
 
 A check on GitHub reminds us when a changed page has a section its template does not list, or lacks one that every page needs.
+It also points out wording on the list in `scripts/words-to-avoid.txt`, such as "where it bites".
 It never fails. It reads the table under "Headings, in order" in each file, so keep that table's form: each heading in backticks, and "Every one" for a section that every page needs.
 To see the reminders for every page, run `python3 scripts/check_templates.py`.
 
+## Before you show a page to Sam
+
+Proposed by Claude, after a draft that was too long and repeated itself. Sam, 2026-12-26: "this page is super long. Why?"
+
+- [ ] The page matches its template, the groups of related terms included. If you were asked for the newer shape, copy it from [Language](../../language-terms/linguistics/language.md): each group is a goal and the question it answers, without terms that a table already links.
+- [ ] No point appears twice.
+- [ ] A fresh reader with no other context can say why the term matters in a design system, and when to pay attention.
+- [ ] It is no longer than the page it replaces, unless she asked for more.
+- [ ] What was left out has a named place: another page, or the follow-ups.
+
+## Writing a brief
+
+Start each new cluster from the current templates, and check that they have not changed since your last one.
 When you write a brief for an agent, link the template and do not list its sections from memory.
 On 2026-12-26 a brief written from memory left out "Future friendly approach", which 78 pages use.
 

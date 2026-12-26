@@ -56,6 +56,15 @@ class Templates(unittest.TestCase):
         self.assertEqual(found("standard-term", [*GOOD["standard-term"][:2], "#### A small heading", "```\n### In code\n```", *END]), "")
         self.assertEqual(found("standard-term", ["## Definition", WHY + "&#x20;", *END]), "")
 
+    def test_wording(self):
+        words = c.read_words(c.read(c.WORDS))
+        def said(text):
+            return "\n".join(c.wording({"x.md": f"---\nterm: X\n---\n\n{text}\n\n### Sources\n\n1. \"where it bites\"\n"}, words))
+        self.assertIn('says "Where it bites"', said("Where it\nbites is here."))
+        self.assertIn("gotchas", said("Two gotchas."))
+        for fine in ("A dog bites.", "`where it bites`", "The trapdoor is quiet.", "[a page](the trap.md)"):
+            self.assertEqual(said(fine), "", fine)
+
 
 if __name__ == "__main__":
     unittest.main()

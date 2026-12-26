@@ -1,0 +1,30 @@
+# Page roles
+
+**Proposed by Claude on 2026-12-26, and waiting for Sam.** Only the rule for parents and children is decided; see below.
+
+A template belongs to a topic, such as typography.
+A role adds a part to it, and a page can have more than one role.
+Depth says how much the page explains; see [every-page.md](every-page.md).
+So there is one list of roles, and no template for each combination.
+
+| Role | What it adds | How to tell |
+| --- | --- | --- |
+| Parent | Its Definition names its children, linked, and says how they connect | Other entries name it in `child_of` |
+| Child | Its Definition names its parent | It has `child_of` |
+| Half of a pair that people mix up | Both pages say how the two differ | It has `contrasts_with` |
+| Landing page | It lists the terms of its section; see [landing-page.md](landing-page.md) | It is the `README.md` of a topic folder |
+
+For example, Line height is a typography page, a child of Typography, and half of a pair with Leading.
+
+## What is decided
+
+Sam, 2026-10-14: a parent names its pieces in its Definition, a child's second sentence names its parent, and the landing page lists every term.
+[every-page.md, "Definition"](every-page.md#definition) has the wording.
+
+## State
+
+| | |
+| --- | --- |
+| State | Proposed |
+| Counted on 2026-12-26 | `child_of` is on 111 of the 235 entries. None of the pages in Writing systems & scripts, Internationalization & localization, Text encoding & characters or Text shaping & layout has it |
+| Before you edit | In Writing systems & scripts, suggest a parent to Sam and do not add it, because she wrote those pages |

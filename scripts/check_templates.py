@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Remind us when a page and its template differ. It never fails, so nobody gets an email about it.
+"""Remind us when a page and its template differ, or a page has wording we avoid. It never fails, so nobody gets an email about it.
 
 Run from the repo root:
 
@@ -12,6 +12,8 @@ that every page needs, {Script} stands for a name, and "..." stands for any endi
 
 It prints a reminder when a page has a section that its template does not list, or lacks one that every page needs.
 It does not look at the order, or at the smaller #### headings.
+
+The wording is in scripts/words-to-avoid.txt. Code and the quotes under Sources are left out.
 """
 import argparse
 import os
@@ -22,6 +24,7 @@ import subprocess
 from pages import list_files, printable, without_code
 
 FOLDER = "maintainer-docs/entry-templates"
+WORDS = "scripts/words-to-avoid.txt"
 OWN_SUBJECTS = ("design-terms/design-tokens", "design-terms/design-systems", "design-terms/systems-thinking", "design-terms")
 
 
@@ -89,6 +92,21 @@ def reminders(texts, templates):
             yield f"{path} has no \"{h}\", which {FOLDER}/{name}.md says every page has"
 
 
+def read_words(text):
+    """A pattern for each phrase in the list."""
+    phrases = [line.strip() for line in text.splitlines() if line.strip() and not line.startswith("#")]
+    return [re.compile(r"(?<!\w)" + re.escape(p).replace(r"\*", r"\w*").replace(r"\ ", r"\s+") + r"(?!\w)", re.I) for p in phrases]
+
+
+def wording(texts, words):
+    for path, text in sorted(texts.items()):
+        body = re.sub(r"\A---\n.*?\n---(?:\n|$)", "", text, flags=re.S)
+        body = without_code(re.split(r"^### Sources\b", body, maxsplit=1, flags=re.M)[0])
+        body = re.sub(r"\]\([^)]*\)", "]", body)
+        for m in sorted((m for w in words for m in w.finditer(body)), key=lambda m: m.start()):
+            yield f"{path} says \"{' '.join(m[0].split())}\", which {WORDS} asks us to avoid. Say what happens in plain words"
+
+
 def read(path):
     with open(path, encoding="utf-8") as f:
         return f.read()
@@ -106,7 +124,10 @@ def main():
             return
         pages &= set(diff.stdout.splitlines())
     templates = {f[:-3]: read_template(read(f"{FOLDER}/{f}")) for f in (os.listdir(FOLDER) if os.path.isdir(FOLDER) else []) if f.endswith(".md")}
-    found = list(reminders({p: read(p) for p in pages}, templates))
+    texts = {p: read(p) for p in pages}
+    found = list(reminders(texts, templates))
+    if os.path.isfile(WORDS):
+        found += wording(texts, read_words(read(WORDS)))
     for line in found:
         print(("::notice::" if os.environ.get("GITHUB_ACTIONS") else "reminder: ") + printable(line))
     print(f"{len(pages)} entries compared with their templates, {len(found)} reminders")
