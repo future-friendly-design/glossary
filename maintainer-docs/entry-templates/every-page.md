@@ -45,6 +45,7 @@ Before you add a new kind of section, search the glossary for one that already d
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
 - The next one to four sentences place the term among its neighbours, with links. When the term is a type, name the things of that type and show them.
 - Lead into the example with "For example".
+- **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". A typography term names its parent in the first sentence instead.
 - It is neutral, and agrees with what the section's landing page says about the term.
 
 ## Why it matters in design systems
@@ -55,7 +56,7 @@ Say why the term does matter, and what it affects in a design system, with a lin
 The model is [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), which Sam wrote: "This is a great example of how this section should work."
 It names the goal, links to the design term it affects, and walks through one real case.
 
-- Open by saying when to pay attention. Sam wrote the pattern for Phoneme: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...". A page that opens by saying how little a term matters is "easy to skip and ignore".
+- Open by saying when to pay attention. The pattern is Sam's, as it reads on Phoneme: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...". A page that opens by saying how little a term matters is "easy to skip and ignore".
 - Start from something that a person who is not a specialist already knows or can see.
 - Use the words a team would use, such as "a voice assistant" or "a form field", so that a person or an agent who searches for them finds the term.
 - Do not group the points by project: "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
