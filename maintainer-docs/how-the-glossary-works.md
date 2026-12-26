@@ -75,11 +75,12 @@ Proposed: try a new shape on one or two real pages first, and settle it before c
 | A family of scripts | Definition, what the members share, a table of members, In practice | [brahmic-scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
 | Sam's own subjects: design tokens, design systems, systems thinking | Definition and Why it matters in design systems hold for any team. Then "How teams do it" where teams differ, Also called, Common mistake if there is one, and "Future friendly approach to ..." | [naming-convention](../design-terms/design-tokens/naming-convention.md) | Settled, [record 0028](../adr-decisions/0028-our-own-approach-has-its-own-section.md) |
 | Typography term | "In typography, ...", the clearest example straight after, then short bullets on why it matters. Other sections only when they add something new | [ascender](../design-terms/typography/ascender.md) | Settled on 2026-12-26; the older entries are still being changed to match |
-| Language & linguistics term | Definition with its example, then Why it matters: how often a design system meets this, short bullets that each name something to design, and one worked example | [phoneme](../language-terms/linguistics/phoneme.md) | Being settled |
+| Language & linguistics term | Definition with its example, then Why it matters: when the relationships are strongest, short bullets that each name something to design, and one worked example | [phoneme](../language-terms/linguistics/phoneme.md) | Being settled |
 
 **The model for "Why it matters in design systems"** is [writing-system](../language-terms/writing-systems-and-scripts/writing-system.md), which Sam wrote: "This is a great example of how this section should work."
 It names the goal, links to the design term it affects, and walks through one real case.
-When a term changes little in design system work, the page says so, and names the few places where it does (proposed).
+Its opening says when to pay attention, through systems thinking: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...".
+Sam wrote that pattern for Phoneme, because a page that opens by saying how little a term matters is "easy to skip and ignore".
 
 A page about one script has no "Why it matters in design systems" section, so its rules table is where a script fact points to a design decision (proposed).
 
