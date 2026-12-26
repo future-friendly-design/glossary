@@ -66,7 +66,8 @@ Point to the path; do not copy the page.
 Each topic can have its own template, and some topics have more than one kind of page.
 Templates change as the sections shape each other, so expect it.
 Proposed: try a new shape on one or two real pages first, and settle it before changing the rest.
-Definition and Why it matters are always there. The rest is there only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
+Add a middle section only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
+Definition and the three closing sections are on every entry, and so is Why it matters, except on the pages about one script.
 Common mistake is worth keeping where there is a real one, because agents in earlier tests rated it highly.
 [CONTRIBUTING.md](../CONTRIBUTING.md) has the standard format in full, and every entry ends with Related terms and mentions, Further reading and Sources.
 
@@ -77,7 +78,7 @@ Common mistake is worth keeping where there is a real one, because agents in ear
 | A family of scripts | Definition, what the members share, a table of members, In practice | [brahmic-scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
 | Sam's own subjects: design tokens, design systems, systems thinking | Definition and Why it matters in design systems hold for any team. Then "How teams do it" where teams differ, Also called, Common mistake if there is one, and "Future friendly approach to ..." | [naming-convention](../design-terms/design-tokens/naming-convention.md) | Settled, [record 0028](../adr-decisions/0028-our-own-approach-has-its-own-section.md) |
 | Typography term | "In typography, ...", the clearest example straight after, then short bullets on why it matters. Other sections only when they add something new | [ascender](../design-terms/typography/ascender.md) | Settled on 2026-12-26; the older entries are still being changed to match |
-| Language & linguistics term | Definition with its example, then Why it matters: when the relationships are strongest, then the projects where the term comes up. Do and don't, Common mistake and Example only where they add something | [phoneme](../language-terms/linguistics/phoneme.md) | Being settled; the bullets and the table are proposed |
+| Language & linguistics term | Definition with its example, then Why it matters: when the relationships are strongest, then the projects where the term comes up. Do and don't, Common mistake and Example only where they add something | [phoneme](../language-terms/linguistics/phoneme.md) | Being settled; the bullets, table and Common mistake are proposed |
 
 **The model for "Why it matters in design systems"** is [writing-system](../language-terms/writing-systems-and-scripts/writing-system.md), which Sam wrote: "This is a great example of how this section should work."
 The mental model is the title itself: "the content needs to positively address that".
