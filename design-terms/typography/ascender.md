@@ -6,6 +6,7 @@ level: foundational
 depth: core
 summary: In typography, an ascender is the part of a glyph that rises above the x-height, which is the height of short lowercase letters such as x.
 related:
+  - typography
   - descender
   - x-height
   - cap-height
@@ -25,6 +26,9 @@ further_reading:
   - title: Ascenders & descenders (Google Fonts Knowledge)
     url: https://fonts.google.com/knowledge/glossary/ascenders_descenders
     type: resource
+child_of: typography
+contrasts_with:
+  - descender
 license: CC-BY-4.0
 tags:
   - typography

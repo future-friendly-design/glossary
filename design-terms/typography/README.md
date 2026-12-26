@@ -46,7 +46,7 @@ In typography, an ascender is the part of a glyph that rises above the x-height,
 
 [**Descender**](descender.md)
 
-A descender is the part of a letter that drops below the baseline.
+In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters rest on.
 
 
 

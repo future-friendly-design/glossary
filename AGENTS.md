@@ -74,6 +74,7 @@ One malformed file fails the entire sync, not just that page.
 The check cannot see these, so do them by reading:
 - Other pages that already mention the new term in plain words link to it.
 - The count and list of categories in `CONTRIBUTING.md` match, when a section is added.
+- Map the entry's relationships before you write, with its `child_of`, `contrasts_with` and child terms beside it: where a fact on one page affects a decision on another, the page with the fact says so and links there; see [adr-decisions/0031](adr-decisions/0031-each-round-maps-relationships-at-both-ends.md).
 - After a group of related entries, reread the older entries they relate to beside them, and improve what the new ones make clearer; see [adr-decisions/0030](adr-decisions/0030-older-entries-are-reread-when-new-ones-arrive.md).
 
 ## How terms connect: `child_of` and `contrasts_with`
