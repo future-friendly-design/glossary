@@ -36,7 +36,7 @@ tags:
 
 A sign language is a natural language that uses the hands, arms, face and body instead of the voice.<sup>1</sup> It grew among the people who use it, which is what "natural" means here.
 
-There is no universal sign language. American Sign Language (ASL) and British Sign Language (BSL) are two different [languages](language.md), and somebody who knows ASL may not understand BSL.<sup>2</sup> When deaf people from different countries meet, they may use International Sign. Some researchers call it a [pidgin](pidgin.md). In 2010, the World Federation of the Deaf was reported as saying that it does not recognize it as a language.<sup>3</sup> In 2025 the Federation said that deaf people have the right to choose International Sign interpreting, but that national sign languages still come first.<sup>4</sup>
+There is no universal sign language. American Sign Language (ASL) and British Sign Language (BSL) are two different [languages](language.md), and somebody who knows ASL may not understand BSL.<sup>2</sup> When deaf people from different countries meet, they may use International Sign, which some researchers call a [pidgin](pidgin.md).<sup>3</sup> The World Federation of the Deaf says that deaf people have the right to choose it for interpreting, but that national sign languages still come first.<sup>4</sup>
 
 A sign language has its own grammar, and it is not a spoken language turned into signs.<sup>5</sup> It is not mime either. Someone who does not know the language usually cannot guess what is being signed, and sentences follow rules.<sup>6</sup> Some linguists compare the parts of a sign, such as the handshape and the movement, to [phonemes](phoneme.md), the smallest sounds that separate one spoken word from another.<sup>7</sup>
 
@@ -71,7 +71,33 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Endangered language](endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To plan for people who sign** (is the written text their second language?): [L2 speakers](l2-speakers.md) · [Accessibility](../../design-terms/design-systems/accessibility.md)
+* **To label and list a sign language** (which code does it have?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
+* **To adapt a video for other audiences** (does each sign language need its own film?): [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+* **To understand how signs are built** (what are the parts of a sign?): [Phoneme](phoneme.md)
+* **To see how a new language can form between groups** (why do some people compare International Sign to one?): [Pidgin](pidgin.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Sign language</summary>
+
+**Language & linguistic terms (5):** [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md)
+
+**Writing systems & script terms (2):** [Text direction](../writing-systems-and-scripts/text-direction.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
+
+**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+**Internationalization & localization terms (3):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+
+**Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
 
 ### Further reading
 
@@ -82,8 +108,8 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 1. "Sign languages use hand and arm movements, facial expressions, and body positions to convey meaning." - Sign Languages, W3C Web Accessibility Initiative [https://www.w3.org/WAI/media/av/sign-languages/](https://www.w3.org/WAI/media/av/sign-languages/)
 2. "British Sign Language (BSL) is a different language from ASL, and Americans who know ASL may not understand BSL." and "There is no universal sign language." - What Is American Sign Language (ASL)?, NIDCD [https://www.nidcd.nih.gov/health/american-sign-language](https://www.nidcd.nih.gov/health/american-sign-language)
-3. "The small number of empirical studies published to date variously call IS a pidgin" and "the WFD asserted that it does not recognize IS as a language" - Introduction: To International Sign or not to International Sign?, Rachel Rosenstock and Jemina Napier, International Sign: Linguistic, Usage, and Status Issues, Gallaudet University Press [https://ssl.gallaudet.edu/gupress/excerpts/ISIGN.pdf](https://ssl.gallaudet.edu/gupress/excerpts/ISIGN.pdf)
-4. "Deaf people have the right to choose services and service providers according to their individual requirements and personal preferences" and "it cannot replace the primacy of the national sign languages in the lives of deaf people" - Position Paper on the right of deaf people to choose and access International Sign interpretation services, World Federation of the Deaf, 24 March 2025 [https://wfdeaf.org/wp-content/uploads/Position-Paper-on-the-right-of-deaf-people-to-choose-and-access-International-Sign-interpretation-services.pdf](https://wfdeaf.org/wp-content/uploads/Position-Paper-on-the-right-of-deaf-people-to-choose-and-access-International-Sign-interpretation-services.pdf)
+3. "The small number of empirical studies published to date variously call IS a pidgin" - Introduction: To International Sign or not to International Sign?, Rachel Rosenstock and Jemina Napier, International Sign: Linguistic, Usage, and Status Issues, Gallaudet University Press [https://ssl.gallaudet.edu/gupress/excerpts/ISIGN.pdf](https://ssl.gallaudet.edu/gupress/excerpts/ISIGN.pdf)
+4. "The right of deaf people to use IS interpreting services must be considered on an individual basis according to the preferences of the deaf person" and "it cannot replace the primacy of the national sign languages in the lives of deaf people" - Position Paper on the right of deaf people to choose and access International Sign interpretation services, World Federation of the Deaf, 24 March 2025 [https://wfdeaf.org/wp-content/uploads/Position-Paper-on-the-right-of-deaf-people-to-choose-and-access-International-Sign-interpretation-services.pdf](https://wfdeaf.org/wp-content/uploads/Position-Paper-on-the-right-of-deaf-people-to-choose-and-access-International-Sign-interpretation-services.pdf)
 5. "sign languages are full-fledged natural languages, structurally independent from the spoken languages with which they co-exist" - WFD Statement on Standardized Sign Language, World Federation of the Deaf, 2014 [https://wfdeaf.org/wp-content/uploads/WFD-Statement-on-Standardization-of-Sign-Languages-FINAL-20-MAY-2014.pdf](https://wfdeaf.org/wp-content/uploads/WFD-Statement-on-Standardization-of-Sign-Languages-FINAL-20-MAY-2014.pdf)
 6. "one very important feature of a pantomime is transparency. We are usually able to guess what is going on without anyone translating it for us. Sign languages are not so generous" and "unlike pantomime improvised on the spot, sign languages have quite complex rules for forming sentences" - Sign language mythbusters, Surrey Morphology Group, University of Surrey, 2021 [https://morph.surrey.ac.uk/index.php/2021/05/12/sign-language-mythbusters/](https://morph.surrey.ac.uk/index.php/2021/05/12/sign-language-mythbusters/)
 7. "Stokoe’s suggestion was that the major units of signs are comparable to phonemes" - Sign language phonology: theoretical perspectives, Harry van der Hulst and Els van der Kooij [https://harry-van-der-hulst.uconn.edu/wp-content/uploads/sites/1733/2021/04/169-Sign-language-phonology.pdf](https://harry-van-der-hulst.uconn.edu/wp-content/uploads/sites/1733/2021/04/169-Sign-language-phonology.pdf)

@@ -71,7 +71,29 @@ First ask which language the content is in, and whether it is written or spoken.
 
 ### Related terms and mentions
 
-[Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Script](../writing-systems-and-scripts/script.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To tell it apart from similar terms** (is it a language, a dialect or a family?): [Language](language.md) · [Dialect](dialect.md) · [Language family](language-family.md)
+* **To label it in code** (the broad code or the narrow one?): [ISO 639-3](iso-639-3.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md)
+* **To show each language on the screen** (do they share a script?): [Script](../writing-systems-and-scripts/script.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Macrolanguage</summary>
+
+**Language & linguistic terms (5):** [Dialect](dialect.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md)
+
+**Writing systems & script terms (3):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Script](../writing-systems-and-scripts/script.md)
+
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+</details>
 
 ### Further reading
 

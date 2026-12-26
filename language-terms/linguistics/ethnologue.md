@@ -77,7 +77,31 @@ Ethnologue focuses on the languages people speak as their first language, and an
 
 ### Related terms and mentions
 
-[CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Creole](creole.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../writing-systems-and-scripts/script.md) · [SIL Global](../../programming-terms/fonts/sil.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To read a speaker number** (who was counted?): [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md)
+* **To check a fact in another catalogue** (do the sources agree?): [Glottolog](glottolog.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+* **To go from a name to a code** (which code belongs in the product?): [ISO 639-3](iso-639-3.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Ethnologue</summary>
+
+**Language & linguistic terms (6):** [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+
+**Writing systems & script terms (1):** [Script](../writing-systems-and-scripts/script.md)
+
+**Design systems (1):** [Documentation](../../design-terms/design-systems/documentation.md)
+
+**Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
+
+</details>
 
 ### Further reading
 

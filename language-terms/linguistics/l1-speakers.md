@@ -48,9 +48,9 @@ A person can have more than one L1. Statistics Canada, for example, counts two o
 
 The idea of an L1, a first language, turns up in two places: in the speaker count of a report and in a question on a form. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages. It affects:
 
-* **Speaker counts in research.** "Number of speakers" has no clear meaning until you know who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse.
+* **Speaker counts in research.** "Number of speakers" has no clear meaning until you know who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2, a language they learned later.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse.
 * **Form fields that ask about language.** A field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field [component](../../design-terms/component.md).
-* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup> The length of the lines and the space between them matter as well, and [Readability](../../design-terms/typography/readability.md) explains that part.
+* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup>
 
 ### Do and don't
 
@@ -69,7 +69,27 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Component](../../design-terms/component.md) · [Creole](creole.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [Readability](../../design-terms/typography/readability.md) · [Sign language](sign-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To compare them with people who learned the language later** (which group does a number include?): [L2 speakers](l2-speakers.md)
+* **To find and check speaker numbers** (is it one language or a group?): [Ethnologue](ethnologue.md) · [Macrolanguage](macrolanguage.md)
+* **To see whether children are still learning the language** (will there be new L1 speakers?): [Endangered language](endangered-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+* **To let people choose a language** (which name will they look for?): [Autonym](autonym.md)
+* **To plan for a first language that is signed** (is text enough?): [Sign language](sign-language.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 11 pages that link to L1 speakers</summary>
+
+**Language & linguistic terms (7):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+
+**Typography (1):** [Readability](../../design-terms/typography/readability.md)
+
+**Design systems (3):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+
+</details>
 
 ### Further reading
 

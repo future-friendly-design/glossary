@@ -37,15 +37,15 @@ tags:
 
 A lexifier is the language that most of the words in a pidgin or creole come from.<sup>1</sup><sup>2</sup>
 
-For example, French is the lexifier of Haitian Creole,<sup>3</sup> and English is the lexifier of Nigerian Pidgin.<sup>4</sup> A [pidgin](pidgin.md) and a [creole](creole.md) are both [languages](language.md) that formed when groups who spoke different languages came into contact. Linguists do not agree on where one ends and the other begins, but the word "lexifier" is used for both.
+For example, French is the lexifier of Haitian Creole,<sup>3</sup> and English is the lexifier of Nigerian Pidgin.<sup>4</sup> A [pidgin](pidgin.md) and a [creole](creole.md) are both [languages](language.md) that formed when groups who spoke different languages came into contact. The word "lexifier" is used for both.
 
-A few pidgins and creoles draw heavily on two languages. Saramaccan, a creole spoken in Suriname, draws on English and Portuguese.<sup>5</sup> The words also tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>6</sup>
+A few pidgins and creoles draw heavily on two languages. Saramaccan, a creole spoken in Suriname, draws on English and Portuguese.<sup>5</sup> The words of a pidgin or a creole tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>6</sup>
 
-The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. It does not say that people who speak a pidgin or a creole can understand its lexifier, or that the two are written the same way. Some linguists call a lexifier the superstrate, and it means the same language.<sup>7</sup>
+The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. It does not say that people who speak a pidgin or a creole can understand its lexifier, or that the two are written the same way. Some linguists call a lexifier the superstrate.<sup>7</sup>
 
 ### Why it matters in design systems
 
-A lexifier is the language that gave a pidgin or a creole most of its words. The relationships between a lexifier and the parts of a [design system](../../design-terms/design-system.md) are strongest when a translation is missing, and software or a team has to choose which language to show instead. A lexifier often looks like the obvious choice. For example:
+The relationships between a lexifier, the language that gave a pidgin or a creole most of its words, and the parts of a [design system](../../design-terms/design-system.md) are strongest when a translation is missing, and software or a team has to choose which language to show instead. A lexifier often looks like the obvious choice, because the two languages share so many words. For example:
 
 * **The backup language of an app.** When a product does not have a person's language, software can show another one, called a fallback. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> It does not work in the other direction, so a reader of French is not sent to Haitian Creole.<sup>10</sup> The team that sets up each [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, can choose another fallback. Showing French does not mean that Haitian Creole is covered, because only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains.
 * **Spelling.** A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. French writes créole, and Haitian Creole writes kreyòl.<sup>11</sup> A spelling checker set to French can mark the correct word as a mistake.
@@ -68,7 +68,31 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 
 ### Related terms and mentions
 
-[CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Creole](creole.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Language](language.md) · [Language family](language-family.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pidgin](pidgin.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To understand the languages it gave words to** (how did they form?): [Pidgin](pidgin.md) · [Creole](creole.md)
+* **To choose a language to show when one is missing** (what does the shared data suggest?): [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+* **To see how else languages are connected** (do they share a history, or only words?): [Language family](language-family.md)
+* **To avoid calling a creole a dialect** (is it a variety of its lexifier?): [Dialect](dialect.md)
+* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Lexifier</summary>
+
+**Language & linguistic terms (2):** [Creole](creole.md) · [Pidgin](pidgin.md)
+
+**Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+**Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+</details>
 
 ### Further reading
 
