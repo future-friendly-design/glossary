@@ -34,19 +34,21 @@ When you are also rewriting the text above it, finish and check that first, beca
    | It was only in the old list, and links here | Nowhere. The script puts it in the Backlinks |
    | It was only in the old list, and does not link here | Drop it, and name it in the pull request |
 
-5. **Write the groups and the reasons,** as [every-page.md](entry-templates/every-page.md#related-terms-and-mentions) says. Open every term's page for its reason. Put the terms A to Z inside each group.
-6. **Write "Also called"** from `aliases`, `tool_names`, and the old section when there is one. Each name needs a link to somebody who uses it, and you have to open that page and see the name there. A name with no such page stays in `aliases` only.
-7. **Rename and move.** `***`, then `## References`, Parent, Also called, `### Related terms and mentions`, `### Further learning`, `## Cited sources`. Take out the line that links the section's landing page. Take out the old Backlinks block too, if there is one; step 9 writes it again.
+   "Links here" means a link in the other page's text, its tables or its list, an old list included. To see which pages do, run `git grep -l "/SLUG.md\|(SLUG.md" -- '*-terms/*.md' 'terms/*.md'` with the slug of your page.
+
+5. **Write the groups and the reasons,** as [every-page.md](entry-templates/every-page.md#related-terms-and-mentions) says. Open every term's page for its reason. When it says nothing about your term, use your own page's text. Put the terms A to Z inside each group.
+6. **Write "Also called"** from `aliases`, `tool_names`, and the old section when there is one. Each name needs a link to somebody who uses it, and you have to open that page and see the name there. A page that the entry already cites will do. A name with no such page stays in `aliases` only. A name that the Definition explains still gets its line.
+7. **Rename and move,** although CONTRIBUTING.md tells other people to leave the older headings. The order is `***`, then `## References`, Parent, Also called, `### Related terms and mentions`, `### Further learning`, `## Cited sources`. Take out the line that links the section's landing page. Take out the old Backlinks block too, if there is one; step 9 writes it again.
 8. **Check the source numbers** when anything with a number moved. They go up in reading order, and each claim still has its own source's words.
 
 ## Then the whole cluster again
 
-9. **Write the Backlinks after every page is converted,** because an old list counts as links until it is gone. Run `python3 scripts/backlinks.py PAGE PAGE ...` with every page of the cluster, then `python3 scripts/backlinks.py --all`, because pages converted earlier may have gained or lost a link. Counts often go down.
+9. **Write the Backlinks after every page is converted,** because an old list counts as links until it is gone. Run `python3 scripts/backlinks.py PAGE PAGE ...` with every page of the cluster, then `python3 scripts/backlinks.py --all`, because pages converted earlier may have gained or lost a link. It writes only Backlinks blocks. Counts often go down.
 10. **Update `keywords`** if you changed `aliases`: `python3 scripts/keywords.py PAGE ...`. Set `updated` to today on each page.
 11. **Run the checks,** and do what each line says until there are 0 problems:
 
     ```bash
-    python3 scripts/references.py
+    python3 scripts/references.py PAGE PAGE ...
     ```
 
     ```bash
@@ -57,14 +59,14 @@ When you are also rewriting the text above it, finish and check that first, beca
     python3 scripts/check_safety.py
     ```
 
-    `references.py` also prints reminders: a term the text links that is in no group. Decide each one, and name the ones you left out in the pull request.
+    `references.py` also prints reminders: a term the text links that is in no group. Decide each one on your own pages, and name the ones you left out in the pull request.
     `check_glossary.py` may say how many links have no link back yet. Leave those, because converting the other page adds them.
 12. **Read the diff.** Outside the cluster, only Backlinks blocks have changed. Inside it, nothing above the `***` has changed, apart from source numbers and the fields named here.
 13. **Look at the relationships together.** `python3 scripts/relationships.py` writes `relationships.html`, a table you can filter in a browser. Look at your cluster under "From section", and at pairs where each page gives a reason for the other: the two have to agree.
 14. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, does the term's page support it, and is it clear when read alone? It also says of each group: does the goal fit every term in it?
 15. **Test the groups.** Give a fresh agent only the labels, terms and reasons of a few pages, with about twelve situations a reader could be in, and ask which page it would open. A wrong choice shows a label that does not fit.
 16. **Update the state tables** in the [templates](entry-templates/README.md) for your kind of page.
-17. **Open the pull request.** Say in it: terms that were dropped, terms left out of a group, pages with no parent, and gaps, which are reasons that are true and that the term's own page does not say. AGENTS.md has the lines a description ends with. An independent reviewer reads the final commit before it merges.
+17. **Open the pull request.** Say in it: terms that were dropped, terms left out of a group, pages with no parent, and gaps, which are reasons that matter for a decision and that the term's own page does not say. AGENTS.md has the lines a description ends with. An independent reviewer reads the final commit before it merges.
 
 If `main` has moved, merge it into your branch and run step 9's second command and step 11 again, because another cluster can change your Backlinks.
 
@@ -73,5 +75,5 @@ If `main` has moved, merge it into your branch and run step 9's second command a
 | | |
 | --- | --- |
 | State | New on 2026-12-26 |
-| Tried on | Not yet |
+| Tried on | [Measure](../design-terms/typography/measure.md), by a fresh agent on a scratch copy, 2026-12-26. It followed steps 1 to 12 and ended with 0 problems. It had to guess in seven places, and the steps above are the version after those fixes. The page itself is not converted |
 | Decided by | The steps are Claude's. The layout is Sam's; see [record 0037](../adr-decisions/0037-the-references-part-of-a-page.md) |
