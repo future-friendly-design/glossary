@@ -17,7 +17,8 @@ If you are using the glossary to answer a question, not editing it, the next sec
   Then open the page for the script.
   Do not answer from the font alone: direction, text length, line height, formats and components can all change.
 - **To help a team take a design into code:** use the pages to remember what is easy to miss, what it breaks, and which page to open next.
-- **Follow the reasons, not the whole list.** Links in the text, the tables and the groups say why they matter.
+- **Follow the reasons, not the whole list.** Links in the text and the tables say why they matter, and so do the groups on newer pages.
+  An A to Z line at the bottom of an older page gives no reasons, so use it only when the text did not lead you on.
   The Backlinks block only says which pages mention this one.
 - **If nothing matches,** the glossary has no entry for it yet; say so rather than treating a nearby term as the same thing.
 

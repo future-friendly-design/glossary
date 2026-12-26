@@ -36,16 +36,16 @@ An AI agent can read the same pages while it helps somebody, through a connectio
 
 **An agent that helps a team take a design into code uses the pages to remember what is easy to miss,** what that breaks, and which page to open next.
 Sam calls these "all the little gotchas along the way".
-For example, a team adds Thai. Thai marks reach further than Latin letters, so the line height goes up, so a button grows, and the token needs a value for that language.
+For example, a team adds Thai. Thai marks reach further than Latin letters, so the line height goes up, so a button may have to grow, and the token needs a value for that language.
 Each page has to hand over the next step in a chain like that.
 
 So a page has to say why a link is worth following.
 This is what small tests with AI agents showed on 2026-12-26, mostly one run each, so read them as hints:
 
-- **Links with a reason get followed.** A table that gives an example and a page to read led an agent to the next page. A long list of names did not help one that did not already know what to look for.
+- **Links with a reason get followed.** A table that gives an example and a page to read led an agent to the next page. A long list of names was hard to use without already knowing what to look for.
 - **A label that asks a question works better than a topic name.** "To label it in code (which code is the right one?)" helped more than "Names, regions and formats".
 - **People search with their own words.** An agent with a question about a voice app found the page about sounds only through the word "speech". The page now says "voice assistant" and "speech-to-text" too.
-- **An agent stops early.** In the last tests of that kind it opened five to seven pages. What it must not miss has to be on the way.
+- **An agent stops early.** In the last tests that started from the Language page, it opened five to seven pages. What it must not miss has to be on the way.
 - **Both need to know what is missing.** Say what the glossary does not hold, and who to ask.
 
 An agent that connects to the site does not see this page or `AGENTS.md`, because they are only in the repo ([record 0016](../adr-decisions/0016-maintainer-docs-in-the-repo-not-on-the-site.md)). What it needs has to be on the pages.
