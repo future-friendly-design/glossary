@@ -95,20 +95,88 @@ If another way suits your team, use it.
 
 ***
 
-### Also called
+## References
 
-Figma: Line height · CSS, the code that styles web pages: `line-height`. Also line spacing.<sup>14</sup>
+**Parent:** [Typography](../../terms/typography.md)
+
+**Also called:**
+
+* `line-height`: the name in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height), the code that styles web pages
+* Line spacing: also used in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing), the accessibility standard<sup>14</sup>
+* Leading: an older word, from [metal type](https://fonts.google.com/knowledge/glossary/line_height_leading). It has a second meaning, so it has [its own page](leading.md)
 
 ### Related terms and mentions
 
-The table under "Why it matters in design systems" links to what line height connects to. These terms help with other questions about it:
+<details>
 
-* **To space text well** (what else works together with line height?): [Leading](leading.md) · [Vertical trim](vertical-trim.md) · [Measure](measure.md)
-* **To see what reaches past the line** (how far up and down does text go, and from where?): [Baseline](baseline.md) · [Ascender](ascender.md) · [Descender](descender.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md)
-* **To save it** (where does the value live?): [Text style](../design-systems/text-style.md) · [Composite token](../design-tokens/composite-token.md)
-* **To plan for other languages** (what else changes when you add one?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Vertical text](../../terms/vertical-text.md)
+<summary>To make text readable for everyone: what do readers need? (2)</summary>
 
-This page is part of [Typography](./).
+* [Readability](readability.md): lines too close together are hard to read, and lines too far apart stop looking like one paragraph
+* [Accessibility](../design-systems/accessibility.md): some readers raise the line height to 1.5 times the font size, and no content can be lost when they do
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (8)</summary>
+
+* [Language](../../language-terms/linguistics/language.md): two languages can need different line heights, even in the same script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): in some scripts, letters and marks reach further up and down than in Latin
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters reach further than Latin ones, and its marks add more height
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height chosen for English can be too tight
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks reach well beyond Latin letters, so it needs more space between lines
+* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): a translation can be taller, not only longer
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): lines can sit further apart when part of the text is shown in another font
+* [Vertical text](../../terms/vertical-text.md): each line is a column, so line height sets its width and not its height
+
+</details>
+
+<details>
+
+<summary>To see what reaches past the line: how far up and down does text go, and from where? (7)</summary>
+
+* [Baseline](baseline.md): the invisible line that letters sit on. Line height is usually measured from one to the next
+* [Ascender](ascender.md): reaches up, towards the line above
+* [Descender](descender.md): reaches down, towards the line below
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): two can stack on one letter, so the line needs more room
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that can add height above or below a letter, and can be cut off
+* [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): can sit on top of another mark, as in Vietnamese
+* [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): puts symbols above and below each other, so the tallest stack sets the room you need
+
+</details>
+
+<details>
+
+<summary>To choose or change a font: will the old line height still fit? (3)</summary>
+
+* [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height
+* [Font](../../programming-terms/fonts/font.md): each file stores how much room it needs
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two numbers in a font that say how much room that is
+
+</details>
+
+<details>
+
+<summary>To save it and use it again: where does the value live, and what uses it? (6)</summary>
+
+* [Design system](../design-system.md): text is in almost every part of a product, so one decision about line height reaches far
+* [Design token](../design-token.md): saves line height once, for design tools and code to share
+* [Composite token](../design-tokens/composite-token.md): holds line height together with the other text settings
+* [Text style](../design-systems/text-style.md): saves line height in Figma, with the font and the size. Choose a percentage, not pixels
+* [Theme](../theme.md): can give the same token a different line height for each language
+* [Component](../component.md): a button, a field or a row may need to grow taller when line height goes up
+
+</details>
+
+<details>
+
+<summary>To space text well: which other spacing words will you meet? (3)</summary>
+
+* [Leading](leading.md): an older word for it, which can also mean only the extra space between lines
+* [Vertical trim](vertical-trim.md): removes the extra space above and below text, so that the label in a button can look centred
+* [Measure](measure.md): how long a line runs, and longer lines need more space between them
+
+</details>
 
 <details>
 
@@ -134,13 +202,13 @@ This page is part of [Typography](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Code & specs: [line-height (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
 * Design tools: [Explore text properties (Figma Help)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 * Foundations: [Understanding Success Criterion 1.4.12: Text Spacing (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)
 
-### Sources
+## Cited sources
 
 1. "Line height is the vertical distance between two lines of type, measured from the baseline of one line of type to the baseline of the next" - Line height & leading, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/line_height_leading](https://fonts.google.com/knowledge/glossary/line_height_leading)
 2. "The preferred line height is this number multiplied by the element's computed font-size" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

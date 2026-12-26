@@ -260,7 +260,3 @@
 * [Typography](terms/typography.md)
 * [Characters, encoding & text model](terms/characters-encoding.md)
 * [Reference sources](terms/reference-sources.md)
-
-## Sandbox (temporary)
-
-* [Typography layout test](sandbox/test-typography.md)

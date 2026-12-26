@@ -72,7 +72,12 @@ def headings(text):
     return [re.sub(r"&#x20;|<a\b.*?</a>", "", h).strip() for h in found]
 
 
+# The newer layout of the references, which is being tried on one page first: its names, and the ones in the templates
+NEWER = {"## References": None, "### Further learning": "### Further reading", "## Cited sources": "### Sources"}
+
+
 def differences(page_headings, template):
+    page_headings = [h for h in (NEWER.get(h, h) for h in page_headings) if h]
     extra = [h for h in page_headings if not any(p.match(h) for p, _, _ in template)]
     missing = [name for p, name, every in template if every and not any(p.match(h) for h in page_headings)]
     return extra, missing
@@ -104,7 +109,7 @@ def read_words(text):
 def wording(texts, words):
     for path, text in sorted(texts.items()):
         body = re.sub(r"\A---\n.*?\n---(?:\n|$)", "", text, flags=re.S)
-        body = without_code(re.split(r"^### Sources\b", body, maxsplit=1, flags=re.M)[0])
+        body = without_code(re.split(r"^(?:### Sources|## Cited sources)\b", body, maxsplit=1, flags=re.M)[0])
         body = re.sub(r"\]\([^)]*\)", "]", body)
         for m in sorted((m for w in words for m in w.finditer(body)), key=lambda m: m.start()):
             yield f"{path} says \"{' '.join(m[0].split())}\", which {WORDS} asks us to avoid. Say what happens in plain words"

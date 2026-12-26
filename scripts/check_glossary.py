@@ -51,7 +51,8 @@ RELATED_WITHOUT_ENTRY = {("terms/reference-sources.md", "i18n-engineering")}
 NOT_ON_THE_SITE = ("adr-decisions/", "maintainer-docs/")
 # Placeholder pages, still to be written. Remove one when its entry is written.
 UNFINISHED = {"design-terms/design-tokens/pure-alias.md"}
-SECTIONS = ("## Definition", "### Related terms and mentions", "### Further reading", "### Sources")
+# The last two have new names on pages with the newer layout, which is being tried on one page first
+SECTIONS = ("## Definition", "### Related terms and mentions", "### Further reading|### Further learning", "### Sources|## Cited sources")
 
 
 class Loader(yaml.SafeLoader):
@@ -163,8 +164,8 @@ def check(files):
     for p, data in entries.items():
         if p not in UNFINISHED and data.get("entry_type") != "overview":
             for heading in SECTIONS:
-                if not re.search(rf"^{heading}(?:[ \t]|&#x20;|<a\b.*?</a>)*$", body[p], re.M):
-                    fails.append(f"{p}: add the section {heading!r}")
+                if not re.search(rf"^(?:{heading})(?:[ \t]|&#x20;|<a\b.*?</a>)*$", body[p], re.M):
+                    fails.append(f"{p}: add the section {heading.split('|')[0]!r}")
         for field in ("related", "tags"):
             for slug in as_list(data.get(field)):
                 if not isinstance(slug, str):
