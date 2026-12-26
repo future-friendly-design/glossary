@@ -6,27 +6,29 @@ aliases:
 level: intermediate
 depth: core
 summary: >-
-  An autonym is the name a people, language, or script uses for itself, as
-  opposed to a name given by outsiders.
+  An autonym is a name that people use for themselves, their language, their script or the place where they live.
 related:
   - exonym
-  - dialect
-  - iso-639-3
-  - localization
+  - language
+  - language-tag
   - cldr
+  - component
+  - localization
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-19T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
-  - title: UNGEGN Glossary of Terms for the Standardization of Geographical Names
-    url: >-
-      https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf
+  - title: Using select to link to localized content (W3C)
+    url: https://www.w3.org/International/questions/qa-navigation-select
     type: authority
-  - title: Endonym and exonym (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Endonym_and_exonym
+  - title: Glossary of Terms for the Standardization of Geographical Names (United Nations)
+    url: https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf
     type: authority
+child_of: language
+contrasts_with:
+  - exonym
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -36,28 +38,61 @@ tags:
 
 ## Definition
 
-An autonym is the name a people, language, or script uses for itself, as opposed to a name given by outsiders.<sup>1</sup> Its opposite is an [exonym](exonym.md), the name outsiders use;<sup>2</sup> "autonym" and "endonym" are two words for the same self-name.
+An autonym is a name that people use for themselves, their language, their script or the place where they live.<sup>1</sup><sup>2</sup>
+
+`Deutsch` is the autonym of the [language](language.md) that is called "German" in English,<sup>3</sup> and `日本語` is the autonym of Japanese.<sup>4</sup> A [script](../writing-systems-and-scripts/script.md) can have one too. The [Devanagari](../writing-systems-and-scripts/devanagari.md) script is called `देवनागरी` in Hindi.<sup>5</sup>
+
+An autonym is also called an endonym. A United Nations glossary uses that word for the local name of a place, such as `Aachen`, a German city.<sup>6</sup> The opposite is an [exonym](exonym.md), the name that outsiders use, such as "Aix-la-Chapelle" for the same city.
 
 ### Why it matters in design systems
 
-Language and country pickers are often built from English names, which quietly tells speakers their language is being described from the outside. A well-internationalized picker lists each [language](language.md) by its autonym, so a reader recognizes their own language at a glance instead of decoding an outsider's label for it. Pull the autonyms from a maintained dataset such as [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) rather than translating them by hand, and store them as data, not as UI strings baked into one layout. The same courtesy applies to scripts and places: use the self-name where one exists.
+An autonym has the most effect on a [design system](../../design-terms/design-system.md) when people have to find their own language in a list. The clearest case is the language picker, the menu that changes the language of a website or an app. The person who opens it may not be able to read the rest of the page. If a Finnish page lists Japanese as `japani`,<sup>7</sup> a reader has to know the Finnish word to find it. If it says `日本語`, they only have to know their own language. Here is what the autonym affects:
 
-### Example
+* **The language picker.** The names stay the same in every language version of the [component](../../design-terms/component.md), so they are not translated with the rest of its text. If an option names a script as well, write the script's own name too.
+* **Fonts.** A picker can show many scripts in one small menu, so it may need wider [font coverage](../../programming-terms/fonts/font-coverage.md) than the page around it. Where no font has the right shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> Choose a [fallback font](../../programming-terms/fonts/fallback-font.md), the font that is used when the first one has no shape for a symbol, for each script in the list.
+* **Text read aloud.** Most of the names are in a different language from the page. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code that says which language a text is in, lets a screen reader change its pronunciation. A screen reader is software that reads the page aloud. Support varies, and some lists of links are read without the change,<sup>9</sup> so test your picker with one. Names in Arabic or Hebrew need their direction set as well.<sup>10</sup>
+* **The order of the list.** `Deutsch` and `日本語` are written in different scripts, so A to Z cannot sort the whole list. The World Wide Web Consortium (W3C), which writes standards for the web, says that there is no simple answer.<sup>11</sup> The rules for sorting are called [collation](../../programming-terms/internationalization-and-localization/collation.md).
+* **Where the names are kept.** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) is a shared collection of language data, and the W3C points to it for finding these names.<sup>12</sup> Use it as the [source of truth](../../design-terms/source-of-truth.md) and store the names as data.
 
-"Deutsch" is the autonym for the language English speakers call by the exonym "German." A [script](../writing-systems-and-scripts/script.md)'s own name works the same way: देवनागरी is the autonym of the [Devanagari](../writing-systems-and-scripts/devanagari.md) script, the name it carries in the languages that use it.
+### Do and don't
+
+| Do | Don't |
+| --- | --- |
+| In a language picker, write each language in its own name and its own script, such as `français`.<sup>13</sup> | In a language picker, translate every name into the language of the page. |
+| Give each name its own language tag in the code. | Let the whole menu take the language tag of the page. |
+| Put a picture beside the picker, such as a globe. | Expect everyone to understand the words "Select language".<sup>14</sup> |
+| Use names to stand for languages. | Use flags. A flag stands for a country, and many countries share a language or have more than one.<sup>15</sup> |
+| Ask speakers of the language when CLDR has no name for it. | Guess the name, or leave the language out. |
+
+The second row rests on a requirement. At Level AA, WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, asks that software can tell the language of each phrase, with exceptions such as proper names.<sup>16</sup> The W3C page that explains this rule uses a list of language names as an example.<sup>17</sup> The other rows are advice.
 
 ***
 
 ### Related terms and mentions
 
-[Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Armenian script](../writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari](../writing-systems-and-scripts/devanagari.md) · [Dialect](dialect.md) · [Endangered language](endangered-language.md) · [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md) · [Exonym](exonym.md) · [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md) · [Greek script](../writing-systems-and-scripts/greek-script.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Hangul script](../writing-systems-and-scripts/hangul.md) · [Hebrew script](../writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../writing-systems-and-scripts/hiragana.md) · [ISO 639-3](iso-639-3.md) · [Katakana script](../writing-systems-and-scripts/katakana.md) · [Language](language.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../writing-systems-and-scripts/tamil-script.md) · [Thai script](../writing-systems-and-scripts/thai-script.md) · [Tibetan script](../writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md) · [Language & linguistics](./)
+[Accessibility](../../design-terms/design-systems/accessibility.md) · [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Armenian script](../writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Component](../../design-terms/component.md) · [Creole](creole.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Devanagari](../writing-systems-and-scripts/devanagari.md) · [Dialect](dialect.md) · [Endangered language](endangered-language.md) · [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md) · [Exonym](exonym.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md) · [Greek script](../writing-systems-and-scripts/greek-script.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Hangul script](../writing-systems-and-scripts/hangul.md) · [Hebrew script](../writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../writing-systems-and-scripts/hiragana.md) · [ISO 639-3](iso-639-3.md) · [Katakana script](../writing-systems-and-scripts/katakana.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Pidgin](pidgin.md) · [Script](../writing-systems-and-scripts/script.md) · [Source of truth](../../design-terms/source-of-truth.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../writing-systems-and-scripts/tamil-script.md) · [Thai script](../writing-systems-and-scripts/thai-script.md) · [Tibetan script](../writing-systems-and-scripts/tibetan-script.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md) · [Language & linguistics](./)
 
 ### Further reading
 
-* Foundations: [UNGEGN Glossary of Terms for the Standardization of Geographical Names](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
-* Foundations: [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
+* Foundations: [Using select to link to localized content (W3C)](https://www.w3.org/International/questions/qa-navigation-select)
+* Foundations: [Glossary of Terms for the Standardization of Geographical Names (United Nations)](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
 
 ### Sources
 
-1. "An endonym or autonym is a common, self-chosen, native name for a group of people, an individual person of that group, a geographical place, a language or a dialect." [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
-2. An exonym is "a foreign-established, non-native name" for a group of people, a place, a language, or a dialect. [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
+1. "Autonym (self-name) for this language" - Request for New Language Code Element in ISO 639-3, a form of the ISO 639-3 Registration Authority, SIL [https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2006/2006-004_wku.pdf](https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2006/2006-004_wku.pdf)
+2. "ENDONYMS are terms by which a community refers to themselves" - Indigenous Peoples: Terminology, Towson University Libraries [https://towson.libguides.com/indigenous-peoples/terminology](https://towson.libguides.com/indigenous-peoples/terminology)
+3. `"de": "Deutsch"` - CLDR 49.1, language names in German, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/de/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/de/languages.json)
+4. `"ja": "日本語"` - CLDR 49.1, language names in Japanese, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/ja/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/ja/languages.json)
+5. `"Deva": "देवनागरी"` - CLDR 49.1, script names in Hindi, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/hi/scripts.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/hi/scripts.json)
+6. "Name of a geographical feature in one of the languages occurring in that area where the feature is situated" and "Aachen (not Aix-la-Chapelle)" - Glossary of Terms for the Standardization of Geographical Names, United Nations Group of Experts on Geographical Names [https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
+7. `"ja": "japani"` - CLDR 49.1, language names in Finnish, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fi/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fi/languages.json)
+8. "may see empty boxes (so-called 'tofu') in place of the Japanese text" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)
+9. "this currently happens in most commonly available screen readers when accessing the isolated list of links in the current page" and "assistive technologies won't switch pronunciation rules or voice/language packs for the specified language(s)" - Understanding Success Criterion 3.1.2: Language of Parts, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html)
+10. "Don't forget to also use the dir attribute when dealing with bidirectional text, such as Arabic, Hebrew, etc" - Declaring language in HTML, W3C Internationalization [https://www.w3.org/International/questions/qa-html-language-declarations](https://www.w3.org/International/questions/qa-html-language-declarations)
+11. "Ordering multilingual lists is not an issue that is specific to selection lists, and there is no simple answer to this" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)
+12. "Common Locale Data Repository (CLDR) Project (for finding native versions of language and country names)" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)
+13. "Instead of including a link on the pull-down menu to a translation that reads, for example, "French" the link should read "français"" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)
+14. "You cannot expect Web users who are not fluent in English to understand "Select language"" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)
+15. "Numerous countries use the same language as another country, and numerous countries have more than one official language" - Indicating the language of a link destination, W3C Internationalization [https://www.w3.org/International/questions/qa-link-lang](https://www.w3.org/International/questions/qa-link-lang)
+16. "The human language of each passage or phrase in the content can be programmatically determined except for proper names" - Success Criterion 3.1.2 Language of Parts (Level AA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#language-of-parts](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#language-of-parts)
+17. "The text of each link is the name of the language, in that language. The language of each link is indicated via a lang attribute" - Understanding Success Criterion 3.1.2: Language of Parts, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html)

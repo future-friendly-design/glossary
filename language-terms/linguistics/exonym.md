@@ -3,28 +3,31 @@ term: Exonym
 slug: exonym
 aliases: []
 level: intermediate
-depth: core
+depth: deep
 summary: >-
-  An exonym is the name outsiders use for a language, place, or people,
-  different from the name that group uses for itself.
+  An exonym is a name that outsiders use for a group of people, a language, a script or a place, instead of the name used by the people themselves.
 related:
   - autonym
+  - language
   - localization
   - cldr
   - iso-639-3
+  - component
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-22T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
-  - title: UNGEGN Glossary of Terms for the Standardization of Geographical Names
-    url: >-
-      https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf
+  - title: Glossary of Terms for the Standardization of Geographical Names (United Nations)
+    url: https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf
     type: authority
-  - title: Endonym and exonym (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Endonym_and_exonym
+  - title: 'Tłı̨chǫ Resources (Government of Northwest Territories)'
+    url: https://gnwt.ca/arts-culture-and-languages/indigenous-languages/tlicho-resources
     type: authority
+child_of: language
+contrasts_with:
+  - autonym
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -34,29 +37,61 @@ tags:
 
 ## Definition
 
-An exonym is the name outsiders use for a language, place, or people, different from the name that group uses for itself.<sup>1</sup><sup>2</sup> It is the flip side of an [autonym](autonym.md), also called an endonym, which is the name a group uses for itself.<sup>3</sup>
+An exonym is a name that outsiders use for a group of people, a language, a script or a place, instead of the name used by the people themselves.<sup>1</sup><sup>2</sup>
+
+One [language](language.md) can have many exonyms, because other languages each have their own word for it. The language that its speakers call `Deutsch` is "German" in English, `allemand` in French<sup>3</sup> and `saksa` in Finnish.<sup>4</sup> Places have exonyms too. `Warsaw` is the English exonym for `Warszawa`.<sup>5</sup>
+
+The name that people use for themselves is the [autonym](autonym.md). An autonym written in another script is still an autonym. `Moskva` is the official way to write `Москва` in Latin letters, so it is not an exonym.<sup>6</sup> The English name `Moscow` is one.
 
 ### Why it matters in design systems
 
-English speakers say "German," "Finnish," and "Japanese"; the speakers themselves say "Deutsch," "suomi," and "日本語." The practical rule is the one the [autonym](autonym.md) entry makes: a [language](language.md) picker should show each language by its autonym, not its English exonym, so a user spots their language at a glance. It also matters because some exonyms are dated or politically loaded, and a community may prefer not to be labelled by one, so treat the choice of name as a respect decision sourced from a maintained dataset like [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), not an English default hardcoded into the interface.
+Exonyms matter most when a product names a language or a place for somebody who does not speak that language. The reader needs the word they already know, in the language they are reading. That can happen in a form, a translation tool, a search box or a map. Here is what it affects:
 
-### Example
+* **Hints beside a name.** In a translation tool, people choose languages they may not be able to read. A label such as `日本語 (Japanese)` helps them.<sup>7</sup> The word in brackets is the exonym. On a French page it changes, and the label is `日本語 (japonais)`.<sup>8</sup> Leave room for that in the [component](../../design-terms/component.md), because the words differ in length (see [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)).
+* **Search and filters.** People type the name they know. Store the autonym and the exonyms together, so that `Deutsch`, `German` and `allemand` all find the same language.
+* **Names that change.** An outsiders' name can stay in software after a community's own name is recognized. Tłı̨chǫ is a language of the Northwest Territories in Canada, and the territorial government calls "Dogrib" its historic English exonym.<sup>9</sup> The [ISO 639-3](iso-639-3.md) list of language codes used "Dogrib" as the main name until 2024, when it changed to "Tlicho".<sup>10</sup> [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that many products use, still had "Dogrib" for English in version 49.1.<sup>11</sup> CLDR is a good place for a [localization](../../programming-terms/internationalization-and-localization/localization.md) team to start, but check the names it gives you.
 
-"German" is the exonym English speakers use for the language its own speakers call "Deutsch."
+### Do and don't
+
+| Do | Don't |
+| --- | --- |
+| In a form, translate the list of languages into each language your product is in. | Leave the names in English on every page. |
+| Ask which name a community prefers. Write it in your [documentation](../../design-terms/design-systems/documentation.md), with the date and who told you. | Assume that a name in a standard is the preferred one. SIL, which looks after ISO 639-3, says that its reference names do not imply this.<sup>12</sup> |
+| Update a name when the community changes it. Some exonyms are offensive to the people they name.<sup>13</sup> | Copy a list of names once and never check it again. |
+| Use a code as the ID for a language in your data. | Use the name as the ID, because the name can change. |
+
+All of this is advice, not a requirement of a standard.
+
+### Common mistake
+
+Using one list of language names for two different jobs. A team builds a language picker, the menu that changes the language of the page, and fills it with autonyms. Then they use the same list in a profile form that asks "Which languages do you speak?". Somebody who fills in the form in French now has to find Japanese under `日本語`, which they may not be able to read. The W3C, which writes standards for the web, separates the two jobs. It says that a list inside a form should be all in the language of the page.<sup>14</sup>
+
+Ask what the person is choosing. If they are choosing the language they want to read, show autonyms. If they are answering a question about languages, show the names in the language of the page.
 
 ***
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Language & linguistics](./)
+[Autonym](autonym.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Component](../../design-terms/component.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Language & linguistics](./)
 
 ### Further reading
 
-* Foundations: [UNGEGN Glossary of Terms for the Standardization of Geographical Names](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
-* Foundations: [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
+* Foundations: [Glossary of Terms for the Standardization of Geographical Names (United Nations)](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
+* Foundations: [Tłı̨chǫ Resources (Government of Northwest Territories)](https://gnwt.ca/arts-culture-and-languages/indigenous-languages/tlicho-resources)
 
 ### Sources
 
-1. An exonym is "a foreign-established, non-native name" for a group of people, a place, a language, or a dialect. [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
-2. For place names, an exonym is a "Name used in a specific language for a →geographical feature situated outside the area where that language is widely spoken, and differing in its form from the respective →endonym(s)". [UNGEGN Glossary of Terms for the Standardization of Geographical Names](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
-3. "An endonym or autonym is a common, self-chosen, native name for a group of people, an individual person of that group, a geographical place, a language or a dialect." [Endonym and exonym (Wikipedia)](https://en.wikipedia.org/wiki/Endonym_and_exonym)
+1. "EXONYMS are terms applied to ethnic groups by people of a different ethnic identity" - Indigenous Peoples: Terminology, Towson University Libraries [https://towson.libguides.com/indigenous-peoples/terminology](https://towson.libguides.com/indigenous-peoples/terminology)
+2. "differing in its form from the name used in the official language or languages of the area where the geographical feature is situated" - Glossary of Terms for the Standardization of Geographical Names, United Nations Group of Experts on Geographical Names [https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
+3. `"de": "allemand"` - CLDR 49.1, language names in French, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fr/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fr/languages.json)
+4. `"de": "saksa"` - CLDR 49.1, language names in Finnish, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fi/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fi/languages.json)
+5. "Warsaw is the English exonym for Warszawa" - Glossary of Terms for the Standardization of Geographical Names, United Nations Group of Experts on Geographical Names [https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
+6. "The officially romanized endonym Moskva for Москва is not an exonym" - Glossary of Terms for the Standardization of Geographical Names, United Nations Group of Experts on Geographical Names [https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
+7. "using the language of the current page, so that users can tell what the native word means" and "names in the language of the current page should really be translated for every page where they appear" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)
+8. `"ja": "japonais"` - CLDR 49.1, language names in French, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fr/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/fr/languages.json)
+9. "its historic English exonym Dogrib" - Tłı̨chǫ Resources, Government of Northwest Territories [https://gnwt.ca/arts-culture-and-languages/indigenous-languages/tlicho-resources](https://gnwt.ca/arts-culture-and-languages/indigenous-languages/tlicho-resources). The spelling Tłı̨chǫ follows the community's own site, the Tłı̨chǫ History Project [https://www.tlichohistory.ca/en](https://www.tlichohistory.ca/en)
+10. The page records change request 2019-052, adopted on 3 April 2024, which changed the reference name from "Dogrib" to "Tlicho" - 639 Identifier Documentation: dgr, SIL Global [https://iso639-3.sil.org/code/dgr](https://iso639-3.sil.org/code/dgr). The request says that the new name "is the name used for the Dogrib language by native speakers of the language" [https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2019/2019-052.pdf](https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2019/2019-052.pdf)
+11. `"dgr": "Dogrib"` - CLDR 49.1, language names in English, Unicode CLDR Project [https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/en/languages.json](https://github.com/unicode-org/cldr-json/blob/49.1.0/cldr-json/cldr-localenames-full/main/en/languages.json)
+12. "does not imply it is to be preferred in any application to any other name" - ISO 639-3 Downloads, SIL Global [https://iso639-3.sil.org/code_tables/download_tables](https://iso639-3.sil.org/code_tables/download_tables)
+13. "Be aware that in some cases exonyms are considered slurs" - Indigenous Peoples: Terminology, Towson University Libraries [https://towson.libguides.com/indigenous-peoples/terminology](https://towson.libguides.com/indigenous-peoples/terminology)
+14. "if you are filling in a form and selecting your country of residence or language from a list, then the selection list should be all in the language of the current page" - Using select to link to localized content, W3C Internationalization [https://www.w3.org/International/questions/qa-navigation-select](https://www.w3.org/International/questions/qa-navigation-select)

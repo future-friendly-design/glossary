@@ -87,6 +87,7 @@
   * [Phoneme](language-terms/linguistics/phoneme.md)
   * [Pidgin](language-terms/linguistics/pidgin.md)
   * [Sign language](language-terms/linguistics/sign-language.md)
+  * [SILICON](language-terms/linguistics/silicon.md)
   * [UNESCO Atlas of the World's Languages in Danger](language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md)
   * [UNESCO endangerment scale](language-terms/linguistics/unesco-endangerment-scale.md)
 

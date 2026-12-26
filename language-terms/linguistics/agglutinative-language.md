@@ -3,26 +3,29 @@ term: Agglutinative language
 slug: agglutinative-language
 aliases: []
 level: intermediate
-depth: core
+depth: deep
 summary: >-
-  An agglutinative language is a type of language that builds words by stringing
-  together many separate word-parts, each carrying one clear piece of meaning.
+  An agglutinative language builds words by adding small parts one after
+  another, and each part usually has one meaning, such as "more than one" or
+  "my".
 related:
+  - language
   - orthography
   - language-family
   - text-expansion
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-19T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
-  - title: World Atlas of Language Structures (WALS)
-    url: https://wals.info/
+  - title: 'Fusion of Selected Inflectional Formatives (World Atlas of Language Structures)'
+    url: https://wals.info/chapter/20
     type: authority
-  - title: Agglutinative language (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Agglutinative_language
+  - title: Text size in translation (W3C)
+    url: https://www.w3.org/International/articles/article-text-size
     type: authority
+child_of: language
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -32,29 +35,62 @@ tags:
 
 ## Definition
 
-An agglutinative language is a type of [language](language.md) that builds words by stringing together many separate word-parts, each carrying one clear piece of meaning.<sup>1</sup> Each part, called a morpheme, stays recognizable and mostly unchanged, so grammar such as tense, number, case, and possession is added as a visible chain rather than folded into the word. This contrasts with fusional languages, where one ending bundles several meanings at once, and isolating languages, which use separate words instead of affixes. Turkish, Finnish, Hungarian, Japanese, and Swahili are commonly cited examples.
+An agglutinative language builds words by adding small parts one after another, and each part usually has one meaning, such as "more than one" or "my".<sup>1</sup>
+
+Turkish is a standard example.<sup>2</sup> In Turkish, `ev` means "house". Add `ler`, which means more than one, and `im`, which means "my", and the result is one word, `evlerim`, "my houses".<sup>3</sup> Linguists call the smallest parts that carry meaning morphemes. Finnish is also grouped with the agglutinative [languages](language.md),<sup>4</sup> and some scholars place Swahili there too.<sup>5</sup>
+
+Other languages build words in other ways. In a fusional language, one ending can hold several meanings at once. The `ó` in Spanish `habló` says that he or she spoke, and that it was in the past.<sup>6</sup> In an isolating language, such as Vietnamese, almost every word is a single part.<sup>7</sup> These types are a rough guide, because one language can show features of several.<sup>8</sup>
 
 ### Why it matters in design systems
 
-The trap is designing layouts to the length of English text. Because an agglutinative language can pack a whole phrase of grammar into one long word, a single translated string can be far longer than its English source, a direct cause of [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md). Interfaces that fit snugly in English then overflow, [truncate](../../programming-terms/internationalization-and-localization/truncation.md), or wrap badly in Turkish or Finnish. Build flexible containers rather than fixed widths, avoid stitching sentences together from fragments (agglutinative grammar will not line up with English word order), and test with real translations or [pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) before shipping.
+When we look at how an agglutinative language is connected to other parts of a [design system](../../design-terms/design-system.md), the relationships are strongest where a short piece of text sits in a small space: a button, a tab, a menu item or a table header. Three short words in one language can be one long word in another. In the Latin script, which Turkish and Finnish use, a line normally breaks at the spaces between words. For example:
 
-### Example
+* **Buttons and tabs.** Text often needs more room after it is translated, which is called [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md). When the longer text is a single word, it may not wrap onto a second line by itself.<sup>9</sup> The [component](../../design-terms/component.md) has to grow, or the word has to break.
+* **Table headers and narrow columns.** A browser can break a long word with a hyphen for you, if the code turns that on, the page says which language the text is in, and the browser has hyphenation rules for that language.<sup>10</sup> The [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) in the code is therefore part of the layout.
+* **Text that is cut short.** Turkish adds its parts at the end of the word. If [truncation](../../programming-terms/internationalization-and-localization/truncation.md), cutting text to fit a space, stops `evlerim` after `ev`, "my houses" becomes "house".
+* **Search and filters.** The word somebody types may not be the form on the page. A search for whole words finds `ev` and misses `evlerim`.
+* **Testing.** [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) tests a design with fake translated text before the real translation exists. Add one long word with no spaces, because extra short words can still wrap.
 
-The Turkish word "arabalarına" ("to your cars") stacks four parts: araba (car) + lar (plural) + ın (your) + a (to).<sup>2</sup><sup>3</sup>
+The same checks help with German. It is grouped with the fusional languages,<sup>11</sup> and it joins whole nouns into one long word.<sup>12</sup>
+
+### Do and don't
+
+| Do | Don't |
+| --- | --- |
+| Make the page reflow, so that people who enlarge it can read down without also scrolling sideways. WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires this at Level AA, except for content that needs two dimensions, such as a data table.<sup>13</sup> Letting text wrap and long words break is one way to do it. | Set a fixed width that fits the words of one language, or cut off the end of a word, where the grammar may be. |
+| Test buttons, tabs and table headers with real Turkish or Finnish text, if you support those languages. This is advice. | Test only with the language the product was written in. |
+
+### Common mistake
+
+Writing a sentence with a gap in it, and dropping the same word into the gap in every language. In English, "Your trip to [CITY] is starting" works with any city. In Finnish, `Helsinki` becomes `Helsinkiin` when somebody travels there,<sup>14</sup> so a message that inserts `Helsinki` is wrong.
+
+Give translators the whole sentence, say what goes in the gap, and let them choose the wording. In Finnish they might write "Your trip to the destination Helsinki", where the name stays as it is.<sup>15</sup> This is part of [localization](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place.
 
 ***
 
 ### Related terms and mentions
 
-[Language](language.md) · [Language family](language-family.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Language & linguistics](./)
+[Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Language & linguistics](./)
 
 ### Further reading
 
-* Foundations: [World Atlas of Language Structures (WALS)](https://wals.info/)
-* Foundations: [Agglutinative language (Wikipedia)](https://en.wikipedia.org/wiki/Agglutinative_language)
+* Foundations: [Fusion of Selected Inflectional Formatives (World Atlas of Language Structures)](https://wals.info/chapter/20)
+* Foundations: [Text size in translation (W3C)](https://www.w3.org/International/articles/article-text-size)
 
 ### Sources
 
-1. "An agglutinative language is a language in which words are made up of a linear sequence of distinct morphemes and each component of meaning is represented by its own morpheme." [Agglutinative Language (SIL Glossary of Linguistic Terms)](https://glossary.sil.org/term/agglutinative-language)
-2. The Turkish endings used here: lar (plural), ın (your, said to one person) and a (dative: to). [Turkish grammar (Wikipedia)](https://en.wikipedia.org/wiki/Turkish_grammar)
-3. In the table of possessive forms of araba: "2nd singular arabana arabalarına". [araba (Wiktionary)](https://en.wiktionary.org/wiki/araba)
+1. "An agglutinative language is a language in which words are made up of a linear sequence of distinct morphemes and each component of meaning is represented by its own morpheme." - Agglutinative Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/agglutinative-language](https://glossary.sil.org/term/agglutinative-language)
+2. "canonically exemplified by Chinese (isolating), Turkish (agglutinative), Latin (fusional)" - Fusion of Selected Inflectional Formatives, Balthasar Bickel and Johanna Nichols, World Atlas of Language Structures Online [https://wals.info/chapter/20](https://wals.info/chapter/20)
+3. "evlerim [ev-ler-im] my houses" - Turkish Motion Toward (dative) Suffix, course notes, Ankara University [https://acikders.ankara.edu.tr/mod/resource/view.php?id=97374](https://acikders.ankara.edu.tr/mod/resource/view.php?id=97374)
+4. "Agglutinative Languages : Turkish, Finnish" - Morphology, Eşref Adalı, Istanbul Technical University [https://web.itu.edu.tr/adali/wp-content/uploads/2021/10/C-IV-Morphology.pdf](https://web.itu.edu.tr/adali/wp-content/uploads/2021/10/C-IV-Morphology.pdf)
+5. "Few Kiswahili scholars have classified Kiswahili morphologically as agglutinative." - A Morphological Classification of Kiswahili, Susan C. Choge, Kiswahili, University of Dar es Salaam [https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278](https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278)
+6. "simultaneously codes indicative mode, third person, singular, past tense, and perfective aspect" - Fusional Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/fusional-language](https://glossary.sil.org/term/fusional-language)
+7. "An isolating language is a language in which almost every word consists of a single morpheme." and "Examples (Vietnamese)" - Isolating Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/isolating-language](https://glossary.sil.org/term/isolating-language)
+8. "One language could exhibit morphological characteristics that cut across" - A Morphological Classification of Kiswahili, Susan C. Choge, Kiswahili, University of Dar es Salaam [https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278](https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278)
+9. "the German may not wrap automatically, and may pose a challenge for your layout" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
+10. "only automatically hyphenate text for which the content language is known and for which it has an appropriate hyphenation resource" and "Words may be broken at hyphenation opportunities determined automatically by a language-appropriate hyphenation resource" - CSS Text Module Level 3, W3C [https://www.w3.org/TR/css-text-3/](https://www.w3.org/TR/css-text-3/)
+11. "Fusional Languages : India-European languages : German, English" - Morphology, Eşref Adalı, Istanbul Technical University [https://web.itu.edu.tr/adali/wp-content/uploads/2021/10/C-IV-Morphology.pdf](https://web.itu.edu.tr/adali/wp-content/uploads/2021/10/C-IV-Morphology.pdf)
+12. "A number of languages, such as Finnish, German and Dutch, create single large 'words' to replace what is a sequence of smaller words in other languages." - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
+13. "without requiring scrolling in two dimensions" and "Except for parts of the content which require two-dimensional layout for usage or meaning" - Success Criterion 1.4.10 Reflow (Level AA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#reflow](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#reflow)
+14. "where Helsinki has been inflected to Helsinkiin, the illative case, to indicate movement towards the city" - Automatic Grammatical Case Prediction for Template Filling in Case-Marking Languages, Johannes Laurmaa, Association for Computational Linguistics, 2026 [https://aclanthology.org/2026.sigtyp-main.1.pdf](https://aclanthology.org/2026.sigtyp-main.1.pdf)
+15. "would be translated as Your trip to the destination Helsinki is starting" - Automatic Grammatical Case Prediction for Template Filling in Case-Marking Languages, Johannes Laurmaa, Association for Computational Linguistics, 2026 [https://aclanthology.org/2026.sigtyp-main.1.pdf](https://aclanthology.org/2026.sigtyp-main.1.pdf)

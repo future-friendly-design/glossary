@@ -3,23 +3,28 @@ term: Macrolanguage
 slug: macrolanguage
 aliases: []
 level: intermediate
-depth: core
-summary: >-
-  A macrolanguage is an ISO 639-3 grouping of several closely related individual
-  languages that are treated as one language in some contexts.
+depth: deep
+summary: A macrolanguage is a group of closely related languages that also counts as one language for some uses, so the group is given a language code of its own.
 related:
+  - language
   - iso-639-3
   - language-family
   - dialect
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-19T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
   - title: 'ISO 639-3: Scope of denotation'
     url: https://iso639-3.sil.org/about/scope
     type: authority
+  - title: Choosing a Language Tag (W3C)
+    url: https://www.w3.org/International/questions/qa-choosing-language-tags
+    type: authority
+child_of: language
+contrasts_with:
+  - language-family
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -29,27 +34,64 @@ tags:
 
 ## Definition
 
-A macrolanguage is an ISO 639-3 grouping of several closely related individual languages that are treated as one language in some contexts. It sits between a single [language](language.md) and a [language family](language-family.md): the members are close enough that in some settings, such as a shared written standard, one common identity is enough,<sup>1</sup> while each member still keeps its own [ISO 639-3](iso-639-3.md) code for when precision matters.
+A macrolanguage is a group of closely related languages that also counts as one language for some uses, so the group is given a language code of its own.<sup>1</sup>
+
+Arabic is a macrolanguage with the code `ara`. Egyptian Arabic (`arz`), Moroccan Arabic (`ary`) and Standard Arabic (`arb`) are three of the languages in it, and each one has its own code too.<sup>2</sup> The term and these codes come from [ISO 639-3](iso-639-3.md), a standard list of codes for the world's [languages](language.md).
+
+A macrolanguage sits between a single language and a [language family](language-family.md). A family is based only on shared history. In a macrolanguage, the languages must also be very close, and there must be some situation where they are treated as one.<sup>3</sup> A [dialect](dialect.md) is different again, because it is a variety of one language.
 
 ### Why it matters in design systems
 
-The trap is assuming a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) names exactly one language. It may name a macrolanguage, which is coarser: a label like "Arabic" can cover several distinct spoken and written varieties. The level you tag content at changes behaviour: a [font](../../programming-terms/fonts/font.md) may cover the macrolanguage broadly while a specific variety needs different vocabulary, a language picker may list the macrolanguage in one place and its members in another, and a [locale](../../programming-terms/internationalization-and-localization/locale.md) usually pins one specific variety. Decide deliberately which level a string, font, or setting is really about, rather than assuming the broad label is specific enough.
+A code or a menu option can look like one language and stand for several. The relationships between a macrolanguage and a [design system](../../design-terms/design-system.md) are strongest when a broad name such as "Arabic" or "Chinese" appears in a menu, in a language code or on a recording, and somebody needs to know which language it means. For example:
 
-### Example
+* **The language picker component.** "Chinese" on a video does not say whether people will hear Mandarin or Cantonese. For text, several Chinese languages share a written form,<sup>4</sup> and the choice is between Simplified and Traditional characters (`zh-Hans` and `zh-Hant`). The names in the [component](../../design-terms/component.md) have to fit the content behind them. One website can need both kinds of name. In Nunavut, a territory in northern Canada, Inuktut is an official language that includes Inuktitut and Inuinnaqtun.<sup>5</sup> The Languages Commissioner uses the shared name to explain people's rights, and the menu on the same website lists Inuinnaqtun and Inuktitut separately.<sup>6</sup>
+* **Voice and audio.** Standard Arabic is used in business and media across communities that speak several different Arabic languages.<sup>7</sup> One written version may serve many readers, while a voice assistant has to understand the Arabic that each person speaks.
+* **Language tags and locales.** A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code that labels a text with its language, can use a broad code to mean one language. By habit, `zh`, for Chinese, usually means Mandarin.<sup>8</sup> A [locale](../../programming-terms/internationalization-and-localization/locale.md) starts with the same codes, so check which language its data describes.
+* **Fonts.** Languages in one macrolanguage can be written in different [scripts](../writing-systems-and-scripts/script.md). Inuinnaqtun uses the [Latin script](../writing-systems-and-scripts/latin-script.md),<sup>9</sup> and Inuktitut can also be written in [Canadian Aboriginal Syllabics](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md).<sup>10</sup> Check the [font coverage](../../programming-terms/fonts/font-coverage.md) of a [font](../../programming-terms/fonts/font.md) for each language.
 
-Arabic (`ara`) is a macrolanguage; ISO 639-3 lists 28 individual languages under it, including Standard Arabic (`arb`), Egyptian Arabic (`arz`), and Moroccan Arabic (`ary`), a count that can shift between releases.<sup>2</sup>
+### Do and don't
+
+This table is advice, not a requirement.
+
+| Do | Don't |
+| --- | --- |
+| Look up the code in the ISO 639-3 list. The column called "Scope" says whether the code is for one language ("Individual") or for a group ("Macrolanguage"). | Expect every code to stand for exactly one language. |
+| Name the language people will hear on audio and video, such as "Cantonese". | Label a recording only "Chinese". |
+| Ask people who use the languages whether one shared name is right for them. | Join two languages in one option only because they share a code. |
+
+### Common mistake
+
+Choosing a code by how exact it looks. A broad code stands for the whole group, such as `ara`, which language tags write as `ar`. A narrow code stands for one language in it, such as `arz`. Usually the narrow code is the better one,<sup>11</sup> such as `yue` for Cantonese.<sup>12</sup> A few languages are exceptions, because software already expects the broad code. For Mandarin text, use `zh`, because the narrow code `cmn` can cause serious problems.<sup>13</sup> For Eastern Canadian Inuktitut, [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that software looks things up in, replaces the narrow code `ike` with `iu`, the two-letter code of the group.<sup>14</sup>
+
+Written and spoken content can also need different codes. A team may choose `arz`, Egyptian Arabic, for a website in Egypt. But the text there is usually Standard Arabic, and the right code for that text is `ar`.<sup>15</sup>
+
+First ask which language the content is in, and whether it is written or spoken. Then use the code that your software expects for it.
 
 ***
 
 ### Related terms and mentions
 
-[Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Language & linguistics](./)
+[Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Script](../writing-systems-and-scripts/script.md) · [Language & linguistics](./)
 
 ### Further reading
 
 * Foundations: [ISO 639-3: Scope of denotation](https://iso639-3.sil.org/about/scope)
+* Foundations: [Choosing a Language Tag (W3C)](https://www.w3.org/International/questions/qa-choosing-language-tags)
 
 ### Sources
 
-1. Macrolanguages exist where clusters of closely related varieties can be considered distinct individual languages, yet "in certain usage contexts a single language identity for all is needed." [ISO 639-3: Scope of denotation (SIL)](https://iso639-3.sil.org/about/scope)
-2. Arabic \[ara] is a macrolanguage containing 28 individual languages, including Standard Arabic \[arb], Egyptian Arabic \[arz], and Moroccan Arabic \[ary]. [ISO 639-3: ara (SIL)](https://iso639-3.sil.org/code/ara)
+1. "there are clusters of closely-related language varieties that, based on the criteria discussed above, can be considered distinct individual languages, yet in certain usage contexts a single language identity for all is needed" - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
+2. "Arabic is a macrolanguage." The page lists Standard Arabic (`arb`), Egyptian Arabic (`arz`) and Moroccan Arabic (`ary`) as individual languages - 639 Identifier Documentation: ara, SIL [https://iso639-3.sil.org/code/ara](https://iso639-3.sil.org/code/ara)
+3. "the individual languages that correspond to a macrolanguage must be very closely related, and there must be some domain in which only a single language identity is recognized" - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
+4. "multiple Chinese languages share a common written form" - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
+5. "The language officially referred to as Inuktut includes both Inuktitut and Inuinnaqtun." - Explanation of Linguistic Rights, Office of the Languages Commissioner of Nunavut [https://langcom.nu.ca/rights/linguistic-rights](https://langcom.nu.ca/rights/linguistic-rights)
+6. "English" "Français" "Inuinnaqtun" "Inuktitut" - The language menu at the top of the page, read on 26 December 2026, Office of the Languages Commissioner of Nunavut [https://langcom.nu.ca/rights/linguistic-rights](https://langcom.nu.ca/rights/linguistic-rights)
+7. "there are several distinct spoken Arabic languages, but Standard Arabic is generally used in business and media across all of these communities" - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
+8. "in practice convention overwhelmingly associates the macrolanguage subtag with the predominant language among the encompassed subtags - in this case, cmn (Mandarin Chinese)" - Choosing a Language Tag, W3C [https://www.w3.org/International/questions/qa-choosing-language-tags](https://www.w3.org/International/questions/qa-choosing-language-tags)
+9. "Unlike Inuktitut, Inuinnaqtun uses the Latin alphabet" - Explanation of Linguistic Rights, Office of the Languages Commissioner of Nunavut [https://langcom.nu.ca/rights/linguistic-rights](https://langcom.nu.ca/rights/linguistic-rights)
+10. "The primary user community for this script consists of several aboriginal groups throughout Canada, including Algonquian, Inuktitut, and Athapascan language families" - The Unicode Standard, Version 18.0, Chapter 20: Americas [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-20/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-20/)
+11. "in most cases you should try to use the more specific subtags, but there are a small number of important exceptions. These are situations where you should continue using a macrolanguage subtag for reasons of backward compatibility." - Choosing a Language Tag, W3C [https://www.w3.org/International/questions/qa-choosing-language-tags](https://www.w3.org/International/questions/qa-choosing-language-tags)
+12. "use ‘yue’ instead of ‘zh-yue’ for Cantonese" - Picking the Right Language Identifier, Unicode CLDR [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+13. "Using cmn or cmn-CN may cause serious compatibility problems if the software or users expect a tag such as zh." - Choosing a Language Tag, W3C [https://www.w3.org/International/questions/qa-choosing-language-tags](https://www.w3.org/International/questions/qa-choosing-language-tags)
+14. The data replaces `ike`, Eastern Canadian Inuktitut, with `iu`, and gives the reason as "macrolanguage" - supplementalMetadata.xml, Unicode CLDR 48 [https://raw.githubusercontent.com/unicode-org/cldr/release-48/common/supplemental/supplementalMetadata.xml](https://raw.githubusercontent.com/unicode-org/cldr/release-48/common/supplemental/supplementalMetadata.xml)
+15. "the right code is ‘ar’, Standard Arabic, which would be the one used for document and UI translation" - Picking the Right Language Identifier, Unicode CLDR [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)

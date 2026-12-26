@@ -4,23 +4,32 @@ slug: ethnologue
 aliases:
   - 'Ethnologue: Languages of the World'
 level: foundational
-depth: core
+depth: deep
 summary: >-
-  Ethnologue is a comprehensive reference catalogue of the world's living
-  languages, with data on speakers, locations, and classification.
+  Ethnologue is a reference work, published by SIL Global, that catalogues the living languages of the world.
 related:
+  - language
   - glottolog
+  - iso-639-3
+  - l1-speakers
+  - l2-speakers
   - unesco-atlas-of-the-worlds-languages-in-danger
   - sil
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
   - title: Ethnologue
     url: https://www.ethnologue.com/
     type: authority
+  - title: Picking the Right Language Identifier (Unicode CLDR)
+    url: https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code
+    type: authority
+child_of: language
+contrasts_with:
+  - glottolog
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -31,30 +40,57 @@ tags:
 
 ## Definition
 
-Ethnologue is a comprehensive reference catalogue of the world's living languages, with data on speakers, locations, and classification.
+Ethnologue is a reference work, published by [SIL Global](../../programming-terms/fonts/sil.md), that catalogues the living languages of the world.<sup>1</sup>
+
+People open it to find out where a [language](language.md) is spoken and how many people speak it. It is a website and a set of books. The first edition came out in 1951, and a new one is now published every year.<sup>2</sup>
+
+Ethnologue is closely tied to [ISO 639-3](iso-639-3.md), the standard set of three-letter language codes, which SIL also looks after. When that set began, most of the living languages it added to the older code lists came from Ethnologue.<sup>3</sup>
+
+It is often compared with [Glottolog](glottolog.md). Ethnologue is where you look for speakers and places. Glottolog is free, and is where you look for dialects, language families and books about a language.
 
 ### Why it matters in design systems
 
-Ethnologue, first issued in 1951 and published by [SIL Global](../../programming-terms/fonts/sil.md),<sup>1</sup> catalogues over 7,000 living [languages](language.md) (7,170 in the 2026 edition)<sup>2</sup> with speaker numbers, geographic distribution, and genetic classification. Its language codes were the base for the [ISO 639-3](iso-639-3.md) standard,<sup>3</sup><sup>4</sup> so it is a common first stop when you need to identify a language or estimate how many people use it. Two cautions before you rely on it for product decisions. First, a speaker number is only as good as its methodology and date, and it means different things for [L1](l1-speakers.md) than for [L2](l2-speakers.md) populations, so record which you are quoting. Second, since 2019 most of Ethnologue's content sits behind a paywall,<sup>5</sup> so [Glottolog](glottolog.md) is often used as an open complement.
+Ethnologue is most useful at the start of a project, when a team is deciding which languages to support and needs to know who speaks them and where. Here is what it can affect:
 
-### Example
+* **The list of languages you support.** Speaker numbers help you compare languages, but they measure different things. [L1 speakers](l1-speakers.md) learned the language first, as children, and [L2 speakers](l2-speakers.md) learned it later. Check which group a number counts before you use it.
+* **The language code.** Two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> That way you catch a wrong code before it is in your product. The code for a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter.
+* **Reports and documentation.** Editions change every year. In your [documentation](../../design-terms/design-systems/documentation.md), write the edition and the year beside every number, and say whether it counts L1 speakers, L2 speakers or both.
+* **The budget for research.** Some of the information may need a paid subscription. In October 2019, SIL announced that people without one would see only limited information on each page.<sup>5</sup> Check what is free today before you plan around it.
 
-Checking how many people use a given language, you can look up its Ethnologue entry for L1 and L2 speaker estimates, then note the edition and date alongside the figure so a reader knows what the number is and is not.
+### Do and don't
+
+| Do | Don't |
+| --- | --- |
+| Compare a speaker number with a second source, such as a census. The CLDR team calls Ethnologue a great source to use with some caution, because many of its population figures are out of date or not well supported.<sup>6</sup> | Treat a speaker number as the number of people who will use your product. |
+| Ask speakers which language and which [script](../writing-systems-and-scripts/script.md) they want to read on a screen. | Choose a script or a [locale](../../programming-terms/internationalization-and-localization/locale.md), the code that sets how dates and numbers are written, from a speaker number. |
+| Use the number to ask better questions. | Use a small number as the reason to leave a community out. |
+
+All of this is advice, not a requirement of a standard.
+
+### Common mistake
+
+Choosing the language with the most speakers as the language of the interface. The CLDR team gives Egypt as an example. In Ethnologue, the language with the largest population there is Egyptian Arabic, with the code `arz`. For the text of an interface or a document, the CLDR team says to use Standard Arabic, and its tag is `ar`.<sup>7</sup>
+
+Ethnologue focuses on the languages people speak as their first language, and an interface is mostly written.<sup>8</sup> So ask two questions. Which language do people here speak, and which language do they read and write? A voice assistant may need the first answer, and a form needs the second.
 
 ***
 
 ### Related terms and mentions
 
-[Creole](creole.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language & linguistics](./) · [Reference sources](../../terms/reference-sources.md) · [SIL Global](../../programming-terms/fonts/sil.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+[CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Creole](creole.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../writing-systems-and-scripts/script.md) · [SIL Global](../../programming-terms/fonts/sil.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Language & linguistics](./)
 
 ### Further reading
 
 * Foundations: [Ethnologue](https://www.ethnologue.com/)
+* Foundations: [Picking the Right Language Identifier (Unicode CLDR)](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
 
 ### Sources
 
-1. Ethnologue is "the comprehensive reference work that catalogs all known living languages." "The first edition in 1951 was 10 mimeographed pages and included information on 46 languages or groups of languages." [Ethnologue (SIL Global)](https://www.sil.org/resources/publications/ethnologue)
-2. "In 2026, the 29th edition listed a total of 7,170 living languages." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
-3. "The large number of living languages in the initial inventory of ISO 639-3 beyond those already included in ISO 639-2 was derived primarily from Ethnologue (15th edition)." [About ISO 639-3 (SIL)](https://iso639-3.sil.org/about)
-4. "Ethnologue codes were used as the base to create the new ISO 639-3 international standard." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
-5. "In 2019, Ethnologue stopped providing free trial views and introduced a hard paywall to cover its nearly $1 million in annual operating costs." [Ethnologue (Wikipedia)](https://en.wikipedia.org/wiki/Ethnologue)
+1. "is the comprehensive reference work that catalogs all known living languages" - Ethnologue, SIL Global [https://www.sil.org/resources/publications/ethnologue](https://www.sil.org/resources/publications/ethnologue)
+2. "The first edition in 1951 was 10 mimeographed pages" and "Today Ethnologue is published annually in three volumes" - Ethnologue, SIL Global [https://www.sil.org/resources/publications/ethnologue](https://www.sil.org/resources/publications/ethnologue)
+3. "The large number of living languages in the initial inventory of ISO 639-3 beyond those already included in ISO 639-2 was derived primarily from Ethnologue (15th edition)" - About ISO 639-3, SIL Global [https://iso639-3.sil.org/about](https://iso639-3.sil.org/about)
+4. "Click on the Ethnologue link and you get to the corresponding Ethnologue entry" and "Check Glottolog, Wikipedia and other web sources" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+5. "The site will pivot from “All information for a limited number of pages” to “Limited information for all pages”" - Ethnologue Launches Complimentary Access for Contributors as it Changes Access Model, Gary Simons (SIL), LINGUIST List 30.4081, 28 October 2019 [https://linguistlist.org/issues/30/4081/](https://linguistlist.org/issues/30/4081/)
+6. "The Ethnologue is a great source of information, but it must be approached with a certain degree of caution. Many of the population figures are out of date or not well substantiated" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+7. "it would be a mistake to look at the Ethnologue entry for Egypt and conclude that the right language subtag for the Arabic used in Egypt is ‘arz’, which has the largest population. Instead, the right code is ‘ar’, Standard Arabic, which would be the one used for document and UI translation" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+8. "The Ethnologue also focus on native, spoken languages, whereas CLDR and many other systems are focused on written language" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)

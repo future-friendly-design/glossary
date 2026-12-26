@@ -81,4 +81,5 @@ Catalogues and atlases that document the world's languages, their speakers, and 
 
 * [Ethnologue](ethnologue.md)
 * [Glottolog](glottolog.md)
+* [SILICON](silicon.md)
 * [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
