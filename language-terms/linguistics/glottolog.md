@@ -67,16 +67,51 @@ The first row follows from the HTML standard. The other rows are advice.
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To understand what it lists** (is this entry a language, a dialect or a family?): [Dialect](dialect.md) · [Language family](language-family.md)
-* **To find speaker numbers and levels of risk** (how many people use the language, and are children learning it?): [Ethnologue](ethnologue.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
-* **To label the language in code** (which code goes in the page?): [ISO 639-3](iso-639-3.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
-* **To plan the written text** (how is the language written, and does the font have every symbol?): [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+<summary>To understand what it lists: is this entry a language, a dialect or a family? (2)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Dialect](dialect.md): a form of a language that one group of people uses. Glottolog gives many of them an ID, but its editors say that its list of dialects has many errors, so check with speakers
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. The family tree in Glottolog can change as research continues, so write down the version you used
+
+</details>
+
+<details>
+
+<summary>To check a fact in another source: how many people use the language, and is it at risk? (3)</summary>
+
+* [Ethnologue](ethnologue.md): a catalogue of living languages. Go there for the number of speakers, and expect that some of its information may need a paid subscription
+* [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work on endangered languages. Glottolog uses it as one source for its status labels, so the two are not always separate evidence
+* [UNESCO endangerment scale](unesco-endangerment-scale.md): six named levels of risk. Glottolog uses other labels, such as "shifting", so store the name of the scale beside each label
+
+</details>
+
+<details>
+
+<summary>To label and record the language: which code or note goes where? (4)</summary>
+
+* [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. You can reuse Glottolog's data there if you give credit. Write down the version too
+* [ISO 639-3](iso-639-3.md): the standard set of three-letter language codes. It has one code for English, and Glottolog also has IDs for many dialects of English
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code that goes in the `lang` attribute of a web page. A Glottolog ID never goes there, so keep it in a field of its own
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place. It sets how dates and numbers look, and a Glottolog ID does not
+
+</details>
+
+<details>
+
+<summary>To plan the written text: how is the language written, and does the font have every symbol? (3)</summary>
+
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Use the grammars and dictionaries that Glottolog lists to find out which ones the language needs
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A grammar or a dictionary listed in Glottolog can show them when nobody on your team reads the language
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A Glottolog ID does not say which one a text uses, so look it up separately
+
+</details>
 
 <details>
 
@@ -94,12 +129,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Glottolog](https://glottolog.org/)
 * Foundations: [About Languoids (Glottolog)](https://glottolog.org/glottolog/glottologinformation)
 
-### Sources
+## Cited sources
 
 1. "Glottolog provides a comprehensive catalogue of the world's languages, language families and dialects" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
 2. "Glottocode: stan1293 ISO 639-3: eng" - English, Glottolog 5.4 [https://glottolog.org/resource/languoid/id/stan1293](https://glottolog.org/resource/languoid/id/stan1293)

@@ -67,16 +67,42 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To make room for long words** (will the text still fit?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Component](../../design-terms/component.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
-* **To test before the translation is ready** (does the layout still work with one very long word?): [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md)
-* **To let a browser split a long word** (does the code say which language it is?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
-* **To see another way to group languages** (do they share a history, or only build words the same way?): [Language family](language-family.md)
+<summary>To make room for long words: what happens when a label becomes one long word? (6)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires at Level AA that people who enlarge a page can read it without scrolling sideways, except for content such as data tables. A long word that cannot break may stop that
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a tab. Let it grow, or let the word break, because one long word may not wrap onto a second line by itself
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Test its buttons, tabs, menus and table headers first, because short text in a small space is where long words cause trouble
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Without it, a browser cannot choose the right rules for breaking a long word with a hyphen
+* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): the growth in space that translated text needs. Three short words can become one long word, so an extra line does not always solve it
+* [Truncation](../../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit. In Turkish the grammar is at the end of the word, so `evlerim`, "my houses", can be cut to `ev`, "house"
+
+</details>
+
+<details>
+
+<summary>To test and translate the text: what goes wrong when the words change their form? (2)</summary>
+
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Give translators the whole sentence, say what goes in any gap, and let them reword it. In Finnish the name of a city changes with its job in the sentence, such as when somebody travels to it
+* [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md): a test that swaps your text for a fake translation. Add one very long word with no spaces, because several short words can still wrap
+
+</details>
+
+<details>
+
+<summary>To tell it apart from similar terms: is this about history, or about how words are built? (2)</summary>
+
+* [Language](language.md): a system of words and grammar that a community uses. One language can build words in more than one way, so the name "agglutinative" is only a rough guide. Test with real text
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. A family sorts languages by history, so it does not tell you whether a language builds long words
+
+</details>
 
 <details>
 
@@ -90,12 +116,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Fusion of Selected Inflectional Formatives (World Atlas of Language Structures)](https://wals.info/chapter/20)
 * Foundations: [Text size in translation (W3C)](https://www.w3.org/International/articles/article-text-size)
 
-### Sources
+## Cited sources
 
 1. "An agglutinative language is a language in which words are made up of a linear sequence of distinct morphemes and each component of meaning is represented by its own morpheme." - Agglutinative Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/agglutinative-language](https://glossary.sil.org/term/agglutinative-language)
 2. "canonically exemplified by Chinese (isolating), Turkish (agglutinative), Latin (fusional)" - Fusion of Selected Inflectional Formatives, Balthasar Bickel and Johanna Nichols, World Atlas of Language Structures Online [https://wals.info/chapter/20](https://wals.info/chapter/20)

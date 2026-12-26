@@ -75,15 +75,36 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To tell it apart from similar terms** (did it start as a pidgin, and where do its words come from?): [Pidgin](pidgin.md) · [Lexifier](lexifier.md)
-* **To find the people who grew up with it** (who needs it as their own language?): [L1 speakers](l1-speakers.md)
-* **To add it to a product** (which name, code and spelling will you use?): [Autonym](autonym.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
+<summary>To tell it apart from similar terms: how did it start, and where do its words come from? (3)</summary>
 
-This page is part of [Language & linguistics](./).
+* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Creoles have them. Some may read another language more easily, so ask which one they want to read
+* [Lexifier](lexifier.md): the language that most words of a creole come from. French is the lexifier of Haitian Creole, but text in French does not reach most people in Haiti
+* [Pidgin](pidgin.md): a language that starts with no native speakers. Linguists do not agree on where a pidgin ends and a creole begins, so ask the community what it calls its language
+
+</details>
+
+<details>
+
+<summary>To add a creole to a product: which name, code and spelling will you use? (8)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. A screen reader may read Haitian Creole as if it were French when the text is labelled as French
+* [Autonym](autonym.md): the name people use for their own language. List Haitian Creole as `Kreyòl ayisyen`, and not as a kind of French
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It lists the letters of Haitian Creole, so you can use it to check a font
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan for a creole as for any other language, with its own name, code, spelling and tested fonts
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the letters of the creole, such as `è` and `ò` in Haitian Creole
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Haitian Creole is `ht`, and `fr-HT` means French as used in Haiti
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code that names a language and often a place. A creole needs one of its own, so that its text is stored apart from the text of its lexifier
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Haitian Creole has had an official one since 1979, so do not make up spellings from French
+
+</details>
 
 <details>
 
@@ -99,12 +120,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [JPCL Glossary of Pidgin and Creole Terms: Creole (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-ac)
 * Foundations: [Haitian Creole (Atlas of Pidgin and Creole Language Structures)](https://apics-online.info/surveys/49)
 
-### Sources
+## Cited sources
 
 1. "creoles and pidgins are new language varieties that developed out of contacts between colonial nonstandard varieties of a European language and several non-European languages" - Pidgin and Creole Languages, Salikoko S. Mufwene, International Encyclopedia of the Social & Behavioral Sciences, 2015 [https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf](https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf)
 2. "The fundamental difference between Creole languages and Pidgins is that Creole languages have native speakers." - The Acquisition of Creole Languages: How Children Surpass their Input (excerpt), Dany Adone, Cambridge University Press [https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf](https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf)

@@ -83,17 +83,56 @@ So when a letter will not show, check Unicode first, then the font, then the key
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To understand the level of risk** (are children still learning the language?): [UNESCO endangerment scale](unesco-endangerment-scale.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [L1 speakers](l1-speakers.md)
-* **To make the language work on a device** (can it be stored, shown and typed?): [Unicode](../../programming-terms/text-in-software/unicode.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
-* **To see who works on support for devices** (is there a project for languages like this one?): [SILICON](silicon.md)
-* **To plan for a language that is signed** (is text enough?): [Sign language](sign-language.md)
-* **To show its name** (what does its community call it?): [Autonym](autonym.md)
+<summary>To understand the level of risk: are children still learning the language? (3)</summary>
 
-This page is part of [Language & linguistics](./).
+* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. When there are no new ones, the language is no longer passed on at home
+* [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work from 2010 that gives about 2,500 languages a level of risk. Look for a newer source as well, because a language can have changed since then
+* [UNESCO endangerment scale](unesco-endangerment-scale.md): six named levels, from safe to extinct. A level says how far a language is still passed on, and not whether it deserves support
+
+</details>
+
+<details>
+
+<summary>To get the language onto a device: can people write it, or record it? (6)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A symbol can be one character, or a letter followed by marks, so check that a form accepts both
+* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Ask whether people use one, and test your text fields with it
+* [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when somebody presses a key. Test with the one the community uses, because a letter that shows well may still be impossible to type
+* [Mark](../writing-systems-and-scripts/mark.md): a symbol that is added to another symbol. A form that rejects marks rejects people's names
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some endangered languages are signed, so plan for video and not only for text
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Adding the letters of a language to it is only the start, because fonts and keyboards still have to follow
+
+</details>
+
+<details>
+
+<summary>To show the language on screen: does the font have every letter, and is the spelling right? (6)</summary>
+
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If its name field or its font cannot handle a letter, every product that uses it has the same fault, so test both with the characters the community needs
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. When a letter will not show, check Unicode first, then the font, then the keyboard
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Get the list of characters from the community, and check every one
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Never simplify the spelling so that it fits the font you have
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It can be in Unicode for years before good fonts and keyboards exist
+* [Tofu](../../programming-terms/fonts/tofu.md): the empty box people see when no font has the shape. The text itself is not damaged, so look for a font and do not ask people to type it again
+
+</details>
+
+<details>
+
+<summary>To work with the community: what does it call its language, and who can help? (2)</summary>
+
+* [Autonym](autonym.md): the name people use for their own language. Show it in a language picker, and not only a name that outsiders chose
+* [SILICON](silicon.md): an initiative at Stanford University for languages that devices do not fully support. Look at its projects when a language has no good font or keyboard. Not every endangered language needs that: Irish has strong digital support
+
+</details>
 
 <details>
 
@@ -113,14 +152,14 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [UNESCO International Decade of Indigenous Languages](https://www.unesco.org/en/decades/indigenous-languages)
 * Foundations: [First Peoples' Cultural Council: Report on the Status of B.C. First Nations Languages](https://fpcc.ca/wp-content/uploads/2023/02/FPCC-LanguageReport-23.02.14-FINAL.pdf)
 * Foundations: [SILICON: Stanford Initiative on Language Inclusion and Conservation in Old and New Media](https://silicon.stanford.edu/)
 * Resource library: [Why is it so hard to type in Indigenous languages? (UBC Magazine)](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
 
-### Sources
+## Cited sources
 
 1. "A language is in danger when its speakers cease to use it, use it in an increasingly reduced number of communicative domains, and cease to pass it on from one generation to the next" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
 2. "Language endangerment may be the result of external forces such as military, economic, religious, cultural, or educational subjugation, or it may be caused by internal forces, such as a community’s negative attitude towards its own language" and "Internal pressures often have their source in external ones" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)

@@ -70,17 +70,50 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To plan for people who sign** (is the written text their second language?): [L2 speakers](l2-speakers.md) · [Accessibility](../../design-terms/design-systems/accessibility.md)
-* **To label and list a sign language** (which code does it have?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
-* **To adapt a video for other audiences** (does each sign language need its own film?): [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
-* **To understand how signs are built** (what are the parts of a sign?): [Phoneme](phoneme.md)
-* **To see how a new language can form between groups** (why do some people compare International Sign to one?): [Pidgin](pidgin.md)
+<summary>To plan for people who sign: is text enough? (4)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires captions at Level A for recorded video, and signing only at Level AAA, so signing has to be your own decision
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a video player. Leave a place for the signer that captions, buttons and logos do not cover
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan the signer and the captions in its video player from the start, because some people want both together
+* [L2 speakers](l2-speakers.md): the people who learned a language after their first. A written language is often the second one for people who sign, so captions do not replace signing
+
+</details>
+
+<details>
+
+<summary>To label and list a sign language: which code and which name does it have? (2)</summary>
+
+* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. It has codes for sign languages too, such as `ase` for American Sign Language
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language some content is in. It works for signed video as well as text, so label a film in British Sign Language with `bfi`
+
+</details>
+
+<details>
+
+<summary>To adapt a video for other places: does each sign language need its own film? (2)</summary>
+
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place. `en-GB` says that a text is in English as used in the United Kingdom. It does not say which sign language a person uses, so let people choose the film
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Budget a film for each sign language you support: American and British Sign Language are two languages, so one film cannot serve both
+
+</details>
+
+<details>
+
+<summary>To understand how signing works: what are signs made of, can they be written, and how do sign languages meet? (3)</summary>
+
+* [Phoneme](phoneme.md): the smallest sound that tells one word from another. Some linguists compare the parts of a sign, such as the handshape, to phonemes, so keep the signer large and clear enough to see them
+* [Pidgin](pidgin.md): a new language that forms between groups who share no language. Some researchers use the word for International Sign, which deaf people from different countries may use when they meet. The World Federation of the Deaf says that national sign languages still come before International Sign
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It has symbols for writing signs, called SignWriting, but most sign languages are not usually written, so do not count on written signs
+
+</details>
 
 <details>
 
@@ -98,12 +131,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Sign Languages (W3C Web Accessibility Initiative)](https://www.w3.org/WAI/media/av/sign-languages/)
 * Foundations: [World Federation of the Deaf](https://wfdeaf.org/)
 
-### Sources
+## Cited sources
 
 1. "Sign languages use hand and arm movements, facial expressions, and body positions to convey meaning." - Sign Languages, W3C Web Accessibility Initiative [https://www.w3.org/WAI/media/av/sign-languages/](https://www.w3.org/WAI/media/av/sign-languages/)
 2. "British Sign Language (BSL) is a different language from ASL, and Americans who know ASL may not understand BSL." and "There is no universal sign language." - What Is American Sign Language (ASL)?, NIDCD [https://www.nidcd.nih.gov/health/american-sign-language](https://www.nidcd.nih.gov/health/american-sign-language)

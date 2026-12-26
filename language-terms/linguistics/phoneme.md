@@ -64,18 +64,43 @@ Respelling a word in a hidden label so that a screen reader says it correctly. A
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To see how sounds are written** (which symbols stand for a sound?): [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
-* **To sort names by how they are said** (what order do readers expect?): [Collation](../../programming-terms/internationalization-and-localization/collation.md)
-* **To show how a word is said** (is there room for small text above it?): [Line height](../../design-terms/typography/line-height.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md)
-* **To plan for more than one way of saying a word** (does everybody say it the same way?): [Dialect](dialect.md)
-* **To see how the idea works in sign languages** (what are the parts of a sign?): [Sign language](sign-language.md)
-* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
+<summary>To connect speech with writing and signing: do their parts line up? (4)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different. It is the written match for a phoneme, but the two do not always line up: English `read` can be said in two ways
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. `fan` and `phone` start with the same sound, so let search find a word when somebody types it the way it sounds, such as `fone` for `phone`
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some linguists use the idea of a phoneme for the parts of a sign, such as the shape of the hand
+* [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Spelling and sound do not always line up, so do not guess how a name is said from its letters
+
+</details>
+
+<details>
+
+<summary>To build features that speak or listen: will the words be said and heard correctly? (2)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Do not respell a hidden label to fix how a screen reader says it, because people who read braille get the wrong spelling
+* [Dialect](dialect.md): a form of a language that one group of people uses. The sounds can differ between dialects, so test voice features with people who speak different ones
+
+</details>
+
+<details>
+
+<summary>To collect and show names: how is each one said, and how is the list sorted? (5)</summary>
+
+* [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. Japanese names are usually sorted by how they are said, so store how each name is said as well as how it is written
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a name field. For Japanese names, add a second field where people type how their name is said
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep a list there of the names your products use and how each one is said, and give it to the developers who build speech features
+* [Han characters script](../writing-systems-and-scripts/han-characters.md): used to write Japanese names, which can often be said in more than one way. Ask the person, because the characters do not tell you
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. Small text above a word, which shows how it is said, usually needs a larger value
+
+</details>
 
 <details>
 
@@ -93,12 +118,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Personal names around the world (W3C)](https://www.w3.org/International/questions/qa-personal-names)
 * Foundations: [International Phonetic Association](https://www.internationalphoneticassociation.org/)
 
-### Sources
+## Cited sources
 
 1. "A phoneme is the smallest contrastive unit in the sound system of a language" - Phoneme, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/phoneme](https://glossary.sil.org/term/phoneme)
 2. "A minimal pair is two words that differ in only one sound" - Minimal Pair, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/minimal-pair](https://glossary.sil.org/term/minimal-pair)

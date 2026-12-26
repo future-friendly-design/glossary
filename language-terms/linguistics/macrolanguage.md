@@ -68,15 +68,53 @@ First ask which language the content is in, and whether it is written or spoken.
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To tell it apart from similar terms** (is it a language, a dialect or a family?): [Language](language.md) · [Dialect](dialect.md) · [Language family](language-family.md)
-* **To label it in code** (the broad code or the narrow one?): [ISO 639-3](iso-639-3.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md)
-* **To show each language on the screen** (do they share a script?): [Script](../writing-systems-and-scripts/script.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+<summary>To tell it apart from similar terms: is it one language, a dialect or a family? (2)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Dialect](dialect.md): a form of a language that one group of people uses. Cantonese is often called a dialect of Chinese, but it has a language code of its own
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. Its languages can be very different, and a macrolanguage holds only very close ones
+
+</details>
+
+<details>
+
+<summary>To name it in a product: will people know which language they get? (3)</summary>
+
+* [Autonym](autonym.md): the name people use for their own language. When you know which language an option stands for, show the name its own speakers use, and not only a broad name such as "Chinese"
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. Make the name fit the content: the spoken language, such as "Cantonese" or "Mandarin", for a recording, and Simplified or Traditional for Chinese text
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Decide there when a broad name such as "Arabic" is enough, and when the exact language has to be named
+
+</details>
+
+<details>
+
+<summary>To label it in code: the code of the group or the code of one language? (4)</summary>
+
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It replaces some codes for one language with the code of the group. For Eastern Canadian Inuktitut, `ike` becomes `iu`, so check what your software does
+* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. Its "Scope" column says whether a code stands for one language or for a macrolanguage
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a text. The code for one language is often better, but keep the code of the group for some, such as `zh` for Mandarin text and `ar` for Standard Arabic text
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place. It can start with a broad code, so check which language its data describes
+
+</details>
+
+<details>
+
+<summary>To show each language on the screen: do they share a script? (5)</summary>
+
+* [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md): a script used to write Inuktitut. Inuinnaqtun, in the same macrolanguage, uses the Latin script, so one font may not be enough
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check that your fonts cover every script the macrolanguage uses
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language in the group, and not for the group as a whole
+* [Latin script](../writing-systems-and-scripts/latin-script.md): used to write Inuinnaqtun. Inuktitut can be written in Canadian Aboriginal Syllabics, so ask which script each group of readers needs
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Languages that share a code can use different ones, so the code does not tell you which script to show
+
+</details>
 
 <details>
 
@@ -94,12 +132,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [ISO 639-3: Scope of denotation](https://iso639-3.sil.org/about/scope)
 * Foundations: [Choosing a Language Tag (W3C)](https://www.w3.org/International/questions/qa-choosing-language-tags)
 
-### Sources
+## Cited sources
 
 1. "there are clusters of closely-related language varieties that, based on the criteria discussed above, can be considered distinct individual languages, yet in certain usage contexts a single language identity for all is needed" - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
 2. "Arabic is a macrolanguage." The page lists Standard Arabic (`arb`), Egyptian Arabic (`arz`) and Moroccan Arabic (`ary`) as individual languages - 639 Identifier Documentation: ara, SIL [https://iso639-3.sil.org/code/ara](https://iso639-3.sil.org/code/ara)

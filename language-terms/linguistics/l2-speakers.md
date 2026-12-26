@@ -75,16 +75,47 @@ Trusting a readability score. These tools measure things like the length of word
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
+**Also called:**
+
+* Second-language speakers: in an [article about Swahili](https://theconversation.com/the-story-of-how-swahili-became-africas-most-spoken-language-177259), which has more of them than native speakers
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To compare them with people who grew up with the language** (which group does a number include?): [L1 speakers](l1-speakers.md) · [Ethnologue](ethnologue.md)
-* **To make text easier to read and use** (are the words and the layout clear?): [Readability](../../design-terms/typography/readability.md) · [Accessibility](../../design-terms/design-systems/accessibility.md)
-* **To plan for people who sign** (is the written text their second language?): [Sign language](sign-language.md)
-* **To see how a second language can become a first one** (what happens when children grow up with it?): [Pidgin](pidgin.md) · [Creole](creole.md)
+<summary>To make text easier to understand: are the words and the layout clear? (4)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Some rules of WCAG 2.2, the web accessibility standard, also help L2 speakers, such as using real text and not pictures of text
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Its text is short, so one unclear word can stop a person who reads in a second language
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Choose plain words for its labels and error messages, because every product uses them again
+* [Readability](../../design-terms/typography/readability.md): how comfortably people can read a block of text. Check the length of the lines and the space between them, as well as the words
+
+</details>
+
+<details>
+
+<summary>To help software help the reader: can the text be translated and read aloud? (2)</summary>
+
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Set it for the page, so that software does not have to guess the language
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Simple wording does not replace it, because people may still need the text in their own language
+
+</details>
+
+<details>
+
+<summary>To know who your readers are: who learned the language later, and why? (5)</summary>
+
+* [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. People in Haiti grow up with Haitian Creole, and only a minority speak French, so a text in French is not enough
+* [Ethnologue](ethnologue.md): a catalogue of living languages, with speaker numbers. Check whether a number includes L2 speakers. If it does not, you may miss many people who could use your product
+* [L1 speakers](l1-speakers.md): the people who learned a language first. L1 and L2 say when somebody learned a language, and not how well they read it
+* [Pidgin](pidgin.md): a new language that forms between groups who share no language. At first, everybody who uses it is an L2 speaker
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. The written language in captions is often a second language for people who sign, so captions do not replace signed video
+
+</details>
 
 <details>
 
@@ -100,13 +131,13 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Understanding Success Criterion 3.1.5: Reading Level (W3C)](https://www.w3.org/WAI/WCAG22/Understanding/reading-level.html)
 * Foundations: [Canada.ca Content Style Guide](https://design.canada.ca/style-guide/)
 * Resource library: [8 tips for writing for non-native English speakers (Home Office Digital)](https://hodigital.blog.gov.uk/2015/12/29/tips-for-writing-for-non-native-english-speakers/)
 
-### Sources
+## Cited sources
 
 1. "a language that a person can speak that is not the first language they learned naturally as a child" - Second language, Cambridge Dictionary [https://dictionary.cambridge.org/dictionary/english/second-language](https://dictionary.cambridge.org/dictionary/english/second-language)
 2. "many individuals in B.C. have become highly proficient adult speakers of their language even though English was their mother tongue as children" - Report on the Status of B.C. First Nations Languages, fourth edition, First Peoples' Cultural Council, 2022 [https://fpcc.ca/wp-content/uploads/2023/02/FPCC-LanguageReport-23.02.14-FINAL.pdf](https://fpcc.ca/wp-content/uploads/2023/02/FPCC-LanguageReport-23.02.14-FINAL.pdf)

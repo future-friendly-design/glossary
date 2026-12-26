@@ -69,22 +69,57 @@ The second row rests on a requirement. At Level AA, WCAG 2.2, the [accessibility
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
+**Also called:**
+
+* Endonym: in a [United Nations glossary](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf), the local name of a place. [Towson University Libraries](https://towson.libguides.com/indigenous-peoples/terminology) use the word for the name a community calls itself
+
 ### Related terms and mentions
-
-These terms help with the next question you may have:
-
-* **To name a language for people who do not speak it** (which name do they already know?): [Exonym](exonym.md)
-* **To show every name on the screen** (does a font have all the shapes?): [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Tofu](../../programming-terms/fonts/tofu.md)
-* **To label and store the names** (which code goes with a name, and where does the name come from?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Source of truth](../../design-terms/source-of-truth.md)
-* **To put the names in order** (what comes first when the names use different scripts?): [Collation](../../programming-terms/internationalization-and-localization/collation.md)
-
-This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 43 pages that link to Autonym</summary>
+<summary>To build a language picker: which languages and names does it show, and in what order? (6)</summary>
 
-**Language & linguistic terms (8):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Exonym](exonym.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+* [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. A to Z cannot sort `Deutsch` and `日本語` in one list, so decide on the order and write it down
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as the picker itself. Leave room for a hint beside each name, as in `日本語 (Japanese)`, because the length of the hint changes with the language of the page
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Decide there how languages are named and sorted, so that every product has the same picker
+* [Exonym](exonym.md): the name that outsiders use. In a form that asks which languages somebody speaks, show the names in the language of the form. Show autonyms when people choose the language they want to read
+* [Language](language.md): what each option in the picker stands for. Start from the languages your readers use, because a list built from countries repeats some languages and leaves others out
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to one language and place. The autonyms in a language picker stay the same in every version, so tell translators to change only the hints beside them
+
+</details>
+
+<details>
+
+<summary>To show every name on the screen: does a font have all the shapes? (5)</summary>
+
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): the script used to write Hindi, called `देवनागरी` in Hindi. A font made only for Latin cannot show this name
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the first one has no shape for a symbol. Choose one for each script in the picker, or the device chooses for you
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A picker can show many scripts in one small menu, so check every name in it and not only the text of the page
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. When a language is offered in two scripts, add the script's own name to each option, written in that script
+* [Tofu](../../programming-terms/fonts/tofu.md): the empty box people see when no font has a shape for a symbol. In a language picker, it can take the place of the one name a reader is looking for
+
+</details>
+
+<details>
+
+<summary>To store and label the names: where do they come from, and can software tell which language each one is in? (4)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, asks at Level AA that software can tell the language of each phrase. One example from the W3C is a list of language names
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data, with autonyms for many languages. Take the names from it, and ask speakers when one is missing
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Give each name its own tag, so that a screen reader can change how it says the name. Test this, because support varies
+* [Source of truth](../../design-terms/source-of-truth.md): the place a team trusts for the current version of something. Keep the names there as data, so that nobody types them into a design by hand
+
+</details>
+
+<details>
+
+<summary>Backlinks: 44 pages that link to Autonym</summary>
+
+**Language & linguistic terms (9):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Exonym](exonym.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 **Writing systems & script terms (24):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Armenian script](../writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md) · [Greek script](../writing-systems-and-scripts/greek-script.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Hangul script](../writing-systems-and-scripts/hangul.md) · [Hebrew script](../writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../writing-systems-and-scripts/hiragana.md) · [Katakana script](../writing-systems-and-scripts/katakana.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../writing-systems-and-scripts/tamil-script.md) · [Thai script](../writing-systems-and-scripts/thai-script.md) · [Tibetan script](../writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
 
@@ -96,12 +131,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Using select to link to localized content (W3C)](https://www.w3.org/International/questions/qa-navigation-select)
 * Foundations: [Glossary of Terms for the Standardization of Geographical Names (United Nations)](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
 
-### Sources
+## Cited sources
 
 1. "Autonym (self-name) for this language" - Request for New Language Code Element in ISO 639-3, a form of the ISO 639-3 Registration Authority, SIL [https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2006/2006-004_wku.pdf](https://iso639-3.sil.org/sites/iso639-3/files/change_requests/2006/2006-004_wku.pdf)
 2. "ENDONYMS are terms by which a community refers to themselves" - Indigenous Peoples: Terminology, Towson University Libraries [https://towson.libguides.com/indigenous-peoples/terminology](https://towson.libguides.com/indigenous-peoples/terminology)

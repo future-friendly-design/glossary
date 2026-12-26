@@ -69,15 +69,39 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To name a language for the people who speak it** (what do they call it themselves?): [Autonym](autonym.md)
-* **To find the names and the codes** (which name does the data give?): [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [ISO 639-3](iso-639-3.md)
-* **To fit the names into an interface** (how long is the name in another language?): [Component](../../design-terms/component.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+<summary>To choose which name to show: which one fits the reader and the community? (3)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Autonym](autonym.md): the name people use for their own language. Show it when somebody chooses the language they want to read. In a form that asks about languages, show each name as it is in the language of the form, such as "Japanese" in English
+* [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write down which name a community prefers, with the date and who told you
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Exonyms have to be translated for every language of the product, and autonyms do not
+
+</details>
+
+<details>
+
+<summary>To find the names and store them: which name does the data give, and is it the right one? (2)</summary>
+
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It is a good place to start, but it can still have an older name: version 49.1 used "Dogrib" as the English name of the Tłı̨chǫ language
+* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. Use the code as the ID in your data, because a name can change
+
+</details>
+
+<details>
+
+<summary>To fit the names on the screen: how long is each one in another language? (2)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. Leave room for a hint in brackets, as in `日本語 (Japanese)`, because the hint changes with the language of the page
+* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): the growth in space that translated text needs. "German" is `allemand` in French, which is longer, so do not size a picker to fit only one language
+
+</details>
 
 <details>
 
@@ -91,12 +115,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Glossary of Terms for the Standardization of Geographical Names (United Nations)](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)
 * Foundations: [Tłı̨chǫ Resources (Government of Northwest Territories)](https://gnwt.ca/arts-culture-and-languages/indigenous-languages/tlicho-resources)
 
-### Sources
+## Cited sources
 
 1. "EXONYMS are terms applied to ethnic groups by people of a different ethnic identity" - Indigenous Peoples: Terminology, Towson University Libraries [https://towson.libguides.com/indigenous-peoples/terminology](https://towson.libguides.com/indigenous-peoples/terminology)
 2. "differing in its form from the name used in the official language or languages of the area where the geographical feature is situated" - Glossary of Terms for the Standardization of Geographical Names, United Nations Group of Experts on Geographical Names [https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf](https://unstats.un.org/unsd/ungegn/pubs/documents/Glossary_of_terms_rev.pdf)

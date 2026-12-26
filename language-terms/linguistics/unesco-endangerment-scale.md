@@ -78,16 +78,33 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 
 ***
 
+## References
+
+**Parent:** [Endangered language](endangered-language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To understand what the levels describe** (what puts a language at risk?): [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md)
-* **To look up a level** (what does each source say?): [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Glottolog](glottolog.md)
-* **To show and store a level** (where did the label come from?): [Source of truth](../../design-terms/source-of-truth.md)
-* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
+<summary>To look up a level: what does it measure, and what does each source say? (3)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Glottolog](glottolog.md): a free catalogue of languages. It has labels of its own, such as "shifting", so do not mix them with UNESCO's levels
+* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. The UNESCO scale looks at whether children still learn a language, and not at how many people speak it
+* [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work that gives each language it lists a level of risk. The levels in the printed book are from 2010, so write the year beside them
+
+</details>
+
+<details>
+
+<summary>To show and store a level: will people understand it, and where did it come from? (5)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires at Level A that colour is not the only sign, so write the level in words on a map
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a status label. Ask the community which word to show for the status of its language, because "extinct" can hurt people who are bringing their language back
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If it has a status label for languages, say there which scale the label uses
+* [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write the level, the name of the scale, the source and the year together
+* [Source of truth](../../design-terms/source-of-truth.md): the place a team trusts for the current version of something. Store the name of the scale with each level, or two scales can get mixed
+
+</details>
 
 <details>
 
@@ -99,12 +116,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Language Vitality and Endangerment (UNESCO, 2003)](https://ich.unesco.org/doc/src/00120-EN.pdf)
 * Resource library: [GlottoScope (Glottolog)](https://glottolog.org/langdoc/status)
 
-### Sources
+## Cited sources
 
 1. "Six degrees of endangerment may be distinguished with regards to Intergenerational Language Transmission" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
 2. "The language is spoken by all generations", "Most, but not all, children or families of a particular community speak their parental language", "The youngest speakers are in the great-grandparental generation, and the language is not used for everyday interactions" and "There is no one who can speak or remember the language" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)

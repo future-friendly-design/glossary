@@ -64,16 +64,56 @@ Look up the family and the script separately. The family tells you about the his
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To tell it apart from similar terms** (how close are the languages?): [Macrolanguage](macrolanguage.md) · [Dialect](dialect.md) · [Language](language.md)
-* **To check what the screen has to show** (which script does each language use?): [Script](../writing-systems-and-scripts/script.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
-* **To look up a family** (who are the relatives of this language?): [Glottolog](glottolog.md)
-* **To see another way to group languages** (do they share a history, or only build words the same way?): [Agglutinative language](agglutinative-language.md)
+<summary>To tell it apart from other ways to group languages: is it about history, or about something else? (3)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Agglutinative language](agglutinative-language.md): a language that builds words by adding small parts. The name is about how words are built and not about history, so do not guess the length of words from the family
+* [Dialect](dialect.md): a form of a language that one group of people uses. It is much smaller than a family: one form of a single language
+* [Macrolanguage](macrolanguage.md): a group of close languages with one code for the whole group. The languages of a family can be much further apart, and in both cases one translation may not serve them all
+
+</details>
+
+<details>
+
+<summary>To look up a family: where do the names and the codes come from? (2)</summary>
+
+* [Glottolog](glottolog.md): a free catalogue that places each language in a family tree. When you let people filter by family, take the names from it, and say which version you used
+* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes. It has none for a family, so do not look for one there
+
+</details>
+
+<details>
+
+<summary>To check what the screen has to show: which script does each language use? (6)</summary>
+
+* [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Urdu, among others. Urdu is in the same family as English, and its layout runs from right to left
+* [Cyrillic script](../writing-systems-and-scripts/cyrillic.md): used to write Russian, among others. Russian and English are in the same family, and one font may not cover both
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi, among others. Hindi and Urdu are in the same family and need different fonts
+* [Han characters script](../writing-systems-and-scripts/han-characters.md): used in both Chinese and Japanese. The two languages are in different families, so a shared script does not prove that languages are related
+* [Latin script](../writing-systems-and-scripts/latin-script.md): used to write English and Spanish, among others. They may be able to share a font, but check the letters of each one
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Look it up separately from the family, because the family says nothing about what the screen has to show
+
+</details>
+
+<details>
+
+<summary>To plan each language: what goes in its row in your list? (6)</summary>
+
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan each language on its own, because one family can need several fonts and both text directions
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Choose it by script and language, and not by language family
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, even when two of them are closely related
+* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Languages in one family can run in different directions
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Hindi and Urdu need much more of it than English, so test with real words
+* [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Give it a column of its own in your list of supported languages
+
+</details>
 
 <details>
 
@@ -91,11 +131,11 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Glottolog: Language families](https://glottolog.org/glottolog/family)
 
-### Sources
+## Cited sources
 
 1. "A language family is a set of languages that descended from one single ancestral language and are therefore genealogically related. The ancestral language is often referred to as the protolanguage of that family." - Language Families, Olga Krasnoukhova, The SAGE Encyclopedia of Human Communication Sciences and Disorders (submitted manuscript, Leiden University) [https://hdl.handle.net/1887/3166339](https://hdl.handle.net/1887/3166339)
 2. Hindi, Urdu, Russian, Spanish and English are each listed under Indo-European, read on 26 December 2026 - Glottolog 5.4 [https://glottolog.org/resource/languoid/id/indo1319](https://glottolog.org/resource/languoid/id/indo1319)

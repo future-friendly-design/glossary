@@ -24,6 +24,7 @@ further_reading:
   - title: "GlottoScope (Glottolog)"
     url: https://glottolog.org/langdoc/status
     type: resource
+child_of: endangered-language
 contrasts_with:
   - unesco-endangerment-scale
 license: CC-BY-4.0
@@ -70,16 +71,41 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 
 ***
 
+## References
+
+**Parent:** [Endangered language](endangered-language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To read the levels it gives** (what does "vulnerable" mean?): [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Endangered language](endangered-language.md)
-* **To match a language with your own data** (which code and which name should you use?): [ISO 639-3](iso-639-3.md) · [Autonym](autonym.md)
-* **To keep the facts you find** (where will the team look when the link breaks?): [Source of truth](../../design-terms/source-of-truth.md) · [Documentation](../../design-terms/design-systems/documentation.md)
-* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
+<summary>To read the levels it gives: what do they mean, and are they still true? (4)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Ethnologue](ethnologue.md): a catalogue of living languages, with a new edition every year. Use it to check a fact that the Atlas gave in 2010
+* [Glottolog](glottolog.md): a free catalogue of languages. The Atlas is one of the sources for its status labels, so a label there may repeat an old level from the Atlas
+* [Language](language.md): a system of words and grammar that a community uses. Ask the community before you call its language extinct. The Atlas lists the pentl’ach language as extinct. Its community never accepted that, and in 2023 the language was announced as living
+* [UNESCO endangerment scale](unesco-endangerment-scale.md): the six levels that the Atlas uses. The Atlas does not list languages at the level "safe", so a language that is missing from it may be safe, or may have been missed
+
+</details>
+
+<details>
+
+<summary>To match a language with your own data: which code and which name should you use? (2)</summary>
+
+* [Autonym](autonym.md): the name people use for their own language. Show this one to people, because the Atlas may use another name
+* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. Match by code and not by name, because the name of one language can be spelled in different ways
+
+</details>
+
+<details>
+
+<summary>To keep the facts you find: where will the team look when a link breaks? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep every fact you use from the Atlas with its year, so that the team still has it, and knows its age, when a link breaks
+* [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Copy each fact you use there, with the edition and the date you looked, because the online Atlas is no longer at its old address
+* [Source of truth](../../design-terms/source-of-truth.md): the place a team trusts for the current version of something. Do not make a link to another organization's site your only record, because the page can disappear
+
+</details>
 
 <details>
 
@@ -93,12 +119,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Atlas of the World's Languages in Danger, third edition (UNESCO, 2010, copy on Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
 * Resource library: [GlottoScope (Glottolog)](https://glottolog.org/langdoc/status)
 
-### Sources
+## Cited sources
 
 1. "languages are plotted using a colour-coded system showing the degree of endangerment" and "those included here are only those that have died recently, within the past couple of generations" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
 2. "includes the 2500 languages listed in this print version and provides for each of them additional data such as alternative names, countries, numbers of speakers, sources and corresponding ISO 639-3 codes" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
