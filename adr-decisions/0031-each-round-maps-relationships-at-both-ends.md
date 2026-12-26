@@ -19,8 +19,8 @@ Somebody who starts at a language or a script can follow the reasons to every de
 Sam asked for these to be looked at together: the term, its `child_of` term, its `contrasts_with` terms and any child terms.
 How it is done is Claude's choice, as follows.
 For each related page, ask whether the relationship is stated in the text at both ends, and not only in "Related terms and mentions".
-Where a fact on one page affects a decision on another, the page with the fact says so in one or two sentences: the fact, what it affects, and a link.
-The page it links to holds the details, as [0019](0019-a-fact-lives-on-one-page.md) asks.
+The page that holds a fact says, in one or two sentences, which decision the fact affects, and links to the page about that decision.
+That page explains the decision, so nothing is explained twice; see [0019](0019-a-fact-lives-on-one-page.md).
 Where the two pages only mention each other, the bottom list is enough.
 Put the map in the pull request: each relationship, what each end said before, and what changed.
 Ascender and Descender were the first round.
