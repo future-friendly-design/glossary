@@ -70,9 +70,10 @@ one idea per sentence.
 - **"Related terms and mentions"** has two shapes; `every-page.md` in the templates folder
   says how to tell them apart and what the newer one holds. The older one is a list: include every
   term **mentioned in the body** + **genuine related peers** (the frontmatter `related`
-  set and true conceptual neighbours, even if not yet mentioned) + the parent MOC
-  anchor. Flag only **genuinely-unrelated** terms (junk edges) or a **missing genuine
-  relationship**, not a peer that is merely unmentioned.
+  set and true conceptual neighbours, even if not yet mentioned) + every page that links
+  to this one + the parent MOC anchor. Flag only **genuinely-unrelated** terms (junk
+  edges) or a **missing genuine relationship**, not a peer that is merely unmentioned,
+  and not a page that links here.
 - the closing reminder is **a short paragraph on genuine rule pages, one sentence on
   narrow feature/classification pages**; flag if it overstates ("applies to every
   language" when some behaviours are language-specific).
