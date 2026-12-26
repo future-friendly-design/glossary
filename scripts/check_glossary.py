@@ -27,8 +27,8 @@ What it checks:
   Links inside a page's Backlinks block are not counted, because that block only repeats links from other pages.
   When the page that links has the References layout and the other has the older list, a missing link back is only a
   reminder: the script that writes the Backlinks adds it when that page is converted.
-- Every page with a Backlinks block: the block is whole, lists every page that links here and no other, has the
-  right counts. scripts/backlinks.py writes it. A page with a closed block has the References layout too.
+- Every page with a Backlinks block: the block is whole, lists every page that links here and no other, and has
+  the right counts. scripts/backlinks.py writes it. A page with a closed block has the References layout too.
 - Every page with the References layout: the parts below the ***, their order, the parent, the other
   names, and the groups of terms with their counts, reasons and A to Z order. See scripts/references.py.
 - Every entry: its search `keywords` match its `aliases` and `tool_names`. scripts/keywords.py writes them.

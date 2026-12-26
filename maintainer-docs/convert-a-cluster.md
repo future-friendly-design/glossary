@@ -42,14 +42,21 @@ Then run `python3 scripts/references.py --terms PAGE` on every page of the clust
 
 5. **Write the groups and the reasons,** as [every-page.md](entry-templates/every-page.md#related-terms-and-mentions) says.
    A reason repeats what the page or the term's page already says, so it has no source number. A new fact belongs in the text above, with its source.
-   - **Write them in plain files outside the repo,** one for each page, and let a small script build the pages. It starts from the page as it is now and writes only below the `***`, so the text above cannot be touched and no newer fix is lost.
-   - **Settle a short meaning once.** When several pages open a reason with the same words about a term, write those words first, beside that term's Definition. "A group of close languages that share one code" was on five pages before a reviewer saw that each of those languages has its own code too.
-   - **Check your own reasons before anybody else reads them.** Do it as a separate pass, one reason at a time and out of order, without the page around it. In the second cluster, 115 of 304 reasons were reworded after the review, and most of the findings were about the first two questions:
-     - **Does every word point at something in the reason, or at its term?** Put the thing itself in place of "it", "its own", "here", "that one" or "the two" when it does not. "Give each name its own" became "Give each name its own tag". A comparison needs both sides too, and a word the reader may not know needs a few plain ones.
-     - **Is the limit still there?** Find the sentence that the reason comes from, and copy its "some", "many", "usually" or "except".
+   - **Write them in plain files outside the repo,** one for each page, in any format your script reads, and let that small script build the pages. It starts from the page as it is now and writes only below the `***`, so the text above cannot be touched and no newer fix is lost.
+   - **Settle a short meaning once.** When several pages open a reason with the same words about a term, write those words first, beside that term's Definition. If they say that the languages in a macrolanguage share one code, and not that each has its own code too, every page repeats the mistake.
+   - **Check your own reasons before anybody else reads them,** as a separate pass. In pull request 103, 115 of 304 reasons were reworded after the review.
+
+     First read each reason alone, out of order:
+     - **Does it say how the term connects to this page's term?** As a reason for Line height on the Measure page, "the control that sets leading" is true, and says nothing about measure.
+     - **Does every word point at something in the reason, or at its term?** If not, put the thing itself in place of "it", "its own", "here", "too", "that one" or "the two": not "give each name its own", but "give each name its own tag". A comparison needs both sides, and a word the reader may not know needs a few plain ones.
      - **What would a team do that followed the words exactly?** Naming a font for each language sounds right, but in one list the first font wins for all of them.
-     - **Does it answer its group's question?** Read the label as a question. When a reason does not answer it, change the question or move the term.
+
+     Then read it beside its source, its label and its neighbours:
+     - **Is the limit still there?** Copy the "some", "many", "usually" or "except" of the sentence it comes from.
+     - **Does it answer its group's question?** If not, change the question or move the term.
      - **Does it make a point of its own?** When two terms on a page give the same reason or advice, keep it beside the one it fits best, and say something else beside the other.
+
+     Read every reason you changed once more, alone, because new words bring new mistakes.
    - **Test two pages before you write the rest.** Build them, and do steps 6 to 9 for those two first. From step 9, run only the first command, with those two pages; you still write the Backlinks for the whole cluster at the end. Then give a fresh agent the two tasks in step 16. When it needs a term that the page does not link, add that term to a group, with a reason.
    - **About tokens:** one token keeps its name, and a [theme](../design-terms/theme.md) for the language gives it another value. Never write that a script needs "its own token".
 6. **Write "Also called"** from `aliases`, `tool_names`, and the old section when there is one. Each name needs a link to somebody who uses it, and you have to open that page and see the name there. A page that the entry already cites will do. A name with no such page stays in `aliases` only. A name that the Definition explains still gets its line. When two groups use one name in different ways, say so in that line and link both.
@@ -78,7 +85,7 @@ Then run `python3 scripts/references.py --terms PAGE` on every page of the clust
     When a page outside the cluster fails because yours no longer links to it, add it to a group on your page, with a reason. Do not edit the other page.
     `check_glossary.py` may say how many links have no link back yet. Leave those, because converting the other page adds them.
 12. **Prove that nothing else changed.** `python3 scripts/references.py --above origin/main PAGE PAGE ...` compares the text above the `***` with `main`, and has to say 0 problems. If you rewrote that text in an earlier step, compare with the commit that finished it. Then read the diff. On entries outside the cluster, only Backlinks blocks have changed. Inside it, only the part below the `***` and the fields named here have changed.
-13. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, and does the term's page support it? Then it asks the five questions in step 5 again, because a writer reads what they meant to say. Do this for every page: on Thai script and Diacritic, six of 53 reasons had to be corrected.
+13. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, and does the term's page support it? Then it asks the six questions in step 5 again, because a writer reads what they meant to say. Do this for every page: on Thai script and Diacritic, six of 53 reasons had to be corrected.
     **Every reason that is reworded after this,** in any step, is read once by somebody new, beside the term's page. In the first cluster, the two most serious mistakes were late rewordings. The reviewer of the pull request can be that somebody for the last ones.
 14. **Update the state tables** in the [templates](entry-templates/README.md) for your kind of page.
 15. **Open the pull request.** Say in it: terms that were dropped, terms left out of a group, pages with no parent, and gaps, which are reasons that matter for a decision and that the term's own page does not say. AGENTS.md has the lines a description ends with.
@@ -102,5 +109,5 @@ If `main` has moved, merge it into your branch and run step 9's second command a
 | | |
 | --- | --- |
 | State | In use. Two clusters are converted with it |
-| Tried on | [Measure](../design-terms/typography/measure.md), from the oldest shape, and then [Autonym](../language-terms/linguistics/autonym.md), from the groups. Two fresh agents did it on scratch copies on 2026-12-26, one page each, and both ended with 0 problems. Then two whole clusters, the same day: the 60 pages of Writing systems & scripts, and the 21 pages of Language & linguistics, whose writer followed the version with the lessons of the first (pull requests 99 and 101). The steps above include what both writers learned. Nobody has followed the check of your own reasons in step 5 yet. The test in step 16 is a rule from Sam, 2026-12-26 |
+| Tried on | [Measure](../design-terms/typography/measure.md), from the oldest shape, and then [Autonym](../language-terms/linguistics/autonym.md), from the groups. Two fresh agents did it on scratch copies on 2026-12-26, one page each, and both ended with 0 problems. Then two whole clusters, the same day: the 60 pages of Writing systems & scripts, and the 21 pages of Language & linguistics, whose writer followed the version with the lessons of the first (pull requests 99 and 101). The steps above include what both writers learned. The check of your own reasons in step 5 was then tried on Measure, by a fresh agent on the same day. It changed 21 of 22 reasons, and the check was improved from what it found. The test in step 16 is a rule from Sam, 2026-12-26 |
 | Decided by | The steps are Claude's. The layout is Sam's; see [record 0037](../adr-decisions/0037-the-references-part-of-a-page.md) |

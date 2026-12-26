@@ -199,7 +199,7 @@ class Backlinks(unittest.TestCase):
 
     def test_write_refuses(self):
         for name, files, page, words in [
-            ("an older page", site(), M, "still one line"),
+            ("an older page", site(), M, "not in closed groups yet"),
             ("a broken block", bad("the block is never closed"), S, "not whole"),
             ("text after the block", bad("text after the block"), S, "text after its Backlinks"),
             ("a page that is not an entry", site(), "README.md", "not an entry"),

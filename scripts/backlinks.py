@@ -239,7 +239,7 @@ class Site:
         if not span:
             return None, "it has no \"Related terms and mentions\" section"
         if not is_newer(text):
-            return None, "its related terms are still one line. Write the groups first; see maintainer-docs/entry-templates/every-page.md"
+            return None, "its related terms are not in closed groups yet. Write the groups first; see maintainer-docs/entry-templates/every-page.md"
         old = block_span(text)
         part = masked(text)[slice(*span)]
         label = broken(text[slice(*span)])

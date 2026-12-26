@@ -173,6 +173,7 @@ A term that a table on the page links is in a group too.
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
 - **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. With many terms, add a group before one passes eight. Do not make a group for one leftover term if it fits another.
+- **There is no limit on the number of groups,** and each one has to help a reader. Sam, about the 13 on Language: "13 groups closed isn't too many if they are genuinely helpful. Thats why they are in collapsible." (2026-12-26)
 - **A term that the page links only to explain a word** goes in a group too, with how it is connected as its reason.
 - **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). That name is the `term` in the other page's frontmatter, which can differ from its heading. The groups keep the order you give them: put what a reader needs first at the top.
 - **A term is in one group,** the one it fits best.
@@ -185,7 +186,7 @@ A good reason helps somebody decide. It names what is easy to miss, or what chan
 An agent that helps a team take a design into code uses these lines to remember, in Sam's words, "all the little gotchas along the way" ([how people and agents use it](../how-the-glossary-works.md#how-people-and-agents-use-it)).
 
 1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. On the first try, four guessed reasons said something that the term's page does not say. Often that page says nothing about your term. Then write the reason from the text and sources of your own page.
-2. Check it with the five questions in [How to convert a cluster, step 5](../convert-a-cluster.md#for-each-page), for a single new reason too. Read it alone, because the terms are sorted and the line above can change.
+2. Check it with the six questions in [How to convert a cluster, step 5](../convert-a-cluster.md#for-each-page), for a single new reason too.
 3. When a reason matters for a decision and the term's own page does not say it, that is a gap on the other page ([record 0031](../../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md)). Put it in the pull request. Do not fix it there.
 4. Have a fresh reviewer compare every reason with the term's page. On Line height a reviewer had a better wording for 13 of 29.
 
