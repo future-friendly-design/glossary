@@ -35,11 +35,14 @@ Every other section is there only when it adds something, because "not every ent
 
 "Do and don't" and "In practice" do the same job, so a page has one or the other.
 Which one a kind of page uses is in its template.
+Guidance in any of these sections says what to do first, and why second.
+What a tool cannot do is a reason, and never the advice itself.
 Before you add a new kind of section, search the glossary for one that already does that job.
 
 ## Definition
 
 - The first sentence names the term, stands on its own and can be quoted. `summary` in the frontmatter is the same sentence, word for word.
+- Settle first what kind of term it is, from sources in its own field: a typography term, a CSS property, a tool's setting? Line height first opened as a CSS property.
 - It says what kind of thing the term is, not only what it looks like or does. A nukta is "a dot-shaped mark", not "a dot".
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
