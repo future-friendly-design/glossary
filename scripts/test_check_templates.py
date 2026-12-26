@@ -54,6 +54,11 @@ class Templates(unittest.TestCase):
         self.assertIn("too high", found("standard-term", page))
         self.assertEqual(found("standard-term", ["## Definition", WHY, "***", "### Also called", *END]), "")
 
+    def test_newer_references(self):
+        page = ["## Definition", WHY, "***", "## References", END[0], "### Further learning", "## Cited sources"]
+        self.assertEqual(found("typography-term", page), "")
+        self.assertIn('no "### Sources"', found("typography-term", page[:-1]))
+
     def test_left_alone(self):
         self.assertEqual(found("standard-term", ["## Key terms"], "entry_type: overview"), "")
         self.assertEqual(found("own-subject", ["## Definition"], "summary: Entry in progress."), "")

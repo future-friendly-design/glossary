@@ -251,6 +251,23 @@ class Backlinks(unittest.TestCase):
             self.assertIn(f"{S}: ", out)
             self.assertIn("entries and", out, "it reached the end")
 
+    def test_groups_in_closed_blocks(self):
+        groups = ("<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>\n\n"
+                  "<details>\n\n<summary>To space it: how? (1)</summary>\n\n* [Kerning](../../design-terms/type/kerning.md): one pair\n\n</details>")
+        good = change(GROUPS, groups)
+        good[S] = good[S].replace("### Further reading", "### Further learning").replace("### Sources", "## Cited sources")
+        self.assertEqual(run(good, check_glossary)[0], 0, run(good, check_glossary)[1])
+        self.assertEqual(run(good, backlinks, S)[2], good)
+        stale = {**good, S: good[S].replace("Backlinks: 3", "Backlinks: 9")}
+        self.assertEqual(run(stale, check_glossary)[0], 1)
+        self.assertEqual(run(stale, backlinks, S)[2], good)
+        for old, new in (("</details>\n\n<details>\n\n<summary>To space", "<details>\n\n<summary>To space"),
+                         ("adds a mark\n\n</details>", "adds a mark"), ("<summary>To mark it: what is added? (1)</summary>", "To mark it")):
+            broken = {**good, S: good[S].replace(old, new, 1)}
+            self.assertNotEqual(broken, good)
+            self.assertIn("not whole", run(broken, check_glossary)[1], old)
+        self.assertIn('add the section \'### Sources\'', run({**good, S: good[S].replace("## Cited sources", "## Other")}, check_glossary)[1])
+
     def test_a_name_that_does_not_parse(self):
         for name, shown in (("2026-02-31", "2026-02-31"), ('""', "mark"), ('"open', '"open')):
             self.assertEqual(backlinks.term(M, f"---\nterm: {name}\n---\n"), shown)

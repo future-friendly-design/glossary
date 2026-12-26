@@ -164,7 +164,9 @@ class Site:
             return [f"{page}: add its Backlinks; {fix}"] if expected else []
         tags = [len(re.findall(tag, part, re.I)) for tag in (r"<details\b", r"</details>", r"<summary>", r"</summary>")]
         m = BLOCK.search(part)
-        if tags != [1, 1, 1, 1] or not m:
+        # The groups of terms can be closed blocks too, each one whole and none inside another
+        whole = len(set(tags)) == 1 and len(re.findall(r"<details\b(?:(?!<details\b).)*?</details>", part, re.S | re.I)) == tags[0]
+        if not whole or not m or len(re.findall(r"<summary>\s*Backlinks\b", part, re.I)) != 1:
             return [f"{page}: its Backlinks block is not whole. It needs one <details>, one <summary> that starts "
                     f"with \"Backlinks:\", and one </details>, in that order; {fix}"]
         if masked(text)[start:end][m.start():m.end()] != text[start:end][m.start():m.end()]:
@@ -223,7 +225,7 @@ class Site:
         old = block_span(text)
         part = masked(text)[slice(*span)]
         tags = [len(re.findall(tag, part, re.I)) for tag in (r"<details\b", r"</details>")]
-        if tags != ([1, 1] if old else [0, 0]):
+        if tags[0] != tags[1] or len(re.findall(r"<summary>\s*Backlinks\b", part, re.I)) != bool(old):
             return None, "its <details> block is not whole. Repair or delete it by hand first"
         if old and text[old[1]:span[1]].replace("&#x20;", "").strip():
             return None, "there is text after its Backlinks. Move that text above the block first"
