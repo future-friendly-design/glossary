@@ -61,8 +61,8 @@ For scripts with tall marks, start higher than you would for English. Google's [
 
 | Do | Don't |
 | --- | --- |
-| Test each language with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
-| Check headings as well as paragraphs, because their lines are often tighter. | Fix the paragraphs and stop there. |
+| Test the line height in each language, with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
+| Check the line height of headings as well as paragraphs, because the lines of a heading are often tighter. | Fix the paragraphs and stop there. |
 
 ### Common mistake
 
