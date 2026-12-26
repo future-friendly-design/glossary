@@ -24,6 +24,7 @@ further_reading:
   - title: "GlottoScope (Glottolog)"
     url: https://glottolog.org/langdoc/status
     type: resource
+child_of: endangered-language
 contrasts_with:
   - unesco-endangerment-scale
 license: CC-BY-4.0

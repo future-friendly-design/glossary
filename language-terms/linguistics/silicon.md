@@ -17,6 +17,7 @@ related:
   - font-coverage
   - cldr
   - sil
+  - language
 status: voice-passed
 updated: 2026-12-26
 contributors:
@@ -28,6 +29,7 @@ further_reading:
   - title: Digitally-disadvantaged languages (Internet Policy Review)
     url: https://policyreview.info/glossary/digitally-disadvantaged-languages
     type: authority
+child_of: language
 license: CC-BY-4.0
 tags:
   - language-linguistics
