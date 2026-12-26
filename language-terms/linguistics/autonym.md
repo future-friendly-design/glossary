@@ -47,23 +47,23 @@ An autonym is also called an endonym. A United Nations glossary uses that word f
 
 ### Why it matters in design systems
 
-An autonym, the name that people use for their own language, is a small part of a larger system. Zoom out, and it is connected to everything in a [design system](../../design-terms/design-system.md) that has to show the name, sort it or read it aloud. This matters most when names in several languages meet in one place, such as the language picker, the menu that changes the language of a website or an app.
+An autonym, the name that people use for their own language, is a small part of a product in many languages. Zoom out, and it is connected to everything in a [design system](../../design-terms/design-system.md) that has to show the name of a language to a user, sort it or read it aloud. This matters most when the names of several languages meet in one place, such as the language picker, the menu that changes the language of a website or an app.
 
 Somebody on a team might say, "The language picker is already built, so adding Japanese is just one more word in the list!"
 
-It's true that the autonym is one word and stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the word brings its own writing with it.
+It's true that the autonym is one word and stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But it also brings the writing of its language into the picker.
 
-The autonym decides which [script](../writing-systems-and-scripts/script.md), and which letters of that script, the picker has to show. Those decide whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has them, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
+The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Those symbols decide whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
 
-The language of the name is just as important. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code, tells software which language the name is in, so that it can be shown and read aloud correctly.<sup>9</sup> The rules for sorting the list are called [collation](../../programming-terms/internationalization-and-localization/collation.md), and there is no simple answer for a list in many languages.<sup>10</sup>
+The language of the name is just as important as its script. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code, tells software which language the name is in, so that it can be shown and read aloud correctly.<sup>9</sup> The rules for sorting the list are called [collation](../../programming-terms/internationalization-and-localization/collation.md), and there is no simple answer for a list in many languages.<sup>10</sup>
 
-When these parts work together, somebody who cannot read the rest of the page can still find their own language and choose it.
+When the font, the layout and the code all fit the name, somebody who cannot read the rest of the page can still find their own language and choose it.
 
 #### Examples
 
-A website in Finnish adds Japanese. If the picker says `japani`,<sup>11</sup> a reader has to know the Finnish word. With `日本語`, they only have to know their own language. But a font chosen for Finnish may not have these shapes, and Japanese needs more height than Latin text,<sup>12</sup> so the rows may have to grow.
+A website in Finnish adds Japanese. If the picker says `japani`,<sup>11</sup> a Japanese reader has to know the Finnish word. With `日本語`, they only have to know their own language. But a font chosen for Finnish may not have these symbols, and Japanese needs more height than Latin text,<sup>12</sup> so the rows may have to grow.
 
-Then it adds German and Czech. `Deutsch` uses letters the font already has, so little changes except its language tag and its place in the list. `čeština` is in Latin letters too, but some Latin fonts do not have its accented letters.<sup>13</sup>
+Then the website adds German and Czech. `Deutsch` uses letters the font already has, so little changes except its language tag and its place in the list. `čeština` is in Latin letters too, but some Latin fonts do not have its accented letters.<sup>13</sup>
 
 ### Do and don't
 
