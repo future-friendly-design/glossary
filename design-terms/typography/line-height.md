@@ -111,8 +111,8 @@ If another way suits your team, use it.
 
 <summary>To make text readable for everyone: what do readers need? (2)</summary>
 
-* [Readability](readability.md): lines too close together are hard to read, and lines too far apart stop looking like one paragraph
 * [Accessibility](../design-systems/accessibility.md): some readers raise the line height to 1.5 times the font size, and no content can be lost when they do
+* [Readability](readability.md): lines too close together are hard to read, and lines too far apart stop looking like one paragraph
 
 </details>
 
@@ -120,13 +120,13 @@ If another way suits your team, use it.
 
 <summary>To support more languages and scripts: what changes when you add one? (8)</summary>
 
-* [Language](../../language-terms/linguistics/language.md): two languages can need different line heights, even in the same script
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): in some scripts, letters and marks reach further up and down than in Latin
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters reach further than Latin ones, and its marks add more height
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height chosen for English can be too tight
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks reach well beyond Latin letters, so it needs more space between lines
-* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): a translation can be taller, not only longer
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): lines can sit further apart when part of the text is shown in another font
+* [Language](../../language-terms/linguistics/language.md): two languages can need different line heights, even in the same script
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height chosen for English can be too tight
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): in some scripts, letters and marks reach further up and down than in Latin
+* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): a translation can be taller, not only longer
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks reach well beyond Latin letters, so it needs more space between lines
 * [Vertical text](../../terms/vertical-text.md): each line is a column, so line height sets its width and not its height
 
 </details>
@@ -135,13 +135,13 @@ If another way suits your team, use it.
 
 <summary>To see what reaches past the line: how far up and down does text go, and from where? (7)</summary>
 
-* [Baseline](baseline.md): the invisible line that letters sit on. Line height is usually measured from one to the next
 * [Ascender](ascender.md): reaches up, towards the line above
+* [Baseline](baseline.md): the invisible line that letters sit on. Line height is usually measured from one to the next
 * [Descender](descender.md): reaches down, towards the line below
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): two can stack on one letter, so the line needs more room
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that can add height above or below a letter, and can be cut off
-* [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): can sit on top of another mark, as in Vietnamese
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): two can stack on one letter, so the line needs more room
 * [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): puts symbols above and below each other, so the tallest stack sets the room you need
+* [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): can sit on top of another mark, as in Vietnamese
 
 </details>
 
@@ -149,9 +149,9 @@ If another way suits your team, use it.
 
 <summary>To choose or change a font: will the old line height still fit? (3)</summary>
 
-* [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two numbers in a font file that say how much room the font needs
 * [Font](../../programming-terms/fonts/font.md): each file stores how much room it needs
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two numbers in a font that say how much room that is
+* [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height
 
 </details>
 
@@ -159,12 +159,12 @@ If another way suits your team, use it.
 
 <summary>To save it and use it again: where does the value live, and what uses it? (6)</summary>
 
+* [Component](../component.md): a button, a field or a row may need to grow taller when line height goes up
+* [Composite token](../design-tokens/composite-token.md): holds line height together with the other text settings
 * [Design system](../design-system.md): text is in almost every part of a product, so one decision about line height reaches far
 * [Design token](../design-token.md): saves line height once, for design tools and code to share
-* [Composite token](../design-tokens/composite-token.md): holds line height together with the other text settings
 * [Text style](../design-systems/text-style.md): saves line height in Figma, with the font and the size. Choose a percentage, not pixels
 * [Theme](../theme.md): can give the same token a different line height for each language
-* [Component](../component.md): a button, a field or a row may need to grow taller when line height goes up
 
 </details>
 
@@ -173,8 +173,8 @@ If another way suits your team, use it.
 <summary>To space text well: which other spacing words will you meet? (3)</summary>
 
 * [Leading](leading.md): an older word for it, which can also mean only the extra space between lines
-* [Vertical trim](vertical-trim.md): removes the extra space above and below text, so that the label in a button can look centred
 * [Measure](measure.md): how long a line runs, and longer lines need more space between them
+* [Vertical trim](vertical-trim.md): removes the extra space above and below text, so that the label in a button can look centred
 
 </details>
 
