@@ -5,7 +5,7 @@ aliases:
   - language variety
 level: foundational
 depth: deep
-summary: A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.
+summary: A dialect is a variety, or form, of a language that one group of people uses, such as people from the same region, age group or social class.
 related:
   - language
   - macrolanguage
@@ -36,7 +36,7 @@ tags:
 
 ## Definition
 
-A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.<sup>1</sup>
+A dialect is a variety, or form, of a language that one group of people uses, such as people from the same region, age group or social class.<sup>1</sup>
 
 For example, British English, Canadian English and American English are three dialects of English, and each has smaller dialects within it. People often confuse Canadian English with the other two, because it shares some spellings with each of them:
 
@@ -106,7 +106,30 @@ If another way suits your team, use it. What helps with any of them is that the 
 
 ### Related terms and mentions
 
-[Architecture decision record](../../design-terms/architecture-decision-record.md) · [Autonym](autonym.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Phoneme](phoneme.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To tell it apart from similar terms** (is it a dialect, a language or a group of languages?): [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Language family](language-family.md)
+* **To label it in code** (is there a code for it?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [ISO 639-3](iso-639-3.md) · [Glottolog](glottolog.md)
+* **To choose a spelling and write down why** (which dialect do you write in?): [Orthography](../writing-systems-and-scripts/orthography.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Architecture decision record](../../design-terms/architecture-decision-record.md)
+* **To build speech features** (which sounds change?): [Phoneme](phoneme.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Dialect</summary>
+
+**Language & linguistic terms (7):** [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md)
+
+**Writing systems & script terms (2):** [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (4):** [Architecture decision record](../../design-terms/architecture-decision-record.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+
+**Internationalization & localization terms (2):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+</details>
 
 ### Further reading
 
