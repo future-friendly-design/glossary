@@ -54,20 +54,21 @@ Not every language that came from contact is a creole. Michif is the official la
 
 ### Why it matters in design systems
 
-When we look at how a creole is connected to other parts of a [design system](../../design-terms/design-system.md), the relationships are strongest when a product has to reach people in the language they grew up with, such as a health service, a school website or an emergency alert. For example:
+A creole is a language of its own, even though most of its words come from another one. For a [design system](../../design-terms/design-system.md), it matters most when a product has to reach people in the language they grew up with, such as a health service, a school website or an emergency alert.
 
-* **The language picker.** The language list of the United States Environmental Protection Agency shows `Français` and `Kreyòl ayisyen` as two separate choices.<sup>14</sup> The second is the [autonym](autonym.md) of Haitian Creole, its name in the language itself.
-* **Language tags.** A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) is the short code that says which language a text is in. Haitian Creole is `ht`.<sup>15</sup> The tag `fr-HT` means something else: `fr` is French and `HT` is Haiti, so it labels French as used in Haiti.
-* **Translated text.** A creole needs its own [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, so that its translated text can be stored and shown separately. Somebody still has to write that text.
-* **Spelling and fonts.** Haitian Creole has had an official [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language, since 1979, and it is based on sounds.<sup>16</sup> The shared language data called [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) lists `è` and `ò` among its letters,<sup>17</sup> so check that every [font](../../programming-terms/fonts/font.md) and weight you use has them.
+A website that has French does not have Haitian Creole yet. The language list of the United States Environmental Protection Agency shows `Français` and `Kreyòl ayisyen` as two separate choices.<sup>14</sup> The second is the [autonym](autonym.md) of Haitian Creole, its name in the language itself. Behind that second choice, the text needs a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) of its own, the short code that says which language a text is in. Haitian Creole is `ht`.<sup>15</sup> The tag `fr-HT` means something else: French as used in Haiti. The translated text also needs its own [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, so that the text can be stored and shown separately.
+
+The new text brings its own spelling. Haitian Creole has had an official [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language, since 1979, and it is based on sounds.<sup>16</sup> The spelling decides which letters the text needs, and the shared language data called [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) lists `è` and `ò` among them.<sup>17</sup> So every [font](../../programming-terms/fonts/font.md) and weight has to be checked again, even if the font already worked for French.
+
+When the picker, the language tag and the font all treat a creole as its own language, people can find it and read it.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Label Haitian Creole text as `ht`. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires the main language of a page to be in the code at Level A,<sup>18</sup> and the language of each passage at Level AA, with a few exceptions such as proper names.<sup>19</sup> | Label it as French. A screen reader, software that reads a page aloud, uses the label to load its pronunciation rules,<sup>20</sup> so it may read Haitian Creole as if it were French. |
+| Give a creole its own language tag, such as `ht` for Haitian Creole. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires the main language of a page to be in the code at Level A,<sup>18</sup> and the language of each passage at Level AA, with a few exceptions such as proper names.<sup>19</sup> | Label Haitian Creole as French. A screen reader, software that reads a page aloud, uses the label to load its pronunciation rules,<sup>20</sup> so it may read Haitian Creole as if it were French. |
 | List a creole under the name its speakers use. This is advice. | Put it under another language in the picker, as if it were a version of that language. |
-| Use the official spelling where there is one, and ask speakers to review it. This is advice. | Make up spellings from the rules of its lexifier. |
+| Use the official spelling of the creole where there is one, and ask speakers to review it. This is advice. | Make up spellings from the rules of its lexifier. |
 
 ### Common mistake
 
