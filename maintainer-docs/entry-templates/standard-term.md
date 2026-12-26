@@ -5,7 +5,7 @@ For every term that does not have a kind of its own: fonts, internationalization
 [CONTRIBUTING.md, "Entry format"](../../CONTRIBUTING.md#entry-format) holds the full format to copy, with the frontmatter.
 This file adds what each section is for here. Read [every-page.md](every-page.md) for the parts that all pages share.
 
-**Pages to copy:** [Code point](../../programming-terms/text-in-software/code-point.md) and [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) for `core`; [Script](../../language-terms/writing-systems-and-scripts/script.md) and [Character encoding](../../programming-terms/text-in-software/character-encoding.md) for `deep`.
+**Pages to copy:** [Code point](../../programming-terms/text-in-software/code-point.md) and [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) for `core`; [Character encoding](../../programming-terms/text-in-software/character-encoding.md) for `deep`.
 
 ## Headings, in order
 
@@ -34,6 +34,6 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: Example became optional when the Definition already shows the case, because most pages show it there |
-| Older shape | None known in the middle sections. All pages of this kind have the older Related terms list |
-| Differs | [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) has In practice without a Common mistake. It is one of the pages Sam wrote, so it stays as it is |
+| Older shape | All pages of this kind have the older Related terms list |
+| Differs | [Script](../../language-terms/writing-systems-and-scripts/script.md), [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) and [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) have their examples inside "Why it matters", under a `####` heading. [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) has In practice without a Common mistake. Sam wrote these pages, so they stay as they are |
 | Open | Whether "In practice" becomes "Do and don't" here too; see [typography-term.md](typography-term.md) |

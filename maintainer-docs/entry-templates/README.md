@@ -27,16 +27,20 @@ In Writing systems & scripts, only the pages about one script or a family of scr
 A design token or design system page that is directly in `design-terms/` still counts as one of Sam's own subjects.
 [Typography](../../terms/typography.md) and [Vertical text](../../terms/vertical-text.md), in `terms/`, are standard terms.
 
-## When a template changes
+## How a template changes
 
-Templates change as the sections shape each other.
-Try a new shape on one or two real pages first, and settle it before you change the rest (proposed by Claude).
+Sam decides what a template is: adding, removing or renaming a section, and what each one is for.
+Whoever makes the change keeps the file up to date, in the same pull request.
+Claude proposed these steps, and Sam decided on 2026-12-26 ("Ok, that sounds good").
 
-1. Change the template file, in the same pull request as the first page that uses the new shape.
-2. Update its state block: what changed, why, and which pages still have the older shape.
-3. Change the row above if the state or the page to copy is different.
-4. If the standard format changed, change "Entry format" in [CONTRIBUTING.md](../../CONTRIBUTING.md) too.
-5. When a real alternative was turned down, write a decision record.
+1. Something does not work on a real page. Usually Sam finds it while reading, or a test does.
+2. Whoever is working on that topic tries the new idea on one page.
+3. Sam approves it, changes it or drops it.
+4. The same pull request updates the template file and its state block, with the reason. If the change affects other topics, note it on their templates too. If the standard format changed, change "Entry format" in [CONTRIBUTING.md](../../CONTRIBUTING.md) as well.
+5. An independent reviewer checks that the page and its template match.
+6. The older pages are listed in the state block, and are changed when their topic is next reviewed.
+
+When a real alternative was turned down, write a decision record too.
 
 When you write a brief for an agent, link the template and do not list its sections from memory.
 On 2026-12-26 a brief written from memory left out "Future friendly approach", which 78 pages use.

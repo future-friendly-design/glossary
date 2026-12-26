@@ -127,8 +127,9 @@ This page is part of [Name of the section](./).
 
 **The older shape,** on every other page: one line with every term the page mentions, its related terms and every page that links to it, in A to Z order, joined by " · ", with the section's landing page last.
 
-Sam chose the groups and the closed Backlinks on 2026-12-26: "It then turns into something useful a person or agent could use to understand how something is related and go learn more."
-The wording of the labels is Claude's proposal, and she agreed to test it.
+Sam chose the groups on 2026-12-26: "It then turns into something useful a person or agent could use to understand how something is related and go learn more."
+A separate list of Backlinks, and closing long lists, were her ideas too.
+One block for all of them, and the wording of the labels, are Claude's choices.
 On the pages in Writing systems & scripts, which Sam wrote, only this section may change, and she sees the group labels first.
 
 ## Further reading and Sources

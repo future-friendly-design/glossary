@@ -81,7 +81,7 @@ Three columns: `| Rule or feature | How it works in {Script} | Design systems |`
 - Sort the rows A to Z by the words in the first column, and link each name.
 - Every cell in the last column says something. A row that changes nothing in the design work belongs in the profile table.
 - Each fact is in one cell only. Other cells point to it, as in "see OpenType above". To test this, correct one fact: it should take one edit.
-- Number the claims in reading order, from the Definition through both tables. When you add or move a row, renumber the claims and the Sources list.
+- Number the claims in reading order, from the Definition through both tables. When you add or move a row, renumber the claims and the Sources list. For a simple script, the OpenType and Text shaping cells usually need no source.
 - Show a feature that can be seen, with the real letters, such as كَتَبَ beside كتب, and not only in words.
 
 **Rows on every script page.** They are there even when the answer is "not required", so that a missing row never looks like something nobody checked.
@@ -91,7 +91,7 @@ Three columns: `| Rule or feature | How it works in {Script} | Design systems |`
 | Bidirectional text | On left-to-right scripts too, and never "not applicable": a line becomes bidirectional when a right-to-left name is placed in it. The design cell says that the inserted text needs the Unicode bidirectional algorithm, and to isolate content you do not control. The source for left-to-right scripts is the abstract of [UAX #9](https://www.unicode.org/reports/tr9/): "This annex describes specifications for the positioning of characters in text containing characters flowing from right to left, such as Arabic or Hebrew" |
 | Complex text layout | Only the signal, "Not required" or "Yes, shaping required", and a pointer to the OpenType and Text shaping rows |
 | Font (open source) | A free font that covers the script, usually from the Noto project, and a reminder to check every language you support |
-| OpenType | The font's side: which features the font file must hold. For a simple script, standard features and no required shaping. For a complex one, the script's real features, looked up for that script and given a source. Never copy one script's list to another, and never list right-to-left order as an OpenType feature |
+| OpenType | The font's side: which features the font file must hold. For a simple script, standard features and no required shaping. For a complex one, the script's real features, looked up for that script in Microsoft's script development documents, the Unicode chapter or [r12a](https://r12a.github.io/scripts/), and given a source. Never copy one script's list to another, and never list right-to-left order as an OpenType feature |
 | Text direction | The direction, linked to its own page. For a right-to-left script, this row holds mirroring: start and end in place of left and right, and which icons flip. Say that not everything flips, such as charts and media controls. Mirroring comes from the direction of the script, not from bidirectional text |
 | Text shaping | The software's side. A correct font is needed and is not enough: a tool that places glyphs without shaping shows the script wrong, so test in real design tools. For a simple script, "Not required", because any tool shows it with the font |
 | Unicode block | Each block, linked to its own chart, and a real note on font coverage |

@@ -13,8 +13,8 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `### Why it matters in design systems` | Every one |
 | `### Example` or `### Examples` | Only when it adds something the Definition does not show |
 | `### Also called` | Only when the term has another name |
+| `### Do and don't`, here, or `### In practice`, after Common mistake | Only when there is guidance to give. Which one is open; see below |
 | `### Common mistake` | Only when there is a real one |
-| `### In practice` or `### Do and don't` | Only when there is guidance to give. Which one is open; see below |
 | `***` | Every one |
 | `### Related terms and mentions` | Every one |
 | `### Further reading` | Every one |
@@ -57,5 +57,5 @@ Line height is being rewritten with "Do and don't". When it is merged, update th
 | Last changed | 2026-12-26: "In typography, ...", the example at the top, and short bullets, because the example came too late and the text was hard to get into |
 | In the current shape | Ascender, Descender |
 | Older shape | All 17 open with "In typography", and 15 still need the rest: Baseline, Cap height, Figure styles, Kerning, Leading, Legibility, Letter spacing, Line height, Measure, Readability, Script (typeface), Small caps, Tracking, Vertical trim, x-height |
-| Open | "Do and don't" or "In practice", above. Whether these pages get "Future friendly approach to ..." where Sam has taught the topic: Claude recommends yes, and she has not answered |
+| Open | "Do and don't" or "In practice", above. Whether these pages get "Future friendly approach to ..." where Sam has taught the topic: Claude recommends yes, and it is not decided |
 | Decided by | Sam asked for the opening and the example at the top on Ascender. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |

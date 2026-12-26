@@ -13,6 +13,7 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `### Why it matters in design systems` | Every one |
 | `### Do and don't` | Leave out when it would add nothing |
 | `### Common mistake` | Leave out when there is no real one |
+| `### Trace a language's requirements` | Language only |
 | `### Example` | Only when the points and the table do not already show the case |
 | `### Future friendly approach to ...` | Only where Sam has her own way to share. The title ends with the topic |
 | `***` | Every one |
@@ -21,6 +22,7 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `### Sources` | Every one |
 
 There is no In practice. "Do and don't" takes its place.
+No page here has "Also called" yet. If one needs it, put it just before Common mistake, as on a standard term (proposed).
 Here Example comes after Common mistake. On a [standard term](standard-term.md) it comes before.
 
 ## What is particular to this kind
@@ -30,7 +32,7 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 - **Do and don't:** a short table with two columns, Do and Don't. A line above or below it says whether the rows are advice or a requirement from a standard, and which row is which.
 - **Common mistake:** one, or two when each is real and different.
 - **Future friendly approach to ...:** follows the same rules as in [Sam's own subjects](own-subject.md) and [record 0028](../../adr-decisions/0028-our-own-approach-has-its-own-section.md). Here "Do and don't" and "Example" stay where they are.
-- A page can have one section of its own when readers need it. On Language it is "Trace a language's requirements", after Common mistake.
+- A page can have one section of its own when readers need it, as Language does. Add a row for it above.
 - The page is `deep` when it has a Common mistake, and `core` when it does not.
 - There are no pages for single languages.
 
@@ -43,4 +45,4 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
 | Older Related terms list | Every page except Language |
 | With an Example section | [Endangered language](../../language-terms/linguistics/endangered-language.md) |
-| Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. The bullets, the table and the order are Claude's proposals. She has not read all the pages yet |
+| Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. The bullets, the table and the order are Claude's proposals |

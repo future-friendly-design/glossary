@@ -54,6 +54,6 @@ What does not carry over is in the Definition, in the last column of Members, an
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | Before the decision records began. It follows the second version of the template for one script |
+| Last changed | 2026-07-07: the first version, made from the template for one script |
 | Older shape | None. Both pages match. Both have the older Related terms list |
 | Before you edit | Sam wrote the pages in this section. Suggest a change to her, and do not edit them |
