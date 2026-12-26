@@ -4,7 +4,7 @@ slug: kerning
 aliases: []
 level: intermediate
 depth: deep
-summary: In typography, kerning is the adjustment of the space between two specific glyphs so the pair looks evenly spaced.
+summary: In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.
 related:
   - tracking
   - leading
@@ -38,7 +38,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), kerning is the adjustment of the space between two specific glyphs so the pair looks evenly spaced.<sup>1</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit. A font can also adjust three or more glyphs together.<sup>2</sup>
+In [typography](../../terms/typography.md), kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.<sup>1</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit. A font can also adjust three or more glyphs together.<sup>2</sup>
 
 The adjustment normally comes with the font, the file that holds the shapes software uses to show text. The type designer finds the pairs that sit badly together and records how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>3</sup> Kerning is not the same as [tracking](tracking.md), which changes the space between all the letters in a piece of text by one amount, or [letter spacing](letter-spacing.md), the name that design tools and CSS, the code that styles web pages, give the control for tracking.<sup>4</sup>
 

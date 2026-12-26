@@ -56,7 +56,7 @@ Kerning adjusts one pair of letters. Tracking adjusts a whole run of text by the
 
 [**Kerning**](kerning.md)
 
-In typography, kerning is the adjustment of the space between two specific glyphs so the pair looks evenly spaced.
+In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.
 
 [**Tracking**](tracking.md)
 
@@ -82,7 +82,7 @@ In typography, line height is the property in CSS and design tools that sets how
 
 [**Vertical trim**](vertical-trim.md)
 
-In typography, vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at a chosen edge of the letters, such as the cap height or the baseline.
+In typography, vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.
 
 [**Measure**](measure.md)
 
@@ -110,7 +110,7 @@ Some typefaces come with extra designs for particular jobs, and one whole catego
 
 [**Small caps**](small-caps.md)
 
-In typography, small caps are glyphs shaped like capital letters and designed to blend with lowercase text, usually a little taller than the x-height.
+In typography, small caps are glyphs shaped like capital letters and designed to sit well beside lowercase letters.
 
 [**Figure styles**](figure-styles.md)
 

@@ -11,6 +11,7 @@ related:
   - baseline
   - x-height
   - leading
+  - ascent-and-descent
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-26
@@ -28,6 +29,7 @@ further_reading:
     type: resource
 child_of: typography
 contrasts_with:
+  - ascent-and-descent
   - ascender
 license: CC-BY-4.0
 tags:
@@ -54,13 +56,13 @@ Write the word `page` on lined paper, and the tails of the `p` and the `g` cross
 * **Spacing around text.** [Vertical trim](vertical-trim.md) removes the extra room above and below the text. In CSS, the code that styles web pages, the bottom of a trimmed text box can sit on the baseline.<sup>5</sup> Descenders then hang below the box, so the same padding looks tighter under `page` than under `HELLO`.
 * **Support for more than one script.** Descenders in the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) reach much further from the baseline than they do in the Latin script.<sup>6</sup> Test the line height with words your product really shows, in every [script](../../language-terms/writing-systems-and-scripts/script.md) it supports.
 
-In a font file, "descender" is also the name of a number, and it is written as a negative value.<sup>7</sup> It tells software how much room to leave below the baseline, and CSS calls it the descent. It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>8</sup> In fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), that are made for both horizontal and [vertical text](../../terms/vertical-text.md), the number marks the bottom of the box each glyph is designed in, not the reach of a tail.<sup>9</sup>
+In a font file, "descender" is also the name of a number, and it is written as a negative value.<sup>7</sup> It tells software how much room to leave below the baseline, and CSS calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>8</sup> In fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), that are made for both horizontal and [vertical text](../../terms/vertical-text.md), the number marks the bottom of the box each glyph is designed in, not the reach of a tail.<sup>9</sup>
 
 ***
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design system](../design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text style](../design-systems/text-style.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
+[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design system](../design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text style](../design-systems/text-style.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
 
 ### Further reading
 

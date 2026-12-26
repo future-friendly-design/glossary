@@ -39,9 +39,9 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup>
+In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that letters are lined up on.
 
-It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, stores it as a number.<sup>3</sup> The [baseline](baseline.md) is the invisible line that letters are lined up on. Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
+It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, stores it as a number.<sup>3</sup> Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
 
 A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for a character. An [ascender](ascender.md) is the part of a glyph, such as the top of an h, that rises above the x-height. A [descender](descender.md) is the part of a glyph, such as the tail of a p, that drops below the baseline. The [cap height](cap-height.md) is the matching measurement for capital letters.
 
@@ -49,7 +49,7 @@ A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for 
 
 Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. Nothing is wrong with the size field. A font size measures an imaginary box around each letter, not the letter you see.<sup>5</sup> What fills that box differs from one typeface to the next, and a typeface with a large x-height looks much bigger than a typeface with a small x-height at the same size.<sup>6</sup>
 
-Looking bigger is only part of it. The size of the lowercase letters does more than the size of the capitals to decide a font's [legibility](legibility.md), how easily a reader can tell one letter from another, especially at small font sizes.<sup>7</sup> A very large x-height can work against this in text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), because the accents have less room.<sup>8</sup> So x-height is worth checking when you choose a typeface for captions, labels and other small text.
+Looking bigger is only part of it. The size of the lowercase letters does more than the size of the capitals to decide a font's [legibility](legibility.md), how easily a reader can see and recognise characters, and tell one from another, especially at small font sizes.<sup>7</sup> A very large x-height can work against this in text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), because the accents have less room.<sup>8</sup> So x-height is worth checking when you choose a typeface for captions, labels and other small text.
 
 All of this holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md), where the height of the lowercase compared with the capitals is one of the things that decides legibility.<sup>9</sup> A script with a single case has no lowercase x to take the height from. For Chinese, Japanese and Korean text, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), CSS, the code that styles web pages, offers a different measurement, which is the space taken up by one full [character](../../programming-terms/text-in-software/character.md), 水 ("water"). In [vertical text](../../terms/vertical-text.md), that space is the character's height.<sup>10</sup>
 

@@ -195,6 +195,7 @@
 ## Programming Terms
 
 * [Font terms](programming-terms/fonts/README.md)
+  * [Ascent and descent](programming-terms/fonts/ascent-and-descent.md)
   * [Fallback font](programming-terms/fonts/fallback-font.md)
   * [Faux bold](programming-terms/fonts/faux-bold.md)
   * [Faux italic](programming-terms/fonts/faux-italic.md)

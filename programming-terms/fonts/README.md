@@ -70,6 +70,10 @@ Beyond the shapes themselves, a font carries the instructions that text shaping 
 
 OpenType is a font file format, and it is the most widely used one.
 
+[**Ascent and descent**](ascent-and-descent.md)
+
+Ascent and descent are two measurements in a font that tell software how much room to leave above and below the baseline.
+
 [**OpenType features**](opentype-features.md)
 
 OpenType features are named groups of instructions inside a font file, each one telling software how to swap or place the font's glyphs for one purpose.

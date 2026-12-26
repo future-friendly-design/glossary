@@ -6,7 +6,7 @@ aliases:
   - leading-trim
 level: advanced
 depth: deep
-summary: In typography, vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at a chosen edge of the letters, such as the cap height or the baseline.
+summary: In typography, vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.
 tool_names:
   figma: Vertical trim
   css: text-box-trim
@@ -39,7 +39,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at a chosen edge of the letters, such as the cap height or the baseline.<sup>1</sup> The [cap height](cap-height.md) is the height of the capital letters, and the [baseline](baseline.md) is the invisible line that letters are lined up on.
+In [typography](../../terms/typography.md), vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.<sup>1</sup> The [cap height](cap-height.md) is the height of the capital letters, and the [baseline](baseline.md) is the invisible line that letters are lined up on.
 
 A text box is normally taller than the letters inside it, for two reasons. The [font](../../programming-terms/fonts/font.md), the file that holds the letter shapes, sets aside a height big enough for all of its [characters](../../programming-terms/text-in-software/character.md), from the tallest to the lowest.<sup>2</sup> And [line height](line-height.md), the setting for how much room each line gets, adds space above and below the letters, which CSS calls [leading](leading.md). Both kinds of space can be trimmed.<sup>3</sup> The trim is taken from above the first line and below the last line of the text,<sup>4</sup> so the lines in between stay the same distance apart.
 

@@ -40,7 +40,7 @@ In [typography](../../terms/typography.md), readability is how comfortably a rea
 
 A block of text is a paragraph or more, which means several lines that follow one another. Readability comes from how that block is set. The size of the type and the spacing around it are part of it.<sup>2</sup> So is the length of each line, called the [measure](measure.md).<sup>3</sup> The spacing has its own names. The space between lines is the [leading](leading.md), set with the [line height](line-height.md) control. The space added evenly between letters is [tracking](tracking.md), set with the [letter spacing](letter-spacing.md) control.
 
-Readability is a different question from [legibility](legibility.md), which is how easily a reader can tell one [character](../../programming-terms/text-in-software/character.md) apart from another. Every character in a paragraph can be clear, and the paragraph can still be tiring to read.
+Readability is a different question from [legibility](legibility.md), which is how easily a reader can see and recognise [characters](../../programming-terms/text-in-software/character.md), and tell one from another. Every character in a paragraph can be clear, and the paragraph can still be tiring to read.
 
 The word also has a second meaning, used in writing and content work. There, readability measures how complex the words and sentences are, and it is usually reported as a reading level.<sup>4</sup> Formulas such as Flesch-Kincaid give the score.<sup>5</sup> That meaning is about the wording. This entry is about how the text is set.
 
