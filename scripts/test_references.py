@@ -154,6 +154,10 @@ class References(unittest.TestCase):
             code, out, _ = run(change("the space in one pair", reason), check_glossary)
             self.assertEqual(code, 0, (reason, out))
 
+    def test_a_source_that_quotes_a_tag(self):
+        code, out, _ = run(change("1. None", '1. "The \\<details> element"'), check_glossary)
+        self.assertEqual(code, 0, out)
+
     def test_a_term_that_only_a_reason_links(self):
         files = change(PAGE[PAGE.index("<details>\n\n<summary>To read"):PAGE.index("<details>\n\n<summary>Backlinks")], "")
         files[S] = files[S].replace("the space in one pair", f"as in [text]({TEXT})")

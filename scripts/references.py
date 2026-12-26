@@ -133,7 +133,7 @@ def problems(page, data, entries, paths):
     for name, part in zip(PARTS[2:], re.split(r"^## Cited sources\b.*$", end, maxsplit=1, flags=re.M)):
         if not part.strip():
             fails.append(f"{page}: there is nothing under \"{name}\"")
-        elif re.search(r"</?(?:details|summary)\b", part, re.I):
+        elif re.search(r"(?<!\\)</?(?:details|summary)\b", part, re.I):
             fails.append(f"{page}: move the closed block under \"{name}\" to \"Related terms and mentions\"")
 
     # Parent
