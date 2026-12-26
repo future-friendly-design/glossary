@@ -38,7 +38,7 @@ In [typography](../../terms/typography.md), line height is how much space each l
 
 For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the font size.<sup>2</sup> Raise it to `2` and each line gets 32px. The letters stay the same size, and the lines sit further apart.
 
-An older word is [leading](leading.md), from the strips of lead that printers put between lines of metal type.<sup>3</sup> Traditionally, leading is only the extra space between the lines, without the text.<sup>4</sup>
+An older word is [leading](leading.md), from the strips of lead that printers put between lines of metal type.<sup>3</sup> It can mean only the extra space between the lines, without the text.<sup>4</sup>
 
 ### Why it matters in design systems
 
@@ -52,7 +52,7 @@ Line height decides how much room text gets, and text is in almost every part of
 | [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of symbols used for writing, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup><sup>9</sup> |
 | [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font file stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md). A new typeface, or a different font file, may no longer fit the old line height. |
 | [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
-| [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, line height can change with the language, the screen size or the [density](../design-tokens/density.md), which is how tightly the interface is packed. |
+| [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, line height can follow the font size on every screen, and a theme can change it for a language or a [density](../design-tokens/density.md), which is how tightly the interface is packed. |
 
 If you need a number to start from, Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) sets 16px text at `1.5` for English,<sup>10</sup> and at about `1.69` for Arabic, Hindi, Thai and Vietnamese.<sup>11</sup> Your font may need more or less.
 
@@ -79,13 +79,13 @@ Figma: Line height · CSS, the code that styles web pages: `line-height`. Also l
 
 _Draft. This section is waiting for Sam Gordashko's yes, and is not published until she gives it._
 
-**Work out the percentage, so that you never need a fixed value.** Here is how, for 14px text:
+**Work out the percentage, so that you never need a fixed value.** Here is how, for a 14px button label:
 
-1. **Choose the line you want to see,** in whole, even pixels, so that text lines up on a 2px grid. For 14px text, try 18px.
+1. **Choose the line you want to see,** in whole, even pixels, so that text lines up on a 2px grid. For a 14px label, try 18px.
 2. **Divide it by the font size.** 18 ÷ 14 is 1.28571 and more. Round up to four decimals, `1.2858`, because a number that is a little too small can make a browser draw the line a fraction short.
 3. **Save the result, not the pixels.** Use `1.2858` in the token and the code, and `128.58%` in the Figma text style.
 
-If a style has two font sizes, one for mobile and one for desktop, look for one percentage that gives whole, even pixels at both. At `125%`, 56px text gets a 70px line and 88px text gets 110px. For headings, start at `120%` or more, so that accents do not touch the line above.
+If a style has two font sizes, one for mobile and one for desktop, look for one percentage that gives whole, even pixels at both. At `125%`, 32px text gets a 40px line and 48px text gets 60px. For headings, start at `120%` or more, so that accents are less likely to touch the line above.
 
 ***
 
@@ -95,7 +95,7 @@ The table under "Why it matters in design systems" links to what line height con
 
 * **To space text well** (what else works together with line height?): [Leading](leading.md) · [Vertical trim](vertical-trim.md) · [Measure](measure.md)
 * **To see what reaches past the line** (how far up and down does text go, and from where?): [Baseline](baseline.md) · [Ascender](ascender.md) · [Descender](descender.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md)
-* **To save it and switch it** (where does the value live, and what can change it?): [Text style](../design-systems/text-style.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Composite token](../design-tokens/composite-token.md)
+* **To save it** (where does the value live?): [Text style](../design-systems/text-style.md) · [Composite token](../design-tokens/composite-token.md)
 * **To plan for other languages** (what else changes when you add one?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Vertical text](../../terms/vertical-text.md)
 
 This page is part of [Typography](./).
