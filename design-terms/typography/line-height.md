@@ -77,15 +77,23 @@ Figma: Line height · CSS, the code that styles web pages: `line-height`. Also l
 
 ### Future friendly approach to line height
 
-_Draft. This section is waiting for Sam Gordashko's yes, and is not published until she gives it._
+**Work out a percentage, so that you never need a fixed number of pixels.** This is how Future Friendly UI, Sam Gordashko's design system, does it for these [kinds of text](../design-systems/text-style.md). First choose the line height in pixels. Then save it as a percentage in Figma, and as a number with no unit in the token and the code.
 
-**Work out the percentage, so that you never need a fixed value.** Here is how, for a 14px button label:
+| Kind of text | How the line height is chosen | Example | In Figma | Why |
+| --- | --- | --- | --- | --- |
+| `label`, such as a button | Font size plus 4px | 14px text, 18px line | `128.58%` | It is one or two lines, so it needs less space than a paragraph |
+| `body`, in the interface | About 1.33 times the font size, rounded up to an even pixel | 16px text, 22px line | `137.5%` | Short text, such as a note or a message, reads well with less space |
+| `body`, for long reading | 1.5 times the font size | 16px text, 24px line | `150%` | An article may need more space between lines |
+| `statement`, a heading | Font size plus 8px, and at least 120% of the font size | 24px text, 32px line | `133.34%` | Below 120%, accents can touch the line above |
+| `display`, very large text | At least 120% of the font size, and usually more if the font's accents need it | 88px text, 110px line | `125%` | Accents reach high, and large headlines go onto a second line on small screens |
 
-1. **Choose the line you want to see,** in whole, even pixels, so that text lines up on a 2px grid. For a 14px label, try 18px.
-2. **Divide it by the font size.** 18 ÷ 14 is 1.28571 and more. Round up to four decimals, `1.2858`, because a number that is a little too small can make a browser draw the line a fraction short.
-3. **Save the result, not the pixels.** Use `1.2858` in the token and the code, and `128.58%` in the Figma text style.
+To work out your own:
 
-If a style has two font sizes, one for mobile and one for desktop, look for one percentage that gives whole, even pixels at both. At `125%`, 32px text gets a 40px line and 48px text gets 60px. For headings, start at `120%` or more, so that accents are less likely to touch the line above.
+1. **Divide the line by the font size.** 18 ÷ 14 is 1.285714, and the digits continue.
+2. **Round up to four decimals,** `1.2858`, which is `128.58%`. A number that is a little too small can make a browser draw the line a fraction short.
+3. **Check every size the style uses.** One percentage has to give whole, even pixels on mobile and on desktop, so that buttons and rows line up on a 2px grid. At `120%`, 40px text gets a 48px line, and 50px text gets 60px.
+
+If another way suits your team, use it.
 
 ***
 
