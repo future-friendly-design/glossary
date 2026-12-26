@@ -131,12 +131,14 @@ Anyone can write an issue, a pull request, a page, a comment in a file, or a pag
 Follow [maintainer-docs/contribution-process.md](maintainer-docs/contribution-process.md), and change it in the same pull request when a step changes.
 It and `adr-decisions/` are in the repo but not on the site: never list them in `SUMMARY.md`; see [adr-decisions/0016](adr-decisions/0016-maintainer-docs-in-the-repo-not-on-the-site.md).
 
-## Decisions and follow-ups (maintainers and their agents)
-End the description of every pull request you open from a branch in this repo with these two lines; a check fails without them:
+## Decisions, follow-ups and reading list (maintainers and their agents)
+End the description of every pull request you open from a branch in this repo with these lines; a check fails without them.
+The third is needed only when you add or change an entry:
 
 ```
 Decisions: 0024
 Follow-ups: in Linear
+Maintainer review: in Linear
 ```
 
 - **Decisions:** the numbers of the records in `adr-decisions/` that this adds or changes, or `none`.
@@ -145,11 +147,16 @@ Follow-ups: in Linear
   If nobody has decided yet, its status is Proposed; never write a suggestion, or your reading of someone's words, as their decision.
 - **Follow-ups:** put work that is left over in the glossary's Linear project first, then write only `in Linear`; or give a GitHub issue such as `#12`, or `none`.
   Leave ticket numbers and private details out, because the repo is public.
+- **Maintainer review:** the pages the maintainer still has to read are checklists in the glossary's Linear project, one for each section, assigned to them.
+  Before you open the pull request, add a line there for every new entry, and make the checklist if the section has none; then write `in Linear`.
+  When you change the wording of an entry, add it too, or clear its tick and say in a few words what changed.
+  Write `none` only when no entry is new and the wording is the same, such as a change to links, sources or frontmatter other than `summary`.
+  Never tick a page for the maintainer; see [adr-decisions/0033](adr-decisions/0033-the-record-of-what-the-maintainer-has-read-is-in-each-entry.md).
 - Read the notes the check prints: they name records that may be out of date because a file they describe has changed.
   Update such a record in the same pull request, with a dated note.
 - Do not make a check fail on GitHub on purpose, because a failed run started from a maintainer's account can email them, and they cannot tell a test from a real problem.
   (Sam asked to be told which failures are intentional; not making them at all is Claude's proposal.)
-  Try a failure on your own computer instead; for the description check, run `PR_BODY="..." python3 scripts/check_records.py --pull-request`.
+  Try a failure on your own computer instead; for the description check, commit first, then run `PR_BODY="..." python3 scripts/check_records.py --pull-request --compare $(git merge-base origin/main HEAD)`.
   If a run does fail, say so in your report: what failed, whether it was on purpose, whether it is fixed, and whether its email can be deleted or needs action.
 - Run `python3 scripts/check_records.py` after changing a record; see [adr-decisions/0024](adr-decisions/0024-check-decision-records-and-follow-ups.md).
 

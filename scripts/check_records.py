@@ -23,6 +23,11 @@ and fails if one of these two lines is missing. GitHub asks this only of maintai
 
     Decisions: 0024                 (the records added or changed, or "none")
     Follow-ups: in Linear           (or issue numbers such as #12, or "none")
+
+With --compare as well, a pull request that adds or changes an entry needs a third line. A new entry
+has to be on the maintainer's reading list; "none" is only for a change that leaves the wording alone:
+
+    Maintainer review: in Linear    (or "none")
 """
 import argparse
 import datetime
@@ -153,6 +158,38 @@ def check_description(body, numbers):
     return fails
 
 
+def changed_entries(compare):
+    """(added, changed): the entries a change since COMMIT adds, and those it edits. A pure move is neither."""
+    diff = git("-c", "core.quotepath=off", "diff", "--name-status", "-M", compare)
+    if diff.returncode:
+        sys.exit(f"git could not compare with {compare}: {diff.stderr.strip()}")
+    added, changed = [], []
+    for line in diff.stdout.splitlines():
+        kind, *paths = line.split("\t")
+        path = paths[-1]
+        if kind in ("D", "R100") or not path.endswith(".md") or path.endswith("README.md") or not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as f:
+            top = re.match(r"---\n(.*?)\n---\n", f.read().replace("\r\n", "\n"), re.S)
+        if top and re.search(r"^status:", top[1], re.M):  # only entries have a status in their frontmatter
+            (added if kind == "A" else changed).append(path)
+    return added, changed
+
+
+def check_review(body, added, changed):
+    """New and reworded entries go on the list of pages the maintainer still has to read."""
+    if not added and not changed:
+        return []
+    value = line_value(body, "Maintainer review").lower()
+    if value == "in linear" or (value == "none" and not added):
+        return []
+    if added:
+        return [f"this adds {', '.join(added)}: put each new entry on the maintainer's reading list in Linear, "
+                "then give the description a line that says only: Maintainer review: in Linear"]
+    return ["this changes entries, so the description needs a line \"Maintainer review:\" saying only: in Linear, "
+            "when a reworded page is on the maintainer's reading list, or none, when the wording is the same"]
+
+
 def main():
     parser = argparse.ArgumentParser(description="Check the decision records and the pull request's description.")
     parser.add_argument("--compare", metavar="COMMIT", help="note records that a change since COMMIT may have made out of date")
@@ -165,11 +202,14 @@ def main():
         diff = git("diff", "--name-only", args.compare)
         if diff.returncode:
             sys.exit(f"git could not compare with {args.compare}: {diff.stderr.strip()}")
-        for note in outdated_notes(names, set(diff.stdout.splitlines())):
+        # The pull request check runs on its own as well, and would print every note twice
+        for note in () if args.pull_request else outdated_notes(names, set(diff.stdout.splitlines())):
             print(f"::notice::{note}" if os.environ.get("GITHUB_ACTIONS") else f"note: {note}")
     if args.pull_request:
         numbers = {os.path.basename(p)[:4] for p in glob.glob(f"{FOLDER}/[0-9]*.md")}
         fails += check_description(os.environ.get("PR_BODY", ""), numbers)
+        if args.compare:
+            fails += check_review(os.environ.get("PR_BODY", ""), *changed_entries(args.compare))
     for line in fails:
         print("PROBLEM:", line)
     print(f"decision records checked, {len(fails)} problems")

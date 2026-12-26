@@ -25,6 +25,33 @@ def desc(body):
     return "\n".join(c.check_description(body, {"0024"}))
 
 
+def review(body, added=(), changed=()):
+    return "\n".join(c.check_review(body, list(added), list(changed)))
+
+
+def entries():
+    """changed_entries() in a small repo with one new entry, one edited, one only moved, and pages that are not entries."""
+    entry, here = "---\nterm: X\nstatus: drafted\n---\n\n# X\n" + "text\n" * 20, os.getcwd()
+    with tempfile.TemporaryDirectory() as d:
+        os.chdir(d)
+        try:
+            def commit(files):
+                for path, text in files.items():
+                    with open(path, "w", encoding="utf-8") as f:
+                        f.write(text)
+                c.git("add", "-A")
+                done = c.git("-c", "user.name=t", "-c", "user.email=t@example.com", "-c", "commit.gpgsign=false", "commit", "-qm", "x")
+                assert done.returncode == 0, done.stderr
+            c.git("init", "-q")
+            commit({"edited.md": entry, "old.md": entry + "moved\n", "notes.md": "# Notes\n"})
+            os.rename("old.md", "moved.md")
+            commit({"edited.md": entry + "more\n", "new.md": entry + "new\n" * 30, "notes.md": "# More\n", "README.md": entry})
+            return c.changed_entries("HEAD^1")
+        finally:
+            os.chdir(here)
+
+
+FOUND, EXPECTED = entries(), (["new.md"], ["edited.md"])
 CASES = [  # what is tested, the result, words expected in it ("" means no problem)
     ("two good records", problems(), ""),
     ("not in the list", problems(index="- [0002. Two](0002-two.md)\n"), "list \"- [0001. A thing]"),
@@ -57,6 +84,14 @@ CASES = [  # what is tested, the result, words expected in it ("" means no probl
     ("only in a comment", desc("<!-- Decisions: none\nFollow-ups: none -->"), "\"Decisions:\""),
     ("an example above the real lines", desc("```\nDecisions: 0099\n```\nDecisions: 0024\nFollow-ups: none"), ""),
     ("vague follow-ups", "\n".join(c.check_description("Decisions: none\nFollow-ups: later", set())), "should say only"),
+    ("new entry, on the list", review("Maintainer review: in Linear", added=["a.md"]), ""),
+    ("new entry, no line", review("Decisions: none", added=["a.md"]), "this adds a.md"),
+    ("new entry, none", review("Maintainer review: none", added=["a.md"], changed=["b.md"]), "this adds a.md"),
+    ("changed entry, none", review("**Maintainer review:** none", changed=["b.md"]), ""),
+    ("changed entry, no line", review("", changed=["b.md"]), "\"Maintainer review:\""),
+    ("changed entry, vague", review("Maintainer review: later", changed=["b.md"]), "\"Maintainer review:\""),
+    ("no entry touched", review(""), ""),
+    ("which files count as entries", "" if FOUND == EXPECTED else f"found {FOUND}", ""),
     ("a named file changed", "\n".join(c.outdated_notes({"a/0001.md": {"x.py"}}, {"x.py"})), "a/0001.md"),
     ("changed together", "\n".join(c.outdated_notes({"a/0001.md": {"x.py"}}, {"x.py", "a/0001.md"})), ""),
 ]

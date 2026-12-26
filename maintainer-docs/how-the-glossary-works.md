@@ -57,6 +57,7 @@ Running a test question before and after is proposed.
 4. **Check both ends.** Does the text on each related page say what the relationship is? Where two pages only mention each other, the list at the bottom is enough. Put the map in the pull request.
 5. **Ask again.** Run the same question, compare, and update the results on this page.
 6. **Feed back.** If the round changed a page shape, or taught us something about another section, update this page in the same pull request.
+7. **Hand over.** Put every new or reworded page on the maintainer's reading list; AGENTS.md says how, under "Decisions, follow-ups and reading list".
 
 **The limit:** do not "bloat every term with all the information".
 Point to the path; do not copy the page.
