@@ -84,7 +84,7 @@ How soon we aim to reply is not decided yet, so do not promise a time.
 
 An issue only describes a change; a pull request makes it.
 A maintainer, or whoever takes on a `help wanted` issue, edits or writes the entry as `CONTRIBUTING.md` describes and opens a pull request.
-A maintainer ends its description with the "Decisions" and "Follow-ups" lines described in [AGENTS.md](../AGENTS.md).
+A maintainer ends its description with the "Decisions", "Follow-ups" and "Maintainer review" lines described in [AGENTS.md](../AGENTS.md).
 Write `Closes #` and the issue's number in it, so that the issue closes when it merges.
 Then it goes through step 5 like any other.
 
@@ -117,6 +117,7 @@ A person makes this decision, never a script or an AI tool.
 3. Merge the pull request into `main`. GitBook updates the site from `main`.
 4. Open the page on the site and check that the change shows.
 5. Tell the person, if you can reach them, with a link to the page. Check that the issue is closed.
+6. If the change adds or rewords an entry, put the page on the maintainer's reading list; AGENTS.md says how. The check asks only maintainers for this, so a contributor's pull request does not remind you.
 
 ### 8. Look back
 
