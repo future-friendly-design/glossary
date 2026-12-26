@@ -61,14 +61,15 @@ If you need a number to start from, Google's [Material 3](https://m3.material.io
 | Do | Don't |
 | --- | --- |
 | Test each language with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
-| Save line height so that it follows the font size: a percentage in a Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>12</sup> | Save it in pixels, in a text style or a [variable](../figma-variable.md). When the font size changes, the line height stays the same. |
 | Check headings as well as paragraphs, because their lines are often tighter. | Fix the paragraphs and stop there. |
 
 ### Also called
 
-Figma: Line height · CSS, the code that styles web pages: `line-height`. Also line spacing.<sup>13</sup>
+Figma: Line height · CSS, the code that styles web pages: `line-height`. Also line spacing.<sup>12</sup>
 
 ### Common mistake
+
+**Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>13</sup>
 
 **Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>14</sup> Raise the line height, and let buttons, rows and fields grow taller with their text.
 
@@ -78,11 +79,13 @@ Figma: Line height · CSS, the code that styles web pages: `line-height`. Also l
 
 _Draft. This section is waiting for Sam Gordashko's yes, and is not published until she gives it._
 
-**Save line height as a percentage in the text style.** It follows the font size, and one value works on mobile and desktop. A few things to try:
+**Work out the percentage, so that you never need a fixed value.** Here is how, for 14px text:
 
-* **Give each text size one line height,** and use it for every weight.
-* **Choose a percentage that gives a whole, even number of pixels.** For example, 125% of 16px is 20px. Buttons and rows then line up on a 2px grid.
-* **Leave room for accents in headings.** Start at 120% or more, because at 100% the accents can touch the line above.
+1. **Choose the line you want to see,** in whole, even pixels, so that text lines up on a 2px grid. For 14px text, try 18px.
+2. **Divide it by the font size.** 18 ÷ 14 is 1.28571 and more. Round up to four decimals, `1.2858`, because a number that is a little too small can make a browser draw the line a fraction short.
+3. **Save the result, not the pixels.** Use `1.2858` in the token and the code, and `128.58%` in the Figma text style.
+
+If a style has two font sizes, one for mobile and one for desktop, look for one percentage that gives whole, even pixels at both. At `125%`, 56px text gets a 70px line and 88px text gets 110px. For headings, start at `120%` or more, so that accents do not touch the line above.
 
 ***
 
@@ -140,7 +143,7 @@ This page is part of [Typography](./).
 9. "the ascenders and descenders of Arabic letters tend to travel further from the baseline that is usual in Latin script text" - Arabic, Modern Standard orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
 10. The token `md.ref.typeface.body-large.line-height` is 24, with the language height set to small, and `md.sys.typescale.body-large.size` is 16. Languages in the Latin script are in that group, except Vietnamese - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
 11. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-12. "using a unitless value ensures that the line height will scale proportionately" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
-13. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+12. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+13. "using a unitless value ensures that the line height will scale proportionately" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
 14. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
 15. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
