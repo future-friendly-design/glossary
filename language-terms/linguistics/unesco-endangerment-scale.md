@@ -58,11 +58,11 @@ To look up the level a language was given in 2010, use the [UNESCO Atlas of the 
 
 The six levels of the UNESCO endangerment scale, from safe to extinct, turn up in products, on maps, in filters and in plans. They matter most to a [design system](../../design-terms/design-system.md) when you show a language's status to people, or when you use a level to help decide what to build.
 
-A level that is stored in your data becomes something people see. On a label [component](../../design-terms/component.md), "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The First Peoples' Cultural Council in British Columbia used "sleeping" for the pentl’ach language when it had no active speakers.<sup>5</sup>
+A level that is stored in your data can become something people see. On a label [component](../../design-terms/component.md), "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The First Peoples' Cultural Council in British Columbia used "sleeping" for the pentl’ach language when it had no active speakers.<sup>5</sup>
 
 On a map, the level becomes a colour, as it does in the Atlas.<sup>6</sup> Somebody who cannot tell two of the colours apart cannot tell the levels apart either, unless the map shows them in another way too.
 
-In a filter, the level decides which languages are shown together, and that goes wrong when two scales are mixed. Catalogues do not all use the same one. [Glottolog](glottolog.md), a free catalogue, sorts languages with labels such as threatened, shifting and nearly extinct. Some of its ratings came from the Atlas.<sup>7</sup> If your [source of truth](../../design-terms/source-of-truth.md), the place your team trusts for its data, stores only the label, without the name of its scale, it can mix two scales, so the filter can compare languages that were not measured in the same way.
+In a filter, the level decides which languages are shown together. But catalogues do not all use the same scale. [Glottolog](glottolog.md), a free catalogue, sorts languages with labels such as threatened, shifting and nearly extinct. Some of its ratings came from the Atlas.<sup>7</sup> If your [source of truth](../../design-terms/source-of-truth.md), the place your team trusts for its data, stores a label without the name of its scale, two scales can mix, so the filter can group languages that were not measured in the same way.
 
 ### Do and don't
 

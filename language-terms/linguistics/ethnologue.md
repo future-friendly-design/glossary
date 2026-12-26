@@ -57,7 +57,7 @@ A number of speakers can put a language on the team's list. The language then le
 
 The code can go wrong too, because two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> The code for a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter than the code in Ethnologue.
 
-A number from Ethnologue also gets old, because a new edition comes out every year. Some of the information may need a paid subscription. In October 2019, SIL, which publishes Ethnologue, announced that people without one would see only limited information on each page.<sup>5</sup> So a number in your [documentation](../../design-terms/design-systems/documentation.md) needs its edition and year beside it, or it will be hard to check later.
+A number from Ethnologue can also change, because a new edition comes out every year. So a number in your [documentation](../../design-terms/design-systems/documentation.md) needs its edition and year beside it, or it will be hard to check later. Some of the information may need a paid subscription. In October 2019, SIL, which publishes Ethnologue, announced that people without one would see only limited information on each page.<sup>5</sup> Check what is free today.
 
 ### Do and don't
 
