@@ -4,7 +4,7 @@ slug: ascender
 aliases: []
 level: foundational
 depth: core
-summary: In typography, an ascender is the part of a glyph that rises above the height of the short letters around it, such as the tall stem of the letter h.
+summary: In typography, an ascender is the part of a glyph that rises above the x-height, which is the height of short lowercase letters such as x.
 related:
   - descender
   - x-height
@@ -20,7 +20,7 @@ further_reading:
     url: https://learn.microsoft.com/en-us/typography/opentype/spec/os2
     type: code
   - title: Typography terms and definitions (Monotype)
-    url: https://www.monotype.com/resources/studio/typography-terms
+    url: https://www.monotype.com/resources/expertise/typography-terms-and-definitions
     type: authority
   - title: Ascenders & descenders (Google Fonts Knowledge)
     url: https://fonts.google.com/knowledge/glossary/ascenders_descenders
@@ -34,23 +34,23 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), an ascender is the part of a glyph that rises above the height of the short letters around it, such as the tall stem of the letter h.<sup>1</sup>
+In [typography](../../terms/typography.md), an ascender is the part of a glyph that rises above the x-height, which is the height of short lowercase letters such as x.<sup>1</sup>
 
-Look at the word `bold`. The `b`, the `l` and the `d` each have a stem that stands taller than the `o`. Those stems are ascenders.
+Look at the word `bold`. The `b`, the `l` and the `d` each have a tall stroke that rises above the `o`. The part of each stroke above the `o` is an ascender.
 
-A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit. The height of the short lowercase letters, such as `o` and `x`, is called the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters rest on.
+A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit. The height of the `o` in `bold` is the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters rest on.
 
-Letters are not the only characters with ascenders. Some fonts hold digits that are designed to look like lowercase letters, a [figure style](figure-styles.md) called oldstyle. In most typefaces that have them, the 6 and the 8 have ascenders.<sup>2</sup>
+The word is mostly used for lowercase letters.<sup>2</sup> Capital letters have a measurement of their own, the [cap height](cap-height.md). Digits can have ascenders too. Some fonts hold digits that are designed to look like lowercase letters, a [figure style](figure-styles.md) called oldstyle, and in most typefaces the oldstyle 6 and 8 have ascenders.<sup>3</sup>
 
 ### Why it matters in design systems
 
-Type two lines of text and pull them closer together. Sooner or later, the ascenders in the second line touch the descenders in the first. Ascenders need room, and a [design system](../design-system.md) decides how much room they get.
+Type two lines of text and pull them closer together. At some point, the ascenders in the second line touch the descenders in the first. Ascenders need room, and a [design system](../design-system.md) decides how much room they get.
 
-* **Line height.** The [line height](line-height.md) you save in a [text style](../design-systems/text-style.md) sets how much space there is between the lines. If ascenders touch the descenders above them, the line height is too tight.<sup>3</sup>
-* **Spacing around text.** A text box includes room for ascenders above the letters. That room can make a button label look off-centre, even when the padding is equal. [Vertical trim](vertical-trim.md) removes the extra space.<sup>4</sup>
-* **Support for more than one script.** Ascenders in the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) reach much further from the baseline than they do in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>5</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask someone who reads the [script](../../language-terms/writing-systems-and-scripts/script.md).
+* **Line height.** The [line height](line-height.md) you save in a [text style](../design-systems/text-style.md) sets how much space each line gets. If ascenders touch the descenders above them, the line height is too tight.<sup>4</sup>
+* **Spacing around text.** A text box is tall enough for every character in the font, ascenders included.<sup>5</sup> That extra room can make a button label look off-centre, even when the padding is equal. [Vertical trim](vertical-trim.md) removes it.<sup>6</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
+* **Support for more than one script.** The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) has no lowercase letters,<sup>7</sup> but its letters have ascenders too, and they reach much further from the baseline than ascenders in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask someone who reads the [script](../../language-terms/writing-systems-and-scripts/script.md).
 
-Developers also use the word "ascender" for a number stored in the font file. The number tells software how much room to leave above the baseline. It describes the font as a whole, so it does not have to match the ascender of any one glyph.<sup>6</sup> Each font has its own number, which is why text can move up or down in its box when you change the [typeface](../../programming-terms/fonts/typeface.md).
+In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells software how much room to leave above the baseline. It belongs to the whole font, so it does not have to match the ascender of any one glyph.<sup>10</sup> Fonts store different numbers, so text can sit higher or lower in its box after you change the [typeface](../../programming-terms/fonts/typeface.md).
 
 ***
 
@@ -61,14 +61,18 @@ Developers also use the word "ascender" for a number stored in the font file. Th
 ### Further reading
 
 * Code & specs: [OS/2 and Windows metrics table (OpenType specification, Microsoft Learn)](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
-* Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/studio/typography-terms)
+* Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 * Resource library: [Ascenders & descenders (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
 
 ### Sources
 
 1. "An ascender is an upward part of a letterform (often a vertical stroke) that extends above the x-height and usually above the cap height, such as the stem of a lowercase b or d" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
-2. "In most typefaces, the old-style figures 3, 4, 5, 7, 9 have descenders, while the 6 and 8 have ascenders" - Manual: Numerals, type.today [https://type.today/en/journal/numerals](https://type.today/en/journal/numerals)
-3. "In paragraph text, the interplay between the descenders of one line with the ascenders of the line below can be a good indicator of an appropriate line height setting. If they touch, the line height is too tight" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
-4. "Use vertical trim to remove the extra space above and below text" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-5. "Arabic ascenders and descenders extend much further than those of the Latin script" - Text Layout Requirements for the Arabic Script, W3C Group Draft Note, 2 October 2025 [https://www.w3.org/TR/2025/DNOTE-alreq-20251002/](https://www.w3.org/TR/2025/DNOTE-alreq-20251002/)
-6. "Note that these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+2. "Any part in a lowercase letter that extends above the x-height" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
+3. "In most typefaces, the old-style figures 3, 4, 5, 7, 9 have descenders, while the 6 and 8 have ascenders" - Manual: Numerals, type.today [https://type.today/en/journal/numerals](https://type.today/en/journal/numerals)
+4. "In paragraph text, the interplay between the descenders of one line with the ascenders of the line below can be a good indicator of an appropriate line height setting. If they touch, the line height is too tight" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
+5. "In digital font files, the height contains all characters, including capital letters, ascenders, descenders, etc" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
+6. "Use vertical trim to remove the extra space above and below text" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+7. "There is no case distinction" - Arabic orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+8. "Arabic ascenders and descenders extend much further than those of the Latin script" - Text Layout Requirements for the Arabic Script, W3C Group Draft Note, 2 October 2025 [https://www.w3.org/TR/2025/DNOTE-alreq-20251002/](https://www.w3.org/TR/2025/DNOTE-alreq-20251002/)
+9. "The typographic ascender for this font" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
+10. "Note that these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

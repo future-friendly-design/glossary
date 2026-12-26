@@ -42,7 +42,7 @@ The x-height is the height of a typeface's lowercase letters without ascenders o
 
 [**Ascender**](ascender.md)
 
-In typography, an ascender is the part of a glyph that rises above the height of the short letters around it, such as the tall stem of the letter h.
+In typography, an ascender is the part of a glyph that rises above the x-height, which is the height of short lowercase letters such as x.
 
 [**Descender**](descender.md)
 
