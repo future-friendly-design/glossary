@@ -125,6 +125,7 @@ BAD = [
     ("a link to another site", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) · [Noto](https://noto.test)"), "not a link to an entry"),
     ("a link as a section's name", change("**Scripts (1):**", "**[Buy](https://evil.test) (1):**"), "does not start with a section"),
     ("an address as a section's name", change("**Scripts (1):**", "**https://evil.test (1):**"), "does not start with a section"),
+    ("a bare address as a section's name", change("**Scripts (1):**", "**evil.test (1):**"), "does not start with a section"),
     ("code beside a link", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) `typed`"), "hold code"),
     ("a code block", change("</details>", "```\ntyped\n```\n\n</details>"), "hold code"),
     ("a wrong name", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Glyph](mark.md)"), "calls itself 'Mark'"),
@@ -266,7 +267,32 @@ class Backlinks(unittest.TestCase):
             broken = {**good, S: good[S].replace(old, new, 1)}
             self.assertNotEqual(broken, good)
             self.assertIn("not whole", run(broken, check_glossary)[1], old)
-        self.assertIn('add the section \'### Sources\'', run({**good, S: good[S].replace("## Cited sources", "## Other")}, check_glossary)[1])
+        self.assertIn('add the section \'## Cited sources\'', run({**good, S: good[S].replace("## Cited sources", "## Other")}, check_glossary)[1])
+
+    def test_closed_groups_and_no_page_that_links_here(self):
+        """Such a page needs no Backlinks, and the check must not ask for any."""
+        files = site()
+        files[M] = entry("mark", "Part of writing.", "[Scripts](./)")
+        files[K] = entry("kerning", "Space.", "[Type](./)")
+        files[T] = files[T].replace("See [script](../language-terms/scripts/script.md).", "Nothing.")
+        files[S] = entry("script", "A script.", "<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>")
+        files[M] = files[M].replace("[Scripts](./)", "<details>\n\n<summary>Backlinks: 1 page that links to Mark</summary>\n\n**Scripts (1):** [Script](script.md)\n\n</details>")
+        code, out, _ = run(files, check_glossary)
+        self.assertEqual(code, 0, out)
+        self.assertEqual(run(files, backlinks, S)[2], files)
+        owed = {**files, K: files[K].replace("Space.", "Space in a [script](../../language-terms/scripts/script.md).")}
+        self.assertIn(f"{S}: add its Backlinks", run(owed, check_glossary)[1])
+
+    def test_the_message_names_the_block_that_is_broken(self):
+        group = "<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>"
+        good = change(GROUPS, group)
+        for old, new in ((group, group.replace("\n\n</details>", "")), (group, group.replace("<details>\n\n", "")),
+                         (group, group.replace("<details>\n\n<summary>To mark it: what is added? (1)</summary>", "<summary>To mark it: what is added? (1)</summary>\n\n<details>"))):
+            out = run({**good, S: good[S].replace(old, new)}, check_glossary)[1]
+            self.assertIn("is not whole: To mark it: what is added? (1)", out)
+            self.assertNotIn("its Backlinks block is not whole", out)
+        out = run({**good, S: good[S].replace("[Text](../../terms/text.md)\n\n</details>", "[Text](../../terms/text.md)")}, check_glossary)[1]
+        self.assertIn("its Backlinks block is not whole", out)
 
     def test_a_name_that_does_not_parse(self):
         for name, shown in (("2026-02-31", "2026-02-31"), ('""', "mark"), ('"open', '"open')):

@@ -6,6 +6,11 @@
 > Revision note (2026-12-26): on a page with the newer shape, the link back is in its Backlinks block, which a script writes.
 > A link inside a Backlinks block is not itself a link that needs one back; see [0036](0036-groups-of-related-terms-and-a-backlinks-block.md).
 
+> Revision note (2026-12-26, later): the rule is the same, and one case can wait.
+> When a page with the References layout ([0037](0037-the-references-part-of-a-page.md)) links a page that still has the older list, the check counts the missing link back in a reminder and does not fail.
+> Converting that other page adds it, because a script writes the Backlinks.
+> This is Claude's choice. It lets one writer convert a cluster without editing pages that belong to another writer, or to Sam.
+
 ### What we learned:
 When one entry links to another, the second lists the first under "Related terms and mentions".
 A passing mention counts, not only a close relationship.

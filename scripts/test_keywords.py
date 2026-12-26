@@ -25,7 +25,7 @@ class Keywords(unittest.TestCase):
     def test_wanted(self):
         self.assertEqual(k.wanted({"term": "Line height", "aliases": ["line spacing"], "tool_names": {"figma": "Line height", "css": "line-height"}}), ["line spacing"])
         self.assertEqual(k.wanted({"term": "Spacing", "aliases": ["space", "Space"], "tool_names": {"css": "gap, padding, spacing"}}), ["space", "gap", "padding"])
-        self.assertEqual(k.wanted({"term": "X", "aliases": [False, None, 2026, "a"], "tool_names": {"figma": None, "css": ["gap", "b"]}}), ["2026", "a", "gap", "b"])
+        self.assertEqual(k.wanted({"term": "X", "aliases": [False, None, 2026, "a"], "tool_names": {"figma": None, "css": ["gap", None, "b"]}}), ["2026", "a", "gap", "b"])
         for none in ({}, {"aliases": []}, {"aliases": None, "tool_names": None}):
             self.assertEqual(k.wanted(none), [])
 
@@ -36,6 +36,20 @@ class Keywords(unittest.TestCase):
             self.assertIn("differ", k.problem("x.md", {**good, **bad}))
         self.assertIn("shorten", k.problem("x.md", {"aliases": [str(n) for n in range(21)]}))
         self.assertIn("shorten", k.problem("x.md", {"aliases": ["a" * 101]}))
+
+    def test_a_name_with_its_own_entry(self):
+        line = {"term": "Line height", "aliases": ["Leading", "line spacing"]}
+        taken = k.taken({"l.md": {"term": "Leading"}, "h.md": line, "p.md": {"term": "Line spacing", "entry_type": "pointer"}})
+        self.assertEqual(k.wanted(line, "h.md", taken), ["line spacing"])
+        self.assertIsNone(k.problem("h.md", {**line, "keywords": ["line spacing"]}, taken))
+        self.assertIn("differ", k.problem("h.md", {**line, "keywords": ["Leading", "line spacing"]}, taken))
+        self.assertEqual(k.wanted({"term": "Leading", "aliases": ["leading"]}, "l.md", taken), ["leading"], "its own name is not another entry's")
+
+    def test_names_that_are_not_text(self):
+        for bad in ({"aliases": [False]}, {"aliases": ["a", None]}, {"tool_names": {"css": ["gap", None]}}):
+            self.assertIn("quotes", k.problem("x.md", {"term": "X", **bad}))
+        for good in ({"aliases": ["no"]}, {"tool_names": {"figma": None}}):
+            self.assertNotIn("quotes", k.problem("x.md", {"term": "X", **good}) or "")
 
     def test_write(self):
         hard = ["a: b", "it's", '"q"', "# no", "yes", "2026", "كَتَبَ", "a, b", "- x", "x" * 100]

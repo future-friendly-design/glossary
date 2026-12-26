@@ -70,4 +70,5 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0033. The record of what the maintainer has read is in each entry, and the to-do list is in Linear](0033-the-record-of-what-the-maintainer-has-read-is-in-each-entry.md)
 - [0034. Entries say what a term affects, and are not grouped by project](0034-entries-are-not-grouped-by-project.md)
 - [0035. One folder holds the entry templates](0035-one-folder-holds-the-entry-templates.md)
-- [0036. Related terms are in groups, and a script writes the Backlinks](0036-groups-of-related-terms-and-a-backlinks-block.md)
+- [0036. Related terms are in groups, and a script writes the Backlinks](0036-groups-of-related-terms-and-a-backlinks-block.md) (groups replaced by 0037)
+- [0037. Everything below the line is one part of the page, called References](0037-the-references-part-of-a-page.md)
