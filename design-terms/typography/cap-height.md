@@ -53,10 +53,6 @@ Cap height belongs to scripts that have capital letters. The CSS standard descri
 
 For your work, this means a rule such as "trim to the cap height" or "centre the icon on the cap height" is a rule written for scripts with capitals. In a script without them, the number software uses may not match anything a reader sees. Decide the top reference for that script with someone who reads it. The baseline page shows how several scripts align.
 
-### Example
-
-Some systems set the size of type by its cap height in millimetres, in place of a font size.<sup>13</sup>
-
 ***
 
 ### Related terms and mentions
@@ -83,4 +79,3 @@ Some systems set the size of type by its cap height in millimetres, in place of 
 10. "There is no case distinction" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
 11. "However, a cap is defined even for fonts that do not contain Latin letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
 12. "If no glyph is encoded in this position the field should be set to 0" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
-13. "This metric, if specified, can be used in systems that specify type size by capital height measured in millimeters" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)

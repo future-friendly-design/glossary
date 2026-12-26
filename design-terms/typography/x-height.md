@@ -56,20 +56,17 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 For your work, this means the number in a size field tells you less than it seems to. Two typefaces, or two scripts, at one font size are not promised to look the same size, so compare them by eye at the sizes you will ship.
 
-### Examples
+### Do and don't
 
-* At the same point size, a font with a tall x-height looks larger than one with a small x-height.
-* The typefaces Sabon, Times New Roman and Arno, all set at 12 point, are not the same size to the eye.<sup>11</sup>
+| Do | Don't |
+| --- | --- |
+| When a typeface changes, set the old and the new one side by side, and adjust the sizes until they look alike.<sup>11</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
+| Ask a developer for `font-size-adjust` on the fallback fonts, and say which typeface is the reference. This CSS property makes the lowercase letters of a fallback font match the height of your main one.<sup>12</sup> | Expect two fonts at 16px to look the same size. |
+| Check text that mixes scripts with a person who reads each one. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height.<sup>13</sup> |
 
 ### Common mistake
 
-**Choosing a fallback font by name alone.** A [fallback font](../../programming-terms/fonts/fallback-font.md) is the font software uses when your main font is missing, or has no shape for a character in the text. If its lowercase letters are a different share of the font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>12</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
-
-### In practice
-
-* **Judge size by eye when a typeface changes.** A typeface is often stored in a [design token](../design-token.md), a named design decision that tools and code share. When that token changes, every size token keeps its number, and the text can still look larger or smaller than before. Set the old and the new typeface side by side and adjust the sizes until they look alike, because the size value alone will not tell you.<sup>13</sup>
-* **Ask for `font-size-adjust` on fallback fonts.** This CSS property changes the size of a font so that a chosen measurement, such as the height of its lowercase letters, stays at a set share of the font size. It is meant for making fallback fonts match the first-choice font.<sup>14</sup> A developer sets it. Your part is to say which typeface is the reference.
-* **Do not carry an x-height rule into another script.** [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height.<sup>15</sup> When software cannot work out an x-height for a font, CSS tells it to assume half the font size.<sup>16</sup> Check text that mixes scripts with a person who reads each one.
+**Choosing a fallback font by name alone.** A [fallback font](../../programming-terms/fonts/fallback-font.md) is the font software uses when your main font is missing, or has no shape for a character in the text. If its lowercase letters are a different share of the font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>14</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
 
 ***
 
@@ -95,9 +92,7 @@ For your work, this means the number in a size field tells you less than it seem
 8. "For text which uses diacritics, too large an x-height will actually decrease legibility as the diacritics become cramped" - CSS Fonts Module Level 4, W3C Working Draft, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop)
 9. "for bicameral scripts such as Latin or Cyrillic that distinguish between upper and lowercase letters, the relative height of lowercase letters compared to their uppercase counterparts is a determining factor of legibility" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
 10. "Normalize the vertical wide pitch of the font, using the advance height of “水” (CJK water ideograph, U+6C34) divided by the font size" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
-11. "are set at 12 point, but they’re not the same size visually" - Point size, Butterick's Practical Typography [https://practicaltypography.com/point-size.html](https://practicaltypography.com/point-size.html)
-12. "fallback fonts might not share the same ratios as the desired font family for key typographic metrics, and will thus appear to be a different size and possibly be less readable" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
-13. "you need to let your eyes be the judge. Don’t just rely on the point size" - Point size, Butterick's Practical Typography [https://practicaltypography.com/point-size.html](https://practicaltypography.com/point-size.html)
-14. "The font-size-adjust CSS property adjusts the size of a font to match a chosen font metric, such as the height of lowercase letters, to a specified proportion of the font-size. This property is intended for adjusting fallback fonts to have similar metrics as the first-choice font" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
-15. "The Hebrew characters are commonly slightly taller than the Latin x-height" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
-16. "In the cases where it is impossible or impractical to determine the x-height, a value of 0.5em must be assumed" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
+11. "you need to let your eyes be the judge. Don’t just rely on the point size" - Point size, Butterick's Practical Typography [https://practicaltypography.com/point-size.html](https://practicaltypography.com/point-size.html)
+12. "The font-size-adjust CSS property adjusts the size of a font to match a chosen font metric, such as the height of lowercase letters, to a specified proportion of the font-size. This property is intended for adjusting fallback fonts to have similar metrics as the first-choice font" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
+13. "The Hebrew characters are commonly slightly taller than the Latin x-height" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
+14. "fallback fonts might not share the same ratios as the desired font family for key typographic metrics, and will thus appear to be a different size and possibly be less readable" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
