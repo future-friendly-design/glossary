@@ -20,7 +20,7 @@ further_reading:
     url: https://www.w3.org/TR/2024/WD-css-inline-3-20241218/
     type: code
   - title: Typography terms and definitions (Monotype)
-    url: https://www.monotype.com/resources/studio/typography-terms
+    url: https://www.monotype.com/resources/expertise/typography-terms-and-definitions
     type: authority
   - title: Cap height (Google Fonts Knowledge)
     url: https://fonts.google.com/knowledge/glossary/cap_height
@@ -39,7 +39,7 @@ tags:
 
 In [typography](../../terms/typography.md), cap height is the distance from the baseline to the top of flat-topped capital letters, such as H.<sup>1</sup>
 
-The [baseline](baseline.md) is the invisible line that letters are lined up on. The measurement leaves out [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), the accents and other small [marks](../../language-terms/writing-systems-and-scripts/mark.md) that can sit above a capital, as in É.<sup>2</sup> Type designers record cap height as one of four vertical measurements of a [typeface](../../programming-terms/fonts/typeface.md). The other three are the [x-height](x-height.md), which is the height of short lowercase letters such as x, the reach of the [ascenders](ascender.md) above it, and the reach of the [descenders](descender.md) below the baseline.<sup>3</sup> The [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) of a font are different numbers.
+The [baseline](baseline.md) is the invisible line that letters are lined up on. The measurement leaves out [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), the accents and other small [marks](../../language-terms/writing-systems-and-scripts/mark.md) that can sit above a capital, as in É.<sup>2</sup> Type designers record cap height as one of four vertical measurements of a [typeface](../../programming-terms/fonts/typeface.md). The other three are the [x-height](x-height.md), which is the height of short lowercase letters such as x, the height of the [ascenders](ascender.md), and the reach of the [descenders](descender.md) below the baseline.<sup>3</sup> The [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) of a font are different numbers.
 
 ### Why it matters in design systems
 
@@ -62,15 +62,15 @@ For your work, this means a rule such as "trim to the cap height" or "centre the
 ### Further reading
 
 * Code & specs: [CSS Inline Layout Module Level 3 (W3C)](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-* Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/studio/typography-terms)
+* Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 * Resource library: [Cap height (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/cap_height)
 
 ### Sources
 
 1. "Cap height is the height of a typeface’s uppercase letters, measured from the baseline to the top of flat-topped glyphs" - Cap height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/cap_height](https://fonts.google.com/knowledge/glossary/cap_height)
-2. "The height from the baseline to the top of the uppercase letters (not including diacritics)" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
+2. "The height from the baseline to the top of the uppercase letters (not including diacritics)" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 3. "the vertical metrics you enter for each of your masters: ascender, cap height, x-height and descender" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
-4. "The amount to which a round or pointed letter extends beyond comparable letters with flat tops or bottoms. This optical correction prevents those letters from appearing smaller" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
+4. "The amount to which a round or pointed letter extends beyond comparable letters with flat tops or bottoms. This optical correction prevents those letters from appearing smaller" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 5. "This is the value of uppercase round heights such as the C,G,O,Q,S,J and U" - Uppercase characters, Character design standards, Microsoft Learn [https://learn.microsoft.com/en-us/typography/develop/character-design-standards/uppercase](https://learn.microsoft.com/en-us/typography/develop/character-design-standards/uppercase)
 6. "the value may be set equal to the top of the unscaled and unhinted glyph bounding box of the glyph encoded at U+0048 (LATIN CAPITAL LETTER H)" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
 7. "the top of a drop capital, for instance, can be aligned to the sCapHeight metric of the first line of text" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)

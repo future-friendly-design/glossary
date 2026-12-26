@@ -23,7 +23,7 @@ further_reading:
     url: https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust
     type: code
   - title: Typography terms and definitions (Monotype)
-    url: https://www.monotype.com/resources/studio/typography-terms
+    url: https://www.monotype.com/resources/expertise/typography-terms-and-definitions
     type: authority
   - title: x-height (Google Fonts Knowledge)
     url: https://fonts.google.com/knowledge/glossary/x_height
@@ -61,7 +61,7 @@ For your work, this means the number in a size field tells you less than it seem
 | Do | Don't |
 | --- | --- |
 | When a typeface changes, set the old and the new one side by side, and adjust the sizes until they look alike.<sup>11</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
-| Ask a developer for `font-size-adjust` on the fallback fonts, and say which typeface is the reference. This CSS property makes the lowercase letters of a fallback font match the height of your main one.<sup>12</sup> | Expect two fonts at 16px to look the same size. |
+| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text, with your main typeface as the reference. This CSS property makes the lowercase letters of a fallback font match the height of your main one.<sup>12</sup> | Expect two fonts at 16px to look the same size. |
 | Check text that mixes scripts with a person who reads each one. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height.<sup>13</sup> |
 
 ### Common mistake
@@ -77,7 +77,7 @@ For your work, this means the number in a size field tells you less than it seem
 ### Further reading
 
 * Code & specs: [font-size-adjust (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
-* Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/studio/typography-terms)
+* Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 * Resource library: [x-height (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/x_height)
 
 ### Sources
@@ -86,8 +86,8 @@ For your work, this means the number in a size field tells you less than it seem
 2. "The x-height is so called because it is often equal to the height of the lowercase "x"" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
 3. "This metric specifies the distance between the baseline and the approximate height of non-ascending lowercase letters measured in font design units" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
 4. "Because many glyphs have overshoots or rounded tops, the top of flat glyphs such as x, y, and z are easier to measure" - x-height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/x_height](https://fonts.google.com/knowledge/glossary/x_height)
-5. "The point size of a typeface refers to the size of the body, the imaginary area that encompasses each character in a font" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
-6. "A typeface with a large x-height looks much bigger than a typeface with a small x-height at the same size" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
+5. "The point size of a typeface refers to the size of the body, the imaginary area that encompasses each character in a font" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
+6. "A typeface with a large x-height looks much bigger than a typeface with a small x-height at the same size" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 7. "Legibility of fonts, especially at small font sizes, is determined more by the size of lowercase letters than by the size of uppercase letters" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
 8. "For text which uses diacritics, too large an x-height will actually decrease legibility as the diacritics become cramped" - CSS Fonts Module Level 4, W3C Working Draft, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop)
 9. "for bicameral scripts such as Latin or Cyrillic that distinguish between upper and lowercase letters, the relative height of lowercase letters compared to their uppercase counterparts is a determining factor of legibility" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)

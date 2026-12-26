@@ -4,7 +4,7 @@ slug: descender
 aliases: []
 level: foundational
 depth: core
-summary: In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters are lined up on.
+summary: In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters such as x sit on.
 related:
   - typography
   - ascender
@@ -39,7 +39,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), a descender is the part of a [glyph](../../programming-terms/fonts/glyph.md) that drops below the baseline, which is the invisible line that letters are lined up on.<sup>1</sup> A glyph is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit.
+In [typography](../../terms/typography.md), a descender is the part of a [glyph](../../programming-terms/fonts/glyph.md) that drops below the baseline, which is the invisible line that letters such as x sit on.<sup>1</sup> A glyph is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit.
 
 Look at the word `page`. The `p` and the `g` each have a tail that hangs lower than the `a` and the `e`. The part of each tail below the [baseline](baseline.md) is a descender.
 
