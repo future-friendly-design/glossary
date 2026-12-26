@@ -110,9 +110,9 @@ The runs did not count pages read in part the same way, so compare whether the p
 
 Still missing after the third run: a page that starts from "my text is cut off", a page of its own for the height measurements stored in a font, a line height for one language followed from token to design tool to code, a way to choose a starting value, and a page about Vietnamese.
 
-A fourth run, after Line height was rewritten the same day, opened 18 pages.
-It found the line height for Thai followed from token to Figma to CSS, with units, and published values to start from.
-Still missing: a page that starts from "my text is cut off", and a page about Vietnamese.
+A fourth run, after Line height was rewritten the same day, opened 21 pages.
+It found a likely cause, and a value to start from for both languages, with the unit for the token, Figma and CSS.
+Still missing: a page that starts from "my text is cut off", an example of a line height that changes with the language in code, and a page about Vietnamese.
 
 ## Always true
 

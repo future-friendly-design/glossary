@@ -42,52 +42,17 @@ For example, a line height of `1.5` on 16px text gives each line 24px, because t
 
 Line height decides how much room text gets, and text is in almost every part of a product. In a [design system](../design-system.md), pay the most attention to it when the system supports multiple languages, when the typeface or the font changes, and when people have a lot to read.
 
-| Connected to | What line height changes |
+| Connected to | How they are connected |
 | --- | --- |
 | [Readability](readability.md) | Lines that are too close together are hard to read. Lines that are too far apart stop looking like one paragraph.<sup>3</sup> |
-| [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines to read. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, together with other text spacing (Level AA).<sup>4</sup> |
+| [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, together with other text spacing (Level AA).<sup>4</sup> |
 | Multiple [languages](../../language-terms/linguistics/language.md) | Two languages can need different values, even when both are written in Latin letters. Vietnamese can stack two [marks](../../language-terms/writing-systems-and-scripts/mark.md) on one letter,<sup>5</sup> so it can need taller lines than French. |
-| [Scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is the set of symbols a language is written with, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md). It is not a [handwriting style of typeface](script-typeface.md) or a piece of code. Letters and marks in Arabic and Thai tend to reach further up and down than letters in Latin do.<sup>6</sup><sup>7</sup> |
-| [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font file stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md) above and below its letters. Choose a new typeface, or swap one font file for another, and the old line height may no longer fit. |
-| [Components](../component.md) | Line height sets how tall each line is inside a button, a form field or a table row, so the component may need to grow too. |
-| [Design tokens](../design-token.md) and [themes](../theme.md) | Saved as a token, a named design decision that tools and code share, line height can change with the language, the screen size or the [density](../design-tokens/density.md), which is how tightly the interface is packed. |
+| [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of symbols used for writing, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>6</sup><sup>7</sup> |
+| [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font file stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md). A new typeface, or a different font file, may no longer fit the old line height. |
+| [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
+| [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, line height can change with the language, the screen size or the [density](../design-tokens/density.md), which is how tightly the interface is packed. |
 
-### How teams do it
-
-Two teams publish how they set body text in many languages. The numbers are the line height divided by the font size.
-
-| Language | [Material 3](https://m3.material.io/styles/typography/type-scale-tokens), by Google | [BBC World Service](https://github.com/bbc/simorgh), on wide screens |
-| --- | --- | --- |
-| English | `1.5`<sup>8</sup> | `1.38`<sup>9</sup> |
-| Vietnamese | `1.69`<sup>10</sup> | `1.38`, and more for large headings<sup>11</sup> |
-| Arabic | `1.69` | `1.63`<sup>12</sup> |
-| Thai | `1.69` | `1.75`<sup>13</sup> |
-| Hindi | `1.69` | `1.67`<sup>14</sup> |
-| Burmese | `1.94`<sup>15</sup> | `1.78`<sup>16</sup> |
-
-They do not agree, so treat these as places to start. If you are not sure, start with the larger one. Then test with your own font.
-
-### Example
-
-A product in English adds Thai. This is one made-up decision, the line height of a 16px paragraph, in each place it is saved.
-
-| Where | English | Thai | Unit |
-| --- | --- | --- | --- |
-| Design token | `1.5` | `1.75` | None, it multiplies the font size<sup>17</sup> |
-| Figma [text style](../design-systems/text-style.md) | `150%` | `175%` | Percentage |
-| Figma [variable](../figma-variable.md), with a [mode](../design-systems/mode.md) for each language | `24` | `28` | Pixels |
-| CSS | `1.5` | `1.75` | None |
-
-In Figma, a text style can hold either a percentage or a variable. A percentage follows the font size and cannot switch with a mode. A variable can switch, but Figma read ours as pixels when we tested it in October 2026. Save `28`, because `1.75` would become 1.75 pixels.
-
-In CSS, the value switches by itself when the page says which language the text is in, with `lang="th"`:<sup>18</sup>
-
-```css
-:root, :lang(en) { --line-height-body: 1.5; }
-:lang(th) { --line-height-body: 1.75; }
-
-p { line-height: var(--line-height-body); }
-```
+If you need a number to start from, Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) sets 16px text at `1.5` for English,<sup>8</sup> and at about `1.69` for Arabic, Hindi, Thai and Vietnamese.<sup>9</sup> Your font may need more or less.
 
 ### Do and don't
 
@@ -95,33 +60,62 @@ p { line-height: var(--line-height-body); }
 | --- | --- |
 | Test each language with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
 | Save the token as a number with no unit, such as `1.75`. | Save only a fixed size, such as `28px`, which does not follow the font size. |
+| In a Figma [variable](../figma-variable.md), save pixels, such as `28` for 16px text. | Save `1.75` in the variable. Figma read it as 1.75 pixels in our test in October 2026. |
 | Let buttons, rows and fields grow taller with their text. | Give them a fixed height. |
 | Check headings as well as paragraphs, because their lines are often tighter. | Fix the paragraphs and stop there. |
 
 ### Also called
 
-Figma: Line height · CSS: `line-height`. Also line spacing.<sup>19</sup>
+Figma: Line height · CSS: `line-height`. Also line spacing.<sup>10</sup>
 
 ### Common mistake
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>20</sup> Check both the line height and the box.
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>11</sup> Check both the line height and the box.
 
-**Changing the font and keeping the old line height.** A fixed line height is a number that doesn't respond to the changes in the font. A percentage doesn't either. In Figma, only Auto follows the font.<sup>21</sup>
+**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>12</sup>
 
 ### Future friendly approach to line height
 
 _Draft. This section is waiting for Sam Gordashko's yes, and is not published until she gives it._
 
-**Get the text right first, then change the app to suit the text.** You can't just take a font style, change the font family and the font weight, and expect it to work 100% of the time. When marks are cut off in a Figma design, try this on a copy:
-
-* **Set the line height to Auto,** and the height of the text layer to "Hug contents". If the marks come back, one of those two was the problem.
-* **Find the smallest line that fits.** In the Noto Sans fonts, we measured about `1.26` for Latin, `1.32` for Vietnamese and `1.47` for Thai. Anything smaller can cut off a mark, and comfortable reading needs more.
+**Get the text right first, then change the app to suit the text.** You can't just take a font style, change the font family and the font weight, and expect it to work 100% of the time. If marks are cut off in Figma, make a copy. Set its line height to Auto, and let the height of the text layer follow its contents. If you can see the whole mark again, the line height, the box or both were the problem.
 
 ***
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Ascender](ascender.md) · [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Baseline](baseline.md) · [Component](../component.md) · [Composite token](../design-tokens/composite-token.md) · [Density](../design-tokens/density.md) · [Descender](descender.md) · [Design element](../design-systems/design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](measure.md) · [Mode](../design-systems/mode.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](script-typeface.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Style](../design-systems/style.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [System](../systems-thinking/system.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text style](../design-systems/text-style.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Token type](../design-tokens/token-type.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Typography](./)
+The table under "Why it matters in design systems" links to what line height connects to. These terms help with other questions about it:
+
+* **To space text well** (what else works together with line height?): [Leading](leading.md) · [Vertical trim](vertical-trim.md) · [Measure](measure.md)
+* **To see what reaches past the line** (how far up and down does text go, and from where?): [Baseline](baseline.md) · [Ascender](ascender.md) · [Descender](descender.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md)
+* **To save it and switch it** (where does the value live, and what can change it?): [Text style](../design-systems/text-style.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Composite token](../design-tokens/composite-token.md)
+* **To plan for other languages** (what else changes when you add one?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Vertical text](../../terms/vertical-text.md)
+
+This page is part of [Typography](./).
+
+<details>
+
+<summary>Backlinks: 51 pages that link to Line height</summary>
+
+**Typography (9):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Measure](measure.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Vertical trim](vertical-trim.md)
+
+**Writing systems & script terms (19):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
+
+**Language & linguistic terms (2):** [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md)
+
+**Design tokens (5):** [Composite token](../design-tokens/composite-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token type](../design-tokens/token-type.md)
+
+**Design systems (9):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design element](../design-systems/design-element.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
+
+**Systems thinking (1):** [System](../systems-thinking/system.md)
+
+**Font terms (4):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
 
 ### Further reading
 
@@ -139,16 +133,7 @@ _Draft. This section is waiting for Sam Gordashko's yes, and is not published un
 6. "extenders and combining marks reach well beyond the Latin ascenders and descenders, creating a need for larger line spacing" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
 7. "the ascenders and descenders of Arabic letters tend to travel further from the baseline that is usual in Latin script text" - Arabic, Modern Standard orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
 8. The token `md.ref.typeface.body-large.line-height` is 24, with the language height set to small, and `md.sys.typescale.body-large.size` is 16. Languages in the Latin script are in that group, except Vietnamese - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-9. `fontSize: 16, lineHeight: 22`, the `bodyCopy` size on screens 600px and wider - latin.ts, Simorgh, the code of the BBC World Service sites, read 26 December 2026 [https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/latin.ts](https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/latin.ts)
-10. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-11. `fontSize: 16, lineHeight: 22`, the `bodyCopy` size, and `fontSize: 44, lineHeight: 58`, the `canon` size, both on screens 600px and wider. In latin.ts the same size is `fontSize: 44, lineHeight: 48` - latinWithDiacritics.ts, Simorgh, the code of the BBC World Service sites, read 26 December 2026 [https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/latinWithDiacritics.ts](https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/latinWithDiacritics.ts)
-12. `fontSize: 16, lineHeight: 26`, the `bodyCopy` size on screens 600px and wider - arabic.ts, Simorgh, the code of the BBC World Service sites, read 26 December 2026 [https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/arabic.ts](https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/arabic.ts)
-13. `fontSize: 16, lineHeight: 28`, the `bodyCopy` size on screens 600px and wider - thai.ts, Simorgh, the code of the BBC World Service sites, read 26 December 2026 [https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/thai.ts](https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/thai.ts)
-14. `fontSize: 18, lineHeight: 30`, the `bodyCopy` size on screens 600px and wider - devanagari.ts, Simorgh, the code of the BBC World Service sites, read 26 December 2026 [https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/devanagari.ts](https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/devanagari.ts)
-15. The token `md.ref.typeface.body-large.line-height` is 31, with the language height set to large, and `md.sys.typescale.body-large.size` is 16. Burmese is in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-16. `fontSize: 18, lineHeight: 32`, the `bodyCopy` size on screens 600px and wider - burmese.ts, Simorgh, the code of the BBC World Service sites, read 26 December 2026 [https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/burmese.ts](https://github.com/bbc/simorgh/blob/4670ed59561653dbd0831eeca26d62be6143479a/src/app/components/ThemeProvider/fontScripts/burmese.ts)
-17. "The number SHOULD be interpreted as a multiplier of the fontSize" - Design Tokens Format Module 2025.10, Typography [https://www.designtokens.org/tr/2025.10/format/#typography](https://www.designtokens.org/tr/2025.10/format/#typography)
-18. "The :lang() CSS pseudo-class matches elements based on the language they are determined to be in" - :lang(), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:lang](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang)
-19. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
-20. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
-21. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+9. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
+10. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+11. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
+12. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
