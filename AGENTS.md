@@ -132,8 +132,8 @@ Follow [maintainer-docs/contribution-process.md](maintainer-docs/contribution-pr
 It and `adr-decisions/` are in the repo but not on the site: never list them in `SUMMARY.md`; see [adr-decisions/0016](adr-decisions/0016-maintainer-docs-in-the-repo-not-on-the-site.md).
 
 ## Decisions, follow-ups and reading list (maintainers and their agents)
-End the description of every pull request you open from a branch in this repo with these lines; a check fails without them.
-The third is needed only when you add or change an entry:
+End the description of every pull request you open from a branch in this repo with these lines; a check fails without the first two.
+The third is for when you add or change an entry. Without it the check prints a reminder and still passes:
 
 ```
 Decisions: 0024
