@@ -26,6 +26,7 @@ related:
   - brahmic-scripts
   - devanagari
   - font
+child_of: mark
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-25T00:00:00.000Z
@@ -55,6 +56,8 @@ A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consona
 ***
 
 ## References
+
+**Parent:** [Mark](mark.md)
 
 **Also called:**
 

@@ -16,6 +16,7 @@ related:
   - syllabary
   - cjk
   - normalization
+child_of: featural-alphabet
 status: voice-passed
 version_added: 0.1
 updated: 2026-07-04T00:00:00.000Z
@@ -88,6 +89,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 ***
 
 ## References
+
+**Parent:** [Featural script](featural-alphabet.md)
 
 **Also called:**
 

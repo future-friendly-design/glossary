@@ -16,6 +16,8 @@ related:
   - katakana
   - hangul
   - logographic
+  - script
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-07-07T00:00:00.000Z
@@ -80,6 +82,8 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 **Also called:**
 

@@ -20,6 +20,7 @@ related:
   - precomposed-character
   - normalization
   - font
+child_of: mark
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -55,6 +56,8 @@ So `café` can be stored two different ways that look identical on screen. Getti
 ***
 
 ## References
+
+**Parent:** [Mark](mark.md)
 
 **Also called:**
 

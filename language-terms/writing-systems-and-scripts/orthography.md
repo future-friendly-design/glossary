@@ -18,6 +18,7 @@ related:
   - segmentation
   - input-method-editor
   - autonym
+child_of: writing-system
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-25T00:00:00.000Z
@@ -88,6 +89,8 @@ So orthography forks into two layers that must not be mixed. The words a person 
 ***
 
 ## References
+
+**Parent:** [Writing system](writing-system.md)
 
 ### Related terms and mentions
 

@@ -18,6 +18,8 @@ related:
   - matra
   - virama
   - complex-text-layout
+  - script
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-07-07T00:00:00.000Z
@@ -92,6 +94,8 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 **Also called:**
 
@@ -184,9 +188,9 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <details>
 
-<summary>Backlinks: 33 pages that link to Brahmic scripts</summary>
+<summary>Backlinks: 34 pages that link to Brahmic scripts</summary>
 
-**Writing systems & script terms (14):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script](script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
+**Writing systems & script terms (15):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script](script.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
 
 **Typography (2):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md)
 

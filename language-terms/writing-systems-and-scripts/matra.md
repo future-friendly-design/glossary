@@ -20,6 +20,7 @@ related:
   - brahmic-scripts
   - devanagari
   - unicode
+child_of: mark
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-25T00:00:00.000Z
@@ -53,6 +54,8 @@ For software, the key point is order. A matra is typed after its consonant but m
 ***
 
 ## References
+
+**Parent:** [Mark](mark.md)
 
 **Also called:**
 

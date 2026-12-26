@@ -16,6 +16,7 @@ related:
   - stacking-script
   - tsheg
   - complex-text-layout
+child_of: abugida
 status: voice-passed
 version_added: 0.1
 updated: 2026-07-06T00:00:00.000Z
@@ -89,6 +90,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 ***
 
 ## References
+
+**Parent:** [Abugida](abugida.md)
 
 ### Related terms and mentions
 

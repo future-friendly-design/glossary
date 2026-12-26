@@ -14,6 +14,7 @@ related:
   - text-direction
   - right-to-left
   - bidirectional-text
+child_of: text-direction
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-26T00:00:00.000Z
@@ -51,6 +52,8 @@ So for a [design system](../../design-terms/design-system.md), the risk is build
 ***
 
 ## References
+
+**Parent:** [Text direction](text-direction.md)
 
 **Also called:**
 

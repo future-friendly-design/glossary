@@ -20,6 +20,8 @@ related:
   - matra
   - reph
   - script-rules
+  - brahmic-scripts
+child_of: brahmic-scripts
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -78,6 +80,8 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 ***
 
 ## References
+
+**Parent:** [Brahmic scripts](brahmic-scripts.md)
 
 **Also called:**
 

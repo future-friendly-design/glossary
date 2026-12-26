@@ -18,6 +18,7 @@ related:
   - font-coverage
   - writing-system
   - script-typeface
+child_of: writing-system
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -101,6 +102,8 @@ When the new language uses a different script, the scope of work is larger. The 
 ***
 
 ## References
+
+**Parent:** [Writing system](writing-system.md)
 
 ### Related terms and mentions
 

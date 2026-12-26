@@ -13,6 +13,9 @@ related:
   - reordering
   - shirorekha
   - virama
+  - mark
+  - script-rules
+child_of: mark
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -47,6 +50,8 @@ It's important to remember that supporting another [language](../linguistics/lan
 ***
 
 ## References
+
+**Parent:** [Mark](mark.md)
 
 ### Related terms and mentions
 

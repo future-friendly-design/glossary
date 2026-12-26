@@ -17,6 +17,7 @@ related:
   - script
   - hangul
   - canadian-aboriginal-syllabics
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -55,6 +56,8 @@ The practical consequence is the unit of layout. Because Hangul builds syllable 
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 ### Related terms and mentions
 

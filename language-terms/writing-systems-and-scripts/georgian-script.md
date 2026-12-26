@@ -20,6 +20,7 @@ related:
   - greek-script
   - small-caps
   - font-coverage
+child_of: alphabet
 status: voice-passed
 version_added: 0.1
 updated: 2026-07-06T00:00:00.000Z
@@ -94,6 +95,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 ***
 
 ## References
+
+**Parent:** [Alphabet](alphabet.md)
 
 **Also called:**
 

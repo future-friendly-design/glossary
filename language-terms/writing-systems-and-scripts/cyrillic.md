@@ -16,6 +16,7 @@ related:
   - greek-script
   - font-coverage
   - opentype
+child_of: alphabet
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-26
@@ -89,6 +90,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 ***
 
 ## References
+
+**Parent:** [Alphabet](alphabet.md)
 
 ### Related terms and mentions
 

@@ -19,6 +19,7 @@ related:
   - mark
   - combining-mark
   - precomposed-character
+child_of: diacritic
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-25T00:00:00.000Z
@@ -48,6 +49,8 @@ For the Arabic language, the Arabic script is an [abjad](abjad.md): it writes co
 ***
 
 ## References
+
+**Parent:** [Diacritic](diacritic.md)
 
 **Also called:**
 
