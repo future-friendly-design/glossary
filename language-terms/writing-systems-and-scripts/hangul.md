@@ -87,17 +87,126 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
+**Also called:**
+
+* Hangeul: another spelling of the name in English letters, used by [Omniglot](https://www.omniglot.com/writing/korean.htm)
+* Korean alphabet: an English name, used by [Omniglot](https://www.omniglot.com/writing/korean.htm). This glossary calls Hangul a featural script
+
 ### Related terms and mentions
 
-[Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Autonym](../linguistics/autonym.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](cjk.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Featural script](featural-alphabet.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Han characters script](han-characters.md) · [Hebrew script](hebrew-script.md) · [Language](../linguistics/language.md) · [Left-to-right](left-to-right.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tone mark](tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (10)</summary>
+
+* [Alphabet](alphabet.md): a type of script with separate letters for consonants and vowels. Hangul has both kinds of letter, but groups them into square blocks
+* [CJK](cjk.md): a name for the writing systems of China, Japan and Korea taken together. Hangul is one of the scripts in it, used for Korean
+* [Featural script](featural-alphabet.md): the type of script Hangul is. The shapes of its letters are based on sounds, so related sounds have related shapes
+* [Mark](mark.md): a symbol that changes or goes with another symbol. Modern Hangul has no vowel marks, because its vowels are letters
+* [Script](script.md): a set of symbols, marks and rules for writing. Hangul is one, used to write Korean
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as how Hangul letters are grouped into square blocks
+* [Syllabary](syllabary.md): a type of script where each symbol stands for a whole syllable. A Hangul block stands for a syllable, but it is built from letters
+* [Symbol](symbol.md): one visual element of a script. In Hangul, the symbols are letters, grouped into blocks such as 한 (han)
+* [Tone mark](tone-mark.md): shows the tone of a syllable. Modern Korean text has none, but Old Korean uses two
+* [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md): the published document that defines Unicode. It describes Hangul as syllables that are built from letters in a regular way
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For Hangul, it is 한글
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Korean is missing there, the community can add it
+* [Language](../linguistics/language.md): Hangul is used to write Korean
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Korean with text in Hangul
+* [Orthography](orthography.md): the rules one language has for using a script. For Hangul, these are the rules for writing Korean
+* [Writing system](writing-system.md): the symbols and rules for writing one language. The writing system for Korean uses Hangul and, in part, Han characters
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Hangul, the letters of each block have to fit into an even square
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for whole Hangul blocks, and for separate letters if your text is stored that way
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Modern Hangul uses one for each whole block, not one for each letter
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Korean is one that covers Hangul
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font in this format can have the separate Hangul letters and still leave out the instructions that build blocks
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. If your text has Old Hangul, look for the ones that fit first, middle and last letters into a block
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Judge it with whole Hangul blocks in real Korean text, not with single letters
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Hangul block can be stored as one character, or as a separate character for each letter
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Modern Hangul stored as whole blocks does not need it, but Old Hangul does
+* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form. Without it, a search can miss a Hangul word, because a block can be stored whole or as separate letters
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. If your text has Hangul stored as separate letters, test it in the design tools your team uses, not only in a browser
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Hangul stored as separate letters shows as a row of letters, even with the right font
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Whole Hangul blocks and separate letters are in different sets, so check that your font has the sets your text uses
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Korean sentence, so one line holds two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Korean around it
+* [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
+* [Left-to-right](left-to-right.md): the direction Hangul runs in, so Korean text is aligned to the left by default
+* [Right-to-left](right-to-left.md): the opposite direction to horizontal Hangul. A product that adds a language with this direction has to mirror its whole layout, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. For Hangul, it is left to right, and traditionally also top to bottom in columns
+* [Vertical text](../../terms/vertical-text.md): text set in columns that run from top to bottom. Hangul could traditionally be set this way, so support it only if your text needs it
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions, such as whether your product supports vertical Korean text
+* [Design token](../../design-terms/design-token.md): saves one design decision, such as the typeface for Hangul, for design tools and code to share
+
+</details>
+
+<details>
+
+<summary>Backlinks: 40 pages that link to Hangul script</summary>
+
+**Writing systems & script terms (18):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Featural script](featural-alphabet.md) · [Han characters script](han-characters.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (7):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (3):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (5):** [Character](../../programming-terms/text-in-software/character.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Developing OpenType Fonts for Korean Hangul Script (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/hangul)
 * Design tools: [Noto Sans Korean (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans+KR)
 * Foundations: [Unicode Hangul Syllables code chart (U+AC00)](https://www.unicode.org/charts/PDF/UAC00.pdf)
 
-### Sources
+## Cited sources
 
 1. In Korea, Chinese ideographs were originally used to write Korean, for which they are also ill suited. The Koreans developed an alphabetic system, Hangul - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
 2. Korean Hangul may be considered a featural syllabic script. As opposed to many other syllabic scripts, the syllables are formed from a set of alphabetic components in a regular fashion. These alphabetic components are called jamo ... visually combined into square display cells to form entire syllable blocks - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)

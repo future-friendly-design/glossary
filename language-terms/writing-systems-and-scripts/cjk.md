@@ -79,16 +79,111 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 ***
 
+## References
+
+**Also called:**
+
+* CJKV: a longer form that includes Vietnamese, in the [Unicode glossary](https://www.unicode.org/glossary/#CJK). Vietnamese was written with Han characters in the past
+
 ### Related terms and mentions
 
-[Baseline](../../design-terms/typography/baseline.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Descender](../../design-terms/typography/descender.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Featural script](featural-alphabet.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Logographic](logographic.md) · [Measure](../../design-terms/typography/measure.md) · [Mongolian script (traditional)](mongolian-script.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Orthography](orthography.md) · [Readability](../../design-terms/typography/readability.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Script](script.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Writing system](writing-system.md) · [x-height](../../design-terms/typography/x-height.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (9)</summary>
+
+* [Featural script](featural-alphabet.md): a type of script where related sounds have related shapes. Hangul is the CJK script of this type
+* [Han characters script](han-characters.md): the script that the writing systems of China, Japan and Korea share. The shape of a character can depend on the language
+* [Hangul script](hangul.md): the CJK script used for Korean. Its letters are grouped into square blocks, one for each syllable
+* [Hiragana script](hiragana.md): a CJK script used for Japanese. It writes Japanese words, particles and word endings, with one symbol for each syllable
+* [Katakana script](katakana.md): a CJK script used for Japanese loanwords and emphasis, with one symbol for each syllable. It is used for Ainu as well
+* [Logographic](logographic.md): a type of script where each symbol stands for a word or a meaningful part of a word. Han characters are the CJK script of this type
+* [Script](script.md): a set of symbols, marks and rules for writing. CJK is a group of several, not a single script, so make design decisions for each one
+* [Syllabary](syllabary.md): a type of script where each symbol stands for a whole syllable. Hiragana and katakana are the CJK scripts of this type
+* [Symbol](symbol.md): one visual element of a script. In CJK, it can stand for a word, a syllable or a single sound, depending on the script
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (4)</summary>
+
+* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Plan for it with CJK text, because a keyboard cannot have one key for each character
+* [Language](../linguistics/language.md): CJK covers written Chinese, Japanese and Korean. Set the language of the text, so that Han characters appear in the right regional shapes
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Chinese, Japanese and Korean each need their own
+* [Writing system](writing-system.md): the symbols and rules for writing one language. CJK is a name for those of China, Japan and Korea together
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. Choose a CJK font made for the language of your text, not one font for all of them
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each CJK script you need, not for CJK as a whole
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. CJK fonts are very large, so plan for this
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Two or three CJK scripts can share a line, so their weights have to look even
+* [Full-width](../../programming-terms/text-in-software/full-width.md): a character that fills a whole square. CJK characters are drawn in squares of the same size, so design to a fixed grid
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The same Han character can need a different shape for Chinese, Japanese or Korean
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. For CJK, it has separate fonts for Simplified Chinese, Traditional Chinese, Japanese and Korean
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (4)</summary>
+
+* [Code point](../../programming-terms/text-in-software/code-point.md): the number Unicode gives to a character. Chinese, Japanese and Korean can share one number for a Han character, so the number does not say which shape to show
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Most CJK text does not need it, but Hangul stored as separate letters does
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. CJK text appears in the order it is stored in
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Its advice is to show each language in a CJK font that is intended for that language
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (2)</summary>
+
+* [Text direction](text-direction.md): the script rule that says which way text runs. CJK text is now often left to right, and was traditionally top to bottom
+* [Vertical text](../../terms/vertical-text.md): text set in columns that run from top to bottom. If you support traditional CJK text, plan for it from the start, because it is not a rare case
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (1)</summary>
+
+* [Design token](../../design-terms/design-token.md): saves one design decision, such as which CJK font to use for Japanese, for design tools and code to share
+
+</details>
+
+<details>
+
+<summary>Backlinks: 42 pages that link to CJK</summary>
+
+**Writing systems & script terms (14):** [Featural script](featural-alphabet.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Orthography](orthography.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+
+**Typography (7):** [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (9):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (4):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (2):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md)
+
+**Text encoding & character terms (4):** [Code point](../../programming-terms/text-in-software/code-point.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Noto (Google Fonts)](https://fonts.google.com/noto)
 * Foundations: [Unicode FAQ: Chinese and Japanese](https://www.unicode.org/faq/han_cjk.html)
 
-### Sources
+## Cited sources
 
 1. Although the term “CJK” ... Chinese, Japanese, and Korean ... is used throughout this text to describe the languages that currently use Han ideographic characters - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
 2. The Unicode Standard contains a set of unified Han ideographic characters used in the written Chinese, Japanese, and Korean languages - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)

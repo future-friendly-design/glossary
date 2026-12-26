@@ -93,17 +93,139 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
+**Also called:**
+
+* Fidel: the name for the script in some of the languages that use it, spelled fidäl by [Writing Systems Technical Resources](https://writingsystems.info/scrlang/scripts/ethi/). The word is used for a single symbol too
+* Ge'ez script: a second name, given in [the notes on Amharic by r12a](https://r12a.github.io/scripts/ethi/am.html). Ge'ez is also the name of a language, now used only in religious services
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Autonym](../linguistics/autonym.md) · [Bidirectional text](bidirectional-text.md) · [Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hebrew script](hebrew-script.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../linguistics/language.md) · [Left-to-right](left-to-right.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [Tone mark](tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (7)</summary>
+
+* [Abugida](abugida.md): the type of script Ethiopic is. Each symbol is a consonant with a vowel, and the shape of the consonant changes to show which vowel
+* [Mark](mark.md): a symbol that is added to another symbol. Ethiopic has no separate vowel marks, because the vowel is part of the shape of each symbol
+* [Script](script.md): a set of symbols, marks and rules for writing. Ethiopic is one, and several languages use it
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as how Ethiopic shows vowels and which way Ethiopic runs
+* [Syllabary](syllabary.md): a type of script where each symbol is a whole syllable. Ethiopic symbols are syllables too, but Ethiopic is an abugida, and its symbols for one consonant have related shapes
+* [Symbol](symbol.md): one visual element of a script. In Ethiopic, each symbol is a whole syllable, and ሰላም has three
+* [Tone mark](tone-mark.md): a mark that shows the tone of a syllable. Ethiopic has none
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Ethiopic, it needs a shape for each syllable, which means hundreds of them
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font with only part of the Ethiopic set leaves out real syllables, so check it for every language you support that uses the script
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. In Ethiopic, one missing shape removes a whole syllable from the word, not only a vowel
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Sans Ethiopic for Ethiopic text
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The format does not tell you which scripts a font has shapes for, so look for Ethiopic in the font itself
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Ethiopic can be shown correctly without any special ones
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Ethiopic text
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. In Ethiopic, a consonant and its vowel are one character, so plan typing and search around syllables, not letters
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Ethiopic is not one of them: the work is finding a font with hundreds of characters
+* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with its parts already built in. Each Ethiopic syllable is saved this way, so there is no separate vowel mark to store or place
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Ethiopic, the vowel is part of the shape of the consonant, so there is no separate vowel to move
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. If Ethiopic text shows as empty boxes, look at the font first, because this software cannot add a missing shape
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Ethiopic needs no special shaping, because its symbols do not join or move
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Ethiopic ones are in several blocks, so a font that covers only the main block can miss syllables
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (1)</summary>
+
+* [Kerning](../../design-terms/typography/kerning.md): small changes to the space between certain shapes, so that they look even. A font for Ethiopic can include them
+
+</details>
+
+<details>
+
+<summary>To wrap, search and shorten text: where can it be split? (1)</summary>
+
+* [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. Ethiopic text can have spaces or a special symbol between words, so software that splits only at spaces can miss words
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. When a menu names the Ethiopic script, show its own name too: ግዕዝ
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Ethiopic script
+* [Language](../linguistics/language.md): the Ethiopic script is used to write several, such as Amharic, Tigrinya, Tigre and Ge'ez
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. Use it to decide details such as whether to show Ethiopic or European digits
+* [Orthography](orthography.md): the rules one language has for using a script, so two languages that share the Ethiopic script can have different rules
+* [Writing system](writing-system.md): a script together with the orthography of one language. A font can pass a check for the Ethiopic script and still fail for one language, so check each one
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside Ethiopic text, so one line can hold two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name that a user types separate, so that it cannot change the order of the Ethiopic text around it
+* [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
+* [Left-to-right](left-to-right.md): the direction Ethiopic runs in, so Ethiopic text is aligned to the left by default
+* [Right-to-left](right-to-left.md): the opposite direction to Ethiopic. A product that adds a language with this direction has to mirror its layout, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. For Ethiopic, it is left to right
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can name a font with the full set of Ethiopic syllables, so that no team picks one with only a part
+* [Design token](../../design-terms/design-token.md): saves one design decision. Name it for its role, such as body text, so that it can stand for one typeface in Latin text and another in Ethiopic text
+
+</details>
+
+<details>
+
+<summary>Backlinks: 38 pages that link to Ethiopic script</summary>
+
+**Writing systems & script terms (13):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (1):** [Kerning](../../design-terms/typography/kerning.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (11):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (4):** [Character](../../programming-terms/text-in-software/character.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Ethiopic Layout Requirements (W3C)](https://www.w3.org/TR/elreq/)
 * Design tools: [Noto Sans Ethiopic (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans+Ethiopic)
 * Foundations: [Unicode Ethiopic code chart (U+1200)](https://www.unicode.org/charts/PDF/U1200.pdf)
 
-### Sources
+## Cited sources
 
 1. The Ethiopic, or Geʽez, script ... is widely used for writing the Ethiopian and Eritrean Semitic languages such as Tigré, Amharic and Tigrinya. It is also used for Gurage, Me'en, and most other languages of Ethiopia ... The Ethiopic (Geʽez) script was developed as the writing system of the Geʽez language - Ethiopic (r12a script notes) [https://r12a.github.io/scripts/ethi/am.html](https://r12a.github.io/scripts/ethi/am.html)
 2. The script became an abugida when small changes were added to those shapes to indicate the following vowel sound. Each complete syllable is now represented by a single syllabic character in the Unicode repertoire - Ethiopic (r12a script notes) [https://r12a.github.io/scripts/ethi/am.html](https://r12a.github.io/scripts/ethi/am.html)

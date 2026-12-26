@@ -95,18 +95,137 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
+**Also called:**
+
+* Arabic alphabet: an everyday name, used for example in [the notes on Arabic by r12a](https://r12a.github.io/scripts/arab/arb.html). It can also mean only the letters that the Arabic language uses
+
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Ascender](../../design-terms/typography/ascender.md) · [Autonym](../linguistics/autonym.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](../../design-terms/component.md) · [Cyrillic script](cyrillic.md) · [Descender](../../design-terms/typography/descender.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Greek script](greek-script.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Harakat](harakat.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Line height](../../design-terms/typography/line-height.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Ol Chiki script](ol-chiki.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Shirorekha](shirorekha.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Spacing](../../design-terms/design-tokens/spacing.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Tracking](../../design-terms/typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (10)</summary>
+
+* [Abjad](abjad.md): the type of script Arabic is when it writes the Arabic language. The letters are consonants and long vowels, and short vowels are normally left out
+* [Alphabet](alphabet.md): a type of script with letters for both consonants and vowels. The Arabic script works as one for languages such as Kashmiri and Uyghur, where every vowel is written
+* [Harakat](harakat.md): the optional marks for short vowels in the Arabic script. The same word can be stored with or without them, so search has to match both
+* [Hebrew script](hebrew-script.md): an abjad that runs right to left, as Arabic does. Hebrew letters do not connect, but most Arabic letters do
+* [Joining](joining.md): the script rule that makes letters connect. Most Arabic letters change shape for the start, middle or end of a word, or for standing alone
+* [Ligature](../../programming-terms/fonts/ligature.md): one shape that stands for two or more characters. In Arabic, lam (ل) and alef (ا) become لا. This is expected, not a style choice, so check that the font has it
+* [Mark](mark.md): a symbol that is added to another symbol. When a product shows Arabic vowel marks, test that each one stays in place on its letter
+* [Script](script.md): a set of symbols, marks and rules for writing. Arabic is one, and many languages use it
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as how Arabic letters join and which way Arabic runs
+* [Symbol](symbol.md): one visual element of a script. In the Arabic script, the letters and the marks are its symbols
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name that a user types separate, so that it cannot change the order of the Arabic text around it
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. One component can often serve Arabic and English, so make a separate version only when the Arabic layout is truly different
+* [Left-to-right](left-to-right.md): the opposite direction to Arabic. Numbers, web addresses and Latin names run this way inside an Arabic line
+* [Right-to-left](right-to-left.md): the direction Arabic runs in. On the web, a developer has to set it, because naming the language as Arabic does not set the direction
+* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. In an Arabic layout, space made for the left of a word ends up on the wrong side, so use start and end
+* [Text direction](text-direction.md): the script rule that says which way text runs. Arabic runs right to left, so navigation and alignment are mirrored, but the controls of a media player are not
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Arabic, it also needs instructions for joining the letters and placing the marks
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Persian, Urdu and other languages use letters that Arabic does not, so check every language you support
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One Arabic letter may have four, and the letters beside it decide which one is shown
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Sans Arabic for Arabic text
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the instructions for joining Arabic letters, so check
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The ones that join Arabic letters are not style choices, so a rule that turns all features off breaks the words
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Arabic text
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (5)</summary>
+
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. In Arabic, these parts reach much further up than in Latin, and vowel marks add more height
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. In Arabic, these parts reach much further down, so they can touch the next line
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. Keep it at zero for Arabic, because extra space can pull joined letters apart
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Choose the value with real Arabic text, not from English, and test with vowel marks if your product shows them
+* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Arabic letters or marks end up outside the text box
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. An Arabic letter and the vowel mark on it are two characters, as in `بَ`
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Direction is a separate job, so Arabic can run the correct way and still have letters that do not join
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Tools can use different ones, so test a joined Arabic word in every tool your team uses, not only in the browser
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Arabic comes out as separate letters even with the right font
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Arabic ones are in several blocks, so a font that covers only the main block can miss letters that other languages need
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. The Arabic script is called الأبجدية العربية, and in a menu that name needs its direction set too
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates. For counting, it lists six word forms for the Arabic language and two for English, so plan labels for more than two
+* [Language](../linguistics/language.md): the Arabic script is used to write many, such as Arabic, Persian, Urdu and Pashto
+* [Language family](../linguistics/language-family.md): languages that share an origin. Hindi and Urdu are in one family, but Urdu is written in the Arabic script, so it needs a different font and a right-to-left layout
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With `ar-EG`, for Arabic in Egypt, numbers can appear in the digits of the Arabic script, so leave room for both kinds
+* [Orthography](orthography.md): the rules one language has for using a script. Arabic, Persian and Urdu share the Arabic script, but differ in some symbols and digits
+* [Writing system](writing-system.md): a script together with the orthography of one language. A font can pass a check for the Arabic script and still fail for one language, so check each one
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can name a font for Arabic, but each tool still has to join the letters, so test every tool
+* [Design token](../../design-terms/design-token.md): saves one design decision. Name it for its role, such as body text, so that it can stand for one typeface in Latin text and another in Arabic text
+
+</details>
+
+<details>
+
+<summary>Backlinks: 83 pages that link to Arabic script</summary>
+
+**Writing systems & script terms (37):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Harakat](harakat.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (2):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md)
+
+**Typography (12):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
+
+**Design tokens (2):** [Design token](../../design-terms/design-token.md) · [Spacing](../../design-terms/design-tokens/spacing.md)
+
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (14):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (8):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Developing OpenType Fonts for Arabic Script (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/arabic)
 * Design tools: [Noto Sans Arabic (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans+Arabic)
 * Foundations: [Unicode Arabic code chart (U+0600)](https://www.unicode.org/charts/PDF/U0600.pdf)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
-### Sources
+## Cited sources
 
 1. The Arabic script is used for writing the Arabic language and has been extended to represent a number of other languages, such as Persian, Urdu, Pashto, Sindhi, and Uyghur, as well as many African languages - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
 2. Vowels and various other marks may be written as combining marks called tashkil, which are applied to consonantal base letters. In normal writing, however, these marks are omitted - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)

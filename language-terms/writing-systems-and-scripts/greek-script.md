@@ -87,17 +87,127 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
+**Also called:**
+
+* Greek alphabet: names the script by its type, because Greek is an alphabet. [Richard Ishida's notes on Greek](https://r12a.github.io/scripts/grek/el.html) use this name
+
 ### Related terms and mentions
 
-[Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Ascender](../../design-terms/typography/ascender.md) · [Autonym](../linguistics/autonym.md) · [Bidirectional text](bidirectional-text.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Cyrillic script](cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Diacritic](diacritic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Hebrew script](hebrew-script.md) · [ICU](../../programming-terms/internationalization-and-localization/icu.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (9)</summary>
+
+* [Alphabet](alphabet.md): the type of script Greek is. Consonants and vowels each have their own letters
+* [Cyrillic script](cyrillic.md): an alphabet that comes from the Greek script. Russian, Bulgarian, Serbian and many other languages use it
+* [Diacritic](diacritic.md): a small mark added to a symbol. Modern Greek uses two, one for stress and one that shows two vowels are read separately
+* [Latin script](latin-script.md): an alphabet that Greek strongly influenced. Some letters of the two scripts look the same, but do not type one in place of the other
+* [Ligature](../../programming-terms/fonts/ligature.md): one shape that stands for two or more characters. In Greek, a ligature is optional, so text is still correct without it
+* [Mark](mark.md): a symbol that goes with another symbol. In Greek, the mark on ά shows that the vowel is stressed
+* [Script](script.md): a set of symbols, marks and rules for writing. Greek is one, and it is used for the Greek language
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as which way Greek runs. Writing ς at the end of a word is a spelling rule, so it belongs to orthography
+* [Symbol](symbol.md): one visual element of a script. In Greek, the letters and the marks on vowels are its symbols
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (8)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Greek, the script is called Ελληνικό αλφάβητο
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. Greek capitals drop most accents, and nothing in the capitals shows where they were, so keep the original text
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Greek there before you design those formats
+* [ICU](../../programming-terms/internationalization-and-localization/icu.md): ready-made code that products can use to change the case of Greek text, so that Σ becomes ς at the end of a word
+* [Language](../linguistics/language.md): a system of words and grammar that a community uses. The Greek script is used to write the Greek language
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With a code for Greek, software can look up how dates and numbers are written
+* [Orthography](orthography.md): the rules one language has for using a script. In Greek, the small letter sigma is written ς at the end of a word and σ elsewhere
+* [Writing system](writing-system.md): a script together with the orthography of one language. Supporting Greek takes both: the letters in the font, and rules such as the accent on a stressed vowel
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Greek, it needs the vowels with accents, not only the plain letters
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Classical Greek spelling needs more of them than modern Greek, so check the one you use
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for a Greek character, software borrows one from another font or shows an empty box
+* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. A setting for it changes nothing if the font has no kerning for Greek letters
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Greek as well as Latin, so one font can serve both
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The name tells you how the file is arranged, not whether it has Greek letters
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. One of them gives small caps for Greek, but software may fake them when the font has none
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Choose one for Greek that sits well beside your Latin one, and ask somebody who reads Greek to judge it
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Greek Α and Latin A are two characters that look the same, and a false name can mix them to trick a reader
+* [Code point](../../programming-terms/text-in-software/code-point.md): the number that Unicode gives a character. Greek Α and Latin A have different ones, so a search for one may not find the other
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Greek is not one of them, but its text still goes through shaping
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Greek vowels are letters of their own, so they appear in the order they are stored
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so check Greek text in every one your team uses
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. It does not choose between σ and ς, so the right letter has to be in the stored text
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Modern Greek is in one block and classical spelling needs a second, so tell a developer which one you use
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Greek sentence, so one line holds two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Greek text around it
+* [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
+* [Left-to-right](left-to-right.md): the direction Greek runs in, so Greek text is aligned to the left by default
+* [Right-to-left](right-to-left.md): the opposite direction to Greek. A product that adds a language with this direction has to mirror its whole layout, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. Greek runs the same way as Latin, so adding it is less work than adding a right-to-left script
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. Write down whether you support classical Greek spelling, because it needs more from the font
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Name it for its role, such as body text, so that Greek can have its own typeface
+
+</details>
+
+<details>
+
+<summary>Backlinks: 44 pages that link to Greek script</summary>
+
+**Writing systems & script terms (15):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Bidirectional text](bidirectional-text.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (4):** [Ascender](../../design-terms/typography/ascender.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Kerning](../../design-terms/typography/kerning.md) · [Small caps](../../design-terms/typography/small-caps.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (10):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (4):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [ICU](../../programming-terms/internationalization-and-localization/icu.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (4):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Developing OpenType Fonts for Standard Scripts (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/standard)
 * Design tools: [Noto Sans (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans)
 * Foundations: [Unicode Greek and Coptic code chart (U+0370)](https://www.unicode.org/charts/PDF/U0370.pdf)
 
-### Sources
+## Cited sources
 
 1. The Greek script is used for writing the Greek language. The Greek script had a strong influence on the development of the Latin, Cyrillic, and Coptic scripts - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
 2. Greek letters come in uppercase and lowercase pairs - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)

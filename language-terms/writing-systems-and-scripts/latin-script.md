@@ -94,17 +94,140 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
+**Also called:**
+
+* Roman alphabet: another name for the Latin alphabet. [Omniglot](https://www.omniglot.com/writing/latin.htm) calls it "The Latin, or Roman, alphabet"
+* Roman script: another name for the same script, given in [Writing Systems Technical Resources](https://writingsystems.info/scrlang/scripts/latn/), a site by SIL
+
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Ascender](../../design-terms/typography/ascender.md) · [Autonym](../linguistics/autonym.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Casing](../../design-terms/design-tokens/casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Cyrillic script](cyrillic.md) · [Descender](../../design-terms/typography/descender.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Diacritic](diacritic.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Greek script](greek-script.md) · [Hanging baseline](hanging-baseline.md) · [Hebrew script](hebrew-script.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Left-to-right](left-to-right.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Line height](../../design-terms/typography/line-height.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](../linguistics/macrolanguage.md) · [Mark](mark.md) · [Measure](../../design-terms/typography/measure.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Ol Chiki script](ol-chiki.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Readability](../../design-terms/typography/readability.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Shirorekha](shirorekha.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tone mark](tone-mark.md) · [Tracking](../../design-terms/typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md) · [x-height](../../design-terms/typography/x-height.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (9)</summary>
+
+* [Alphabet](alphabet.md): the type of script Latin is. Consonants and vowels each have their own letters
+* [Cyrillic script](cyrillic.md): another alphabet. Serbian can be written in Cyrillic or Latin, and some letters of the two scripts look the same
+* [Diacritic](diacritic.md): a small mark added to a symbol to change its sound or meaning, such as the one on É. Many languages add them to Latin letters
+* [Greek script](greek-script.md): the script that the Latin alphabet comes from, by way of the Etruscans. Greek Α and Latin A can look the same, but software stores them as different characters
+* [Ligature](../../programming-terms/fonts/ligature.md): one shape that stands for two or more characters. In Latin text, the "fi" ligature is a style choice, and nothing breaks without it
+* [Mark](mark.md): a symbol that goes with another symbol. In Latin, a letter can carry one, and in Vietnamese a vowel can carry two
+* [Script](script.md): a set of symbols, marks and rules for writing. Latin is one, and hundreds of languages use it
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as which way Latin runs. Each language then adds its own rules, such as spelling
+* [Symbol](symbol.md): one visual element of a script. In Latin, the letters and their marks are symbols, and many languages need more than the basic 26 letters
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (9)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language picker, use names such as `Deutsch` and `français`, not "German" and "French"
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language, so the capital of `i` is `İ` in Turkish and `I` in English
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Latin script
+* [Language](../linguistics/language.md): the Latin script is used to write hundreds, such as English, Spanish, French, Vietnamese, Turkish and Yoruba
+* [Language family](../linguistics/language-family.md): languages that share an origin. English and Spanish may be able to share a Latin font, but Russian and Hindi, in the same family, each need a font for another script
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `en-US` for English in the United States, so that software can look up what is usual there
+* [Macrolanguage](../linguistics/macrolanguage.md): a group of close languages that also counts as one. Its languages can differ in script: Inuinnaqtun uses Latin, and Inuktitut can also use Canadian Aboriginal Syllabics
+* [Orthography](orthography.md): the rules one language has for using a script. French and German share the Latin script, but German starts every noun with a capital
+* [Writing system](writing-system.md): a script together with the orthography of one language. French and Vietnamese share a script but not a writing system, so supporting one does not cover the other
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. One that works for English may not have the letters and marks Vietnamese needs
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A label such as "supports Latin" is not enough, so check each language, and the names that people type
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for `é`, software may borrow it from another font, and one letter looks different from the rest
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Latin, but a script such as Devanagari has a Noto font of its own
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. An OpenType font can hold instructions for Latin text, such as kerning and where to place marks
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. In Latin text, standard ligatures are normally on to begin with, and small caps are off until you choose them
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Thai or Arabic text
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Latin letter with an accent can be saved as one character, or as a letter and a separate mark
+* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. In Latin text, `n` followed by a combining tilde appears as `ñ`
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Latin is not one of them, but its accents still have to be placed
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Latin vowels are letters of their own, so they appear in the order they are stored
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so test a word such as Tiếng Việt in every one your team uses
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. In Latin text, it can join "fi" into one shape or put an accent on its letter
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The basic Latin letters are in one block, but Vietnamese needs characters from at least four
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (3)</summary>
+
+* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. In Latin text, the "o" in "To" often sits a little under the "T"
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Vietnamese can need more than English or French, because one letter can carry two marks
+* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that marks on capitals, such as the ones on Ẩ, do not end up outside the text box
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Latin sentence, so one line holds two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Latin text around it
+* [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
+* [Left-to-right](left-to-right.md): the direction Latin runs in. It is the default on the web, so it is easy to build a layout that works in no other direction
+* [Right-to-left](right-to-left.md): the opposite direction to Latin. A product that adds a language with this direction has to mirror its whole layout, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. Adding a language that runs the same way as Latin is less work than adding one that does not
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. List the languages you support, not only "Latin", because they can need different letters and line heights
+* [Design token](../../design-terms/design-token.md): saves one design decision, such as the line height, for design tools and code to share. A theme can then give Vietnamese a taller one
+
+</details>
+
+<details>
+
+<summary>Backlinks: 71 pages that link to Latin script</summary>
+
+**Writing systems & script terms (19):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Greek script](greek-script.md) · [Hanging baseline](hanging-baseline.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Macrolanguage](../linguistics/macrolanguage.md)
+
+**Typography (16):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
+
+**Design tokens (2):** [Casing](../../design-terms/design-tokens/casing.md) · [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (12):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (8):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (5):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Developing OpenType Fonts for Standard Scripts (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/standard)
 * Design tools: [Noto Sans (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans)
 * Foundations: [Unicode Basic Latin code chart (U+0000)](https://www.unicode.org/charts/PDF/U0000.pdf)
 
-### Sources
+## Cited sources
 
 1. The Latin script was derived from the Greek script. Today it is used to write a wide variety of languages all over the world - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
 2. A writing system that consists of letters for the writing of both consonants and vowels is called an alphabet ... The Latin alphabet is the most widespread and well-known example of an alphabet - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)

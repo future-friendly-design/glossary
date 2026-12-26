@@ -85,16 +85,133 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
+**Also called:**
+
+* Varang Kshiti: another name for the script, given on [Writing Systems Technical Resources](https://writingsystems.info/scrlang/scripts/wara/) and [Omniglot](https://www.omniglot.com/writing/varangkshiti.htm)
+
 ### Related terms and mentions
 
-[Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Autonym](../linguistics/autonym.md) · [Bidirectional text](bidirectional-text.md) · [Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Endangered language](../linguistics/endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hebrew script](hebrew-script.md) · [Kerning](../../design-terms/typography/kerning.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Ol Chiki script](ol-chiki.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Wancho script](wancho-script.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (9)</summary>
+
+* [Alphabet](alphabet.md): the type of script Warang Citi is. Its vowels are full letters, so a font test has to include them as well as the consonants
+* [Conjunct](conjunct.md): one combined shape for consonants with no vowel between them. Warang Citi has only a few, which makes them easy to forget in a test
+* [Ligature](../../programming-terms/fonts/ligature.md): one shape that stands for two or more characters. A conjunct is one kind. Other ligatures in a Warang Citi font are optional
+* [Mark](mark.md): a symbol that changes or goes with another symbol. Warang Citi vowels are not marks, so there are no vowel marks to place above or below a letter
+* [Ol Chiki script](ol-chiki.md): another alphabet from India with full letters for vowels. Ol Chiki has no capital letters, so a style with capitals can work in Warang Citi and does nothing in Ol Chiki
+* [Script](script.md): a set of symbols, marks and rules for writing. To support Warang Citi, plan for a font, a keyboard layout and a test with real words
+* [Script rules](script-rules.md): say how the symbols of a script behave. Warang Citi has capital and small letters, unlike most scripts of its region, so check what happens when software changes the case
+* [Symbol](symbol.md): one visual element of a script. Warang Citi has its own digits as well as letters, so check that numbers show correctly too
+* [Wancho script](wancho-script.md): another alphabet from India with full letters for vowels. Wancho has tone marks to place, so a test that passes for Warang Citi is not enough for Wancho
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (9)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. If a language menu offers a choice of scripts, show this one as 𑢹𑣗𑣁𑣜𑣊 𑣏𑣂𑣕𑣂
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Ho early, because your product has to supply any format that is missing
+* [Devanagari script](devanagari.md): another script that Ho is written in, in some places. A Devanagari font does not show Warang Citi, so a product with both needs shapes for both
+* [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Poor support on devices is a different problem, so a missing font for Warang Citi does not show that a language is at risk
+* [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when a person presses a key. Check that people can type both the capital and the small letters of Warang Citi with it
+* [Language](../linguistics/language.md): Warang Citi is a script, and Ho is the language. Ho is written in several scripts, so "supports Ho" does not say which one
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, used to look up things such as how numbers are written. Warang Citi has its own digits, so ask which digits readers expect
+* [Orthography](orthography.md): the rules one language has for using a script, such as when to use a capital letter. Ask the Ho community, and do not copy the rules of English
+* [Writing system](writing-system.md): a script together with the orthography of one language. A font can show every letter of Warang Citi, and the punctuation or numbers can still be wrong for Ho
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If the bold file for Warang Citi is not loaded, a browser makes a rough copy by thickening the regular shapes
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Warang Citi, check the capital letters, the small letters and the digits, or some may show as empty boxes
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A new font changes every glyph but not the stored text, so Warang Citi text that shows as boxes can still be correct
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Warang Citi covers this one, but ask people who read the script if they like to read it in that style
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A file in this format holds only the shapes somebody drew, so the name does not promise that Warang Citi is included
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Most Warang Citi text needs none, so a font can look complete and still not form the few conjuncts
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Your brand's Latin typeface may not include Warang Citi, so choose a second typeface that does, and ask someone who reads the script to judge it
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A conjunct in Warang Citi is asked for with an extra character, the zero width joiner, so the text can hold more characters than a reader sees
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Warang Citi needs only a little, so ordinary words can look right while a conjunct is wrong
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Warang Citi the vowels are letters in the line, so none has to move to the other side of a consonant
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Different tools can use different ones, so look at Warang Citi text in every tool your team uses, not only the browser
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. For Warang Citi, test it with a word that has a conjunct, because most other text needs little shaping
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It does not supply shapes or a keyboard, so Warang Citi can be in Unicode and still be missing from a device
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (1)</summary>
+
+* [Kerning](../../design-terms/typography/kerning.md): adjusts the space between pairs of shapes. Good kerning in your brand font says nothing about the font that shows Warang Citi, so look at that one too
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): an Arabic name keeps its own right-to-left direction inside a line of Warang Citi, and its letters still have to join
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Warang Citi text around them
+* [Hebrew script](hebrew-script.md): Hebrew words keep their right-to-left direction inside a line of Warang Citi, but a number among those words still runs left to right
+* [Left-to-right](left-to-right.md): the direction Warang Citi runs in, and the default on the web. That makes it easy to fix a layout to the left edge, which breaks in a right-to-left language
+* [Right-to-left](right-to-left.md): the opposite direction to Warang Citi. A language that runs this way needs the whole layout mirrored, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. Warang Citi runs the same way as Latin, so a layout made for Latin text needs fewer changes for Warang Citi than for Arabic
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share decisions. Write down there what you learn about Warang Citi, because the rules may not be in any library yet
+* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it by its role, such as `font-family-body`, so that it can hold one typeface for Latin and another for Warang Citi
+
+</details>
+
+<details>
+
+<summary>Backlinks: 35 pages that link to Warang Citi script</summary>
+
+**Writing systems & script terms (14):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Conjunct](conjunct.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Wancho script](wancho-script.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (1):** [Kerning](../../design-terms/typography/kerning.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Noto Sans Warang Citi (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans+Warang+Citi)
 * Foundations: [Unicode Warang Citi code chart (U+118A0)](https://www.unicode.org/charts/PDF/U118A0.pdf)
 
-### Sources
+## Cited sources
 
 1. The Warang Citi script is a recently devised left-to-right alphabet - The Unicode Standard, Version 18.0, Chapter 13: South and Central Asia-II [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/)
 2. The script is used to write the Ho language, a North Munda language which has an emergent literary tradition - The Unicode Standard, Version 18.0, Chapter 13: South and Central Asia-II [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/)

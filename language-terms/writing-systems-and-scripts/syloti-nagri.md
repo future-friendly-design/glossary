@@ -86,16 +86,124 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
+**Also called:**
+
+* Sylheti Nagari: another spelling, used by [Omniglot](https://www.omniglot.com/writing/syloti.htm) for its sample text
+* Sylheti Nagri: another spelling, after the name of the language, Sylheti. [SIL](https://writingsystems.info/scrlang/scripts/sylo/) has "also called Sylheti Nagri"
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Autonym](../linguistics/autonym.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Endangered language](../linguistics/endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hebrew script](hebrew-script.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Matra](matra.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (9)</summary>
+
+* [Abugida](abugida.md): the type of script Syloti Nagri is. Each consonant comes with a built-in vowel, and a vowel mark can change it
+* [Brahmic scripts](brahmic-scripts.md): the family Syloti Nagri belongs to. The scripts in it are related, but each one needs its own design decisions
+* [Conjunct](conjunct.md): two or more consonants combined into one shape. Syloti Nagri can form them with a mark called the hasanta
+* [Mark](mark.md): a symbol that is added to another symbol. Syloti Nagri has vowel marks, the hasanta and a mark called the anusvara
+* [Matra](matra.md): a mark that changes the vowel of a consonant. In Syloti Nagri, it replaces the built-in vowel, which is the sound "o"
+* [Script](script.md): a set of symbols, marks and rules for writing. Syloti Nagri is one, and it is used to write Sylheti
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as how Syloti Nagri marks attach and which way the script runs
+* [Symbol](symbol.md): one visual element of a script. In Syloti Nagri, the 27 consonants, the independent vowels and the marks are its symbols
+* [Virama](virama.md): a mark that removes the built-in vowel of a consonant. In Syloti Nagri, the hasanta does this, for example at the end of a word
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (10)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For this script, it is ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
+* [Bengali-Assamese script](bengali-assamese.md): another script that Sylheti is written in. Syloti Nagri has no digits of its own and generally uses the Bengali ones, so test numbers too
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Check what it has for Sylheti, and in which script
+* [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Conventions for an endangered script may not be recorded yet, so ask fluent readers
+* [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character each key types. Offer a layout for Syloti Nagri with the font, so that people can type the script
+* [Language](../linguistics/language.md): Syloti Nagri is used to write Sylheti, which is spoken in northeast Bangladesh and in southeast Assam in India
+* [Latin script](latin-script.md): another script that Sylheti is written in. Text in Latin letters can be Sylheti too, so do not guess the language from the script
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Sylheti is spoken in more than one country
+* [Orthography](orthography.md): the rules one language has for using a script. For Sylheti, first find out which script the community uses
+* [Writing system](writing-system.md): a script together with the orthography of one language. Sylheti can be written with Syloti Nagri, Bengali-Assamese or Latin
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Syloti Nagri, it also needs instructions for placing vowel marks and forming conjuncts
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font made for Bengali does not show Syloti Nagri, although Sylheti is written in both scripts
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A font can have all the Syloti Nagri shapes and still not place the marks correctly
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Syloti Nagri has the characters of this script, and the instructions they need
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The format does not tell you if a font has the shapes and instructions that Syloti Nagri needs
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Some are a choice of style, but Syloti Nagri needs the ones that place vowel marks and form conjuncts
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Syloti Nagri text
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Syloti Nagri consonant with its vowel mark can look like one unit and be several characters, so test character limits
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in some scripts. Syloti Nagri needs it, because its symbols cannot simply be set side by side
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It reads the font's instructions, places the Syloti Nagri vowel marks and forms the conjuncts
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Syloti Nagri looks wrong even with the right font
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The numbers for Syloti Nagri run from `U+A800` to `U+A82F`, written the way Unicode writes them
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction, even inside a line of Syloti Nagri text that runs left to right
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that a user types (set it apart in the code), so that it cannot change the order of the Syloti Nagri text around it
+* [Hebrew script](hebrew-script.md): runs right to left. Test Syloti Nagri text with a Hebrew name and punctuation in it, because the punctuation can land in the wrong place
+* [Left-to-right](left-to-right.md): the direction Syloti Nagri runs in, so Syloti Nagri text is aligned to the left by default
+* [Right-to-left](right-to-left.md): the opposite direction to Syloti Nagri. If you add a language that runs this way, the whole layout has to be mirrored, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. It is left to right for every language written in Syloti Nagri
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions, such as the typeface for Syloti Nagri and the keyboard layout to offer with it
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. When fluent readers tell you a rule for Syloti Nagri, write it into your tokens
+
+</details>
+
+<details>
+
+<summary>Backlinks: 33 pages that link to Syloti Nagri script</summary>
+
+**Writing systems & script terms (15):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (7):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Noto Sans Syloti Nagri (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans+Syloti+Nagri)
 * Foundations: [Unicode Syloti Nagri code chart (U+A800)](https://www.unicode.org/charts/PDF/UA800.pdf)
 
-### Sources
+## Cited sources
 
 1. Syloti Nagri is a lesser-known Brahmi-derived script used for writing the Sylheti language - The Unicode Standard, Version 18.0, Chapter 15: South and Central Asia-IV [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-15/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-15/)
 2. Sylheti is an Indo-European language spoken by some 5 million speakers in the Barak Valley region of northeast Bangladesh and southeast Assam in India - The Unicode Standard, Version 18.0, Chapter 15: South and Central Asia-IV [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-15/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-15/)
