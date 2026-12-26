@@ -18,7 +18,7 @@ The page to copy for everything below the `***` is always [Line height](../../de
 | A family or group of scripts | [family-of-scripts.md](family-of-scripts.md) | [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
 | Design tokens, design systems or systems thinking | [own-subject.md](own-subject.md) | [Naming convention](../../design-terms/design-tokens/naming-convention.md) | Settled |
 | Typography | [typography-term.md](typography-term.md) | [Line height](../../design-terms/typography/line-height.md) | Still changing |
-| Language and linguistics | [linguistics-term.md](linguistics-term.md) | [Phoneme](../../language-terms/linguistics/phoneme.md) | Still changing |
+| Language and linguistics | [linguistics-term.md](linguistics-term.md) | [Autonym](../../language-terms/linguistics/autonym.md) | Still changing |
 | A whole topic, with `entry_type: overview` | [topic-page.md](topic-page.md) | [Characters, encoding & text model](../../terms/characters-encoding.md) | Kept for two pages |
 | A section, in its folder's `README.md` | [landing-page.md](landing-page.md) | [Internationalization & localization](../../programming-terms/internationalization-and-localization/README.md) | Settled |
 | A parent, a child, or half of a pair that people mix up | Its topic's template, then [page-roles.md](page-roles.md) | | Proposed |
@@ -56,7 +56,7 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam app
 - [ ] The page matches its template, the [References](every-page.md#references) included, and `python3 scripts/references.py PAGE` finds no problem, and you have decided each reminder it prints. A fresh reviewer has compared the reason beside each term with that term's page.
 - [ ] Every piece of advice has been compared with Sam's own decision records, newest first, apart from the check of the facts. If one disagrees, the page does not go to her yet. A recording of a workshop shows how she explains something, and does not say what her method is.
 - [ ] No point appears twice.
-- [ ] A fresh reader with no other context can say why the term matters in a design system, and when to pay attention.
+- [ ] A fresh reader who sees only "Why it matters" passes [its test](every-page.md#test-it), which asks something else about a term that is mostly about words.
 - [ ] It is no longer than the page it replaces, unless she asked for more.
 - [ ] No section is there only because the template has it. Leave a section out when it would only repeat something.
 - [ ] The pull request lists everything that came off the page, each with one of three outcomes:

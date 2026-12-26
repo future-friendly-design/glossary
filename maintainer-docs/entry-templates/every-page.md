@@ -20,7 +20,7 @@ Every other section is there only when it adds something, because "not every ent
 | Section | Its job | Leave it out when |
 | --- | --- | --- |
 | Definition | What the term is, with an example close to the start | Never |
-| Why it matters in design systems | When the term matters most, and what it changes | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
+| Why it matters in design systems | When the term matters most, and how a change travels through it to other parts | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
 | How teams do it | Published design systems side by side, each linked to the page where it was checked | Teams do not really differ |
 | Example | One real case, or a few that build on each other | The Definition, or a table on the page, already shows it |
 | Do and don't | What to do about it and what to avoid, as a table | It would add nothing |
@@ -35,9 +35,19 @@ Every other section is there only when it adds something, because "not every ent
 
 "Do and don't" and "In practice" do the same job, so a page has one or the other.
 Which one a kind of page uses is in its template.
-Guidance in any of these sections says what to do first, and why second.
-What a tool cannot do is a reason, and never the advice itself.
 Before you add a new kind of section, search the glossary for one that already does that job.
+
+### Guidance
+
+For "Do and don't" and "In practice". The table to copy is on [Autonym](../../language-terms/linguistics/autonym.md). These rules are Claude's, after Sam asked about its first version: "do we even use the word autonym again that table?" (2026-12-26)
+
+- Say what to do first, and why second. What a tool cannot do is a reason, and never the advice itself.
+- Name the term, and start with the advice a designer needs most.
+- A row that belongs on another term's page goes there.
+- In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
+- Try the first row's advice literally on an odd case. A draft for Autonym gave `English (English)`.
+- "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
+- To test it, cover the page's title. Can a reader say which term it is about, and which row matters most?
 
 ## Definition
 
@@ -54,24 +64,61 @@ Before you add a new kind of section, search the glossary for one that already d
 ## Why it matters in design systems
 
 The mental model is the title itself: "the content needs to positively address that" (Sam, 2026-12-26).
-Say why the term does matter, and what it affects in a design system, with a link to each of those terms.
+The term is one part of a system, and this section shows how a change travels through that system.
+Sam approved this approach on Autonym the same day. The wording of these rules is Claude's ([record 0038](../../adr-decisions/0038-why-it-matters-shows-how-a-change-travels.md)).
 
-The model is [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), which Sam wrote: "This is a great example of how this section should work."
-It names the goal, links to the design term it affects, and walks through one real case.
+Somebody who reads only this section can:
 
-- Open by saying when to pay attention. The pattern is Sam's, as it reads on Phoneme: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...". A page that opens by saying how little a term matters is "easy to skip and ignore".
-- Start from something that a person who is not a specialist already knows or can see.
-- Use the words a team would use, such as "a voice assistant" or "a form field", so that a person or an agent who searches for them finds the term.
-- Do not group the points by project: "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
-- What to do and what to avoid go in the section for guidance, not here.
-- Keep up to about four points as bullets. With more than that, or when the points have the same shape, use a table: what changes, an example, and the pages to read (proposed, and used on [Language](../../language-terms/linguistics/language.md)).
+- name the term
+- retell how one change travels, in at least two steps: a product adds a language in another script, so the text may run the other way, so the layout of its components may have to change
+- say when to pay attention to the term
 
-- Name the term early, and say in a few words what it is, even though the Definition did. Some readers and tools see only this section. On 2026-12-26, 7 of 20 linguistics pages did not name their term here. To test it, give a fresh reader this section alone, without the title, and ask what it is about.
+Two kinds of page do this in their own way. A term that is mostly about words has something else to retell; see the table below. On design token, design system and systems thinking pages the same model applies, and [own-subject.md](own-subject.md) has the form, which is still an open question.
+
+**Pages to copy.** Where one of them breaks a rule here, the page is right:
+
+- [Script](../../language-terms/writing-systems-and-scripts/script.md), which Sam wrote "as something to benchmark against"
+- [Autonym](../../language-terms/linguistics/autonym.md), for a different kind of term, a name
+- [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), for a short section. Sam wrote it: "This is a great example of how this section should work."
+- [Line height](../../design-terms/typography/line-height.md), for a table
+
+### Find the chain first
+
+1. Look at what the page already has. The case to follow is often there.
+2. Write down what changes what, with the page or source that says so beside each step. Start with what brings the term in or makes it change, such as a new language or a new font.
+3. Two effects of the same cause are not a chain. If you have only one step, read the pages the term links to, and never invent one. If there is still only one, a few sentences are enough, as for many pages about a source or an organization. With several causes, finish one chain before you start the next.
+
+| The term is | Show | Such as |
+| --- | --- | --- |
+| Part of a chain | What makes it matter, what changes next, and what changes after that | Script, Autonym |
+| An outcome of many decisions | Which decisions change it, and at the end what a team then decides | Readability |
+| Mostly about words | Who can misunderstand it, and what then goes wrong, in place of the two steps | Symbol |
+
+### Choose the form
+
+- **Running text** when one part leads to the next, usually with one step in each paragraph.
+- **A table** when many parts sit side by side, or when the section gets long. A sentence above it says when to pay attention, and each row says what changes what.
+- **Not bullets with one effect in each,** because they lose the links between the parts.
+- **`#### Examples`** at the end of the section, usually only when a second case changes the answer. On Script, Serbian keeps the layout and Punjabi changes it.
+
+### Write it
+
+- **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. "When we zoom in and look at how a phoneme is connected ..." is Sam's sentence for Phoneme, so do not copy it. An opening that says how little a term matters is "easy to skip and ignore". Symbol, which Sam wrote, is the one exception.
+- **Be specific.** Name the thing and the person: Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
+- **Be honest.** Link each part of the chain to its page. Check each "decides", "changes" and "has to" against that page or the source, and write "may" where it says so.
+- **Use a mistaken idea only when teams really have it,** and correcting it shows the chain. Say it as a teammate would, then what is true in it, and why it is not enough, as on Script and Autonym. What breaks, and how to fix it, goes under Common mistake. If it fits both, Common mistake wins. A term that is mostly about words is the exception: what goes wrong is part of this section.
+- **End on what a team decides,** or on what a person can then do.
+- **Move what is not part of the chain, and do not lose it.** Advice usually goes in the [section for guidance](#guidance). A fact goes in the section it fits, and comes out only when the page says it already or it has no source. An accessibility rule gets a place of its own, such as its row in the table on Line height. Check that no word loses its explanation in the move.
+- **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
+
+### Test it
+
+Give a fresh reader this section alone, without the page's title. Ask which term it is about, when to pay attention to it, and to retell the longest "A, so B, so C" with the words it came from. For a term about words, ask who could misunderstand it and what then goes wrong.
 
 ## Example
 
 An example is on almost every page, most often in the Definition.
-A section of its own is for a few examples that build on each other, or for one that needs more room.
+A section of its own is for a few examples that build on each other, or for one that needs more room. Examples of how a change travels go [inside "Why it matters"](#choose-the-form).
 Leave the section out when the points or a table already show the case.
 In one small test on Phoneme (one AI reader for each version), taking out the Example lost little, and taking out the Do and don't table as well lost much more.
 
@@ -217,6 +264,7 @@ The text on the pages in Writing systems & scripts is Sam's own writing. Agents 
 | | |
 | --- | --- |
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
-| Last changed | 2026-12-26: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks. Those groups were always visible, and no page has them any more |
+| Last changed | 2026-12-26: "Why it matters" shows how a change travels, and guidance names its term, because separate bullets had lost the connections. Earlier the same day: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks. Those groups were always visible, and no page has them any more |
 | Converted | To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
-| Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
+| "Why it matters" in this shape | The pages to copy have it. Each other page changes when its cluster is reviewed. Writing systems & scripts is Sam's own text, so those pages stay as they are |
+| Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
