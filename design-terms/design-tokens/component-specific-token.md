@@ -11,7 +11,6 @@ summary: "When it comes to describing token structure (also known as token archi
 related: [token-structure, option-token, decision-token, alias-token, design-token, component, breaking-change, theme]
 child_of: token-structure
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-25
 contributors: [sam-gordashko]
 further_reading:

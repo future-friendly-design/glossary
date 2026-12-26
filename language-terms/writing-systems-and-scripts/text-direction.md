@@ -24,7 +24,6 @@ related:
   - script-rules
 child_of: script-rules
 status: voice-passed
-version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
 contributors:
   - sam-gordashko

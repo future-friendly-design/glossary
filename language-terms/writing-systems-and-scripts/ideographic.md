@@ -18,7 +18,6 @@ related:
   - script
 child_of: script
 status: voice-passed
-version_added: 0.1
 updated: 2026-06-22T00:00:00.000Z
 contributors:
   - sam-gordashko

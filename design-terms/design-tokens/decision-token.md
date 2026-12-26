@@ -14,7 +14,6 @@ child_of: token-structure
 contrasts_with:
   - alias-token
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-25
 contributors: [sam-gordashko]
 further_reading:

@@ -213,7 +213,7 @@ It is closed, and last in Related terms and mentions. A page that nothing links 
 
 Both use the headings `### Also called`, `### Further reading` and `### Sources`.
 
-The text on the pages in Writing systems & scripts is Sam's own writing. Agents add only the part below the `***`. They may correct a fact that a primary source shows to be wrong, with the source, and tell her afterwards.
+The text on the pages in Writing systems & scripts is Sam's own writing. Agents add only the part below the `***`. They may correct a fact that a primary source shows to be wrong, with the source, and tell her afterwards. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
 
 ## State of the shared parts
 

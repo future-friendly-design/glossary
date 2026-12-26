@@ -15,7 +15,6 @@ related:
   - measure
   - typography
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-26
 contributors:
   - sam-gordashko

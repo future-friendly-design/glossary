@@ -10,7 +10,6 @@ depth: deep
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
 related: [leading, line-height, typography]
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-26
 contributors: [sam-gordashko]
 further_reading:

@@ -14,7 +14,6 @@ related:
   - text-expansion
   - collation
 status: voice-passed
-version_added: 0.1
 updated: 2026-10-13
 contributors:
   - sam-gordashko

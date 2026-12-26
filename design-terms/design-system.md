@@ -23,7 +23,6 @@ related:
 contrasts_with:
   - component-library
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-25
 contributors:
   - sam-gordashko
