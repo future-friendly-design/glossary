@@ -18,7 +18,7 @@ related:
 child_of: design-token
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,7 @@ Watch the word category, though. The format also uses it for a [group](token-gro
 
 ### Common mistake
 
-Still putting the token type at the front of every name because older systems had to. It costs you the start of the name, the most useful space. Let the type do the sorting, and use the start of the name for where the decision sits in your system. [Option tokens](option-token.md) can still start with the property, such as `colors` or `dimension`.
+Still putting the token type at the front of every name because older systems had to. It costs you the start of the name, the most useful space. Let the type do the sorting, and use the start of the name for where the decision sits in your system. [Option tokens](option-token.md) can still start with the property, such as `colors` or `spacing`.
 
 ### Future friendly approach to token types
 

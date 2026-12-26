@@ -19,7 +19,7 @@ related:
 child_of: design-system
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -88,7 +88,7 @@ Building for every client you can imagine. If you never know what is coming, it 
 
 When you build your own, try this.
 
-* **Keep client names out of the shared parts.** A component or a [decision token](decision-token.md), which is named for its intended use, works for the next client only if it isn't called after this one. Try putting the client's name on the theme, and nowhere else.
+* **Keep client names out of the shared parts.** A component or a [decision token](decision-token.md), which is named for its intended use, works for the next client only if it isn't called after this one. Try putting the client's name on the theme and on the colours made only for that client, and nowhere else.
 * **Look for values typed straight in.** A colour code typed into a component is a place the next brand cannot reach. Use a token there instead.
 * **Ask your developers about component-specific tokens.** A [component-specific token](component-specific-token.md) tells the system where to use a decision, such as the background of a button. They add more code, so not every system needs them. They start to help when developers want one set of components that they can theme for every new client.
 * **Keep clients apart.** You don't want one client to open a file and see another client's work. You can give each brand its own file, as long as every file is set up in exactly the same way.
