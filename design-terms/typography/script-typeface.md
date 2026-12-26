@@ -4,6 +4,9 @@ slug: script-typeface
 aliases:
   - script typeface
   - script type
+keywords:
+  - script typeface
+  - script type
 level: foundational
 depth: core
 summary: In typography, a script typeface is a typeface drawn to look like handwriting.

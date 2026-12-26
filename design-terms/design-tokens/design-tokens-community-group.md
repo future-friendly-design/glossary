@@ -8,6 +8,13 @@ aliases:
   - design tokens specification
   - design tokens format
   - Design Tokens Format Module
+keywords:
+  - DTCG
+  - DTCG format
+  - DTCG spec
+  - design tokens specification
+  - design tokens format
+  - Design Tokens Format Module
 tags:
   - design-token
 level: intermediate
@@ -70,17 +77,13 @@ Nobody has to use the format, and these published design systems are at differen
 | [Fluent](https://github.com/microsoft/fluentui-token-pipeline), by Microsoft | It had a format of its own first, and moved its token files to a draft of the shared one<sup>8</sup> |
 | [Cloudscape](https://cloudscape.design/foundation/visual-foundation/design-tokens/), by Amazon Web Services | The file it shares is inspired by the format and is not the same.<sup>9</sup> One colour token there holds a light value and a dark value together<sup>10</sup> |
 
-### Also called
-
-People say DTCG, the spec, or the DTCG format. You may also hear "the W3C spec", because the W3C, an organization that publishes standards for the web, hosts the group. The document itself says that it is not a W3C Standard.<sup>11</sup> The finished documents are community group reports.
-
 ### Common mistake
 
-Expecting the format to tell you how to organize or name your tokens. It says how a token is written, and it leaves the strategy to you.<sup>12</sup> You won't find a rule that says you need three tiers, or that a colour should be called `primary`. Those are decisions about your [token structure](token-structure.md), how your design decisions are organized and named.
+Expecting the format to tell you how to organize or name your tokens. It says how a token is written, and it leaves the strategy to you.<sup>11</sup> You won't find a rule that says you need three tiers, or that a colour should be called `primary`. Those are decisions about your [token structure](token-structure.md), how your design decisions are organized and named.
 
 ### Future friendly approach to the Design Tokens Community Group format
 
-**Learn to read one token, and leave the long document for when you have a question.** A token file is written in JSON, a plain text format that many programs can read.<sup>13</sup> This is one token from Future Friendly UI, Sam Gordashko's design system, with its groups left out. With its groups, its name is `dimension.space.dynamic.sm`.
+**Learn to read one token, and leave the long document for when you have a question.** A token file is written in JSON, a plain text format that many programs can read.<sup>12</sup> This is one token from Future Friendly UI, Sam Gordashko's design system, with its groups left out. With its groups, its name is `dimension.space.dynamic.sm`.
 
 ```json
 "sm": {
@@ -92,16 +95,20 @@ Expecting the format to tell you how to organize or name your tokens. It says ho
 
 `sm` is the token's own name. `$value` is what was decided, and here it [references](alias-token.md) another token, so its name is inside curly braces. `$type` is the [kind of value](token-type.md), and `$description` is a note for people.
 
-In this format, every token needs a name and a value.<sup>14</sup> It also needs a type, but the type doesn't have to be written on the token itself. It can come from the token it references, or from its group.<sup>15</sup> The description is optional.<sup>16</sup> The dollar signs keep the format's own words apart from the names you choose, so a name must not start with one. It must not have a curly brace or a period in it either.<sup>17</sup>
+In this format, every token needs a name and a value.<sup>13</sup> It also needs a type, but the type doesn't have to be written on the token itself. It can come from the token it references, or from its group.<sup>14</sup> The description is optional.<sup>15</sup> The dollar signs keep the format's own words apart from the names you choose, so a name must not start with one. It must not have a curly brace or a period in it either.<sup>16</sup>
 
 When you start working with the format, try this.
 
 * **Link to the dated version.** The group also publishes drafts that are still changing. The address with `2025.10` in it stays the same, so the person who follows your link sees what you saw.
-* **Notice which words are rules.** In the format, MUST marks a requirement and SHOULD marks strong advice. The examples, diagrams, notes and writing guidelines are there to help and are not rules, and neither is any section marked non-normative.<sup>18</sup>
-* **Ask each tool what it supports.** "Supports DTCG" can mean an older draft or only some kinds of token. On 25 December 2026, Figma's help page said that it only imports sizes written in pixels,<sup>19</sup> so a size written in `rem`, a unit that grows with the reader's text size, would not come in. Try a real file with a shadow, a text style and a reference in it, and look at what comes out.
-* **Take part if you want to.** The group is open to everyone, and there is no fee to join a W3C community group.<sup>20</sup>
+* **Notice which words are rules.** In the format, MUST marks a requirement and SHOULD marks strong advice. The examples, diagrams, notes and writing guidelines are there to help and are not rules, and neither is any section marked non-normative.<sup>17</sup>
+* **Ask each tool what it supports.** "Supports DTCG" can mean an older draft or only some kinds of token. On 25 December 2026, Figma's help page said that it only imports sizes written in pixels,<sup>18</sup> so a size written in `rem`, a unit that grows with the reader's text size, would not come in. Try a real file with a shadow, a text style and a reference in it, and look at what comes out.
+* **Take part if you want to.** The group is open to everyone, and there is no fee to join a W3C community group.<sup>19</sup>
 
 ***
+
+### Also called
+
+People say DTCG, the spec, or the DTCG format. You may also hear "the W3C spec", because the W3C, an organization that publishes standards for the web, hosts the group. The document itself says that it is not a W3C Standard.<sup>20</sup> The finished documents are community group reports.
 
 ### Related terms and mentions
 
@@ -124,13 +131,13 @@ When you start working with the format, try this.
 8. "This tool was originally designed to process files in Microsoft's proprietary design token format. Our design token files are now in the W3C Design Token Community Group draft standard format" - Fluent UI token pipeline README, Microsoft [https://github.com/microsoft/fluentui-token-pipeline](https://github.com/microsoft/fluentui-token-pipeline)
 9. "The JSON format is inspired by the Design Tokens Format Module by the Design Tokens Community Group" - Design tokens, Cloudscape Design System (Amazon Web Services) [https://cloudscape.design/foundation/visual-foundation/design-tokens/](https://cloudscape.design/foundation/visual-foundation/design-tokens/)
 10. "color- tokens have the following format: { light: string, dark: string }" - Design tokens, Cloudscape Design System (Amazon Web Services) [https://cloudscape.design/foundation/visual-foundation/design-tokens/](https://cloudscape.design/foundation/visual-foundation/design-tokens/)
-11. "It is not a W3C Standard nor is it on the W3C Standards Track." - Design Tokens Format Module 2025.10, Status of This Document [https://www.designtokens.org/tr/2025.10/format/#sotd](https://www.designtokens.org/tr/2025.10/format/#sotd)
-12. "It defines the format for token exchange while leaving organizational strategy to design system teams." - FAQ, Design Tokens Community Group [https://www.designtokens.org/faq/](https://www.designtokens.org/faq/)
-13. "Design token files are JSON (https://www.json.org/) files that adhere to the structure described in this specification." and "Broad support in many programming languages' standard libraries." - Design Tokens Format Module 2025.10, 4. File format [https://www.designtokens.org/tr/2025.10/format/#x4-file-format](https://www.designtokens.org/tr/2025.10/format/#x4-file-format)
-14. "A (Design) Token is information associated with a human readable name, at minimum a name/value pair." - Design Tokens Format Module 2025.10, 3.1 (Design) Token [https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token)
-15. "the token's type cannot be determined and the token MUST be considered invalid." - Design Tokens Format Module 2025.10, 5.2.2 Type [https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type](https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type)
-16. "A plain text description explaining the token's purpose can be provided via the optional $description property." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
-17. "token and group names MUST NOT begin with the $ character" and "the following characters MUST NOT be used anywhere in a token or group name" - Design Tokens Format Module 2025.10, 5.1.1 Character restrictions [https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions](https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions)
-18. "As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative." and "The key words MAY, MUST, MUST NOT, SHOULD, and SHOULD NOT in this document are to be interpreted as described in BCP 14" - Design Tokens Format Module 2025.10, 1. Conformance [https://www.designtokens.org/tr/2025.10/format/#x1-conformance](https://www.designtokens.org/tr/2025.10/format/#x1-conformance)
-19. "The token’s unit value must be set to px. Other values are not supported." - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-20. "Anyone may participate." and "No Membership is required." - About W3C Community and Business Groups, W3C [https://www.w3.org/community/about/](https://www.w3.org/community/about/)
+11. "It defines the format for token exchange while leaving organizational strategy to design system teams." - FAQ, Design Tokens Community Group [https://www.designtokens.org/faq/](https://www.designtokens.org/faq/)
+12. "Design token files are JSON (https://www.json.org/) files that adhere to the structure described in this specification." and "Broad support in many programming languages' standard libraries." - Design Tokens Format Module 2025.10, 4. File format [https://www.designtokens.org/tr/2025.10/format/#x4-file-format](https://www.designtokens.org/tr/2025.10/format/#x4-file-format)
+13. "A (Design) Token is information associated with a human readable name, at minimum a name/value pair." - Design Tokens Format Module 2025.10, 3.1 (Design) Token [https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token)
+14. "the token's type cannot be determined and the token MUST be considered invalid." - Design Tokens Format Module 2025.10, 5.2.2 Type [https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type](https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type)
+15. "A plain text description explaining the token's purpose can be provided via the optional $description property." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
+16. "token and group names MUST NOT begin with the $ character" and "the following characters MUST NOT be used anywhere in a token or group name" - Design Tokens Format Module 2025.10, 5.1.1 Character restrictions [https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions](https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions)
+17. "As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative." and "The key words MAY, MUST, MUST NOT, SHOULD, and SHOULD NOT in this document are to be interpreted as described in BCP 14" - Design Tokens Format Module 2025.10, 1. Conformance [https://www.designtokens.org/tr/2025.10/format/#x1-conformance](https://www.designtokens.org/tr/2025.10/format/#x1-conformance)
+18. "The token’s unit value must be set to px. Other values are not supported." - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+19. "Anyone may participate." and "No Membership is required." - About W3C Community and Business Groups, W3C [https://www.w3.org/community/about/](https://www.w3.org/community/about/)
+20. "It is not a W3C Standard nor is it on the W3C Standards Track." - Design Tokens Format Module 2025.10, Status of This Document [https://www.designtokens.org/tr/2025.10/format/#sotd](https://www.designtokens.org/tr/2025.10/format/#sotd)

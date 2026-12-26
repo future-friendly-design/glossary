@@ -3,6 +3,8 @@ term: Code unit
 slug: code-unit
 aliases:
   - code value
+keywords:
+  - code value
 level: intermediate
 depth: core
 summary: >-

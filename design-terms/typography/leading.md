@@ -3,6 +3,8 @@ term: Leading
 slug: leading
 aliases:
   - line spacing
+keywords:
+  - line spacing
 level: foundational
 depth: core
 summary: In typography, leading is the distance from one line of text to the next, usually measured from one baseline to the next.
@@ -65,11 +67,11 @@ Take 16px text with 24px from one baseline to the next. That is 150% of the size
 
 Now suppose the letters of the [font](../../programming-terms/fonts/font.md), from the top of the tallest to the bottom of the lowest, take up 19px of those 24. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above the letters and 2.5px below. Both people are describing the same paragraph.
 
+***
+
 ### Also called
 
 Line spacing. In design tools and in CSS, the control that sets it is called [line height](line-height.md) (Figma: Line height · CSS: `line-height`). WCAG treats the names as the same thing and writes "Line height (line spacing)".<sup>15</sup>
-
-***
 
 ### Related terms and mentions
 

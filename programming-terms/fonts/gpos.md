@@ -3,6 +3,8 @@ term: GPOS
 slug: gpos
 aliases:
   - Glyph Positioning table
+keywords:
+  - Glyph Positioning table
 level: advanced
 depth: core
 summary: GPOS is the part of a font file that tells software where to place each glyph in relation to the glyphs around it.

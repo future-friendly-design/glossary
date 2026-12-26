@@ -6,6 +6,11 @@ aliases:
   - kanji
   - hanja
   - Chinese characters
+keywords:
+  - hanzi
+  - kanji
+  - hanja
+  - Chinese characters
 level: intermediate
 depth: core
 summary: >-

@@ -5,6 +5,10 @@ aliases:
   - breaking changes
   - incompatible change
   - backward incompatible change
+keywords:
+  - breaking changes
+  - incompatible change
+  - backward incompatible change
 tags:
   - design-system
 level: foundational
@@ -61,14 +65,6 @@ These published design systems all have a written rule for what is breaking. The
 | [USWDS](https://github.com/uswds/uswds/wiki/Release-process), the U.S. government's design system | Changes to the parts of its code that other people build on. Examples are how the HTML of a component is arranged,<sup>4</sup> and certain names, even ones its guides never mention<sup>5</sup> |
 | [Primer](https://github.com/primer/react/blob/main/contributor-docs/versioning.md), by GitHub | Using a different shared token inside a component usually doesn't count. It does when that token exists only in a new major version<sup>6</sup> |
 
-### Also called
-
-In software you will also read incompatible change, or backward incompatible change. Backward compatible means that work made with the old version still runs with the new one.
-
-The signal for one is often in a [version number](design-systems/versioning.md). Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>7</sup> If a team gives its whole library one version number, say `1.4.0`, and any component has a breaking change, the next version is `2.0.0`.<sup>8</sup>
-
-Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, [typography](../terms/typography.md) and space should count as breaking even when the names stay the same,<sup>9</sup> because new typography can make text wrap or be cut off. If your team agrees, write down which ones.
-
 ### Common mistake
 
 Making a breaking change by accident, when you tidy up names because you found a better way. It is easy to do. You read a good article about naming, rename every token in one afternoon and send the update to the code. The names really are better, and everything that used the old ones is now broken. The same thing can happen when you rename a few layers and publish the library, which sends the update to everyone who uses it. The new names may still be worth it, but they are a release to plan with your developers, not a clean-up.
@@ -95,10 +91,18 @@ When you have to make a breaking change, try this.
 
 * **Plan it as a team.** A breaking change is okay when there is a good reason for it. Agree on the new names, decide when they go out, and line up design and code so they change together.
 * **Say that it is breaking.** Tell people before the update reaches them, and say which names have changed.
-* **Keep the old one for a while.** Mark the old library or token as [deprecated](design-systems/deprecation.md), which means it still works but should not be used for new work. Then introduce the new one and give people time to move. Semantic Versioning requires the second number, called the minor version, to go up when something is marked as deprecated.<sup>10</sup>
+* **Keep the old one for a while.** Mark the old library or token as [deprecated](design-systems/deprecation.md), which means it still works but should not be used for new work. Then introduce the new one and give people time to move. Semantic Versioning requires the second number, called the minor version, to go up when something is marked as deprecated.<sup>7</sup>
 * **Write down why.** Record the reason in an [architecture decision record](architecture-decision-record.md), so nobody changes the names back later.
 
 ***
+
+### Also called
+
+In software you will also read incompatible change, or backward incompatible change. Backward compatible means that work made with the old version still runs with the new one.
+
+The signal for one is often in a [version number](design-systems/versioning.md). Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>8</sup> If a team gives its whole library one version number, say `1.4.0`, and any component has a breaking change, the next version is `2.0.0`.<sup>9</sup>
+
+Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, [typography](../terms/typography.md) and space should count as breaking even when the names stay the same,<sup>10</sup> because new typography can make text wrap or be cut off. If your team agrees, write down which ones.
 
 ### Related terms and mentions
 
@@ -117,7 +121,7 @@ When you have to make a breaking change, try this.
 4. "Changing the way in which elements with .usa- class names are structured in HTML" - Release process, U.S. Web Design System [https://github.com/uswds/uswds/wiki/Release-process](https://github.com/uswds/uswds/wiki/Release-process)
 5. "Changing the name of any .usa- class name (documented or not)" - Release process, U.S. Web Design System [https://github.com/uswds/uswds/wiki/Release-process](https://github.com/uswds/uswds/wiki/Release-process)
 6. "changes to CSS Custom Properties that use values from Primer Primitives are not a breaking change unless the token only exists in a new major version of Primer." - Versioning, Primer (GitHub) [https://github.com/primer/react/blob/main/contributor-docs/versioning.md](https://github.com/primer/react/blob/main/contributor-docs/versioning.md)
-7. "Major version X (X.y.z | X > 0) MUST be incremented if any backward incompatible changes are introduced to the public API." - Semantic Versioning 2.0.0, rule 8 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
-8. "if any component has a breaking change, the entire library increments the major number from 1.4.0 to 2.0.0." - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
-9. "In this article, I propose that at least Color, Typography, and Space warrant criteria that constitute breaking change." and "If you adjust system typography, their elements may wrap or crop in unexpected ways." - Nathan Curtis, Visual Breaking Change in Design Systems [https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4](https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4)
-10. "It MUST be incremented if any public API functionality is marked as deprecated." - Semantic Versioning 2.0.0, rule 7, on the minor version (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+7. "It MUST be incremented if any public API functionality is marked as deprecated." - Semantic Versioning 2.0.0, rule 7, on the minor version (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+8. "Major version X (X.y.z | X > 0) MUST be incremented if any backward incompatible changes are introduced to the public API." - Semantic Versioning 2.0.0, rule 8 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+9. "if any component has a breaking change, the entire library increments the major number from 1.4.0 to 2.0.0." - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
+10. "In this article, I propose that at least Color, Typography, and Space warrant criteria that constitute breaking change." and "If you adjust system typography, their elements may wrap or crop in unexpected ways." - Nathan Curtis, Visual Breaking Change in Design Systems [https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4](https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4)

@@ -4,6 +4,9 @@ slug: token-name
 aliases:
   - design token name
   - token path
+keywords:
+  - design token name
+  - token path
 tags:
   - design-token
 level: foundational
@@ -61,10 +64,6 @@ These published design systems all build a token name from parts in a set order,
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for token files. It does not choose an order, but it has some rules for names. Token names are case-sensitive, so `font-size` and `FONT-SIZE` are two different names.<sup>7</sup> Names that differ only in capital letters are still likely to end up as duplicates once a tool turns them into code.<sup>8</sup> As requirements, a name must not start with `$`,<sup>9</sup> and it must not contain `{`, `}` or a period.<sup>10</sup> The periods you see in a long token name join several names together.
 
-### Also called
-
-Token path, or just path, is what the format calls the group names and the token's name joined by periods.<sup>11</sup> The two uses of "name" collide here. When most people say "token name", they mean the whole thing, like `color.icon.success`. In the format, the name is only the label on the token itself,<sup>12</sup> which there is `success`. The same name can be used in different groups.<sup>13</sup>
-
 ### Common mistake
 
 Treating a change to a token name as tidying up. Anything that asks for the old name can't find it any more, which makes a rename a [breaking change](../breaking-change.md), an update to your design tokens that requires an engineer to manually update the code. Renaming a token that is used in the automated steps between design and development can break a live website. Ask the people who look after that code first.
@@ -92,15 +91,19 @@ This token comes from Future Friendly UI, Sam Gordashko's design system.
 
 You can tell who, what, where, when, why and how just by looking at the name and nothing else.
 
-The name can look different in code, because a [translation tool](style-dictionary.md), which turns token data from one format into another,<sup>14</sup> rewrites it. All token names are modified on the way, according to the engineering preferences.<sup>15</sup> The most common changes are to change capital letters and punctuation, to [flatten](token-flattening.md) the names (squash the [group](token-group.md) names and the token's name into one piece of text), to add or remove prefixes (extra words at the front), and to remove designer-specific words.<sup>16</sup> For CSS, the language that styles web pages, the switch token could become `--form-switch-checked-rest-root-background-color`.
+The name can look different in code, because a [translation tool](style-dictionary.md), which turns token data from one format into another,<sup>11</sup> rewrites it. All token names are modified on the way, according to the engineering preferences.<sup>12</sup> The most common changes are to change capital letters and punctuation, to [flatten](token-flattening.md) the names (squash the [group](token-group.md) names and the token's name into one piece of text), to add or remove prefixes (extra words at the front), and to remove designer-specific words.<sup>13</sup> For CSS, the language that styles web pages, the switch token could become `--form-switch-checked-rest-root-background-color`.
 
 To try this in your own system, start here.
 
-* **Put where it lives first.** Token names are long, and that is a real estate problem.<sup>17</sup> Design tools cut long names off,<sup>18</sup> so start with the part that shows where in your system the decision is meant to be applied.<sup>19</sup>
+* **Put where it lives first.** Token names are long, and that is a real estate problem.<sup>14</sup> Design tools cut long names off,<sup>15</sup> so start with the part that shows where in your system the decision is meant to be applied.<sup>16</sup>
 * **Ask ten people.** If you don't know whether everyone who could be sharing a name understands it, ask them what they think it is used for. If the humans don't know and the agents (software that does tasks for you) don't know, then maybe the name needs to change.
 * **Check that names stay different once flattened.** If a tool takes the punctuation out, `1-5` and `15` both come out as `15`, and one could overwrite the other.
 
 ***
+
+### Also called
+
+Token path, or just path, is what the format calls the group names and the token's name joined by periods.<sup>17</sup> The two uses of "name" collide here. When most people say "token name", they mean the whole thing, like `color.icon.success`. In the format, the name is only the label on the token itself,<sup>18</sup> which there is `success`. The same name can be used in different groups.<sup>19</sup>
 
 ### Related terms and mentions
 
@@ -123,12 +126,12 @@ To try this in your own system, start here.
 8. "having token names that differ only in case is likely to cause identical and undesirable duplicates in the output" - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
 9. "token and group names MUST NOT begin with the $ character." - Design Tokens Format Module 2025.10, 5.1.1 Character restrictions (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions](https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions)
 10. "the following characters MUST NOT be used anywhere in a token or group name: { (left curly bracket) } (right curly bracket) . (period)" - Design Tokens Format Module 2025.10, 5.1.1 Character restrictions (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions](https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions)
-11. "Token paths are constructed by concatenating group names and token names with periods (.)." - Design Tokens Format Module 2025.10, 6.7.2 Path Construction [https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction)
-12. "The parent object's key is the token name." - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
-13. "The same name can be used in different groups." - Design Tokens Format Module 2025.10, 6.10.3 Translation tools [https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools](https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools)
-14. "Design token translation tools translate token data from one format to another." - Design Tokens Format Module 2025.10, 3.4 Translation tool [https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool](https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool)
-15. "All token names are modified during the transformation stage according to the engineering preferences." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-16. The list "Change casing and punctuation", "Flatten them to remove groups", "Add or remove front matter/prefixes", "Remove designer-specific words" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-17. "Token names are long, and we have a real estate problem." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-18. "In our design tools, when names are long, they get truncated." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-19. "Even if these names are truncated, I can tell by the first part of the token name where, in my system, each decision is intended to be applied." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+11. "Design token translation tools translate token data from one format to another." - Design Tokens Format Module 2025.10, 3.4 Translation tool [https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool](https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool)
+12. "All token names are modified during the transformation stage according to the engineering preferences." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+13. The list "Change casing and punctuation", "Flatten them to remove groups", "Add or remove front matter/prefixes", "Remove designer-specific words" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+14. "Token names are long, and we have a real estate problem." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+15. "In our design tools, when names are long, they get truncated." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+16. "Even if these names are truncated, I can tell by the first part of the token name where, in my system, each decision is intended to be applied." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+17. "Token paths are constructed by concatenating group names and token names with periods (.)." - Design Tokens Format Module 2025.10, 6.7.2 Path Construction [https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction)
+18. "The parent object's key is the token name." - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
+19. "The same name can be used in different groups." - Design Tokens Format Module 2025.10, 6.10.3 Translation tools [https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools](https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools)

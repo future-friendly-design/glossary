@@ -3,6 +3,8 @@ term: Tamil script
 slug: tamil-script
 aliases:
   - tamil
+keywords:
+  - tamil
 level: intermediate
 depth: core
 summary: >-

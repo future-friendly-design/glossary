@@ -61,6 +61,7 @@ An entry has two parts: machine-readable frontmatter at the top, then the human-
 term: Line height            # canonical display name
 slug: line-height            # equals the filename, lowercase and hyphenated
 aliases: []                  # other names for the same thing; [] if none
+                             # `python3 scripts/keywords.py` copies these and `tool_names` to `keywords`, which the site's search reads
 tags: [typography]           # broader concepts this term is "about"
 level: foundational          # foundational | intermediate | advanced
 depth: deep                  # core | deep (see "Two depths" below)
@@ -111,9 +112,6 @@ Where this shows up in real design or engineering work and why a practitioner ca
 ### Example              (a single short example can go in the Definition instead)
 Concrete and specific. Briefly gloss any jargon you name.
 
-### Also called          (only when the term has another name)
-What tools and specs call this, e.g. "Figma: Line height. CSS: line-height."
-
 ### Common mistake       (deep entries only)
 The pitfall practitioners actually hit.
 
@@ -123,6 +121,9 @@ accessibility, and language or script support. Link a source that shows it, not 
 tells it.
 
 ***
+
+### Also called          (only when the term has another name)
+What tools and specs call this, e.g. "Figma: Line height. CSS: line-height."
 
 ### Related terms and mentions   (every entry)
 Links to the related terms, every glossary term the entry mentions, and the overview page of its category.

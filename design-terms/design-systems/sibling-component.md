@@ -5,6 +5,10 @@ aliases:
   - sibling components
   - sibling
   - siblings
+keywords:
+  - sibling components
+  - sibling
+  - siblings
 tags:
   - design-system
 level: intermediate
@@ -68,10 +72,6 @@ These published design systems and libraries draw the line in different places. 
 
 None of these four splits off the button for deleting things. At least two of them make the icon button, which has different parts inside, a component of its own.
 
-### Also called
-
-**Sibling** has another meaning that is more common. In Figma, siblings are objects contained within the same [parent](parent-component.md).<sup>10</sup> On a web page, siblings are on the same level under the same parent.<sup>11</sup> The label and the icon inside a button are siblings in that sense. Here the word is about a family of components in a library, and siblings don't have to be used together.
-
 ### Common mistake
 
 Splitting things that belong together. The resting look and the hover look of a button should stay in one component, because the button moves between them while someone is using it. The same goes for versions that designers often swap while they work, such as a strong and a subtle button in the same row. If you split those, every swap becomes a search.
@@ -87,11 +87,15 @@ If one of your components is getting too big, try this.
 * **Count, then look inside.** At about 25 versions, ask the question. The more layers (the pieces inside it) a component has, the lower that number can be.
 * **Ask whether anyone would swap them.** Designers often change a small button into a medium one, so sizes can stay together. They rarely change a neutral button into a danger button, so those can be separate in the design file, even if they are one button in code.
 * **Compare the anatomy.** When the [parts inside](component-anatomy.md) one version are very different from the rest, it can be easier to manage on its own. It is still a sibling.
-* **Try a flat name.** `button-neutral` shows the whole name wherever it appears. With `button/neutral`, Figma may show only "neutral", and the designer can't tell what kind of thing it is. A slash suits [child components](child-component.md), which people don't need to pick from a list. Figma itself recommends names with a slash,<sup>12</sup> so if your team already uses them, that is fine too.
+* **Try a flat name.** `button-neutral` shows the whole name wherever it appears. With `button/neutral`, Figma may show only "neutral", and the designer can't tell what kind of thing it is. A slash suits [child components](child-component.md), which people don't need to pick from a list. Figma itself recommends names with a slash,<sup>10</sup> so if your team already uses them, that is fine too.
 
 It is a choice, not a rule. If one component with all its versions works for your team, keep it.
 
 ***
+
+### Also called
+
+**Sibling** has another meaning that is more common. In Figma, siblings are objects contained within the same [parent](parent-component.md).<sup>11</sup> On a web page, siblings are on the same level under the same parent.<sup>12</sup> The label and the icon inside a button are siblings in that sense. Here the word is about a family of components in a library, and siblings don't have to be used together.
 
 ### Related terms and mentions
 
@@ -113,6 +117,6 @@ It is a choice, not a rule. If one component with all its versions works for you
 7. "default" | "xs" | "sm" | "lg" | "icon" | "icon-xs" | "icon-sm" | "icon-lg" - Button, shadcn/ui documentation [https://ui.shadcn.com/docs/components/base/button](https://ui.shadcn.com/docs/components/base/button)
 8. "Danger button has three styles: primary, tertiary, and ghost." - Button, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
 9. "4. Icon button A. Container B. Icon" - Button, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
-10. "Siblings are objects that are contained within the same parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
-11. "Sibling nodes: Nodes that sit on the same level under the same parent node in the DOM tree." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)
-12. "We recommend you use the slash-separated convention, such as Component/State or Icon/Name." - Name and organize components, Figma Learn [https://help.figma.com/hc/en-us/articles/360038663994-Name-and-organize-components](https://help.figma.com/hc/en-us/articles/360038663994-Name-and-organize-components)
+10. "We recommend you use the slash-separated convention, such as Component/State or Icon/Name." - Name and organize components, Figma Learn [https://help.figma.com/hc/en-us/articles/360038663994-Name-and-organize-components](https://help.figma.com/hc/en-us/articles/360038663994-Name-and-organize-components)
+11. "Siblings are objects that are contained within the same parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
+12. "Sibling nodes: Nodes that sit on the same level under the same parent node in the DOM tree." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)

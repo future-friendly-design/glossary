@@ -3,6 +3,8 @@ term: Font subsetting
 slug: font-subsetting
 aliases:
   - subsetting
+keywords:
+  - subsetting
 level: advanced
 depth: core
 summary: Font subsetting is the practice of making a smaller copy of a font file by keeping only the glyphs and instructions needed for the characters a product expects to use.

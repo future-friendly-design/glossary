@@ -4,6 +4,9 @@ slug: hangul
 aliases:
   - Hangeul
   - Korean alphabet
+keywords:
+  - Hangeul
+  - Korean alphabet
 level: intermediate
 depth: core
 summary: Hangul is a script used to write Korean.

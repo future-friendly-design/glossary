@@ -33,6 +33,8 @@ jobs:
       - if: ${{ !cancelled() }}
         run: python3 scripts/test_backlinks.py
       - if: ${{ !cancelled() }}
+        run: python3 scripts/test_keywords.py
+      - if: ${{ !cancelled() }}
         run: python3 scripts/test_check_templates.py
       # A reminder, never a failure: a page may be trying out a new shape
       - if: ${{ !cancelled() && github.event_name == 'pull_request' }}

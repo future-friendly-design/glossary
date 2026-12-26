@@ -5,6 +5,10 @@ aliases:
   - Figma style
   - color style
   - effect style
+keywords:
+  - Figma style
+  - color style
+  - effect style
 tags:
   - design-system
 level: foundational
@@ -62,10 +66,6 @@ Design tools save sets of settings in similar ways, and teams differ on what the
 | [Penpot](https://help.penpot.app/user-guide/design-systems/assets/), another design tool | Saves typography styles for text.<sup>7</sup> It also has a token that groups several text settings<sup>8</sup> |
 | [Sketch](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/), another design tool | Has Text Styles for text and Layer Styles for shapes.<sup>9</sup> You choose whether a text style includes colour and alignment<sup>10</sup> |
 
-### Also called
-
-Figma: style, or by its kind: color style, text style, effect style, layout guide style, animation style. An effect style that holds a shadow is usually a box shadow in CSS, the code that styles web pages, so "box shadow" is the clearer name to use with developers. In everyday talk "style" can also mean the whole look of something. In CSS, developers use it for any rule that changes how a page looks. This page covers only the Figma sense.
-
 ### Common mistake
 
 Expecting a text style to match the code. A text style looks like one thing in Figma, but in code its parts are separate properties, and Figma's settings do not line up with them one for one. A style called `Heading 1` does not make the text a heading on a web page either. That is a separate choice a developer makes, and it matters to [people who use a screen reader](accessibility.md), software that reads a page aloud. Share the style's name and the values inside it, and say what the text is for.
@@ -101,6 +101,10 @@ To try this in your own file, start here.
 * **Expect to set borders by hand.** Figma has no border style. A border's colour, width and corner are separate settings, so give each one its own variable.
 
 ***
+
+### Also called
+
+Figma: style, or by its kind: color style, text style, effect style, layout guide style, animation style. An effect style that holds a shadow is usually a box shadow in CSS, the code that styles web pages, so "box shadow" is the clearer name to use with developers. In everyday talk "style" can also mean the whole look of something. In CSS, developers use it for any rule that changes how a page looks. This page covers only the Figma sense.
 
 ### Related terms and mentions
 

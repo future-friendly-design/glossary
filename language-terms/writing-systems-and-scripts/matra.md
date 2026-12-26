@@ -3,6 +3,8 @@ term: Matra
 slug: matra
 aliases:
   - dependent vowel
+keywords:
+  - dependent vowel
 level: advanced
 depth: core
 summary: >-

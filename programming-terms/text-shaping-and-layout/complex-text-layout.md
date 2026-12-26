@@ -5,6 +5,10 @@ aliases:
   - CTL
   - complex script
   - complex script rendering
+keywords:
+  - CTL
+  - complex script
+  - complex script rendering
 level: advanced
 depth: deep
 summary: >-

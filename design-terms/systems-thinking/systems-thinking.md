@@ -4,6 +4,9 @@ slug: systems-thinking
 aliases:
   - system thinking
   - thinking in systems
+keywords:
+  - system thinking
+  - thinking in systems
 tags:
   - design-system
 level: foundational
@@ -57,10 +60,6 @@ There is more than one framework for systems thinking, and the term can mean dif
 | [The iceberg](https://thesystemsthinker.com/systems-thinking-what-why-when-where-and-how/), as Michael Goodman describes it in The Systems Thinker | Three levels of a problem: events, patterns and structure<sup>3</sup> |
 | [Policy Horizons Canada](https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml), a government team that studies possible futures | How the parts act on each other, and what that does to the whole<sup>4</sup> |
 
-### Also called
-
-Some people say system thinking, without the "s", as MIT xPRO does in the name of its course.<sup>5</sup> Thinking in systems means the same thing, and *Thinking in Systems* is the title of Donella Meadows' well-known book. Thinking systematically is different. It means working in an orderly way, step by step, and you can do that without looking at how things are connected.
-
 ### Common mistake
 
 Trying to solve a problem with many sides using a flat tool. A design system may need light and dark mode, several brands, small and large screens, and options for accessibility, all at once. A spreadsheet or a table of [variables](../figma-variable.md), the values stored in a design tool, has rows and columns. It is a two-dimensional solution to a multidimensional problem, so people open it, look at the empty grid and can't work out where anything should go. Think it through outside the grid first, and fill in the grid when you know how the parts are connected.
@@ -85,6 +84,10 @@ To try it with your team, start with these.
 If another framework suits your team better, use it. The habit of asking what something is connected to matters more than the name of the method.
 
 ***
+
+### Also called
+
+Some people say system thinking, without the "s", as MIT xPRO does in the name of its course.<sup>5</sup> Thinking in systems means the same thing, and *Thinking in Systems* is the title of Donella Meadows' well-known book. Thinking systematically is different. It means working in an orderly way, step by step, and you can do that without looking at how things are connected.
 
 ### Related terms and mentions
 

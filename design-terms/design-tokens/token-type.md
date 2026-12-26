@@ -4,6 +4,9 @@ slug: token-type
 aliases:
   - design token type
   - "$type"
+keywords:
+  - design token type
+  - $type
 tags:
   - design-token
 level: foundational
@@ -64,21 +67,15 @@ The format of the [Design Tokens Community Group](design-tokens-community-group.
 
 Many early tokens had only a name and a value,<sup>10</sup> which is very similar to a CSS variable, a named value in the language that styles web pages. In some tools the type was there early. In 2015, Theo, a tool from Salesforce that turned tokens into code, already required one.<sup>11</sup> For many teams the type came later, along with the description, which is optional.
 
-### Also called
-
-In a token file the type is labelled `$type`. The format describes a type as a predefined categorization of the token's value,<sup>12</sup> so you can think of it as the token's category, picked from a set list.
-
-Watch the word category, though. The format also uses it for a [group](token-group.md), the folder-like set that tokens are sorted into.<sup>13</sup> A group is named by your team, and a type comes from the format.
-
 ### Common mistake
 
 Still putting the token type at the front of every name because older systems had to. It costs you the start of the name, the most useful space. Let the type do the sorting, and use the start of the name for where the decision sits in your system. [Option tokens](option-token.md) can still start with the property, such as `colors` or `spacing`.
 
 ### Future friendly approach to token types
 
-**Let the type say what kind of value it is, so the name can say where it lives.** Back when a token had only a name and a value, the name had to say something about the type of thing you were using it for. When you have hundreds or thousands of tokens sitting in front of a developer, they need a way to organize them. So the best practice was to put `color` at the beginning of the name, so people and tools could sort and group all the colour tokens together.<sup>14</sup> In systems named that way, all the colours start with the word `color`, and you can't really tell from the start of the name where any of them live.
+**Let the type say what kind of value it is, so the name can say where it lives.** Back when a token had only a name and a value, the name had to say something about the type of thing you were using it for. When you have hundreds or thousands of tokens sitting in front of a developer, they need a way to organize them. So the best practice was to put `color` at the beginning of the name, so people and tools could sort and group all the colour tokens together.<sup>12</sup> In systems named that way, all the colours start with the word `color`, and you can't really tell from the start of the name where any of them live.
 
-Now that the token type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>15</sup> The name can still allude to it (hint at it). If your team chose to start its names with `color`, as Atlassian and Cloudscape do, that can work too.
+Now that the token type is its own part, you don't have to put it at the beginning of every name, because engineers can group, sort or filter by token type.<sup>13</sup> The name can still allude to it (hint at it). If your team chose to start its names with `color`, as Atlassian and Cloudscape do, that can work too.
 
 This is a selection of types from Future Friendly UI, Sam Gordashko's design system, not the full list.
 
@@ -91,9 +88,9 @@ This is a selection of types from Future Friendly UI, Sam Gordashko's design sys
 | `fontWeight` | `typeface.font-weights.inter-600-semibold` | the [font weight](../../programming-terms/fonts/font-weight.md), how thick the strokes of a font are |
 | `shadow` | `elevation.small-container.on-theme.standard` | the shadow that lifts a small panel off the page |
 
-Look at `dimension` and `number`. A `dimension` token is a numeric value that also has a unit attached to it, such as `px` for pixels.<sup>16</sup> A `number` token has no unit,<sup>17</sup> so this line height of `1.2858` means about 1.29 times the size of the text.
+Look at `dimension` and `number`. A `dimension` token is a numeric value that also has a unit attached to it, such as `px` for pixels.<sup>14</sup> A `number` token has no unit,<sup>15</sup> so this line height of `1.2858` means about 1.29 times the size of the text.
 
-Types such as `shadow` bundle several values into one decision. These make a [composite token](composite-token.md).<sup>18</sup> A [typography](../../terms/typography.md) token is one too, so it is written very differently from a duration for an animation.
+Types such as `shadow` bundle several values into one decision. These make a [composite token](composite-token.md).<sup>16</sup> A [typography](../../terms/typography.md) token is one too, so it is written very differently from a duration for an animation.
 
 To try this in your own system, start here.
 
@@ -102,6 +99,12 @@ To try this in your own system, start here.
 * **Plan a rename before dropping old prefixes.** Taking `color` off the front of names that are already in use renames them, so agree on it with your developers first.
 
 ***
+
+### Also called
+
+In a token file the type is labelled `$type`. The format describes a type as a predefined categorization of the token's value,<sup>17</sup> so you can think of it as the token's category, picked from a set list.
+
+Watch the word category, though. The format also uses it for a [group](token-group.md), the folder-like set that tokens are sorted into.<sup>18</sup> A group is named by your team, and a type comes from the format.
 
 ### Related terms and mentions
 
@@ -125,10 +128,10 @@ To try this in your own system, start here.
 9. "Translation tools MAY need to convert or format tokens differently depending on their type." - Design Tokens Format Module 2025.10, 8. Types [https://www.designtokens.org/tr/2025.10/format/#x8-types](https://www.designtokens.org/tr/2025.10/format/#x8-types)
 10. "Did you know when design tokens were first making their way into the world, they only consisted of their name and value?" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 11. "Required", "Describe the type of value" - Theo 4.0.1, README, Salesforce (published 2 September 2015) [https://unpkg.com/theo@4.0.1/README.md](https://unpkg.com/theo@4.0.1/README.md)
-12. "A token's type is a predefined categorization applied to the token's value." - Design Tokens Format Module 2025.10, 3.6 Type [https://www.designtokens.org/tr/2025.10/format/#x3-6-type](https://www.designtokens.org/tr/2025.10/format/#x3-6-type)
-13. "A group is a set of tokens belonging to a specific category." - Design Tokens Format Module 2025.10, 3.7 Group [https://www.designtokens.org/tr/2025.10/format/#x3-7-group](https://www.designtokens.org/tr/2025.10/format/#x3-7-group)
-14. "When all the tokens are in a long list, keeping things consistent really helped the engineers and the system stay organized, all color tokens could be grouped together by their name." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-15. "Now with the new addition of token type as a property, having the property at the beginning of the name in a very consistent place for all tokens is not a requirement. Engineers can group, sort, or filter by token type!" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-16. "The value MUST be an object containing a numeric value (integer or floating-point) and unit of measurement ("px" or "rem")." - Design Tokens Format Module 2025.10, 8.2 Dimension (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
-17. "Example uses for number tokens are gradient stop positions or unitless line heights." - Design Tokens Format Module 2025.10, 8.7 Number [https://www.designtokens.org/tr/2025.10/format/#x8-7-number](https://www.designtokens.org/tr/2025.10/format/#x8-7-number)
-18. "Shadow styles are therefore combinations of values that follow a pre-defined structure. In other words, shadow styles are themselves a type. Types like this are called composite types." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
+12. "When all the tokens are in a long list, keeping things consistent really helped the engineers and the system stay organized, all color tokens could be grouped together by their name." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+13. "Now with the new addition of token type as a property, having the property at the beginning of the name in a very consistent place for all tokens is not a requirement. Engineers can group, sort, or filter by token type!" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+14. "The value MUST be an object containing a numeric value (integer or floating-point) and unit of measurement ("px" or "rem")." - Design Tokens Format Module 2025.10, 8.2 Dimension (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
+15. "Example uses for number tokens are gradient stop positions or unitless line heights." - Design Tokens Format Module 2025.10, 8.7 Number [https://www.designtokens.org/tr/2025.10/format/#x8-7-number](https://www.designtokens.org/tr/2025.10/format/#x8-7-number)
+16. "Shadow styles are therefore combinations of values that follow a pre-defined structure. In other words, shadow styles are themselves a type. Types like this are called composite types." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
+17. "A token's type is a predefined categorization applied to the token's value." - Design Tokens Format Module 2025.10, 3.6 Type [https://www.designtokens.org/tr/2025.10/format/#x3-6-type](https://www.designtokens.org/tr/2025.10/format/#x3-6-type)
+18. "A group is a set of tokens belonging to a specific category." - Design Tokens Format Module 2025.10, 3.7 Group [https://www.designtokens.org/tr/2025.10/format/#x3-7-group](https://www.designtokens.org/tr/2025.10/format/#x3-7-group)

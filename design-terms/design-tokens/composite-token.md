@@ -4,6 +4,9 @@ slug: composite-token
 aliases:
   - composite design token
   - composite design decision
+keywords:
+  - composite design token
+  - composite design decision
 tags:
   - design-token
 level: foundational
@@ -63,12 +66,6 @@ The [Design Tokens Community Group](design-tokens-community-group.md), a W3C com
 
 In Figma, a [variable](../figma-variable.md) holds a single value, and a [style](../design-systems/style.md) holds a combination of values.<sup>16</sup>
 
-### Also called
-
-The format says composite token, or composite design token.<sup>17</sup> Composite design decision is another way to say it. In Figma, the closest thing you will work with is a style, such as a text style. Figma has no border style, so there a border's colour and width are set one at a time.
-
-A composite token is not the same as a [token group](token-group.md). A composite token is one token with one value made of parts. A group is a container that holds separate tokens.
-
 ### Future friendly approach to composite tokens
 
 **Keep the primitives single, and put them together in your decisions.** Where do you use composite tokens? Primitives, the values typed straight in as [option tokens](option-token.md), are usually defined on their own, such as a font family by itself. The shared [decision tokens](decision-token.md), and especially [component-specific tokens](component-specific-token.md), can use composites.
@@ -89,13 +86,19 @@ This border comes from Future Friendly UI, Sam Gordashko's design system. It is 
 | `width` | `{dimension.stroke-width.standard}` | `1px` |
 | `style` | `solid`, typed straight in | a solid line |
 
-Each part can [reference](alias-token.md) another token.<sup>18</sup> The curly braces mean "take the value of the token with this name". `color` is which colour the line is, a partly see-through black here. `width` is how thick the line is, one pixel. `style` is what kind of line it is.
+Each part can [reference](alias-token.md) another token.<sup>17</sup> The curly braces mean "take the value of the token with this name". `color` is which colour the line is, a partly see-through black here. `width` is how thick the line is, one pixel. `style` is what kind of line it is.
 
 So one token can gather decisions from several places. Change the standard stroke width once, and every border that references it follows.
 
 Try it with one heading from your own system. Write down every setting it has, and check whether each one is typed in or takes its value from another token.
 
 ***
+
+### Also called
+
+The format says composite token, or composite design token.<sup>18</sup> Composite design decision is another way to say it. In Figma, the closest thing you will work with is a style, such as a text style. Figma has no border style, so there a border's colour and width are set one at a time.
+
+A composite token is not the same as a [token group](token-group.md). A composite token is one token with one value made of parts. A group is a container that holds separate tokens.
 
 ### Related terms and mentions
 
@@ -124,5 +127,5 @@ Try it with one heading from your own system. Write down every setting it has, a
 14. "The value MUST be an object with the following properties:" and, in the list that follows, "letterSpacing: The horizontal spacing between characters. The value of this property MUST be a valid dimension value or a reference to a dimension token. lineHeight: The vertical spacing between lines of typography." - Design Tokens Format Module 2025.10, 9.8 Typography (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
 15. "color : The color of the border." and "width : The width or thickness of the border." and "style : The border's style." - Design Tokens Format Module 2025.10, 9.4 Border (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-4-border](https://www.designtokens.org/tr/2025.10/format/#x9-4-border)
 16. "Variables can store single, raw values." and "Styles are built to hold a combination of values, where all values get expressed all at once." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
-17. "A design token whose type happens to be a composite type is sometimes also called a composite (design) token." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
-18. "Sub-values may be explicit values (e.g. color values) or references to other design tokens that have the sub-value's type" - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
+17. "Sub-values may be explicit values (e.g. color values) or references to other design tokens that have the sub-value's type" - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
+18. "A design token whose type happens to be a composite type is sometimes also called a composite (design) token." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)

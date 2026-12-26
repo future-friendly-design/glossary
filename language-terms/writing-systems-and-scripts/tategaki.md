@@ -3,6 +3,8 @@ term: Tategaki
 slug: tategaki
 aliases:
   - 縦書き
+keywords:
+  - 縦書き
 level: advanced
 depth: core
 summary: >-

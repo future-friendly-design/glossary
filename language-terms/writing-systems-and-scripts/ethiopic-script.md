@@ -6,6 +6,11 @@ aliases:
   - ethiopic script
   - geez
   - fidel
+keywords:
+  - ethiopic
+  - ethiopic script
+  - geez
+  - fidel
 level: intermediate
 depth: core
 summary: >-

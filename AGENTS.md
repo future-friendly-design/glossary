@@ -23,11 +23,11 @@ What the page sections hold, for a reader (a page has only the ones it needs, an
 | Why it matters in design systems | Where it shows up in real work |
 | Example | A concrete case |
 | How teams do it | Published design systems side by side, each linked to its source |
-| Also called | What tools and specs call it |
 | Do and don't | What to do about it, and what to avoid |
 | Common mistake | The pitfall practitioners hit |
 | In practice | What to do about it in design, code and content; a page has this or "Do and don't" |
 | Future friendly approach to ... | How Sam Gordashko does it, as something to try; it is one way, not the definition |
+| Also called | What tools, specs and other teams call it, first in the reference part of the page |
 | Related terms and mentions | Links to connected entries. On newer pages, groups that say what each one helps with |
 | Backlinks | Every page that links to this one, in a closed block at the end of Related terms and mentions, on newer pages |
 | Further reading | Pages to learn more from |
@@ -72,6 +72,7 @@ One malformed file fails the entire sync, not just that page.
 - Every entry it links to lists it under "Related terms and mentions", and it lists them.
   When that entry has a Backlinks block, do not type the link: run `python3 scripts/backlinks.py PAGE`, which writes the block and nothing else. `--check` changes nothing.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
+- If the entry has `aliases` or `tool_names`, its search `keywords` match them: run `python3 scripts/keywords.py PAGE`, and never type them.
 - If the entry has `child_of`, it is one slug with an entry, and the parents do not loop.
 - If the entry has `contrasts_with`, each slug has an entry that lists this one back.
 - For a new section, "The categories in this release" in the root `README.md` names it, spelled as in `SUMMARY.md`.

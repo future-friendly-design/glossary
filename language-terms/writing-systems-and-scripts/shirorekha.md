@@ -5,6 +5,10 @@ aliases:
   - headline
   - head stroke
   - matra line
+keywords:
+  - headline
+  - head stroke
+  - matra line
 level: intermediate
 depth: core
 summary: >-

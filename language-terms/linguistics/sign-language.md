@@ -3,6 +3,8 @@ term: Sign language
 slug: sign-language
 aliases:
   - signed language
+keywords:
+  - signed language
 level: foundational
 depth: deep
 summary: A sign language is a natural language that uses the hands, arms, face and body instead of the voice.

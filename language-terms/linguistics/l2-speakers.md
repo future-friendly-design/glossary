@@ -3,6 +3,8 @@ term: L2 speakers
 slug: l2-speakers
 aliases:
   - second-language speakers
+keywords:
+  - second-language speakers
 level: foundational
 depth: deep
 summary: "L2 speakers are people who use a language that they learned after their first language or languages."

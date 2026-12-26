@@ -28,7 +28,8 @@ What it checks:
 - Every page with a Backlinks block (the newer shape of that section): the block is whole, lists every page
   that links here and no other, has the right counts, and each term the text links is in a group, a table or
   the Backlinks. scripts/backlinks.py writes the block.
-  With --link-backs-warn the problems with link-backs and Backlinks are printed but do not fail.
+- Every entry: its search `keywords` match its `aliases` and `tool_names`. scripts/keywords.py writes them.
+  With --link-backs-warn the problems with link-backs, Backlinks and keywords are printed but do not fail.
 """
 import argparse
 import posixpath
@@ -39,6 +40,7 @@ from collections import Counter
 import yaml
 
 import backlinks
+import keywords
 from pages import RELATED_SECTION, links_in, list_files, printable, without_code
 
 # Topic tags in use that have no entry of their own yet. Remove one when its entry is written.
@@ -216,6 +218,8 @@ def check(files):
         fails.append(f"README.md: add the section {name!r} to \"The categories in this release\"")
     for name in sorted(in_readme - in_nav):
         fails.append(f"README.md: {name!r} is not a section in SUMMARY.md")
+
+    link_backs += filter(None, (keywords.problem(p, data) for p, data in entries.items() if data))
 
     # Links between entries go both ways. A Backlinks block repeats links from other pages, so it holds none of its own
     targets = {p: {path for _, path in links_in(p, backlinks.own_text(body[p]))} for p in entries}

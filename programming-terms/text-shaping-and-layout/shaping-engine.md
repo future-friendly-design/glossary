@@ -3,6 +3,8 @@ term: Shaping engine
 slug: shaping-engine
 aliases:
   - shaper
+keywords:
+  - shaper
 level: intermediate
 depth: core
 summary: >-

@@ -3,6 +3,8 @@ term: Logosyllabary
 slug: logosyllabary
 aliases:
   - morphosyllabary
+keywords:
+  - morphosyllabary
 level: advanced
 depth: core
 entry_type: pointer

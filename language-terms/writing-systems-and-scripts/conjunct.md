@@ -4,6 +4,9 @@ slug: conjunct
 aliases:
   - conjunct consonant
   - ligature consonant
+keywords:
+  - conjunct consonant
+  - ligature consonant
 level: advanced
 depth: core
 summary: >-

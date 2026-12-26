@@ -3,6 +3,8 @@ term: Featural script
 slug: featural-alphabet
 aliases:
   - featural alphabet
+keywords:
+  - featural alphabet
 level: advanced
 depth: core
 summary: >-

@@ -3,6 +3,8 @@ term: Character
 slug: character
 aliases:
   - abstract character
+keywords:
+  - abstract character
 level: foundational
 depth: core
 summary: A character is the basic unit of text that software encodes and numbers.

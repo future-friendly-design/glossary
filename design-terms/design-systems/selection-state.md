@@ -5,6 +5,10 @@ aliases:
   - selection states
   - selected state
   - checked state
+keywords:
+  - selection states
+  - selected state
+  - checked state
 tags:
   - design-system
 level: foundational
@@ -65,22 +69,6 @@ These published design systems use different words for the choices that stay. So
 
 Be careful with "active". Here it means the item you are on. In CSS, the language that styles web pages, `:active` means that something is being pressed, which is an [interaction state](interaction-state.md).
 
-### Also called
-
-Many people say selected state. Developers may not use one word for all of these, because WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has a separate attribute, a setting written in the code, for each meaning:
-
-| Attribute | What it is for |
-| --- | --- |
-| `aria-checked` | Checkboxes, radio buttons and similar controls<sup>13</sup> |
-| `aria-pressed` | Toggle buttons<sup>14</sup> |
-| `aria-current` | The current item in a set, such as the page you are on<sup>15</sup> |
-| `aria-selected` | The tab that is showing, in a set of tabs, and the selected state of various other controls<sup>16</sup> |
-| `aria-expanded` | Whether a group is expanded or collapsed<sup>17</sup> |
-
-A tab can look like "the current item in a set", but the specification says that authors should not use `aria-current` in place of `aria-selected` where they mean the same thing.<sup>18</sup> So a tab uses `aria-selected`.
-
-Your design file can use other names, as long as you and your developers know which one matches which.
-
 ### Common mistake
 
 Putting every combination in one long list. It starts with "hover". Then someone adds "hover selected" and "hover not selected", then the same for every other state, and soon the list is so long that nobody can find the one they need. It works, and it gets out of hand quickly. A way around it is to keep selected as a setting of its own beside the interaction states. Each list stays short, you can combine them, and it is closer to how code works.
@@ -100,12 +88,28 @@ Read the checkbox [token name](../design-tokens/token-name.md) from left to righ
 
 One word, such as `selected`, can work for all of these too. If that suits your team, use it. Either way, you can try this.
 
-* **Give each word one job.** "Pressed" can mean that a finger is on the button right now, or that a toggle button is switched on. "Active" can mean held down, or the page you are on. [Nielsen Norman Group](https://www.nngroup.com/articles/button-states-communicate-interaction/) includes the selected state in its article about buttons because it sometimes gets confused with the pressed state.<sup>19</sup> One way to avoid that is to save each word for one meaning and write down which.
+* **Give each word one job.** "Pressed" can mean that a finger is on the button right now, or that a toggle button is switched on. "Active" can mean held down, or the page you are on. [Nielsen Norman Group](https://www.nngroup.com/articles/button-states-communicate-interaction/) includes the selected state in its article about buttons because it sometimes gets confused with the pressed state.<sup>13</sup> One way to avoid that is to save each word for one meaning and write down which.
 * **Design both sides.** "Off" is a state as well. Give it a name, such as `not-selected`, so nobody has to guess whether it was forgotten.
 * **Look at the combinations in a grid.** Put the choices across the top and the interaction states down the side. We call this a [state matrix](interaction-state.md#future-friendly-approach-to-interaction-states), and it shows you which combinations still need a design.
 * **Add a sign that is not a colour.** Draw the check mark, the line or the moving switch at the same time as the colour. WCAG 2.2 requires one at Level A, so it is easier to start with it than to add it later.
 
 ***
+
+### Also called
+
+Many people say selected state. Developers may not use one word for all of these, because WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has a separate attribute, a setting written in the code, for each meaning:
+
+| Attribute | What it is for |
+| --- | --- |
+| `aria-checked` | Checkboxes, radio buttons and similar controls<sup>14</sup> |
+| `aria-pressed` | Toggle buttons<sup>15</sup> |
+| `aria-current` | The current item in a set, such as the page you are on<sup>16</sup> |
+| `aria-selected` | The tab that is showing, in a set of tabs, and the selected state of various other controls<sup>17</sup> |
+| `aria-expanded` | Whether a group is expanded or collapsed<sup>18</sup> |
+
+A tab can look like "the current item in a set", but the specification says that authors should not use `aria-current` in place of `aria-selected` where they mean the same thing.<sup>19</sup> So a tab uses `aria-selected`.
+
+Your design file can use other names, as long as you and your developers know which one matches which.
 
 ### Related terms and mentions
 
@@ -129,10 +133,10 @@ One word, such as `selected`, can work for all of these too. If that suits your 
 10. "The active state indicates a current destination or selection." - Interaction states, eBay Playbook [https://playbook.ebay.com/foundations/interaction-states](https://playbook.ebay.com/foundations/interaction-states)
 11. "The state showing the user’s selection, usually from a list of options, a checkbox, or a setting." - States, Visa Product Design System, on selected [https://design.visa.com/base-elements/states/usage/](https://design.visa.com/base-elements/states/usage/)
 12. "The state indicating the currently selected item out of a set, menu, or list." - States, Visa Product Design System, on active [https://design.visa.com/base-elements/states/usage/](https://design.visa.com/base-elements/states/usage/)
-13. "Indicates the current "checked" state of checkboxes, radio buttons, and other widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-checked [https://www.w3.org/TR/wai-aria-1.2/#aria-checked](https://www.w3.org/TR/wai-aria-1.2/#aria-checked)
-14. "Indicates the current "pressed" state of toggle buttons." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-pressed [https://www.w3.org/TR/wai-aria-1.2/#aria-pressed](https://www.w3.org/TR/wai-aria-1.2/#aria-pressed)
-15. "Indicates the element that represents the current item within a container or set of related elements." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
-16. "Indicates the current "selected" state of various widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-selected [https://www.w3.org/TR/wai-aria-1.2/#aria-selected](https://www.w3.org/TR/wai-aria-1.2/#aria-selected). On tabs: "in a tablist, aria-selected is used on a tab to indicate the currently-displayed tabpanel" - aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
-17. "Indicates whether a grouping element owned or controlled by this element is expanded or collapsed." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-expanded [https://www.w3.org/TR/wai-aria-1.2/#aria-expanded](https://www.w3.org/TR/wai-aria-1.2/#aria-expanded)
-18. "Authors SHOULD NOT use the aria-current attribute as a substitute for aria-selected in widgets where aria-selected has the same meaning." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-current (a strong recommendation in the standard, not an absolute rule) [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
-19. "Note that this state is not a button state, but we include it here because sometimes it is confused with the button pressed state." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
+13. "Note that this state is not a button state, but we include it here because sometimes it is confused with the button pressed state." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
+14. "Indicates the current "checked" state of checkboxes, radio buttons, and other widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-checked [https://www.w3.org/TR/wai-aria-1.2/#aria-checked](https://www.w3.org/TR/wai-aria-1.2/#aria-checked)
+15. "Indicates the current "pressed" state of toggle buttons." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-pressed [https://www.w3.org/TR/wai-aria-1.2/#aria-pressed](https://www.w3.org/TR/wai-aria-1.2/#aria-pressed)
+16. "Indicates the element that represents the current item within a container or set of related elements." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
+17. "Indicates the current "selected" state of various widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-selected [https://www.w3.org/TR/wai-aria-1.2/#aria-selected](https://www.w3.org/TR/wai-aria-1.2/#aria-selected). On tabs: "in a tablist, aria-selected is used on a tab to indicate the currently-displayed tabpanel" - aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
+18. "Indicates whether a grouping element owned or controlled by this element is expanded or collapsed." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-expanded [https://www.w3.org/TR/wai-aria-1.2/#aria-expanded](https://www.w3.org/TR/wai-aria-1.2/#aria-expanded)
+19. "Authors SHOULD NOT use the aria-current attribute as a substitute for aria-selected in widgets where aria-selected has the same meaning." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-current (a strong recommendation in the standard, not an absolute rule) [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)

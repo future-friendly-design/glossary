@@ -4,6 +4,9 @@ slug: text-style
 aliases:
   - type style
   - typography token
+keywords:
+  - type style
+  - typography token
 tags:
   - design-system
 level: foundational
@@ -73,10 +76,6 @@ These published design systems all have names for their text. They build the nam
 | [Carbon](https://carbondesignsystem.com/elements/typography/type-sets/), by IBM | The kind of text, then a number. `heading-01` is 14 pixels and `heading-07` is 54 pixels, so here a bigger number means bigger text | `heading-03`<sup>6</sup> |
 | [USWDS](https://designsystem.digital.gov/utilities/font-size-and-family/), the U.S. government's design system | It has small classes, which are names a developer adds to text on a web page to style it. One sets the font and the size, and another sets the weight | `.font-heading-lg`<sup>7</sup> and `.text-bold`<sup>8</sup> |
 
-### Also called
-
-Some teams say type style.<sup>9</sup> The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md), which publishes a format for token files, calls the token type `typography`,<sup>10</sup> so you may hear typography token as well. Be careful with "font style". In CSS, the code that styles web pages, `font-style` is only the setting for italic and slanted text.<sup>11</sup>
-
 ### Common mistake
 
 Naming text styles `H1`, `H2` and `P`. Those are names for the parts of a web page, and they describe one use. Can you use a `P` style for words that are not a paragraph? If a page has a heading, a title and a subtitle, which one gets which name? The numbers confuse people too, because a bigger number usually means smaller text. When the `H1` is too large for a phone, you are stuck. Choose a name for the kind of text and its size, and let developers pick the right heading level for the page, which matters to people who use a screen reader, software that reads a page aloud. When the size and the heading level are tied together, people skip the `H1` because it looks too big, and the page ends up without one.
@@ -104,6 +103,10 @@ To try this with your own text styles, start here.
 * **Check what is inside.** In Figma, the parts of a text style can use [variables](../figma-variable.md), named values you can reuse, and they don't have to. Open the style's settings to see, because only the parts that use variables can change with a [theme](../theme.md), the styling decisions for a specific context. Before you delete a variable, check that no text style is using it.
 
 ***
+
+### Also called
+
+Some teams say type style.<sup>9</sup> The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md), which publishes a format for token files, calls the token type `typography`,<sup>10</sup> so you may hear typography token as well. Be careful with "font style". In CSS, the code that styles web pages, `font-style` is only the setting for italic and slanted text.<sup>11</sup>
 
 ### Related terms and mentions
 

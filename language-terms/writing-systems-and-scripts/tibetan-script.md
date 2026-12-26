@@ -3,6 +3,8 @@ term: Tibetan script
 slug: tibetan-script
 aliases:
   - tibetan
+keywords:
+  - tibetan
 level: intermediate
 depth: core
 summary: >-

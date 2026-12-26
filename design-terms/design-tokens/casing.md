@@ -11,6 +11,16 @@ aliases:
   - Pascal case
   - snake_case
   - snake case
+keywords:
+  - case style
+  - kebab-case
+  - kebab case
+  - camelCase
+  - camel case
+  - PascalCase
+  - Pascal case
+  - snake_case
+  - snake case
 tags:
   - design-token
 level: foundational
@@ -69,17 +79,13 @@ These published design systems use different casing for the names of their [desi
 | [Material Design](https://raw.githubusercontent.com/material-components/material-components-android/master/lib/java/com/google/android/material/color/res/values/tokens.xml) on Android, by Google | snake_case | `m3_sys_color_dark_primary`<sup>8</sup> |
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | A mix. Hyphens go between the parts, and camelCase is used inside a part<sup>9</sup> | `control-danger-borderColor-rest`<sup>10</sup> |
 
-### Also called
-
-Case, case style and capitalization are all used. You may hear hyphen-case or dash-case for kebab case, and underscore case for snake case. Pascal case is also known as upper camel case.<sup>11</sup> When someone says only "camel case", ask whether the first letter is a capital.
-
 ### Common mistake
 
 Looking for the one correct casing. One developer writes in camel case, another in kebab case, and both are valid in code. What causes trouble is mixing them for the same kind of thing. If one layer, a piece inside a design file, is called `Label` and another is called `label`, someone has to work out whether that was on purpose.
 
 ### Future friendly approach to casing
 
-**Try small letters with hyphens between the words.** That is kebab case, and it is a happy medium. It is friendly for designers, and it translates nicely into code. It doesn't work everywhere as it is. In many programming languages a hyphen means subtraction, so kebab casing is not an option there.<sup>12</sup> A tool can change it on the way.
+**Try small letters with hyphens between the words.** That is kebab case, and it is a happy medium. It is friendly for designers, and it translates nicely into code. It doesn't work everywhere as it is. In many programming languages a hyphen means subtraction, so kebab casing is not an option there.<sup>11</sup> A tool can change it on the way.
 
 In version 2 of Future Friendly UI, Sam Gordashko's design system, every token name uses one rule: small letters, with hyphens inside a part.
 
@@ -94,6 +100,10 @@ If another casing suits your team better, use it. These help with any of them.
 * **Show it, don't debate it.** Write the names for one simple component and one complicated component in each casing. Show them to a few designers and developers, and ask which one they can read.
 
 ***
+
+### Also called
+
+Case, case style and capitalization are all used. You may hear hyphen-case or dash-case for kebab case, and underscore case for snake case. Pascal case is also known as upper camel case.<sup>12</sup> When someone says only "camel case", ask whether the first letter is a capital.
 
 ### Related terms and mentions
 
@@ -115,5 +125,5 @@ If another casing suits your team better, use it. These help with any of them.
 8. "m3_sys_color_dark_primary" - Material Components for Android, color tokens file (Google) [https://raw.githubusercontent.com/material-components/material-components-android/master/lib/java/com/google/android/material/color/res/values/tokens.xml](https://raw.githubusercontent.com/material-components/material-components-android/master/lib/java/com/google/android/material/color/res/values/tokens.xml)
 9. "Use camelCase for multi-word properties." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 10. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
-11. "When the first letter of the entire phrase is upper case, it is called upper camel case or Pascal case." - Camel case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Camel_case](https://developer.mozilla.org/en-US/docs/Glossary/Camel_case)
-12. "However, in many languages, hyphens represent subtraction, so kebab casing is not an option." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
+11. "However, in many languages, hyphens represent subtraction, so kebab casing is not an option." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
+12. "When the first letter of the entire phrase is upper case, it is called upper camel case or Pascal case." - Camel case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Camel_case](https://developer.mozilla.org/en-US/docs/Glossary/Camel_case)

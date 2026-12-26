@@ -6,6 +6,11 @@ aliases:
   - halanta
   - hasanta
   - pulli
+keywords:
+  - halant
+  - halanta
+  - hasanta
+  - pulli
 level: advanced
 depth: core
 summary: >-

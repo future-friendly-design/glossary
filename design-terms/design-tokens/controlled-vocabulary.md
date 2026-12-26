@@ -5,6 +5,10 @@ aliases:
   - controlled vocabularies
   - semantic naming
   - terminology standards
+keywords:
+  - controlled vocabularies
+  - semantic naming
+  - terminology standards
 tags:
   - design-token
 level: foundational
@@ -61,12 +65,6 @@ There is no single right set of words. These published design systems use differ
 | [Atlassian](https://atlassian.design/foundations/color) | No word. The name stops before the state<sup>5</sup> | From `subtlest` to `boldest`<sup>6</sup> |
 | [Carbon](https://carbondesignsystem.com/elements/color/tokens/), by IBM | No word. `button-primary` becomes `button-primary-hover` when a pointer is over it<sup>7</sup> | `subtle` and `strong`, for borders.<sup>8</sup> Its buttons are ranked `primary`, `secondary` and `tertiary` |
 
-### Also called
-
-Teams also say semantic naming, terminology standards, or just "our words". Semantic naming is about the words in any name. It is different from semantic tokens, another name for [decision tokens](decision-token.md), which are one tier of tokens. Design systems writer Nathan Curtis writes about a team forming a controlled vocabulary.<sup>9</sup> The term comes from libraries and data work, where a standard describes it as a list of terms written out one by one<sup>10</sup> and asks for each one to have a clear definition.<sup>11</sup>
-
-You may also hear **taxonomy**. Many people, us included, use it for all the guidelines, patterns and decisions a team makes about names, which makes it another word for a naming convention. In that same standard it is narrower, a controlled vocabulary arranged as a hierarchy,<sup>12</sup> with wider terms above narrower ones. `action` above `button` is a small example.
-
 ### Common mistake
 
 Using one word for several ideas. You can have a button called `button-primary`, in its default state, at the default size. Another one is in the primary state. The words keep repeating across different properties, and it ends up very confusing. `default` is the usual culprit, because you end up with defaults of defaults.
@@ -94,6 +92,12 @@ Your words can be different from these. To find yours, try this.
 * **Write down what each word means.** Keep the word, its meaning and the words to avoid in one list that people and agents can both read. Put the reasons in an [architecture decision record](../architecture-decision-record.md), a log of why you decided something.
 
 ***
+
+### Also called
+
+Teams also say semantic naming, terminology standards, or just "our words". Semantic naming is about the words in any name. It is different from semantic tokens, another name for [decision tokens](decision-token.md), which are one tier of tokens. Design systems writer Nathan Curtis writes about a team forming a controlled vocabulary.<sup>9</sup> The term comes from libraries and data work, where a standard describes it as a list of terms written out one by one<sup>10</sup> and asks for each one to have a clear definition.<sup>11</sup>
+
+You may also hear **taxonomy**. Many people, us included, use it for all the guidelines, patterns and decisions a team makes about names, which makes it another word for a naming convention. In that same standard it is narrower, a controlled vocabulary arranged as a hierarchy,<sup>12</sup> with wider terms above narrower ones. `action` above `button` is a small example.
 
 ### Related terms and mentions
 

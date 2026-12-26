@@ -3,6 +3,8 @@ term: Unicode Standard
 slug: unicode-standard
 aliases:
   - The Unicode Standard
+keywords:
+  - The Unicode Standard
 level: foundational
 depth: core
 summary: >-

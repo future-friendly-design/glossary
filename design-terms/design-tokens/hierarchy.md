@@ -5,6 +5,10 @@ aliases:
   - visual hierarchy
   - rank
   - order of importance
+keywords:
+  - visual hierarchy
+  - rank
+  - order of importance
 tags:
   - design-token
 level: foundational
@@ -59,14 +63,6 @@ These published design systems put the order of importance in the names of their
 
 This works as long as everyone knows the rule.
 
-### Also called
-
-Visual hierarchy is a common name in design. Nielsen Norman Group uses it for organizing the elements on a page so that the eye takes in each one in the order of intended importance.<sup>4</sup> People also use it for how much a single thing draws the eye. In this glossary, that is emphasis.
-
-Headings have ranks. On a web page, the most important heading has rank 1 and the least important has rank 6.<sup>5</sup>
-
-Hierarchy can also mean things that sit inside other things, like folders. The [Design Tokens Community Group](design-tokens-community-group.md), which publishes a format for token files, says that groups give a file a hierarchical structure.<sup>6</sup> That kind is covered in [token group](token-group.md).
-
 ### Common mistake
 
 Choosing a heading level for how it looks. H1 and H2 say where a heading comes in the order of the page, and screen readers, software that reads a page aloud, use that order to help people get around. Say you are designing a page that is only a small sign-up form, and the biggest heading style is too big for it. You can use a smaller one. The title is still the first heading on the page, so it is still the H1. Tell the developer, because the design alone won't show it. [Text style](../design-systems/text-style.md) explains how to name styles so that the look and the order stay apart.
@@ -96,6 +92,14 @@ To try this in your own system, start here.
 * **Look for hierarchy words before you add a new name.** If you find one, try a word for emphasis, and add it to your [controlled vocabulary](controlled-vocabulary.md), the list of words your team has agreed on. If your team already calls a [brand](brand.md) colour "primary", that can stay, because there it is a name and not a rank.
 
 ***
+
+### Also called
+
+Visual hierarchy is a common name in design. Nielsen Norman Group uses it for organizing the elements on a page so that the eye takes in each one in the order of intended importance.<sup>4</sup> People also use it for how much a single thing draws the eye. In this glossary, that is emphasis.
+
+Headings have ranks. On a web page, the most important heading has rank 1 and the least important has rank 6.<sup>5</sup>
+
+Hierarchy can also mean things that sit inside other things, like folders. The [Design Tokens Community Group](design-tokens-community-group.md), which publishes a format for token files, says that groups give a file a hierarchical structure.<sup>6</sup> That kind is covered in [token group](token-group.md).
 
 ### Related terms and mentions
 

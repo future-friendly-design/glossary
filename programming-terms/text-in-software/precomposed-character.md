@@ -4,6 +4,9 @@ slug: precomposed-character
 aliases:
   - composite character
   - canonical composite
+keywords:
+  - composite character
+  - canonical composite
 level: intermediate
 depth: core
 summary: A precomposed character is a single character that already has its accent built in, rather than a plain letter followed by a separate accent character.

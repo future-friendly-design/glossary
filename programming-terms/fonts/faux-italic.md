@@ -5,6 +5,10 @@ aliases:
   - fake italic
   - synthetic oblique
   - faux oblique
+keywords:
+  - fake italic
+  - synthetic oblique
+  - faux oblique
 level: intermediate
 depth: deep
 summary: >-

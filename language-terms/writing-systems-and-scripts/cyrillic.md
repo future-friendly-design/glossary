@@ -3,6 +3,8 @@ term: Cyrillic script
 slug: cyrillic
 aliases:
   - Cyrillic script
+keywords:
+  - Cyrillic script
 level: foundational
 depth: core
 summary: >-

@@ -5,6 +5,10 @@ aliases:
   - International Components for Unicode
   - ICU4C
   - ICU4J
+keywords:
+  - International Components for Unicode
+  - ICU4C
+  - ICU4J
 level: advanced
 depth: core
 summary: ICU is a widely used collection of ready-made code that products reuse to handle text and local conventions in many languages, such as formatting a date or sorting a list.

@@ -5,6 +5,10 @@ aliases:
   - validation states
   - validation status
   - error state
+keywords:
+  - validation states
+  - validation status
+  - error state
 tags:
   - design-system
 level: foundational
@@ -66,14 +70,6 @@ These published design systems have different sets of results, and they show the
 | GitLab | [Form group](https://design.gitlab.com/components/form-group): valid, invalid, or no result yet.<sup>9</sup> Most of the time, it does not show a success message<sup>10</sup> | [Forms](https://design.gitlab.com/patterns/forms): while the person is typing, or when the form is sent<sup>11</sup> |
 | [USWDS](https://designsystem.digital.gov/components/text-input/), the U.S. government's design system | Error, success<sup>12</sup> | Only after the person has used that field<sup>13</sup> |
 
-### Also called
-
-Many people say error state. IBM's [Carbon](https://carbondesignsystem.com/components/text-input/usage/) uses it for a field whose input is invalid, with a red border, an icon and a message,<sup>14</sup> and keeps warning for a condition that might not be an error but can cause problems.<sup>15</sup>
-
-In code, the word is often invalid. WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has `aria-invalid`.<sup>16</sup> CSS, the language that styles web pages, has `:user-invalid`, which waits until the person has interacted with the field.<sup>17</sup>
-
-The words can mean something else on another component. A field moves to `success` by itself, after a check. A green "success" label is a [variation](variation.md), a style that someone chose when they made the page, and it stays that way. Ask whether the component changes between the values, or a person picks one.
-
 ### Common mistake
 
 Remembering only the interaction states. They are the ones everybody thinks of, so validation gets added to the same list as `hover` and `disabled`, if it gets added at all. Then a field can be invalid or hovered, but not both, even though people point at an invalid field all the time. One way around it is to give validation a setting of its own.
@@ -96,12 +92,20 @@ You may not need all of them. Future Friendly UI, Sam Gordashko's design system,
 When you plan your own, try this.
 
 * **Learn what comes back.** Ask your developers which results the system can return, and when the check runs. Then name the states to match.
-* **Write the message together with the colour.** WCAG 2.2 requires the text at Level A, so it is part of the design. The [GOV.UK Design System](https://design-system.service.gov.uk/components/error-message/) has plain advice for writing it: explain what went wrong and how to fix it.<sup>18</sup> "Enter a full email address" is more help than "Invalid".
-* **Keep what the person typed.** The GOV.UK Design System advises against clearing the fields when the error message appears.<sup>19</sup>
+* **Write the message together with the colour.** WCAG 2.2 requires the text at Level A, so it is part of the design. The [GOV.UK Design System](https://design-system.service.gov.uk/components/error-message/) has plain advice for writing it: explain what went wrong and how to fix it.<sup>14</sup> "Enter a full email address" is more help than "Invalid".
+* **Keep what the person typed.** The GOV.UK Design System advises against clearing the fields when the error message appears.<sup>15</sup>
 * **Decide what happens next.** A form can clear the message when the person starts to type again, because the person is already fixing it and the old answer is no longer about what is in the field.
 * **Leave out what cannot happen.** Most fields that have just failed a check are not also disabled, because the person needs to fix them. There are exceptions, such as an account that is locked after too many tries. A [state matrix](interaction-state.md#future-friendly-approach-to-interaction-states), a grid where the kinds of state cross each other, helps you find them.
 
 ***
+
+### Also called
+
+Many people say error state. IBM's [Carbon](https://carbondesignsystem.com/components/text-input/usage/) uses it for a field whose input is invalid, with a red border, an icon and a message,<sup>16</sup> and keeps warning for a condition that might not be an error but can cause problems.<sup>17</sup>
+
+In code, the word is often invalid. WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has `aria-invalid`.<sup>18</sup> CSS, the language that styles web pages, has `:user-invalid`, which waits until the person has interacted with the field.<sup>19</sup>
+
+The words can mean something else on another component. A field moves to `success` by itself, after a check. A green "success" label is a [variation](variation.md), a style that someone chose when they made the page, and it stays that way. Ask whether the component changes between the values, or a person picks one.
 
 ### Related terms and mentions
 
@@ -127,9 +131,9 @@ When you plan your own, try this.
 11. "Validation is shown inline and may happen in real-time or on form submission." - Forms, GitLab Pajamas [https://design.gitlab.com/patterns/forms](https://design.gitlab.com/patterns/forms)
 12. "The error state of the text input." and "The success state of the text input." - Text input, U.S. Web Design System [https://designsystem.digital.gov/components/text-input/](https://designsystem.digital.gov/components/text-input/)
 13. "Only show error validation messages or stylings after a user has interacted with a particular field." - Text input, U.S. Web Design System (advice) [https://designsystem.digital.gov/components/text-input/](https://designsystem.digital.gov/components/text-input/)
-14. "Error states have three visual indicators to signify invalid content: a red border, an error icon indicator, and an error message." - Text input usage, IBM Carbon Design System [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
-15. "The condition might not be an error but can cause problems if not resolved." - Text input usage, IBM Carbon Design System, on the warning state [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
-16. "Indicates the entered value does not conform to the format expected by the application." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-invalid [https://www.w3.org/TR/wai-aria-1.2/#aria-invalid](https://www.w3.org/TR/wai-aria-1.2/#aria-invalid)
-17. "The :user-invalid CSS pseudo-class represents any validated form element whose value isn't valid based on their validation constraints, after the user has interacted with it." - :user-invalid, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid)
-18. "In the error message explain what went wrong and how to fix it." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
-19. "Do not clear any form fields when showing the Error message component." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
+14. "In the error message explain what went wrong and how to fix it." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
+15. "Do not clear any form fields when showing the Error message component." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
+16. "Error states have three visual indicators to signify invalid content: a red border, an error icon indicator, and an error message." - Text input usage, IBM Carbon Design System [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
+17. "The condition might not be an error but can cause problems if not resolved." - Text input usage, IBM Carbon Design System, on the warning state [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
+18. "Indicates the entered value does not conform to the format expected by the application." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-invalid [https://www.w3.org/TR/wai-aria-1.2/#aria-invalid](https://www.w3.org/TR/wai-aria-1.2/#aria-invalid)
+19. "The :user-invalid CSS pseudo-class represents any validated form element whose value isn't valid based on their validation constraints, after the user has interacted with it." - :user-invalid, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid)

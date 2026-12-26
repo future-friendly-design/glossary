@@ -3,6 +3,8 @@ term: Grapheme cluster
 slug: grapheme-cluster
 aliases:
   - user-perceived character
+keywords:
+  - user-perceived character
 level: intermediate
 depth: deep
 summary: >-

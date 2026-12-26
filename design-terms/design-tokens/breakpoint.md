@@ -4,6 +4,9 @@ slug: breakpoint
 aliases:
   - responsive breakpoint
   - layout breakpoint
+keywords:
+  - responsive breakpoint
+  - layout breakpoint
 tags:
   - design-token
 level: foundational
@@ -66,12 +69,6 @@ These published systems have different numbers of breakpoints, at different widt
 
 Width is not the only thing a team can use. Android has a second set of size classes for height.<sup>6</sup> There are also ways to use fewer breakpoints for text and space. [Utopia](https://utopia.fyi/), a set of tools for the web, helps you make sizes that grow smoothly with the screen.<sup>7</sup>
 
-### Also called
-
-People sometimes say screen size when they mean a breakpoint. A screen size is how big the screen is, and a breakpoint is the width where the design changes. In Figma, a screen size can be set up as a mode in a [variable collection](../design-systems/variable-collection.md), a group of related [variables](../figma-variable.md).<sup>8</sup>
-
-The short names can clash. In Radix Themes `sm` starts at 768 pixels,<sup>9</sup> and in Tailwind CSS `sm` starts at 640 pixels.<sup>10</sup> Say the number as well as the name.
-
 ### Common mistake
 
 Supporting every breakpoint a framework offers. A framework is a ready-made set of code to build with, and it may give you five or six. If you compare them and the values are exactly the same for three of those sizes, you don't need three versions. If your team only cares about mobile and desktop, choosing two is a valid decision, and it keeps things simple. Write down why.
@@ -93,12 +90,18 @@ The names start with `responsive` because that is where the switch happens. The 
 Your product may need more than two. To find out, try this.
 
 * **Ask your developers what responsive means in your product.** Ask what is not responsive too. They might say that font sizes change, that [spacing](spacing.md) sometimes changes, and that rounded corners stay the same.
-* **Let the content decide the width.** Make the window slowly narrower and watch for the point where the design stops working. The advice from web.dev, Google's guide to building websites, is to choose breakpoints that way and not from popular device sizes.<sup>11</sup>
+* **Let the content decide the width.** Make the window slowly narrower and watch for the point where the design stops working. The advice from web.dev, Google's guide to building websites, is to choose breakpoints that way and not from popular device sizes.<sup>8</sup>
 * **Don't make everything smaller on mobile.** Large headings can shrink. Text that people read should stay the same size, and so should the label on a button.
-* **Check the narrowest case.** WCAG 2.2, the [accessibility](../design-systems/accessibility.md) guidelines for the web, require that content which scrolls up and down still works at a width of 320 CSS pixels, the pixels used in web code, without scrolling sideways too, at level AA. Content that needs both directions to make sense, such as a map or a data table, is an exception. The same rule helps people who zoom in. A window 1280 pixels wide, zoomed to 400%, acts like one that is 320 wide.<sup>12</sup>
-* **Ask if the container matters more than the screen.** A card can sit in a wide page or in a narrow side panel on the same screen. On the web, a container query changes a design by the size of the box it sits in, and not the size of the screen.<sup>13</sup>
+* **Check the narrowest case.** WCAG 2.2, the [accessibility](../design-systems/accessibility.md) guidelines for the web, require that content which scrolls up and down still works at a width of 320 CSS pixels, the pixels used in web code, without scrolling sideways too, at level AA. Content that needs both directions to make sense, such as a map or a data table, is an exception. The same rule helps people who zoom in. A window 1280 pixels wide, zoomed to 400%, acts like one that is 320 wide.<sup>9</sup>
+* **Ask if the container matters more than the screen.** A card can sit in a wide page or in a narrow side panel on the same screen. On the web, a container query changes a design by the size of the box it sits in, and not the size of the screen.<sup>10</sup>
 
 ***
+
+### Also called
+
+People sometimes say screen size when they mean a breakpoint. A screen size is how big the screen is, and a breakpoint is the width where the design changes. In Figma, a screen size can be set up as a mode in a [variable collection](../design-systems/variable-collection.md), a group of related [variables](../figma-variable.md).<sup>11</sup>
+
+The short names can clash. In Radix Themes `sm` starts at 768 pixels,<sup>12</sup> and in Tailwind CSS `sm` starts at 640 pixels.<sup>13</sup> Say the number as well as the name.
 
 ### Related terms and mentions
 
@@ -119,9 +122,9 @@ Your product may need more than two. To find out, try this.
 5. "Compact width width < 600dp", "Medium width 600dp ≤ width < 840dp", "Expanded width 840dp ≤ width < 1200dp", "Large width 1200dp ≤ width < 1600dp", "Extra-large width width ≥ 1600dp" - Use window size classes, Android Developers (Google) [https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes)
 6. "your app has two window size classes—one for width, one for height." - Use window size classes, Android Developers (Google) [https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes)
 7. "Elegantly scale type and space without breakpoints" - Utopia [https://utopia.fyi/](https://utopia.fyi/)
-8. "The variable collection might have three modes: desktop, tablet, and mobile." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-9. "sm" and "Tablets (portrait)" and "768px" - Breakpoints, Radix Themes [https://www.radix-ui.com/themes/docs/theme/breakpoints](https://www.radix-ui.com/themes/docs/theme/breakpoints)
-10. "sm" and "40rem (640px)" - Responsive design, Tailwind CSS [https://tailwindcss.com/docs/responsive-design](https://tailwindcss.com/docs/responsive-design)
-11. "It's best to choose your breakpoints based on your content rather than popular device sizes," - Media queries, web.dev (advice) [https://web.dev/learn/design/media-queries](https://web.dev/learn/design/media-queries)
-12. "Content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions for:" and "Vertical scrolling content at a width equivalent to 320 CSS pixels;" and "Except for parts of the content which require two-dimensional layout for usage or meaning." and "320 CSS pixels is equivalent to a starting viewport width of 1280 CSS pixels wide at 400% zoom." - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.10 Reflow, Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#reflow](https://www.w3.org/TR/WCAG22/#reflow)
-13. "container size queries apply styles specifically based on the container's dimensions." - CSS container queries, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries)
+8. "It's best to choose your breakpoints based on your content rather than popular device sizes," - Media queries, web.dev (advice) [https://web.dev/learn/design/media-queries](https://web.dev/learn/design/media-queries)
+9. "Content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions for:" and "Vertical scrolling content at a width equivalent to 320 CSS pixels;" and "Except for parts of the content which require two-dimensional layout for usage or meaning." and "320 CSS pixels is equivalent to a starting viewport width of 1280 CSS pixels wide at 400% zoom." - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.10 Reflow, Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#reflow](https://www.w3.org/TR/WCAG22/#reflow)
+10. "container size queries apply styles specifically based on the container's dimensions." - CSS container queries, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries)
+11. "The variable collection might have three modes: desktop, tablet, and mobile." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+12. "sm" and "Tablets (portrait)" and "768px" - Breakpoints, Radix Themes [https://www.radix-ui.com/themes/docs/theme/breakpoints](https://www.radix-ui.com/themes/docs/theme/breakpoints)
+13. "sm" and "40rem (640px)" - Responsive design, Tailwind CSS [https://tailwindcss.com/docs/responsive-design](https://tailwindcss.com/docs/responsive-design)

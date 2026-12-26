@@ -4,6 +4,9 @@ slug: typeface
 aliases:
   - type family
   - font family
+keywords:
+  - type family
+  - font family
 level: foundational
 depth: deep
 summary: "A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive."

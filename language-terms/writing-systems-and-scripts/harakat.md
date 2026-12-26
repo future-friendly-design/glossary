@@ -4,6 +4,9 @@ slug: harakat
 aliases:
   - tashkil
   - arabic vowel marks
+keywords:
+  - tashkil
+  - arabic vowel marks
 level: advanced
 depth: core
 summary: >-

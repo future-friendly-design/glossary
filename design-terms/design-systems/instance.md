@@ -6,6 +6,11 @@ aliases:
   - component instance
   - component copy
   - linked copy
+keywords:
+  - instances
+  - component instance
+  - component copy
+  - linked copy
 tags:
   - design-system
 level: foundational
@@ -64,12 +69,6 @@ These design tools all have linked copies. They differ in what you can change on
 
 Figma has one exception. A [slot](slot.md) is an area that the team has left open for your own content, and there you can add and arrange things without detaching.<sup>10</sup>
 
-### Also called
-
-Figma: instance · Sketch: instance<sup>11</sup> · Penpot: component copy, also known as instance.<sup>12</sup> In a design file, the changes you make to one instance are often called overrides.
-
-In code, the same idea is using a component. A developer writes the button once and then uses it in as many places as needed.<sup>13</sup> There the choices are passed in as props, which are the code's version of component properties.
-
 ### Future friendly approach to instances
 
 **Treat a detached instance as a signal, not as a mistake.** Detaching is not bad. People need a safe space to try things. But when the same component is detached again and again, it is telling you something. The component may not fit the work people are doing, its names may not be clear, or it may have a bug.
@@ -80,6 +79,12 @@ Take `button-neutral` in Future Friendly UI, Sam Gordashko's design system. On a
 * **When you see a detached copy, ask what the person needed.** The answer can be a missing choice, a clearer name or a bug to fix.
 
 ***
+
+### Also called
+
+Figma: instance · Sketch: instance<sup>11</sup> · Penpot: component copy, also known as instance.<sup>12</sup> In a design file, the changes you make to one instance are often called overrides.
+
+In code, the same idea is using a component. A developer writes the button once and then uses it in as many places as needed.<sup>13</sup> There the choices are passed in as props, which are the code's version of component properties.
 
 ### Related terms and mentions
 

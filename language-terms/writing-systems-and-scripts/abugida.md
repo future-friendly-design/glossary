@@ -3,6 +3,8 @@ term: Abugida
 slug: abugida
 aliases:
   - alphasyllabary
+keywords:
+  - alphasyllabary
 level: intermediate
 depth: core
 summary: >-

@@ -5,6 +5,10 @@ aliases:
   - nested components
   - nested instance
   - nested instances
+keywords:
+  - nested components
+  - nested instance
+  - nested instances
 tags:
   - design-system
 level: intermediate
@@ -63,10 +67,6 @@ A team can choose exactly what is nested inside a component, or leave a space fo
 
 Nathan Curtis, who writes about design systems, separates the two kinds of piece in a similar way to this page. A button, an icon or an image is nested and generic. A subcomponent, his word for a child component, is more specific.<sup>6</sup>
 
-### Also called
-
-Figma: nested instance, because what you place inside is an [instance](instance.md), a linked copy. There it means an instance inside another component, so a child component placed this way is a nested instance too. You can "expose" a nested instance, which shows its properties together with the properties of the component around it.<sup>7</sup>
-
 ### Future friendly approach to nested components
 
 **Use the piece you already have, and name it for the job it does there.** In Future Friendly UI, Sam Gordashko's design system, `form-number-field` is a box for typing a number, with a minus and a plus beside it. The minus and the plus are both the system's icon-only button, placed inside the field. In the field's layers, the named pieces inside it, they are called `decrement` and `increment`, for the job they do there.
@@ -76,6 +76,10 @@ They are nested because the icon-only button has a life of its own. It also clos
 Before you nest a component many times in Figma, try checking what is inside it. If it brings a lot of variants along, a smaller set may be a better choice.
 
 ***
+
+### Also called
+
+Figma: nested instance, because what you place inside is an [instance](instance.md), a linked copy. There it means an instance inside another component, so a child component placed this way is a nested instance too. You can "expose" a nested instance, which shows its properties together with the properties of the component around it.<sup>7</sup>
 
 ### Related terms and mentions
 

@@ -3,6 +3,8 @@ term: GSUB
 slug: gsub
 aliases:
   - Glyph Substitution table
+keywords:
+  - Glyph Substitution table
 level: advanced
 depth: core
 summary: GSUB is the part of a font file that lists which glyphs to swap for other glyphs, and when.

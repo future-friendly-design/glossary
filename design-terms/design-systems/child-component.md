@@ -6,6 +6,11 @@ aliases:
   - child
   - children
   - child element
+keywords:
+  - child components
+  - child
+  - children
+  - child element
 tags:
   - design-system
 level: intermediate
@@ -65,17 +70,9 @@ These teams all have parts that belong to one parent. They write the names in di
 
 Teams also make different choices about who can see the children. An article by [Figma](https://www.figma.com/best-practices/components-styles-and-shared-libraries/) suggests leaving small components that designers don't need out of the published library, the collection a team shares.<sup>5</sup> That makes the list shorter. It also has a cost, which is the common mistake below.
 
-### Also called
-
-Some people say **subcomponent**. For Nathan Curtis, that is a component intended for use only within a specific parent or context.<sup>6</sup> Subframe describes its subcomponents as child components that belong to a parent.<sup>7</sup>
-
-In everyday use, **child** is wider than this. In Figma, children are any objects contained within a parent,<sup>8</sup> so a text layer is a child too. In HTML, the code that gives a web page its structure, a child is anything directly inside something else.<sup>9</sup> People say child element when they mean a part, such as the label of a button, and child component when that part is a component of its own.
-
-React, a common way of building interfaces, uses parent and child for any components that are nested.<sup>10</sup> It doesn't matter there whether it was made only for that parent.
-
 ### Common mistake
 
-Hiding the children so that nobody uses them by accident. In Figma, you can add a period to the beginning of a component's name to keep it out of the published library.<sup>11</sup> That looks like a tidy solution, but the finished component depends on the hidden part, and that can cause trouble when you publish. You also can't move the hidden part to another file until you publish it.<sup>12</sup> Publish the children, and make them harder to find in another way.
+Hiding the children so that nobody uses them by accident. In Figma, you can add a period to the beginning of a component's name to keep it out of the published library.<sup>6</sup> That looks like a tidy solution, but the finished component depends on the hidden part, and that can cause trouble when you publish. You also can't move the hidden part to another file until you publish it.<sup>7</sup> Publish the children, and make them harder to find in another way.
 
 ### Future friendly approach to child components
 
@@ -99,6 +96,14 @@ Here are some things to try with your own.
 
 ***
 
+### Also called
+
+Some people say **subcomponent**. For Nathan Curtis, that is a component intended for use only within a specific parent or context.<sup>8</sup> Subframe describes its subcomponents as child components that belong to a parent.<sup>9</sup>
+
+In everyday use, **child** is wider than this. In Figma, children are any objects contained within a parent,<sup>10</sup> so a text layer is a child too. In HTML, the code that gives a web page its structure, a child is anything directly inside something else.<sup>11</sup> People say child element when they mean a part, such as the label of a button, and child component when that part is a component of its own.
+
+React, a common way of building interfaces, uses parent and child for any components that are nested.<sup>12</sup> It doesn't matter there whether it was made only for that parent.
+
 ### Related terms and mentions
 
 [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Relationship](../systems-thinking/relationship.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Wrapper](wrapper.md) · [Design systems](./)
@@ -115,10 +120,10 @@ Here are some things to try with your own.
 3. "`<Accordion.Item>`" - Accordion, Base UI documentation [https://base-ui.com/react/components/accordion](https://base-ui.com/react/components/accordion)
 4. "In this example, Card is the parent component. Header, Body, and Footer are subcomponents." - Subcomponents, Subframe documentation [https://docs.subframe.com/design/components/subcomponents](https://docs.subframe.com/design/components/subcomponents)
 5. "By excluding these from the publishing process, you can improve the experience for the users of the libraries" - Components, styles, and shared libraries, Figma [https://www.figma.com/best-practices/components-styles-and-shared-libraries/](https://www.figma.com/best-practices/components-styles-and-shared-libraries/)
-6. "an independently composible UI component with a well-defined API intended for use only within a specific parent component or context." - Subcomponents, Nathan Curtis [https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a](https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a)
-7. "Subcomponents are child components scoped to a parent" - Subcomponents, Subframe documentation [https://docs.subframe.com/design/components/subcomponents](https://docs.subframe.com/design/components/subcomponents)
-8. "Children are objects that are contained within a parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
-9. "Child node: A node directly inside another node." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)
-10. "As we nest components, we have the concept of parent and child components, where each parent component may itself be a child of another component." - Understanding Your UI as a Tree, React [https://react.dev/learn/understanding-your-ui-as-a-tree](https://react.dev/learn/understanding-your-ui-as-a-tree)
-11. "Add a period . to the beginning of the component's name." - Hide styles, components, and variables when publishing, Figma Learn [https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing](https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing)
-12. "It's not possible to move hidden components between files." - Move published components, Figma Learn [https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components](https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components)
+6. "Add a period . to the beginning of the component's name." - Hide styles, components, and variables when publishing, Figma Learn [https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing](https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing)
+7. "It's not possible to move hidden components between files." - Move published components, Figma Learn [https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components](https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components)
+8. "an independently composible UI component with a well-defined API intended for use only within a specific parent component or context." - Subcomponents, Nathan Curtis [https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a](https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a)
+9. "Subcomponents are child components scoped to a parent" - Subcomponents, Subframe documentation [https://docs.subframe.com/design/components/subcomponents](https://docs.subframe.com/design/components/subcomponents)
+10. "Children are objects that are contained within a parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
+11. "Child node: A node directly inside another node." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)
+12. "As we nest components, we have the concept of parent and child components, where each parent component may itself be a child of another component." - Understanding Your UI as a Tree, React [https://react.dev/learn/understanding-your-ui-as-a-tree](https://react.dev/learn/understanding-your-ui-as-a-tree)

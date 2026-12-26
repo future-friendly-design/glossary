@@ -15,8 +15,8 @@ FOLDERS = {"standard-term": "programming-terms/fonts", "own-subject": "design-te
            "linguistics-term": "language-terms/linguistics", "one-script": "language-terms/writing-systems-and-scripts",
            "family-of-scripts": "language-terms/writing-systems-and-scripts"}
 GOOD = {
-    "standard-term": ["## Definition", WHY, "### Examples", "### Also called", "### Common mistake", "### In practice", *END],
-    "own-subject": ["## Definition", WHY, "### How teams do it", "### Also called", "### Future friendly approach to names", *END],
+    "standard-term": ["## Definition", WHY, "### Examples", "### Common mistake", "### In practice", "***", "### Also called", *END],
+    "own-subject": ["## Definition", WHY, "### How teams do it", "### Future friendly approach to names", "***", "### Also called", *END],
     "typography-term": ["## Definition", WHY, *END],
     "linguistics-term": ["## Definition", WHY, "### Do and don't", "### Future friendly approach to dialects", *END],
     "one-script": SCRIPT,
@@ -48,6 +48,11 @@ class Templates(unittest.TestCase):
             self.assertIn('has no "### Sources"', found(name, headings[:-1]), name)
         self.assertIn("Future friendly approach", found("own-subject", ["## Definition", WHY, "### Also called", *END]))
         self.assertIn("{Script} profile", found("one-script", [h for h in SCRIPT if "profile" not in h]))
+
+    def test_also_called_too_high(self):
+        page = ["## Definition", WHY, "### Also called", "***", *END]
+        self.assertIn("too high", found("standard-term", page))
+        self.assertEqual(found("standard-term", ["## Definition", WHY, "***", "### Also called", *END]), "")
 
     def test_left_alone(self):
         self.assertEqual(found("standard-term", ["## Key terms"], "entry_type: overview"), "")

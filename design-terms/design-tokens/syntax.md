@@ -5,6 +5,10 @@ aliases:
   - naming syntax
   - syntax rules
   - formatting rules
+keywords:
+  - naming syntax
+  - syntax rules
+  - formatting rules
 tags:
   - design-token
 level: foundational
@@ -63,12 +67,6 @@ Each of these published design systems writes its names in a different syntax, a
 
 There are rules for referring to a [design token](../design-token.md) too. The [Design Tokens Community Group](design-tokens-community-group.md), which publishes a format for token files, has two syntaxes for that.<sup>5</sup> The one for a whole token is its full name in curly brackets.<sup>6</sup> So `{colors.light.gray.12}` means "use the value of the token with this name".
 
-### Also called
-
-People also say syntax rules, formatting rules or naming syntax.
-
-In programming, syntax is a wider idea. It is the set of rules for writing the code itself,<sup>7</sup> and breaking them causes a syntax error.<sup>8</sup> In Figma, code syntax is a setting on a [variable](../figma-variable.md), where you type the name a developer will use.<sup>9</sup>
-
 ### Common mistake
 
 Choosing the rules in the design file and finding out later that the code can't use them. You may not know which characters are restricted, and that is okay. Someone on the technical side does, so ask before you name a few hundred things.
@@ -97,6 +95,12 @@ To set your own rules, try this.
 * **Agree on what happens in the design file.** Three developers may want three different formats, and all of them can be valid in code. Settle on one for the design file, and let each codebase change it into what it needs.
 
 ***
+
+### Also called
+
+People also say syntax rules, formatting rules or naming syntax.
+
+In programming, syntax is a wider idea. It is the set of rules for writing the code itself,<sup>7</sup> and breaking them causes a syntax error.<sup>8</sup> In Figma, code syntax is a setting on a [variable](../figma-variable.md), where you type the name a developer will use.<sup>9</sup>
 
 ### Related terms and mentions
 

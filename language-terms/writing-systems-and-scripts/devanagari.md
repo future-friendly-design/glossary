@@ -3,6 +3,8 @@ term: Devanagari script
 slug: devanagari
 aliases:
   - Nagari
+keywords:
+  - Nagari
 level: intermediate
 depth: core
 summary: >-

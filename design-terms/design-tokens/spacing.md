@@ -6,6 +6,15 @@ aliases:
   - white space
   - spacing token
   - space token
+keywords:
+  - whitespace
+  - white space
+  - spacing token
+  - space token
+  - Gap and padding
+  - gap
+  - padding
+  - margin
 tags:
   - design-token
 level: foundational
@@ -79,13 +88,9 @@ These published design systems all have a set of spacing amounts to choose from.
 | [GOV.UK](https://design-system.service.gov.uk/styles/spacing/), by the UK government | In steps of 5 pixels at first, then 10, up to 60<sup>10</sup> | Two. One changes with the size of the screen, and the other stays the same<sup>11</sup> |
 | [Spectrum](https://spectrum.adobe.com/page/spacing/), by Adobe | By how the space looks to the eye<sup>12</sup> | Separate ones for inside a component and for the layout around it, which grow at different rates<sup>13</sup> |
 
-### Also called
-
-Designers also say white space or whitespace. White space does not have to be white. It is any empty area. In token files, the [token type](token-type.md), the kind of value a token holds, is `dimension`, which is an amount of distance in one direction.<sup>14</sup>
-
 ### Common mistake
 
-Naming the sides left and right. The start of a line is not always on the left.<sup>15</sup> Arabic and Hebrew are written from right to left, so space made for the left of a word ends up on the wrong side when the page is [localized](../../programming-terms/internationalization-and-localization/localization.md), which means adapted for a language and place. Say start and end, or `inline` and `block` as CSS does, and the space follows the [text direction](../../language-terms/writing-systems-and-scripts/text-direction.md).<sup>16</sup>
+Naming the sides left and right. The start of a line is not always on the left.<sup>14</sup> Arabic and Hebrew are written from right to left, so space made for the left of a word ends up on the wrong side when the page is [localized](../../programming-terms/internationalization-and-localization/localization.md), which means adapted for a language and place. Say start and end, or `inline` and `block` as CSS does, and the space follows the [text direction](../../language-terms/writing-systems-and-scripts/text-direction.md).<sup>15</sup>
 
 ### Future friendly approach to spacing
 
@@ -109,9 +114,13 @@ To set up your own spacing, try this.
 
 * **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. You might start with 4, 8, 12, 16 and 24 pixels, and take bigger steps as things get larger. You can add a half step, such as 2 pixels, for very small gaps. If your team already uses another base, such as 5, the same idea works.
 * **Call a margin a margin.** Figma has no margin, but you can still name the token `margin` when you add it as padding, so developers know what you mean.
-* **Leave room to press.** WCAG 2.2, the [accessibility](../design-systems/accessibility.md) guidelines for the web, require a target such as a button to be at least 24 by 24 CSS pixels, the pixels used in web code, at level AA. There are some exceptions. One is that a smaller target can pass if there is enough space around it.<sup>17</sup>
+* **Leave room to press.** WCAG 2.2, the [accessibility](../design-systems/accessibility.md) guidelines for the web, require a target such as a button to be at least 24 by 24 CSS pixels, the pixels used in web code, at level AA. There are some exceptions. One is that a smaller target can pass if there is enough space around it.<sup>16</sup>
 
 ***
+
+### Also called
+
+Designers also say white space or whitespace. White space does not have to be white. It is any empty area. In token files, the [token type](token-type.md), the kind of value a token holds, is `dimension`, which is an amount of distance in one direction.<sup>17</sup>
 
 ### Related terms and mentions
 
@@ -138,7 +147,7 @@ To set up your own spacing, try this.
 11. "The Design System uses two different spacing scales – responsive and static." and "The responsive spacing scale adapts based on screen size." and "The static spacing scale stays the same for all screen sizes," - Spacing, GOV.UK Design System [https://design-system.service.gov.uk/styles/spacing/](https://design-system.service.gov.uk/styles/spacing/)
 12. "Spectrum's spacing values are based on visual perception." - Spacing, Spectrum (Adobe) [https://spectrum.adobe.com/page/spacing/](https://spectrum.adobe.com/page/spacing/)
 13. "Layout spacing and component spacing scale at different rates and serve different purposes." - Spacing, Spectrum (Adobe) [https://spectrum.adobe.com/page/spacing/](https://spectrum.adobe.com/page/spacing/)
-14. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, 8.2 Dimension [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
-15. "The start of a line is not always the left side of a line." - CSS logical properties and values, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)
-16. "The padding-inline CSS shorthand property defines the logical inline start and end padding of an element, which maps to physical padding properties depending on the element's writing mode, directionality, and text orientation." - padding-inline, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline)
-17. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when:" and "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target;" - Web Content Accessibility Guidelines (WCAG) 2.2, 2.5.8 Target Size (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
+14. "The start of a line is not always the left side of a line." - CSS logical properties and values, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)
+15. "The padding-inline CSS shorthand property defines the logical inline start and end padding of an element, which maps to physical padding properties depending on the element's writing mode, directionality, and text orientation." - padding-inline, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline)
+16. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when:" and "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target;" - Web Content Accessibility Guidelines (WCAG) 2.2, 2.5.8 Target Size (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
+17. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, 8.2 Dimension [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)

@@ -5,6 +5,10 @@ aliases:
   - docs
   - design system documentation
   - component documentation
+keywords:
+  - docs
+  - design system documentation
+  - component documentation
 tags:
   - design-system
 level: foundational
@@ -63,10 +67,6 @@ These published design systems all have documentation for their button. They div
 
 Teams also use tools made for this. Storybook shows coded components working, and can hold guidelines beside them.<sup>5</sup>
 
-### Also called
-
-Most people say docs. Some teams say guidelines, or call the whole website "the design system", which leaves out the parts that are not on the website.
-
 ### Common mistake
 
 Starting documentation and never keeping it up. Most of us have done it.<sup>6</sup> It begins with energy and good intentions, then the system changes, and one day a page says something that is no longer true. After that happens a few times, people stop looking and go back to asking each other. A short page that is right is worth more than a long one that used to be.
@@ -98,6 +98,10 @@ To keep it useful, try this. If another way suits your team, use it.
 * **Date it, and give it an owner.** A date tells the reader whether the page is older than the change they are asking about. An owner is someone to tell when it is wrong.
 
 ***
+
+### Also called
+
+Most people say docs. Some teams say guidelines, or call the whole website "the design system", which leaves out the parts that are not on the website.
 
 ### Related terms and mentions
 

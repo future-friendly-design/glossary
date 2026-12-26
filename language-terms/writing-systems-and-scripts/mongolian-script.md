@@ -4,6 +4,9 @@ slug: mongolian-script
 aliases:
   - classical Mongolian script
   - Hudum Mongol bichig
+keywords:
+  - classical Mongolian script
+  - Hudum Mongol bichig
 level: advanced
 depth: core
 summary: >-

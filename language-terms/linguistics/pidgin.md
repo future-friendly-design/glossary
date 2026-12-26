@@ -3,6 +3,8 @@ term: Pidgin
 slug: pidgin
 aliases:
   - pidgin language
+keywords:
+  - pidgin language
 level: intermediate
 depth: deep
 summary: >-

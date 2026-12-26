@@ -4,6 +4,9 @@ slug: token-flattening
 aliases:
   - flattening token names
   - flat token names
+keywords:
+  - flattening token names
+  - flat token names
 tags:
   - design-token
 level: intermediate
@@ -59,25 +62,17 @@ Flattening is a choice. [Style Dictionary](https://styledictionary.com/reference
 
 In the [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, [translation tools](style-dictionary.md) (the programs that turn tokens into code) are advised to build names from each token's path, because a path is unique within a file.<sup>8</sup> A path is all the group names and then the token's name. The format does not give a rule for how to join those parts into a name for code.
 
-### Also called
-
-People also say flattening names, or call the result flat names.
-
-The same word means other things, so ask which one is meant. The format uses it when talking about lists of values placed inside other lists,<sup>9</sup> and its Resolver module, which covers combining token files, uses it for merging them into one structure.<sup>10</sup>
-
-Flattening changes names. Replacing a [reference](alias-token.md) with the [value](token-value.md) it comes to is a different step, called resolving.
-
 ### Common mistake
 
 Trusting that names which are different in your file will stay different in code. Names have to be unique after flattening. In CSS, the language that styles web pages, that means across every kind of token, so [naming patterns](naming-pattern.md) must prevent collisions, meaning two tokens ending up with one name. Say one token on a [scale](scale.md) is called `15` and another is called `1-5`. If the transformation drops the hyphen, both are `15`.
 
-Capital letters can do the same. Token names that differ only in casing are likely to produce identical, unwanted duplicates.<sup>11</sup> The format allows tools to warn you about this, but does not require it.<sup>12</sup>
+Capital letters can do the same. Token names that differ only in casing are likely to produce identical, unwanted duplicates.<sup>9</sup> The format allows tools to warn you about this, but does not require it.<sup>10</sup>
 
 ### Future friendly approach to token flattening
 
-**Expect your names to change, and plan for it before you name things.** All token names are modified during the transformation stage, according to what the engineers prefer.<sup>13</sup> That is normal, and these changes are easy for engineers to make with a few lines of code.
+**Expect your names to change, and plan for it before you name things.** All token names are modified during the transformation stage, according to what the engineers prefer.<sup>11</sup> That is normal, and these changes are easy for engineers to make with a few lines of code.
 
-Common changes are to the [casing](casing.md) and punctuation, and flattening to remove groups.<sup>14</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
+Common changes are to the [casing](casing.md) and punctuation, and flattening to remove groups.<sup>12</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
 
 These come from Future Friendly UI, Sam Gordashko's design system. They show each path in the token file beside the name in the stylesheet, the file that tells a web page how to look.
 
@@ -86,7 +81,7 @@ These come from Future Friendly UI, Sam Gordashko's design system. They show eac
 | `action.button.sm.root.padding-inline` | `--toko-action-button-sm-root-padding-inline` |
 | `spacing.dynamic.1-50` | `--toko-spacing-dynamic-1-50` |
 
-A CSS custom property is a named value in a web page's styles. Its name starts with two dashes.<sup>15</sup> `toko` is a prefix, added in front by the tool that builds this system's code. The rest is the path, with each period turned into a hyphen.
+A CSS custom property is a named value in a web page's styles. Its name starts with two dashes.<sup>13</sup> `toko` is a prefix, added in front by the tool that builds this system's code. The rest is the path, with each period turned into a hyphen.
 
 Look at the hyphen. It now does two jobs. It joins the levels of the path, and it also sits inside single parts, such as `padding-inline` and `1-50`. From `--toko-spacing-dynamic-1-50` alone, you cannot tell whether `1-50` was one name, or a group called `1` with a token called `50` inside it. You cannot always read the groups back.
 
@@ -97,6 +92,14 @@ To try this in your own system, start here.
 * **Don't rely on one small difference.** If only a capital letter, a hyphen or a period tells two names apart, change one of them.
 
 ***
+
+### Also called
+
+People also say flattening names, or call the result flat names.
+
+The same word means other things, so ask which one is meant. The format uses it when talking about lists of values placed inside other lists,<sup>14</sup> and its Resolver module, which covers combining token files, uses it for merging them into one structure.<sup>15</sup>
+
+Flattening changes names. Replacing a [reference](alias-token.md) with the [value](token-value.md) it comes to is a different step, called resolving.
 
 ### Related terms and mentions
 
@@ -117,10 +120,10 @@ To try this in your own system, start here.
 6. "Creates a JSON nested file of the style dictionary. Example: vars.json { "color" : { "base" : { "red" : " #ff0000 " } } }" - Built-in formats, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/](https://styledictionary.com/reference/hooks/formats/predefined/)
 7. "Creates a JSON flat file of the style dictionary. Example: vars.json { "color-base-red" : " #ff0000 " }" - Built-in formats, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/](https://styledictionary.com/reference/hooks/formats/predefined/)
 8. "Translation tools SHOULD therefore use design tokens' paths as these are unique within a file." - Design Tokens Format Module 2025.10, 6.10.3 Translation tools (a recommendation) [https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools](https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools)
-9. "No flattening: When referencing an array, the entire referenced array is treated as a single element in the referencing array." - Design Tokens Format Module 2025.10, 9.1 Array aliasing in composite types [https://www.designtokens.org/tr/2025.10/format/#x9-1-array-aliasing-in-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-1-array-aliasing-in-composite-types)
-10. "After the ordering has been flattened into a single tokens structure, the only remaining step is resolving aliases." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/#x6-3-aliases](https://www.designtokens.org/tr/2025.10/resolver/#x6-3-aliases)
-11. "having token names that differ only in case is likely to cause identical and undesirable duplicates in the output." - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
-12. "Tools MAY display a warning when token names differ only by case." - Design Tokens Format Module 2025.10, 5.1 Name and value (optional) [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
-13. "All token names are modified during the transformation stage according to the engineering preferences." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-14. "Change casing and punctuation Flatten them to remove groups" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-15. "A custom property is any property whose name starts with two dashes (U+002D HYPHEN-MINUS), like --foo." - CSS Custom Properties for Cascading Variables Module Level 1, W3C [https://www.w3.org/TR/css-variables-1/#defining-variables](https://www.w3.org/TR/css-variables-1/#defining-variables)
+9. "having token names that differ only in case is likely to cause identical and undesirable duplicates in the output." - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
+10. "Tools MAY display a warning when token names differ only by case." - Design Tokens Format Module 2025.10, 5.1 Name and value (optional) [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
+11. "All token names are modified during the transformation stage according to the engineering preferences." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+12. "Change casing and punctuation Flatten them to remove groups" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+13. "A custom property is any property whose name starts with two dashes (U+002D HYPHEN-MINUS), like --foo." - CSS Custom Properties for Cascading Variables Module Level 1, W3C [https://www.w3.org/TR/css-variables-1/#defining-variables](https://www.w3.org/TR/css-variables-1/#defining-variables)
+14. "No flattening: When referencing an array, the entire referenced array is treated as a single element in the referencing array." - Design Tokens Format Module 2025.10, 9.1 Array aliasing in composite types [https://www.designtokens.org/tr/2025.10/format/#x9-1-array-aliasing-in-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-1-array-aliasing-in-composite-types)
+15. "After the ordering has been flattened into a single tokens structure, the only remaining step is resolving aliases." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/#x6-3-aliases](https://www.designtokens.org/tr/2025.10/resolver/#x6-3-aliases)

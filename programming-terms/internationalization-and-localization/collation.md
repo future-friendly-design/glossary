@@ -2,6 +2,10 @@
 term: Collation
 slug: collation
 aliases: [sort order, Unicode Collation Algorithm, UCA]
+keywords:
+  - sort order
+  - Unicode Collation Algorithm
+  - UCA
 tags: [i18n-engineering]
 level: intermediate
 depth: core

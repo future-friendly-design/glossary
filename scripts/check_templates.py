@@ -11,7 +11,8 @@ the only list of sections there is. In that table, a heading is in backticks, "E
 that every page needs, {Script} stands for a name, and "..." stands for any ending.
 
 It prints a reminder when a page has a section that its template does not list, or lacks one that every page needs.
-It does not look at the order, or at the smaller #### headings.
+It does not look at the order, or at the smaller #### headings. The one exception is "Also called", which belongs
+after the ***, with the other references.
 
 The wording is in scripts/words-to-avoid.txt. Code and the quotes under Sources are left out.
 """
@@ -85,6 +86,8 @@ def reminders(texts, templates):
         if not templates.get(name):
             yield f"{FOLDER}/{name}.md has no table \"Headings, in order\" to compare {path} with"
             continue
+        if re.search(r"^### Also called\b.*?^\*\*\*[ \t]*$", without_code(text), re.M | re.S):
+            yield f"{path} has \"Also called\" too high. Move it after the ***, just before Related terms and mentions"
         extra, missing = differences(headings(text), templates[name])
         for h in extra:
             yield f"{path} has the section \"{h}\", which {FOLDER}/{name}.md does not list. Rename it, or update the template"

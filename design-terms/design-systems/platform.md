@@ -3,6 +3,8 @@ term: Platform
 slug: platform
 aliases:
   - platforms
+keywords:
+  - platforms
 tags:
   - design-system
 level: foundational
@@ -59,13 +61,6 @@ Design systems and tools count different things as a platform.
 
 The last one is the widest. In [Style Dictionary](../design-tokens/style-dictionary.md), "platform" can be a file format, so ask what someone means when they say that tokens are built for four platforms.
 
-### Also called
-
-* **Operating system** is narrower. It is the software that runs a phone or a computer, such as iOS, Android or Windows. The web is not one.
-* **Device** is the thing in your hand. One platform can run on many devices, and a small screen is not a platform. [Breakpoint](../design-tokens/breakpoint.md) covers screen sizes.
-* **A company's platform** can mean everything it offers for other people to build on. Shopify, for example, writes about apps in "the Shopify platform".<sup>11</sup>
-* **Platform agnostic** means that something does not belong to any one platform. Design tokens are often described this way.
-
 ### Future friendly approach to platforms
 
 **Treat the platform as one more context for your theme.** A [theme](../theme.md) is the styling decisions for a specific context. A [brand](../design-tokens/brand.md) is one context, and a platform can be another, sitting beside it. You switch the platform, and only the decisions that belong to it change.
@@ -87,6 +82,13 @@ If you have more than one platform to think about, start here.
 * **Let your files follow the code.** If the web, iOS and Android each have code of their own, try a separate [component library](component-library.md) for each one, so that a developer opens only the one they need. If the same designers work on all three every day, one shared file may suit you better.
 
 ***
+
+### Also called
+
+* **Operating system** is narrower. It is the software that runs a phone or a computer, such as iOS, Android or Windows. The web is not one.
+* **Device** is the thing in your hand. One platform can run on many devices, and a small screen is not a platform. [Breakpoint](../design-tokens/breakpoint.md) covers screen sizes.
+* **A company's platform** can mean everything it offers for other people to build on. Shopify, for example, writes about apps in "the Shopify platform".<sup>11</sup>
+* **Platform agnostic** means that something does not belong to any one platform. Design tokens are often described this way.
 
 ### Related terms and mentions
 

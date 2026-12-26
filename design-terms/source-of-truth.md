@@ -5,6 +5,10 @@ aliases:
   - single source of truth
   - shared source of truth
   - SSOT
+keywords:
+  - single source of truth
+  - shared source of truth
+  - SSOT
 tags:
   - design-system
 level: foundational
@@ -60,17 +64,11 @@ People give the name to different things, and teams keep their decisions in diff
 
 They can all be useful to one team. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) is talking about one decision, and Brad Frost's coded components are the answer for a whole system.
 
-### Also called
-
-You may also read shared source of truth, or single source of truth, sometimes shortened to SSOT. Atlassian describes it as a central place where team members find the most accurate and up-to-date information about a project.<sup>6</sup>
-
-Nathan Curtis gives a warning about component contracts, which are written descriptions of what a component is and does. Be careful with one that is called a single source of truth but keeps the same decisions in several places.<sup>7</sup>
-
 ### Future friendly approach to sources of truth
 
 **Keep the decisions as tokens in code, and apply them everywhere else.** When the source is a set of design tokens in code, designers don't have to write code to produce engineer-ready code, and engineers can build [components](component.md), the reusable pieces of an interface, with the same tokens. An import, a plugin or an automation brings the tokens into the design tool. Think of the design file as the place where the tokens are applied. The tokens themselves live in code and can do a whole lot more.
 
-Working only with [Figma variables](figma-variable.md), the reusable values that Figma stores,<sup>8</sup> is valid too.
+Working only with [Figma variables](figma-variable.md), the reusable values that Figma stores,<sup>6</sup> is valid too.
 
 In Future Friendly UI, Sam Gordashko's design system, one token file holds the token `colors.light.gray.12` with the value `#202020`, a very dark grey. No other colour token has to repeat that value. In the light [theme](theme.md), which is one set of styling decisions, the background of a strong neutral button, when the pointer is over it, gets its colour by following references from one token to the next until it reaches `colors.light.gray.12`. A reference is a token's value pointing to another token by name.
 
@@ -81,6 +79,12 @@ A shared library can work the same way. One team looks after the [brand](design-
 Whatever you choose, write down which place is the source for each kind of information, for example in an [architecture decision record](architecture-decision-record.md), a note of a decision and why it was made.
 
 ***
+
+### Also called
+
+You may also read shared source of truth, or single source of truth, sometimes shortened to SSOT. Atlassian describes it as a central place where team members find the most accurate and up-to-date information about a project.<sup>7</sup>
+
+Nathan Curtis gives a warning about component contracts, which are written descriptions of what a component is and does. Be careful with one that is called a single source of truth but keeps the same decisions in several places.<sup>8</sup>
 
 ### Related terms and mentions
 
@@ -97,6 +101,6 @@ Whatever you choose, write down which place is the source for each kind of infor
 3. "While a Figma library is super helpful for designer efficiency, the true source of truth for a design system is a library of coded components that build real digital products." - Brad Frost, The Design System Ecosystem [https://bradfrost.com/blog/post/the-design-system-ecosystem/](https://bradfrost.com/blog/post/the-design-system-ecosystem/)
 4. "In code, the design token source of truth is a repository of JSON files that define all theme values." - Brad Frost, The Design System Ecosystem [https://bradfrost.com/blog/post/the-design-system-ecosystem/](https://bradfrost.com/blog/post/the-design-system-ecosystem/)
 5. "Design token data is stored in the src/tokens directory. These tokens are compiled with style dictionary" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)
-6. "A single source of truth is a central repository where all team members can find the most accurate and up-to-date information about a project or process." - Building a true Single Source of Truth (SSoT) for your team, Atlassian [https://www.atlassian.com/work-management/knowledge-sharing/documentation/building-a-single-source-of-truth-ssot-for-your-team](https://www.atlassian.com/work-management/knowledge-sharing/documentation/building-a-single-source-of-truth-ssot-for-your-team)
-7. "Be wary of contracts positioned as a "single source of truth" that then encode decisions in multiple locations." - Nathan Curtis, Component contracts and schemas [https://nathanacurtis.substack.com/p/component-contracts-and-schemas](https://nathanacurtis.substack.com/p/component-contracts-and-schemas)
-8. "Variables in Figma Design store reusable values" - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383](https://help.figma.com/hc/en-us/articles/15339657135383)
+6. "Variables in Figma Design store reusable values" - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383](https://help.figma.com/hc/en-us/articles/15339657135383)
+7. "A single source of truth is a central repository where all team members can find the most accurate and up-to-date information about a project or process." - Building a true Single Source of Truth (SSoT) for your team, Atlassian [https://www.atlassian.com/work-management/knowledge-sharing/documentation/building-a-single-source-of-truth-ssot-for-your-team](https://www.atlassian.com/work-management/knowledge-sharing/documentation/building-a-single-source-of-truth-ssot-for-your-team)
+8. "Be wary of contracts positioned as a "single source of truth" that then encode decisions in multiple locations." - Nathan Curtis, Component contracts and schemas [https://nathanacurtis.substack.com/p/component-contracts-and-schemas](https://nathanacurtis.substack.com/p/component-contracts-and-schemas)

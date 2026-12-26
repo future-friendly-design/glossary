@@ -4,6 +4,9 @@ slug: opentype-features
 aliases:
   - font features
   - feature tags
+keywords:
+  - font features
+  - feature tags
 level: intermediate
 depth: deep
 summary: "OpenType features are named groups of instructions inside a font file, each one telling software how to swap or place the font's glyphs for one purpose."

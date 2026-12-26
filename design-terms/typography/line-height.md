@@ -2,6 +2,8 @@
 term: Line height
 slug: line-height
 aliases: [line spacing]
+keywords:
+  - line spacing
 tags: [typography]
 level: foundational
 depth: deep

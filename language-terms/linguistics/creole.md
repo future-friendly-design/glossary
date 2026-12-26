@@ -3,6 +3,8 @@ term: Creole
 slug: creole
 aliases:
   - creole language
+keywords:
+  - creole language
 level: intermediate
 depth: deep
 summary: >-

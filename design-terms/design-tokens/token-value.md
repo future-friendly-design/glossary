@@ -6,6 +6,11 @@ aliases:
   - raw value
   - hard-coded value
   - "$value"
+keywords:
+  - design token value
+  - raw value
+  - hard-coded value
+  - $value
 tags:
   - design-token
 level: foundational
@@ -61,18 +66,6 @@ A set of values that stay together is called a [composite token](composite-token
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for writing tokens in JSON files, which are text files that software can read. In that format, the value is written under `$value`, and anything with a `$value` is a token.<sup>6</sup> As a requirement, the value must follow the writing rules for the token's type.<sup>7</sup> So each type has its own specific way of describing the decision that the token is capturing.
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| `$value` | How the value is labelled in a token file. |
-| Explicit value | The format's words for a value that is written out and is not a reference.<sup>8</sup> |
-| Raw value | The same everyday idea, the value itself in place of a name.<sup>9</sup> |
-| Hard-coded value | Another everyday way to say a value typed straight in. |
-| Resolved value | What you get after following the references to the end.<sup>10</sup> |
-
-Take care with the last one. For an alias token, what is written is a reference and what it comes to is the resolved value, so say which one you mean.
-
 ### Future friendly approach to token values
 
 **Change the value and keep the name.** When you do, nothing that asks for the name has to change. So we don't count it as a [breaking change](../breaking-change.md), an update to a design system that requires an engineer to manually update the code. Your team may decide that a big change to a value counts as one too.
@@ -89,7 +82,7 @@ These tokens come from Future Friendly UI, Sam Gordashko's design system.
 
 The last one is the background of a switch that is turned on. Its curly brackets hold the name of a decision token, so the switch takes whatever colour that decision gives it.
 
-The amount of space in `spacing.dynamic.2` is a `dimension`, which is a number plus a unit. The format allows `px` (pixels) or `rem`.<sup>11</sup> A `rem` is a unit based on the default text size, which a reader may be able to change.<sup>12</sup> Here is how `spacing.dynamic.2` is written in its file:
+The amount of space in `spacing.dynamic.2` is a `dimension`, which is a number plus a unit. The format allows `px` (pixels) or `rem`.<sup>8</sup> A `rem` is a unit based on the default text size, which a reader may be able to change.<sup>9</sup> Here is how `spacing.dynamic.2` is written in its file:
 
 ```json
 "2": {
@@ -103,6 +96,18 @@ The `"2"` is the last part of the name, `$type` says what kind of value this is,
 Try it with one token from your own system. Look at its value and ask whether it is typed in or taken from another token. If it is taken from another token, follow it until you reach a value that is typed in.
 
 ***
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| `$value` | How the value is labelled in a token file. |
+| Explicit value | The format's words for a value that is written out and is not a reference.<sup>10</sup> |
+| Raw value | The same everyday idea, the value itself in place of a name.<sup>11</sup> |
+| Hard-coded value | Another everyday way to say a value typed straight in. |
+| Resolved value | What you get after following the references to the end.<sup>12</sup> |
+
+Take care with the last one. For an alias token, what is written is a reference and what it comes to is the resolved value, so say which one you mean.
 
 ### Related terms and mentions
 
@@ -121,8 +126,8 @@ Try it with one token from your own system. Look at its value and ask whether it
 5. "A collection of indivisible values—For example, the $Header 1 design token can store the values for multiple properties that define specific typography." - Introduction to design tokens, Telerik and Kendo UI (Progress) [https://www.telerik.com/design-system/docs/foundation/guides/design-tokens/introduction/](https://www.telerik.com/design-system/docs/foundation/guides/design-tokens/introduction/)
 6. "An object with a $value property is a token." - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
 7. "that token's value MUST then follow rules and syntax for the chosen type as defined by this spec." - Design Tokens Format Module 2025.10, 8. Types (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-types](https://www.designtokens.org/tr/2025.10/format/#x8-types)
-8. "tools MUST follow each reference until they find a token with an explicit value." - Design Tokens Format Module 2025.10, 7.2.2 Chained References [https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references](https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references)
-9. "Documentation tools can display design token names rather than the raw values in design specs and style guides." - Design Tokens Format Module 2025.10, 2. Introduction [https://www.designtokens.org/tr/2025.10/format/#x2-introduction](https://www.designtokens.org/tr/2025.10/format/#x2-introduction)
-10. "Return value: Extract and return the resolved value" - Design Tokens Format Module 2025.10, 7.2.1 Resolution Algorithms [https://www.designtokens.org/tr/2025.10/format/#x7-2-1-resolution-algorithms](https://www.designtokens.org/tr/2025.10/format/#x7-2-1-resolution-algorithms)
-11. "The value MUST be an object containing a numeric value (integer or floating-point) and unit of measurement ("px" or "rem")." - Design Tokens Format Module 2025.10, 8.2 Dimension (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
-12. "rem: Represents a multiple of the system's default font size (which MAY be configurable by the user)." - Design Tokens Format Module 2025.10, 8.2.1 Validation [https://www.designtokens.org/tr/2025.10/format/#x8-2-1-validation](https://www.designtokens.org/tr/2025.10/format/#x8-2-1-validation)
+8. "The value MUST be an object containing a numeric value (integer or floating-point) and unit of measurement ("px" or "rem")." - Design Tokens Format Module 2025.10, 8.2 Dimension (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
+9. "rem: Represents a multiple of the system's default font size (which MAY be configurable by the user)." - Design Tokens Format Module 2025.10, 8.2.1 Validation [https://www.designtokens.org/tr/2025.10/format/#x8-2-1-validation](https://www.designtokens.org/tr/2025.10/format/#x8-2-1-validation)
+10. "tools MUST follow each reference until they find a token with an explicit value." - Design Tokens Format Module 2025.10, 7.2.2 Chained References [https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references](https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references)
+11. "Documentation tools can display design token names rather than the raw values in design specs and style guides." - Design Tokens Format Module 2025.10, 2. Introduction [https://www.designtokens.org/tr/2025.10/format/#x2-introduction](https://www.designtokens.org/tr/2025.10/format/#x2-introduction)
+12. "Return value: Extract and return the resolved value" - Design Tokens Format Module 2025.10, 7.2.1 Resolution Algorithms [https://www.designtokens.org/tr/2025.10/format/#x7-2-1-resolution-algorithms](https://www.designtokens.org/tr/2025.10/format/#x7-2-1-resolution-algorithms)

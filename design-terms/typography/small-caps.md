@@ -3,6 +3,8 @@ term: Small caps
 slug: small-caps
 aliases:
   - small capitals
+keywords:
+  - small capitals
 level: intermediate
 depth: deep
 summary: In typography, small caps are glyphs shaped like capital letters but shorter, designed to sit beside lowercase letters.

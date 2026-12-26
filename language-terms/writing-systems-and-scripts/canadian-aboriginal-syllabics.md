@@ -5,6 +5,10 @@ aliases:
   - CAS
   - UCAS
   - Cree syllabics
+keywords:
+  - CAS
+  - UCAS
+  - Cree syllabics
 level: advanced
 depth: core
 summary: >-

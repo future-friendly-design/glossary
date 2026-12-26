@@ -4,6 +4,9 @@ slug: full-width
 aliases:
   - fullwidth
   - zenkaku
+keywords:
+  - fullwidth
+  - zenkaku
 level: advanced
 depth: deep
 summary: >-

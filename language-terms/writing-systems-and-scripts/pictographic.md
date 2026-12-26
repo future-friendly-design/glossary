@@ -4,6 +4,9 @@ slug: pictographic
 aliases:
   - pictogram
   - pictograph
+keywords:
+  - pictogram
+  - pictograph
 level: foundational
 depth: deep
 summary: >-

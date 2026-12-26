@@ -4,6 +4,9 @@ slug: vertical-text
 aliases:
   - vertical writing
   - top to bottom
+keywords:
+  - vertical writing
+  - top to bottom
 level: foundational
 depth: core
 summary: >-

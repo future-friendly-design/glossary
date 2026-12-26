@@ -4,6 +4,9 @@ slug: brahmic-scripts
 aliases:
   - Indic scripts
   - Brahmic family
+keywords:
+  - Indic scripts
+  - Brahmic family
 level: intermediate
 depth: core
 summary: >-

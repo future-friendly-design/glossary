@@ -3,6 +3,8 @@ term: Right-to-left
 slug: right-to-left
 aliases:
   - rtl
+keywords:
+  - rtl
 level: foundational
 depth: core
 summary: >-

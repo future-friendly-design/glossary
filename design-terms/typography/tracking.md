@@ -63,11 +63,11 @@ For a [design system](../design-system.md), settle tracking once as part of each
 
 An all-caps label like "SETTINGS" usually looks better with a touch of positive tracking, spreading every letter apart evenly so the caps don't feel jammed together. Butterick's Practical Typography, a guide to typography, gives a range of `0.05em` to `0.12em` for capitals.<sup>19</sup> That is one guide's advice and not a rule. On a 12 pixel label, `0.08em` comes to about 1 pixel between each pair of letters.
 
+***
+
 ### Also called
 
 Figma: Letter spacing · CSS: `letter-spacing`. Typographers also write letterspacing as one word, or say character spacing.<sup>20</sup> The control that design tools and CSS offer has its own entry, under letter spacing.
-
-***
 
 ### Related terms and mentions
 

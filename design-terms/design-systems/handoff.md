@@ -6,6 +6,11 @@ aliases:
   - developer handoff
   - handover
   - hand-off
+keywords:
+  - design handoff
+  - developer handoff
+  - handover
+  - hand-off
 tags:
   - design-system
 level: foundational
@@ -63,15 +68,9 @@ These published design systems help with handoff in different ways.
 
 The GOV.UK guidance adds a warning: do not just copy the code of a prototype into the finished product.<sup>6</sup>
 
-### Also called
-
-Handover means the same thing. You may see design handoff or developer handoff, depending on who is speaking. Dev Mode is Figma's workspace for developers, and managing handoff is one of the things it is for.<sup>7</sup>
-
-Some people argue for no handoff at all, with designers and developers working at the same time. In the Hot Potato Process, from Dan Mall and Brad Frost, ideas are passed quickly back and forth between designer and developer for the whole project.<sup>8</sup>
-
 ### Common mistake
 
-Saving the conversation for the end. A new typeface is chosen. The page is designed and approved, and every zero on it has a slash through it. Then the developer opens the font files and finds that this font does not have that zero. A design tool can show many things that the code cannot do, or not without a lot of extra work. Figma's own handbook says that it is never too early to bring a developer in.<sup>9</sup> If you are not sure, ask, and ask early.
+Saving the conversation for the end. A new typeface is chosen. The page is designed and approved, and every zero on it has a slash through it. Then the developer opens the font files and finds that this font does not have that zero. A design tool can show many things that the code cannot do, or not without a lot of extra work. Figma's own handbook says that it is never too early to bring a developer in.<sup>7</sup> If you are not sure, ask, and ask early.
 
 ### Future friendly approach to handoff
 
@@ -96,6 +95,12 @@ To make the next handoff easier, try this. If another way suits your team, use i
 
 ***
 
+### Also called
+
+Handover means the same thing. You may see design handoff or developer handoff, depending on who is speaking. Dev Mode is Figma's workspace for developers, and managing handoff is one of the things it is for.<sup>8</sup>
+
+Some people argue for no handoff at all, with designers and developers working at the same time. In the Hot Potato Process, from Dan Mall and Brad Frost, ideas are passed quickly back and forth between designer and developer for the whole project.<sup>9</sup>
+
 ### Related terms and mentions
 
 [Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Interaction state](interaction-state.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Sibling component](sibling-component.md) · [Vertical trim](../typography/vertical-trim.md) · [Design systems](./)
@@ -113,6 +118,6 @@ To make the next handoff easier, try this. If another way suits your team, use i
 4. "Carbon UI Builder is a visual tool that allows users to assemble product pages and layout modules using Carbon Components" and "Production-quality code that can be easily incorporated in an existing product's frontend" - Figma kits, Carbon Design System (IBM) [https://carbondesignsystem.com/designing/kits/figma/](https://carbondesignsystem.com/designing/kits/figma/)
 5. "You can also copy example code from the GOV.UK Design System to add styles, components and patterns into your prototype." - GOV.UK Prototype Kit [https://prototype-kit.service.gov.uk/docs/](https://prototype-kit.service.gov.uk/docs/)
 6. "Do not just copy prototype code into production." - Making prototypes, GOV.UK Service Manual [https://www.gov.uk/service-manual/design/making-prototypes](https://www.gov.uk/service-manual/design/making-prototypes)
-7. "Figma's Dev Mode is a developer-focused workspace for inspecting designs, viewing properties and generated code, downloading assets, comparing changes, and managing design handoff." - Guide to Dev Mode, Figma Learn [https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode)
-8. "ideas are passed quickly back and forth from designer to developer and back to designer then back to developer for the entirety of a product creation cycle" - Vitaly Friedman, The Best Handoff Is No Handoff, Smashing Magazine [https://www.smashingmagazine.com/2023/03/best-handoff-is-no-handoff/](https://www.smashingmagazine.com/2023/03/best-handoff-is-no-handoff/)
-9. "It's never too early to bring a developer in." - The designer's handbook for developer handoff, Figma [https://www.figma.com/blog/the-designers-handbook-for-developer-handoff/](https://www.figma.com/blog/the-designers-handbook-for-developer-handoff/)
+7. "It's never too early to bring a developer in." - The designer's handbook for developer handoff, Figma [https://www.figma.com/blog/the-designers-handbook-for-developer-handoff/](https://www.figma.com/blog/the-designers-handbook-for-developer-handoff/)
+8. "Figma's Dev Mode is a developer-focused workspace for inspecting designs, viewing properties and generated code, downloading assets, comparing changes, and managing design handoff." - Guide to Dev Mode, Figma Learn [https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode)
+9. "ideas are passed quickly back and forth from designer to developer and back to designer then back to developer for the entirety of a product creation cycle" - Vitaly Friedman, The Best Handoff Is No Handoff, Smashing Magazine [https://www.smashingmagazine.com/2023/03/best-handoff-is-no-handoff/](https://www.smashingmagazine.com/2023/03/best-handoff-is-no-handoff/)

@@ -5,6 +5,10 @@ aliases:
   - variations
   - component variation
   - component variations
+keywords:
+  - variations
+  - component variation
+  - component variations
 tags:
   - design-system
 level: foundational
@@ -62,13 +66,6 @@ These published design systems and tools all have a way to offer more than one k
 | [Carbon](https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines), by IBM | Variant | On a button, each one has its own function, and its look tells people what that is<sup>5</sup> |
 | [GitLab](https://design.gitlab.com/components/button) | Category and variant | Two choices on one button. The category is about emphasis,<sup>6</sup> and the variant is about the type of action<sup>7</sup> |
 
-### Also called
-
-* **Variant** is the word you will probably see most. In a design tool such as Figma, it has a narrower meaning, one item in a component set. [Variant](variant.md) compares the two.
-* **Appearance** is the name of the setting in Atlassian's button, such as `appearance="primary"`.<sup>8</sup> It chooses the look.
-* **Version** can be confusing, because it usually means a release, such as version 2.0. See [Versioning](versioning.md).
-* **Variation in fonts** is something else. CSS, the code that styles web pages, has `font-variation-settings` for [variable fonts](../../programming-terms/fonts/variable-font.md), single font files that hold many styles.<sup>9</sup>
-
 ### Future friendly approach to variations
 
 **Name what makes each one different, and be able to say what it is for.** A variation tells the system why a design decision was made. The button is red because it deletes something.
@@ -96,6 +93,13 @@ To try this with a component of your own, start here.
 * **Split it when there are too many.** A component with many variations can become [sibling components](sibling-component.md), separate components of the same family.
 
 ***
+
+### Also called
+
+* **Variant** is the word you will probably see most. In a design tool such as Figma, it has a narrower meaning, one item in a component set. [Variant](variant.md) compares the two.
+* **Appearance** is the name of the setting in Atlassian's button, such as `appearance="primary"`.<sup>8</sup> It chooses the look.
+* **Version** can be confusing, because it usually means a release, such as version 2.0. See [Versioning](versioning.md).
+* **Variation in fonts** is something else. CSS, the code that styles web pages, has `font-variation-settings` for [variable fonts](../../programming-terms/fonts/variable-font.md), single font files that hold many styles.<sup>9</sup>
 
 ### Related terms and mentions
 

@@ -4,6 +4,9 @@ slug: density
 aliases:
   - density theme
   - content density
+keywords:
+  - density theme
+  - content density
 tags:
   - design-token
 level: foundational
@@ -60,16 +63,6 @@ These published design systems all let you make things tighter. They differ in h
 | [Angular Material](https://github.com/angular/components/blob/main/guides/theming.md), Google's components for apps built with Angular | Whole numbers from `0`, the default, to `-5`, the tightest | The spacing inside components, such as the space around a button's text<sup>3</sup> |
 | [Carbon](https://carbondesignsystem.com/components/data-table/usage/), by IBM | Five row heights for its data table, from extra small to extra large | The height of the rows in that table. This is a size you choose on one component<sup>4</sup> |
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Content density | The name in Cloudscape, a design system from Amazon Web Services. It means how much information you can see compared to the space available.<sup>5</sup> |
-| Density theme | The set of decisions for one density. |
-| Compact, cozy, classic, comfortable | Names for the options, not for density itself. Teams choose their own. Cloudscape has two, comfortable and compact.<sup>6</sup> |
-
-Watch out for pixel density, which is a different thing. It describes a screen: how many pixels fit in the same amount of space.<sup>7</sup>
-
 ### Common mistake
 
 Assuming that everyone means the same thing by density. You might think it is only the spacing inside containers. Then you look closer. If the rows of a table get shorter, maybe the [line height](../typography/line-height.md), the space each line of text takes up, has to change too. Then maybe the [letter spacing](../typography/letter-spacing.md), and then the icons, because an icon should match the text beside it. A client may tell you the [typography](../../terms/typography.md) is not changing and still expect smaller text in a compact table. Ask what density is, and what it is not, before you build the switch.
@@ -91,11 +84,21 @@ The tokens in the table are not the same as `dimension.space.dynamic.sm` and `di
 
 When you plan your own, try this.
 
-* **Leave enough room to tap.** Smaller spacing brings buttons closer together. WCAG 2.2, the web [accessibility](../design-systems/accessibility.md) standard, has a requirement at level AA for this. A target, meaning something you can tap or click, has to be at least 24 by 24 CSS pixels, or have enough space around it, with a few other exceptions.<sup>8</sup> A CSS pixel is the unit websites are measured in, not one dot on the screen. Check your tightest density against it first.
-* **Let people choose.** This is advice, not a rule in a standard. Cloudscape warns that its compact mode can be harder to read, and says people should always be able to switch back to comfortable.<sup>9</sup>
+* **Leave enough room to tap.** Smaller spacing brings buttons closer together. WCAG 2.2, the web [accessibility](../design-systems/accessibility.md) standard, has a requirement at level AA for this. A target, meaning something you can tap or click, has to be at least 24 by 24 CSS pixels, or have enough space around it, with a few other exceptions.<sup>5</sup> A CSS pixel is the unit websites are measured in, not one dot on the screen. Check your tightest density against it first.
+* **Let people choose.** This is advice, not a rule in a standard. Cloudscape warns that its compact mode can be harder to read, and says people should always be able to switch back to comfortable.<sup>6</sup>
 * **Keep density apart from screen size.** They are easy to mix up, because both can change spacing. Density answers "how much do I want to see at once?" and screen size answers "how much room is there?" Someone on a very large screen may still want a compact table.
 
 ***
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Content density | The name in Cloudscape, a design system from Amazon Web Services. It means how much information you can see compared to the space available.<sup>7</sup> |
+| Density theme | The set of decisions for one density. |
+| Compact, cozy, classic, comfortable | Names for the options, not for density itself. Teams choose their own. Cloudscape has two, comfortable and compact.<sup>8</sup> |
+
+Watch out for pixel density, which is a different thing. It describes a screen: how many pixels fit in the same amount of space.<sup>9</sup>
 
 ### Related terms and mentions
 
@@ -112,8 +115,8 @@ When you plan your own, try this.
 2. "The compact density uses smaller spacing, text presets and border radii." and "Use DensityProvider to change the density of a part of your app only" - Theme config, Mística (Telefónica) [https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md)
 3. "The density value accepts integers from 0 to -5, where 0 is the default spacing and -5 is the most dense and compact layout." - Theming Angular Material, Angular Components (Google) [https://github.com/angular/components/blob/main/guides/theming.md](https://github.com/angular/components/blob/main/guides/theming.md)
 4. "Data table header and row heights are available in five sizes: extra small, small, medium, large, and extra large." - Data table usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/data-table/usage/](https://carbondesignsystem.com/components/data-table/usage/)
-5. "Content density is defined by the ratio of information visible compared to the space available in the interface." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
-6. "Cloudscape supports two density modes: comfortable and compact." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
-7. "160 pixels per inch, while another device fits 480 pixels in the same space." - Support different pixel densities, Android Developers [https://developer.android.com/training/multiscreen/screendensities](https://developer.android.com/training/multiscreen/screendensities)
-8. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when: Spacing Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target" - Web Content Accessibility Guidelines (WCAG) 2.2, Success Criterion 2.5.8 Target Size (Minimum), Level AA [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
-9. "Compact mode can hinder readability, overwhelm, and prolong content consumption. Ensure users can always switch between comfortable and compact mode." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
+5. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when: Spacing Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target" - Web Content Accessibility Guidelines (WCAG) 2.2, Success Criterion 2.5.8 Target Size (Minimum), Level AA [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
+6. "Compact mode can hinder readability, overwhelm, and prolong content consumption. Ensure users can always switch between comfortable and compact mode." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
+7. "Content density is defined by the ratio of information visible compared to the space available in the interface." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
+8. "Cloudscape supports two density modes: comfortable and compact." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
+9. "160 pixels per inch, while another device fits 480 pixels in the same space." - Support different pixel densities, Android Developers [https://developer.android.com/training/multiscreen/screendensities](https://developer.android.com/training/multiscreen/screendensities)

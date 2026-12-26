@@ -7,6 +7,12 @@ aliases:
   - name pattern
   - name template
   - token naming template
+keywords:
+  - naming patterns
+  - naming template
+  - name pattern
+  - name template
+  - token naming template
 tags:
   - design-token
 level: foundational
@@ -69,19 +75,13 @@ There is no single order that everyone uses.<sup>1</sup> What matters is that yo
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | The component comes before the property, and the state comes last | `control-danger-borderColor-rest`<sup>4</sup> |
 | [Atlassian](https://atlassian.design/foundations/tokens/design-tokens) | Three parts: the foundation, such as colour, then the property, then a modifier for anything else, such as the state<sup>5</sup> | `color.background.selected`<sup>6</sup> |
 
-### Also called
-
-Naming template, or token naming template,<sup>7</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>8</sup> so you may hear "level" for what this page calls a part.
-
-The word "pattern" alone usually means something else in a design system. It is a way of putting components together to solve a problem.
-
 ### Common mistake
 
-Keeping one pattern for every kind of token as the system grows. While a system is small, one pattern is fine, and starting every colour with `color` is easy to follow. Later, having the same name format for every part of your [token structure](token-structure.md), which is how your design decisions are organized, adds to the confusion.<sup>9</sup>
+Keeping one pattern for every kind of token as the system grows. While a system is small, one pattern is fine, and starting every colour with `color` is easy to follow. Later, having the same name format for every part of your [token structure](token-structure.md), which is how your design decisions are organized, adds to the confusion.<sup>7</sup>
 
 ### Future friendly approach to naming patterns
 
-**Let each tier have its own naming pattern.** Each tier, or level, of the token structure holds different decisions for different people. [Option tokens](option-token.md), the values you have to choose from, can start with the property,<sup>10</sup> such as `colors.light.gray.12`. The names of [component-specific tokens](component-specific-token.md), which say where and when a decision is used in a component, can start with the component or its group,<sup>11</sup> such as `action.button`. Then the first word tells you which tier you are in.
+**Let each tier have its own naming pattern.** Each tier, or level, of the token structure holds different decisions for different people. [Option tokens](option-token.md), the values you have to choose from, can start with the property,<sup>8</sup> such as `colors.light.gray.12`. The names of [component-specific tokens](component-specific-token.md), which say where and when a decision is used in a component, can start with the component or its group,<sup>9</sup> such as `action.button`. Then the first word tells you which tier you are in.
 
 In Future Friendly UI, Sam Gordashko's design system, component-specific tokens follow this pattern.
 
@@ -110,6 +110,12 @@ To make your own, try this.
 
 ***
 
+### Also called
+
+Naming template, or token naming template,<sup>10</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>11</sup> so you may hear "level" for what this page calls a part.
+
+The word "pattern" alone usually means something else in a design system. It is a way of putting components together to solve a problem.
+
 ### Related terms and mentions
 
 [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Condition](../design-systems/condition.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
@@ -127,8 +133,8 @@ To make your own, try this.
 4. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 5. "Additional details about the token’s purpose, such as its color role, emphasis, or interaction state." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
 6. "color.background.selected" - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
-7. "come up with their own token naming template" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-8. "Even simple design tokens exhibit naming patterns via levels." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
-9. "having the same token name format for every part of our token structure adds to our confusion." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-10. "Primitive options can start with the property." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-11. "Components can have names that start with the name of the component or group of components." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+7. "having the same token name format for every part of our token structure adds to our confusion." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+8. "Primitive options can start with the property." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+9. "Components can have names that start with the name of the component or group of components." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+10. "come up with their own token naming template" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+11. "Even simple design tokens exhibit naming patterns via levels." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)

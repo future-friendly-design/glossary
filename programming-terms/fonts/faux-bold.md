@@ -4,6 +4,9 @@ slug: faux-bold
 aliases:
   - fake bold
   - synthetic bold
+keywords:
+  - fake bold
+  - synthetic bold
 level: intermediate
 depth: deep
 summary: >-

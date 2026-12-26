@@ -4,6 +4,9 @@ slug: unesco-endangerment-scale
 aliases:
   - degree of endangerment
   - UNESCO language vitality scale
+keywords:
+  - degree of endangerment
+  - UNESCO language vitality scale
 level: intermediate
 depth: deep
 summary: "The UNESCO endangerment scale is a set of six named levels that describe how far a language is still being passed on from one generation to the next."

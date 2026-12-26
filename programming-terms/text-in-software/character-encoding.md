@@ -4,6 +4,9 @@ slug: character-encoding
 aliases:
   - text encoding
   - charset
+keywords:
+  - text encoding
+  - charset
 level: foundational
 depth: deep
 summary: >-

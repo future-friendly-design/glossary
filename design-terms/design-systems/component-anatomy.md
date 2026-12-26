@@ -6,6 +6,11 @@ aliases:
   - component parts
   - anatomic parts
   - component architecture
+keywords:
+  - anatomy
+  - component parts
+  - anatomic parts
+  - component architecture
 tags:
   - design-system
 level: foundational
@@ -66,14 +71,6 @@ Teams also show the anatomy in different ways. [React Aria](https://react-aria.a
 
 In code, the outermost part isn't always a box. In [Base UI](https://base-ui.com/react/components/dialog), the outer part of a dialog, a window that opens on top of the page, groups the other parts and adds nothing to the page itself.<sup>6</sup>
 
-### Also called
-
-People also say component parts, or component architecture. Libraries of ready-made components for developers use the word anatomy as well. The documentation for Base UI has an "Anatomy" section that shows the parts to assemble,<sup>7</sup> and Radix Primitives does the same.<sup>8</sup>
-
-[Angular](https://angular.dev/guide/components), a set of tools for building web applications, uses "anatomy of a component" for something else. It means the pieces of code a component is written with, such as its class and its template.<sup>9</sup>
-
-Some of the names differ from a design file. The outermost part is often called `root` in code. In a design file it is the component itself, so people know it by the component's name.
-
 ### Common mistake
 
 Listing the styling when you were asked for the parts. "Colour, spacing, border, shadow" is a list of decisions. It is not wrong, it is one level deeper than the question. Find the parts first, then decide what each one can take. If you start with the styling, it is easy to miss a part or to give a decision to a part that can't use it.
@@ -105,6 +102,14 @@ To name the parts of your own components, try this.
 If your code library already has names for the parts, you can start from those.
 
 ***
+
+### Also called
+
+People also say component parts, or component architecture. Libraries of ready-made components for developers use the word anatomy as well. The documentation for Base UI has an "Anatomy" section that shows the parts to assemble,<sup>7</sup> and Radix Primitives does the same.<sup>8</sup>
+
+[Angular](https://angular.dev/guide/components), a set of tools for building web applications, uses "anatomy of a component" for something else. It means the pieces of code a component is written with, such as its class and its template.<sup>9</sup>
+
+Some of the names differ from a design file. The outermost part is often called `root` in code. In a design file it is the component itself, so people know it by the component's name.
 
 ### Related terms and mentions
 

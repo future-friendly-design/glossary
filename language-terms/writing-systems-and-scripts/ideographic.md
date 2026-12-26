@@ -3,6 +3,8 @@ term: Ideographic
 slug: ideographic
 aliases:
   - ideogram
+keywords:
+  - ideogram
 level: intermediate
 depth: core
 summary: >-

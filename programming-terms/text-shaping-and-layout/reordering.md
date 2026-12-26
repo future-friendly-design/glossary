@@ -4,6 +4,9 @@ slug: reordering
 aliases:
   - glyph reordering
   - character reordering
+keywords:
+  - glyph reordering
+  - character reordering
 level: advanced
 depth: deep
 summary: >-

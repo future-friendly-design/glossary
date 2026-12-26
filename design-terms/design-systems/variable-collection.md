@@ -3,6 +3,8 @@ term: Variable collection
 slug: variable-collection
 aliases:
   - collection
+keywords:
+  - collection
 tags:
   - design-system
 level: foundational
@@ -60,10 +62,6 @@ Figma gives examples, and it does not require one way to split your variables in
 
 The split can be written down in code too. [Primer](https://github.com/primer/primitives/blob/main/README.md), by GitHub, can store the name of the Figma collection beside a token in its token files.<sup>8</sup>
 
-### Also called
-
-Figma's own word is "collection". It is not the same as a group, which is a smaller folder of variables inside a collection.<sup>9</sup> It is also not a [style](style.md), which saves a set of properties and not a set of variables.
-
 ### Future friendly approach to variable collections
 
 **Give each section of your token map its own collection.** If you have a map of your [token structure](../design-tokens/token-structure.md), how your design decisions are organized and named, think of each section of the map as a collection. The [option tokens](../design-tokens/option-token.md), the full set of choices, can go in one. The values that change with a [theme](../theme.md), the styling decisions for a specific context such as a [brand](../design-tokens/brand.md), can go in others. The tokens for [components](../component.md), the parts you reuse such as buttons, can go in one of their own. This is one way to do it, and Figma does not require it.
@@ -82,10 +80,14 @@ The last row shows that a collection does not need to switch at all. It can simp
 To try this in your own file, start here.
 
 * **Keep things that switch together in one collection.** We put colours that change between light and dark in one, and sizes that change between desktop and mobile in another.
-* **Name the collection for what people are about to change.** When you choose a mode for a frame, you hover over the name of a collection and then pick one of its modes.<sup>10</sup> A collection called `color-themes` tells people what they are about to change. A collection called `Collection 1` does not.
-* **Be careful when you tidy up.** Deleting a collection also deletes every variable in it.<sup>11</sup>
+* **Name the collection for what people are about to change.** When you choose a mode for a frame, you hover over the name of a collection and then pick one of its modes.<sup>9</sup> A collection called `color-themes` tells people what they are about to change. A collection called `Collection 1` does not.
+* **Be careful when you tidy up.** Deleting a collection also deletes every variable in it.<sup>10</sup>
 
 ***
+
+### Also called
+
+Figma's own word is "collection". It is not the same as a group, which is a smaller folder of variables inside a collection.<sup>11</sup> It is also not a [style](style.md), which saves a set of properties and not a set of variables.
 
 ### Related terms and mentions
 
@@ -105,6 +107,6 @@ To try this in your own file, start here.
 6. "Three collections minimum: primitives, semantic, component (or equivalent naming)" - Figma Variables Architecture, Boone, Brainy [https://brainy.ink/paper/figma-variables-architecture](https://brainy.ink/paper/figma-variables-architecture)
 7. "one collection per concern, modes for variants of the same concern. Color is one concern. Spacing is one concern." - Figma Variables Architecture, Boone, Brainy [https://brainy.ink/paper/figma-variables-architecture](https://brainy.ink/paper/figma-variables-architecture)
 8. "collection the collection that the token is added to within Figma" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)
-9. "You can further organize variables by adding them to groups within a collection." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-10. "Hover over a variable collection and choose a mode." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-11. "Deleting a variable collection also deletes all of its containing variables." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
+9. "Hover over a variable collection and choose a mode." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
+10. "Deleting a variable collection also deletes all of its containing variables." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
+11. "You can further organize variables by adding them to groups within a collection." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)

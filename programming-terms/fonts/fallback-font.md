@@ -4,6 +4,9 @@ slug: fallback-font
 aliases:
   - font stack
   - font fallback
+keywords:
+  - font stack
+  - font fallback
 level: intermediate
 depth: deep
 summary: "A fallback font is a font that software uses when your main font has no glyph for a character in the text, or is not available."

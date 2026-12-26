@@ -3,6 +3,8 @@ term: Font
 slug: font
 aliases:
   - font file
+keywords:
+  - font file
 level: foundational
 depth: deep
 summary: A font is a file that holds the shapes software uses to show text.

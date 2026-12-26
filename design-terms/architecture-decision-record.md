@@ -6,6 +6,11 @@ aliases:
   - architectural decision record
   - decision record
   - decision log
+keywords:
+  - ADR
+  - architectural decision record
+  - decision record
+  - decision log
 tags:
   - design-system
 level: foundational
@@ -67,21 +72,15 @@ The community at [adr.github.io](https://adr.github.io/) calls the whole collect
 
 Developers have used architecture decision records for years.<sup>6</sup> Michael Nygard described the practice for software teams in 2011, as a short text file for each decision.<sup>7</sup> It is not so common on the design side yet, and design systems need it just as much.
 
-### Also called
-
-ADR is the short form that most teams say. Some sources write architectural decision record.<sup>8</sup> The same community also uses "any decision record" for decisions outside software architecture, such as design.<sup>9</sup>
-
-Decision log can mean two things. In this entry, the record is one living document that you keep adding decisions to. In other teams, each decision is its own file and the decision log is the whole collection.<sup>10</sup> Both work.
-
 ### Common mistake
 
-Planning to write it down later. While you are deciding, the reasons feel obvious, and a few weeks later they are gone. The moment you are discussing "should this be X or Y?" is the moment to document it.<sup>11</sup> A few plain lines written that day are worth more than a perfect page you never get to.
+Planning to write it down later. While you are deciding, the reasons feel obvious, and a few weeks later they are gone. The moment you are discussing "should this be X or Y?" is the moment to document it.<sup>8</sup> A few plain lines written that day are worth more than a perfect page you never get to.
 
 ### Future friendly approach to architecture decision records
 
-**Keep one living log, and write in it while you decide.** When something changes, update the date and add notes about what evolved, and remove something only when it is truly obsolete or would confuse people.<sup>12</sup> If your team would rather keep every old record, as Michael Nygard does, that works too. Choose one and tell your team.
+**Keep one living log, and write in it while you decide.** When something changes, update the date and add notes about what evolved, and remove something only when it is truly obsolete or would confuse people.<sup>9</sup> If your team would rather keep every old record, as Michael Nygard does, that works too. Choose one and tell your team.
 
-This is a shortened record from Future Friendly UI, Sam Gordashko's design system.<sup>13</sup> It uses five headings. It is shown as written in 2024, and some token names have changed since.
+This is a shortened record from Future Friendly UI, Sam Gordashko's design system.<sup>10</sup> It uses five headings. It is shown as written in 2024, and some token names have changed since.
 
 | Heading | What it says |
 | --- | --- |
@@ -101,6 +100,12 @@ To start your own, try this.
 
 ***
 
+### Also called
+
+ADR is the short form that most teams say. Some sources write architectural decision record.<sup>11</sup> The same community also uses "any decision record" for decisions outside software architecture, such as design.<sup>12</sup>
+
+Decision log can mean two things. In this entry, the record is one living document that you keep adding decisions to. In other teams, each decision is its own file and the decision log is the whole collection.<sup>13</sup> Both work.
+
 ### Related terms and mentions
 
 [Breaking change](breaking-change.md) · [Component](component.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Dialect](../language-terms/linguistics/dialect.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [System boundary](systems-thinking/system-boundary.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
@@ -119,9 +124,9 @@ To start your own, try this.
 5. "The collection of ADRs created and maintained in a project constitute its decision log" - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
 6. "One of the best tools to prevent it is something developers have been using for years: Architecture Decision Records (ADR)." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 7. "An architecture decision record is a short text file in a format similar to an Alexandrian pattern." and "Each record describes a set of forces and a single decision in response to those forces." - Michael Nygard, Documenting Architecture Decisions [https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-8. "An Architectural Decision Record (ADR) captures a single AD and its rationale" - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
-9. "ADR usage can be extended to design and other decisions ("any decision record")." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
-10. "The collection of ADRs created and maintained in a project constitute its decision log." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
-11. "The moment you're discussing "should this be X or Y?" - that's when you document it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-12. "When a pattern changes, update the date and add notes about what evolved." and "But if something is truly obsolete or conflicting information that could cause more confusion than clarity, go ahead and remove it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-13. "Let me show you an example from my Future Friendly UI system to make this concrete:" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+8. "The moment you're discussing "should this be X or Y?" - that's when you document it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+9. "When a pattern changes, update the date and add notes about what evolved." and "But if something is truly obsolete or conflicting information that could cause more confusion than clarity, go ahead and remove it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+10. "Let me show you an example from my Future Friendly UI system to make this concrete:" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+11. "An Architectural Decision Record (ADR) captures a single AD and its rationale" - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
+12. "ADR usage can be extended to design and other decisions ("any decision record")." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
+13. "The collection of ADRs created and maintained in a project constitute its decision log." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)

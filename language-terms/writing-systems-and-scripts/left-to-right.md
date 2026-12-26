@@ -3,6 +3,8 @@ term: Left-to-right
 slug: left-to-right
 aliases:
   - ltr
+keywords:
+  - ltr
 level: foundational
 depth: core
 summary: >-

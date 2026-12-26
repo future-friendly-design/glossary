@@ -2,6 +2,10 @@
 term: CLDR
 slug: cldr
 aliases: [Common Locale Data Repository, "Common Locale Data & Rules", Unicode CLDR]
+keywords:
+  - Common Locale Data Repository
+  - Common Locale Data & Rules
+  - Unicode CLDR
 tags: [i18n-engineering]
 level: advanced
 depth: core

@@ -4,6 +4,9 @@ slug: silicon
 aliases:
   - Stanford Initiative on Language Inclusion and Conservation in Old and New Media
   - Stanford SILICON
+keywords:
+  - Stanford Initiative on Language Inclusion and Conservation in Old and New Media
+  - Stanford SILICON
 level: intermediate
 depth: core
 summary: SILICON is an initiative at Stanford University that aims to make more languages fully usable by their communities on digital devices.
