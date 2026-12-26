@@ -219,7 +219,7 @@ def check(files):
 
     # Links between entries go both ways. A Backlinks block repeats links from other pages, so it holds none of its own
     targets = {p: {path for _, path in links_in(p, backlinks.own_text(body[p]))} for p in entries}
-    newer = {p for p in entries if backlinks.is_newer(body[p])}
+    newer = {p for p in entries if backlinks.is_newer(text[p])}
     related = {}
     for p in entries:
         m = RELATED_SECTION.search(body[p])

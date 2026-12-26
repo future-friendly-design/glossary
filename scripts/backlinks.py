@@ -46,6 +46,7 @@ def masked(text):
 
 def shown(name):
     """A name as it is written inside a link, so that it cannot break the block."""
+    name = name.replace("&", "&#38;") if html.unescape(name) != name else name
     return re.sub(r"[\\\[\]<>`*_]", lambda m: f"&#{ord(m[0])};", name)
 
 
@@ -155,6 +156,8 @@ class Site:
     def problems(self, page):
         """What is wrong with this page's Backlinks. Spacing that GitBook changes when it saves a page is not a problem."""
         text, fix = self.text[page], f"run: python3 scripts/backlinks.py {page}"
+        if not related(text):
+            return [f"{page}: it has no \"Related terms and mentions\" section to hold its Backlinks"]
         start, end = related(text)
         part, expected = masked(text)[start:end], self.expected(page)
         if not START.search(part) and "<summary>" not in part and not re.search(r"</?details\b", part, re.I):
@@ -175,7 +178,7 @@ class Site:
                 continue
             paths = [path for _, path in links_in(page, line)]
             head = PARAGRAPH.match(line)
-            if not head:
+            if not head or re.search(r"://|\bwww\.", head[1]):
                 fails.append(f"{page}: a line in its Backlinks does not start with a section and a count, "
                              f"as in \"**Typography (3):**\"; {fix}")
             elif int(head[2]) != len(paths):
