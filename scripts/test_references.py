@@ -185,6 +185,15 @@ class References(unittest.TestCase):
         self.assertIn(f"[Mark](mark.md)", only[S], "still in the Backlinks")
         self.assertRegex(run(only, references, "--terms", M)[1], r"Script \(.*\n.*lasts: no")
 
+    def test_an_older_group_does_not_last(self):
+        """Script has Mark only in a group of the older shape, and converting Script can take it out."""
+        files = site()
+        files[S] = files[S].replace("A script has a [mark](mark.md).", "A script.")
+        self.assertRegex(run(files, references, "--terms", M)[1], r"Script \(.*\n.*lasts: no")
+        files = good()
+        files[L] = files[L].replace("[Type]", "[Script](../../language-terms/scripts/script.md) · [Type]")
+        self.assertRegex(run(files, references, "--terms", L)[1], r"Script \(.*\n.*lasts: yes", "a group in the layout lasts")
+
     def test_an_empty_commit_is_refused(self):
         self.assertTrue(run(good(), references, "--above", "", S)[0])
 

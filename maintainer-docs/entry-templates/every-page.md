@@ -213,7 +213,7 @@ It is closed, and last in Related terms and mentions. A page that nothing links 
 
 Both use the headings `### Also called`, `### Further reading` and `### Sources`.
 
-On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included. Thai script and Diacritic have the References layout, so that she can see it there first.
+On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included. The Backlinks of a converted page are the exception. Thai script and Diacritic have the References layout, so that she can see it there first.
 
 ## State of the shared parts
 
