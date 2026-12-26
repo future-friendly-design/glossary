@@ -50,9 +50,10 @@ To see the reminders for every page, run `python3 scripts/check_templates.py`.
 
 ## Before you show a page to Sam
 
-Proposed by Claude, after a draft that was too long and repeated itself. Sam, 2026-12-26: "this page is super long. Why?"
+Proposed by Claude, after a draft that was too long and repeated itself. Sam approved the check of the advice on 2026-12-26; the others wait for her. Sam, 2026-12-26: "this page is super long. Why?"
 
 - [ ] The page matches its template, the groups of related terms included. If you were asked for the newer shape, copy it from [Language](../../language-terms/linguistics/language.md): each group is a goal and the question it answers, without terms that a table already links.
+- [ ] Every piece of advice has been compared with Sam's own decision records, newest first, apart from the check of the facts. If one disagrees, the page does not go to her yet. A recording of a workshop shows how she explains something, and does not say what her method is.
 - [ ] No point appears twice.
 - [ ] A fresh reader with no other context can say why the term matters in a design system, and when to pay attention.
 - [ ] It is no longer than the page it replaces, unless she asked for more.
@@ -62,7 +63,7 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam, 20
   - **Moved:** name the page it is on now.
   - **Waiting:** the follow-up for the page that will hold it has a row for it, with where to find the text and its sources. A file in somebody's working folder is not enough.
 
-The reason for the last two, in Sam's words the same day: "I suspect its also about cutting information that is overkill and making sure we don't repeat just to fill in a template."
+The reason for the two rules about repeating and about what came off the page, in Sam's words the same day: "I suspect its also about cutting information that is overkill and making sure we don't repeat just to fill in a template."
 
 ## Writing a brief
 
