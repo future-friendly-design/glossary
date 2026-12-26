@@ -14,13 +14,14 @@ Sam asked for the approach to be adapted to each cluster, and for a table where 
 About a separate section for examples, she said: "some entries they will be helpful, in others they will end up being overkill."
 After her two notes on Autonym were in, she approved it: "looks great! You can go ahead to roll it out".
 Claude reads that as a yes to the approach on that page, for the other pages too.
-The wording of the rules, the three kinds of term, the order in each cluster, the test and the rules for guidance tables are Claude's.
+The wording of the rules, the three kinds of term, the test and the rules for guidance tables are Claude's.
 
 **What was turned down, by Claude:**
 
 - **Bullets with one effect in each.** Fresh AI readers of the old Autonym could not say what leads to what.
 - **A sentence for writers to fill in:** "When ___ changes, [term] changes, so ___ has to change". Script and Line height both failed it, and "has to" pushes a writer to claim more than the source does.
 - **Numbered steps.** A draft of Autonym with them was easier to retell, but it put parts in an order that was not true.
+- **A table with the usual order of parts in each cluster.** A writer who tried the rules on Kerning did not need it.
 
 ### Why it matters:
 The glossary exists to show how terms are connected.
@@ -30,8 +31,11 @@ Each fact on a page can be right while the connections are gone, and a check of 
 Two AI readers retold sections without their titles. The longest path was one step on the old Autonym, and two or more on Script, the new Autonym and Line height.
 The tests were small, with a few readers and one run each, so they are hints.
 Pages change when their cluster is reviewed.
+Writing systems & scripts is Sam's own text, so those pages stay as they are.
+The pages to copy win over the rules, because Sam wrote or approved them.
 
-**Open:** whether anything changes on design token, design system and systems thinking pages, where the section says what goes wrong without the term. Sam has not been asked yet, so their template stays as it is.
+**Open:** the form on design token, design system and systems thinking pages, where the section says what goes wrong without the term and what a team can do with it.
+Sam has said "its just the mental model that we need to apply across all the clusters of docs we have in the system so far", and Claude reads that as true for those pages too. Whether they keep that form is still a question for her, so their template stays as it is.
 
 ### Documented in:
 `maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems" and "Guidance"); `CONTRIBUTING.md` ("Entry format"); `language-terms/linguistics/autonym.md`.

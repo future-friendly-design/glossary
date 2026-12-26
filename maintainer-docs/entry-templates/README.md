@@ -56,7 +56,7 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam app
 - [ ] The page matches its template, the [References](every-page.md#references) included, and `python3 scripts/references.py PAGE` finds no problem, and you have decided each reminder it prints. A fresh reviewer has compared the reason beside each term with that term's page.
 - [ ] Every piece of advice has been compared with Sam's own decision records, newest first, apart from the check of the facts. If one disagrees, the page does not go to her yet. A recording of a workshop shows how she explains something, and does not say what her method is.
 - [ ] No point appears twice.
-- [ ] A fresh reader who sees only "Why it matters" passes [its test](every-page.md#test-it).
+- [ ] A fresh reader who sees only "Why it matters" passes [its test](every-page.md#test-it), which asks something else about a term that is mostly about words.
 - [ ] It is no longer than the page it replaces, unless she asked for more.
 - [ ] No section is there only because the template has it. Leave a section out when it would only repeat something.
 - [ ] The pull request lists everything that came off the page, each with one of three outcomes:

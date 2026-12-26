@@ -44,9 +44,10 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 - Say what to do first, and why second. What a tool cannot do is a reason, and never the advice itself.
 - Name the term, and start with the advice a designer needs most.
 - A row that belongs on another term's page goes there.
-- In a "Don't", give the reason in a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
-- Follow the first row word for word, for an odd case too. A draft for Autonym gave `English (English)`.
-- To test it, cover the title. Can a reader say which term it is about, and which row matters most?
+- In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
+- Try the first row's advice literally on an odd case. A draft for Autonym gave `English (English)`.
+- "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
+- To test it, cover the page's title. Can a reader say which term it is about, and which row matters most?
 
 ## Definition
 
@@ -66,74 +67,53 @@ The mental model is the title itself: "the content needs to positively address t
 The term is one part of a system, and this section shows how a change travels through that system.
 Sam approved this approach on Autonym the same day. The wording of these rules is Claude's ([record 0038](../../adr-decisions/0038-why-it-matters-shows-how-a-change-travels.md)).
 
-**What never changes.** Somebody who reads only this section can:
+Somebody who reads only this section can:
 
 - name the term
 - retell how one change travels, in at least two steps: a product adds a language in another script, so the text may run the other way, so the layout of its components may have to change
 - say when to pay attention to the term
 
-**Pages to copy:**
+Two kinds of page do this in their own way. A term that is mostly about words has something else to retell; see the table below. On design token, design system and systems thinking pages the same model applies, and [own-subject.md](own-subject.md) has the form, which is still an open question.
+
+**Pages to copy.** Where one of them breaks a rule here, the page is right:
 
 - [Script](../../language-terms/writing-systems-and-scripts/script.md), which Sam wrote "as something to benchmark against"
 - [Autonym](../../language-terms/linguistics/autonym.md), for a different kind of term, a name
-- [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), for a short section
+- [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), for a short section. Sam wrote it: "This is a great example of how this section should work."
 - [Line height](../../design-terms/typography/line-height.md), for a table
 
 ### Find the chain first
 
-1. Look at what the page already has. The case to follow, and the mistake that teams make, are often there.
+1. Look at what the page already has. The case to follow is often there.
 2. Write down what changes what, with the page or source that says so beside each step. Start with what brings the term in or makes it change, such as a new language or a new font.
 3. Two effects of the same cause are not a chain. If you have only one step, read the pages the term links to, and never invent one. With several causes, finish one chain before you start the next.
-
-What the section has to show depends on the kind of term:
 
 | The term is | Show | Such as |
 | --- | --- | --- |
 | Part of a chain | What makes it matter, what changes next, and what changes after that | Script, Autonym |
 | An outcome of many decisions | Which decisions change it, and at the end what a team then decides | Readability |
-| Mostly about words | Who can misunderstand it, and what then goes wrong. This takes the place of the two steps | Symbol |
-
-A page about a source or an organization, such as Ethnologue, may need only a few sentences.
+| Mostly about words | Who can misunderstand it, and what then goes wrong, in place of the two steps | Symbol |
 
 ### Choose the form
 
-- **Running text** when one part leads to the next. Keep it short, with one step in each paragraph.
+- **Running text** when one part leads to the next, usually with one step in each paragraph.
 - **A table** when many parts sit side by side, or when the section gets long. A sentence above it says when to pay attention, and each row says what changes what.
 - **Not bullets with one effect in each,** because they lose the links between the parts.
-- **`#### Examples`** at the end of the section, only when a second case changes the answer. On Script, Serbian keeps the layout and Punjabi changes it. Otherwise one case in the text is enough.
+- **`#### Examples`** at the end of the section, usually only when a second case changes the answer. On Script, Serbian keeps the layout and Punjabi changes it.
 
 ### Write it
 
-- Open by saying when to pay attention. The pattern is Sam's, as it reads on Phoneme: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...". A page that opens by saying how little a term matters is "easy to skip and ignore".
-- Start from something that a person who is not a specialist already knows or can see, or zoom out to the system the term is part of.
-- Name the term early, and say in a few words what it is, even though the Definition did. Some readers and tools see only this section.
-- Be specific: name the thing and the person. Sam changed "show the name" to "show the name of a language to a user".
-- Use the words a team would use, such as "a voice assistant" or "a form field", so that a person or an agent who searches for them finds the term.
-- Link each part of the chain to its page. Check each "decides", "changes" and "has to" against that page or the source, and write "may" where it says so.
-- When the simple idea is a mistake that teams really make, say it as a teammate would. Then say what is true in it, and why it is not enough, as on Script and Autonym. On other pages, leave this out.
-- End on what a team decides, or on what a person can then do.
-- What to do and what to avoid go in the [section for guidance](#guidance), not here. When you move a sentence there, check that no word loses its explanation.
-- A fact that is not a step in the chain goes in another section, or comes out. An accessibility rule that is not part of the chain gets a place of its own, such as its own row in the table on Line height, or the paragraph under the guidance table on Autonym.
-- Do not group the points by project: "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
-
-### The usual order in each cluster
-
-A place to start, from Claude's reading of the pages, and not a rule. Most pages use only a part of it.
-
-| Cluster | What often leads to what |
-| --- | --- |
-| Language & linguistics | people > language > script and language tag > font > component |
-| Typography | language, script or font > the setting or measurement > text style or token > component > reading |
-| Fonts | language > characters > font file > what people see > layout |
-| Text shaping & layout | script rule > stored text > font and software > the word on screen |
-| Text encoding & characters | what a reader sees > how it is stored > counting, search and sorting > form field |
-| Internationalization & localization | place and language > format, length and order > component > content |
-
-For design tokens, design systems and systems thinking, [own-subject.md](own-subject.md) says what the section holds.
+- **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. "When we zoom in and look at how a phoneme is connected ..." is Sam's sentence for Phoneme, so do not copy it. An opening that says how little a term matters is "easy to skip and ignore". Symbol, which Sam wrote, is the one exception.
+- **Be specific.** Name the thing and the person: Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
+- **Be honest.** Link each part of the chain to its page. Check each "decides", "changes" and "has to" against that page or the source, and write "may" where it says so.
+- **Use a mistaken idea only when teams really have it,** and correcting it shows the chain. Say it as a teammate would, then what is true in it, and why it is not enough, as on Script and Autonym. What breaks, and how to fix it, goes under Common mistake. If it fits both, Common mistake wins.
+- **End on what a team decides,** or on what a person can then do.
+- **Move what is not part of the chain, and do not lose it.** Advice usually goes in the [section for guidance](#guidance). A fact goes in the section it fits, and comes out only when the page says it already or it has no source. An accessibility rule gets a place of its own, such as its row in the table on Line height. Check that no word loses its explanation in the move.
+- **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
 
 ### Test it
 
-Give a fresh reader this section alone, without the title. Ask which term it is about, when to pay attention to it, and to retell the longest "A, so B, so C" with the words it came from.
+Give a fresh reader this section alone, without the page's title. Ask which term it is about, when to pay attention to it, and to retell the longest "A, so B, so C" with the words it came from. For a term about words, ask who could misunderstand it and what then goes wrong.
 
 ## Example
 
@@ -286,5 +266,5 @@ The text on the pages in Writing systems & scripts is Sam's own writing. Agents 
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
 | Last changed | 2026-12-26: "Why it matters" shows how a change travels, and guidance names its term, because separate bullets had lost the connections. Earlier the same day: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks. Those groups were always visible, and no page has them any more |
 | Converted | To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
-| "Why it matters" in this shape | The four pages to copy. The others change when their cluster is reviewed |
-| Open | Whether the rules for "Why it matters" change anything on Sam's own subjects; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
+| "Why it matters" in this shape | The four pages to copy. The others change when their cluster is reviewed. Writing systems & scripts is Sam's own text, so those pages stay as they are |
+| Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
