@@ -26,3 +26,7 @@ findings-report-*.md
 # Python
 __pycache__/
 .venv/
+
+# Built from the pages by scripts/relationships.py
+/relationships.html
+/relationships.csv
