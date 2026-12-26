@@ -38,7 +38,7 @@ tags:
 
 A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.<sup>1</sup>
 
-British English and American English are two dialects of English, and each has smaller dialects within it. The same machine is a "lift" in one and an "elevator" in the other.<sup>2</sup> Dialects can differ in their words, their grammar and their pronunciation. Everybody who uses a [language](language.md) uses some dialect of it.<sup>3</sup> Linguists often say "variety" instead, because many people hear "dialect" as a judgement.<sup>4</sup>
+For example, British English and American English are two dialects of English, and each has smaller dialects within it. The same machine is a "lift" in one and an "elevator" in the other.<sup>2</sup> Dialects can differ in their words, their grammar and their pronunciation. Everybody who uses a [language](language.md) uses some dialect of it.<sup>3</sup> Linguists often say "variety" instead, because many people hear "dialect" as a judgement.<sup>4</sup>
 
 No single test separates a dialect from a language. Swedish and Norwegian speakers generally understand each other, yet people call them two separate languages. Speakers of different varieties of Chinese often cannot understand each other, yet people often call these varieties dialects.<sup>5</sup> The name people use usually depends on social and political reasons more than linguistic ones.<sup>6</sup>
 

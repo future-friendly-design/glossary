@@ -39,7 +39,7 @@ tags:
 
 A pidgin is a new language that forms when groups of people who share no language need to communicate, and that starts as nobody's first language.<sup>1</sup><sup>2</sup> At first it usually has a small vocabulary and a simple grammar.<sup>3</sup>
 
-Merchants who speak different [languages](language.md) can bargain in a trade pidgin without learning each other's language. Each of them learns the pidgin as a [second language](l2-speakers.md) and speaks another language at home. Most of its words usually come from one language, which linguists call its [lexifier](lexifier.md).
+For example, merchants who speak different [languages](language.md) can bargain in a trade pidgin without learning each other's language. Each of them learns the pidgin as a [second language](l2-speakers.md) and speaks another language at home. Most of its words usually come from one language, which linguists call its [lexifier](lexifier.md).
 
 A pidgin can change over time. Some stay small, and others grow until people use them in almost every part of life. Linguists call those expanded pidgins.<sup>4</sup> Nigerian Pidgin, spoken in Nigeria, and Tok Pisin, spoken in Papua New Guinea, are two of them. Their grammar is as complex as the grammar of a creole,<sup>5</sup> and both have people who learned them as a first language.<sup>6</sup><sup>7</sup>
 

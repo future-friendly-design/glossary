@@ -40,7 +40,7 @@ tags:
 
 Glottolog is a free online catalogue of the world's languages, dialects and language families.<sup>1</sup>
 
-Every entry has its own ID, called a glottocode. English is `stan1293`,<sup>2</sup> and Canadian English has a code of its own, `cana1268`.<sup>3</sup> A glottocode always has eight characters. The first four are lower-case letters or digits, and the last four are digits.<sup>4</sup> [ISO 639-3](iso-639-3.md), the standard set of three-letter language codes, has one code for English, `eng`, and no separate code for a [dialect](dialect.md).
+Every entry has its own ID, called a glottocode. For example, English is `stan1293`,<sup>2</sup> and Canadian English has a code of its own, `cana1268`.<sup>3</sup> A glottocode always has eight characters. The first four are lower-case letters or digits, and the last four are digits.<sup>4</sup> [ISO 639-3](iso-639-3.md), the standard set of three-letter language codes, has one code for English, `eng`, and no separate code for a [dialect](dialect.md).
 
 Glottolog arranges its entries as a family tree, based on research into how languages are related.<sup>5</sup> Each [language family](language-family.md) has a glottocode too. Glottolog also lists works that describe a [language](language.md), such as grammars, dictionaries and word lists.<sup>6</sup> The Max Planck Institute for Evolutionary Anthropology, a research institute in Germany, runs it.<sup>7</sup>
 

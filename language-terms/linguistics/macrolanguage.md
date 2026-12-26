@@ -36,7 +36,7 @@ tags:
 
 A macrolanguage is a group of closely related languages that also counts as one language for some uses, so the group is given a language code of its own.<sup>1</sup>
 
-Arabic is a macrolanguage with the code `ara`. Egyptian Arabic (`arz`), Moroccan Arabic (`ary`) and Standard Arabic (`arb`) are three of the languages in it, and each one has its own code too.<sup>2</sup> The term and these codes come from [ISO 639-3](iso-639-3.md), a standard list of codes for the world's [languages](language.md).
+For example, Arabic is a macrolanguage with the code `ara`. Egyptian Arabic (`arz`), Moroccan Arabic (`ary`) and Standard Arabic (`arb`) are three of the languages in it, and each one has its own code too.<sup>2</sup> The term and these codes come from [ISO 639-3](iso-639-3.md), a standard list of codes for the world's [languages](language.md).
 
 A macrolanguage sits between a single language and a [language family](language-family.md). A family is based only on shared history. In a macrolanguage, the languages must also be very close, and there must be some situation where they are treated as one.<sup>3</sup> A [dialect](dialect.md) is different again, because it is a variety of one language.
 

@@ -40,7 +40,7 @@ tags:
 
 An autonym is a name that people use for themselves, their language, their script or the place where they live.<sup>1</sup><sup>2</sup>
 
-`Deutsch` is the autonym of the [language](language.md) that is called "German" in English,<sup>3</sup> and `日本語` is the autonym of Japanese.<sup>4</sup> A [script](../writing-systems-and-scripts/script.md) can have one too. The [Devanagari](../writing-systems-and-scripts/devanagari.md) script is called `देवनागरी` in Hindi.<sup>5</sup>
+For example, `Deutsch` is the autonym of the [language](language.md) that is called "German" in English,<sup>3</sup> and `日本語` is the autonym of Japanese.<sup>4</sup> A [script](../writing-systems-and-scripts/script.md) can have one too. The [Devanagari](../writing-systems-and-scripts/devanagari.md) script is called `देवनागरी` in Hindi.<sup>5</sup>
 
 An autonym is also called an endonym. A United Nations glossary uses that word for the local name of a place, such as `Aachen`, a German city.<sup>6</sup> The opposite is an [exonym](exonym.md), the name that outsiders use, such as "Aix-la-Chapelle" for the same city.
 

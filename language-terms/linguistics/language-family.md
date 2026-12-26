@@ -34,7 +34,7 @@ tags:
 
 A language family is a group of languages that all developed from the same earlier language, called their proto-language.<sup>1</sup>
 
-Hindi, Russian, Spanish and English all belong to the Indo-European family.<sup>2</sup> They sound and look very different today, but they share a common ancestor.
+For example, Hindi, Russian, Spanish and English all belong to the Indo-European family.<sup>2</sup> They sound and look very different today, but they share a common ancestor.
 
 A family is about history. A [macrolanguage](macrolanguage.md) is a much closer group, whose languages also count as one [language](language.md) for some uses. A [dialect](dialect.md) is smaller again, because it is a variety of one language. Over time, dialects can grow so far apart that they become separate languages, and that is one way a family grows.<sup>3</sup>
 

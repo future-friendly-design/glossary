@@ -38,7 +38,7 @@ tags:
 
 A language is a system of words and grammar that a community uses to communicate by speaking or signing, and often by writing too.<sup>1</sup><sup>2</sup>
 
-Punjabi, Yoruba and American Sign Language are all languages. No single definition says where one language ends and the next begins.<sup>3</sup>
+For example, Punjabi, Yoruba and American Sign Language are all languages. No single definition says where one language ends and the next begins.<sup>3</sup>
 
 A language does not need writing to be complete. American Sign Language has no standard written form.<sup>4</sup> When a language is written, the writing is a separate layer, called the [writing system](../writing-systems-and-scripts/writing-system.md). It has two parts. The [script](../writing-systems-and-scripts/script.md) is a set of [symbols](../writing-systems-and-scripts/symbol.md), marks and rules. The [orthography](../writing-systems-and-scripts/orthography.md) is the rules a community sets for using that script in their language. The writing can change while the language stays the same. Mongolian is written in two different scripts today.<sup>5</sup>
 
@@ -105,17 +105,57 @@ Building the list of languages from a list of countries. Many countries share a 
 
 Start from the languages your readers use. Then add a region where the words or the formats are different, such as `fr-CA` for Canada and `fr-FR` for France.
 
+### Languages in this glossary so far
+
+This glossary has no page for a single language yet. It explains how to work with a language on the page for its [script](../writing-systems-and-scripts/script.md). The table lists the languages those pages name, and it will grow as pages are added. It does not list every language that uses a script, or every script that a language can use. Select a script to read its page.
+
+| Language | Script | Text direction |
+| --- | --- | --- |
+| Ainu | [Katakana](../writing-systems-and-scripts/katakana.md) | Left to right, or top to bottom |
+| Amharic, Ge'ez, Tigre, Tigrinya | [Ethiopic](../writing-systems-and-scripts/ethiopic-script.md) | Left to right |
+| Arabic, Kashmiri, Pashto, Persian, Sindhi, Urdu, Uyghur | [Arabic](../writing-systems-and-scripts/arabic-script.md) | Right to left |
+| Armenian | [Armenian](../writing-systems-and-scripts/armenian-script.md) | Left to right |
+| Assamese, Bengali (Bangla) | [Bengali-Assamese](../writing-systems-and-scripts/bengali-assamese.md) | Left to right |
+| Badaga, Tamil | [Tamil](../writing-systems-and-scripts/tamil-script.md) | Left to right |
+| Bulgarian, Russian, Serbian, Ukrainian | [Cyrillic](../writing-systems-and-scripts/cyrillic.md) | Left to right |
+| Chinese | [Han characters](../writing-systems-and-scripts/han-characters.md) | Left to right, or top to bottom |
+| Cree, Inuktitut, Ojibwe | [Canadian Aboriginal Syllabics](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) | Left to right |
+| Dzongkha, Tibetan | [Tibetan](../writing-systems-and-scripts/tibetan-script.md) | Left to right |
+| English, French, Spanish, Turkish, Vietnamese, Yoruba | [Latin](../writing-systems-and-scripts/latin-script.md) | Left to right |
+| Georgian, Mingrelian, Svan | [Georgian](../writing-systems-and-scripts/georgian-script.md) | Left to right |
+| Greek | [Greek](../writing-systems-and-scripts/greek-script.md) | Left to right |
+| Hebrew, Ladino (Judezmo), Yiddish | [Hebrew](../writing-systems-and-scripts/hebrew-script.md) | Right to left |
+| Hindi, Marathi, Nepali, Sanskrit | [Devanagari](../writing-systems-and-scripts/devanagari.md) | Left to right |
+| Ho | [Warang Citi](../writing-systems-and-scripts/warang-citi.md) | Left to right |
+| Japanese | [Han characters](../writing-systems-and-scripts/han-characters.md), [Hiragana](../writing-systems-and-scripts/hiragana.md), [Katakana](../writing-systems-and-scripts/katakana.md) | Left to right, or top to bottom |
+| Korean | [Hangul](../writing-systems-and-scripts/hangul.md), [Han characters](../writing-systems-and-scripts/han-characters.md) | Left to right, or top to bottom |
+| Kuy, Lanna Tai, Pali, Thai | [Thai](../writing-systems-and-scripts/thai-script.md) | Left to right |
+| Mongolian | [Cyrillic](../writing-systems-and-scripts/cyrillic.md), [Mongolian (traditional)](../writing-systems-and-scripts/mongolian-script.md) | Left to right in Cyrillic, top to bottom in the traditional script |
+| Santali | [Ol Chiki](../writing-systems-and-scripts/ol-chiki.md) | Left to right |
+| Sylheti | [Syloti Nagri](../writing-systems-and-scripts/syloti-nagri.md) | Left to right |
+| Wancho | [Wancho](../writing-systems-and-scripts/wancho-script.md) | Left to right |
+
+Some languages are the example on another page:
+
+* **American Sign Language and British Sign Language:** [Sign language](sign-language.md)
+* **Finnish and Turkish:** [Agglutinative language](agglutinative-language.md)
+* **Haíɫzaqvḷa:** [Endangered language](endangered-language.md)
+* **Haitian Creole and Michif:** [Creole](creole.md)
+* **Nigerian Pidgin and Tok Pisin:** [Pidgin](pidgin.md)
+* **Tłı̨chǫ:** [Exonym](exonym.md)
+
 ***
 
 ### Related terms and mentions
 
 This page links to these terms, grouped by how they connect to language:
 
-* **Kinds and groups of language:** [Dialect](dialect.md) · [Macrolanguage](macrolanguage.md) · [Language family](language-family.md) · [Sign language](sign-language.md)
-* **How a language is written:** [Writing system](../writing-systems-and-scripts/writing-system.md) · [Script](../writing-systems-and-scripts/script.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
+* **Kinds and groups of language:** [Dialect](dialect.md) · [Macrolanguage](macrolanguage.md) · [Language family](language-family.md) · [Sign language](sign-language.md) · [Agglutinative language](agglutinative-language.md) · [Creole](creole.md) · [Pidgin](pidgin.md) · [Endangered language](endangered-language.md)
+* **How a language is written:** [Writing system](../writing-systems-and-scripts/writing-system.md) · [Script](../writing-systems-and-scripts/script.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Symbol](../writing-systems-and-scripts/symbol.md)
+* **Scripts, each with the languages it writes:** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Armenian script](../writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md) · [Greek script](../writing-systems-and-scripts/greek-script.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Hangul script](../writing-systems-and-scripts/hangul.md) · [Hebrew script](../writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../writing-systems-and-scripts/hiragana.md) · [Katakana script](../writing-systems-and-scripts/katakana.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../writing-systems-and-scripts/tamil-script.md) · [Thai script](../writing-systems-and-scripts/thai-script.md) · [Tibetan script](../writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
 * **What another language changes in a layout:** [Text direction](../writing-systems-and-scripts/text-direction.md) · [Right-to-left](../writing-systems-and-scripts/right-to-left.md) · [Bidirectional text](../writing-systems-and-scripts/bidirectional-text.md) · [Component](../../design-terms/component.md) · [Variant](../../design-terms/design-systems/variant.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Line height](../../design-terms/typography/line-height.md)
 * **What it changes in fonts and tokens:** [Typeface](../../programming-terms/fonts/typeface.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Theme](../../design-terms/theme.md) · [Design token](../../design-terms/design-token.md)
-* **Names, regions and formats:** [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Autonym](autonym.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
+* **Names, regions and formats:** [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Autonym](autonym.md) · [Exonym](exonym.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
 * **What it connects to across the system:** [Design system](../../design-terms/design-system.md) · [Accessibility](../../design-terms/design-systems/accessibility.md)
 
 This page is part of [Language & linguistics](./).
