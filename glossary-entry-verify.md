@@ -14,7 +14,8 @@ report. **Do not edit any files.**
 
 The glossary is a CC-BY reference mapping writing-system and linguistics terms to
 typography and design-system concepts. Readers are **designers and language
-communities, often ESL, not linguists**. House spec: `glossary-canonical-entry-format.md`.
+communities, often ESL, not linguists**. House spec: `CONTRIBUTING.md`, and the template for
+this kind of page in `maintainer-docs/entry-templates/`.
 
 ## The one rule that makes this worth running
 
@@ -66,7 +67,8 @@ one idea per sentence.
   table precedes "Why it matters", so its sources are 1, 2, 3...).
 - **no citation marker on a navigational sentence** (e.g. an opener table lead-in); the
   source goes in Further reading or on the specific claim/cell.
-- **"Related terms and mentions"** is a knowledge-graph relationship list: include every
+- **"Related terms and mentions"** has two shapes; `every-page.md` in the templates folder
+  says how to tell them apart and what the newer one holds. The older one is a list: include every
   term **mentioned in the body** + **genuine related peers** (the frontmatter `related`
   set and true conceptual neighbours, even if not yet mentioned) + the parent MOC
   anchor. Flag only **genuinely-unrelated** terms (junk edges) or a **missing genuine

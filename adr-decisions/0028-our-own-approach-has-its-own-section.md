@@ -33,4 +33,4 @@ Each section has to make sense to someone who reads only that section, and shoul
 Claude tests this by giving a small AI model one section and asking it to explain why the term matters.
 
 ### Documented in:
-`CONTRIBUTING.md` ("Body"); AGENTS.md (the table of page sections); the design token, design system and systems thinking entries, such as `design-terms/design-tokens/naming-convention.md`; `language-terms/linguistics/dialect.md`.
+`maintainer-docs/entry-templates/own-subject.md` and `maintainer-docs/entry-templates/linguistics-term.md` (moved from `CONTRIBUTING.md` on 2026-12-26, [0035](0035-one-folder-holds-the-entry-templates.md)); AGENTS.md (the table of page sections); the design token, design system and systems thinking entries, such as `design-terms/design-tokens/naming-convention.md`; `language-terms/linguistics/dialect.md`.

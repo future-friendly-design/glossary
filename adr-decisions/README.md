@@ -69,3 +69,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0032. One page says why the glossary exists and how it works, for people and agents](0032-one-page-says-how-the-glossary-works.md)
 - [0033. The record of what the maintainer has read is in each entry, and the to-do list is in Linear](0033-the-record-of-what-the-maintainer-has-read-is-in-each-entry.md)
 - [0034. Entries say what a term affects, and are not grouped by project](0034-entries-are-not-grouped-by-project.md)
+- [0035. One folder holds the entry templates](0035-one-folder-holds-the-entry-templates.md)

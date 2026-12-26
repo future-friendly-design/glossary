@@ -19,4 +19,4 @@ It is not built, and the field's name and its list of types are not decided.
 GitBook's documentation does not say whether an AI tool that reads the published site sees a page's frontmatter, so that has to be checked first.
 
 ### Documented in:
-`maintainer-docs/how-the-glossary-works.md` ("Page shapes"); `CONTRIBUTING.md`; `language-terms/linguistics/phoneme.md` is the first example.
+`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems"), moved there on 2026-12-26 from `maintainer-docs/how-the-glossary-works.md`; `language-terms/linguistics/phoneme.md` is the first example.

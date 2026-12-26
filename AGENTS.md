@@ -4,7 +4,8 @@ This file is for contributors using an AI coding assistant (Claude Code or simil
 The human-facing guide is [CONTRIBUTING.md](CONTRIBUTING.md), and it is the source of truth for the entry format and how to propose or edit a term.
 Read it first.
 The notes below are the operational rules an agent most often gets wrong.
-Before you add, change or review an entry, also read [maintainer-docs/how-the-glossary-works.md](maintainer-docs/how-the-glossary-works.md): the goal, the steps for a round of work, the page shapes and the test question for each section.
+Each kind of page has its own template in [maintainer-docs/entry-templates/](maintainer-docs/entry-templates/README.md): open the one for your page, and never list its sections from memory.
+Before you add, change or review an entry, also read [maintainer-docs/how-the-glossary-works.md](maintainer-docs/how-the-glossary-works.md): the goal, the steps for a round of work and the test question for each section.
 If you are using the glossary to answer a question, not editing it, the next section is all you need.
 
 ## How to look something up
@@ -14,7 +15,7 @@ If you are using the glossary to answer a question, not editing it, the next sec
 - **By topic:** [SUMMARY.md](SUMMARY.md) lists every entry under its section, and each section's `README.md` introduces its terms.
 - **If nothing matches,** the glossary has no entry for it yet; say so rather than treating a nearby term as the same thing.
 
-What the page sections hold (a page has only the ones it needs, and some add their own):
+What the page sections hold, for a reader (a page has only the ones it needs, and some add their own; to write a page, use its [template](maintainer-docs/entry-templates/README.md)):
 
 | Section | What it holds |
 | --- | --- |
@@ -23,10 +24,12 @@ What the page sections hold (a page has only the ones it needs, and some add the
 | Example | A concrete case |
 | How teams do it | Published design systems side by side, each linked to its source |
 | Also called | What tools and specs call it |
+| Do and don't | What to do about it, and what to avoid |
 | Common mistake | The pitfall practitioners hit |
-| In practice | What to do about it in design, code and content |
+| In practice | What to do about it in design, code and content; a page has this or "Do and don't" |
 | Future friendly approach to ... | How Sam Gordashko does it, as something to try; it is one way, not the definition |
-| Related terms and mentions | Links to connected entries |
+| Related terms and mentions | Links to connected entries. On newer pages, groups that say what each one helps with |
+| Backlinks | Every page that links to this one, in a closed block at the end of Related terms and mentions, on newer pages |
 | Further reading | Pages to learn more from |
 | Sources | The numbered sources behind the small raised numbers in the text, most with the quoted words and a link |
 
@@ -65,7 +68,7 @@ One malformed file fails the entire sync, not just that page.
 `scripts/check_glossary.py` fails until these are done:
 - `SUMMARY.md` lists the entry once, under its section.
 - The landing page (`README.md`) of its section links to it.
-- The entry has its Definition, Related terms and mentions, Further reading and Sources sections.
+- The entry has its Definition, Related terms and mentions, Further reading and Sources sections. Its other sections are in the [template](maintainer-docs/entry-templates/README.md) for its kind of page.
 - Every entry it links to lists it under "Related terms and mentions", and it lists them.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
 - If the entry has `child_of`, it is one slug with an entry, and the parents do not loop.
@@ -161,7 +164,7 @@ Maintainer review: in Linear
 - Run `python3 scripts/check_records.py` after changing a record; see [adr-decisions/0024](adr-decisions/0024-check-decision-records-and-follow-ups.md).
 
 ## Exceptions to the entry structure
-Disambiguation hubs may swap the middle sections for custom ones; see [adr-decisions/0009](adr-decisions/0009-disambiguation-hub-entries-may-use-custom-sections.md).
+They are in [maintainer-docs/entry-templates/short-pages.md](maintainer-docs/entry-templates/short-pages.md): pointers, placeholders, and words with several meanings.
 
 ## Credit
 Put someone's id in an entry's `contributors` only when they are in `contributors.yml`, which lists people who agreed to be named.
