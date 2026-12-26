@@ -66,7 +66,7 @@ level: foundational          # foundational | intermediate | advanced
 depth: deep                  # core | deep (see "Two depths" below)
 # summary is one standalone sentence on one line; it is the first sentence of the Definition
 # (put it in double quotes if it contains a colon)
-summary: Line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
+summary: In typography, line height is how much space each line of text takes up, including the text itself.
 tool_names:                  # what tools and specs call it; leave out if there is none
   figma: Line height
   css: line-height

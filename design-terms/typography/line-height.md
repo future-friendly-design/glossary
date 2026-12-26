@@ -5,7 +5,7 @@ aliases: [line spacing]
 tags: [typography]
 level: foundational
 depth: deep
-summary: In typography, line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
+summary: In typography, line height is how much space each line of text takes up, including the text itself.
 tool_names:
   figma: Line height
   css: line-height
@@ -34,9 +34,11 @@ license: CC-BY-4.0
 
 ## Definition
 
-In [typography](../../terms/typography.md), line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.<sup>1</sup> CSS is the code that styles web pages.
+In [typography](../../terms/typography.md), line height is how much space each line of text takes up, including the text itself.<sup>1</sup>
 
-For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the font size.<sup>2</sup> Raise it to `2` and each line gets 32px. The letters stay the same size, and the lines sit further apart. Typographers call that distance [leading](leading.md).
+For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the font size.<sup>2</sup> Raise it to `2` and each line gets 32px. The letters stay the same size, and the lines sit further apart.
+
+An older word is [leading](leading.md), from the strips of lead that printers put between lines of metal type.<sup>3</sup> Traditionally, leading is only the extra space between the lines, without the text.<sup>4</sup>
 
 ### Why it matters in design systems
 
@@ -44,37 +46,43 @@ Line height decides how much room text gets, and text is in almost every part of
 
 | Connected to | How they are connected |
 | --- | --- |
-| [Readability](readability.md) | Lines that are too close together are hard to read. Lines that are too far apart stop looking like one paragraph.<sup>3</sup> |
-| [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, together with other text spacing (Level AA).<sup>4</sup> |
-| Multiple [languages](../../language-terms/linguistics/language.md) | Two languages can need different values, even when both are written in Latin letters. Vietnamese can stack two [marks](../../language-terms/writing-systems-and-scripts/mark.md) on one letter,<sup>5</sup> so it can need taller lines than French. |
-| [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of symbols used for writing, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>6</sup><sup>7</sup> |
+| [Readability](readability.md) | Lines that are too close together are hard to read. Lines that are too far apart stop looking like one paragraph.<sup>5</sup> |
+| [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, together with other text spacing (Level AA).<sup>6</sup> |
+| Multiple [languages](../../language-terms/linguistics/language.md) | Two languages can need different values, even when both are written in Latin letters. Vietnamese can stack two [marks](../../language-terms/writing-systems-and-scripts/mark.md) on one letter,<sup>7</sup> so it can need taller lines than French. |
+| [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of symbols used for writing, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup><sup>9</sup> |
 | [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font file stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md). A new typeface, or a different font file, may no longer fit the old line height. |
 | [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
 | [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, line height can change with the language, the screen size or the [density](../design-tokens/density.md), which is how tightly the interface is packed. |
 
-If you need a number to start from, Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) sets 16px text at `1.5` for English,<sup>8</sup> and at about `1.69` for Arabic, Hindi, Thai and Vietnamese.<sup>9</sup> Your font may need more or less.
+If you need a number to start from, Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) sets 16px text at `1.5` for English,<sup>10</sup> and at about `1.69` for Arabic, Hindi, Thai and Vietnamese.<sup>11</sup> Your font may need more or less.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
 | Test each language with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
-| Save the token as a number with no unit, such as `1.75`, so that it follows the font size. In a Figma [variable](../figma-variable.md), save pixels, such as `28` for 16px text. | Save `1.75` in a Figma variable. Figma read it as 1.75 pixels in our test in October 2026. |
+| Save line height so that it follows the font size: a percentage in a Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>12</sup> | Save it in pixels, in a text style or a [variable](../figma-variable.md). When the font size changes, the line height stays the same. |
 | Check headings as well as paragraphs, because their lines are often tighter. | Fix the paragraphs and stop there. |
 
 ### Also called
 
-Figma: Line height · CSS: `line-height`. Also line spacing.<sup>10</sup>
+Figma: Line height · CSS, the code that styles web pages: `line-height`. Also line spacing.<sup>13</sup>
 
 ### Common mistake
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>11</sup> Raise the line height, and let buttons, rows and fields grow taller with their text.
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>14</sup> Raise the line height, and let buttons, rows and fields grow taller with their text.
 
-**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>12</sup>
+**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>15</sup> So check each text style again with the new font.
 
 ### Future friendly approach to line height
 
-**Get the text right first, then change the app to suit the text.** You can't just take a font style, change the font family and the font weight, and expect it to work 100% of the time. If marks are cut off in Figma, make a copy. Set its line height to Auto, and let the height of the text layer follow its contents. If you can see the whole mark again, the line height, the box or both were the problem.
+_Draft. This section is waiting for Sam Gordashko's yes, and is not published until she gives it._
+
+**Save line height as a percentage in the text style.** It follows the font size, and one value works on mobile and desktop. A few things to try:
+
+* **Give each text size one line height,** and use it for every weight.
+* **Choose a percentage that gives a whole, even number of pixels.** For example, 125% of 16px is 20px. Buttons and rows then line up on a 2px grid.
+* **Leave room for accents in headings.** Start at 120% or more, because at 100% the accents can touch the line above.
 
 ***
 
@@ -121,15 +129,18 @@ This page is part of [Typography](./).
 
 ### Sources
 
-1. "The line-height CSS property sets the height of a line box in horizontal writing modes" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+1. "Line height is the vertical distance between two lines of type, measured from the baseline of one line of type to the baseline of the next" - Line height & leading, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/line_height_leading](https://fonts.google.com/knowledge/glossary/line_height_leading)
 2. "The preferred line height is this number multiplied by the element's computed font-size" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-3. "Small line heights can make text difficult to read. Large line heights can make text look messy and disjointed" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-4. "no loss of content or functionality occurs by setting all of the following and by changing no other style property: Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
-5. For the Vietnamese letter Ẩ, "Normalization Form D decomposes this combination into the combining character sequence, such as \<U+0041, U+0302, U+0309>", which is one base letter followed by two marks - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
-6. "extenders and combining marks reach well beyond the Latin ascenders and descenders, creating a need for larger line spacing" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
-7. "the ascenders and descenders of Arabic letters tend to travel further from the baseline that is usual in Latin script text" - Arabic, Modern Standard orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
-8. The token `md.ref.typeface.body-large.line-height` is 24, with the language height set to small, and `md.sys.typescale.body-large.size` is 16. Languages in the Latin script are in that group, except Vietnamese - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-9. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-10. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
-11. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
-12. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+3. "the strips of lead that were inserted between each row (called “leading”) of type" - Line height & leading, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/line_height_leading](https://fonts.google.com/knowledge/glossary/line_height_leading)
+4. "the traditional notion of leading; i.e., the extra space between lines. The tallest rectangle represents line height; i.e., the combination of the line itself *and* the additional spacing between lines" - Line height & leading, Google Fonts Knowledge, the description of its picture [https://fonts.google.com/knowledge/glossary/line_height_leading](https://fonts.google.com/knowledge/glossary/line_height_leading)
+5. "Small line heights can make text difficult to read. Large line heights can make text look messy and disjointed" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+6. "no loss of content or functionality occurs by setting all of the following and by changing no other style property: Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+7. For the Vietnamese letter Ẩ, "Normalization Form D decomposes this combination into the combining character sequence, such as \<U+0041, U+0302, U+0309>", which is one base letter followed by two marks - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+8. "extenders and combining marks reach well beyond the Latin ascenders and descenders, creating a need for larger line spacing" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
+9. "the ascenders and descenders of Arabic letters tend to travel further from the baseline that is usual in Latin script text" - Arabic, Modern Standard orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+10. The token `md.ref.typeface.body-large.line-height` is 24, with the language height set to small, and `md.sys.typescale.body-large.size` is 16. Languages in the Latin script are in that group, except Vietnamese - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
+11. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
+12. "using a unitless value ensures that the line height will scale proportionately" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+13. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+14. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
+15. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
