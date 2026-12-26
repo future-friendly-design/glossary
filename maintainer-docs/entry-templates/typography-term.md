@@ -27,7 +27,7 @@ Ascender needs only Definition, "Why it matters in design systems" and the closi
 - **Definition:** opens with "In typography, X is ...", with typography linked. That sentence also links any word in it that the next sentence explains, as `glyph` is on Ascender. The shared opening is on purpose: it names the parent term.
 - Use the technically accurate word, and explain it at once. An ascender is part of a glyph, not of a letter. The matching measurement for the whole font is the ascent.
 - Put the clearest example straight after the definition, as `bold` is on Ascender, and leave out an Example section that would repeat it.
-- **Why it matters in design systems:** start from a problem people can see, then give short bullets, one design system decision each. About 270 words, the length on Ascender and Descender, is a good guide.
+- **Why it matters in design systems:** say what the term connects to in a design system, and when, and always positively. Then give short bullets, one design system decision each. A problem goes under Common mistake: "Text that is cut off isn't why it matters in design systems, its a common mistake" (Sam, 2026-12-26). About 270 words, the length on Ascender and Descender, is a good guide.
 - A fact about one script stays on that script's page. This page links there.
 - The page is `deep` when it has a Common mistake, and `core` when it does not.
 
@@ -53,9 +53,9 @@ Line height is being rewritten with "Do and don't". When it is merged, update th
 
 | | |
 | --- | --- |
-| State | Still changing. The opening and the bullets under "Why it matters" are settled |
-| Last changed | 2026-12-26: "In typography, ...", the example at the top, and short bullets, because the example came too late and the text was hard to get into |
-| In the current shape | Ascender, Descender |
+| State | Still changing. The opening, and what "Why it matters" holds, are settled |
+| Last changed | 2026-12-26: "Why it matters" no longer starts from a problem, because Sam said that a problem is a common mistake. Earlier the same day: "In typography, ...", the example at the top, and short bullets, because the example came too late and the text was hard to get into |
+| In the current shape | Ascender, Descender, apart from the first sentences of "Why it matters", which still start from a problem |
 | Older shape | All 17 open with "In typography", and 15 still need the rest: Baseline, Cap height, Figure styles, Kerning, Leading, Legibility, Letter spacing, Line height, Measure, Readability, Script (typeface), Small caps, Tracking, Vertical trim, x-height |
 | Open | "Do and don't" or "In practice", above. Whether these pages get "Future friendly approach to ..." where Sam has taught the topic: Claude recommends yes, and it is not decided |
-| Decided by | Sam asked for the opening and the example at the top on Ascender. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |
+| Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |

@@ -24,6 +24,9 @@ Each file has the headings in order, the job of each section, when to leave it o
 `CONTRIBUTING.md` keeps the standard format in full, because newcomers read it first.
 The table of sections in `AGENTS.md` stays, because it helps somebody who reads the glossary, not only somebody who writes it.
 
+`scripts/check_templates.py` compares each changed page with its template and prints a reminder when they differ.
+Sam agreed that it is a reminder and never a failure.
+
 The shapes moved as they were. Where the documents disagreed, this is what settled it:
 
 - **What makes a page `deep`:** the pages. A page with a Common mistake is `deep` and one without is `core`, on 232 of the 233 entries that have a depth.
@@ -34,4 +37,4 @@ The shapes moved as they were. Where the documents disagreed, this is what settl
 - **"Do and don't" or "In practice":** still open. Both are written down as they are used.
 
 ### Documented in:
-`maintainer-docs/entry-templates/`; `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`; `maintainer-docs/how-the-glossary-works.md` ("Page shapes").
+`maintainer-docs/entry-templates/`; `scripts/check_templates.py`; `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`; `maintainer-docs/how-the-glossary-works.md` ("Page shapes").

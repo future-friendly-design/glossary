@@ -1,0 +1,16 @@
+# Wording to keep out of entries. scripts/check_templates.py prints a reminder when a changed entry has one.
+# One phrase on each line. Capitals do not matter, and "*" stands for the rest of a word.
+# The glossary-entry skill reads this list too, so add a phrase only here.
+
+# Sam Gordashko ruled out "where it bites" on 2026-12-26. The other two are the same phrase in another form.
+where it bites
+when it bites
+how it bites
+
+# Close to it, and added by Claude. One of these can be right in a sentence.
+the trap
+quietly
+tempting shortcut
+load-bearing
+gotcha*
+earns its place
