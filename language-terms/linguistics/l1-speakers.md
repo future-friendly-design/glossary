@@ -69,7 +69,27 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Component](../../design-terms/component.md) · [Creole](creole.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [Readability](../../design-terms/typography/readability.md) · [Sign language](sign-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To compare them with people who learned the language later** (which group does a number count?): [L2 speakers](l2-speakers.md)
+* **To find and check speaker numbers** (is it one language or a group?): [Ethnologue](ethnologue.md) · [Macrolanguage](macrolanguage.md)
+* **To see whether a language is being passed on** (are there new L1 speakers?): [Endangered language](endangered-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+* **To let people choose a language** (which name will they look for?): [Autonym](autonym.md)
+* **To plan for a first language that is signed** (is text enough?): [Sign language](sign-language.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 11 pages that link to L1 speakers</summary>
+
+**Language & linguistic terms (7):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+
+**Typography (1):** [Readability](../../design-terms/typography/readability.md)
+
+**Design systems (3):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+
+</details>
 
 ### Further reading
 

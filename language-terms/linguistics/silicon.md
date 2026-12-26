@@ -60,7 +60,34 @@ When you plan support for a language, treat the day its script enters Unicode as
 
 ### Related terms and mentions
 
-[Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Design system](../../design-terms/design-system.md) · [Endangered language](endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Language](language.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../writing-systems-and-scripts/script.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To know which languages this is about** (is the language at risk, or only missing from devices?): [Endangered language](endangered-language.md)
+* **To check what a language still needs** (are the characters, the font, the keyboard and the language data ready?): [Unicode](../../programming-terms/text-in-software/unicode.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md)
+* **To see one script it works on** (what is missing after Unicode has the script?): [Wancho script](../writing-systems-and-scripts/wancho-script.md)
+* **To avoid a mix-up** (is this the group that makes the fonts?): [SIL fonts](../../programming-terms/fonts/sil.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 15 pages that link to SILICON</summary>
+
+**Language & linguistic terms (2):** [Endangered language](endangered-language.md) · [Language](language.md)
+
+**Writing systems & script terms (3):** [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (4):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+**Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
+
+</details>
 
 ### Further reading
 

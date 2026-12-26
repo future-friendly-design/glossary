@@ -71,7 +71,29 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Component](../../design-terms/component.md) · [Creole](creole.md) · [Design system](../../design-terms/design-system.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Sign language](sign-language.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To tell it from terms close to it** (does it have native speakers, and where do its words come from?): [Creole](creole.md) · [Lexifier](lexifier.md)
+* **To understand who speaks it** (is it a first or a second language for them?): [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md)
+* **To add it to a product** (which name, code and spelling will you use?): [Autonym](autonym.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Pidgin</summary>
+
+**Language & linguistic terms (5):** [Creole](creole.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Sign language](sign-language.md)
+
+**Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
+
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+</details>
 
 ### Further reading
 

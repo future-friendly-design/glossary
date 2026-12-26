@@ -86,7 +86,33 @@ So when a letter will not show, check Unicode first, then the font, then the key
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To understand the level of risk** (are children still learning the language?): [UNESCO endangerment scale](unesco-endangerment-scale.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [L1 speakers](l1-speakers.md)
+* **To make the language work on a device** (can it be stored, shown and typed?): [Unicode](../../programming-terms/text-in-software/unicode.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
+* **To see who works on digital support** (is there a project for this language already?): [SILICON](silicon.md)
+* **To plan for a language that is signed** (is text enough?): [Sign language](sign-language.md)
+* **To show its name** (what does its community call it?): [Autonym](autonym.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 21 pages that link to Endangered language</summary>
+
+**Language & linguistic terms (5):** [L1 speakers](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+
+**Writing systems & script terms (8):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Tofu](../../programming-terms/fonts/tofu.md)
+
+**Internationalization & localization terms (2):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
 
 ### Further reading
 

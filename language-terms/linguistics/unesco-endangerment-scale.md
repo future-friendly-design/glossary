@@ -79,7 +79,23 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Source of truth](../../design-terms/source-of-truth.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To understand what the levels describe** (what puts a language at risk?): [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md)
+* **To look up a level** (what does each source say?): [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Glottolog](glottolog.md)
+* **To show and store a level** (where did the label come from?): [Component](../../design-terms/component.md) · [Source of truth](../../design-terms/source-of-truth.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 9 pages that link to UNESCO endangerment scale</summary>
+
+**Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+
+**Design systems (5):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Source of truth](../../design-terms/source-of-truth.md)
+
+</details>
 
 ### Further reading
 

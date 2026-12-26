@@ -71,7 +71,26 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Source of truth](../../design-terms/source-of-truth.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Language & linguistics](./) · [Reference sources](../../terms/reference-sources.md)
+These terms help with the next question you may have:
+
+* **To read the levels it gives** (what does "vulnerable" mean?): [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Endangered language](endangered-language.md)
+* **To match a language with your own data** (which code and which name should you use?): [ISO 639-3](iso-639-3.md) · [Autonym](autonym.md)
+* **To keep the facts you find** (where will the team look when the link breaks?): [Source of truth](../../design-terms/source-of-truth.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 8 pages that link to UNESCO Atlas of the World's Languages in Danger</summary>
+
+**Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+
+**Design systems (3):** [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Source of truth](../../design-terms/source-of-truth.md)
+
+**Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
+
+</details>
 
 ### Further reading
 

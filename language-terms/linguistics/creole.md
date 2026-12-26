@@ -76,7 +76,29 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Autonym](autonym.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Design system](../../design-terms/design-system.md) · [Ethnologue](ethnologue.md) · [Font](../../programming-terms/fonts/font.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pidgin](pidgin.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To tell it from terms close to it** (did it start as a pidgin, and where do its words come from?): [Pidgin](pidgin.md) · [Lexifier](lexifier.md)
+* **To find the people who grew up with it** (who needs it as their own language?): [L1 speakers](l1-speakers.md)
+* **To add it to a product** (which name, code and spelling will you use?): [Autonym](autonym.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Creole</summary>
+
+**Language & linguistic terms (4):** [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Pidgin](pidgin.md)
+
+**Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
+
+**Design systems (2):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+</details>
 
 ### Further reading
 

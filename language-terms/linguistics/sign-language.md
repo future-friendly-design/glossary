@@ -71,7 +71,33 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Endangered language](endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To plan for people who sign** (is the written text their second language?): [L2 speakers](l2-speakers.md) · [Accessibility](../../design-terms/design-systems/accessibility.md)
+* **To label and list a sign language** (which code does it have?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
+* **To adapt a video for each country** (which sign language do people use there?): [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+* **To understand how signs are built** (what are the parts of a sign?): [Phoneme](phoneme.md)
+* **To see what International Sign is compared with** (how does a new language form between groups?): [Pidgin](pidgin.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Sign language</summary>
+
+**Language & linguistic terms (5):** [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md)
+
+**Writing systems & script terms (2):** [Text direction](../writing-systems-and-scripts/text-direction.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
+
+**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+**Internationalization & localization terms (3):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+
+**Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
 
 ### Further reading
 

@@ -70,7 +70,32 @@ The first row follows from the HTML standard. The other rows are advice.
 
 ### Related terms and mentions
 
-[Dialect](dialect.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Ethnologue](ethnologue.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../writing-systems-and-scripts/script.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To understand what it lists** (is this entry a language, a dialect or a family?): [Dialect](dialect.md) · [Language family](language-family.md)
+* **To find speaker numbers and levels of risk** (how many people use the language, and are children learning it?): [Ethnologue](ethnologue.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+* **To label the language in code** (which code goes in the page?): [ISO 639-3](iso-639-3.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
+* **To plan the written text** (how is the language written, and does the font have every symbol?): [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Glottolog</summary>
+
+**Language & linguistic terms (6):** [Ethnologue](ethnologue.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+
+**Writing systems & script terms (2):** [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md)
+
+**Design systems (1):** [Documentation](../../design-terms/design-systems/documentation.md)
+
+**Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
+
+**Internationalization & localization terms (3):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+
+**Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
+
+</details>
 
 ### Further reading
 

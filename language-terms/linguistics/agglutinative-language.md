@@ -70,7 +70,28 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To make room for long words** (will the text still fit?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Component](../../design-terms/component.md)
+* **To test before the translation is ready** (does the layout hold one very long word?): [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+* **To let the browser break a word** (does the code say which language it is?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
+* **To see another way to group languages** (are they related, or only built the same way?): [Language family](language-family.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Agglutinative language</summary>
+
+**Language & linguistic terms (2):** [Language](language.md) · [Language family](language-family.md)
+
+**Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
+
+**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Internationalization & localization terms (5):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+</details>
 
 ### Further reading
 
