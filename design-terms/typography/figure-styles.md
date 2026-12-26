@@ -4,9 +4,17 @@ slug: figure-styles
 aliases:
   - numeral styles
   - figures
+  - tabular figures
+  - oldstyle figures
+  - lining figures
+  - proportional figures
 keywords:
   - numeral styles
   - figures
+  - tabular figures
+  - oldstyle figures
+  - lining figures
+  - proportional figures
 level: advanced
 depth: core
 summary: In typography, figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
@@ -73,11 +81,11 @@ For your work, the safe habit is to name the figure style wherever numbers matte
 
 ### Examples
 
-1. **A column of prices.** Use tabular lining figures, so the digits and decimal points sit under each other. To check whether a font's default figures are tabular, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>27</sup>
+1. **A column of prices.** Use tabular lining figures, so the digits and decimal points sit under each other. Figma calls them monospace figures, and calls lining "uppercase".<sup>27</sup> To check whether a font's default figures are tabular, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>28</sup>
 2. **A date inside a sentence.** Use oldstyle proportional figures, so "in 2019" sits in the line like the words around it.
-3. **Numbers beside capitals.** Use lining figures. In a heading such as "GATE 42", lining figures come closest to the height of the capitals, which is the [cap height](cap-height.md).<sup>28</sup>
+3. **Numbers beside capitals.** Use lining figures. In a heading such as "GATE 42", lining figures come closest to the height of the capitals, which is the [cap height](cap-height.md).<sup>29</sup>
 
-None of these is a rule you must follow. Butterick's Practical Typography says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>29</sup> Change them when the text has a job the default does not do, and a column of numbers is the clearest case.
+None of these is a rule you must follow. Butterick's Practical Typography says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>30</sup> Change them when the text has a job the default does not do, and a column of numbers is the clearest case.
 
 ***
 
@@ -100,14 +108,14 @@ None of these is a rule you must follow. Butterick's Practical Typography says i
 6. "Many scripts also have their own decimal digits, which are separately encoded. Examples are the digits used with the Arabic script or those of the Indic scripts" - The Unicode Standard, Version 18.0, Chapter 22: Symbols, section 22.3 Numerals [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/)
 7. "Lining figures are usually the same height as caps, but not always" and "Lining refers to the fact that figures "line up" at the top and bottom" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
 8. 'lnum': "The user invokes this feature in order to get lining figures, which fit better with all-capital text" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
-9. "lining-nums Enables display of lining numerals (OpenType feature: lnum)" - CSS Fonts Module Level 4, W3C Working Draft, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop)
+9. "lining-nums Enables display of lining numerals (OpenType feature: lnum)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop)
 10. "oldstyle figures are designed to look more like lowercase letters" and "some are short, some descend below the baseline, and some ascend" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
 11. 'onum': "The user invokes this feature to get oldstyle figures, which fit better into the flow of normal upper- and lowercase text" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
-12. "oldstyle-nums Enables display of old-style numerals (OpenType feature: onum)" - CSS Fonts Module Level 4, W3C Working Draft, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop)
+12. "oldstyle-nums Enables display of old-style numerals (OpenType feature: onum)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop)
 13. 'tnum': "Replaces figure glyphs set on proportional widths with corresponding glyphs set on uniform (tabular) widths" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-14. "tabular-nums Enables display of tabular numerals (OpenType feature: tnum)" - CSS Fonts Module Level 4, W3C Working Draft, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop)
+14. "tabular-nums Enables display of tabular numerals (OpenType feature: tnum)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop)
 15. 'pnum': "Replaces figure glyphs set on uniform (tabular) widths with corresponding glyphs set on glyph-specific (proportional) widths" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-16. "proportional-nums Enables display of proportional numerals (OpenType feature: pnum)" - CSS Fonts Module Level 4, W3C Working Draft, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop)
+16. "proportional-nums Enables display of proportional numerals (OpenType feature: pnum)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop)
 17. "whether figures are lining or oldstyle is separate from whether they're tabular or proportional. In fact, some fonts (like Concourse) have all four possible combinations" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
 18. "In body text, proportional figures are preferred because they tend to have more even spacing and a more consistent appearance. But tabular figures are essential for one purpose: vertically aligned columns, like you find in grids of numbers" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
 19. "Not every font has every set of alternate figures listed here. Alternate figures are added based on the type designer's impression of how the font will be used, and whether the alternates will be useful" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
@@ -116,8 +124,9 @@ None of these is a rule you must follow. Butterick's Practical Typography says i
 22. 'lnum' and 'onum', each: "Script/language sensitivity: None" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
 23. 'pnum' and 'tnum', each: "Script/language sensitivity: None" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
 24. 'zero': "it can be difficult to distinguish between 0 and O (zero and capital O) in any situation where capitals and lining figures might be arbitrarily mixed. This feature allows the user to change from the default 0 to a slashed form" - Registered features, u-z, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz)
-25. "full-width Enables rendering of full-width variants (OpenType feature: fwid)" - CSS Fonts Module Level 4, W3C Working Draft, 6.10 East Asian text rendering: the font-variant-east-asian property [https://www.w3.org/TR/css-fonts-4/#font-variant-east-asian-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-east-asian-prop)
+25. "full-width Enables rendering of full-width variants (OpenType feature: fwid)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.10 East Asian text rendering: the font-variant-east-asian property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-east-asian-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-east-asian-prop)
 26. 'smcp': "Forms related to small capitals, such as oldstyle figures, may be included" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-27. "To check if your font has tabular figures, type a line of zeroes above a line of ones. If they're the same length, then your font has tabular figures" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-28. "Lining figures are always preferred for all caps text because they come closest to cap height" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-29. "It's never wrong to use the default figures in your font" and "Those are put in the default position because they're intended to work well across a range of contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+27. "Monospace figures, also known as tabular figures, have the same width regardless of the character being used" and "Both figures are offered in uppercase (also called lining style) or lowercase (also called old-style)" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+28. "To check if your font has tabular figures, type a line of zeroes above a line of ones. If they're the same length, then your font has tabular figures" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+29. "Lining figures are always preferred for all caps text because they come closest to cap height" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+30. "It's never wrong to use the default figures in your font" and "Those are put in the default position because they're intended to work well across a range of contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
