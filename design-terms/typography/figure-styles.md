@@ -69,15 +69,15 @@ The two choices do not depend on each other, so a font can hold all four combina
 
 ### Why it matters in design systems
 
-Figure styles connect a font to how easily a person can compare numbers. Pay the most attention to them when numbers stand in a column or change while somebody watches, such as in a price list or a timer, and when the font changes.
+Figure styles connect a font to how easily a person can compare numbers. They matter most when numbers stand in a column or change while somebody watches, such as in a price list or a timer, and when the font changes.
 
-Look at a bank statement. The amounts are easy to compare, because every digit sits under another digit. That only works when all the digits have the same width.
+Look at a bank statement. The amounts are easy to compare, because every digit sits under another digit. That only works when all the digits have the same width, and the amounts line up on the right.
 
-The font decides whether they do. Tabular widths are usually the default, but not always,<sup>19</sup> and a font may hold only one set of figures.<sup>20</sup> When a [design system](../design-system.md) changes its font, the prices in a table can stop lining up, although nobody touched the table.
+The font decides how wide its digits are. Tabular widths are usually the default, but not always,<sup>19</sup> and a font may hold only one set of figures.<sup>20</sup> When a [design system](../design-system.md) changes its font, the prices in a table can stop lining up.
 
 So a team names the figure style in the text [style](../design-systems/style.md) or the [design token](../design-token.md), a named design decision that tools and code share, for tables, prices and timers. Then the digits do not depend on what one font does by default. Each time the font changes, the team checks that the new one holds that style.
 
-A smaller copy of the same font can lose it too. [Font subsetting](../../programming-terms/fonts/font-subsetting.md) removes what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and the four figure features are not on it.<sup>21</sup>
+A smaller copy of the same font can lose its figure styles. [Font subsetting](../../programming-terms/fonts/font-subsetting.md) removes what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and the four figure features are not on it.<sup>21</sup>
 
 A new language brings one more check. The features are not limited to any [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.<sup>22</sup><sup>23</sup> Whether a font holds them for another script's own digits depends on that font, so test it with those digits.
 

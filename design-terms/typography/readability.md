@@ -50,11 +50,11 @@ Readability is what a person gets when many decisions work together, so a change
 | Connected to | How they are connected |
 | --- | --- |
 | [Measure](measure.md), the length of a line | When a column gets wider, its lines get longer, and the eye has to travel farther to find the next one.<sup>6</sup> The text then needs a maximum width, or more space between its lines. |
-| [Line height](line-height.md) | When lines move closer together, some people cannot track the text.<sup>7</sup> When they move too far apart, they stop looking like one paragraph.<sup>8</sup> |
-| Typeface | At the same font size, one typeface looks much bigger than another.<sup>9</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
-| [Legibility](legibility.md) | Letters that are hard to tell apart make the whole text harder to read. Clear letters are the first step, and they are not enough on their own. |
+| [Line height](line-height.md) | When lines move closer together, some people find it difficult to track the text.<sup>7</sup> When they move too far apart, they no longer look like a paragraph.<sup>8</sup> |
+| Typeface | At the same font size, one typeface can look much bigger than another.<sup>9</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
+| [Legibility](legibility.md) | Letters that are hard to tell apart make the whole text harder to read. Better spacing does not fix that. |
 | Languages and [scripts](../../language-terms/writing-systems-and-scripts/script.md) | A new language can bring a new script, which is a set of symbols used for writing. The limits change with it. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>10</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its letters and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>11</sup> |
-| [Accessibility](../design-systems/accessibility.md) | Some people change the spacing of text themselves. WCAG 2.2, the standard for accessible web content, requires that nothing is lost when they do (success criterion 1.4.12, Level AA).<sup>12</sup> At its strictest level, AAA, readers must also be able to get lines of no more than 80 characters, or 40 for CJK, with at least space-and-a-half between them (1.4.8).<sup>13</sup> Settings in the browser can do this.<sup>14</sup> |
+| [Accessibility](../design-systems/accessibility.md) | Some people change the spacing of text themselves. WCAG 2.2, the standard for accessible web content, requires that nothing is lost when they do, up to set values (success criterion 1.4.12, Level AA).<sup>12</sup> At its strictest level, AAA, readers must also be able to get lines of no more than 80 characters, or 40 for CJK, with at least space-and-a-half between them (1.4.8).<sup>13</sup> Settings in the browser can do this.<sup>14</sup> |
 | [Components](../component.md) and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. Cards and table rows then need room to grow with their text. |
 
 So no single setting makes text readable. When one of these changes, a team decides the others again, for each kind of text.
@@ -73,7 +73,7 @@ In all three versions every character is as sharp as before. The paragraph is st
 
 | Do | Don't |
 | --- | --- |
-| Choose the size, the line height and the line length together, for each kind of text, and store them so that they are used together. | Give body paragraphs, dense tables and large headings the same settings. |
+| For good readability, choose the size, the line height and the line length together, for each kind of text, and store them so that they are used together. | Give body paragraphs, dense tables and large headings the same settings. |
 | Test with the reader's spacing as well as yours. Apply the four values of success criterion 1.4.12 to a real page, and look for text that is cut off or overlaps. | Test only the spacing that you designed. |
 | Set a real paragraph at its real width, in every script you ship, and ask somebody who reads that script whether it is comfortable. | Judge by a single line. It cannot show a line that is too long, or lines that are too close. |
 

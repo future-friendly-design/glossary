@@ -53,13 +53,13 @@ The word itself is the first trap. "Does the brand have a script?" and "Which sc
 | "A script typeface", "a script font", "set the headline in a script" | A style of typeface that imitates handwriting | Snell Roundhand, Zapfino, Mistral<sup>2</sup> |
 | "The Arabic script", "the font supports three scripts", "[right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) scripts" | A set of symbols used to write languages | Latin, Arabic, Devanagari |
 
-So write "script typeface" or "handwriting style" in full in guidelines, and keep the bare word "script" for the symbols a language is written with. A [design token](../design-token.md), a named design decision that tools and code share, will be read both ways by somebody if it is called `script`.
+So write "script typeface" or "handwriting style" in full in guidelines, and keep the bare word "script" for the symbols a language is written with. A [design token](../design-token.md), a named design decision that tools and code share, can be read both ways if it is called `script`.
 
-The second trap comes with a new language. Think of a wedding invitation or the label on a jar of jam. The letters are often connected and slanted,<sup>3</sup> and in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) that looks like handwriting, because printed Latin letters usually stand apart. Then the product adds Arabic, and somebody asks for "the script version".
+The second trap comes with a new language. Think of a wedding invitation or the label on a jar of jam. The letters are often connected and slanted,<sup>3</sup> and in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) that looks like handwriting, because printed Latin letters usually stand apart. Then the product adds Arabic.
 
-There, connected letters are not a clue to a style. The Arabic script is connected in print as well.<sup>4</sup> The letters kāf ك, tāʾ ت and bāʾ ب are written كتب, joined, in plain typefaces and ornate ones alike. This is a rule of the script, called [joining](../../language-terms/writing-systems-and-scripts/joining.md). Other scripts have handwriting styles with other jobs. Kai, a style for Chinese text with clear handwriting features, is commonly used in official documents and textbooks.<sup>5</sup>
+In Arabic, connected letters are not a clue to a style, because the script is connected in print as well.<sup>4</sup> The letters kāf ك, tāʾ ت and bāʾ ب are written كتب, joined, in plain typefaces and ornate ones alike. This is a rule of the script, called [joining](../../language-terms/writing-systems-and-scripts/joining.md). Other scripts have handwriting styles with other jobs. Kai, a style for Chinese text with clear handwriting features, is commonly used in official documents and textbooks.<sup>5</sup>
 
-So the choice does not carry over. For each new script, a team asks a designer who reads it which style carries the same feeling. It may not be a handwriting style at all. Then the typeface can be a different one for each language.
+So the choice may not carry over. For each new script, a team asks a designer who reads it which style carries the same feeling. It may not be a handwriting style at all. The product can then have a different typeface for each language.
 
 ***
 
