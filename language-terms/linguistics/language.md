@@ -84,7 +84,7 @@ The same language can change from one place to another. A code such as `fr-CA` n
 | `en-GB`, English in the United Kingdom | 26/12/2026<sup>17</sup> | "colour"<sup>18</sup> |
 | `en-US`, English in the United States | 12/26/26<sup>19</sup> | "color" |
 
-These dates are what software shows by default, and people in one place do not all write the same way. A region changes the words inside components, and the dates, numbers and prices they show. When both regions use the same script, the fonts and the layout can usually stay. That is not always so: Punjabi is written in one script in India and another in Pakistan, which run in opposite directions.<sup>20</sup>
+These dates are what software shows by default, and people in one place do not all write the same way. A region changes the words inside components, and the dates, numbers and prices they show. When both regions use the same script, the fonts and the layout can usually stay. That is not always so: Punjabi is written in the Gurmukhi script in India, from left to right, and in a form of the [Arabic script](../writing-systems-and-scripts/arabic-script.md) in Pakistan, from right to left.<sup>20</sup>
 
 ### Do and don't
 
@@ -107,21 +107,21 @@ Start from the languages your readers use. Then add a region where the words or 
 
 ### Trace a language's requirements
 
-Start with one language and follow it through the glossary. Each step adds requirements to your list. This example follows Thai.
+Start with one language and follow it through the glossary. Each step adds requirements to your list, or a question to ask. This example follows Thai.
 
 | Step | Where to look | What you find for Thai |
 | --- | --- | --- |
 | 1. Find the script. | The table of languages below | [Thai](../writing-systems-and-scripts/thai-script.md), written left to right |
-| 2. Read what the script needs. | On the script page, the table of rules and digital use considerations. Its last column says what each rule means for a design system. | Marks above and below the letters need a larger line height. Words have no spaces between them, so software needs a dictionary to break a line. |
-| 3. Add what the language needs. | [Orthography](../writing-systems-and-scripts/orthography.md): spelling, punctuation and numbers | Several languages use the Thai script, so check the rules of the one you are adding with people who read it. |
-| 4. Add what the region needs. | [Locale](../../programming-terms/internationalization-and-localization/locale.md): dates, numbers and prices | The locale is `th-TH`, for Thai in Thailand. |
-| 5. Take the list to your design system. | The table under "Why it matters in design systems" above | A line height for Thai in your tokens, a font with every mark, and components that can grow taller. |
+| 2. Read what the script needs. | On the script page, the table of rules and digital use considerations. Its last column says what each rule means for a design system. | Marks above and below the consonants need a larger line height. Words have no spaces between them, so software needs a dictionary to break a line. |
+| 3. Ask what the language needs. | [Orthography](../writing-systems-and-scripts/orthography.md) lists what to ask about: spelling, capital letters, punctuation and numbers. The glossary does not hold these rules for every language. | Several languages use the Thai script. Ask people who read Thai, and look the language up in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data. |
+| 4. Ask what the region needs. | [Locale](../../programming-terms/internationalization-and-localization/locale.md) explains the code for a language and a place, and what it changes: dates, numbers and prices. CLDR has the details for each one. | The code is `th-TH`, for Thai in Thailand. |
+| 5. Take the list to your design system. | The table under "Why it matters in design systems" above | A line height for Thai in your tokens, a font with every mark, design tools that place those marks correctly, and components that can grow taller. |
 
-When a language has more than one script, ask which one your readers use, and do step 2 for each script you support. Finish by testing real text in real components with people who read the language.
+Two languages can share a script and still need different things. Urdu uses the Arabic script, with its own digits and extra letters, so look for your language by name on the script page. When a language has more than one script, ask which one your readers use, and do step 2 for each script you support. Finish by testing real text in real components with people who read the language.
 
 #### Languages to start from
 
-The languages that the glossary's [script](../writing-systems-and-scripts/script.md) pages name are listed below; the list grows as new scripts are added. Many more languages use these scripts, and some languages here can also be written in others. Select a linked term to navigate to its glossary page.
+The languages that the glossary's [script](../writing-systems-and-scripts/script.md) pages name are listed below; the list grows as new scripts are added. Many more languages use these scripts, and some languages here can also be written in other scripts. Select a linked term to navigate to its glossary page.
 
 | Language | Script | Text direction |
 | --- | --- | --- |
