@@ -64,16 +64,99 @@ Thinking about a multi-language design system, it's important to remember that t
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
 ### Related terms and mentions
 
-[Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Descender](descender.md) · [Design system](../design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Line height](line-height.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To add a script: where do its symbols sit? (7)</summary>
+
+* [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md): a type of script in which marks change the vowel of a consonant. The type does not tell you the baseline: Devanagari hangs from a top line, and Tamil sits on a bottom one
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols fill a square and line up by its edges, not on a letter baseline
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. The symbols hang from a top line, not from the bottom baseline that Latin letters sit on
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): rests on a baseline like Latin. It has one case, so there is no cap height or x-height to measure from the baseline
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters sit on the alphabetic baseline, and descenders drop below it. Other scripts can work differently
+* [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): the symbols sit on a bottom baseline, so a line that mixes Tamil and Latin shares one
+
+</details>
+
+<details>
+
+<summary>To line text up without a bottom baseline: what do you use instead? (3)</summary>
+
+* [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Text in these scripts may look wrong to a reader when it is centred or trimmed by the bottom baseline
+* [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. Most letters hang from it, so check that line as well as the bottom baseline
+* [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md): vertical Japanese text. The symbols line up along the middle of a column, not on a bottom baseline
+
+</details>
+
+<details>
+
+<summary>To measure type: which heights start at the baseline? (8)</summary>
+
+* [Ascender](ascender.md): the part of a glyph that rises above the short lowercase letters. How far it reaches is measured from the baseline
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers in a font file. They say how much room to leave above and below the baseline
+* [Cap height](cap-height.md): the distance from the baseline to the top of flat capital letters, such as H
+* [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a g
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Its heights are measured from the baseline
+* [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English text. Turning the direction around does not move the line that heights are measured from
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew text. The heights are still measured from the baseline, and that does not mean that they are the same as in Latin
+* [x-height](x-height.md): the distance from the baseline to the top of short lowercase letters, such as x
+
+</details>
+
+<details>
+
+<summary>To set the space around lines of text: what depends on the baseline? (3)</summary>
+
+* [Leading](leading.md): an older word for line height. In CSS it means something else, only the extra space, so do not read a CSS leading value as the step between baselines
+* [Line height](line-height.md): usually measured from one baseline to the next. When symbols reach further from the baseline, the line height may have to go up
+* [Vertical trim](vertical-trim.md): a setting that can cut the text box at the baseline. Descenders then hang below the box
+
+</details>
+
+<details>
+
+<summary>To plan for several languages: what decides where symbols line up? (7)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text. In vertical Japanese text, the step between lines is usually measured from the centre of the characters, not from a baseline
+* [Design system](../design-system.md): alignment worked out from the baseline of one script does not work for every language that the system supports
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The baseline is the line that glyphs are placed along
+* [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so check everything that lines up with the bottom baseline
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The line that text aligns to depends on the script
+* [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md): say whether the symbols of a script sit on a baseline or hang from a top line, so read them first
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Not every script sits its symbols on a baseline
+
+</details>
+
+<details>
+
+<summary>Backlinks: 21 pages that link to Baseline</summary>
+
+**Typography (7):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+
+**Writing systems & script terms (8):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
+
+**Design systems (1):** [Design system](../design-system.md)
+
+**Font terms (3):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [CSS Inline Layout Module Level 3: baseline values (W3C)](https://www.w3.org/TR/css-inline-3/)
 * Resource library: [Baseline (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/baseline)
 
-### Sources
+## Cited sources
 
 1. The alphabetic baseline is "Used in writing Latin, Cyrillic, Greek, and many other scripts" and "corresponds to the bottom of most, but not all, their characters", so their symbols sit on it and descenders fall below - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 2. "In Indic scripts that have a hanging baseline, the top alignment point is the hanging baseline"; the languages named include Hindi, which is written in Devanagari - Indic Layout Requirements, W3C Working Draft, 29 May 2020 [https://www.w3.org/TR/2020/WD-ilreq-20200529/](https://www.w3.org/TR/2020/WD-ilreq-20200529/)

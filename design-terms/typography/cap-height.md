@@ -55,17 +55,68 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
 ### Related terms and mentions
 
-[Ascender](ascender.md) · [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Baseline](baseline.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](descender.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To line up a label with an icon or a button: what changes when the font does? (3)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): a font file can store its cap height, so a new font can move the line that an icon is centred on
+* [Typeface](../../programming-terms/fonts/typeface.md): capitals can be taller in one typeface than in another at the same font size, so check the icon beside a label again
+* [Vertical trim](vertical-trim.md): can cut the text box at the top of the capitals. When the font changes, the box can get taller or shorter, and the button with it
+
+</details>
+
+<details>
+
+<summary>To add a language: does the script have capitals, and do they carry accents? (7)</summary>
+
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital letters, so text in Cyrillic has a cap height to line up with
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as the accent on É. The cap height leaves it out, so it sits outside a box that is trimmed to the capitals
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital letters, so a rule about cap height can work for Greek text
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no capitals. CSS still gives every font a cap height, and the number may not match anything a reader sees
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital letters. The ones with accents reach above the cap height, so test a label with a letter such as É
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A capital can carry one or more, and the cap height stays the same
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. If it has no capitals, ask somebody who reads it what an icon should line up with
+
+</details>
+
+<details>
+
+<summary>To compare the heights of a typeface: which measurement is which? (6)</summary>
+
+* [Ascender](ascender.md): the tall part of a letter such as h. It can be taller than the capitals, so its height is measured separately from the cap height
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): how much room a font asks for above and below the baseline. The ascent is a different number from the cap height
+* [Baseline](baseline.md): the invisible line that the letters of a word are lined up on. The cap height is measured up from it
+* [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. The cap height does not include it
+* [Figure styles](figure-styles.md): the different designs of digits in a font. Lining digits are usually as tall as the capitals, so they suit a heading in capitals
+* [x-height](x-height.md): the matching measurement for short lowercase letters, such as x
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Cap height</summary>
+
+**Typography (5):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Figure styles](figure-styles.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [CSS Inline Layout Module Level 3 (W3C)](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 * Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 * Resource library: [Cap height (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/cap_height)
 
-### Sources
+## Cited sources
 
 1. "Cap height is the height of a typeface’s uppercase letters, measured from the baseline to the top of flat-topped glyphs" - Cap height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/cap_height](https://fonts.google.com/knowledge/glossary/cap_height)
 2. "The height from the baseline to the top of the uppercase letters (not including diacritics)" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)

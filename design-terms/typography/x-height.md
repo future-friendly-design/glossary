@@ -72,17 +72,76 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
 ### Related terms and mentions
 
-[Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](descender.md) · [Design token](../design-token.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](legibility.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Small caps](small-caps.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To change the typeface: will text of the same size look bigger or smaller? (5)</summary>
+
+* [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because the x-height changed
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. If its x-height is different, that text can look like another size
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of a typeface. It stores the x-height as a number
+* [Legibility](legibility.md): how easily a reader can tell characters apart. At small sizes, the x-height matters more than the height of the capitals
+* [Typeface](../../programming-terms/fonts/typeface.md): one with a large x-height looks bigger than others at the same font size
+
+</details>
+
+<details>
+
+<summary>To support another script or language: does the x-height still help you? (7)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. For Chinese, Japanese and Korean fonts, CSS can match sizes by the space of one full character, not by the x-height
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean text has no lowercase letters, so there is no x-height to compare
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has lowercase letters, so you can compare typefaces by their x-height
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as an accent. A very large x-height leaves less room for accents above the lowercase letters
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no lowercase letters. Its letters are commonly a little taller than the Latin x-height, so check text that mixes the two by eye
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has lowercase letters, and the measurement is named after its x
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The x-height only means something in a script that has lowercase letters
+
+</details>
+
+<details>
+
+<summary>To compare the heights of a typeface: which measurement is which? (6)</summary>
+
+* [Ascender](ascender.md): the part of a letter that rises above the x-height, such as the top of an h
+* [Baseline](baseline.md): the invisible line that letters are lined up on. The x-height is measured up from it
+* [Cap height](cap-height.md): the matching measurement for capital letters, such as H
+* [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. The x-height does not include it
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A flat one, such as x, is easier to measure than a round one, such as o
+* [Small caps](small-caps.md): capitals in a smaller design. They are usually a little taller than the x-height
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to x-height</summary>
+
+**Typography (6):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Legibility](legibility.md) · [Small caps](small-caps.md)
+
+**Writing systems & script terms (1):** [Vertical text](../../terms/vertical-text.md)
+
+**Design tokens (1):** [Design token](../design-token.md)
+
+**Font terms (4):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-size-adjust (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
 * Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 * Resource library: [x-height (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/x_height)
 
-### Sources
+## Cited sources
 
 1. "measured from the type’s baseline to the height of lowercase glyphs, not including any ascender or overshoot" - x-height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/x_height](https://fonts.google.com/knowledge/glossary/x_height)
 2. "The x-height is so called because it is often equal to the height of the lowercase "x"" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)

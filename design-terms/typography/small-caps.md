@@ -55,7 +55,7 @@ Small caps make a word in capitals stand out less from the text around it, and t
 
 A word in capital letters stands out in a paragraph. Sometimes that is the point. Often it is an accident. An acronym such as UNICEF is often spelled in capitals, and in the middle of a sentence it stands out more than the words around it. Small caps are generally used for words like these, so that they do not disrupt the flow of the text.<sup>11</sup> They only work when they are designed. In a font that holds real small caps, their height and how dark they look have been tuned to blend with the letters beside them.<sup>12</sup>
 
-So they depend on the font. When a design system changes to a font that holds none, the text [style](../design-systems/style.md) still asks for them, and a browser will usually imitate them,<sup>13</sup> unless it is told not to.<sup>14</sup> The word may no longer blend in, and that is easy to miss.
+So they depend on the font. When a [design system](../design-system.md) changes to a font that holds none, the text [style](../design-systems/style.md) still asks for them, and a browser will usually imitate them,<sup>13</sup> unless it is told not to.<sup>14</sup> The word may no longer blend in, and that is easy to miss.
 
 They depend on the script too, which is the set of symbols a language is written with. A script with one set of letters has no capitals to make small. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>15</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>16</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>17</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>18</sup>
 
@@ -85,16 +85,90 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 ***
 
+## References
+
+**Parent:** [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Also called:**
+
+* Small capitals: in the [CSS documentation on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-caps) and in the [OpenType specification](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Letter spacing](letter-spacing.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](../design-systems/style.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [x-height](x-height.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To use real small caps: does the font hold them? (6)</summary>
+
+* [Faux bold](../../programming-terms/fonts/faux-bold.md): bold that software imitates when there is no bold font. Browsers usually imitate small caps too, when the font holds none
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Not every font has small caps, so check before you design with them
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the small caps, so ask for `smcp` and `c2sc` by name
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Real small caps are glyphs of their own, not capitals made smaller
+* [OpenType](../../programming-terms/fonts/opentype.md): the font file format that offers small caps through named features
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. `smcp` changes lowercase letters into small caps, and `c2sc` changes capitals
+
+</details>
+
+<details>
+
+<summary>To translate a label in small caps: does the other script have capitals? (8)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has no capitals, so small caps change nothing. Mark the label in another way
+* [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): has capital and lowercase letters, so a font can hold small caps for Armenian
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital and lowercase letters. Check that the font holds small caps for Cyrillic, and not only for Latin
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has no capitals, so a heading in small caps loses that style when it is translated into Hindi
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital and lowercase letters, so test the small caps with real Greek text
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has one set of letters, so there are no capitals to make small
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital and lowercase letters, and small caps let an acronym such as UNICEF blend in with the words around it
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Small caps only work in a script that has capital and lowercase letters
+
+</details>
+
+<details>
+
+<summary>To set them in a design: which settings go with them? (4)</summary>
+
+* [Design system](../design-system.md): when it changes to a font with no small caps, a browser usually imitates them, and that is easy to miss
+* [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
+* [Letter spacing](letter-spacing.md): extra space between letters. Give small caps more of it than the text around them
+* [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Give small caps a text style of their own
+
+</details>
+
+<details>
+
+<summary>To explain what they are: which words come up? (6)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. The `smcp` feature changes how a lowercase a looks, and the character stays a lowercase a
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A typeface is a design for symbols and marks, and small caps are one part of it
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Small caps are another design for some of the symbols
+* [Typography](../../terms/typography.md): the work of deciding how text looks. Small caps are one way to make a word stand out less than capitals do
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Small caps can only be used when its script has capitals
+* [x-height](x-height.md): the height of short lowercase letters. Small caps are usually a little taller
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Small caps</summary>
+
+**Typography (3):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [x-height](x-height.md)
+
+**Design systems (1):** [Style](../design-systems/style.md)
+
+**Font terms (7):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-variant-caps (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-caps)
 * Foundations: [Small caps (Butterick's Practical Typography)](https://practicaltypography.com/small-caps.html)
 
-### Sources
+## Cited sources
 
 1. "Small caps are short capital letters designed to blend with lowercase text" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
 2. "They're usually slightly taller than lowercase letters" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)

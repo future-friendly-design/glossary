@@ -4,6 +4,7 @@ slug: figure-styles
 aliases:
   - numeral styles
   - figures
+  - alternate figures
   - tabular figures
   - tabular numbers
   - monospace figures
@@ -13,6 +14,7 @@ aliases:
 keywords:
   - numeral styles
   - figures
+  - alternate figures
   - tabular figures
   - tabular numbers
   - monospace figures
@@ -25,7 +27,6 @@ summary: In typography, figure styles are the different designs a font can hold 
 related:
   - small-caps
   - cap-height
-  - x-height
   - typeface
 status: voice-passed
 updated: 2026-12-26
@@ -93,16 +94,109 @@ None of these is a rule you must follow. Butterick's Practical Typography says i
 
 ***
 
+## References
+
+**Parent:** [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Also called:**
+
+* Alternate figures: in [Butterick's Practical Typography](https://practicaltypography.com/alternate-figures.html), a style guide
+* Monospace figures: the name in [Figma](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties) for one of the styles, tabular figures. Figma also calls lining figures "uppercase" and oldstyle figures "lowercase"
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Descender](descender.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](legibility.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Small caps](small-caps.md) · [Style](../design-systems/style.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [x-height](x-height.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To line numbers up in a table: where do you set the style? (3)</summary>
+
+* [Design system](../design-system.md): when it changes its font, the prices in a table can stop lining up, so check the figure styles of the new font
+* [Design token](../design-token.md): a named design decision that tools and code share. Name the figure style in it, so that the digits do not depend on what one font does by default
+* [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Name the figure style in the text style for tables, prices and timers
+
+</details>
+
+<details>
+
+<summary>To choose or change a font: does it hold the style you need? (4)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. It may have only one set of digits, and it decides which set is the default
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the figure styles, so ask for them by name
+* [OpenType](../../programming-terms/fonts/opentype.md): the font file format in which each figure style has a named feature
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. `tnum` turns on tabular figures, the ones that line up in columns
+
+</details>
+
+<details>
+
+<summary>To support another script: are its digits a style, or different characters? (8)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): text in Arabic can use digits such as ٠ to ٩. They are other characters, so no figure style changes 0 to 9 into them
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text. A figure style changes how a digit looks, and the character stays the same
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has digits of its own, ० to ९. Test whether the font has figure styles for them
+* [Language](../../language-terms/linguistics/language.md): the language and its readers decide which digits to use. That comes before any figure style
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is used with the digits 0 to 9. The examples of figure styles on this page use those digits
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Many scripts have their own digits, and a font may not have figure styles for them
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has digits of its own, ๐ to ๙. They are other characters, not a style of 0 to 9, and Thai text can use both
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. The digits 0 to 9 are used in many writing systems
+
+</details>
+
+<details>
+
+<summary>To match digits with the text around them: which heights and shapes fit? (4)</summary>
+
+* [Ascender](ascender.md): the part of a letter that rises above the short ones. Some oldstyle digits have one, so they blend in with lowercase text
+* [Cap height](cap-height.md): the height of the capital letters. Lining digits usually come closest to it, so use them beside words in capitals
+* [Descender](descender.md): the part of a letter that drops below the baseline. Some oldstyle digits have one
+* [Small caps](small-caps.md): capitals in a smaller design. Some fonts have digits that are made to sit beside them
+
+</details>
+
+<details>
+
+<summary>To tell it apart from what looks similar: is this a figure style? (3)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Text in them can use full-width digits, and the setting for those is separate from the figure styles
+* [Full-width](../../programming-terms/text-in-software/full-width.md): a character that fills one square cell in Chinese, Japanese or Korean text. Tabular digits share a width too, and it does not have to be a full cell
+* [Legibility](legibility.md): how easily a reader can tell characters apart. A zero with a line through it helps with that, and it is a separate feature from the figure styles
+
+</details>
+
+<details>
+
+<summary>To explain what they are: which words come up? (4)</summary>
+
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One figure style is a set of glyphs for the same ten digits
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A typeface is a design for symbols and marks, and figure styles are the part for digits
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter or a digit. A figure style is one design for a whole set of digits
+* [Typography](../../terms/typography.md): the work of deciding how text looks. Choosing a figure style is one of those decisions
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Figure styles</summary>
+
+**Typography (4):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Small caps](small-caps.md)
+
+**Design tokens (1):** [Design token](../design-token.md)
+
+**Design systems (2):** [Design system](../design-system.md) · [Style](../design-systems/style.md)
+
+**Font terms (6):** [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Full-width](../../programming-terms/text-in-software/full-width.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-variant-numeric (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric)
 * Foundations: [Alternate figures (Butterick's Practical Typography)](https://practicaltypography.com/alternate-figures.html)
 
-### Sources
+## Cited sources
 
 1. "Type designers have met this challenge by devising sets of alternate figures, intended for different typographic contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
 2. "A typeface (or font family) is a design of letters, numbers and other symbols, to be used in printing or for electronic display" - Glossary: Font family/Family/Typeface, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)

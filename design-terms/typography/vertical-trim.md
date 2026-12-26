@@ -81,20 +81,83 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 
 ***
 
-### Also called
+## References
 
-Figma: Vertical trim · CSS: `text-box-trim`, used together with `text-box-edge`, or both at once with the shorthand `text-box`.<sup>22</sup> Earlier drafts of the CSS specification called the two properties `leading-trim` and `text-edge`, which is where the name "leading trim" comes from.<sup>23</sup>
+**Parent:** [Typography](../../terms/typography.md)
+
+**Also called:**
+
+* `text-box-trim`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim), the code that styles web pages. It is used with `text-box-edge`, which sets the edges, and `text-box` sets both at once<sup>22</sup>
+* Leading trim, or `leading-trim`: the name in [earlier drafts of the CSS specification](https://www.w3.org/TR/2020/WD-css-inline-3-20200618/).<sup>23</sup> Figma still shows it to developers
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Component](../component.md) · [Descender](descender.md) · [Design token](../design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../../programming-terms/fonts/font.md) · [Handoff](../design-systems/handoff.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Spacing](../design-tokens/spacing.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Typography](../../terms/typography.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To keep the spacing right in a button or a row: what else changes when you trim? (4)</summary>
+
+* [Component](../component.md): a button or a row can get shorter when its label is trimmed, so choose its padding again
+* [Design token](../design-token.md): a named design decision that tools and code share. The same padding token gives a different distance on a trimmed label than on an untrimmed one
+* [Handoff](../design-systems/handoff.md): when a design goes to the people who build it. Say which text layers are trimmed, because the code that Figma shows for them uses old names
+* [Spacing](../design-tokens/spacing.md): the empty space around the things in a container. After a trim, the padding is measured from the letters and not from the taller text box
+
+</details>
+
+<details>
+
+<summary>To choose the edges: where should the box end? (7)</summary>
+
+* [Baseline](baseline.md): the invisible line that letters are lined up on. It is a common bottom edge, and descenders hang below it
+* [Cap height](cap-height.md): the height of the capital letters. It is a common top edge, and it can be different in each typeface
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. A few characters reach higher or lower than the rest, and fonts often keep room for them. A trim can remove that room
+* [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. It hangs out of a box that is trimmed at the baseline
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. The font decides where each edge is, so a trimmed box can get taller or shorter when the font changes
+* [Leading](leading.md): in CSS, the extra space that line height adds above and below the letters. A trim takes it off above the first line and below the last
+* [Line height](line-height.md): how much space each line takes up. A trim does not change the distance between the lines in a paragraph
+
+</details>
+
+<details>
+
+<summary>To add a language: does the edge exist in its script, and what ends up outside the box? (8)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): CSS has a draft of other edges for Chinese, Japanese and Korean text. Test them before you use them, because browsers may not support them yet
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): a script that hangs from a top line, so a label that is trimmed at the bottom baseline may look wrong to a reader
+* [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): the top line that the symbols of some scripts hang from. In these scripts, the top edge that matters is not the cap height
+* [Language](../../language-terms/linguistics/language.md): two languages can share a script and still need a different trim. Vietnamese stacks marks above its letters, and English does not
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capitals, so the cap height can be an edge. Accents above the capitals still end up outside the box
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Leave room for the marks outside the box, or do not trim
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The top of the capitals is an edge only in a script that has capitals
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): sits on a baseline, and it has no capitals. Its marks can end up outside a trimmed box, so check with real words
+
+</details>
+
+<details>
+
+<summary>Backlinks: 17 pages that link to Vertical trim</summary>
+
+**Typography (6):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Line height](line-height.md)
+
+**Writing systems & script terms (4):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
+
+**Design tokens (2):** [Design token](../design-token.md) · [Spacing](../design-tokens/spacing.md)
+
+**Design systems (2):** [Component](../component.md) · [Handoff](../design-systems/handoff.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [text-box-trim (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
 * Design tools: [Explore text properties (Figma Help)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 
-### Sources
+## Cited sources
 
 1. "Use vertical trim to remove the extra space above and below text" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties); in CSS the matching property "specifies which of the over and under edges of text content to trim" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
 2. "the ascent and descent font metrics themselves often include extra space above and below the most typical glyph shapes in order to accommodate occasional characters and diacritics that ascend or descend beyond the typical bounds" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

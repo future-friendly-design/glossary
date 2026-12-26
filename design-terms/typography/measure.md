@@ -8,7 +8,7 @@ tags: [typography]
 level: intermediate
 depth: deep
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
-related: [leading, line-height, typography]
+related: [line-height, typography]
 status: voice-passed
 updated: 2026-12-26
 contributors: [sam-gordashko]
@@ -79,16 +79,79 @@ Chinese, Japanese and Korean text is different, because its characters are about
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
+**Also called:**
+
+* Line length: the everyday name, used in [Butterick's Practical Typography](https://practicaltypography.com/line-length.html), a style guide
+
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Line height](line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To choose a maximum width: how long can a line get before reading is hard? (4)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): at its strictest level, the WCAG 2.2 standard says that readers can get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean
+* [Design token](../design-token.md): a named design decision that tools and code share. Save the maximum width as a token, in a unit that grows with the text and not in pixels
+* [Line height](line-height.md): how much space each line takes up. Longer lines usually need more, so check the line height when the measure changes
+* [Readability](readability.md): how comfortably a reader moves through a block of text. In a long line, the start of the next line is harder to find
+
+</details>
+
+<details>
+
+<summary>To count the characters in a line: what counts, and what can mislead you? (5)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit that measure is usually counted in. A letter, a digit and a space each count as one
+* [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not mean 66 characters
+* [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Each one counts as a character in the measure
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts `é` as one character, and it can also count as two
+* [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it adds a character to the count, and adds nothing to the length of the line
+
+</details>
+
+<details>
+
+<summary>To change the typeface or add a language: does the old maximum still fit? (7)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a good line holds about half as many
+* [Language](../../language-terms/linguistics/language.md): a new language can bring another script, and then the comfortable number of characters in a line may be a different one
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the advice of 45 to 90 characters is for Latin letters, so do not use that range for every script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Set a maximum measure for each script, and check it with real text
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowels sit above the letters, so a line can hold more characters than its length suggests
+* [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower letters, so the same column holds a different number of characters
+* [Vertical text](../../terms/vertical-text.md): each line runs from top to bottom, so the measure is the height of a column and not its width
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Measure</summary>
+
+**Typography (3):** [Legibility](legibility.md) · [Line height](line-height.md) · [Readability](readability.md)
+
+**Writing systems & script terms (1):** [Vertical text](../../terms/vertical-text.md)
+
+**Design tokens (1):** [Design token](../design-token.md)
+
+**Design systems (1):** [Accessibility](../design-systems/accessibility.md)
+
+**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Line length (Butterick's Practical Typography)](https://practicaltypography.com/line-length.html)
 * Resource library: [Measure, or line length (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/measure_line_length)
 
-### Sources
+## Cited sources
 
 1. "The measure is the number of characters in a single line of a column of text" - Choose a comfortable measure, The Elements of Typographic Style Applied to the Web [https://webtypography.net/2.1.2](https://webtypography.net/2.1.2)
 2. "Line length is the distance between the left and right edges of a text block" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)

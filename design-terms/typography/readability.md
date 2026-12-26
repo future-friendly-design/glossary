@@ -51,7 +51,7 @@ Readability is what a person gets when many decisions work together, so a change
 | --- | --- |
 | [Measure](measure.md), the length of a line | When a column gets wider, its lines get longer, and the eye has to travel farther to find the next one.<sup>6</sup> The text then needs a maximum width, or more space between its lines. |
 | [Line height](line-height.md) | When lines move closer together, some people find it difficult to track the text.<sup>7</sup> When they move too far apart, they no longer look like a paragraph.<sup>8</sup> |
-| Typeface | At the same font size, one typeface can look much bigger than another.<sup>9</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
+| [Typeface](../../programming-terms/fonts/typeface.md) | At the same font size, one typeface can look much bigger than another.<sup>9</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
 | [Legibility](legibility.md) | Letters that are hard to tell apart make the whole text harder to read. Better spacing does not fix that. |
 | Languages and [scripts](../../language-terms/writing-systems-and-scripts/script.md) | A new language can bring a new script, which is a set of symbols used for writing. The limits change with it. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>10</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its letters and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>11</sup> |
 | [Accessibility](../design-systems/accessibility.md) | Some people change the spacing of text themselves. WCAG 2.2, the standard for accessible web content, requires that nothing is lost when they do, up to set values (success criterion 1.4.12, Level AA).<sup>12</sup> At its strictest level, AAA, readers must also be able to get lines of no more than 80 characters, or 40 for CJK, with at least space-and-a-half between them (1.4.8).<sup>13</sup> The browser may be what provides this.<sup>14</sup> |
@@ -85,16 +85,86 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [L1 speakers](../../language-terms/linguistics/l1-speakers.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](measure.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tracking](tracking.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To make a paragraph comfortable to read: which settings work together? (7)</summary>
+
+* [Design token](../design-token.md): a named design decision that tools and code share. When a token holds the line height, one change makes text easier or harder to read in every component that uses it
+* [Leading](leading.md): an older word for line height. It can also mean only the extra space between lines, so ask which one a piece of advice is about
+* [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. Some readers change it themselves to make text easier to read
+* [Line height](line-height.md): how much space each line takes up. Lines that are too close are hard to follow, and lines that are too far apart stop looking like a paragraph
+* [Measure](measure.md): the length of a line. When a line is too long, the start of the next one is hard to find
+* [Tracking](tracking.md): space added evenly between letters. Very small lowercase text often gets a little more, to keep the letters apart
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. A new one can look bigger or smaller, so check the size, the line height and the measure again
+
+</details>
+
+<details>
+
+<summary>To include more readers: what do they need, or change for themselves? (3)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): some people change the spacing of text themselves. The WCAG 2.2 standard requires that nothing is lost when they do, up to set values
+* [Component](../component.md): a reusable part of an interface, such as a card. Let it grow with its text, or text may be cut off when a reader adds space
+* [L2 speakers](../../language-terms/linguistics/l2-speakers.md): people who read in a language they learned later. For them, choose plain words as well as comfortable type
+
+</details>
+
+<details>
+
+<summary>To add a language: which limits change with the script? (6)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a comfortable line holds about half as many
+* [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so set a real paragraph and ask somebody who reads that script if it is comfortable
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height that is comfortable in English can be too tight
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above and below the letters can need more space between lines
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The comfortable number of characters in a line, and the space between lines, can change with it
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): needs more space between lines than Latin text, because its letters and marks reach further
+
+</details>
+
+<details>
+
+<summary>To name the problem: are the characters unclear, or is the text tiring? (2)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Every character can be clear while the paragraph is still tiring to read
+* [Legibility](legibility.md): how easily a reader can tell one character from another. If the letters are hard to tell apart, better spacing does not fix that
+
+</details>
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Readability</summary>
+
+**Typography (5):** [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Measure](measure.md) · [Tracking](tracking.md)
+
+**Writing systems & script terms (1):** [Vertical text](../../terms/vertical-text.md)
+
+**Language & linguistic terms (1):** [L2 speakers](../../language-terms/linguistics/l2-speakers.md)
+
+**Design tokens (1):** [Design token](../design-token.md)
+
+**Design systems (3):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Understanding Success Criterion 1.4.8: Visual Presentation (W3C)](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
 * Foundations: [Legibility, Readability, and Comprehension (Nielsen Norman Group)](https://www.nngroup.com/articles/legibility-readability-comprehension/)
 
-### Sources
+## Cited sources
 
 1. "Readability describes how comfortable it is for a person to engage with text created with legible type" - Readability, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/readability](https://fonts.google.com/knowledge/glossary/readability)
 2. "Typesetting controls the readability of a text with the size, style, and spacing of its type" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)

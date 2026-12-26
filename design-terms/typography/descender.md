@@ -10,7 +10,6 @@ related:
   - ascender
   - baseline
   - x-height
-  - leading
   - ascent-and-descent
 status: voice-passed
 updated: 2026-12-26
@@ -61,17 +60,77 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascender](ascender.md) · [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design system](../design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](leading.md) · [Line height](line-height.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text style](../design-systems/text-style.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To give text enough room: what has to change when descenders are longer? (6)</summary>
+
+* [Design system](../design-system.md): decides how much room there is below a line of text. Look at that decision again when the typeface or the language changes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Its "descender" number tells software how much room to leave below the baseline
+* [Line height](line-height.md): how much space each line takes up. If it is too tight, descenders can touch the next line, or be cut off by the edge of a box
+* [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has longer descenders, check each text style again
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. Some typefaces have longer descenders than others, so the old line height can be too tight
+* [Vertical trim](vertical-trim.md): can cut the text box at the baseline. Then the tail of a p hangs below the box, and the padding under it looks tighter
+
+</details>
+
+<details>
+
+<summary>To add a language: what changes below the line? (6)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean fonts can store a "descender" number that has nothing to do with the tail of a letter
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `gyp` above `ÉÀ`
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): letters and marks can reach well below Latin descenders, so test the line height with real Thai words
+* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. In Chinese, Japanese and Korean fonts that are made for vertical and horizontal text, the "descender" number marks the bottom of each glyph's box
+
+</details>
+
+<details>
+
+<summary>To name the parts of a letter: which word is right? (7)</summary>
+
+* [Ascender](ascender.md): the opposite, the part of a letter that rises above the short lowercase letters
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The descent is often called "descender" in a font file, so ask which one somebody means
+* [Baseline](baseline.md): the invisible line that letters are lined up on. The part of a letter below it is the descender
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase p is a character, and its shape in a font has a descender
+* [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 3, 4, 5, 7 and 9 usually have descenders
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A descender is a part of that shape
+* [x-height](x-height.md): the height of short lowercase letters, such as x. It is measured up from the baseline, and a descender goes down from it
+
+</details>
+
+<details>
+
+<summary>Backlinks: 20 pages that link to Descender</summary>
+
+**Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Figure styles](figure-styles.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+
+**Writing systems & script terms (5):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Vertical text](../../terms/vertical-text.md)
+
+**Design systems (2):** [Design system](../design-system.md) · [Text style](../design-systems/text-style.md)
+
+**Font terms (4):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [OS/2 and Windows metrics table (OpenType specification, Microsoft Learn)](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
 * Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 * Resource library: [Ascenders & descenders (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
 
-### Sources
+## Cited sources
 
 1. "A descender goes the other way: It’s a downward vertical stroke that extends below the baseline, such as the stem of a lowercase g or p" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
 2. "The lower-case g, j, p, q, and y are the most common characters with descenders" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
