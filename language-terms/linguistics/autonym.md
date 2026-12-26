@@ -47,11 +47,11 @@ An autonym is also called an endonym. A United Nations glossary uses that word f
 
 ### Why it matters in design systems
 
-An autonym, the name that people use for their own language, is a small part of a product that is offered in many languages. Zoom out, and it is connected to everything in a [design system](../../design-terms/design-system.md) that has to show the name of a language to a user, sort it or read it aloud. This matters most when the autonyms of several languages meet in one place, such as the language picker, the menu that changes the language of a website or an app.
+An autonym, the name that people use for their own language, is a small part of a product that is offered in many languages. Zoom out, and it is connected to everything in a [design system](../../design-terms/design-system.md) that has to show the name of a language to a user, sort it or read it aloud. This matters most when a product adds a language, and wherever the autonyms of several languages meet in one place, such as the language picker, the menu that changes the language of a website or an app.
 
 Somebody on a team might say, "The language picker is already built, so adding Japanese is just one more word in the list!"
 
-It's true that the autonym is one word and stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the name also brings the writing of its language into the picker.
+It's true that `日本語` is only one word in that list, and an autonym stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the name also brings the writing of its language into the picker.
 
 The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Those symbols decide whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
 
@@ -69,7 +69,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 | Do | Don't |
 | --- | --- |
-| In a language picker, show the autonym together with the name in the language of the page, which is its [exonym](exonym.md): `日本語 (Japanese)`. The W3C, which writes standards for the web, says that the exonym is not always necessary or desirable.<sup>14</sup> The language of the page itself needs only its autonym. | Show only the exonym, such as "French" for `français`.<sup>15</sup> Somebody who cannot read the page may not find their language. |
+| In a language picker, show the autonym together with the name in the language of the page, which is its [exonym](exonym.md): `日本語 (Japanese)`. The W3C, which writes standards for the web, says that the exonym is not always necessary or desirable.<sup>14</sup> The option for the page's own language needs only its autonym. | Show only the exonym, such as "French" for `français`.<sup>15</sup> Somebody who cannot read the page may not find their language. |
 | Translate only the exonym: `日本語 (Japanese)` on an English page becomes `日本語 (japani)` on a Finnish one. | Translate the autonym, or leave every exonym in English.<sup>16</sup> |
 | Give each autonym, but not the exonym beside it, its own language tag in the code, and set the direction of autonyms in Arabic or Hebrew.<sup>17</sup> Test the picker with a screen reader, software that reads the page aloud, because it may read the autonyms in a list of links as if they were in the language of the page.<sup>18</sup> | Let the autonyms take the language tag of the page. |
 | Choose a fallback font for each script that the autonyms use. | Check the autonyms only on your own device, which may have fonts that a reader's device does not. |
@@ -95,7 +95,7 @@ The language tag in the third row rests on a requirement. At Level AA, WCAG 2.2,
 <summary>To build a language picker: which languages and names does it show, and in what order? (6)</summary>
 
 * [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. A to Z cannot sort `Deutsch` and `日本語` in one list, so decide on the order and write it down
-* [Component](../../design-terms/component.md): a reusable piece of an interface, such as the picker itself. Leave room for the exonym beside each autonym, as in `日本語 (Japanese)`, because its length changes with the language of the page
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as the picker itself. Leave room for the exonym beside each autonym, as in `日本語 (Japanese)`, because the exonym's length changes with the language of the page
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Decide there how languages are named and sorted, so that every product has the same picker
 * [Exonym](exonym.md): the name that outsiders use. In a form that asks which languages somebody speaks, show the names in the language of the form. Show autonyms when people choose the language they want to read
 * [Language](language.md): what each option in the picker stands for. Start from the languages your readers use, because a list built from countries repeats some languages and leaves others out
@@ -121,7 +121,7 @@ The language tag in the third row rests on a requirement. At Level AA, WCAG 2.2,
 
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, asks at Level AA that software can tell the language of each phrase. One example from the W3C is a list of language names
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data, with autonyms for many languages. Take the names from it, and ask speakers when one is missing
-* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Give each name its own tag, so that a screen reader can change how it says the name. Test this, because support varies
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Give each autonym its own tag, so that a screen reader can change how it says that name. Test this, because support varies
 * [Source of truth](../../design-terms/source-of-truth.md): the place a team trusts for the current version of something. Keep the names there as data, so that nobody types them into a design by hand
 
 </details>
