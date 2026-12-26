@@ -13,8 +13,9 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `### Why it matters in design systems` | Every one |
 | `### Example` or `### Examples` | Only when it adds something the Definition does not show |
 | `### Also called` | Only when the term has another name |
-| `### Do and don't`, here, or `### In practice`, after Common mistake | Only when there is guidance to give. Which one is open; see below |
+| `### Do and don't` | Only when there is guidance to give |
 | `### Common mistake` | Only when there is a real one |
+| `### Future friendly approach to ...` | Only when Sam's current decision records hold a way of doing it; see below |
 | `***` | Every one |
 | `### Related terms and mentions` | Every one |
 | `### Further reading` | Every one |
@@ -31,31 +32,28 @@ Ascender needs only Definition, "Why it matters in design systems" and the closi
 - A fact about one script stays on that script's page. This page links there.
 - The page is `deep` when it has a Common mistake, and `core` when it does not.
 
-## Open: "Do and don't" or "In practice"
+## "Do and don't", not "In practice"
 
-Both do the same job: what to do about it.
-Both are written here as they are used on 2026-12-26, and neither has been chosen for typography.
-
-| | In practice | Do and don't |
-| --- | --- | --- |
-| Form | About three bullets, each with the action in bold and then the reason | A table with two columns, Do and Don't, and one piece of guidance in each row |
-| Where it goes | After Common mistake | Before Common mistake |
-| Used on | 65 pages: scripts, fonts, text, internationalization, and 8 typography pages | 20 linguistics pages |
-
-The two were compared on Line height on 2026-12-26, with ten small AI readers, five for each form.
-Out of 12 points, readers of the table found 11.4 on average and readers of the bullets found 10.8. Neither group said anything wrong.
+Line height, published on 2026-12-26, uses "Do and don't": a table with one piece of guidance in each row. The other pages follow it as they are reworked, and 7 still have "In practice".
+Sam, before the two were tested: "I'm fine with do and don't if they performed better on agent tests."
+Ten small AI readers, five for each form, found 11.4 of 12 points on average in the table and 10.8 in the bullets, and neither group said anything wrong.
 The gap is small, and the person counting knew which answer was which, so it is a hint and not proof.
-Sam, before the test: "I'm fine with do and don't if they performed better on agent tests."
 
-Line height is being rewritten with "Do and don't". When it is merged, update this section and the state below.
+## "Future friendly approach to ..."
+
+Sam, about Line height: "So the ways I do things today based on the ADRs you've read, thats what you can put in the future friendly approach to line height! It is how I work today. I like the table approach as well."
+
+- Write it from her newest accepted decision records, never from one moment in a workshop. The first draft on Line height did that, and it said the opposite of how she works.
+- A reviewer compares every piece of advice on the page, not only this section, with those records.
+- Using the section on other typography pages is Claude's reading of her words, so show her each one.
 
 ## State
 
 | | |
 | --- | --- |
 | State | Still changing. The opening, and what "Why it matters" holds, are settled |
-| Last changed | 2026-12-26: "Why it matters" no longer starts from a problem, because Sam said that a problem is a common mistake. Earlier the same day: "In typography, ...", the example at the top, and short bullets, because the example came too late and the text was hard to get into |
-| In the current shape | Ascender, Descender, apart from the first sentences of "Why it matters", which still start from a problem |
-| Older shape | All 17 open with "In typography", and 15 still need the rest: Baseline, Cap height, Figure styles, Kerning, Leading, Legibility, Letter spacing, Line height, Measure, Readability, Script (typeface), Small caps, Tracking, Vertical trim, x-height |
-| Open | "Do and don't" or "In practice", above. Whether these pages get "Future friendly approach to ..." where Sam has taught the topic: Claude recommends yes, and it is not decided |
+| Last changed | 2026-12-26: "Do and don't" was chosen, and Line height has the approach section. Earlier the same day: "Why it matters" no longer starts from a problem, because Sam said that a problem is a common mistake. Earlier the same day: "In typography, ...", the example at the top, and short bullets, because the example came too late and the text was hard to get into |
+| In the current shape | Line height. Ascender and Descender, apart from the first sentences of "Why it matters", which still start from a problem |
+| Older shape | All 17 open with "In typography", and 14 still need the rest: Baseline, Cap height, Figure styles, Kerning, Leading, Legibility, Letter spacing, Measure, Readability, Script (typeface), Small caps, Tracking, Vertical trim, x-height |
+| Open | Whether every typography page with a matching decision record gets "Future friendly approach to ...". Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |

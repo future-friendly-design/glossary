@@ -70,7 +70,7 @@ In typography, letter spacing is the design-tool and CSS control that adds or re
 
 #### Space between lines, and how long a line runs
 
-Leading is the typographer's word for the space between lines, and line height is the name design tools and CSS give the control for it. Vertical trim removes the space that line height leaves above and below the letters. Measure is the length of the line.
+Line height is how much space each line takes up, including the text. Leading is an older word, and it can mean only the extra space between the lines. Vertical trim removes the space that line height leaves above and below the letters. Measure is the length of the line.
 
 [**Leading**](leading.md)
 
@@ -78,7 +78,7 @@ In typography, leading is the distance from one line of text to the next, usuall
 
 [**Line height**](line-height.md)
 
-In typography, line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
+In typography, line height is how much space each line of text takes up, including the text itself.
 
 [**Vertical trim**](vertical-trim.md)
 
