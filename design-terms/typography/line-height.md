@@ -63,17 +63,13 @@ For scripts with tall marks, start higher than you would for English. Google's [
 | Test each language with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
 | Check headings as well as paragraphs, because their lines are often tighter. | Fix the paragraphs and stop there. |
 
-### Also called
-
-Figma: Line height · CSS, the code that styles web pages: `line-height`. Also line spacing.<sup>11</sup>
-
 ### Common mistake
 
-**Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>12</sup>
+**Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup>
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>13</sup> Raise the line height, and let buttons, rows and fields grow taller with their text.
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>12</sup> Raise the line height, and let buttons, rows and fields grow taller with their text.
 
-**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>14</sup> So check each text style again with the new font.
+**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>13</sup> So check each text style again with the new font.
 
 ### Future friendly approach to line height
 
@@ -96,6 +92,10 @@ To work out your own:
 If another way suits your team, use it.
 
 ***
+
+### Also called
+
+Figma: Line height · CSS, the code that styles web pages: `line-height`. Also line spacing.<sup>14</sup>
 
 ### Related terms and mentions
 
@@ -150,7 +150,7 @@ This page is part of [Typography](./).
 8. "extenders and combining marks reach well beyond the Latin ascenders and descenders, creating a need for larger line spacing" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
 9. "the ascenders and descenders of Arabic letters tend to travel further from the baseline that is usual in Latin script text" - Arabic, Modern Standard orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
 10. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-11. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
-12. "using a unitless value ensures that the line height will scale proportionately" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
-13. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
-14. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+11. "using a unitless value ensures that the line height will scale proportionately" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+12. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
+13. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+14. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
