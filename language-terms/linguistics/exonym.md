@@ -46,7 +46,7 @@ The name that people use for themselves is the [autonym](autonym.md). An autonym
 
 An exonym, the name that outsiders use for a language or a place, matters most when a product shows that name to somebody who does not speak the language. The name can be in a form, a translation tool, a search box or on a map. The reader needs the word they already know, so the right exonym depends on the language of the page.
 
-When the language of the page changes, every exonym on it changes too. In a translation tool, the label `日本語 (Japanese)` helps people who cannot read `日本語`.<sup>7</sup> The word in brackets is the exonym, and on a French page it becomes `japonais`.<sup>8</sup> The new word can be longer or shorter, which is called [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md), so the [component](../../design-terms/component.md) that holds the label needs room for each language of the product.
+When the language of the page changes, many exonyms on it change too. In a translation tool, the label `日本語 (Japanese)` helps people who cannot read `日本語`.<sup>7</sup> The word in brackets is the exonym, and on a French page it becomes `japonais`.<sup>8</sup> The new word is often longer or shorter (see [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)), so the [component](../../design-terms/component.md) that holds the label needs room for each language of the product.
 
 Search depends on the same names. People may type "German", `allemand` or `Deutsch`, the [autonym](autonym.md) that its own speakers use, and all three have to lead to one language.
 
@@ -56,10 +56,10 @@ An exonym can also go out of date, when the people it names want another name. T
 
 | Do | Don't |
 | --- | --- |
-| In a form that asks about languages, show the name of each one in the language of the page. Japanese is "Japanese" on an English page and `japonais` on a French one. Both words are exonyms. | Leave the exonyms in English on every page, or use the same list for the picker that changes the language of the page. People need the autonym there. |
+| In a form that asks about languages, show the name of each one in the language of the page. Japanese is "Japanese" on an English page and `japonais` on a French one. Both words are exonyms. | Leave the exonyms in English on every page. |
 | Let search find a language by its autonym and by its exonyms. | Show "no results" because somebody typed an exonym from another language. |
 | Ask which name a community prefers, because some exonyms are offensive to the people they name.<sup>12</sup> Write the answer in your [documentation](../../design-terms/design-systems/documentation.md), with the date and who told you. | Assume that a name in a standard is the preferred one. SIL, which looks after ISO 639-3, says that its reference names do not imply this.<sup>13</sup> |
-| Check your list of exonyms again when the data it came from has a new version. | Copy the list once and never look at it again. |
+| Update an exonym when the community changes it, even if your data source has not. | Copy the list once and never look at it again. |
 | Use a code as the ID for a language in your data. | Use an exonym as the ID, because the name can change. |
 
 All of this is advice, not a requirement of a standard.

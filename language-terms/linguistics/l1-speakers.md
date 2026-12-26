@@ -65,7 +65,7 @@ This table is advice, not a requirement from a standard.
 | --- | --- |
 | Write down whether a number counts L1 speakers (first language), L2 speakers (a language learned later) or both, with its source and its year. Keep that note in your [documentation](../../design-terms/design-systems/documentation.md). | Quote a "number of speakers" on its own, or compare two numbers that count different people. |
 | Let people give more than one first language. | Build a form that expects everybody to have one L1. |
-| Ask people who read the language as their L1 to check translated text on the finished screen. | Treat a translation as finished when no L1 speaker has seen it in place. |
+| Ask people who read the language as their L1 to check translated text on the finished screen. | Treat a translation as finished when no L1 reader has seen it in place. |
 
 ### Common mistake
 

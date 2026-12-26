@@ -60,14 +60,13 @@ L2 speakers can also change which languages a team supports. Swahili has more L2
 
 ### Do and don't
 
-WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, has three levels of requirements. Level A is the most basic, AA asks for more, and AAA is the strictest. Anything in the table without a level is advice.
+WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, has three levels of requirements. This table uses AA and the strictest one, AAA. Anything in the table without a level is advice.
 
 | Do | Don't |
 | --- | --- |
-| Use literal words, because an L2 speaker may know only one meaning of a word. If you need an idiom (a phrase whose meaning is not in its words) or a specialist term, explain it. WCAG requires a way to find the meaning at Level AAA.<sup>9</sup> | Use jokes, idioms or cultural references in a label, an error message or an instruction. |
+| Use literal words, because an L2 speaker may read an idiom word by word. If you need one (a phrase whose meaning is not in its words) or a specialist term, explain it. WCAG requires a way to find the meaning at Level AAA.<sup>9</sup> | Use jokes, idioms or cultural references in a label, an error message or an instruction. |
 | Keep words as real text, so that L2 speakers can copy them into a translation tool. WCAG requires text instead of images of text at Level AA, with a few exceptions.<sup>10</sup> | Put a heading, a price or an instruction inside a picture. |
 | Write for a person with up to nine years of school. If the text has to be harder, WCAG requires extra help or a simpler version at Level AAA.<sup>11</sup><sup>12</sup> | Treat simple wording as a replacement for [localization](../../programming-terms/internationalization-and-localization/localization.md). L2 speakers may still need the text in their own language. |
-| Test the words with L2 speakers, on the real screen. | Ask only people who grew up with the language whether the words are clear. |
 
 Plain wording can also be a rule of its own, as it is for the Government of Canada's web content.<sup>13</sup>
 
