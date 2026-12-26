@@ -241,7 +241,7 @@ def check(files):
                 link_backs.append(f"{p}: add {q} to {'a group in ' if p in newer else ''}its own "
                                   "\"Related terms and mentions\", because it links there")
     if newer:
-        site = backlinks.Site({p: body[p] for p in entries}, body.get("SUMMARY.md", ""))
+        site = backlinks.Site({p: text[p] for p in entries}, body.get("SUMMARY.md", ""))
         for p in newer:
             link_backs += site.problems(p)
 
