@@ -90,7 +90,7 @@ These terms help with the next question you may have:
 
 * **To understand the level of risk** (are children still learning the language?): [UNESCO endangerment scale](unesco-endangerment-scale.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [L1 speakers](l1-speakers.md)
 * **To make the language work on a device** (can it be stored, shown and typed?): [Unicode](../../programming-terms/text-in-software/unicode.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
-* **To see who works on support for devices** (who is working on this?): [SILICON](silicon.md)
+* **To see who works on support for devices** (is there a project for languages like this one?): [SILICON](silicon.md)
 * **To plan for a language that is signed** (is text enough?): [Sign language](sign-language.md)
 * **To show its name** (what does its community call it?): [Autonym](autonym.md)
 
