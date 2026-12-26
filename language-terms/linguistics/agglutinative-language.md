@@ -5,9 +5,9 @@ aliases: []
 level: intermediate
 depth: deep
 summary: >-
-  An agglutinative language builds words by adding small parts one after
-  another, and each part usually has one meaning, such as "more than one" or
-  "my".
+  An agglutinative language is a language that builds words by adding small
+  parts one after another, and each part usually has one meaning, such as
+  "more than one" or "my".
 related:
   - language
   - orthography
@@ -35,11 +35,11 @@ tags:
 
 ## Definition
 
-An agglutinative language builds words by adding small parts one after another, and each part usually has one meaning, such as "more than one" or "my".<sup>1</sup>
+An agglutinative language is a language that builds words by adding small parts one after another, and each part usually has one meaning, such as "more than one" or "my".<sup>1</sup>
 
-Turkish is a standard example.<sup>2</sup> In Turkish, `ev` means "house". Add `ler`, which means more than one, and `im`, which means "my", and the result is one word, `evlerim`, "my houses".<sup>3</sup> Linguists call the smallest parts that carry meaning morphemes. Finnish is also grouped with the agglutinative [languages](language.md),<sup>4</sup> and some scholars place Swahili there too.<sup>5</sup>
+Turkish is a standard example.<sup>2</sup> In Turkish, `ev` means "house". Add `ler`, which means more than one, and `im`, which means "my", and the result is one word, `evlerim`, "my houses".<sup>3</sup> Linguists call the smallest parts that carry meaning morphemes. Finnish is also grouped with the agglutinative [languages](language.md).<sup>4</sup>
 
-Other languages build words in other ways. In a fusional language, one ending can hold several meanings at once. The `ó` in Spanish `habló` says that he or she spoke, and that it was in the past.<sup>6</sup> In an isolating language, such as Vietnamese, almost every word is a single part.<sup>7</sup> These types are a rough guide, because one language can show features of several.<sup>8</sup>
+Other languages build words in other ways. In a fusional language, one ending can hold several meanings at once. The `ó` in Spanish `habló` says that he or she spoke, and that it was in the past.<sup>5</sup> In an isolating language, such as Vietnamese, words do not change to show grammar. Separate words do that,<sup>6</sup> though many words join two parts.<sup>7</sup> These types are a rough guide, because one language can show features of several.<sup>8</sup>
 
 ### Why it matters in design systems
 
@@ -83,9 +83,9 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 2. "canonically exemplified by Chinese (isolating), Turkish (agglutinative), Latin (fusional)" - Fusion of Selected Inflectional Formatives, Balthasar Bickel and Johanna Nichols, World Atlas of Language Structures Online [https://wals.info/chapter/20](https://wals.info/chapter/20)
 3. "evlerim [ev-ler-im] my houses" - Turkish Motion Toward (dative) Suffix, course notes, Ankara University [https://acikders.ankara.edu.tr/mod/resource/view.php?id=97374](https://acikders.ankara.edu.tr/mod/resource/view.php?id=97374)
 4. "Agglutinative Languages : Turkish, Finnish" - Morphology, Eşref Adalı, Istanbul Technical University [https://web.itu.edu.tr/adali/wp-content/uploads/2021/10/C-IV-Morphology.pdf](https://web.itu.edu.tr/adali/wp-content/uploads/2021/10/C-IV-Morphology.pdf)
-5. "Few Kiswahili scholars have classified Kiswahili morphologically as agglutinative." - A Morphological Classification of Kiswahili, Susan C. Choge, Kiswahili, University of Dar es Salaam [https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278](https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278)
-6. "simultaneously codes indicative mode, third person, singular, past tense, and perfective aspect" - Fusional Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/fusional-language](https://glossary.sil.org/term/fusional-language)
-7. "An isolating language is a language in which almost every word consists of a single morpheme." and "Examples (Vietnamese)" - Isolating Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/isolating-language](https://glossary.sil.org/term/isolating-language)
+5. "simultaneously codes indicative mode, third person, singular, past tense, and perfective aspect" - Fusional Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/fusional-language](https://glossary.sil.org/term/fusional-language)
+6. "An isolating language is a language in which almost every word consists of a single morpheme." and "Examples (Vietnamese) khi tôi dên nhà ban tôi, chúng tôi bát dâu làm bài. when I come house friend I Plural I begin do lesson" - Isolating Language, SIL Glossary of Linguistic Terms [https://glossary.sil.org/term/isolating-language](https://glossary.sil.org/term/isolating-language)
+7. "Vietnamese is an isolating language with rich productive compounding" - Telling Compounds and Phrases Apart in Vietnamese, Sandrien van Ommen and others, Taiwan Journal of Linguistics, 2025 [https://iris.unive.it/retrieve/ec617dd8-b5cb-45e6-ac28-0cde852f7384/Phan-Duffield-2025-Further%20advances%20in%20Vietnamese%20Linguistics.pdf](https://iris.unive.it/retrieve/ec617dd8-b5cb-45e6-ac28-0cde852f7384/Phan-Duffield-2025-Further%20advances%20in%20Vietnamese%20Linguistics.pdf)
 8. "One language could exhibit morphological characteristics that cut across" - A Morphological Classification of Kiswahili, Susan C. Choge, Kiswahili, University of Dar es Salaam [https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278](https://journals.udsm.ac.tz/index.php/kiswahili/article/view/1377/1278)
 9. "the German may not wrap automatically, and may pose a challenge for your layout" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
 10. "only automatically hyphenate text for which the content language is known and for which it has an appropriate hyphenation resource" and "Words may be broken at hyphenation opportunities determined automatically by a language-appropriate hyphenation resource" - CSS Text Module Level 3, W3C [https://www.w3.org/TR/css-text-3/](https://www.w3.org/TR/css-text-3/)
