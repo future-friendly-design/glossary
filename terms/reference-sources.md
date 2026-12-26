@@ -38,6 +38,7 @@ Decisions about [language](../language-terms/linguistics/language.md) support ar
 A guided tour of the reference sources in this glossary, grouped by what they answer:
 
 * **Language catalogues:** [Ethnologue](../language-terms/linguistics/ethnologue.md), [Glottolog](../language-terms/linguistics/glottolog.md), [UNESCO Atlas of the World's Languages in Danger](../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md)
+* **Language support in software:** [SILICON](../language-terms/linguistics/silicon.md)
 * **The character standard:** [Unicode Standard](../programming-terms/text-in-software/unicode-standard.md)
 * **Multilingual font projects:** [Noto fonts](../programming-terms/fonts/noto-fonts.md), [SIL fonts](../programming-terms/fonts/sil.md)
 

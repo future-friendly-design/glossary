@@ -67,7 +67,7 @@ Respelling a word in a hidden label so that a screen reader says it correctly. A
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Language](language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
+[Accessibility](../../design-terms/design-systems/accessibility.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Language](language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
 
 ### Further reading
 

@@ -101,7 +101,7 @@ To keep it useful, try this. If another way suits your team, use it.
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Handoff](handoff.md) · [Scoping](scoping.md) · [Source of truth](../source-of-truth.md) · [Token description](../design-tokens/token-description.md) · [Versioning](versioning.md) · [Design systems](./)
+[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Handoff](handoff.md) · [L1 speakers](../../language-terms/linguistics/l1-speakers.md) · [Scoping](scoping.md) · [Source of truth](../source-of-truth.md) · [Token description](../design-tokens/token-description.md) · [UNESCO Atlas of the World's Languages in Danger](../../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 
