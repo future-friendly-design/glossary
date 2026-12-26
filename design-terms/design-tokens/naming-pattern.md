@@ -24,7 +24,7 @@ contrasts_with:
   - syntax
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,6 +46,8 @@ A naming pattern is the structural template that defines how different parts com
 A template is a shape you fill in, and here each place in it is for one kind of information, such as the [component](../component.md) or its state. It is one of the three sets of rules in a [naming convention](naming-convention.md), and a complete name, such as a [token name](token-name.md), needs all three. The [controlled vocabulary](controlled-vocabulary.md) defines which words to use and what they mean, and the [syntax](syntax.md) defines how it's formatted.
 
 A naming pattern is often written with each part in curly brackets, to show that a word goes there. The pattern `{component}.{element}` could give you `button.label`. Curly brackets have another job inside a token file, where they refer to another token. [Syntax](syntax.md) shows that one.
+
+Two words help you talk about a name and its pattern. Position is where a word sits in the naming pattern, such as first or last. A segment is the section of a token name we are referring to, between the dots. In `button.label`, `button` is the segment in the first position and `label` is the one in the last. One part of a pattern can fill more than one segment, as in `neutral.strong`, where two words describe one version of a button. Some teams use another [separator](separator.md), such as a hyphen, in place of the dots.
 
 ### Why it matters in design systems
 
@@ -69,7 +71,7 @@ There is no single order that everyone uses.<sup>1</sup> What matters is that yo
 
 ### Also called
 
-Naming template, or token naming template,<sup>7</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>8</sup> so you may hear "level" for what this page calls a part. Some people say position for the place in the pattern, and segment for the word that fills it.
+Naming template, or token naming template,<sup>7</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>8</sup> so you may hear "level" for what this page calls a part.
 
 The word "pattern" alone usually means something else in a design system. It is a way of putting components together to solve a problem.
 
@@ -110,7 +112,7 @@ To make your own, try this.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Condition](../design-systems/condition.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
+[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Condition](../design-systems/condition.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
 
 ### Further reading
 
