@@ -25,8 +25,7 @@ A person, or an AI agent connected to the glossary, starts with a real problem, 
 They can follow the reasons from page to page until they know what to decide, so that the written text works properly.
 
 It is written for beginners.
-A designer or developer may be new to linguistics, and someone who knows a language well may be new to design systems.
-The glossary will cover all of design systems, and the same promise holds for every section.
+The glossary is built to grow beyond language and writing, and the same aim holds for every section.
 
 ## It is a system, not a list
 
@@ -49,7 +48,7 @@ That is why each round looks back as well as forward.
 
 ## The loop for every round of work
 
-Record [0031](../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md) has the decision behind steps 2 to 4.
+Record [0031](../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md) has Sam's decision behind steps 2 to 4; how those steps are done is Claude's choice.
 Running a test question before and after is proposed.
 
 1. **Ask.** Give the section's test question to a fresh agent that may use only the glossary. Note where it gets stuck.
@@ -74,8 +73,8 @@ Proposed: try a new shape on one or two real pages first, and settle it before c
 | Standard term | Definition, Why it matters in design systems, then Example, Also called, Common mistake and In practice where they add something | [code-point](../programming-terms/text-in-software/code-point.md) | Settled |
 | One script | Definition, profile table, rules table, In practice. A guide to setting the script up in a design system | [armenian-script](../language-terms/writing-systems-and-scripts/armenian-script.md) | Settled |
 | A family of scripts | Definition, what the members share, a table of members, In practice | [brahmic-scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
-| Sam's own subjects: design tokens, design systems, systems thinking | Definition and Why it matters in design systems hold for any team. Then "How teams do it" where teams differ, Common mistake if there is one, and "Future friendly approach to ..." | [naming-convention](../design-terms/design-tokens/naming-convention.md) | Settled, [record 0028](../adr-decisions/0028-our-own-approach-has-its-own-section.md) |
-| Typography term | "In typography, ...", the clearest example straight after, then short bullets on why it matters. Other sections only when they add something new | [ascender](../design-terms/typography/ascender.md) | Being settled |
+| Sam's own subjects: design tokens, design systems, systems thinking | Definition and Why it matters in design systems hold for any team. Then "How teams do it" where teams differ, Also called, Common mistake if there is one, and "Future friendly approach to ..." | [naming-convention](../design-terms/design-tokens/naming-convention.md) | Settled, [record 0028](../adr-decisions/0028-our-own-approach-has-its-own-section.md) |
+| Typography term | "In typography, ...", the clearest example straight after, then short bullets on why it matters. Other sections only when they add something new | [ascender](../design-terms/typography/ascender.md) | Settled on 2026-12-26; the older entries are still being changed to match |
 
 A page about one script has no "Why it matters in design systems" section, so its rules table is where a script fact points to a design decision (proposed).
 
@@ -107,13 +106,15 @@ One run shows where things break. It is not a score.
 
 **What the first question has shown so far (2026-12-26, one run each):**
 
-| | Before | After the first change to the Thai page |
-| -- | -- | -- |
-| Does the Thai page lead to Line height? | No | Yes |
-| Does the Latin script page lead there, for Vietnamese? | No | Not changed yet, so no |
-| Pages opened | 23 in full, and parts of 8 more | 23, of which 19 in full, and about a dozen more seen in search results |
+| | Before | After the first change to the Thai page | After Line height rows on both pages |
+| -- | -- | -- | -- |
+| Does the Thai page lead to Line height? | No | Yes | Yes |
+| Does the Latin script page lead there, for Vietnamese? | No | No | Yes |
 
-The path from Thai is clearer, but the whole answer still takes about as many pages.
+Each run still opened more than 20 pages.
+The runs did not count pages read in part the same way, so compare whether the pages lead there, not the page counts.
+
+Still missing in all three runs: a page that starts from "my text is cut off", the height measurements stored in a font, a line height for one language followed from token to design tool to code, a way to choose a starting value, and a page about Vietnamese.
 
 ## Always true
 
