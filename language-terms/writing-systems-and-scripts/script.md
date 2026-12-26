@@ -30,6 +30,8 @@ further_reading:
   - title: 'Material Design 3: Bidirectionality (RTL)'
     url: https://m3.material.io/foundations/layout/bidirectionality-rtl
     type: resource
+contrasts_with:
+  - script-typeface
 license: CC-BY-4.0
 tags:
   - writing-systems-scripts

@@ -4,9 +4,7 @@ slug: baseline
 aliases: []
 level: foundational
 depth: core
-summary: >-
-  In typography, the baseline refers to an invisible line that aligns glyphs
-  that are placed together to form words.
+summary: In typography, the baseline refers to an invisible line that aligns glyphs that are placed together in a line of text.
 related:
   - cap-height
   - x-height
@@ -17,9 +15,10 @@ related:
   - vertical-trim
   - hanging-baseline
   - script-rules
+  - typography
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-30T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -29,6 +28,7 @@ further_reading:
   - title: Baseline (Google Fonts Knowledge)
     url: https://fonts.google.com/knowledge/glossary/baseline
     type: resource
+child_of: typography
 license: CC-BY-4.0
 tags:
   - typography
@@ -40,7 +40,7 @@ tags:
 
 ## Definition
 
-In typography, the baseline refers to an invisible line that aligns glyphs that are placed together to form words. For example, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the bottoms of the letters "o," "n," and "m" rest on top of the alphabetic baseline, while the tail of "g" (known as the [descender](descender.md)) drops below it.
+In [typography](../../terms/typography.md), the baseline refers to an invisible line that aligns glyphs that are placed together in a line of text. For example, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the bottoms of the letters "o," "n," and "m" rest on top of the alphabetic baseline, while the tail of "g" (known as the [descender](descender.md)) drops below it.
 
 However, not every [script](../../language-terms/writing-systems-and-scripts/script.md) sits its [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) on top of a baseline. The line a script aligns to depends on the script, and there are several baseline types. While this glossary doesn't cover every script, here are some you may want to explore. Select a linked term to open its glossary page:
 
@@ -53,7 +53,7 @@ However, not every [script](../../language-terms/writing-systems-and-scripts/scr
 
 ### Why it matters in design systems
 
-At the script level of the [design system](../design-system.md), the position of symbols along its baseline is defined by the [script rules](../../language-terms/writing-systems-and-scripts/script-rules.md). When we zoom into the [typography](../../terms/typography.md) part of the system, the baseline determines many sizing properties and glyph alignment defined within the font styling design decisions.
+At the script level of the [design system](../design-system.md), the position of symbols along its baseline is defined by the [script rules](../../language-terms/writing-systems-and-scripts/script-rules.md). When we zoom into the typography part of the system, the baseline determines many sizing properties and glyph alignment defined within the font styling design decisions.
 
 Recall that in the Latin script, the symbols are aligned horizontally. Most of the symbols sit on top of the baseline, with descenders dropping below the baseline. This allows words like `script` to appear horizontally aligned along the baseline, even though the tail of the `p` drops below it. In longform text, the next row of text is placed below.
 

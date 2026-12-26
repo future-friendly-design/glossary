@@ -5,14 +5,15 @@ aliases:
   - small capitals
 level: intermediate
 depth: deep
-summary: Small caps are uppercase letter shapes drawn at roughly the height of lowercase letters.
+summary: In typography, small caps are glyphs shaped like capital letters and designed to blend with lowercase text, usually a little taller than the x-height.
 related:
   - figure-styles
   - x-height
   - faux-bold
+  - typeface
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -22,6 +23,7 @@ further_reading:
   - title: Small caps (Butterick's Practical Typography)
     url: https://practicaltypography.com/small-caps.html
     type: authority
+child_of: typeface
 license: CC-BY-4.0
 tags:
   - typography
@@ -31,11 +33,11 @@ tags:
 
 ## Definition
 
-Small caps are uppercase letter shapes drawn at roughly the height of lowercase letters.<sup>1</sup>
+In [typography](../../terms/typography.md), small caps are glyphs shaped like capital letters and designed to blend with lowercase text, usually a little taller than the x-height.<sup>1</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), and the [x-height](x-height.md) is the height of short lowercase letters such as x.
 
 Small caps are one of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.<sup>2</sup>
 
-They belong to [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have two letter cases, which means each letter has a capital form and a small form. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) scripts are four of them.<sup>3</sup> In a [font](../../programming-terms/fonts/font.md), real small caps are a set of [glyphs](../../programming-terms/fonts/glyph.md) of their own, which are the shapes the font holds for each [character](../../programming-terms/text-in-software/character.md). They are not capitals made smaller. They are usually a little taller than the lowercase letters,<sup>4</sup> whose height is called the [x-height](x-height.md).
+They belong to [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have two letter cases, which means each letter has a capital form and a small form. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) scripts are four of them.<sup>3</sup> In a font, real small caps are a set of glyphs of their own. They are not capitals made smaller. Some fonts also hold petite caps, a separate set that is shorter than the small caps.<sup>4</sup>
 
 ### Why it matters in design systems
 
@@ -71,7 +73,7 @@ Nothing warns you when it happens. The text still looks like small caps at a gla
 ### In practice
 
 * **Check that the font holds small caps before you design with them.** In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>21</sup> so a font without small caps shows ordinary letters and the gap is easy to see.
-* **Give small caps a text [style](../design-systems/style.md) of their own, with extra letter spacing.** Butterick's Practical Typography, a style guide for [typography](../../terms/typography.md), gives two rules. Never use the small-cap formatting box in a word processor,<sup>22</sup> and treat small caps like text in all capitals by adding [letter spacing](letter-spacing.md),<sup>23</sup> which the guide sets in CSS at 0.05em to 0.12em, or 5 to 12 percent of the font size.<sup>24</sup> Both are that guide's advice, not a standard.
+* **Give small caps a text [style](../design-systems/style.md) of their own, with extra letter spacing.** Butterick's Practical Typography, a style guide for typography, gives two rules. Never use the small-cap formatting box in a word processor,<sup>22</sup> and treat small caps like text in all capitals by adding [letter spacing](letter-spacing.md),<sup>23</sup> which the guide sets in CSS at 0.05em to 0.12em, or 5 to 12 percent of the font size.<sup>24</sup> Both are that guide's advice, not a standard.
 * **Keep the features when a web font is made smaller.** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) makes a smaller copy of a font file by removing what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and `smcp` and `c2sc` are not on it.<sup>25</sup> Ask for them by name, or the browser will fall back to fakes.
 
 ***
@@ -87,10 +89,10 @@ Nothing warns you when it happens. The text still looks like small caps at a gla
 
 ### Sources
 
-1. "Small-caps glyphs typically use the form of uppercase letters but are reduced to the size of lowercase letters" - CSS Fonts Module Level 4, W3C Working Draft, 6.6 Capitalization: the font-variant-caps property [https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop](https://www.w3.org/TR/css-fonts-4/#font-variant-caps-prop)
+1. "Small caps are short capital letters designed to blend with lowercase text. They're usually slightly taller than lowercase letters" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
 2. "A typeface (or font family) is a design of letters, numbers and other symbols, to be used in printing or for electronic display" - Glossary: Font family/Family/Typeface, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
 3. 'smcp': "Script/language sensitivity: Used for bicameral scripts (i.e. those with case differences), such as Latin, Greek, Cyrillic, and Armenian" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-4. "Small caps are short capital letters designed to blend with lowercase text. They're usually slightly taller than lowercase letters" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
+4. 'pcap': "Some fonts contain an additional size of capital letters, shorter than the regular smallcaps and whimsically referred to as petite caps" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
 5. 'c2sc': "It is generally used for words which would otherwise be set in all caps, such as acronyms, but which are desired in small-cap form to avoid disrupting the flow of text" - Registered features, a-e, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ae](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae)
 6. "The color and height of real small caps have been calibrated to blend well with the normal uppercase and lowercase letters" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
 7. 'smcp': "This feature turns glyphs for lowercase characters into small capitals" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)

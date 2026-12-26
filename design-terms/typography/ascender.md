@@ -42,7 +42,7 @@ In [typography](../../terms/typography.md), an ascender is the part of a [glyph]
 
 Look at the word `bold`. The `b`, the `l` and the `d` each have a tall stroke that rises above the `o`. The part of each stroke above the `o` is an ascender.
 
-The `o` in `bold` reaches about the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters rest on.
+The `o` in `bold` reaches about the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters are lined up on.
 
 The word is mostly used for lowercase letters.<sup>2</sup> Capital letters have a measurement of their own, the [cap height](cap-height.md). Digits can have ascenders too. Some fonts hold digits that are designed to look like lowercase letters, a [figure style](figure-styles.md) called oldstyle, and in most typefaces the oldstyle 6 and 8 have ascenders.<sup>3</sup>
 
