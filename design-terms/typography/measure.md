@@ -33,13 +33,13 @@ In [typography](../../terms/typography.md), measure is the length of a line of t
 
 ### Why it matters in design systems
 
-Measure connects the width of a layout to how easily a person can read the text in it. Pay the most attention to it when a column gets wider, when the typeface changes, and when the product adds a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
+The width of a layout decides the measure, and the measure decides how easily a person can read the text. It matters most when a column gets wider, when the typeface changes, and when the product adds a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
 
 Open an article on a wide screen with the window at full size. If the text runs from edge to edge, you reach the end of a line and have trouble finding the start of the next one.<sup>4</sup> Nobody changed the text. The layout got wider, so the lines got longer, and reading got harder.
 
-The [typeface](../../programming-terms/fonts/typeface.md) moves it too. Its letters can be wider or narrower at the same font size, so the same column holds a different number of characters. When the typeface changes, the width has to be worked out again.
+The [typeface](../../programming-terms/fonts/typeface.md) changes the measure too. Its letters can be wider or narrower at the same font size, so the same column holds a different number of characters. When the typeface changes, the width has to be worked out again.
 
-The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so their limit is half.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowels and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the letters,<sup>6</sup> so they add to the count and not to the length of the line.
+The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowels and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the letters,<sup>6</sup> so they add to the count and not to the length of the line.
 
 So a measure is a number plus the script it was counted in. These are the numbers people quote, and they are not all the same kind of statement:
 
@@ -66,8 +66,8 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 | --- | --- |
 | Give paragraphs a maximum width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Put that limit on a whole page or column, on headings or on code. |
 | Save the width in `rem`, a unit that follows the text size a reader has set in the browser.<sup>12</sup> | Save it in pixels. When a reader makes the text larger, fewer characters fit. A line that held about 66 characters at 12px holds about 50 at 16px.<sup>13</sup> |
-| Longer lines usually need more space between them, so that the eye finds the next line.<sup>14</sup> | Make a column wider and keep the old line height without looking at the text again. |
-| Set a limit for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>15</sup> Treat that as the outer limit. | Count in English and use the number for every script. |
+| Give longer lines more space between them when they need it, as they usually do, so that the eye finds the next line.<sup>14</sup> | Make a column wider and keep the old line height without looking at the text again. |
+| Set a measure for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>15</sup> Treat that as the outer limit. | Count in English and use the number for every script. |
 
 ### Common mistake
 
