@@ -58,13 +58,13 @@ Here is a sentence of 78 characters, counting spaces.
 
 > Large text that's as dependable as your morning coffee, balanced and readable.
 
-Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. That is inside the 45 to 90 range and under the 80 in the accessibility requirement. A sentence of a known length works as a ruler in any tool, with no character counter needed. Set it in the font and the size you use, in the heaviest weight that your paragraphs use, because another font makes the same sentence wider or narrower.
+Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. That is inside the 45 to 90 range and under the 80 in the accessibility requirement. A sentence of a known length works as a ruler in any tool, with no character counter needed. Set it in the font and the size you use, because another font makes the same sentence wider or narrower.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Give paragraphs a maximum measure, as a width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Put that limit on a whole page or column, on headings or on code. |
+| Give paragraphs a maximum measure, as a width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Let a wide column decide how long the lines get. |
 | Save the width in `rem`, a unit that follows the text size a reader has set in the browser.<sup>12</sup> | Save it in pixels. When a reader makes the text larger, fewer characters fit. A line that held about 66 characters at 12px holds about 50 at 16px.<sup>13</sup> |
 | Give longer lines more space between them when they need it, as they usually do, so that the eye finds the next line.<sup>14</sup> | Make a column wider and keep the old line height without looking at the text again. |
 | Set a measure for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>15</sup> Treat that as the outer limit. | Count in English and use the number for every script. |
