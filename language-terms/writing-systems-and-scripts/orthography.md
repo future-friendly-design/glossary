@@ -138,7 +138,7 @@ So orthography forks into two layers that must not be mixed. The words a person 
 <summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Showing the script is not enough, because spelling and punctuation have to be right for each language
-* [Design token](../../design-terms/design-token.md): saves one design decision. Its type can be `color`, and that spelling stays the same in every language
+* [Design token](../../design-terms/design-token.md): saves one design decision. Spelling rules do not apply to its code: a type is written `color` in every language, also where the word is "colour"
 * [Token name](../../design-terms/design-tokens/token-name.md): what people and code use to ask for a design token. Do not change its spelling to match the language of the page
 
 </details>

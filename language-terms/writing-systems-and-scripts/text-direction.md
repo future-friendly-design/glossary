@@ -143,7 +143,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 <summary>To set the direction: which way does the text run, and what if two directions meet? (9)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left, but an arrow for "next" has to flip and the fast-forward button of a media player does not. Decide icon by icon
-* [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate anything a user types, so that it cannot change the order of the text around it
+* [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate anything a user types (set it apart in the code), so that it cannot change the order of the text around it
 * [CJK](cjk.md): a name for Chinese, Japanese and Korean writing together. It usually runs in horizontal lines, but traditional text can need columns, so ask your readers
 * [Cyrillic script](cyrillic.md): runs left to right, like Latin. Serbian can be written in either script, and the layout does not have to change between them
 * [Devanagari script](devanagari.md): runs left to right, but do not treat it like Latin. Its symbols hang from a line at the top and need shaping to look right
@@ -191,7 +191,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (3)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Letters have a direction of their own, but a comma or a space takes its place from the direction set for the text
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A letter brings its own direction, but a space or a comma follows the direction that is set for the text, so set it
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. It is a separate job from direction, so finishing one does not finish the other
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It gives the steps for ordering a line with two directions, and the software follows them
 

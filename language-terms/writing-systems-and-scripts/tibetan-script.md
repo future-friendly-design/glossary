@@ -136,7 +136,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A Tibetan consonant has a different form when it goes below another one, so test whole stacks, not single consonants
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Serif Tibetan for Tibetan text
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the instructions for building Tibetan stacks, so check
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The ones to look for in Tibetan build the stacks, and place vowel marks above and below them
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. For Tibetan, a font needs the instructions that build the stacks, so check that yours has them
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Tibetan text
 
 </details>
