@@ -67,7 +67,7 @@ Type designers call these and similar measurements vertical metrics.<sup>7</sup>
 
 ### Related terms and mentions
 
-[Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Character](../text-in-software/character.md) · [Descender](../../design-terms/typography/descender.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Glyph](glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Typeface](typeface.md) · [Font terms](./)
+[Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Character](../text-in-software/character.md) · [Descender](../../design-terms/typography/descender.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Glyph](glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Leading](../../design-terms/typography/leading.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Typeface](typeface.md) · [Font terms](./)
 
 ### Further reading
 
