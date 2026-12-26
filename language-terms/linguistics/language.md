@@ -107,7 +107,7 @@ Start from the languages your readers use. Then add a region where the words or 
 
 ### Languages in this glossary so far
 
-This glossary has no page for a single language yet. It explains how to work with a language on the page for its [script](../writing-systems-and-scripts/script.md). The table lists the languages those pages name, and it will grow as pages are added. It does not list every language that uses a script, or every script that a language can use. Select a script to read its page.
+The languages that the glossary's [script](../writing-systems-and-scripts/script.md) pages name are listed below; the list grows as new scripts are added. Many more languages use these scripts, and some languages here can also be written in others. Select a linked term to navigate to its glossary page.
 
 | Language | Script | Text direction |
 | --- | --- | --- |
