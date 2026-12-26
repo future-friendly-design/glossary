@@ -68,7 +68,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 <summary>To see where it fits: what is it part of, and what kinds are there? (4)</summary>
 
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A diacritic is one kind of mark
-* [Script](script.md): a set of symbols, marks and rules for writing. A diacritic is added to a symbol in a script, and does not stand on its own
+* [Script](script.md): a set of symbols, marks and rules for writing. Languages that share a script can need different diacritics: Vietnamese can put two on the same vowel, where French puts one
 * [Symbol](symbol.md): one visual element of a script. A diacritic is added to one, such as the `c` in `façade`
 * [Tone mark](tone-mark.md): a diacritic that shows the tone of a syllable. In some languages, a different tone makes a different word
 
@@ -87,11 +87,11 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <summary>To store and search text: how is it saved, and will it match? (5)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores and counts. The `é` in `café` can be saved as one character or as two
-* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. `é` can be saved as a plain `e` followed by a combining mark
-* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form, so that `café` saved in one way matches `café` saved in the other
-* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with the accent already built in. `é` can be saved this way, or as a plain `e` and a combining mark
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It describes both ways to save a letter with a diacritic
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software counts. The `é` in `café` can count as one or as two, which matters when a field has a length limit
+* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. In `é`, the accent can be saved as a character of its own, after a plain `e`
+* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form. Without it, a search for `café` can miss a `café` that was saved in a different way
+* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with the accent already built in, so `é` counts as one. It looks the same on screen as an `e` with a separate accent
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It allows more than one way to save the same accented letter, so two that look alike may not match
 
 </details>
 

@@ -80,11 +80,11 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Phoneme</summary>
+<summary>Backlinks: 11 pages that link to Phoneme</summary>
 
 **Language & linguistic terms (2):** [Dialect](dialect.md) · [Sign language](sign-language.md)
 
-**Writing systems & script terms (5):** [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
+**Writing systems & script terms (4):** [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
 
 **Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 

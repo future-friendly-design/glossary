@@ -85,17 +85,125 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Autonym](../linguistics/autonym.md) · [Bidirectional text](bidirectional-text.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](cjk.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Han characters script](han-characters.md) · [Hebrew script](hebrew-script.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Left-to-right](left-to-right.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Measure](../../design-terms/typography/measure.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (9)</summary>
+
+* [CJK](cjk.md): a name for the writing systems of China, Japan and Korea taken together. Hiragana is one of the scripts in it, used for Japanese
+* [Han characters script](han-characters.md): a script in which each symbol stands for a word. The symbols of hiragana are simplified from certain Han characters, and Japanese text mixes the two scripts
+* [Joining](joining.md): when symbols connect and change shape by their place in a word. Hiragana does not do this
+* [Katakana script](katakana.md): a Japanese script with one symbol for each syllable. It covers the same syllables as hiragana, but katakana is for loanwords and emphasis
+* [Mark](mark.md): a symbol that changes or goes with another symbol. In hiragana, a voiced-sound mark turns か (ka) into が (ga)
+* [Script](script.md): a set of symbols, marks and rules for writing. Hiragana is one of the scripts used to write Japanese
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as how hiragana can run across the page or down it
+* [Syllabary](syllabary.md): the type of script hiragana is. Each symbol stands for a whole syllable, not for a single sound
+* [Symbol](symbol.md): one visual element of a script. In hiragana, each one stands for a syllable, such as ら (ra)
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For hiragana, it is ひらがな
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Japanese is missing there, people who use the language can propose it
+* [Language](../linguistics/language.md): hiragana is used to write Japanese, together with katakana and Han characters
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Japanese with text in hiragana
+* [Orthography](orthography.md): the rules one language has for using a script. In Japanese, they guide which words are in hiragana, so do not change the script to fit a layout
+* [Writing system](writing-system.md): the symbols and rules for writing one language. The Japanese one mixes hiragana with katakana, Han characters and Latin
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (9)</summary>
+
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers hiragana, or readers whose device has none see empty boxes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Japanese puts hiragana, katakana and Han characters on one line, so choose a font that has all three
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check that yours can show the sound marks of hiragana, not just the base symbols
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Hiragana, katakana and Han characters share a line, so their weights have to look even
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A hiragana symbol can need two, one for horizontal text and one for vertical text
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Japanese is one that covers hiragana
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the vertical shapes for hiragana, so check
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The one to look for swaps in the vertical shapes when hiragana is set in columns
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Judge it with a real Japanese sentence that mixes the scripts, not with hiragana alone
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A symbol with its voiced-sound mark, such as が, is usually saved as one character
+* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. The voiced-sound mark can be saved this way, so test が saved as か and a mark as well
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Hiragana does not need it, so the design work is in mixed scripts and vertical text
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Horizontal hiragana appears in the order it is stored in
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Test vertical hiragana in the design tools your team uses, not only in a browser
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Vertical hiragana needs this step to get its vertical shapes, even when the font has them
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. Hiragana has its own block, so to check a font for Japanese, check katakana and Han characters too
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (8)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Japanese sentence, so one line holds two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Japanese around them
+* [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
+* [Left-to-right](left-to-right.md): the direction of horizontal Japanese text. Any tool with the right font can show hiragana this way, but vertical text needs testing
+* [Right-to-left](right-to-left.md): the direction of Arabic and Hebrew. The columns of vertical Japanese text are ordered this way too, but each column is read from top to bottom
+* [Tategaki](tategaki.md): the traditional Japanese form of vertical text. A Japanese product may need both tategaki and horizontal text, so ask readers which they expect
+* [Text direction](text-direction.md): the script rule that says which way text runs. Hiragana can run left to right, or top to bottom in columns
+* [Vertical text](../../terms/vertical-text.md): text set in columns that run from top to bottom. Supporting it for hiragana also changes scrolling, form controls and line breaks
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. Record there which font covers hiragana, katakana and Han characters together
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. The token for body text can hold another typeface for Japanese, under the same name
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for Japanese can bring its own typeface and line height, so you do not need a second set of components
+
+</details>
+
+<details>
+
+<summary>Backlinks: 40 pages that link to Hiragana script</summary>
+
+**Writing systems & script terms (17):** [Bidirectional text](bidirectional-text.md) · [CJK](cjk.md) · [Han characters script](han-characters.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (2):** [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Measure](../../design-terms/typography/measure.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (3):** [Character](../../programming-terms/text-in-software/character.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Requirements for Japanese Text Layout (W3C)](https://www.w3.org/TR/jlreq/)
 * Design tools: [Noto Sans Japanese (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans+JP)
 * Foundations: [Unicode Hiragana code chart (U+3040)](https://www.unicode.org/charts/PDF/U3040.pdf)
 
-### Sources
+## Cited sources
 
 1. Hiragana is the cursive syllabary used to write Japanese words phonetically and to write sentence particles and inflectional endings - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
 2. The Japanese developed two syllabaries, Hiragana and Katakana, whose shapes are simplified or stylized versions of certain ideographs - The Unicode Standard, Version 18.0, Chapter 18: East Asia [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)

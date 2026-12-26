@@ -88,17 +88,124 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Ascender](../../design-terms/typography/ascender.md) · [Autonym](../linguistics/autonym.md) · [Bidirectional text](bidirectional-text.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Diacritic](diacritic.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Greek script](greek-script.md) · [Hebrew script](hebrew-script.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Legibility](../../design-terms/typography/legibility.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tone mark](tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](writing-system.md) · [x-height](../../design-terms/typography/x-height.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (9)</summary>
+
+* [Alphabet](alphabet.md): the type of script Cyrillic is. Consonants and vowels each have their own letters
+* [Diacritic](diacritic.md): a small mark added to a symbol. In Cyrillic, an accent can show the stress, mainly in dictionaries and learning materials
+* [Greek script](greek-script.md): the script that Cyrillic comes from. Both are alphabets, with separate letters for consonants and vowels
+* [Latin script](latin-script.md): another alphabet. Serbian can be written in Latin or Cyrillic, and some letters of the two scripts look the same
+* [Mark](mark.md): a symbol that goes with another symbol. In Cyrillic, vowels are letters of their own, not marks added to a consonant
+* [Script](script.md): a set of symbols, marks and rules for writing. Cyrillic is one, and many languages use it
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as which way Cyrillic runs. The direction is the same for Russian and Bulgarian, even where the letter shapes differ
+* [Symbol](symbol.md): one visual element of a script. In Cyrillic, the letters are symbols, and they come as capitals and small letters
+* [Tone mark](tone-mark.md): shows the tone of a syllable in some languages. Cyrillic has none
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language picker, Serbian can appear twice, once for Cyrillic and once for Latin
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses Cyrillic
+* [Language](../linguistics/language.md): Cyrillic is used to write many, such as Russian, Ukrainian, Bulgarian, Serbian and Mongolian
+* [Language family](../linguistics/language-family.md): languages that share an origin. English and Russian are in one family, but Russian needs a font for Cyrillic, so do not choose fonts by family
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Languages that share Cyrillic need different codes
+* [Orthography](orthography.md): the rules one language has for using a script, so two languages that share Cyrillic can have different rules
+* [Writing system](writing-system.md): a script together with the orthography of one language. Serbian has two, so let the reader choose Cyrillic or Latin
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (9)</summary>
+
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Cyrillic, or readers whose device has none see empty boxes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A label such as "supports Cyrillic" does not say whether it has the shapes that Serbian or Bulgarian readers expect
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support, because some use Cyrillic letters that others do not
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One Cyrillic letter can have different shapes, and the wrong one can look foreign to a Bulgarian reader
+* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. On a web page, the setting for it changes nothing if the font has no kerning for Cyrillic letters
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Cyrillic as well as Latin, so one font can serve both
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still have no shapes made for Serbian or Bulgarian, so check
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. One of them, `locl`, lists the Cyrillic shapes to swap in for a language such as Bulgarian
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Choose one for Cyrillic that sits well beside your Latin one, and ask somebody who reads Cyrillic to judge it
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Cyrillic а and Latin a are two characters that look the same, and a false name can mix them to trick a reader
+* [Code point](../../programming-terms/text-in-software/code-point.md): the number that Unicode gives a character. Cyrillic а and Latin a have different ones, so a search for one may not find the other
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Cyrillic is not one of them, but its text still goes through shaping
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Cyrillic vowels are letters of their own, so they appear in the order they are stored
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so check Serbian and Bulgarian text in every one your team uses
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. In code, mark which language Cyrillic text is in, so that this step can pick the right shapes
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. Cyrillic is in several blocks, so a font that covers only the main one can miss letters a language needs
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Cyrillic sentence, so one line holds two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Cyrillic text around them
+* [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
+* [Left-to-right](left-to-right.md): the direction Cyrillic runs in, so Cyrillic text is aligned to the left by default
+* [Right-to-left](right-to-left.md): the opposite direction to Cyrillic. A product that adds a language with this direction has to mirror its whole layout, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. Cyrillic runs the same way as Latin, so adding it is less work than adding a right-to-left script
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. List the languages you support, not only "Cyrillic", because they can need different letters and shapes
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Name it for its role, such as body text, so that Cyrillic can have its own typeface
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Cyrillic can bring its own typeface and line height, so you do not need a second set of components
+
+</details>
+
+<details>
+
+<summary>Backlinks: 46 pages that link to Cyrillic script</summary>
+
+**Writing systems & script terms (15):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Greek script](greek-script.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (2):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md)
+
+**Typography (6):** [Ascender](../../design-terms/typography/ascender.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Small caps](../../design-terms/typography/small-caps.md) · [x-height](../../design-terms/typography/x-height.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (10):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (4):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (3):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Developing OpenType Fonts for Standard Scripts (Microsoft)](https://learn.microsoft.com/en-us/typography/script-development/standard)
 * Design tools: [Noto Sans (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Sans)
 * Foundations: [Unicode Cyrillic code chart (U+0400)](https://www.unicode.org/charts/PDF/U0400.pdf)
 
-### Sources
+## Cited sources
 
 1. Cyrillic has traditionally been used for writing various Slavic languages, among which Russian is predominant ... In the nineteenth and early twentieth centuries, Cyrillic was extended to write the non-Slavic minority languages of Russia and neighboring countries ... These letters are used in alphabets for Turkic languages such as Azerbaijani, Bashkir, Kazakh, and Tatar; for Caucasian languages such as Abkhasian, Avar, and Chechen; and for Uralic languages such as Mari, Khanty, and Kildin Sami - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
 2. The Cyrillic script is one of several scripts that were ultimately derived from the Greek script - The Unicode Standard, Version 18.0, Chapter 7: Europe-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)

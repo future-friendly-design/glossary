@@ -91,16 +91,125 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 ***
 
+## References
+
+**Also called:**
+
+* Indic scripts: a name in the [Unicode Standard](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/). It can mean a smaller group, because the same page names the Tibetan and Southeast Asian scripts separately
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Conjunct](conjunct.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hanging baseline](hanging-baseline.md) · [Language](../linguistics/language.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Matra](matra.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Orthography](orthography.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Reph](reph.md) · [Script](script.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Shirorekha](shirorekha.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil](tamil-script.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Thai script](thai-script.md) · [Tibetan](tibetan-script.md) · [Tsheg](tsheg.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Virama](virama.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (8)</summary>
+
+* [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. Almost all Brahmic scripts are abugidas
+* [Bengali-Assamese script](bengali-assamese.md): a Brahmic script used for Bengali and Assamese. Its symbols hang from a top line, and it has conjunct forms of its own
+* [Devanagari script](devanagari.md): a Brahmic script used for Hindi, Marathi, Sanskrit and Nepali. Its symbols hang from a line along the top
+* [Script](script.md): a set of symbols, marks and rules for writing. Brahmic is a family of scripts, not a single script
+* [Syloti Nagri script](syloti-nagri.md): a Brahmic script used for Sylheti. It has a small set of consonants, and a mark called the hasanta can form conjuncts
+* [Tamil script](tamil-script.md): a Brahmic script used for Tamil and Badaga. It sits on a bottom baseline and has very few conjuncts
+* [Thai script](thai-script.md): a Brahmic script used for Thai and other languages. It has no spaces between words, and some vowels are written on the left
+* [Tibetan script](tibetan-script.md): a Brahmic script used for Tibetan and Dzongkha. It stacks consonants from top to bottom, and separates syllables with a dot
+
+</details>
+
+<details>
+
+<summary>To understand the script: what kind is it, and what is it made of? (8)</summary>
+
+* [Conjunct](conjunct.md): two or more consonants combined into one shape. Tamil has very few, so do not expect the same amount in every Brahmic script
+* [Mark](mark.md): a symbol that is added to another symbol. Brahmic scripts use marks to change or remove the built-in vowel of a consonant
+* [Matra](matra.md): a mark that changes the vowel of a consonant. In Brahmic scripts, it can go above, below or on either side
+* [Shirorekha](shirorekha.md): a line along the top that joins the symbols of a word. Devanagari has it and Tamil does not, so check each Brahmic script
+* [Stacking script](stacking-script.md): a script that arranges a group of consonants from top to bottom. Tibetan does this, and Khmer puts a second consonant below
+* [Symbol](symbol.md): one visual element of a script. In Brahmic scripts, most symbols stand for a consonant with a built-in vowel
+* [Text direction](text-direction.md): the script rule that says which way text runs. Brahmic scripts run left to right, with minor exceptions in the past
+* [Virama](virama.md): a mark that removes the built-in vowel of a consonant. In some Brahmic scripts, it asks software to join two consonants into a conjunct
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (6)</summary>
+
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one for each Brahmic script you support, or readers whose device has none see empty boxes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Choose one for the exact Brahmic script you need, not for a related script
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check each language too, because languages that share a Brahmic script can use different symbols
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. For a Brahmic script with conjuncts, the font needs glyphs for them too
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It has separate fonts for different Brahmic scripts, even some where paid fonts are hard to find
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The format does not tell you which Brahmic scripts a font has shapes and instructions for
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
+
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Once it works for one Brahmic script, test the next separately
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Devanagari and Tamil need it for some vowel marks, and Thai does not
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. In Brahmic scripts that use a virama to join consonants, it has to read that mark to form the right group
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Brahmic scripts look wrong even with the right font
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It warns software makers not to assume that South Indian scripts work just as Devanagari does
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (2)</summary>
+
+* [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. Brahmic scripts do not all use the same one, so check the alignment for each script
+* [Hanging baseline](hanging-baseline.md): an invisible line at the top that symbols hang from. Devanagari, Bengali-Assamese and Tibetan use it, and Tamil does not
+
+</details>
+
+<details>
+
+<summary>To wrap, search and shorten text: where can it be split? (2)</summary>
+
+* [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. Thai has no spaces between words, so finding them takes more than looking for spaces
+* [Tsheg](tsheg.md): a dot that separates syllables in Tibetan. Software uses it to decide where a line can break, but it does not show where words end
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (3)</summary>
+
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. When you add a Brahmic script, save the values you choose in tokens, and write down the reasons beside them
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. If a language has no data yet, its community can offer some through the CLDR Survey Tool
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for each language can bring its own typeface and line height, so you do not need a second set of components
+
+</details>
+
+<details>
+
+<summary>Backlinks: 42 pages that link to Brahmic scripts</summary>
+
+**Writing systems & script terms (23):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script](script.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md) · [Virama](virama.md) · [Writing system](writing-system.md)
+
+**Typography (2):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (5):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md)
+
+**Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (4):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Noto (Google Fonts)](https://fonts.google.com/noto)
 * Foundations: [The Unicode Standard, Chapter 12: South and Central Asia-I](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
 
-### Sources
+## Cited sources
 
 1. Most of the scripts of South Asia, from north of the Himalayas to Sri Lanka in the south, from Pakistan in the west to the easternmost islands of Indonesia, are derived from the ancient Brahmi script - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
 2. They are all abugidas in which most symbols stand for a consonant plus an inherent vowel (usually the sound /a/). Word-initial vowels in many of these scripts have distinct symbols, and word-internal vowels are usually written by juxtaposing a vowel sign in the vicinity of the affected consonant - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)

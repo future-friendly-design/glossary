@@ -88,17 +88,137 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Autonym](../linguistics/autonym.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Character](../../programming-terms/text-in-software/character.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hanging baseline](hanging-baseline.md) · [Hebrew script](hebrew-script.md) · [Language](../linguistics/language.md) · [Left-to-right](left-to-right.md) · [Line height](../../design-terms/typography/line-height.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Mark](mark.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Tsheg](tsheg.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To understand the script: what kind is it, and what is it made of? (7)</summary>
+
+* [Abugida](abugida.md): the type of script Tibetan is. Each consonant comes with a built-in vowel, and a vowel mark can change it
+* [Brahmic scripts](brahmic-scripts.md): the family Tibetan belongs to. The scripts in it are related, but each one needs its own design decisions
+* [Mark](mark.md): a symbol that is added to another symbol. Tibetan has four vowel marks, placed above or below the consonant
+* [Script](script.md): a set of symbols, marks and rules for writing. Tibetan is one, and several languages use it
+* [Script rules](script-rules.md): say how the symbols of a script behave, such as how Tibetan consonants stack and which way Tibetan runs
+* [Stacking script](stacking-script.md): a script that puts consonants on top of each other. In Tibetan, consonants can go below the main one, and one can go above it
+* [Symbol](symbol.md): one visual element of a script. In Tibetan, the consonants and the vowel marks are symbols
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (3)</summary>
+
+* [Baseline](../../design-terms/typography/baseline.md): the invisible line that the symbols in a line of text are lined up on. Tibetan is lined up along the top, not the bottom
+* [Hanging baseline](hanging-baseline.md): a line at the top that symbols hang from. Tibetan uses one, so line up the tops when Tibetan is mixed with text of another size
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. A Tibetan stack can be several symbols tall, so test the value with real stacks
+
+</details>
+
+<details>
+
+<summary>To wrap, search and shorten text: where can it be split? (2)</summary>
+
+* [Truncation](../../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit its space. Cut Tibetan after a whole syllable, not in the middle of a stack
+* [Tsheg](tsheg.md): the dot between syllables in Tibetan, as in བོད་ཡིག. Lines break mainly at this dot, because Tibetan does not put spaces between words
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
+
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Tibetan, or readers whose device has none see empty boxes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Tibetan, it also needs instructions for building the stacks and placing the vowel marks
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses the Tibetan script, such as Dzongkha, not only for Tibetan
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A Tibetan consonant has a different form when it goes below another one, so test whole stacks, not single consonants
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Serif Tibetan for Tibetan text
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the instructions for building Tibetan stacks, so check
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The ones to look for in Tibetan build the stacks, and place vowel marks above and below them
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Tibetan text
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The Tibetan word རྒྱུད is five characters: four consonants and a vowel mark
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Tibetan is one of them, because its consonants stack
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Tools can use different ones, so test real Tibetan stacks in every tool your team uses, not only in the browser
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Tibetan consonants can sit side by side instead of in a stack, even with the right font
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Tibetan ones are in one block, so check that a font covers all of it, with the forms used in stacks
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside Tibetan text, so one line can hold two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Tibetan text around them
+* [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
+* [Left-to-right](left-to-right.md): the direction Tibetan runs in, so Tibetan text is aligned to the left by default
+* [Right-to-left](right-to-left.md): the opposite direction to Tibetan. A product that adds a language with this direction has to mirror its layout, not only the text
+* [Text direction](text-direction.md): the script rule that says which way text runs. For Tibetan, it is left to right, even though consonants stack from top to bottom
+
+</details>
+
+<details>
+
+<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. When a menu names the Tibetan script, show its own name too: བོད་ཡིག
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Tibetan script
+* [Language](../linguistics/language.md): the Tibetan script is used to write several, such as Tibetan and Dzongkha
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Tibetan and Dzongkha each need their own
+* [Orthography](orthography.md): the rules one language has for using a script, so two languages that share the Tibetan script can have different rules
+* [Writing system](writing-system.md): a script together with the orthography of one language. A font can pass a check for the Tibetan script and still fail for one language, so check each one
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can set a font for Tibetan, but each tool still has to build the stacks, so test every tool
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Tibetan needs more height than Latin, and the same line height token can hold a taller value for it
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Tibetan can bring its own typeface and line height, so you do not need a second set of components
+
+</details>
+
+<details>
+
+<summary>Backlinks: 36 pages that link to Tibetan script</summary>
+
+**Writing systems & script terms (15):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tsheg](tsheg.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (7):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (4):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (3):** [Character](../../programming-terms/text-in-software/character.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Tibetan Text Layout Requirements (W3C)](https://www.w3.org/TR/tibt-lreq/)
 * Design tools: [Noto Serif Tibetan (Google Fonts)](https://fonts.google.com/noto/specimen/Noto+Serif+Tibetan)
 * Foundations: [Unicode Tibetan code chart (U+0F00)](https://www.unicode.org/charts/PDF/U0F00.pdf)
 
-### Sources
+## Cited sources
 
 1. The Tibetan script is used for writing Tibetan in several countries and regions throughout the Himalayas ... The Tibetan script is also used in Bhutan to write Dzongkha, the official language of that country - The Unicode Standard, Version 18.0, Chapter 13: South and Central Asia-II [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/)
 2. There are 30 consonants, and each consonant is represented by a discrete written character. There are five vowel sounds, only four of which are represented by written marks ... The absence of one of the four marks implies that the first vowel sound (like a short "ah" in English) is present - The Unicode Standard, Version 18.0, Chapter 13: South and Central Asia-II [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-13/)

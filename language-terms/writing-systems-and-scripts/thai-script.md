@@ -99,11 +99,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Abugida](abugida.md): the type of script Thai is. Each consonant comes with a built-in vowel, and a vowel mark can change it
 * [Brahmic scripts](brahmic-scripts.md): the family Thai belongs to. The scripts in it are related, but each one needs its own design decisions
-* [Mark](mark.md): a symbol that is added to another symbol. Thai has vowel marks and tone marks
-* [Script](script.md): a set of symbols, marks and rules for writing. Thai is one, and several languages use it
+* [Mark](mark.md): a symbol that is added to another symbol. A Thai vowel mark can sit before, after, above or below its consonant, so leave room above and below
+* [Script](script.md): a set of symbols, marks and rules for writing. Thai is the name of a script and of a language, and other languages use the script too
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as how Thai marks stack and which way Thai runs
-* [Symbol](symbol.md): one visual element of a script. In Thai, the consonants and the marks are its symbols
-* [Tone mark](tone-mark.md): helps show the tone of a syllable. Thai has four, and they sit above the consonant
+* [Symbol](symbol.md): one visual element of a script. Thai symbols have no uppercase or lowercase, so a label style that uses capitals changes nothing in Thai
+* [Tone mark](tone-mark.md): helps show the tone of a syllable. Thai has four. A tone mark can sit above a vowel mark, so test a syllable that has both
 
 </details>
 
@@ -111,7 +111,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To support a language that uses the script: what is different for each language? (6)</summary>
 
-* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Thai, the script is called อักษรไทย
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Thai, the script is called อักษรไทย. That is not the name of the language, so do not use it for Thai in a language menu
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Thai script
 * [Language](../linguistics/language.md): the Thai script is used to write several, such as Thai, Kuy, Lanna Tai and Pali
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `th-TH` for Thai in Thailand, so that software can look up what is usual there
@@ -122,14 +122,15 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Thai, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Thai, it also needs instructions for placing the marks
-* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support, not only Thai
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A font can have all the Thai shapes and still not place the marks correctly
-* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Thai is one of its fonts for Thai
-* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. An OpenType font can hold the instructions for placing Thai marks
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Thai needs the ones that place and stack its marks
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses the Thai script, not only for Thai
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has no shape for a Thai character, the character cannot be shown in that font
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Thai is one of them, and it has the instructions for placing Thai marks
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the instructions for placing Thai marks, so check
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The ones to look for place Thai marks, and stack a tone mark above a vowel mark
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Thai text
 
 </details>
@@ -139,11 +140,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Thai consonant and the tone mark above it are two characters
-* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Thai is one of them
-* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Thai does not need it, because a vowel written on the left is also stored first
-* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It reads the font's instructions and puts the Thai marks in the right place
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it, such as Thai. Finding where Thai words end is a separate job, so test both
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. A Thai vowel written on the left is already stored first, so code must not move it again
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Design tools can differ in how well they do it, so test Thai in the ones your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Thai looks wrong even with the right font
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The numbers for Thai run from U+0E00 to U+0E7F
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Thai ones are together in one block, so a developer can check that a font covers the whole block
 
 </details>
 
@@ -151,8 +152,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To space the text well: will one value work for every language? (5)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Thai marks can reach well above it
-* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Thai text can reach well below it
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Thai marks can reach well above Latin ascenders
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Thai text can reach well below Latin descenders
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Thai, adding more does not show the reader where words end
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Thai needs more than Latin, or its marks can touch the next line or be cut off
 * [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Thai marks end up outside the text box
@@ -163,11 +164,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
-* [Arabic script](arabic-script.md): runs right to left, so an Arabic name inside Thai text brings a second direction into the line
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line, such as a Thai sentence with an Arabic or Hebrew name in it
-* [Hebrew script](hebrew-script.md): runs right to left, so a Hebrew name inside Thai text brings a second direction into the line
+* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Thai sentence, so one line holds two directions
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Thai around them
+* [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Thai runs in, so Thai text is aligned to the left by default
-* [Right-to-left](right-to-left.md): the opposite direction to Thai. Text that runs this way can appear inside a Thai line
+* [Right-to-left](right-to-left.md): the opposite direction to Thai. A product that adds a language with this direction has to mirror its whole layout, not only the text
 * [Text direction](text-direction.md): the script rule that says which way text runs. For Thai, it is left to right
 
 </details>
@@ -184,18 +185,19 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as the typeface and the line height for Thai
-* [Design token](../../design-terms/design-token.md): saves one design decision, such as the line height for Thai, for design tools and code to share
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. One line height token can hold a taller value for Thai, so Thai does not need a token of its own
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Thai can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 
 <details>
 
-<summary>Backlinks: 48 pages that link to Thai script</summary>
+<summary>Backlinks: 45 pages that link to Thai script</summary>
 
-**Writing systems & script terms (16):** [Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Devanagari script](devanagari.md) · [Hebrew script](hebrew-script.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (13):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Writing system](writing-system.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
