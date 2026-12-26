@@ -59,9 +59,7 @@ If you need a number to start from, Google's [Material 3](https://m3.material.io
 | Do | Don't |
 | --- | --- |
 | Test each language with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
-| Save the token as a number with no unit, such as `1.75`. | Save only a fixed size, such as `28px`, which does not follow the font size. |
-| In a Figma [variable](../figma-variable.md), save pixels, such as `28` for 16px text. | Save `1.75` in the variable. Figma read it as 1.75 pixels in our test in October 2026. |
-| Let buttons, rows and fields grow taller with their text. | Give them a fixed height. |
+| Save the token as a number with no unit, such as `1.75`, so that it follows the font size. In a Figma [variable](../figma-variable.md), save pixels, such as `28` for 16px text. | Save `1.75` in a Figma variable. Figma read it as 1.75 pixels in our test in October 2026. |
 | Check headings as well as paragraphs, because their lines are often tighter. | Fix the paragraphs and stop there. |
 
 ### Also called
@@ -70,7 +68,7 @@ Figma: Line height · CSS: `line-height`. Also line spacing.<sup>10</sup>
 
 ### Common mistake
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>11</sup> Check both the line height and the box.
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>11</sup> Raise the line height, and let buttons, rows and fields grow taller with their text.
 
 **Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>12</sup>
 
