@@ -6,14 +6,15 @@ aliases:
   - figures
 level: advanced
 depth: core
-summary: Figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
+summary: In typography, figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
 related:
   - small-caps
   - cap-height
   - x-height
+  - typeface
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -23,6 +24,7 @@ further_reading:
   - title: Alternate figures (Butterick's Practical Typography)
     url: https://practicaltypography.com/alternate-figures.html
     type: authority
+child_of: typeface
 license: CC-BY-4.0
 tags:
   - typography
@@ -32,7 +34,7 @@ tags:
 
 ## Definition
 
-Figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
+In [typography](../../terms/typography.md), figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
 
 Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a writing system look and feel cohesive.<sup>2</sup>
 

@@ -30,15 +30,15 @@ Every other measurement here starts from the baseline. Cap height and x-height b
 
 [**Baseline**](baseline.md)
 
-In typography, the baseline refers to an invisible line that aligns [glyphs](../../programming-terms/fonts/glyph.md) that are placed together to form words.
+In typography, the baseline refers to an invisible line that aligns glyphs that are placed together in a line of text.
 
 [**Cap height**](cap-height.md)
 
-Cap height is the distance from the baseline to the top of the uppercase letters.
+In typography, cap height is the distance from the baseline to the top of flat-topped capital letters, such as H.
 
 [**x-height**](x-height.md)
 
-The x-height is the height of a typeface's lowercase letters without ascenders or descenders.
+In typography, the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.
 
 [**Ascender**](ascender.md)
 
@@ -46,7 +46,7 @@ In typography, an ascender is the part of a glyph that rises above the x-height,
 
 [**Descender**](descender.md)
 
-In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters rest on.
+In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters are lined up on.
 
 
 
@@ -56,15 +56,15 @@ Kerning adjusts one pair of letters. Tracking adjusts a whole run of text by the
 
 [**Kerning**](kerning.md)
 
-Kerning is the adjustment of space between two specific [characters](../../programming-terms/text-in-software/character.md) so the pair looks evenly spaced.
+In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.
 
 [**Tracking**](tracking.md)
 
-Tracking is the adjustment of the space between all the characters in a piece of text by the same amount.
+In typography, tracking is the adjustment of the space between all the characters in a piece of text by the same amount.
 
 [**Letter spacing**](letter-spacing.md)
 
-Letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a piece of text.
+In typography, letter spacing is the design-tool and CSS control that adds or removes uniform space between the characters in a piece of text.
 
 
 
@@ -74,19 +74,19 @@ Leading is the typographer's word for the space between lines, and line height i
 
 [**Leading**](leading.md)
 
-Leading is the distance from one line of text to the next, usually measured from one baseline to the next.
+In typography, leading is the distance from one line of text to the next, usually measured from one baseline to the next.
 
 [**Line height**](line-height.md)
 
-Line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
+In typography, line height is the property in CSS and design tools that sets how much space each line of text takes up, including the text itself.
 
 [**Vertical trim**](vertical-trim.md)
 
-Vertical trim removes the extra space above the first line and below the last line of a text box, so the box ends at edges of the letters, such as the cap height and the baseline.
+In typography, vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.
 
 [**Measure**](measure.md)
 
-Measure is the length of a line of text, usually counted in characters per line.
+In typography, measure is the length of a line of text, usually counted in characters per line.
 
 
 
@@ -96,11 +96,11 @@ These two are partners, and they are what the spacing and sizing decisions above
 
 [**Legibility**](legibility.md)
 
-Legibility is how easily a reader can tell one character apart from another.
+In typography, legibility is how easily a reader can see and recognise characters, and tell one from another.
 
 [**Readability**](readability.md)
 
-Readability is how comfortably a reader can move through a block of text.
+In typography, readability is how comfortably a reader can move through a block of text.
 
 
 
@@ -110,15 +110,15 @@ Some typefaces come with extra designs for particular jobs, and one whole catego
 
 [**Small caps**](small-caps.md)
 
-Small caps are uppercase letter shapes drawn at roughly the height of lowercase letters.
+In typography, small caps are glyphs shaped like capital letters but shorter, designed to sit beside lowercase letters.
 
 [**Figure styles**](figure-styles.md)
 
-Figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
+In typography, figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
 
 [**Script (typeface)**](script-typeface.md)
 
-A script typeface is a typeface drawn to look like handwriting.
+In typography, a script typeface is a typeface drawn to look like handwriting.
 
 
 

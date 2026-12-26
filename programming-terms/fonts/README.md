@@ -46,6 +46,10 @@ A font is a file that holds the shapes software uses to show text.
 
 A glyph is the specific visual shape a font holds for a character.
 
+[**Ascent and descent**](ascent-and-descent.md)
+
+Ascent and descent are two measurements in a font that tell software how much room to leave above and below the baseline.
+
 [**Font weight**](font-weight.md)
 
 Font weight is how thick the strokes of a font are, from very thin to very heavy.

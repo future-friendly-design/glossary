@@ -5,17 +5,16 @@ aliases:
   - corpus size
 level: foundational
 depth: deep
-summary: >-
-  The x-height is the height of a typeface's lowercase letters without ascenders
-  or descenders.
+summary: In typography, the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.
 related:
   - cap-height
   - baseline
   - ascender
   - descender
+  - typography
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -28,6 +27,9 @@ further_reading:
   - title: x-height (Google Fonts Knowledge)
     url: https://fonts.google.com/knowledge/glossary/x_height
     type: resource
+child_of: typography
+contrasts_with:
+  - cap-height
 license: CC-BY-4.0
 tags:
   - typography
@@ -37,17 +39,17 @@ tags:
 
 ## Definition
 
-The x-height is the height of a typeface's lowercase letters without ascenders or descenders.<sup>1</sup>
+In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that letters are lined up on.
 
-The x-height is one of the measurements of a typeface that [typography](../../terms/typography.md), the work of deciding how written text looks, works with.<sup>2</sup>
+It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, stores it as a number.<sup>3</sup> Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
 
-It is named after the lowercase x.<sup>3</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, stores it as the distance from the [baseline](baseline.md), the invisible line that letters rest on, to the top of the lowercase letters that have no tall part.<sup>4</sup> An [ascender](ascender.md) is the part of a letter such as h that rises above the x-height, and a [descender](descender.md) is the part of a letter such as p that drops below the baseline. The [cap height](cap-height.md) is the matching measurement for capital letters.
+A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for a character. An [ascender](ascender.md) is the part of a glyph, such as the top of an h, that rises above the x-height. A [descender](descender.md) is the part of a glyph, such as the tail of a p, that drops below the baseline. The [cap height](cap-height.md) is the matching measurement for capital letters.
 
 ### Why it matters in design systems
 
 Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. Nothing is wrong with the size field. A font size measures an imaginary box around each letter, not the letter you see.<sup>5</sup> What fills that box differs from one typeface to the next, and a typeface with a large x-height looks much bigger than a typeface with a small x-height at the same size.<sup>6</sup>
 
-Looking bigger is only part of it. The size of the lowercase letters does more than the size of the capitals to decide a font's [legibility](legibility.md), how easily a reader can tell one letter from another, especially at small font sizes.<sup>7</sup> A very large x-height can work against this in text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), because the accents have less room.<sup>8</sup> So x-height is worth checking when you choose a typeface for captions, labels and other small text.
+Looking bigger is only part of it. The size of the lowercase letters does more than the size of the capitals to decide a font's [legibility](legibility.md), how easily a reader can see and recognise characters, and tell one from another, especially at small font sizes.<sup>7</sup> A very large x-height can work against this in text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), because the accents have less room.<sup>8</sup> So x-height is worth checking when you choose a typeface for captions, labels and other small text.
 
 All of this holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md), where the height of the lowercase compared with the capitals is one of the things that decides legibility.<sup>9</sup> A script with a single case has no lowercase x to take the height from. For Chinese, Japanese and Korean text, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), CSS, the code that styles web pages, offers a different measurement, which is the space taken up by one full [character](../../programming-terms/text-in-software/character.md), 水 ("water"). In [vertical text](../../terms/vertical-text.md), that space is the character's height.<sup>10</sup>
 
@@ -72,7 +74,7 @@ For your work, this means the number in a size field tells you less than it seem
 
 ### Related terms and mentions
 
-[Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](descender.md) · [Design token](../design-token.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](legibility.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Small caps](small-caps.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Typography](./)
+[Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](descender.md) · [Design token](../design-token.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](legibility.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Small caps](small-caps.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Typography](./)
 
 ### Further reading
 
@@ -82,10 +84,10 @@ For your work, this means the number in a size field tells you less than it seem
 
 ### Sources
 
-1. "The height of the lowercase letters, disregarding ascenders or descenders, typically exemplified by the letter x" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
-2. "Typography encompasses all the considerations about the visual appearance of type" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
-3. "The x-height is so called because it is often equal to the height of the lowercase "x"" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
-4. "This metric specifies the distance between the baseline and the approximate height of non-ascending lowercase letters measured in font design units" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
+1. "measured from the type’s baseline to the height of lowercase glyphs, not including any ascender or overshoot" - x-height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/x_height](https://fonts.google.com/knowledge/glossary/x_height)
+2. "The x-height is so called because it is often equal to the height of the lowercase "x"" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
+3. "This metric specifies the distance between the baseline and the approximate height of non-ascending lowercase letters measured in font design units" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
+4. "Because many glyphs have overshoots or rounded tops, the top of flat glyphs such as x, y, and z are easier to measure" - x-height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/x_height](https://fonts.google.com/knowledge/glossary/x_height)
 5. "The point size of a typeface refers to the size of the body, the imaginary area that encompasses each character in a font" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
 6. "A typeface with a large x-height looks much bigger than a typeface with a small x-height at the same size" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
 7. "Legibility of fonts, especially at small font sizes, is determined more by the size of lowercase letters than by the size of uppercase letters" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
