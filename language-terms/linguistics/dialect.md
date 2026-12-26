@@ -80,11 +80,11 @@ In a product, this can look like a form that marks a local word as a spelling er
 
 ### Which dialect to write in for an international audience
 
-If your readers use three kinds of English, choose one for your main text and use it everywhere. A mix of all three looks like a series of mistakes. None of them is the correct one, so choose for a reason:
+If your readers use three kinds of English, choose one for your main text and use it everywhere. A mix of all three looks like a series of mistakes. Choose for a reason:
 
 1. **Check if the choice is already made.** A client, a government or your organization's style guide may ask for one.
 2. **Look at who reads it.** If most of your readers are in one place, use the dialect of that place.
-3. **If no place is ahead, choose one and say which.** American English is common in technical writing for the world. The W3C,<sup>20</sup> MDN<sup>21</sup> and Google's developer documentation<sup>22</sup> all use it, and it is close to the spelling used in code. A Canadian team can also choose Canadian English, as this glossary does.
+3. **If no single place has most of your readers, choose one dialect and say which.** American English is common in technical writing for readers around the world. The W3C, which writes web standards,<sup>20</sup> MDN, a reference site for web developers,<sup>21</sup> and Google's developer documentation<sup>22</sup> all use it, and it is close to the spelling used in code. A Canadian team can also choose Canadian English, as this glossary does.
 4. **Make a separate version only when it helps.** Offer a second [locale](../../programming-terms/internationalization-and-localization/locale.md), such as `en-GB`, when readers there would misunderstand a word, or when they expect their own spelling, dates and prices.
 
 To keep it consistent:
