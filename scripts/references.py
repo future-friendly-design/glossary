@@ -5,6 +5,7 @@ Run from the repo root:
 
     python3 scripts/references.py             check every page that has the layout, and change nothing
     python3 scripts/references.py PAGE ...    check these pages, and change nothing
+    python3 scripts/references.py --terms PAGE       before you convert a page: its terms, where each one is, and where it goes
     python3 scripts/references.py --above COMMIT PAGE ...    say where the text above the *** differs from COMMIT
 
 scripts/check_glossary.py runs the same check, without the reminders. A page has the layout when it has any heading or line
@@ -220,6 +221,49 @@ def problems(page, data, entries, paths):
     return fails, notes
 
 
+def lasting(page, text):
+    """The pages that a page links in a way that lasts: its text, tables and groups. An old A to Z list goes when it is converted."""
+    own = backlinks.own_text(text)
+    if not backlinks.is_newer(text) and backlinks.related(own):
+        start, end = backlinks.related(own)
+        own = own[:start] + own[end:]
+    return {path for _, path in links_in(page, without_code(own))}
+
+
+def terms(page, data, entries, paths):
+    """[(name, path, where it is on this page, whether the other page links here in a way that lasts, where it goes)]"""
+    text = entries[page]
+    body = backlinks.own_text(text)
+    span = backlinks.related(body)
+    listed = {path for _, path in links_in(page, without_code(body[slice(*span)]))} if span else set()
+    before = body[:span[0]] if span else body
+    tables = {path for _, path in links_in(page, without_code(backlinks.tables(before)))}
+    places = (("text", {path for _, path in links_in(page, without_code("\n".join(
+                  line for line in before.splitlines() if not line.lstrip().startswith("|"))))}),
+              ("table", tables), ("old list" if not has_layout(text) else "group", listed),
+              *((field, {paths[s] for s in _list(data.get(field)) if s in paths}) for field in ("related", "contrasts_with")))
+    parent = paths.get(data.get("child_of")) if isinstance(data.get("child_of"), str) else None
+    found = []
+    for path in set().union(*(found for _, found in places), {parent}) & entries.keys() - {page}:
+        where = [name for name, there in places if path in there]
+        back = page in lasting(path, entries[path])
+        if path == parent:
+            goes = "the Parent line"
+        elif {"text", "table", "contrasts_with"} & set(where):
+            goes = "a group"
+        elif back:
+            goes = "a group, if a reader would open it next. If not, nowhere: the Backlinks have it"
+        else:
+            goes = "a group, if a reader would open it next. If not, drop it and NAME IT in the pull request"
+        found.append((backlinks.term(path, entries[path]), path, ", ".join(where) or "child_of", back, goes))
+    order = {name: i for i, name in enumerate(in_order([f[0] for f in found]))}
+    return sorted(found, key=lambda f: (f[4], order[f[0]], f[1]))
+
+
+def _list(value):
+    return [v for v in (value if isinstance(value, list) else [value]) if isinstance(v, str)]
+
+
 def above(text):
     """What comes before the ***, without the frontmatter, or None on a page that has no ***."""
     body = re.sub(r"\A---\n.*?\n---(?:\n|\Z)", "", text.replace("\r\n", "\n"), count=1, flags=re.S)
@@ -247,9 +291,12 @@ def main():
     parser = argparse.ArgumentParser(description="Check the References part of glossary pages that have the layout.")
     parser.add_argument("pages", nargs="*", metavar="PAGE")
     parser.add_argument("--above", metavar="COMMIT", help="only compare the text above the *** with this commit")
+    parser.add_argument("--terms", action="store_true", help="only list the terms of one page, and where each one goes")
     args = parser.parse_args()
-    if args.above and not args.pages:
-        parser.error("--above needs the pages to compare")
+    if args.above is not None and not (args.above.strip() and args.pages):
+        parser.error("--above needs a commit, and the pages to compare")
+    if args.terms and (len(args.pages) != 1 or args.above is not None):
+        parser.error("--terms needs one page, and nothing else")
     from check_glossary import frontmatter  # it imports this file, so not at the top
     entries = backlinks.load()[0].text
     paths = {posixpath.basename(p)[:-3]: p for p in entries}
@@ -258,9 +305,15 @@ def main():
     for p in pages:
         if p not in entries:
             sys.exit(f"not an entry: {printable(p)}. Give its path from the repo root")
-    if args.above:
+    if args.terms:
+        rows = terms(pages[0], frontmatter(entries[pages[0]])[0] or {}, entries, paths)
+        for name, path, where, back, goes in rows:
+            print(printable(f"{name} ({path})") + f"\n    here: {where}; links back in a way that lasts: {'yes' if back else 'no'}\n    goes in: {goes}")
+        print(f"{len(rows)} terms")
+        return
+    if args.above is not None:
         fails = changed_above(args.above, pages, entries)
-    for p in [] if args.above else pages:
+    for p in [] if args.above is not None else pages:
         if not has_layout(entries[p]):
             fails.append(f"{p}: it does not have the layout yet, because it has none of its headings")
             continue
