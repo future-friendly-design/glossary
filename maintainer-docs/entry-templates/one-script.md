@@ -24,9 +24,10 @@ For a family of scripts, use [family-of-scripts.md](family-of-scripts.md).
 | `### {Script} rules and digital use considerations` | Every one: a table with sources |
 | `### In practice` | Every one |
 | `***` | Every one |
+| `## References` | Every one |
 | `### Related terms and mentions` | Every one |
-| `### Further reading` | Every one |
-| `### Sources` | Every one |
+| `### Further learning` | Every one |
+| `## Cited sources` | Every one |
 
 There is no "Why it matters in design systems". The last column of the rules table does that job, and is where a script fact points to a design decision (proposed).
 
@@ -111,7 +112,7 @@ Leave out the OpenType features here, because the rules table has them.
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: a Line height row of its own, because an agent that followed the Thai page did not find the advice (Claude's proposal). Before that, 2026-07-10: the rows that every page has, sorted A to Z |
-| Older shape | None. All 23 pages have the same sections and all seven shared rows. All have the older Related terms list |
+| Older shape | None. All 23 pages have the same sections and all seven shared rows. None has the References layout yet |
 | With a Line height row | Arabic, Devanagari, Latin and Thai. Nobody has checked yet which other scripts need one |
 | Small slip | On [Syloti Nagri](../../language-terms/writing-systems-and-scripts/syloti-nagri.md), the Font row is out of A to Z order |
-| Before you edit | Sam wrote these pages. Suggest a change to her, and do not edit them. Links in Related terms and mentions may change |
+| Before you edit | Sam wrote these pages. Suggest a change to her, and do not edit them. That includes links and everything under References, and no script writes here, until she has seen the change |

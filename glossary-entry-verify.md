@@ -66,9 +66,11 @@ one idea per sentence.
 - source markers `<sup>n</sup>` must **ascend in order of first appearance** (an opener
   table precedes "Why it matters", so its sources are 1, 2, 3...).
 - **no citation marker on a navigational sentence** (e.g. an opener table lead-in); the
-  source goes in Further reading or on the specific claim/cell.
-- **"Related terms and mentions"** has two shapes; `every-page.md` in the templates folder
-  says how to tell them apart and what the newer one holds. The older one is a list: include every
+  source goes in Further learning or on the specific claim/cell.
+- **"Related terms and mentions"** has three shapes while pages are converted; `every-page.md` in the
+  templates folder has the current one and says how to tell them apart. On a page with `## References`,
+  run `python3 scripts/references.py PAGE`, then compare the reason beside each term with that term's
+  page: is it true, and is it clear when read alone? The oldest one is a list: include every
   term **mentioned in the body** + **genuine related peers** (the frontmatter `related`
   set and true conceptual neighbours, even if not yet mentioned) + every page that links
   to this one + the parent MOC anchor. Flag only **genuinely-unrelated** terms (junk

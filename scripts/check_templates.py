@@ -11,10 +11,10 @@ the only list of sections there is. In that table, a heading is in backticks, "E
 that every page needs, {Script} stands for a name, and "..." stands for any ending.
 
 It prints a reminder when a page has a section that its template does not list, or lacks one that every page needs.
-It does not look at the order, or at the smaller #### headings. The one exception is "Also called", which belongs
-after the ***, with the other references.
+It does not look at the order, or at the smaller #### headings. The one exception is "Also called" on a page that has
+an older bottom part, where it belongs after the ***. scripts/references.py checks the layout of the newer one.
 
-The wording is in scripts/words-to-avoid.txt. Code and the quotes under Sources are left out.
+The wording is in scripts/words-to-avoid.txt. Code and the quotes under Cited sources are left out.
 """
 import argparse
 import os
@@ -72,12 +72,14 @@ def headings(text):
     return [re.sub(r"&#x20;|<a\b.*?</a>", "", h).strip() for h in found]
 
 
-# The newer layout of the references, which is being tried on one page first: its names, and the ones in the templates
-NEWER = {"## References": None, "### Further learning": "### Further reading", "## Cited sources": "### Sources"}
+# A page that is not converted to the References layout yet has these headings. The reminder is only about its other
+# sections, because pages are converted a whole cluster at a time
+OLDER = {"### Also called": None, "### Further reading": "### Further learning", "### Sources": "## Cited sources"}
 
 
 def differences(page_headings, template):
-    page_headings = [h for h in (NEWER.get(h, h) for h in page_headings) if h]
+    if "## References" not in page_headings:
+        page_headings = [h for h in (OLDER.get(h, h) for h in page_headings) if h] + ["## References"]
     extra = [h for h in page_headings if not any(p.match(h) for p, _, _ in template)]
     missing = [name for p, name, every in template if every and not any(p.match(h) for h in page_headings)]
     return extra, missing
