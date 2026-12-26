@@ -131,7 +131,7 @@ So orthography forks into two layers that must not be mixed. The words a person 
 <summary>To show it on screen: what does it need to look right? (3)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font can have every letter a language needs, but it does not know the spelling rules
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A capital letter and its small form have different glyphs, and the orthography says which to use
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A capital letter and its small form are two characters with a glyph each, so the text itself needs the right one
 * [Typography](../../terms/typography.md): the work of deciding how text looks. The orthography decides which shapes have to appear, such as French quotation marks
 
 </details>

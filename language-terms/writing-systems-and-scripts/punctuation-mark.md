@@ -20,7 +20,7 @@ related:
 child_of: symbol
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-25T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,7 +42,7 @@ For example, Spanish opens a question with an inverted `¿` and closes it with `
 
 ### Why it matters in design systems
 
-Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combining mark](../../programming-terms/text-in-software/combining-mark.md) or a [diacritic](diacritic.md), a punctuation mark does not modify another symbol, it stands alone. The reason it matters: punctuation is genuinely [language](../linguistics/language.md) and [script](script.md) specific, which is easy to forget when English defaults are baked into a product. Which symbols are used, how quotation marks look, whether a question mark is reversed or a sentence-ender is a different [glyph](../../programming-terms/fonts/glyph.md): these are part of a language's [orthography](orthography.md), not universal constants. Greek even marks a question with a different symbol, and many scripts have their own quotation conventions, so punctuation is not one fixed set. [Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every [character](../../programming-terms/text-in-software/character.md) a number, sorts punctuation into its own group, kept separate from letters and from the marks that attach to other symbols.<sup>1</sup>
+Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combining mark](../../programming-terms/text-in-software/combining-mark.md) or a [diacritic](diacritic.md), a punctuation mark does not modify another symbol, it stands alone. The reason it matters: punctuation is genuinely [language](../linguistics/language.md) and [script](script.md) specific, which is easy to forget when English defaults are baked into a product. Which symbols are used, how quotation marks look, whether a question mark is reversed or a sentence-ender is a different [character](../../programming-terms/text-in-software/character.md): these are part of a language's [orthography](orthography.md), not universal constants. Greek even marks a question with a different symbol, and many scripts have their own quotation conventions, so punctuation is not one fixed set. [Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every [character](../../programming-terms/text-in-software/character.md) a number, sorts punctuation into its own group, kept separate from letters and from the marks that attach to other symbols.<sup>1</sup>
 
 ***
 
@@ -78,9 +78,9 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (4)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Unicode gives each punctuation character a number, as it does for letters
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The Arabic question mark and the Ethiopic full stop are characters of their own, so the translated text has to use them
 * [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. A punctuation mark does not attach to another character
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The punctuation that ends a sentence can have a different glyph in another language
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Another font can change how a question mark looks, but it cannot turn it into the Arabic one
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It puts punctuation in a group of its own, apart from letters and combining marks
 
 </details>
