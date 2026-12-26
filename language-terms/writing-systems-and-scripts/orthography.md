@@ -20,7 +20,7 @@ related:
   - autonym
 child_of: writing-system
 status: voice-passed
-updated: 2026-06-25T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -60,7 +60,7 @@ Orthography is rarely where you make a decision on its own. It matters because e
 
 To a linguist, the orthography is the set of rules a community agrees on for writing their language: how words are spelled, what gets a capital, which marks separate a sentence.
 
-To [typography](../../terms/typography.md), those rules decide which shapes actually appear: the quotation marks French expects are not the ones English expects, and a capital letter is a different [glyph](../../programming-terms/fonts/glyph.md) from its lowercase form.
+To [typography](../../terms/typography.md), those rules decide which shapes actually appear: the quotation marks French expects are not the ones English expects, and a capital letter is a different [character](../../programming-terms/text-in-software/character.md) from its lowercase form.
 
 To a computer, much of the orthography lives in [locale](../../programming-terms/internationalization-and-localization/locale.md) data, not in the font or the script. [Unicode](../../programming-terms/text-in-software/unicode.md)'s [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) publishes per-language conventions, such as quotation marks and number formats, as machine-readable data.
 
@@ -127,10 +127,11 @@ So orthography forks into two layers that must not be mixed. The words a person 
 
 <details>
 
-<summary>To show it on screen: what does it need to look right? (3)</summary>
+<summary>To show it on screen: what does it need to look right? (4)</summary>
 
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A capital letter and its small form are two characters, so the text itself has to hold a capital wherever the orthography asks for a capital
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font can have every letter a language needs, but it does not know the spelling rules
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A capital letter and its small form are two characters with a glyph each, so the text itself needs the right one
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Another font changes how the letters look, but it cannot fix a spelling or add a missing capital letter
 * [Typography](../../terms/typography.md): the work of deciding how text looks. The orthography decides which shapes have to appear, such as French quotation marks
 
 </details>
