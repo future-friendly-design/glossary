@@ -114,7 +114,7 @@ In typography, small caps are glyphs shaped like capital letters but shorter, de
 
 [**Figure styles**](figure-styles.md)
 
-In typography, figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.
+In typography, figure styles are the different designs a font can hold for a whole set of digits, such as lining or oldstyle shapes and tabular or proportional widths.
 
 [**Script (typeface)**](script-typeface.md)
 
