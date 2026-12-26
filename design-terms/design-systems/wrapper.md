@@ -5,6 +5,10 @@ aliases:
   - wrappers
   - wrapper container
   - wrapper element
+keywords:
+  - wrappers
+  - wrapper container
+  - wrapper element
 tags:
   - design-system
 level: foundational
@@ -57,12 +61,6 @@ The word is used at different sizes, from a whole page to a single component.
 | [React](https://react.dev/learn/passing-props-to-a-component), a common way of building interfaces | Any content. Its guide calls panels and grids visual wrappers<sup>3</sup> |
 | [Material UI](https://mui.com/material-ui/guides/composition/), a library of code | One finished component, to add something to it<sup>4</sup> |
 
-### Also called
-
-* **Container** is the closest word, and some people use the two for the same thing.<sup>5</sup> Others separate them. One writer on CSS-Tricks, a website about building web pages, uses wrapper for something that goes around a single thing.<sup>6</sup>
-* **Div** is what a developer may say. In HTML, the code that gives a web page its structure, `<div>` is a general container with no meaning of its own.<sup>7</sup>
-* **Wrap** is something else in Figma. It is a layout setting that moves things to a new row or column when they no longer fit.<sup>8</sup>
-
 ### Future friendly approach to wrappers
 
 **Use the word as a message to your developer.** When a container is there only for spacing and alignment, put "wrapper" in its name. It says: this box is here to give its children some rules, and you may not need it in code. Design tools are not as flexible as code, so a designer sometimes has to add a container that a developer can do without. If they can build it in a better way, they should.
@@ -92,6 +90,12 @@ To try this in your own design file, start here.
 * **Tell your developers what the word means to you.** The message only works if they know it. If your team already has another word for this, use that one.
 
 ***
+
+### Also called
+
+* **Container** is the closest word, and some people use the two for the same thing.<sup>5</sup> Others separate them. One writer on CSS-Tricks, a website about building web pages, uses wrapper for something that goes around a single thing.<sup>6</sup>
+* **Div** is what a developer may say. In HTML, the code that gives a web page its structure, `<div>` is a general container with no meaning of its own.<sup>7</sup>
+* **Wrap** is something else in Figma. It is a layout setting that moves things to a new row or column when they no longer fit.<sup>8</sup>
 
 ### Related terms and mentions
 

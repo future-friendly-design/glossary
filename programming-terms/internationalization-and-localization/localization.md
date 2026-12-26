@@ -3,6 +3,8 @@ term: Localization (l10n)
 slug: localization
 aliases:
   - l10n
+keywords:
+  - l10n
 level: foundational
 depth: core
 summary: Localization is the work of adapting a product to one particular language and place.

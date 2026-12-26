@@ -4,6 +4,9 @@ slug: variable-font
 aliases:
   - VF
   - OpenType variable font
+keywords:
+  - VF
+  - OpenType variable font
 level: intermediate
 depth: core
 summary: "A variable font is a kind of font file that holds a range of styles of a typeface, such as its weights, in a single file."

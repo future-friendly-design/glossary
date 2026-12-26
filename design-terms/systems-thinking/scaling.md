@@ -6,6 +6,11 @@ aliases:
   - growth versus scaling
   - growth and scaling
   - scalability
+keywords:
+  - scaling a design system
+  - growth versus scaling
+  - growth and scaling
+  - scalability
 tags:
   - systems-thinking
   - design-system
@@ -62,12 +67,6 @@ These published examples all serve more people without making everything again. 
 | [Carbon](https://carbondesignsystem.com/elements/themes/overview/), by IBM | The tokens and the components | The values, in one [theme](../theme.md) or another.<sup>2</sup> A theme is a set of styling decisions for one context |
 | [GitLab](https://design.gitlab.com/get-started/contribute) | A core that the design system team looks after | Extra parts, made and owned by other teams.<sup>3</sup> This shares the work, too |
 
-### Also called
-
-In business, "growing" and "scaling" are often used as if they meant the same thing, so ask which one people mean. Scalability is how well something can scale. In computing, it often means handling more work by adding resources, such as more servers,<sup>4</sup> which is closer to what we call growth here.
-
-A [scale](../design-tokens/scale.md) is something else. It is a range of design decisions in order, such as small, medium and large.
-
 ### Future friendly approach to scaling
 
 **Theming unlocks scaling, and design tokens help you scale theming.** Think of planting. With growth, you plant one seed and get one stem, so more stems need more seeds. With scaling, you plant one seed and get four.
@@ -90,6 +89,12 @@ Scaling a design system means ensuring it remains consistent, efficient, and ada
 * **Add layers when you need them.** More tokens can make a system more flexible, and each one has to be looked after. Wait until something real asks for them.
 
 ***
+
+### Also called
+
+In business, "growing" and "scaling" are often used as if they meant the same thing, so ask which one people mean. Scalability is how well something can scale. In computing, it often means handling more work by adding resources, such as more servers,<sup>4</sup> which is closer to what we call growth here.
+
+A [scale](../design-tokens/scale.md) is something else. It is a range of design decisions in order, such as small, medium and large.
 
 ### Related terms and mentions
 

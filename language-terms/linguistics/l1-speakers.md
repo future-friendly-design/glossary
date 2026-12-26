@@ -5,6 +5,10 @@ aliases:
   - first-language speakers
   - native speakers
   - mother-tongue speakers
+keywords:
+  - first-language speakers
+  - native speakers
+  - mother-tongue speakers
 level: foundational
 depth: deep
 summary: "The L1 speakers of a language are the people who learned it as a first language, usually in early childhood."

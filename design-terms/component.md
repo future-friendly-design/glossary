@@ -5,6 +5,10 @@ aliases:
   - UI component
   - components
   - design system component
+keywords:
+  - UI component
+  - components
+  - design system component
 tags:
   - design-system
 level: foundational
@@ -58,14 +62,6 @@ These teams, tools and guides all describe components. They draw the line in dif
 | [Base UI](https://base-ui.com/react/overview/about), a library of code | Pieces with no styling at all. Each team adds its own<sup>5</sup> |
 | [Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma), a design tool | Almost anything you want to reuse, such as a button, an icon or a layout<sup>6</sup> |
 
-### Also called
-
-The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
-
-* **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>7</sup>
-* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>8</sup> molecules are simple groups of them,<sup>9</sup> and organisms are relatively complex components made of those smaller pieces.<sup>10</sup> This glossary calls both molecules and organisms [composed components](design-systems/composed-component.md).
-* **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>11</sup> A component does not have to be built with them.
-
 ### Common mistake
 
 Naming a component for how it looks. A component called "Pill" is named for its shape, not for what it is or what it does. The day the corners become square, the name is wrong, and changing it is a [breaking change](breaking-change.md), an update that requires an engineer to manually update the code. Name it for its job instead.
@@ -98,6 +94,14 @@ To try this with your own components, start here.
 * **Split one when it has a different job.** A component with many variations can become [sibling components](design-systems/sibling-component.md), which are separate components of the same family. Good reasons are different parts inside, or a purpose of its own, where a designer would never swap one for the other. Splitting can also keep a design file fast. In code, the same family may be fine as one component.
 
 ***
+
+### Also called
+
+The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
+
+* **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>7</sup>
+* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>8</sup> molecules are simple groups of them,<sup>9</sup> and organisms are relatively complex components made of those smaller pieces.<sup>10</sup> This glossary calls both molecules and organisms [composed components](design-systems/composed-component.md).
+* **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>11</sup> A component does not have to be built with them.
 
 ### Related terms and mentions
 

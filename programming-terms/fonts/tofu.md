@@ -4,6 +4,9 @@ slug: tofu
 aliases:
   - .notdef glyph
   - missing glyph box
+keywords:
+  - .notdef glyph
+  - missing glyph box
 level: foundational
 depth: core
 summary: "Tofu is the nickname for the empty box that appears in place of a character when no font available to the software has a glyph for it."

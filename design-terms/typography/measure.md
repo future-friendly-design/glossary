@@ -2,6 +2,8 @@
 term: Measure
 slug: measure
 aliases: [line length]
+keywords:
+  - line length
 tags: [typography]
 level: intermediate
 depth: deep

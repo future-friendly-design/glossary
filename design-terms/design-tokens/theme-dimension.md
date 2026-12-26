@@ -4,6 +4,9 @@ slug: theme-dimension
 aliases:
   - theme switch
   - theme modifier
+keywords:
+  - theme switch
+  - theme modifier
 tags:
   - design-token
 level: intermediate
@@ -62,17 +65,6 @@ These published design systems split their theming into different switches. None
 
 One list, as in Carbon, is simple when there are only a few themes. Separate switches help when the choices have to mix.
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Theme switch | The plainest name, because it says what you do with it. |
-| Layer of theming | Used when you add one switch on top of another, such as high contrast on top of light and dark. |
-| Modifier | The word in the Design Tokens Community Group's document for theming. Each option is called a context.<sup>6</sup> |
-| Variable collection with modes | How it is often set up in Figma. The [collection](../design-systems/variable-collection.md), a group of related variables, is the switch, and each [mode](../design-systems/mode.md) is one option. |
-
-Watch out for the word dimension by itself. In a token file, where design tokens are written down, `dimension` is a [token type](token-type.md) for a distance, such as a width or a height.<sup>7</sup> A dimension token holds a measurement. A theme dimension holds a set of themes.
-
 ### Common mistake
 
 Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit in a grid, so it is natural to ask, "Is that just an extra column or an extra row?" The grid works for light and dark. Then you add a second brand, a compact version and another platform, and you can no longer tell where anything goes. The problem has many sides and the grid has two. Draw it as a map first, with one box for each switch and lines to the decisions it changes. Decide where it lives in your tool after that.
@@ -94,10 +86,21 @@ Multiply the options, 2 × 2 × 2 × 1 × 5, and you get 40 combinations. Nobody
 When you plan your own switches, try this.
 
 * **Write down what each switch is, and what it is not.** Take density. Is it only spacing, or does it change [line height](../typography/line-height.md) too? Two people on the same team will often give different answers. It is cheaper to find that out on a sticky note than in a finished file.
-* **Try to give each decision to one switch.** The Design Tokens Community Group advises this too, because overlap is harder to think about and leads to mistakes.<sup>8</sup> If the brand and the colour mode both set the same button colour, whichever one is applied last wins. A brand can still have its own light and dark colours, as long as only one switch chooses between them.
+* **Try to give each decision to one switch.** The Design Tokens Community Group advises this too, because overlap is harder to think about and leads to mistakes.<sup>6</sup> If the brand and the colour mode both set the same button colour, whichever one is applied last wins. A brand can still have its own light and dark colours, as long as only one switch chooses between them.
 * **Think about who is flipping the switches.** A designer with a deadline wants to turn on their brand and have the colour, typeface and shape all follow. Put the decisions that always change together behind one switch, even if that is more work for the people who maintain it.
 
 ***
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Theme switch | The plainest name, because it says what you do with it. |
+| Layer of theming | Used when you add one switch on top of another, such as high contrast on top of light and dark. |
+| Modifier | The word in the Design Tokens Community Group's document for theming. Each option is called a context.<sup>7</sup> |
+| Variable collection with modes | How it is often set up in Figma. The [collection](../design-systems/variable-collection.md), a group of related variables, is the switch, and each [mode](../design-systems/mode.md) is one option. |
+
+Watch out for the word dimension by itself. In a token file, where design tokens are written down, `dimension` is a [token type](token-type.md) for a distance, such as a width or a height.<sup>8</sup> A dimension token holds a measurement. A theme dimension holds a set of themes.
 
 ### Related terms and mentions
 
@@ -115,6 +118,6 @@ When you plan your own switches, try this.
 3. "System: spectrum, express, spectrum-two" and "Color: light, dark" and "Scale: medium, large" - Theme, Spectrum Web Components (Adobe) [https://opensource.adobe.com/spectrum-web-components/tools/theme/](https://opensource.adobe.com/spectrum-web-components/tools/theme/)
 4. "determines the look and feel used by the lib (colors, font weight, etc)." and "used to enable/disable the dark mode support." and "The compact density uses smaller spacing, text presets and border radii." - Theme config, Mística (Telefónica) [https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md)
 5. "There are two default light themes and two default dark themes. The light themes are based on White and Gray 10 backgrounds, and the dark themes use Gray 100 and Gray 90 backgrounds." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
-6. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10, Contexts [https://www.designtokens.org/tr/2025.10/resolver/#contexts](https://www.designtokens.org/tr/2025.10/resolver/#contexts)
-7. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, Dimension [https://www.designtokens.org/tr/2025.10/format/#dimension](https://www.designtokens.org/tr/2025.10/format/#dimension)
-8. "Making modifiers orthogonal as much as possible reduces cognitive load and reduces user error." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)
+6. "Making modifiers orthogonal as much as possible reduces cognitive load and reduces user error." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)
+7. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10, Contexts [https://www.designtokens.org/tr/2025.10/resolver/#contexts](https://www.designtokens.org/tr/2025.10/resolver/#contexts)
+8. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, Dimension [https://www.designtokens.org/tr/2025.10/format/#dimension](https://www.designtokens.org/tr/2025.10/format/#dimension)

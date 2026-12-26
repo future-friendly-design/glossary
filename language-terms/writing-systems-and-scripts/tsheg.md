@@ -4,6 +4,9 @@ slug: tsheg
 aliases:
   - tsek
   - syllable dot
+keywords:
+  - tsek
+  - syllable dot
 level: intermediate
 depth: core
 summary: >-

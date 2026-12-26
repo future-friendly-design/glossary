@@ -3,6 +3,8 @@ term: Theme
 slug: theme
 aliases:
   - theming
+keywords:
+  - theming
 tags:
   - design-system
 level: foundational
@@ -70,15 +72,6 @@ The word is also used at three levels, so check which one people mean.
 | Token files | A set of values for the same token names. The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md), a W3C community group, has a separate document for this. It lists theming as one reason a token needs more than one value,<sup>9</sup> and it calls each alternative a context.<sup>10</sup> |
 | Figma | Figma has [variables](figma-variable.md), the values it stores, and [modes](design-systems/mode.md), the sets of those values you can switch between. Its help pages name light and dark colour themes as one use for modes.<sup>11</sup> |
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Theming | The work of making themes and switching between them. |
-| Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. A theme can be wider than a mode, because it can be made of several modes. |
-| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>12</sup> |
-| Context | The word in the community group's document for one alternative set of tokens.<sup>13</sup> |
-
 ### Common mistake
 
 Putting a theme's own content in the token name. Each theme gives its own value to the same token names, so the names have to stay the same. If brand A's colour token is called `apple-color` and brand B's is called `berry-color`, theme switching no longer works, because the button would have to ask for a different name each time. Name the token for the job it does, and let each brand give that one name its own value.
@@ -109,6 +102,15 @@ To try this in your own system, start here.
 * **Look for where the theme is applied.** When one card on a screen has the wrong colours, a theme has often been set on that card, and it no longer follows the page around it. Remove the setting there before you change any values.
 
 ***
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Theming | The work of making themes and switching between them. |
+| Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. A theme can be wider than a mode, because it can be made of several modes. |
+| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>12</sup> |
+| Context | The word in the community group's document for one alternative set of tokens.<sup>13</sup> |
 
 ### Related terms and mentions
 

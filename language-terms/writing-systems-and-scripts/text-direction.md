@@ -5,6 +5,10 @@ aliases:
   - writing direction
   - base direction
   - directionality
+keywords:
+  - writing direction
+  - base direction
+  - directionality
 level: foundational
 depth: deep
 summary: >-

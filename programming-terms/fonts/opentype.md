@@ -4,6 +4,9 @@ slug: opentype
 aliases:
   - OTF
   - OpenType font format
+keywords:
+  - OTF
+  - OpenType font format
 level: foundational
 depth: core
 summary: OpenType is a font file format, and it is the most widely used one.

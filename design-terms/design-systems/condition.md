@@ -5,6 +5,10 @@ aliases:
   - conditions
   - conditional state
   - conditional states
+keywords:
+  - conditions
+  - conditional state
+  - conditional states
 tags:
   - design-system
 level: intermediate
@@ -65,12 +69,6 @@ Design systems and tools don't agree on how much the word covers.
 | [Panda CSS](https://panda-css.com/docs/styling/conditional-styles), a tool for styling web pages | Wider too. It counts the width of the screen, a state such as hover, and extra information written in the code<sup>3</sup> |
 | [Figma](https://help.figma.com/hc/en-us/articles/15253220891799-Multiple-actions-and-conditionals), a design tool, in its prototypes (designs you can click through) | A test. If it is met, the prototype does something<sup>4</sup> |
 
-### Also called
-
-Most people say **state**, or component state. Many use the two words for the same thing. If you want to keep them apart, the condition is what is true, such as "a pointer is over it", and the state is how the component looks because of it. You may also hear conditional state, which joins the two.
-
-Tailwind CSS, a set of small ready-made styles for web pages, writes a condition in front of a style and calls that a variant. [Variant](variant.md) shows how.
-
 ### Future friendly approach to conditions
 
 **Ask what is true right now, and give each kind of answer its own place.** A condition tells the system when a design decision should be used. A red border, for example, is for when the information is wrong.
@@ -98,6 +96,12 @@ To try this with a component of your own, start here.
 * **Ask who changes it.** If the component changes by itself, or because someone is using it, it is a condition. If a person picks it once, when they make the page, it is a [variation](variation.md).
 
 ***
+
+### Also called
+
+Most people say **state**, or component state. Many use the two words for the same thing. If you want to keep them apart, the condition is what is true, such as "a pointer is over it", and the state is how the component looks because of it. You may also hear conditional state, which joins the two.
+
+Tailwind CSS, a set of small ready-made styles for web pages, writes a condition in front of a style and calls that a variant. [Variant](variant.md) shows how.
 
 ### Related terms and mentions
 

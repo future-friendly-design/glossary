@@ -3,6 +3,8 @@ term: Abjad
 slug: abjad
 aliases:
   - consonantal alphabet
+keywords:
+  - consonantal alphabet
 level: intermediate
 depth: core
 summary: >-

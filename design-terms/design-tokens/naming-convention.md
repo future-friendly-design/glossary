@@ -4,6 +4,9 @@ slug: naming-convention
 aliases:
   - naming conventions
   - naming rules
+keywords:
+  - naming conventions
+  - naming rules
 tags:
   - design-token
 level: foundational
@@ -56,12 +59,6 @@ Both of these published design systems write down their rules for names. They co
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | A short list for colour, such as `default`, `muted` and `emphasis`<sup>1</sup> | In names for components, the component comes before the property, and the state comes last, as in `control-danger-borderColor-rest`<sup>2</sup> | One character between the parts, which is a dash in CSS and a dot in JavaScript<sup>3</sup> |
 | [GitLab](https://design.gitlab.com/product-foundations/design-tokens-authoring) | Words such as `default`, `subtle` and `strong`, in [its guide to reading tokens](https://design.gitlab.com/product-foundations/design-tokens-reading)<sup>4</sup> | Ten possible parts, from the group to the state<sup>5</sup> | Periods in the design token's name, such as `text.color.heading` |
 
-### Also called
-
-Teams also say naming rules. Some people say taxonomy, a word that some standards keep for agreed words arranged from wider to narrower. The [controlled vocabulary](controlled-vocabulary.md) page explains both meanings. Some people use "naming convention" for only one of the three parts. In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>6</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
-
-The wide meaning is also the one in ISO/IEC 11179-5, an international standard for naming data. It calls a naming convention a set of rules for creating names.<sup>7</sup> If you know that standard, watch two of its words. Its "syntactic" rules are about the order of the words, which this glossary calls the naming pattern. Its "lexical" rules cover the list of words and the characters you can use.<sup>8</sup>
-
 ### Future friendly approach to naming conventions
 
 **Keep the three sets of rules apart, so you can tell which one is broken.** This token comes from Future Friendly UI, Sam Gordashko's design system.
@@ -83,6 +80,12 @@ To write your own naming convention, try this.
 * **Write it down where people and agents can both read it.** An agent is AI software that does tasks for you. Put the reasons in an [architecture decision record](../architecture-decision-record.md), a log of why you decided something.
 
 ***
+
+### Also called
+
+Teams also say naming rules. Some people say taxonomy, a word that some standards keep for agreed words arranged from wider to narrower. The [controlled vocabulary](controlled-vocabulary.md) page explains both meanings. Some people use "naming convention" for only one of the three parts. In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>6</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
+
+The wide meaning is also the one in ISO/IEC 11179-5, an international standard for naming data. It calls a naming convention a set of rules for creating names.<sup>7</sup> If you know that standard, watch two of its words. Its "syntactic" rules are about the order of the words, which this glossary calls the naming pattern. Its "lexical" rules cover the list of words and the characters you can use.<sup>8</sup>
 
 ### Related terms and mentions
 

@@ -4,6 +4,9 @@ slug: script-rules
 aliases:
   - script behaviors
   - script-specific behavior
+keywords:
+  - script behaviors
+  - script-specific behavior
 level: foundational
 depth: deep
 summary: >-

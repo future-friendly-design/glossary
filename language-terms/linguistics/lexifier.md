@@ -3,6 +3,8 @@ term: Lexifier
 slug: lexifier
 aliases:
   - superstrate
+keywords:
+  - superstrate
 level: advanced
 depth: deep
 summary: >-

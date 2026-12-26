@@ -4,6 +4,9 @@ slug: syloti-nagri
 aliases:
   - Sylheti Nagri
   - Sylheti Nagari
+keywords:
+  - Sylheti Nagri
+  - Sylheti Nagari
 level: advanced
 depth: core
 summary: >-

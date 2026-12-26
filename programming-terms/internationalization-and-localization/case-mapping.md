@@ -5,6 +5,11 @@ aliases:
   - case conversion
   - uppercasing
   - lowercasing
+keywords:
+  - case conversion
+  - uppercasing
+  - lowercasing
+  - text-transform
 level: intermediate
 depth: deep
 summary: >-
@@ -70,10 +75,6 @@ That is where case mapping meets [locale](locale.md), and where the two differ. 
 
 Two neighbours are easy to mistake for case mapping. A "capitalize each word" setting is not title case, because which words take a capital in a title depends on the language.<sup>21</sup> And matching text while ignoring capitals, as a search box does, is a separate operation called case folding. It is made for comparing text, where case mapping is made for showing it.<sup>22</sup>
 
-### Also called
-
-CSS: `text-transform`
-
 ### Common mistake
 
 Changing the case of the text that is stored, on the assumption that it can be changed back. It cannot.<sup>23</sup> A German street name saved as `STRASSE` comes back as `strasse`: the ß is gone, and nothing in the data says it was ever there. A database of customer names saved in capitals has lost the same kind of information for every name in it. Keep text the way its author wrote it, and change the case only when showing it.
@@ -85,6 +86,10 @@ Changing the case of the text that is stored, on the assumption that it can be c
 * **Test with the words that break.** Try `istanbul` marked as Turkish, `straße`, `ijsland` marked as Dutch, a Greek word with an accent, a Georgian word, and a word in a script without case. Check the letters first, in each browser and app the product supports, because they do not all apply the same rules. Then check the width of the component, because the text may have grown. If the Georgian word changed, check that the font in use has shapes for the Georgian capitals.
 
 ***
+
+### Also called
+
+CSS: `text-transform`
 
 ### Related terms and mentions
 

@@ -6,6 +6,13 @@ aliases:
   - UI library
   - design library
   - Figma library
+keywords:
+  - component libraries
+  - UI library
+  - design library
+  - Figma library
+  - Library
+  - Shared library
 tags:
   - design-system
 level: foundational
@@ -69,18 +76,9 @@ These published libraries reach people in different ways.
 
 In a design tool, a library can hold more than components. A Figma library is a collection of design assets, like components, [styles](style.md) and [variables](../figma-variable.md).<sup>8</sup>
 
-### Also called
-
-Figma: library · Penpot: shared library.<sup>9</sup> Nielsen Norman Group also uses the name design library.<sup>10</sup> Brad Frost uses pattern library as the main name, and gives UI library and component library as other names for it.<sup>11</sup>
-
-Two neighbours are easy to confuse with it.
-
-* **A pattern library** shows how the single pieces combine into larger groups and layouts.<sup>12</sup> Not everyone separates the two, so ask what a team means.
-* **A design system** is more than its library. It also includes the [design tokens](../design-token.md) (the named design decisions), the [documentation](documentation.md), and the decisions about how everything works together.
-
 ### Future friendly approach to component libraries
 
-**Keep the design library and the code library telling the same story, and make the right component easy to find.** Material Design is a good one to look at. It is Google's design system, and [Nielsen Norman Group](https://www.nngroup.com/articles/design-systems-101/) describes its component library.<sup>13</sup> The version of it in Figma represents a package of code that is available to developers. If you make a screen for an Android app from those components, and don't change them very much, a developer can use the matching code to build it.
+**Keep the design library and the code library telling the same story, and make the right component easy to find.** Material Design is a good one to look at. It is Google's design system, and [Nielsen Norman Group](https://www.nngroup.com/articles/design-systems-101/) describes its component library.<sup>9</sup> The version of it in Figma represents a package of code that is available to developers. If you make a screen for an Android app from those components, and don't change them very much, a developer can use the matching code to build it.
 
 To try this with your own library, start here.
 
@@ -89,6 +87,15 @@ To try this with your own library, start here.
 * **Warn people before a breaking change.** Tell them before you publish it, so nobody is surprised by the update.
 
 ***
+
+### Also called
+
+Figma: library · Penpot: shared library.<sup>10</sup> Nielsen Norman Group also uses the name design library.<sup>11</sup> Brad Frost uses pattern library as the main name, and gives UI library and component library as other names for it.<sup>12</sup>
+
+Two neighbours are easy to confuse with it.
+
+* **A pattern library** shows how the single pieces combine into larger groups and layouts.<sup>13</sup> Not everyone separates the two, so ask what a team means.
+* **A design system** is more than its library. It also includes the [design tokens](../design-token.md) (the named design decisions), the [documentation](documentation.md), and the decisions about how everything works together.
 
 ### Related terms and mentions
 
@@ -109,8 +116,8 @@ To try this with your own library, start here.
 6. "This is not a component library. It is how you build your component library." - Introduction, shadcn/ui [https://ui.shadcn.com/docs](https://ui.shadcn.com/docs)
 7. "USWDS 3 design assets are maintained in Figma and Sketch formats." - Getting started for designers, U.S. Web Design System [https://designsystem.digital.gov/documentation/getting-started-for-designers/](https://designsystem.digital.gov/documentation/getting-started-for-designers/)
 8. "In Figma, a library is a collection of design assets, like components, styles, and variables." - Guide to libraries in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma](https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma)
-9. "You can publish any regular file as a shared library." - Libraries, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/libraries/](https://help.penpot.app/user-guide/design-systems/libraries/)
-10. "Component libraries (also known as design libraries) are what many people associate with design systems" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
-11. "Pattern libraries, also known as front-end style guides, UI libraries, or component libraries, are quickly becoming a cornerstone of modern interface design." - Atomic Design, chapter 1, Brad Frost [https://atomicdesign.bradfrost.com/chapter-1/](https://atomicdesign.bradfrost.com/chapter-1/)
-12. "Component libraries specify individual UI elements, while pattern libraries show how those elements combine into larger groupings and layouts." - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
-13. "Google’s Material 3 Design system features a component library, which includes implementation guidelines and resources for specific development frameworks" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
+9. "Google’s Material 3 Design system features a component library, which includes implementation guidelines and resources for specific development frameworks" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
+10. "You can publish any regular file as a shared library." - Libraries, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/libraries/](https://help.penpot.app/user-guide/design-systems/libraries/)
+11. "Component libraries (also known as design libraries) are what many people associate with design systems" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
+12. "Pattern libraries, also known as front-end style guides, UI libraries, or component libraries, are quickly becoming a cornerstone of modern interface design." - Atomic Design, chapter 1, Brad Frost [https://atomicdesign.bradfrost.com/chapter-1/](https://atomicdesign.bradfrost.com/chapter-1/)
+13. "Component libraries specify individual UI elements, while pattern libraries show how those elements combine into larger groupings and layouts." - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)

@@ -4,6 +4,9 @@ slug: figure-styles
 aliases:
   - numeral styles
   - figures
+keywords:
+  - numeral styles
+  - figures
 level: advanced
 depth: core
 summary: In typography, figure styles are the different designs a font can hold for the digits 0 to 9, such as lining or oldstyle shapes and tabular or proportional widths.

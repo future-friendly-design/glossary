@@ -4,6 +4,9 @@ slug: cjk
 aliases:
   - CJK characters
   - CJKV
+keywords:
+  - CJK characters
+  - CJKV
 level: intermediate
 depth: core
 summary: CJK is a collective term for the writing systems of China, Japan, and Korea.

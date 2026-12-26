@@ -4,6 +4,9 @@ slug: diacritic
 aliases:
   - diacritical mark
   - accent
+keywords:
+  - diacritical mark
+  - accent
 level: foundational
 depth: core
 summary: >-

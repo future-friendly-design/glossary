@@ -3,6 +3,8 @@ term: Orthography
 slug: orthography
 aliases:
   - spelling system
+keywords:
+  - spelling system
 level: intermediate
 depth: deep
 summary: >-

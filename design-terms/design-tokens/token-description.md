@@ -4,6 +4,9 @@ slug: token-description
 aliases:
   - design token description
   - "$description"
+keywords:
+  - design token description
+  - $description
 tags:
   - design-token
 level: foundational
@@ -57,10 +60,6 @@ These design systems write down what a token is for, and they keep the note in d
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a format for token files that writes the description as `$description`. It is optional plain text explaining the token's purpose.<sup>6</sup> What happens to it next depends on the tool. The format says design tools may show it where tokens are picked,<sup>7</sup> and a tool that turns tokens into code may write it into the code as a comment, a note for people that the computer skips.<sup>8</sup> A [group](token-group.md), a folder-like set of tokens that belong together, can have a description too.<sup>9</sup>
 
-### Also called
-
-In a token file, a description is labelled `$description`. People call it a description, or a design token description. It is not the same as a code comment, although a tool may turn it into one.
-
 ### Common mistake
 
 Repeating the name or the value in the token description. "Small space, 0.5rem" on a small space token tells nobody anything new, and it makes your files bigger. It gets worse on a colour [decision token](decision-token.md), a token for how you intend a colour to be used. Its value changes with the [theme](../theme.md), the set of styling decisions for a context such as [dark mode](../design-systems/mode.md). A note that says "dark grey" is wrong as soon as the theme switches, so never state a value there.
@@ -91,6 +90,10 @@ To try this in your own system, start here.
 * **Put shared notes on the group.** When something is true for every token in a group, write it once on the group and keep each token's note for what is special about it. Descriptions at the group level could help agents (software that does tasks for you) and developers without cluttering the experience for designers in Figma.
 
 ***
+
+### Also called
+
+In a token file, a description is labelled `$description`. People call it a description, or a design token description. It is not the same as a code comment, although a tool may turn it into one.
 
 ### Related terms and mentions
 

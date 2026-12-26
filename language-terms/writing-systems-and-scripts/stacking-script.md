@@ -4,6 +4,9 @@ slug: stacking-script
 aliases:
   - vertical stacking
   - stacked consonants
+keywords:
+  - vertical stacking
+  - stacked consonants
 level: advanced
 depth: core
 summary: >-

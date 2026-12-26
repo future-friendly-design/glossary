@@ -5,6 +5,10 @@ aliases:
   - deprecated
   - deprecate
   - sunsetting
+keywords:
+  - deprecated
+  - deprecate
+  - sunsetting
 tags:
   - design-system
 level: foundational
@@ -72,10 +76,6 @@ Design tokens can carry the mark in the file itself. The [Design Tokens Communit
 }
 ```
 
-### Also called
-
-Sunsetting and retiring are used for the same idea, and often for the whole path to removal. Obsolete is an older word that some people use for a thing that is already gone. MDN stopped using it, because the difference was not very helpful.<sup>10</sup>
-
 ### Future friendly approach to deprecation
 
 **Keep the old one working, put the new one beside it, and make the old one easy to spot.** People can finish what they are working on, and use the new one from now on.
@@ -93,10 +93,14 @@ To try this in your own system, start here. If another way suits your team, use 
 * **Give old components a place of their own.** In the design file, move them into a frame, a box that holds other things, or a page with "deprecated" in the name. You can even call it the graveyard. Everyone can see what is old, and the rest of the file stays tidy.
 * **Add a light red background.** It helps you to notice them, and the word helps everyone, including people who do not see the red.
 * **Answer three questions in the same place.** "Deprecated" tells people what not to use. They also need to know what replaces it, why, and when it will be removed. The component's description is a good place for the answers, because people can see them when they are about to use it.
-* **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>11</sup> The removal is a [breaking change](../breaking-change.md), so in Semantic Versioning the first number goes up. [Versioning](versioning.md) explains the numbers.
+* **Leave time.** Semantic Versioning, a widely used set of rules for numbering releases, advises that at least one minor release contains the deprecation before the part is removed.<sup>10</sup> The removal is a [breaking change](../breaking-change.md), so in Semantic Versioning the first number goes up. [Versioning](versioning.md) explains the numbers.
 * **Finish the job.** Decide who checks that nothing uses the old part, and then remove it. A library full of things that were deprecated years ago is as confusing as one with no marks at all.
 
 ***
+
+### Also called
+
+Sunsetting and retiring are used for the same idea, and often for the whole path to removal. Obsolete is an older word that some people use for a thing that is already gone. MDN stopped using it, because the difference was not very helpful.<sup>11</sup>
 
 ### Related terms and mentions
 
@@ -118,5 +122,5 @@ To try this in your own system, start here. If another way suits your team, use 
 7. "When a component or style is deprecated it should remain available for at least one milestone before fully being removed from the UI kit." - Breaking changes, GitLab Pajamas [https://design.gitlab.com/get-started/uik-breaking-changes](https://design.gitlab.com/get-started/uik-breaking-changes)
 8. "Append (⚠️ DEPRECATED) to the page name." and "Deprecated pages have a color.red.100 background color" - Breaking changes, GitLab Pajamas [https://design.gitlab.com/get-started/uik-breaking-changes](https://design.gitlab.com/get-started/uik-breaking-changes)
 9. "The $deprecated property MAY be used to mark a token as deprecated, and optionally explain the reason." - Design Tokens Format Module 2025.10, Deprecated (optional) [https://www.designtokens.org/tr/2025.10/format/](https://www.designtokens.org/tr/2025.10/format/)
-10. "Because the distinction between obsolete and deprecated is not very helpful, we do not use the term obsolete on MDN Web Docs anymore." - Experimental, deprecated, and obsolete, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete)
-11. "there should be at least one minor release that contains the deprecation so that users can smoothly transition to the new API." - Semantic Versioning 2.0.0, How should I handle deprecating functionality? (advice) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+10. "there should be at least one minor release that contains the deprecation so that users can smoothly transition to the new API." - Semantic Versioning 2.0.0, How should I handle deprecating functionality? (advice) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+11. "Because the distinction between obsolete and deprecated is not very helpful, we do not use the term obsolete on MDN Web Docs anymore." - Experimental, deprecated, and obsolete, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Experimental_deprecated_obsolete)

@@ -4,6 +4,9 @@ slug: arabic-script
 aliases:
   - arabic
   - arabic alphabet
+keywords:
+  - arabic
+  - arabic alphabet
 level: intermediate
 depth: core
 summary: >-

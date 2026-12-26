@@ -3,6 +3,8 @@ term: Input method editor (IME)
 slug: input-method-editor
 aliases:
   - IME
+keywords:
+  - IME
 level: intermediate
 depth: deep
 summary: An input method editor (IME) is software that turns what a person types into the characters they mean, usually by offering a list of choices to pick from.

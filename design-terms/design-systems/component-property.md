@@ -6,6 +6,11 @@ aliases:
   - component prop
   - props
   - prop
+keywords:
+  - component properties
+  - component prop
+  - props
+  - prop
 tags:
   - design-system
 level: foundational
@@ -61,21 +66,13 @@ These design tools and code frameworks, which are sets of code that developers b
 | [React](https://react.dev/learn/passing-props-to-a-component), a code framework | Prop | Any value a developer wants to give the component, not only how it looks<sup>3</sup> |
 | [Angular](https://angular.dev/guide/components/inputs), a code framework | Input | The data a component accepts. Angular says inputs are similar to props<sup>4</sup> |
 
-### Also called
-
-Figma: component property. People often say "prop" for short. **Props** is also a common word in code. In React, a common way of building interfaces, props are described as "knobs" that you can adjust.<sup>5</sup> Not all code uses that word. Angular says inputs, and for Web Components, a set of web technologies for making your own elements, the words are attributes and properties.<sup>6</sup>
-
-The two do not always match one to one. A value such as `hover` may be something you choose only in the design file, because in code the browser already knows when someone is pointing at the button. A prop in code may change nothing you can see, so the design file may leave it out.
-
-A component property is not a CSS property. CSS, the code that styles web pages, has properties such as `color`, and each one controls a single part of how something looks.
-
 ### Common mistake
 
 Using the tool's own words as names. If a text property called "text" changes a text layer called "text", you can't explain to a teammate or an agent which one you mean. Figma already has text layers and text properties, so the word tells nobody anything new. Name the property for the thing it changes, such as `label-copy`. Copy is what writers call the words in a design, so this is the words of the label.
 
 ### Future friendly approach to component properties
 
-**Name each property for the thing it changes, and try to use the same name in the design file and in code.** These are some of the properties of `button-neutral` in Future Friendly UI, Sam Gordashko's [design system](../design-system.md). In Figma, component properties come in different types.<sup>7</sup> There are five at the moment, and this button uses all of them.
+**Name each property for the thing it changes, and try to use the same name in the design file and in code.** These are some of the properties of `button-neutral` in Future Friendly UI, Sam Gordashko's [design system](../design-system.md). In Figma, component properties come in different types.<sup>5</sup> There are five at the moment, and this button uses all of them.
 
 | Type | What it lets you change | In this button |
 | --- | --- | --- |
@@ -96,6 +93,14 @@ Your names can be different from these. To find yours, try this.
 
 ***
 
+### Also called
+
+Figma: component property. People often say "prop" for short. **Props** is also a common word in code. In React, a common way of building interfaces, props are described as "knobs" that you can adjust.<sup>6</sup> Not all code uses that word. Angular says inputs, and for Web Components, a set of web technologies for making your own elements, the words are attributes and properties.<sup>7</sup>
+
+The two do not always match one to one. A value such as `hover` may be something you choose only in the design file, because in code the browser already knows when someone is pointing at the button. A prop in code may change nothing you can see, so the design file may leave it out.
+
+A component property is not a CSS property. CSS, the code that styles web pages, has properties such as `color`, and each one controls a single part of how something looks.
+
 ### Related terms and mentions
 
 [Breaking change](../breaking-change.md) · [Casing](../design-tokens/casing.md) · [Component](../component.md) · [Component library](component-library.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Naming convention](../design-tokens/naming-convention.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
@@ -111,6 +116,6 @@ Your names can be different from these. To find yours, try this.
 2. "Properties define the dimensions that distinguish your variants (for example: Color, Size, State)." - Variants, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/variants/](https://help.penpot.app/user-guide/design-systems/variants/)
 3. "you can pass any JavaScript value through them, including objects, arrays, and functions." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
 4. "If you're familiar with other web frameworks, input properties are similar to props." - Accepting data with input properties, Angular [https://angular.dev/guide/components/inputs](https://angular.dev/guide/components/inputs)
-5. "You can think of props like “knobs” that you can adjust." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
-6. "Always accept primitive data (strings, numbers, booleans) as either attributes or properties." - Custom Element Best Practices, web.dev [https://web.dev/articles/custom-elements-best-practices](https://web.dev/articles/custom-elements-best-practices)
-7. "Component properties come in different types" - Explore component properties, Figma Learn [https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
+5. "Component properties come in different types" - Explore component properties, Figma Learn [https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
+6. "You can think of props like “knobs” that you can adjust." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
+7. "Always accept primitive data (strings, numbers, booleans) as either attributes or properties." - Custom Element Best Practices, web.dev [https://web.dev/articles/custom-elements-best-practices](https://web.dev/articles/custom-elements-best-practices)

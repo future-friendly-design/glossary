@@ -5,6 +5,10 @@ aliases:
   - relationships
   - connection
   - dependency
+keywords:
+  - relationships
+  - connection
+  - dependency
 tags:
   - systems-thinking
 level: foundational
@@ -47,10 +51,6 @@ The same connection can also surprise you. Say a teammate tidies up a component 
 
 Nobody can avoid that by looking at one part. You have to know what it is connected to.
 
-### Also called
-
-People also say connection or dependency. A dependency has a direction: one part needs the other. In a [token name](../design-tokens/token-name.md) or a component you may hear family words, such as [parent](../design-systems/parent-component.md), [child](../design-systems/child-component.md) and [sibling](../design-systems/sibling-component.md). Brad Frost uses them for whole systems. He describes content and interface as siblings, and brand and interface as more like a parent and a child.<sup>2</sup>
-
 ### Common mistake
 
 Changing a name without knowing what depends on it. One renamed design token, sent straight to the code, can break a live website, because the code is still asking for the old name. The person who did it was only tidying. That kind of update is called a [breaking change](../breaking-change.md), and it is easy to make by accident when the relationship isn't written down anywhere.
@@ -77,6 +77,10 @@ To find the relationships in your own system, try these.
 * **Write the relationship down when it bites.** If a change surprised you, add a note about the connection where the next person will look.
 
 ***
+
+### Also called
+
+People also say connection or dependency. A dependency has a direction: one part needs the other. In a [token name](../design-tokens/token-name.md) or a component you may hear family words, such as [parent](../design-systems/parent-component.md), [child](../design-systems/child-component.md) and [sibling](../design-systems/sibling-component.md). Brad Frost uses them for whole systems. He describes content and interface as siblings, and brand and interface as more like a parent and a child.<sup>2</sup>
 
 ### Related terms and mentions
 

@@ -6,6 +6,11 @@ aliases:
   - design token architecture
   - three-tier token architecture
   - token tiers
+keywords:
+  - token architecture
+  - design token architecture
+  - three-tier token architecture
+  - token tiers
 tags:
   - design-token
 level: foundational
@@ -69,19 +74,13 @@ Watch the words when you move between design systems. "Alias" is a tier in [Flue
 
 Teams also picture the tiers in different directions. [Primer](https://primer.style/product/primitives/token-names/) calls the tokens that hold raw values the lowest level.<sup>6</sup> Others put them at the top. It is the same idea, drawn the other way up.
 
-### Also called
-
-Token architecture is the technical term for the same thing, and design token architecture means the same. Token structure is the simpler way to say it. You may also read about three layers, as in "a three-layer architecture",<sup>7</sup> or about token tiers.<sup>8</sup>
-
-Watch for one other use. The [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, also talks about structure when it means the way [groups](token-group.md) arrange tokens inside a file.<sup>9</sup>
-
 ### Common mistake
 
 Treating the three tiers of a token structure as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several themes may need extra layers in the middle. One with several brands may need an extra layer in the first tier, for each brand's choices. Start from the decisions your team has to make, then check whether the three tiers describe them.
 
 ### Future friendly approach to token structure
 
-**Name each tier for the kind of decision it holds.** Think about this as tiers of design decisions captured as design tokens.<sup>10</sup> We use three, and information flows from the top down.
+**Name each tier for the kind of decision it holds.** Think about this as tiers of design decisions captured as design tokens.<sup>7</sup> We use three, and information flows from the top down.
 
 | Tier | What it holds | Who it is for |
 | --- | --- | --- |
@@ -116,10 +115,16 @@ To try this with your own system, start here.
 
 * **Follow one colour.** Pick one colour you already use, and follow it through each tier, the way the table does.
 * **Draw the map before you add more tokens.** Mapping is the easier way to understand how your system is structured, and it shows where the middle is getting crowded. Look at the shape of your map. If it looks more like a column, you probably don't need component-specific tokens. The more it looks like a diamond, the more likely you do, because so many things are changing and switching.
-* **Let the name show the tier.** Each tier holds different design decisions, with different uses and purposes, so the names in each tier can be written to suit it.<sup>11</sup> When each tier has its own [naming pattern](naming-pattern.md), a person can tell from the name alone where to look and whether they are meant to use it. The name becomes self-addressing, like an address you can read.
+* **Let the name show the tier.** Each tier holds different design decisions, with different uses and purposes, so the names in each tier can be written to suit it.<sup>8</sup> When each tier has its own [naming pattern](naming-pattern.md), a person can tell from the name alone where to look and whether they are meant to use it. The name becomes self-addressing, like an address you can read.
 * **Agree on the words.** If your team calls a tier something else, that is okay, as long as everyone agrees, knows what each part is called and knows how to find it.
 
 ***
+
+### Also called
+
+Token architecture is the technical term for the same thing, and design token architecture means the same. Token structure is the simpler way to say it. You may also read about three layers, as in "a three-layer architecture",<sup>9</sup> or about token tiers.<sup>10</sup>
+
+Watch for one other use. The [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, also talks about structure when it means the way [groups](token-group.md) arrange tokens inside a file.<sup>11</sup>
 
 ### Related terms and mentions
 
@@ -137,8 +142,8 @@ To try this with your own system, start here.
 4. "Fluent uses two layers of tokens." - Design tokens, Fluent 2 (Microsoft) [https://fluent2.microsoft.design/design-tokens](https://fluent2.microsoft.design/design-tokens)
 5. "Alias tokens are Fluent’s second token layer and add semantic meaning to the stored values." - Design tokens, Fluent 2 (Microsoft) [https://fluent2.microsoft.design/design-tokens](https://fluent2.microsoft.design/design-tokens)
 6. "Base tokens are the lowest level tokens and map directly to a raw value." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
-7. "A three-layer architecture should offer the best developer experience." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html](https://martinfowler.com/articles/design-token-based-ui-architecture.html)
-8. "Spectrum uses multiple token tiers to represent design decisions at different levels of abstraction." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
-9. "Groups organize design tokens into logical collections and provide a hierarchical structure for token files." - Design Tokens Format Module 2025.10, 6. Groups [https://www.designtokens.org/tr/2025.10/format/#x6-groups](https://www.designtokens.org/tr/2025.10/format/#x6-groups)
-10. "I think about this as tiers of design decisions captured as design tokens." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-11. "Recalling that each tier of our token structure represents different design decisions with different use cases and purposes in our system, let's write token names that are optimized for that!" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+7. "I think about this as tiers of design decisions captured as design tokens." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+8. "Recalling that each tier of our token structure represents different design decisions with different use cases and purposes in our system, let's write token names that are optimized for that!" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+9. "A three-layer architecture should offer the best developer experience." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html](https://martinfowler.com/articles/design-token-based-ui-architecture.html)
+10. "Spectrum uses multiple token tiers to represent design decisions at different levels of abstraction." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
+11. "Groups organize design tokens into logical collections and provide a hierarchical structure for token files." - Design Tokens Format Module 2025.10, 6. Groups [https://www.designtokens.org/tr/2025.10/format/#x6-groups](https://www.designtokens.org/tr/2025.10/format/#x6-groups)

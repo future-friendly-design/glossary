@@ -3,6 +3,8 @@ term: Text shaping
 slug: text-shaping
 aliases:
   - shaping
+keywords:
+  - shaping
 level: intermediate
 depth: deep
 summary: >-

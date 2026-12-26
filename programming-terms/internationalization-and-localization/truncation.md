@@ -4,6 +4,11 @@ slug: truncation
 aliases:
   - text truncation
   - ellipsis
+keywords:
+  - text truncation
+  - ellipsis
+  - Truncate text
+  - text-overflow
 level: foundational
 depth: deep
 summary: >-
@@ -63,23 +68,23 @@ Where the cut falls depends on the [script](../../language-terms/writing-systems
 
 A truncation rule that was only tested in one language can break in all three ways at once, in a component that looks finished.
 
-### Also called
-
-Figma: Truncate text<sup>13</sup> · CSS: `text-overflow`
-
-Both can also cut text after a set number of lines instead of one: Figma calls it Max lines,<sup>14</sup> and CSS has `line-clamp`.<sup>15</sup>
-
 ### Common mistake
 
-Cutting text to a fixed number of characters in code, such as "the first 20 characters". In JavaScript, the length of a piece of text counts [code units](../text-in-software/code-unit.md), the pieces a character is stored in, not the characters a reader sees.<sup>16</sup> A cut by that count can split an emoji or separate a symbol from its mark, so the reader sees a broken symbol before the ellipsis. Let the layout decide where to cut, or count grapheme clusters when a limit must be counted.
+Cutting text to a fixed number of characters in code, such as "the first 20 characters". In JavaScript, the length of a piece of text counts [code units](../text-in-software/code-unit.md), the pieces a character is stored in, not the characters a reader sees.<sup>13</sup> A cut by that count can split an emoji or separate a symbol from its mark, so the reader sees a broken symbol before the ellipsis. Let the layout decide where to cut, or count grapheme clusters when a limit must be counted.
 
 ### In practice
 
 * **Write the overflow rule into every component that holds text.** Say whether the text wraps, the box grows, or the text is truncated, and make truncation the last choice. Name the text that must never be truncated, such as button labels and error messages, because the cut part of those is often the meaning.
-* **Choose the way back for each component.** A table cell or a navigation item can show its full text when it receives focus.<sup>17</sup> A truncated line inside a link, such as a headline on a card, can leave the full text to the page the link opens.<sup>18</sup>
-* **Test with fake translations.** [Pseudolocalization](pseudolocalization.md) puts a marker at the start and end of every piece of text, often a bracket, so a missing end marker shows where text was truncated.<sup>19</sup>
+* **Choose the way back for each component.** A table cell or a navigation item can show its full text when it receives focus.<sup>14</sup> A truncated line inside a link, such as a headline on a card, can leave the full text to the page the link opens.<sup>15</sup>
+* **Test with fake translations.** [Pseudolocalization](pseudolocalization.md) puts a marker at the start and end of every piece of text, often a bracket, so a missing end marker shows where text was truncated.<sup>16</sup>
 
 ***
+
+### Also called
+
+Figma: Truncate text<sup>17</sup> · CSS: `text-overflow`
+
+Both can also cut text after a set number of lines instead of one: Figma calls it Max lines,<sup>18</sup> and CSS has `line-clamp`.<sup>19</sup>
 
 ### Related terms and mentions
 
@@ -104,10 +109,10 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 10. "Mongolian-based systems are typically written using a top-to-bottom inline direction with a rightward (left-to-right) block flow direction" - CSS Writing Modes Level 4, W3C [https://www.w3.org/TR/css-writing-modes-4/](https://www.w3.org/TR/css-writing-modes-4/)
 11. "These examples demonstrate which characters get hidden to make room for the ellipsis in a bidi situation: those visually at the end edge of the line" - CSS Overflow Module Level 3, section text-overflow, W3C [https://www.w3.org/TR/css-overflow-3/](https://www.w3.org/TR/css-overflow-3/)
 12. "Thai words are not separated by spaces" - The Unicode Standard, Version 18.0, Chapter 16: Southeast Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-16/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-16/)
-13. "Toggle Truncate text to hide any content that goes beyond the maximum number of lines" - Explore text properties, Figma Help Center [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-14. "Max lines allows you to set the number of lines of text before it truncates" - Explore text properties, Figma Help Center [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-15. "The line-clamp CSS property allows limiting of the contents of a block to the specified number of lines" - line-clamp, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-clamp](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-clamp)
-16. "This property returns the number of code units in the string" - String: length, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/String/length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
-17. "a mechanism is provided to reveal the truncated text on the page (for instance, the text appears on focus or on activation)" - Understanding SC 1.4.12: Text Spacing, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)
-18. "where the ellipsis is part of a section of content which includes a link, the truncated text is revealed on the linked page" - Understanding SC 1.4.12: Text Spacing, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)
-19. "Wrapping a string instantly reveals truncations in the product user interface because the delimiter is missing" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+13. "This property returns the number of code units in the string" - String: length, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/String/length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+14. "a mechanism is provided to reveal the truncated text on the page (for instance, the text appears on focus or on activation)" - Understanding SC 1.4.12: Text Spacing, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)
+15. "where the ellipsis is part of a section of content which includes a link, the truncated text is revealed on the linked page" - Understanding SC 1.4.12: Text Spacing, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)
+16. "Wrapping a string instantly reveals truncations in the product user interface because the delimiter is missing" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+17. "Toggle Truncate text to hide any content that goes beyond the maximum number of lines" - Explore text properties, Figma Help Center [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+18. "Max lines allows you to set the number of lines of text before it truncates" - Explore text properties, Figma Help Center [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+19. "The line-clamp CSS property allows limiting of the contents of a block to the specified number of lines" - line-clamp, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-clamp](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-clamp)

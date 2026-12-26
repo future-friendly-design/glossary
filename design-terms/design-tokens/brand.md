@@ -4,6 +4,9 @@ slug: brand
 aliases:
   - brand theme
   - brand identity
+keywords:
+  - brand theme
+  - brand identity
 tags:
   - design-token
 level: foundational
@@ -71,23 +74,6 @@ These published design systems can all take on the look of a brand. They use dif
 | [Halstack](https://developer.assure.dxc.com/halstack/16/guidelines/themes/), by DXC Technology | Theme | Decisions such as colours and logos<sup>3</sup> |
 | [Cloudscape](https://cloudscape.design/foundation/visual-foundation/theming/), by Amazon Web Services | Theme | Colours, typography and how round the corners are<sup>4</sup> |
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Brand theme | The set of tokens that make up one brand.<sup>5</sup> |
-| Brand identity | Often used for the visual side of a brand: its colours, type and shape. |
-| Product | Some teams say they have four products and no brands. You can call it either one, as long as everyone on the team agrees. |
-| Context | The word for one option in a theming document by the [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>6</sup> |
-
-Brand, theme and product get mixed up. A brand is one kind of theme, and a brand can have products.
-
-| Word | What it means | Example |
-| --- | --- | --- |
-| Brand | One context, and the decisions that make it unique | A company that sells plants |
-| Theme | The styling decisions for any context. A brand is one, and so is dark mode | The plant company's colours, or its dark mode |
-| Product | Something a brand offers. A brand can have several, and each can have its own look | The plant company's ordering app, its website and its stock system |
-
 ### Common mistake
 
 Thinking a brand is one colour. A team swaps the main colour, turns on the new brand, and it still looks like the old one wearing a different shirt. The greys are still the old greys, and the corners are still the old corners. Before you build, make two lists for each brand: what is unique to it, and what stays the same as the others. The first list is your brand. The second list belongs to everyone.
@@ -126,6 +112,23 @@ When you set up your own brands, try this.
 * **Check contrast again for every brand.** Contrast is the difference in lightness between text and its background. White text that is easy to read on one brand's purple may be hard to read on another brand's yellow.
 
 ***
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Brand theme | The set of tokens that make up one brand.<sup>5</sup> |
+| Brand identity | Often used for the visual side of a brand: its colours, type and shape. |
+| Product | Some teams say they have four products and no brands. You can call it either one, as long as everyone on the team agrees. |
+| Context | The word for one option in a theming document by the [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>6</sup> |
+
+Brand, theme and product get mixed up. A brand is one kind of theme, and a brand can have products.
+
+| Word | What it means | Example |
+| --- | --- | --- |
+| Brand | One context, and the decisions that make it unique | A company that sells plants |
+| Theme | The styling decisions for any context. A brand is one, and so is dark mode | The plant company's colours, or its dark mode |
+| Product | Something a brand offers. A brand can have several, and each can have its own look | The plant company's ordering app, its website and its stock system |
 
 ### Related terms and mentions
 

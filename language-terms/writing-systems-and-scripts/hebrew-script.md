@@ -4,6 +4,9 @@ slug: hebrew-script
 aliases:
   - hebrew
   - hebrew alphabet
+keywords:
+  - hebrew
+  - hebrew alphabet
 level: intermediate
 depth: core
 summary: >-

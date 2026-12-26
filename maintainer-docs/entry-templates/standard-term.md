@@ -14,10 +14,10 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | `## Definition` | Every one |
 | `### Why it matters in design systems` | Every one |
 | `### Example` or `### Examples` | Only when the Definition does not already show it |
-| `### Also called` | Only when the term has another name |
 | `### Common mistake` | `deep` only |
 | `### In practice` | `deep` only |
 | `***` | Every one |
+| `### Also called` | Only when the term has another name |
 | `### Related terms and mentions` | Every one |
 | `### Further reading` | Every one |
 | `### Sources` | Every one |

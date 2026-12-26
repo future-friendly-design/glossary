@@ -5,6 +5,10 @@ aliases:
   - white label
   - white labelling
   - white-label design system
+keywords:
+  - white label
+  - white labelling
+  - white-label design system
 tags:
   - design-token
 level: intermediate
@@ -61,14 +65,6 @@ These published design systems all let a team put a different brand on the same 
 
 Not every white-label product starts out neutral. Design system author Brad Frost describes another way, where you start from a finished brand and override some of it, almost always the colour and [typography](../../terms/typography.md).<sup>7</sup>
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| White label, white labelling | The same term without the hyphen, and the word for doing it. |
-| Skinning | An informal word for giving the same components a new look. |
-| Multi-brand | Close, but not always the same. A multi-brand system serves a set of brands you may already know, such as five brands owned by one company. A white-label system also has to be ready for a client you have not met yet. |
-
 ### Common mistake
 
 Building for every client you can imagine. If you never know what is coming, it is tempting to make everything changeable, and then the system becomes too complicated to maintain. Look back at your last four or five projects instead. What changed from one brand to the next, and what stayed the same? Build for that overlap. If the roundness of the corners was the same every time, it may not need a switch yet.
@@ -94,6 +90,14 @@ When you build your own, try this.
 * **Keep clients apart.** You don't want one client to open a file and see another client's work. You can give each brand its own file, as long as every file is set up in exactly the same way.
 
 ***
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| White label, white labelling | The same term without the hyphen, and the word for doing it. |
+| Skinning | An informal word for giving the same components a new look. |
+| Multi-brand | Close, but not always the same. A multi-brand system serves a set of brands you may already know, such as five brands owned by one company. A white-label system also has to be ready for a client you have not met yet. |
 
 ### Related terms and mentions
 

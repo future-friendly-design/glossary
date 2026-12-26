@@ -5,6 +5,10 @@ aliases:
   - BMP
   - Unicode plane
   - supplementary plane
+keywords:
+  - BMP
+  - Unicode plane
+  - supplementary plane
 level: intermediate
 depth: core
 summary: >-

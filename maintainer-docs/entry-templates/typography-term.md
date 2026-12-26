@@ -12,10 +12,10 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `## Definition` | Every one. Opens with "In typography, ..." |
 | `### Why it matters in design systems` | Every one |
 | `### Example` or `### Examples` | Only when it adds something the Definition does not show |
-| `### Also called` | Only when the term has another name |
 | `### Do and don't`, here, or `### In practice`, after Common mistake | Only when there is guidance to give. Which one is open; see below |
 | `### Common mistake` | Only when there is a real one |
 | `***` | Every one |
+| `### Also called` | Only when the term has another name |
 | `### Related terms and mentions` | Every one |
 | `### Further reading` | Every one |
 | `### Sources` | Every one |

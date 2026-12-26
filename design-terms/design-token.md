@@ -4,6 +4,9 @@ slug: design-token
 aliases:
   - token
   - design tokens
+keywords:
+  - token
+  - design tokens
 tags:
   - design-token
 level: foundational
@@ -69,13 +72,9 @@ Salesforce originally introduced design tokens to make it easier to update desig
 
 The [Design Tokens Community Group](design-tokens/design-tokens-community-group.md), a W3C community group, publishes a format for writing tokens in files that tools can read. The group says it is not a W3C standard.<sup>6</sup> In that format, a token needs a [name](design-tokens/token-name.md) and a value.<sup>7</sup> It can also have a [type](design-tokens/token-type.md), which says what kind of value it is. A token without its own type takes one from the token it [references](design-tokens/alias-token.md),<sup>8</sup> or else from the [group](design-tokens/token-group.md) of tokens it sits in,<sup>9</sup> and a token whose type cannot be worked out is not valid.<sup>10</sup> A [description](design-tokens/token-description.md), a short note on what the token is for, is optional.<sup>11</sup>
 
-### Also called
-
-People say "token" for short,<sup>12</sup> and "design tokens" for more than one. You may also hear "variable", as in [Figma variable](figma-variable.md), which is Figma's word for its own stored value,<sup>13</sup> and not another name for a token.
-
 ### Common mistake
 
-Treating a design token and a Figma variable as the same thing. A design token does not belong to any one tool. A Figma variable or [style](design-systems/style.md) is a way to use a design token in Figma, and it is not the token. Figma describes variables as a way to implement design tokens.<sup>14</sup> The two can hold different things, so check what each tool supports before you assume a value will arrive unchanged in code.
+Treating a design token and a Figma variable as the same thing. A design token does not belong to any one tool. A Figma variable or [style](design-systems/style.md) is a way to use a design token in Figma, and it is not the token. Figma describes variables as a way to implement design tokens.<sup>12</sup> The two can hold different things, so check what each tool supports before you assume a value will arrive unchanged in code.
 
 ### Future friendly approach to design tokens
 
@@ -97,10 +96,14 @@ The name reads from the widest group to the narrowest: `colors` for the kind of 
 To try this in your own system, start here.
 
 * **Name with care.** The name is how a person, a tool or an agent (software that does tasks for you) finds the decision, so agree on its rules, called a [naming convention](design-tokens/naming-convention.md), with the people who will use it.
-* **Record why, not only what.** A token can hint at why a decision exists, through its name or description. It does not hold the full reasoning behind it.<sup>15</sup> Why you chose it over something else belongs in an [architecture decision record](architecture-decision-record.md), a short note of a decision and its reasons.
+* **Record why, not only what.** A token can hint at why a decision exists, through its name or description. It does not hold the full reasoning behind it.<sup>13</sup> Why you chose it over something else belongs in an [architecture decision record](architecture-decision-record.md), a short note of a decision and its reasons.
 * **Keep the source of truth in code.** Bring the tokens into design tools through an import, a plugin or an automation, so a change is made once and travels to everyone.
 
 ***
+
+### Also called
+
+People say "token" for short,<sup>14</sup> and "design tokens" for more than one. You may also hear "variable", as in [Figma variable](figma-variable.md), which is Figma's word for its own stored value,<sup>15</sup> and not another name for a token.
 
 ### Related terms and mentions
 
@@ -125,7 +128,7 @@ To try this in your own system, start here.
 9. "if any of the token's parent groups have a $type property, then the token's type is inherited from the closest parent group with a $type property." - Design Tokens Format Module 2025.10, 5.2.2 Type (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type](https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type)
 10. "the token's type cannot be determined and the token MUST be considered invalid." - Design Tokens Format Module 2025.10, 5.2.2 Type (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type](https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type)
 11. "A plain text description explaining the token's purpose can be provided via the optional $description property." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
-12. "A (Design) Token is information associated with a human readable name, at minimum a name/value pair." - Design Tokens Format Module 2025.10, 3.1 (Design) Token [https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token)
-13. "Variables in Figma Design store reusable values that can be applied to all kinds of design properties and prototyping actions." - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)
-14. "Use variables and modes to implement design tokens for your design system" - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)
-15. "They describe WHAT the design decision is, but not WHY it was made." - Sam Gordashko, Design Tokens aren't enough [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+12. "Use variables and modes to implement design tokens for your design system" - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)
+13. "They describe WHAT the design decision is, but not WHY it was made." - Sam Gordashko, Design Tokens aren't enough [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+14. "A (Design) Token is information associated with a human readable name, at minimum a name/value pair." - Design Tokens Format Module 2025.10, 3.1 (Design) Token [https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token)
+15. "Variables in Figma Design store reusable values that can be applied to all kinds of design properties and prototyping actions." - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)

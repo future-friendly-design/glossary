@@ -3,6 +3,8 @@ term: Tone mark
 slug: tone-mark
 aliases:
   - tone diacritic
+keywords:
+  - tone diacritic
 level: intermediate
 depth: core
 summary: >-

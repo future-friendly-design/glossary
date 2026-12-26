@@ -5,6 +5,10 @@ aliases:
   - bengali
   - bangla
   - eastern nagari
+keywords:
+  - bengali
+  - bangla
+  - eastern nagari
 level: intermediate
 depth: core
 summary: >-

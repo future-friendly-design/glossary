@@ -5,6 +5,10 @@ aliases:
   - character coverage
   - language support
   - glyph coverage
+keywords:
+  - character coverage
+  - language support
+  - glyph coverage
 level: intermediate
 depth: deep
 summary: Font coverage is the set of characters that a font file has glyphs for.

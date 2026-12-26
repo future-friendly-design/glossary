@@ -6,6 +6,11 @@ aliases:
   - parent element
   - parent container
   - parent components
+keywords:
+  - parent
+  - parent element
+  - parent container
+  - parent components
 tags:
   - design-system
 level: foundational
@@ -66,12 +71,6 @@ What a parent passes on to its children depends on the tool.
 
 The boundaries can be strict or loose too. On a web page, content that is too big for its parent can still be seen outside it, unless someone changes that.<sup>6</sup> In Figma, it is a setting called "Clip content".<sup>7</sup>
 
-### Also called
-
-Figma: parent. It uses the word for any object that contains other objects.<sup>8</sup> In React, a parent component is one that holds other components, and it can be a child of another one.<sup>9</sup> HTML, the code that gives a web page its structure, uses parent and child for elements in the same way.<sup>10</sup>
-
-The people who make a design system sometimes mean the [main component](main-component.md) when they say "the parent". That is a different thing. The main component is the original that copies are linked to. A parent is the container that something sits in.
-
 ### Common mistake
 
 Expecting text to be a parent. Text is not a container, so it can't hold anything. The same goes for the drawn shape of an icon. As soon as you put a container around the text, the container is the parent, and then it can hold more than one thing.
@@ -94,6 +93,12 @@ Here are some things to try.
 * **Call it a wrapper when that is its only job.** A container that only sets [spacing](../design-tokens/spacing.md) and alignment can be named with the word [wrapper](wrapper.md), such as `label-wrapper`. A developer can see at once what it is for. If your team has another word for it, use that one.
 
 ***
+
+### Also called
+
+Figma: parent. It uses the word for any object that contains other objects.<sup>8</sup> In React, a parent component is one that holds other components, and it can be a child of another one.<sup>9</sup> HTML, the code that gives a web page its structure, uses parent and child for elements in the same way.<sup>10</sup>
+
+The people who make a design system sometimes mean the [main component](main-component.md) when they say "the parent". That is a different thing. The main component is the original that copies are linked to. A parent is the container that something sits in.
 
 ### Related terms and mentions
 

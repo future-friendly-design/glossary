@@ -5,6 +5,10 @@ aliases:
   - system map
   - systems mapping
   - system mapping
+keywords:
+  - system map
+  - systems mapping
+  - system mapping
 tags:
   - systems-thinking
 level: foundational
@@ -63,10 +67,6 @@ People who draw maps of systems don't agree on what goes on them. The biggest di
 
 So before two people compare their maps, it helps to ask what each one means by a line.
 
-### Also called
-
-System map and systems map are the same thing, and the work of making one is called systems mapping.
-
 ### Future friendly approach to systems maps
 
 **Use sticky notes and lines, and keep it rough.** Put one part on each note, and draw a line between the parts that are related. A whiteboard, a piece of paper or a tool such as FigJam all work.
@@ -90,6 +90,10 @@ It is only two rows, and it already answers a real question: if the text gets bi
 A map can also be tidy, with rows and columns, or a list in a text file. The right mapping style is the one that works for you and your team.
 
 ***
+
+### Also called
+
+System map and systems map are the same thing, and the work of making one is called systems mapping.
 
 ### Related terms and mentions
 

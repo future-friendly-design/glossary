@@ -3,6 +3,8 @@ term: Dialect
 slug: dialect
 aliases:
   - language variety
+keywords:
+  - language variety
 level: foundational
 depth: deep
 summary: A dialect is a variety, or form, of a language that one group of people uses, such as people from the same region, age group or social class.

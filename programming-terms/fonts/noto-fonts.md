@@ -4,6 +4,9 @@ slug: noto-fonts
 aliases:
   - Google Noto
   - Noto
+keywords:
+  - Google Noto
+  - Noto
 level: intermediate
 depth: core
 summary: >-

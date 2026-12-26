@@ -4,6 +4,9 @@ slug: latin-script
 aliases:
   - Roman script
   - Roman alphabet
+keywords:
+  - Roman script
+  - Roman alphabet
 level: foundational
 depth: core
 summary: >-

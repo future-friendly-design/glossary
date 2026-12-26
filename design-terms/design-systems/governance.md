@@ -5,6 +5,10 @@ aliases:
   - design system governance
   - governance model
   - governance process
+keywords:
+  - design system governance
+  - governance model
+  - governance process
 tags:
   - design-system
 level: intermediate
@@ -73,12 +77,6 @@ Nathan Curtis has names for three ways that the work and the deciding can be set
 
 These are not the only ones. Figma's guide to governance also describes a hybrid model, where a core team owns the foundations and product teams contribute within agreed limits.<sup>11</sup>
 
-### Also called
-
-You may also read governance model or governance process. A contribution model is one part of it. It says how people outside the team that looks after the system can add or fix something, and a contribution is a step of that work that you can point to when it is done.<sup>12</sup>
-
-Governance is not the same as recording decisions. An [architecture decision record](../architecture-decision-record.md) keeps what was decided and why. Governance is about who gets to decide, and how. You will want both.
-
 ### Common mistake
 
 Letting the HIPPO decide. That is the highest paid person's opinion. You finally get everybody into one room, and it is meant to feel collaborative. Then someone senior speaks, and everyone agrees with them, even if they are wrong. Something to try is giving people quiet time to write down their own ideas first. Then look for what repeats, talk about it, and vote.
@@ -92,7 +90,7 @@ A team can also build on top of a shared system without changing it. This exampl
 1. The second team keeps using what works. Its colours and buttons still come from the shared system, which stays the [source of truth](../source-of-truth.md), the place everyone trusts for the current version.
 2. Where it needs something different, it adds a row height of its own, using a size from the shared [scale](../design-tokens/scale.md), the range of sizes the system already has. Nothing in the shared system changes.
 3. It tries the shorter rows out in real work.
-4. Later, both teams look at it together. If others need it, it moves into the shared system. If it only makes sense for this one product, it stays where it is. Brad Frost calls a one-off component like that a snowflake.<sup>13</sup>
+4. Later, both teams look at it together. If others need it, it moves into the shared system. If it only makes sense for this one product, it stays where it is. Brad Frost calls a one-off component like that a snowflake.<sup>12</sup>
 
 Each team can keep moving, and they both know when they will talk. If the shorter rows do move in, they are documented, released with a new version number and announced.
 
@@ -102,9 +100,15 @@ To set up your own way of deciding, try this.
 * **Try it small, and set a date to look again.** Everybody is guessing until they start. Agree on something small to test, and on when you will come back to it. Expect to get only part of it right.
 * **Have a way to settle a tie.** One that you can try: when two answers are equally good, choose the one that is closer to the code.
 * **Put a check before the release.** Let someone else see what was added and what was removed before it reaches everyone. You can limit who edits and publishes the shared [component library](component-library.md) to the people who look after it, and tell everyone else how to ask.
-* **Make it your own.** There is no single right way to do this. Brad Frost says the same of his process: it has to fit your organization.<sup>14</sup>
+* **Make it your own.** There is no single right way to do this. Brad Frost says the same of his process: it has to fit your organization.<sup>13</sup>
 
 ***
+
+### Also called
+
+You may also read governance model or governance process. A contribution model is one part of it. It says how people outside the team that looks after the system can add or fix something, and a contribution is a step of that work that you can point to when it is done.<sup>14</sup>
+
+Governance is not the same as recording decisions. An [architecture decision record](../architecture-decision-record.md) keeps what was decided and why. Governance is about who gets to decide, and how. You will want both.
 
 ### Related terms and mentions
 
@@ -127,6 +131,6 @@ To set up your own way of deciding, try this.
 9. "A centralized team supports the system with a dedicated group that makes and spreads decisions and parts for other teams to use but may not design any actual products." - Nathan Curtis, Team Models for Scaling a Design System [https://nathanacurtis.substack.com/p/team-models-for-scaling-a-design-system-2cf9d03be6a0](https://nathanacurtis.substack.com/p/team-models-for-scaling-a-design-system-2cf9d03be6a0)
 10. "Such a committee federates a system's design direction to a representative, empowered subset of designers and leaders designated to collaborate on the system for a period of time." - Nathan Curtis, Team Models for Scaling a Design System [https://nathanacurtis.substack.com/p/team-models-for-scaling-a-design-system-2cf9d03be6a0](https://nathanacurtis.substack.com/p/team-models-for-scaling-a-design-system-2cf9d03be6a0)
 11. "a core team owns the foundations, while product teams contribute within agreed guardrails" - Design system governance, Figma [https://www.figma.com/resource-library/design-system-governance/](https://www.figma.com/resource-library/design-system-governance/)
-12. "a contribution is a measurable completion of a step in a process used to deliver a system output." - Nathan Curtis, Defining Design System Contributions [https://nathanacurtis.substack.com/p/defining-design-system-contributions-eb48e00e8898](https://nathanacurtis.substack.com/p/defining-design-system-contributions-eb48e00e8898)
-13. "A "snowflake", which is a one-off component that only really pertains to one specific product or use case" - Brad Frost, A Design System Governance Process [https://bradfrost.com/blog/post/a-design-system-governance-process/](https://bradfrost.com/blog/post/a-design-system-governance-process/)
-14. "it's absolutely essential to establish a governance process that best fits your organization." - Brad Frost, A Design System Governance Process [https://bradfrost.com/blog/post/a-design-system-governance-process/](https://bradfrost.com/blog/post/a-design-system-governance-process/)
+12. "A "snowflake", which is a one-off component that only really pertains to one specific product or use case" - Brad Frost, A Design System Governance Process [https://bradfrost.com/blog/post/a-design-system-governance-process/](https://bradfrost.com/blog/post/a-design-system-governance-process/)
+13. "it's absolutely essential to establish a governance process that best fits your organization." - Brad Frost, A Design System Governance Process [https://bradfrost.com/blog/post/a-design-system-governance-process/](https://bradfrost.com/blog/post/a-design-system-governance-process/)
+14. "a contribution is a measurable completion of a step in a process used to deliver a system output." - Nathan Curtis, Defining Design System Contributions [https://nathanacurtis.substack.com/p/defining-design-system-contributions-eb48e00e8898](https://nathanacurtis.substack.com/p/defining-design-system-contributions-eb48e00e8898)

@@ -4,6 +4,9 @@ slug: bidirectional-text
 aliases:
   - bidi
   - bidi text
+keywords:
+  - bidi
+  - bidi text
 level: advanced
 depth: deep
 summary: >-

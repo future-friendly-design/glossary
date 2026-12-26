@@ -5,6 +5,10 @@ aliases:
   - Ol Chemet
   - Ol Cemet'
   - Santali alphabet
+keywords:
+  - Ol Chemet
+  - Ol Cemet'
+  - Santali alphabet
 level: advanced
 depth: core
 summary: Ol Chiki is a script used to write Santali, a Munda language of India.

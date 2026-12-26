@@ -6,6 +6,11 @@ aliases:
   - emphasis scale
   - emphasis level
   - visual prominence
+keywords:
+  - visual emphasis
+  - emphasis scale
+  - emphasis level
+  - visual prominence
 tags:
   - design-token
 level: foundational
@@ -59,14 +64,6 @@ These published design systems all have levels of emphasis, and they use differe
 | [Primer](https://primer.style/product/primitives/token-names/), by GitHub | `default`, then `muted` for the quieter version of a colour and `emphasis` for the stronger one<sup>3</sup> |
 | [Carbon](https://carbondesignsystem.com/components/button/usage/), by IBM | High, medium and low emphasis when it describes its buttons.<sup>4</sup> The buttons themselves are named `primary`, `secondary` and `tertiary`. Its border colours use `subtle` and `strong`<sup>5</sup> |
 
-### Also called
-
-You may hear visual emphasis or visual prominence. [Carbon](https://carbondesignsystem.com/components/button/usage/) uses "visual prominence" when it compares its buttons.<sup>6</sup> Some people say visual hierarchy, which can also mean the order of a whole page. [Hierarchy](hierarchy.md) covers that.
-
-When `emphasis` is itself a word in a name, as it is in Primer, it can be hard to read on its own. Someone may guess that it means italics, or that it is the name of a [brand](brand.md).
-
-In HTML, the language that structures web pages, the `em` element is also about emphasis. It means stress emphasis,<sup>7</sup> the way you say one word more strongly in a sentence. Moving it changes the meaning of the sentence,<sup>8</sup> not only how it looks.
-
 ### Common mistake
 
 Naming the level for how it looks. A `solid` button and a `ghost` button are easy to picture, but the look can change. In one brand, the strong button may be a solid fill. In another, it may be a soft tint, because that is what stands out there. If the name is `strong`, a [theme](../theme.md), which sets the styling for a context such as a brand, can change the look, and the name stays true. If you only have one brand and the look is never going to vary, names like `solid`, `outlined` and `ghost` can work. Agree on it with your developers and write it down.
@@ -94,6 +91,14 @@ When you choose your own levels, try this.
 * **Keep the quiet one readable.** Subtle means it stands out less, not that it is hard to see. Text still needs enough contrast with its background for people to read it. [Colour ramp](colour-ramp.md) covers how much, and [accessibility](../design-systems/accessibility.md) covers why.
 
 ***
+
+### Also called
+
+You may hear visual emphasis or visual prominence. [Carbon](https://carbondesignsystem.com/components/button/usage/) uses "visual prominence" when it compares its buttons.<sup>6</sup> Some people say visual hierarchy, which can also mean the order of a whole page. [Hierarchy](hierarchy.md) covers that.
+
+When `emphasis` is itself a word in a name, as it is in Primer, it can be hard to read on its own. Someone may guess that it means italics, or that it is the name of a [brand](brand.md).
+
+In HTML, the language that structures web pages, the `em` element is also about emphasis. It means stress emphasis,<sup>7</sup> the way you say one word more strongly in a sentence. Moving it changes the meaning of the sentence,<sup>8</sup> not only how it looks.
 
 ### Related terms and mentions
 

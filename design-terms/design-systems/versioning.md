@@ -5,6 +5,10 @@ aliases:
   - version number
   - version numbering
   - release versioning
+keywords:
+  - version number
+  - version numbering
+  - release versioning
 tags:
   - design-system
 level: foundational
@@ -76,18 +80,9 @@ A jump to 2.0.0 does not have to be exciting. In product news, a big number mean
 
 **One number, or many.** Nathan Curtis describes two ways to number a design system. Versioning by library, the whole [set of shared components](component-library.md), gives everything in it the same number.<sup>11</sup> It is easy to talk about, and a big change to one component moves the number for all of them. Versioning by component gives each [component](../component.md), a reusable piece of the interface, a number of its own, so a team can mix versions on the same page.<sup>12</sup> Teams can update a little at a time, and there are more numbers to keep track of.
 
-### Also called
-
-People often just say version or version number. SemVer is short for Semantic Versioning, which is one set of rules. Two others sound close and are different:
-
-* **Version history** is the record a tool keeps of a file. Figma has one for the changes you make to a file.<sup>13</sup> It helps you go back to an earlier one. When you publish a library, Figma also lets you describe the changes for the people who use it.<sup>14</sup> A changelog can hold the full story.
-* **Calendar Versioning**, or CalVer, bases the number on the release calendar and not on the kind of change.<sup>15</sup>
-
-"Version" is also not a good word for a small or a red button. Those are [variations](variation.md) of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. On this page, "version" means a release.
-
 ### Future friendly approach to versioning
 
-**Think of a version as a snapshot in time, and write down what changed since the last one.** The number says that something is different. A changelog, a list of the notable changes in each version,<sup>16</sup> says what.
+**Think of a version as a snapshot in time, and write down what changed since the last one.** The number says that something is different. A changelog, a list of the notable changes in each version,<sup>13</sup> says what.
 
 In Future Friendly UI, Sam Gordashko's design system, each changelog entry for the design tokens lists the names that were added, the names that were removed and the values that changed. Here is a made-up entry in that style.
 
@@ -106,6 +101,15 @@ Two more things to try:
 * **Agree on what counts.** Decide with your developers whether a new colour value is a patch or something bigger, and write the answer in your [documentation](documentation.md).
 
 ***
+
+### Also called
+
+People often just say version or version number. SemVer is short for Semantic Versioning, which is one set of rules. Two others sound close and are different:
+
+* **Version history** is the record a tool keeps of a file. Figma has one for the changes you make to a file.<sup>14</sup> It helps you go back to an earlier one. When you publish a library, Figma also lets you describe the changes for the people who use it.<sup>15</sup> A changelog can hold the full story.
+* **Calendar Versioning**, or CalVer, bases the number on the release calendar and not on the kind of change.<sup>16</sup>
+
+"Version" is also not a good word for a small or a red button. Those are [variations](variation.md) of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. On this page, "version" means a release.
 
 ### Related terms and mentions
 
@@ -131,7 +135,7 @@ Two more things to try:
 10. "A major version is neither a marketing ploy nor a guarantee that major effort awaits." - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
 11. "A design system versioning by library applies the same version number to all system assets simultaneously" - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
 12. "enables adopting teams to mix and match button version 5.3.1 with form checkbox 3.1.0 and radio 1.1.0 in the same page." - Nathan Curtis, Versioning Design Systems, on versioning by component [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
-13. "Keep track of changes you've made to your files with version history." - View a file's version history, Figma Learn [https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history](https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history)
-14. "This allows you to communicate decisions and changes to the people who use your library." - Publish a library, Figma Learn [https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library](https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library)
-15. "CalVer is a versioning convention based on your project's release calendar." - Calendar Versioning [https://calver.org/](https://calver.org/)
-16. "A changelog is a file which contains a curated, chronologically ordered list of notable changes for each version of a project." - Keep a Changelog 1.1.0 [https://keepachangelog.com/en/1.1.0/](https://keepachangelog.com/en/1.1.0/)
+13. "A changelog is a file which contains a curated, chronologically ordered list of notable changes for each version of a project." - Keep a Changelog 1.1.0 [https://keepachangelog.com/en/1.1.0/](https://keepachangelog.com/en/1.1.0/)
+14. "Keep track of changes you've made to your files with version history." - View a file's version history, Figma Learn [https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history](https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history)
+15. "This allows you to communicate decisions and changes to the people who use your library." - Publish a library, Figma Learn [https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library](https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library)
+16. "CalVer is a versioning convention based on your project's release calendar." - Calendar Versioning [https://calver.org/](https://calver.org/)

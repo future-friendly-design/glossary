@@ -4,6 +4,9 @@ slug: logographic
 aliases:
   - logography
   - logogram
+keywords:
+  - logography
+  - logogram
 level: intermediate
 depth: core
 summary: >-

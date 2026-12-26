@@ -3,6 +3,10 @@ term: Design element
 slug: design-element
 aliases:
   - design elements
+keywords:
+  - design elements
+  - Layer
+  - Element
 tags:
   - design-system
 level: foundational
@@ -64,12 +68,6 @@ Many people use the word "element" for the basic pieces of a design, and they do
 
 The last meaning is the one you may have learned in an art or graphic design class. If a conversation gets confusing, ask whether "element" means a part or a quality.
 
-### Also called
-
-Figma: layer. A design in Figma is usually a combination of shapes, text and other layers.<sup>5</sup> The container is most often a frame, and the drawn shape in an icon is a vector.
-
-In HTML, the code that gives a web page its structure, the word is element, such as a paragraph or a button. The two don't match one to one. Something that takes three layers in a design tool can be one element in code.
-
 ### Future friendly approach to design elements
 
 **Look for the elements first, then make one decision at a time for each.** We also call them parts, because a component is a small system and these are the parts of it.
@@ -81,6 +79,12 @@ An icon looks like one element, and there are usually two inside it. The drawn s
 Try it with one component of your own. Write down every element you can find, also the ones you can't see, and what you can decide about each one. If your team uses another word for them, such as layers, keep it. What helps is that everyone means the same pieces.
 
 ***
+
+### Also called
+
+Figma: layer. A design in Figma is usually a combination of shapes, text and other layers.<sup>5</sup> The container is most often a frame, and the drawn shape in an icon is a vector.
+
+In HTML, the code that gives a web page its structure, the word is element, such as a paragraph or a button. The two don't match one to one. Something that takes three layers in a design tool can be one element in code.
 
 ### Related terms and mentions
 

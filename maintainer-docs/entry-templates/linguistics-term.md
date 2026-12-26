@@ -17,12 +17,12 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `### Example` | Only when the points and the table do not already show the case |
 | `### Future friendly approach to ...` | Only where Sam has her own way to share. The title ends with the topic |
 | `***` | Every one |
+| `### Also called` | Only when the term has another name. No page here has it yet |
 | `### Related terms and mentions` | Every one |
 | `### Further reading` | Every one |
 | `### Sources` | Every one |
 
 There is no In practice. "Do and don't" takes its place.
-No page here has "Also called" yet. If one needs it, put it just before Common mistake, as on a standard term (proposed).
 Here Example comes after Common mistake. On a [standard term](standard-term.md) it comes before.
 
 ## What is particular to this kind

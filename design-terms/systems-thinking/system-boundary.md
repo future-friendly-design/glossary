@@ -5,6 +5,10 @@ aliases:
   - system boundaries
   - boundary
   - scope of a system
+keywords:
+  - system boundaries
+  - boundary
+  - scope of a system
 tags:
   - systems-thinking
 level: intermediate
@@ -66,10 +70,6 @@ Brad Frost sets the boundary by subject. In his work, a design system handles co
 
 A system boundary is not the same as governance. A boundary says what is inside. [Governance](../design-systems/governance.md) says who decides that, and how someone asks for a change.
 
-### Also called
-
-In a project, people usually say scope. What is inside the boundary is in scope, and what is outside is out of scope. What is outside has two common names. One is the context. The other is the environment, which is the word The Open University uses.<sup>14</sup> [Scoping](../design-systems/scoping.md) is a different thing in Figma. It limits where a variable, a stored value, can be used.
-
 ### Future friendly approach to system boundaries
 
 **Say what it is not.** People can often tell you what something isn't long before they can tell you what it is. Take a request apart, put each idea on its own sticky note, and sort the notes into four groups. This example is made up. A team has been asked for a dark mode.
@@ -88,6 +88,10 @@ The "is" and "is not" groups ask one question: what is it, and what is it not? T
 * **Look again when something big changes.** A new brand, a new product or a mobile app can move the line. Move it on purpose, and write down why in an [architecture decision record](../architecture-decision-record.md), a note that keeps the reason for a decision.
 
 ***
+
+### Also called
+
+In a project, people usually say scope. What is inside the boundary is in scope, and what is outside is out of scope. What is outside has two common names. One is the context. The other is the environment, which is the word The Open University uses.<sup>14</sup> [Scoping](../design-systems/scoping.md) is a different thing in Figma. It limits where a variable, a stored value, can be used.
 
 ### Related terms and mentions
 

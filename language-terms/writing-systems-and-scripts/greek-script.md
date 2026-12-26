@@ -4,6 +4,9 @@ slug: greek-script
 aliases:
   - greek
   - greek alphabet
+keywords:
+  - greek
+  - greek alphabet
 level: foundational
 depth: core
 summary: The Greek script is used to write the Greek language.

@@ -4,6 +4,9 @@ slug: ascent-and-descent
 aliases:
   - ascent
   - descent
+keywords:
+  - ascent
+  - descent
 level: intermediate
 depth: core
 summary: Ascent and descent are two measurements in a font that tell software how much room to leave above and below the baseline.
@@ -54,11 +57,11 @@ Change the [typeface](typeface.md) in a design and the text can move up or down,
 * **Text that is cut off.** Many font files also store a top and a bottom limit for Windows. Some Windows software cuts off the parts of a glyph that go past them.<sup>5</sup> If marks are cut off in one app and not in another, the font may be the cause.
 * **Fallback fonts.** A [fallback font](fallback-font.md), the one software uses when your main font has no glyph for a character or is not available, has its own ascent and descent, so the page can jump when the fonts swap. In CSS, a developer can set both to match your main font with `ascent-override` and `descent-override`.<sup>6</sup>
 
+***
+
 ### Also called
 
 Type designers call these and similar measurements vertical metrics.<sup>7</sup> In a font file, the ascent is often stored under the name "ascender" and the descent under "descender".<sup>8</sup> When a developer says "the font's ascender", they may mean the ascent.
-
-***
 
 ### Related terms and mentions
 

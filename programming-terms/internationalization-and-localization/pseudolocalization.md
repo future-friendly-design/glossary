@@ -4,6 +4,9 @@ slug: pseudolocalization
 aliases:
   - pseudo-localization
   - pseudo-loc
+keywords:
+  - pseudo-localization
+  - pseudo-loc
 level: intermediate
 depth: core
 summary: >-

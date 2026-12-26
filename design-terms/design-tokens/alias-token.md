@@ -5,6 +5,10 @@ aliases:
   - alias
   - token alias
   - token reference
+keywords:
+  - alias
+  - token alias
+  - token reference
 tags:
   - design-token
 level: foundational
@@ -65,17 +69,6 @@ These teams mostly use "alias" for a token that references another one. They dif
 
 In the [Design Tokens Community Group](design-tokens-community-group.md)'s format, a reference is written inside curly braces as the path to the other token, its [group](token-group.md) names and its own name joined by periods, like `{spacing.dynamic.2}`.<sup>10</sup> Tools that follow the format must also support a second way of writing a reference, with a property called `$ref`.<sup>11</sup> A reference can point to another alias, and tools must keep following until they reach a written value.<sup>12</sup> References must not go in a circle.<sup>13</sup>
 
-### Also called
-
-| Name | What to know |
-| --- | --- |
-| Alias, reference | The format treats these two words as meaning the same thing.<sup>14</sup> |
-| Token alias | The same idea with the words turned around.<sup>15</sup> |
-| Token reference | Also used for the curly brace way of writing it.<sup>16</sup> |
-| Aliasing (Figma) | A [Figma variable](../figma-variable.md), Figma's own stored value, can reference another one, and Figma calls this aliasing.<sup>17</sup> |
-
-Two names can be confusing. "Reference token" is another name some people use for an [option token](option-token.md), a token at the very top of the structure that the others reference.<sup>18</sup> It is the official name for that tier in [Material Design](https://github.com/material-components/material-web/blob/main/docs/theming/README.md), by Google.<sup>19</sup> "Alias token" is also used as the name of the middle of three kinds of token, between primitive and component-specific.<sup>20</sup>
-
 ### Future friendly approach to alias tokens
 
 **Use "alias" for any token that references another, and give the middle tier its own name.** [Component-specific tokens](component-specific-token.md) are aliasing too, so calling only the middle tier "alias" can be confusing. That is why we call the middle tier [decision tokens](decision-token.md).
@@ -95,6 +88,17 @@ The second and third are alias tokens. `rem` is a unit that grows with the text 
 Try it with one value from your own system. Follow the references until you reach a written value, and count the steps. If your team already uses "alias" for a tier, you can keep it. Write down which meaning you use, so a new person doesn't have to guess.
 
 ***
+
+### Also called
+
+| Name | What to know |
+| --- | --- |
+| Alias, reference | The format treats these two words as meaning the same thing.<sup>14</sup> |
+| Token alias | The same idea with the words turned around.<sup>15</sup> |
+| Token reference | Also used for the curly brace way of writing it.<sup>16</sup> |
+| Aliasing (Figma) | A [Figma variable](../figma-variable.md), Figma's own stored value, can reference another one, and Figma calls this aliasing.<sup>17</sup> |
+
+Two names can be confusing. "Reference token" is another name some people use for an [option token](option-token.md), a token at the very top of the structure that the others reference.<sup>18</sup> It is the official name for that tier in [Material Design](https://github.com/material-components/material-web/blob/main/docs/theming/README.md), by Google.<sup>19</sup> "Alias token" is also used as the name of the middle of three kinds of token, between primitive and component-specific.<sup>20</sup>
 
 ### Related terms and mentions
 

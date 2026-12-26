@@ -3,6 +3,8 @@ term: Code point
 slug: code-point
 aliases:
   - codepoint
+keywords:
+  - codepoint
 level: foundational
 depth: core
 summary: A code point is the unique number Unicode assigns to a character of text.

@@ -3,6 +3,8 @@ term: Spacing combining mark
 slug: spacing-combining-mark
 aliases:
   - spacing mark
+keywords:
+  - spacing mark
 level: advanced
 depth: core
 summary: A spacing combining mark is a character that attaches to the character before it and takes up its own width on the line rather than sitting on top of it.

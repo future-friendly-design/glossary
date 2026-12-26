@@ -4,6 +4,9 @@ slug: segmentation
 aliases:
   - text segmentation
   - text boundaries
+keywords:
+  - text segmentation
+  - text boundaries
 level: advanced
 depth: deep
 summary: >-

@@ -3,6 +3,8 @@ term: Text expansion
 slug: text-expansion
 aliases:
   - string expansion
+keywords:
+  - string expansion
 level: foundational
 depth: deep
 summary: >-

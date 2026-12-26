@@ -4,6 +4,10 @@ slug: vertical-trim
 aliases:
   - leading trim
   - leading-trim
+keywords:
+  - leading trim
+  - leading-trim
+  - text-box-trim
 level: advanced
 depth: deep
 summary: In typography, vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.
@@ -59,21 +63,21 @@ A button label in CSS can be trimmed with one line, `text-box: trim-both cap alp
 
 In Figma, the setting is called Vertical trim, and it is turned on for a text layer. Figma's help page describes it as removing the extra space above and below the text, and it does not name the edges. Figma's documentation for developers gives the setting two values, `CAP_HEIGHT` and `NONE`.<sup>13</sup> The text layer keeps its own measurements, and the layer around it may change size.<sup>14</sup>
 
-### Also called
-
-Figma: Vertical trim · CSS: `text-box-trim`, used together with `text-box-edge`, or both at once with the shorthand `text-box`.<sup>15</sup> Earlier drafts of the CSS specification called the two properties `leading-trim` and `text-edge`, which is where the name "leading trim" comes from.<sup>16</sup>
-
 ### Common mistake
 
-Copying the CSS that Figma shows for a trimmed layer. Figma Learn says that Dev Mode, the view developers use to inspect a design, shows `leading-trim: both;` for a layer with vertical trim turned on,<sup>17</sup> and that the setting translates to `leading-trim` and `text-edge`.<sup>18</sup> Those are the names from the earlier draft. The properties in the current specification are `text-box-trim` and `text-box-edge`, so the copied lines are not the ones to ship, and a component built from them comes out taller than the design. Write the current properties by hand, and say in the [handoff](../design-systems/handoff.md) notes that the layer is trimmed.
+Copying the CSS that Figma shows for a trimmed layer. Figma Learn says that Dev Mode, the view developers use to inspect a design, shows `leading-trim: both;` for a layer with vertical trim turned on,<sup>15</sup> and that the setting translates to `leading-trim` and `text-edge`.<sup>16</sup> Those are the names from the earlier draft. The properties in the current specification are `text-box-trim` and `text-box-edge`, so the copied lines are not the ones to ship, and a component built from them comes out taller than the design. Write the current properties by hand, and say in the [handoff](../design-systems/handoff.md) notes that the layer is trimmed.
 
 ### In practice
 
-* **Check support before relying on it.** MDN marks `text-box-trim` as newly available. It has worked across the latest devices and browser versions since August 2026, and it might not work in older ones (read on 24 December 2026).<sup>19</sup> Where it is not supported, the text keeps its untrimmed box, so check that the layout still holds.
+* **Check support before relying on it.** MDN marks `text-box-trim` as newly available. It has worked across the latest devices and browser versions since August 2026, and it might not work in older ones (read on 24 December 2026).<sup>17</sup> Where it is not supported, the text keeps its untrimmed box, so check that the layout still holds.
 * **Choose the edges per script.** The capitals and the baseline suit labels in a script that has capital letters. For other scripts, look at what the text aligns to before you trim, and test with real words. Where no edge fits, leave the text untrimmed.
 * **Record it in the component spec.** A padding [token](../design-token.md), a named design decision that tools and code share, describes a different distance on a trimmed layer than on an untrimmed one. State which one each component uses.
 
 ***
+
+### Also called
+
+Figma: Vertical trim · CSS: `text-box-trim`, used together with `text-box-edge`, or both at once with the shorthand `text-box`.<sup>18</sup> Earlier drafts of the CSS specification called the two properties `leading-trim` and `text-edge`, which is where the name "leading trim" comes from.<sup>19</sup>
 
 ### Related terms and mentions
 
@@ -100,8 +104,8 @@ Copying the CSS that Figma shows for a trimmed layer. Figma Learn says that Dev 
 12. "trims the over edge of the text elements' block containers to the top of the capital letters and the under edge flush with the text baseline" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
 13. "type: 'CAP_HEIGHT' | 'NONE'" - LeadingTrim, Figma Developer Docs, Plugin API [https://developers.figma.com/docs/plugins/api/LeadingTrim/](https://developers.figma.com/docs/plugins/api/LeadingTrim/)
 14. "This setting won't change the measurements or properties of the text layer, but it may change the final dimensions of its parent layer" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-15. "The text-box CSS shorthand property corresponds to the text-box-trim and text-box-edge properties" - text-box, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box)
-16. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-17. "If vertical trim is enabled on a text layer, you'll see leading-trim: both; in the Typography section in Dev Mode" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-18. "Vertical trim translates to two CSS properties in Dev Mode: leading-trim and text-edge. It's worth noting that both of these properties are draft features that aren't widely supported by web browsers" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-19. "Since August 2026, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
+15. "If vertical trim is enabled on a text layer, you'll see leading-trim: both; in the Typography section in Dev Mode" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+16. "Vertical trim translates to two CSS properties in Dev Mode: leading-trim and text-edge. It's worth noting that both of these properties are draft features that aren't widely supported by web browsers" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+17. "Since August 2026, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
+18. "The text-box CSS shorthand property corresponds to the text-box-trim and text-box-edge properties" - text-box, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box)
+19. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

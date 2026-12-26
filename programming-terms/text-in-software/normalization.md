@@ -5,6 +5,10 @@ aliases:
   - Unicode normalization
   - NFC
   - NFD
+keywords:
+  - Unicode normalization
+  - NFC
+  - NFD
 level: advanced
 depth: deep
 summary: >-

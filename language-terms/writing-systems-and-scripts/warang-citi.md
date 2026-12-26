@@ -4,6 +4,9 @@ slug: warang-citi
 aliases:
   - Varang Kshiti
   - Warang Kshiti
+keywords:
+  - Varang Kshiti
+  - Warang Kshiti
 level: advanced
 depth: core
 summary: >-

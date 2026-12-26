@@ -5,6 +5,10 @@ aliases:
   - georgian
   - mkhedruli
   - Georgian script
+keywords:
+  - georgian
+  - mkhedruli
+  - Georgian script
 level: intermediate
 depth: core
 summary: >-

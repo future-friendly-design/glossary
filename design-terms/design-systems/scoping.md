@@ -5,6 +5,10 @@ aliases:
   - variable scoping
   - scope
   - scopes
+keywords:
+  - variable scoping
+  - scope
+  - scopes
 tags:
   - design-system
 level: intermediate
@@ -59,12 +63,6 @@ There are a few ways to keep a list short in Figma.
 * **Write the scopes in the token file.** [Primer Primitives](https://github.com/primer/primitives/blob/main/README.md), the files that hold GitHub's design tokens, can list the Figma scopes beside each token.<sup>5</sup>
 * **Hide a whole collection.** [Figma](https://www.figma.com/resource-library/how-to-use-design-tokens-in-figma/) suggests leaving the raw values out when you publish, so that other people never see them.<sup>6</sup> This hides a whole [variable collection](variable-collection.md), a group of related variables. Scoping works on one variable at a time, or on a few you select.
 
-### Also called
-
-Figma: scope a variable, or scopes. In code, "scope" means something else. For a CSS variable, a value set in the code that styles web pages, it is the part of the page where that value can be used.<sup>7</sup> People also say "scope" for how much work a project includes.
-
-[Styles](style.md), the sets of properties you save in Figma, cannot be scoped.<sup>8</sup> Putting variables in their own variable collection is a separate step. It keeps them organized, and you still set their scopes.
-
 ### Future friendly approach to scoping
 
 **Show people the choices you want them to make, and hide the rest.** Two kinds of variable are worth scoping first. One is the full set of raw choices, the variables that hold your [option tokens](../design-tokens/option-token.md), such as every blue on the scale. The other holds [component-specific tokens](../design-tokens/component-specific-token.md), which are made for one [component](../component.md), a part you reuse such as a button. Someone who wants to use your button should not have to scroll past the variables inside it.
@@ -80,7 +78,7 @@ Here is how four made-up number and colour variables could be scoped.
 | `blue/9` | Nothing checked | It is not offered for any property. |
 | `space/sm` | Gap and padding | It is offered for the space inside and between things. |
 
-To set it, right-click the variable, select Edit variable, and open the Scope tab.<sup>9</sup> Each checkbox is a property, and "Show in all" offers the variable everywhere it can be used.<sup>10</sup>
+To set it, right-click the variable, select Edit variable, and open the Scope tab.<sup>7</sup> Each checkbox is a property, and "Show in all" offers the variable everywhere it can be used.<sup>8</sup>
 
 When you try this, keep two things in mind.
 
@@ -88,6 +86,12 @@ When you try this, keep two things in mind.
 * **Write the guidance down too.** A scope only changes what Figma shows. It says nothing about where a [design token](../design-token.md) may be used in code, so write that guidance in the token's description or your [documentation](documentation.md).
 
 ***
+
+### Also called
+
+Figma: scope a variable, or scopes. In code, "scope" means something else. For a CSS variable, a value set in the code that styles web pages, it is the part of the page where that value can be used.<sup>9</sup> People also say "scope" for how much work a project includes.
+
+[Styles](style.md), the sets of properties you save in Figma, cannot be scoped.<sup>10</sup> Putting variables in their own variable collection is a separate step. It keeps them organized, and you still set their scopes.
 
 ### Related terms and mentions
 
@@ -106,7 +110,7 @@ When you try this, keep two things in mind.
 4. "This means that if you want to create a border using a borderColor you need to use a stroke" - Primer in Figma, Primer (GitHub) [https://primer.style/product/getting-started/figma/](https://primer.style/product/getting-started/figma/)
 5. "scopes the scopes that are assigned to the token in Figma" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)
 6. "Hiding primitives from publishing does something similar at the collection level." - How to use design tokens in Figma, Figma [https://www.figma.com/resource-library/how-to-use-design-tokens-in-figma/](https://www.figma.com/resource-library/how-to-use-design-tokens-in-figma/)
-7. "defines the scope in which the custom property can be used" - Using CSS custom properties (variables), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)
-8. "Since scoping is available to variables but not styles, use variables if you want to take advantage of scoping capabilities" - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
-9. "Right-click on a variable, or multiple variables, and select Edit variable." and "Open the Scope tab." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
-10. "Use the checkboxes to toggle the variable's availability in that property. Check Show in all to make the variable available for all supported properties." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
+7. "Right-click on a variable, or multiple variables, and select Edit variable." and "Open the Scope tab." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
+8. "Use the checkboxes to toggle the variable's availability in that property. Check Show in all to make the variable available for all supported properties." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
+9. "defines the scope in which the custom property can be used" - Using CSS custom properties (variables), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)
+10. "Since scoping is available to variables but not styles, use variables if you want to take advantage of scoping capabilities" - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)

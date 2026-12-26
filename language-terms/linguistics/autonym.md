@@ -3,6 +3,8 @@ term: Autonym
 slug: autonym
 aliases:
   - endonym
+keywords:
+  - endonym
 level: intermediate
 depth: core
 summary: >-

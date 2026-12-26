@@ -1,29 +1,41 @@
 # 0022. Other names for a term are in the frontmatter and shown on the page
 
-**Status:** Proposed; showing the names on the page waits for Sam
-**Last updated:** 2026-12-25
+**Status:** Accepted
+**Last updated:** 2026-12-26
 
 ### What we learned:
 An entry lists the other common names for its term, when there are any.
 Sam decided this on 2026-12-24, while working on design tokens: "we also need to have common alias for each glossary entry so they can be found when people search for the wrong term."
-Claude proposes that each name goes in two places: in `aliases`, and in an "Also called" section that a reader can see.
-The newer design token entries are written that way.
-The alternative is keeping them only in the frontmatter, where a reader does not see them.
+
+GitBook's search does not read `aliases`.
+It reads a field called `keywords`, up to 20 for each page, of up to 100 characters each ([GitBook docs](https://gitbook.com/docs/docs-as-code/git-sync/frontmatter), read 2026-12-26).
+Claude proposed to copy the names there, and Sam decided on 2026-12-26: "Agree on 1 - adding keywords".
+
+Claude had asked whether to keep an "Also called" section on the page.
+Sam decided where it goes the same day: "instead of removing, could it be a part of the bottom references section? related, backlinks, etc?"
+It is now after the `***`, first, before "Related terms and mentions".
+The alternatives were to keep the names only in the frontmatter, where a reader does not see them, and to leave the section between the teaching sections, where it interrupted them.
 
 ### Why it matters:
 Teams and languages use different words for the same thing, and someone may arrive with a name we do not use.
-Seeing it on the page tells them they are in the right place.
+The search finds the page, and seeing the name on it tells them they are in the right place.
 
 ### Implementation notes:
-How close in meaning a word has to be is open.
-Claude proposes that an alias means the same thing as the term, and that a broader, narrower or related word gets a link or its own entry.
-Where another team uses the name for something else, the page says so.
-Claude also proposes that each name has a source.
-CONTRIBUTING.md already asks for an "Also called" section when a term has another name, so if Sam decides against it, that line changes too.
-CONTRIBUTING.md and AGENTS.md also describe aliases as other names for the same thing, and would change if she decides on something wider.
+People edit `aliases`, and `scripts/keywords.py` writes `keywords` from it. The check says when the two differ.
+Claude proposed that the names in `tool_names` are keywords too, when they are another word than the term.
+On `main` a difference is only a reminder, because pages saved in GitBook arrive there directly.
+A keyword that somebody adds in GitBook has to go in `aliases` as well, or the next run takes it out.
 
-Most older entries do not show their other names yet.
-On 2026-12-25, 137 entries had aliases, and only 31 of those had an "Also called" section.
+These parts are still Claude's proposals:
+
+- An alias means the same thing as the term. A broader, narrower or related word gets a link or its own entry.
+- Where another team uses the name for something else, the page says so.
+- Each name has a source.
+- A common other name can also be in the Definition, when it helps somebody understand the term.
+
+The section moved on 85 pages in one pull request, and its wording did not change. Its source numbers did, so that they still go up in reading order.
+Line height is being rewritten in a pull request of its own, and gets both changes there.
+Most older entries that have aliases do not have the section yet.
 
 ### Documented in:
-CONTRIBUTING.md ("Entry format"); the `aliases` field and "Also called" section of each entry.
+`maintainer-docs/entry-templates/every-page.md` ("Also called"); `scripts/keywords.py`; `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.

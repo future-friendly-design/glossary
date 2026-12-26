@@ -8,7 +8,7 @@ The template for each kind says which sections it has and in what order; [the li
 - `# Term` is the title of the page, and matches `term` in the frontmatter. GitBook takes the page title from it. There is only one.
 - `## Definition` is the only `##` heading.
 - Every other section is `###`.
-- A line with `***` goes just before `### Related terms and mentions`, and nowhere else. It separates the teaching from the lists.
+- A line with `***` comes after the last teaching section, and nowhere else. It separates the teaching from the references: Also called, when the page has it, then Related terms and mentions, Further reading and Sources.
 
 [Topic pages](topic-page.md) and [landing pages](landing-page.md) are the exceptions, and say so in their own files.
 
@@ -23,11 +23,11 @@ Every other section is there only when it adds something, because "not every ent
 | Why it matters in design systems | When the term matters most, and what it changes | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
 | How teams do it | Published design systems side by side, each linked to the page where it was checked | Teams do not really differ |
 | Example | One real case, or a few that build on each other | The Definition, or a table on the page, already shows it |
-| Also called | What tools, specs and other teams call it | It has no other name |
 | Do and don't | What to do about it and what to avoid, as a table | It would add nothing |
 | In practice | What to do about it, as bullets | It would add nothing |
 | Common mistake | The one people really make | There is no real one. Never invent one |
 | Future friendly approach to ... | Sam Gordashko's own way, as something to try | She has no way of her own to share |
+| Also called | What tools, specs and other teams call it | It has no other name |
 | Related terms and mentions | Which terms to read next, and what each group helps with | Never |
 | Backlinks, inside Related terms and mentions | Every page that links here, in one closed block | The page still has the older list |
 | Further reading | Where to learn more | Never |
@@ -42,7 +42,7 @@ Before you add a new kind of section, search the glossary for one that already d
 ## Definition
 
 - The first sentence names the term, stands on its own and can be quoted. `summary` in the frontmatter is the same sentence, word for word.
-- Settle first what kind of term it is, from sources in its own field: a typography term, a CSS property, a tool's setting? Line height first opened as a CSS property.
+- Settle first what kind of term it is, from sources in its own field: a typography term, a CSS property, a tool's setting? Line height opened as a property in CSS and design tools, and it is a typography term.
 - It says what kind of thing the term is, not only what it looks like or does. A nukta is "a dot-shaped mark", not "a dot".
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
@@ -81,6 +81,13 @@ Copy the sample from a page that already has it, or from the source you cite. Ne
 Keep one distinct mistake that is documented or that we have seen, in plain words: the mistake first, then the lesson.
 It does not repeat "Why it matters" or the example.
 It is worth keeping where there is a real one, because agents in earlier tests rated it highly.
+
+## Also called
+
+It comes first in the reference part of the page, after the `***`.
+When another common name helps somebody understand the term, it can be in the Definition as well, as leading is on [Line height](../../design-terms/typography/line-height.md) (proposed).
+
+The names a reader might search for are in `aliases`. GitBook's search does not read that field, so a script copies them to `keywords`: `python3 scripts/keywords.py PAGE`. Edit `aliases`, and never `keywords`; see [record 0022](../../adr-decisions/0022-other-names-are-shown-on-the-page.md).
 
 ## Tables
 

@@ -6,6 +6,12 @@ aliases:
   - slot property
   - component slot
   - content slot
+keywords:
+  - slots
+  - slot property
+  - component slot
+  - content slot
+  - slot element
 tags:
   - design-system
 level: intermediate
@@ -71,15 +77,9 @@ These tools and code libraries don't all mean the same thing by slot, and some u
 
 If a developer and a designer both say "slot", check whether they mean an open space for content or a part that can be replaced.
 
-### Also called
-
-Figma: slot, or slot property · HTML (the code that gives a web page its structure): the `<slot>` element, a placeholder inside a custom-made element that you fill with your own code<sup>8</sup> · Vue: slot.<sup>9</sup> In React the usual way is a prop called `children`, which the React documentation describes as a "hole" that can be "filled in".<sup>10</sup>
-
-The way you write it is different in each one, but the goal is the same.<sup>11</sup>
-
 ### Common mistake
 
-Using a slot for everything. A slot is a good place for content that is designed somewhere else. It is a poor place for something the component has to style. Say the icon in a button should turn blue when the button turns blue. If the icon is in a slot and you swap it for another one, the new icon may keep its old colour when you switch the button to a different variant. Figma also says that component properties can't be applied to layers inside a slot.<sup>12</sup> Use an instance swap property for the icon. It changes which icon is shown and leaves the styling to the component.
+Using a slot for everything. A slot is a good place for content that is designed somewhere else. It is a poor place for something the component has to style. Say the icon in a button should turn blue when the button turns blue. If the icon is in a slot and you swap it for another one, the new icon may keep its old colour when you switch the button to a different variant. Figma also says that component properties can't be applied to layers inside a slot.<sup>8</sup> Use an instance swap property for the icon. It changes which icon is shown and leaves the styling to the component.
 
 ### Future friendly approach to slots
 
@@ -94,6 +94,12 @@ To try slots in your own components, start here.
 * **Say the rules in the component's description.** Slots are new in Figma, and some plugins and AI agents may not be able to read what is inside one. Write down what is allowed and what must always be there, such as at least two choices.
 
 ***
+
+### Also called
+
+Figma: slot, or slot property · HTML (the code that gives a web page its structure): the `<slot>` element, a placeholder inside a custom-made element that you fill with your own code<sup>9</sup> · Vue: slot.<sup>10</sup> In React the usual way is a prop called `children`, which the React documentation describes as a "hole" that can be "filled in".<sup>11</sup>
+
+The way you write it is different in each one, but the goal is the same.<sup>12</sup>
 
 ### Related terms and mentions
 
@@ -114,8 +120,8 @@ To try slots in your own components, start here.
 5. "Snippets are more powerful and flexible, and so slots have been deprecated in Svelte 5." - Snippets, Svelte documentation [https://svelte.dev/docs/svelte/snippet](https://svelte.dev/docs/svelte/snippet)
 6. "A component's structure is determined by the elements that fill that component's slots." and "Use the slots prop to replace a component's interior slots." - Overriding component structure, Material UI [https://mui.com/material-ui/customization/overriding-component-structure/](https://mui.com/material-ui/customization/overriding-component-structure/)
 7. "Merges its props onto its immediate child." - Slot, Radix Primitives [https://www.radix-ui.com/primitives/docs/utilities/slot](https://www.radix-ui.com/primitives/docs/utilities/slot)
-8. "The `<slot>` HTML element is a placeholder inside a Web Component that you can fill with your own markup when the component is used." - The slot element, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot)
-9. "The `<slot>` element is a slot outlet that indicates where the parent-provided slot content should be rendered." - Slots, Vue.js documentation [https://vuejs.org/guide/components/slots.html](https://vuejs.org/guide/components/slots.html)
-10. "You can think of a component with a children prop as having a “hole” that can be “filled in” by its parent components with arbitrary JSX." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
-11. "Different platforms (like iOS and Android) and frameworks (like React, Web Components and Vue) use different syntax to accomplish the same goals." - Slots in Design Systems, Nathan Curtis [https://nathanacurtis.substack.com/p/slots-in-design-systems](https://nathanacurtis.substack.com/p/slots-in-design-systems)
-12. "Component properties cannot be applied to layers from inside a slot." - Create and use slots to build flexible components, Figma Learn [https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma](https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma)
+8. "Component properties cannot be applied to layers from inside a slot." - Create and use slots to build flexible components, Figma Learn [https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma](https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma)
+9. "The `<slot>` HTML element is a placeholder inside a Web Component that you can fill with your own markup when the component is used." - The slot element, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot)
+10. "The `<slot>` element is a slot outlet that indicates where the parent-provided slot content should be rendered." - Slots, Vue.js documentation [https://vuejs.org/guide/components/slots.html](https://vuejs.org/guide/components/slots.html)
+11. "You can think of a component with a children prop as having a “hole” that can be “filled in” by its parent components with arbitrary JSX." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
+12. "Different platforms (like iOS and Android) and frameworks (like React, Web Components and Vue) use different syntax to accomplish the same goals." - Slots in Design Systems, Nathan Curtis [https://nathanacurtis.substack.com/p/slots-in-design-systems](https://nathanacurtis.substack.com/p/slots-in-design-systems)

@@ -3,6 +3,8 @@ term: Composed component
 slug: composed-component
 aliases:
   - composed components
+keywords:
+  - composed components
 tags:
   - design-system
 level: foundational
@@ -57,12 +59,6 @@ A form field is a good example, because it needs a label, a box and a message. T
 
 A composed component doesn't have to be in the design system at all. Brad Frost, who writes about design systems, uses the word [recipe](https://bradfrost.com/blog/post/design-system-components-recipes-and-snowflakes/) for one that is made from the system's components but is too specific to one product to live in the system.<sup>6</sup>
 
-### Also called
-
-Brad Frost's Atomic Design has names for the sizes. Small groups of elements are molecules,<sup>7</sup> and larger groups are organisms.<sup>8</sup> Both are composed. In this glossary, composed covers them all, whatever their size.
-
-You may also hear **compound component**. In React, a common way of building interfaces, it is usually the name for one way of writing code, where the parts share information with each other behind the scenes.<sup>9</sup> A component can be composed without being written like that, so this glossary doesn't use the two words for the same thing.
-
 ### Future friendly approach to composed components
 
 **Make small pieces that each do one job, and put them together.** People who are new to design systems often try to make one piece that does everything, with an option for every case. Small pieces are simpler to think about.
@@ -78,6 +74,12 @@ Someone who designs a screen only needs `split-button`. The smaller components a
 When you compose one of your own, try giving the parent what belongs to the whole. An error message, for example, can belong to the form field, so the box you type in doesn't need to know about it. If your code library puts it somewhere else, you can follow the code.
 
 ***
+
+### Also called
+
+Brad Frost's Atomic Design has names for the sizes. Small groups of elements are molecules,<sup>7</sup> and larger groups are organisms.<sup>8</sup> Both are composed. In this glossary, composed covers them all, whatever their size.
+
+You may also hear **compound component**. In React, a common way of building interfaces, it is usually the name for one way of writing code, where the parts share information with each other behind the scenes.<sup>9</sup> A component can be composed without being written like that, so this glossary doesn't use the two words for the same thing.
 
 ### Related terms and mentions
 

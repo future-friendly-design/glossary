@@ -3,6 +3,8 @@ term: Thai script
 slug: thai-script
 aliases:
   - thai
+keywords:
+  - thai
 level: intermediate
 depth: core
 summary: >-

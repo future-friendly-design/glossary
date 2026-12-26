@@ -3,6 +3,9 @@ term: Font weight
 slug: font-weight
 aliases:
   - weight
+keywords:
+  - weight
+  - Font weight or style
 level: foundational
 depth: core
 summary: >-
@@ -88,11 +91,11 @@ For a design system this means three habits:
 * **Write down which weights really exist.** Your font list is the ordered list of fonts your product names. For every font on it, in every script, record the weights it has.
 * **Decide what medium and semibold become where they do not exist.** If a faked bold is not acceptable, say so in code. The CSS property `font-synthesis` tells a browser whether it may make one.<sup>17</sup>
 
+***
+
 ### Also called
 
 Figma: the style menu in the Typography section, which has no label of its own on screen. [Figma's help centre](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties) calls it "Font weight or style". · CSS: `font-weight`
-
-***
 
 ### Related terms and mentions
 

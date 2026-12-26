@@ -4,6 +4,9 @@ slug: scale
 aliases:
   - token scale
   - palette
+keywords:
+  - token scale
+  - palette
 tags:
   - design-token
 level: foundational
@@ -62,12 +65,6 @@ These published scales all put steps in order. The numbers in their names mean d
 
 The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group, has a colour module that advises against numbering colours 1, 2, 3, so that there is room to add one in between.<sup>7</sup> That advice is a recommendation, and Radix Colors uses 1 to 12. Choose what your team can live with.
 
-### Also called
-
-You may hear ramp, for colour,<sup>8</sup> or palette, which some people use for one scale and others for several scales together. The members of a scale are its steps.
-
-"To scale" a design system is something else. It means to support more without needing the same amount of extra time, people or money. That is called [scaling](../systems-thinking/scaling.md).
-
 ### Common mistake
 
 Adding steps to a scale that are nearly the same. If one spacing step is 72 pixels and the next is 80, the difference is negligible, and people have to choose between two things they can barely tell apart.
@@ -76,7 +73,7 @@ Adding steps to a scale that are nearly the same. If one spacing step is 72 pixe
 
 **Start with a few steps, and keep the small ones close together.** You pick a few values that work together, with enough space between them that you can create some rules. In a user interface, you need tighter shifts between small numbers. As things get larger, you can take bigger steps between the spots on the scale.
 
-In our approach, a [colour scale](colour-ramp.md) is a set of options, so it sits with the [option tokens](option-token.md). Each step is an option you can choose from.<sup>9</sup>
+In our approach, a [colour scale](colour-ramp.md) is a set of options, so it sits with the [option tokens](option-token.md). Each step is an option you can choose from.<sup>8</sup>
 
 You can name the steps with numbers or with t-shirt sizes (`sm`, `md`, `lg`). Agree which way the numbers run, for example that `1` is always the smallest and it gets bigger from there, and keep it consistent. Headings run the other way: `H1` is bigger than `H2`. That makes sense if you have worked with web pages or text documents for ages. Other people may not know it, so tell them which way each scale runs.
 
@@ -127,6 +124,12 @@ To try this in your own system, start here.
 
 ***
 
+### Also called
+
+You may hear ramp, for colour,<sup>9</sup> or palette, which some people use for one scale and others for several scales together. The members of a scale are its steps.
+
+"To scale" a design system is something else. It means to support more without needing the same amount of extra time, people or money. That is called [scaling](../systems-thinking/scaling.md).
+
 ### Related terms and mentions
 
 [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Governance](../design-systems/governance.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scaling](../systems-thinking/scaling.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
@@ -145,5 +148,5 @@ To try this in your own system, start here.
 5. "The light and dark scale directions are inverted, with the light scale starting with white and the dark scale starting with black." - Color usage, Primer (GitHub) [https://primer.style/product/getting-started/foundations/color-usage/](https://primer.style/product/getting-started/foundations/color-usage/)
 6. "space.200 is 200% of the size of the base unit, therefore represents 16px." - Spacing, Atlassian Design System [https://atlassian.design/foundations/spacing](https://atlassian.design/foundations/spacing)
 7. "We recommend not using sequential numbers (ex: 1, 2, 3, 4) for scalability in case future colors need to be added in between two existing colors." - Design Tokens Color Module 2025.10, Ordered scales (a recommendation) [https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales](https://www.designtokens.org/tr/2025.10/color/#x7-2-1-2-1-ordered-scales)
-8. "Color ramp for light neutrals, and a separate color ramp for dark neutrals." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
-9. "Looking at color, each step in a color scale is an option I have to choose from:" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+8. "Looking at color, each step in a color scale is an option I have to choose from:" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+9. "Color ramp for light neutrals, and a separate color ramp for dark neutrals." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)

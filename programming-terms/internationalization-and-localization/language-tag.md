@@ -4,6 +4,9 @@ slug: language-tag
 aliases:
   - BCP 47 language tag
   - IETF language tag
+keywords:
+  - BCP 47 language tag
+  - IETF language tag
 level: foundational
 depth: deep
 summary: >-

@@ -3,6 +3,8 @@ term: System
 slug: system
 aliases:
   - systems
+keywords:
+  - systems
 tags:
   - systems-thinking
 level: foundational
@@ -45,10 +47,6 @@ Say a team has a beautiful set of buttons in a design file, a different set in t
 
 When a team sees all of this as one system, it checks the connections as well as the parts. It asks "is this button good?" and also "is it the same button in the design file, in the code and in the written guide?" Problems like the three buttons show up earlier, and a fix is made in every place that needs it.
 
-### Also called
-
-People rarely use another word for the whole, but the parts have many names. Donella Meadows, who wrote *Thinking in Systems*, calls them elements.<sup>2</sup> A course from MIT xPRO calls them entities.<sup>3</sup> The Open University calls them components,<sup>4</sup> which is confusing in design, where a component is a reusable piece of an interface. When a system is a part of a bigger one, you may hear subsystem. Brad Frost uses that word for the tokens, the colours, the icons and the components inside a design system.<sup>5</sup>
-
 ### Future friendly approach to systems
 
 **Everything can be a system, if you look at it from the right perspective.** You are a part of your team, your team is a part of a company, and the company is a part of something bigger. In a design system you can move in the other direction, and zoom in.
@@ -68,6 +66,10 @@ To describe a system you work on, try writing down four things, one idea per sti
 * **Feedback loops.** How do the outputs change the next inputs? If the design system helps the business grow, there may be more budget for the team, and that is a new input.
 
 ***
+
+### Also called
+
+People rarely use another word for the whole, but the parts have many names. Donella Meadows, who wrote *Thinking in Systems*, calls them elements.<sup>2</sup> A course from MIT xPRO calls them entities.<sup>3</sup> The Open University calls them components,<sup>4</sup> which is confusing in design, where a component is a reusable piece of an interface. When a system is a part of a bigger one, you may hear subsystem. Brad Frost uses that word for the tokens, the colours, the icons and the components inside a design system.<sup>5</sup>
 
 ### Related terms and mentions
 

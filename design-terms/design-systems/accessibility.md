@@ -5,6 +5,10 @@ aliases:
   - a11y
   - web accessibility
   - digital accessibility
+keywords:
+  - a11y
+  - web accessibility
+  - digital accessibility
 tags:
   - design-system
 level: foundational
@@ -74,12 +78,6 @@ The requirements are the same for everyone. What a design system says it aims fo
 
 A screen reader is software that reads the screen aloud.
 
-### Also called
-
-A11y is a short way to write it. The 11 stands for the letters between the a and the y.<sup>24</sup> It is handy in a file name or a hashtag, and it is not easy to read for someone who has never seen it, so write the full word in anything you publish.
-
-Usability and inclusive design are neighbours. The W3C describes accessibility, usability and inclusion as closely related.<sup>25</sup> They are not the same, because accessibility keeps its focus on people with disabilities.
-
 ### Common mistake
 
 Leaving the focus indicator until the end. A focus indicator is the visible outline that shows where the keyboard is, and it is one of the things that needs fixing on almost every project. Often it is drawn as one item in the list of states, so it is missing whenever a component is focused and something else at the same time. Someone who uses a keyboard is then left guessing where they are. The page about [interaction states](interaction-state.md) shows a way to set it up.
@@ -99,7 +97,7 @@ Leaving the focus indicator until the end. A focus indicator is the visible outl
 | Name, role and state (A) | The role, such as "button", and a place to write the name | The words. Only you know what your icon means |
 | Larger text (AA) | Text and [spacing](../design-tokens/spacing.md) that grow together | Whether your longest text still fits |
 
-A checkbox in Future Friendly UI, Sam Gordashko's design system, shows why both halves matter. It is 18 by 18 CSS pixels. On its own that is smaller than 24 by 24. The target size requirement (WCAG 2.2, Level AA) allows a smaller target when there is enough room around it: a circle 24 CSS pixels wide, centred on each small target, must not overlap another target or another small target's circle.<sup>26</sup> Two of these checkboxes, with no label that you can also click, pass with 6 pixels between them, because 18 and 6 make 24. With 4 pixels between them, they do not. The system decides the size of the checkbox. The person laying out the page decides the gap.
+A checkbox in Future Friendly UI, Sam Gordashko's design system, shows why both halves matter. It is 18 by 18 CSS pixels. On its own that is smaller than 24 by 24. The target size requirement (WCAG 2.2, Level AA) allows a smaller target when there is enough room around it: a circle 24 CSS pixels wide, centred on each small target, must not overlap another target or another small target's circle.<sup>24</sup> Two of these checkboxes, with no label that you can also click, pass with 6 pixels between them, because 18 and 6 make 24. With 4 pixels between them, they do not. The system decides the size of the checkbox. The person laying out the page decides the gap.
 
 To try this in your own system, start here.
 
@@ -107,9 +105,15 @@ To try this in your own system, start here.
 * **Show every state.** Draw the focus indicator and the other [interaction states](interaction-state.md) in your design files, along with the [selection](selection-state.md) and [validation](validation-state.md) states. It is easier to scale back later than to find out that nobody designed them.
 * **Read what your code library already does.** Some teams build on a package, which is ready-made code from someone else, that handles the keyboard and the roles. Its documentation tells you what is covered, and what it leaves for you, such as colours and names.
 * **Label your rules.** Write "WCAG 2.2, Level AA" beside a requirement and "our advice" beside a choice your team made. People can then tell what they have to do from what they are being encouraged to do.
-* **Test it, and say what you tested.** Automated checks can find some problems, but the W3C says that they cannot determine accessibility and can only assist.<sup>27</sup> Say what you tested, such as "the text and background were measured in light and dark", and what is left for the team to test. The component's [documentation](documentation.md) is a good place for that, because people read it when they are choosing the component. Ask people with disabilities to try the real thing. No table can tell you what that will.
+* **Test it, and say what you tested.** Automated checks can find some problems, but the W3C says that they cannot determine accessibility and can only assist.<sup>25</sup> Say what you tested, such as "the text and background were measured in light and dark", and what is left for the team to test. The component's [documentation](documentation.md) is a good place for that, because people read it when they are choosing the component. Ask people with disabilities to try the real thing. No table can tell you what that will.
 
 ***
+
+### Also called
+
+A11y is a short way to write it. The 11 stands for the letters between the a and the y.<sup>26</sup> It is handy in a file name or a hashtag, and it is not easy to read for someone who has never seen it, so write the full word in anything you publish.
+
+Usability and inclusive design are neighbours. The W3C describes accessibility, usability and inclusion as closely related.<sup>27</sup> They are not the same, because accessibility keeps its focus on people with disabilities.
 
 ### Related terms and mentions
 
@@ -145,7 +149,7 @@ To try this in your own system, start here.
 21. "Carbon color themes strive to comply with the WCAG 2.1 AA guidelines for contrast" - Accessibility, Carbon Design System (IBM) [https://carbondesignsystem.com/guidelines/accessibility/overview/](https://carbondesignsystem.com/guidelines/accessibility/overview/)
 22. "Automated accessibility verification tests (AVT) are run for each change proposed to the Carbon codebase." and "Additional manual tests are done periodically, such as screenreader testing." - Accessibility status, Carbon Design System (IBM) [https://carbondesignsystem.com/components/overview/accessibility-status/](https://carbondesignsystem.com/components/overview/accessibility-status/)
 23. "When buttons do not have a persistently displayed label, they must be annotated with a label that will be exposed on hover or focus." - Button accessibility, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/accessibility/](https://carbondesignsystem.com/components/button/accessibility/)
-24. "“a11y” stands for “accessibility.”" and "It is a numeronym, with 11 representing the count of letters between the letter a and the letter y." - About, The A11Y Project [https://www.a11yproject.com/about/](https://www.a11yproject.com/about/)
-25. "Accessibility, usability, and inclusion are closely related aspects in creating a web that works for everyone." - Accessibility, Usability, and Inclusion, W3C Web Accessibility Initiative [https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/)
-26. "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 2.5.8 Target Size (Minimum), the Spacing exception [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
-27. "Web accessibility evaluation tools can not determine accessibility, they can only assist in doing so." - Selecting Web Accessibility Evaluation Tools, W3C Web Accessibility Initiative [https://www.w3.org/WAI/test-evaluate/tools/selecting/](https://www.w3.org/WAI/test-evaluate/tools/selecting/)
+24. "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 2.5.8 Target Size (Minimum), the Spacing exception [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
+25. "Web accessibility evaluation tools can not determine accessibility, they can only assist in doing so." - Selecting Web Accessibility Evaluation Tools, W3C Web Accessibility Initiative [https://www.w3.org/WAI/test-evaluate/tools/selecting/](https://www.w3.org/WAI/test-evaluate/tools/selecting/)
+26. "“a11y” stands for “accessibility.”" and "It is a numeronym, with 11 representing the count of letters between the letter a and the letter y." - About, The A11Y Project [https://www.a11yproject.com/about/](https://www.a11yproject.com/about/)
+27. "Accessibility, usability, and inclusion are closely related aspects in creating a web that works for everyone." - Accessibility, Usability, and Inclusion, W3C Web Accessibility Initiative [https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/)

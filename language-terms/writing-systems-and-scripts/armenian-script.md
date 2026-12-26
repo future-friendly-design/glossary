@@ -3,6 +3,8 @@ term: Armenian script
 slug: armenian-script
 aliases:
   - armenian
+keywords:
+  - armenian
 level: intermediate
 depth: core
 summary: The Armenian script is used to write the Armenian language.

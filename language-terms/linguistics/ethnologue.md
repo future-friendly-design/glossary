@@ -3,6 +3,8 @@ term: Ethnologue
 slug: ethnologue
 aliases:
   - 'Ethnologue: Languages of the World'
+keywords:
+  - 'Ethnologue: Languages of the World'
 level: foundational
 depth: deep
 summary: >-

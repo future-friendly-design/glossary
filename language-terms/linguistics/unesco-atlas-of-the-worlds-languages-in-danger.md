@@ -3,6 +3,8 @@ term: UNESCO Atlas of the World's Languages in Danger
 slug: unesco-atlas-of-the-worlds-languages-in-danger
 aliases:
   - Atlas of the World's Languages in Danger
+keywords:
+  - Atlas of the World's Languages in Danger
 level: foundational
 depth: deep
 summary: "The UNESCO Atlas of the World's Languages in Danger is a reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk."

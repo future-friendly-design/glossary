@@ -3,6 +3,8 @@ term: x-height
 slug: x-height
 aliases:
   - corpus size
+keywords:
+  - corpus size
 level: foundational
 depth: deep
 summary: In typography, the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.

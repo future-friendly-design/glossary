@@ -4,6 +4,9 @@ slug: sil
 aliases:
   - SIL
   - SIL Global fonts
+keywords:
+  - SIL
+  - SIL Global fonts
 level: intermediate
 depth: core
 summary: SIL fonts are a collection of free fonts from SIL Global, made for languages that most fonts do not support well.

@@ -14,15 +14,15 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `## Definition` | Every one |
 | `### Why it matters in design systems` | Every one |
 | `### How teams do it` | Leave out when teams do not really differ |
-| `### Also called` | Every one so far |
 | `### Common mistake` | Only when there is one that has been seen first-hand |
 | `### Future friendly approach to ...` | Every one. The title ends with the topic |
 | `***` | Every one |
+| `### Also called` | Every one so far |
 | `### Related terms and mentions` | Every one |
 | `### Further reading` | Every one |
 | `### Sources` | Every one |
 
-There is no Example and no In practice. What they would hold goes in the approach section.
+There is no Example and no In practice. Her examples and her advice go in the approach section.
 
 ## What is particular to this kind
 

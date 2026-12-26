@@ -3,6 +3,8 @@ term: Combining mark
 slug: combining-mark
 aliases:
   - combining character
+keywords:
+  - combining character
 level: intermediate
 depth: core
 summary: >-

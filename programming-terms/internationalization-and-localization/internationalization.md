@@ -3,6 +3,8 @@ term: Internationalization (i18n)
 slug: internationalization
 aliases:
   - i18n
+keywords:
+  - i18n
 level: foundational
 depth: deep
 summary: Internationalization is the design and development work that makes a product able to be adapted to other languages and places.

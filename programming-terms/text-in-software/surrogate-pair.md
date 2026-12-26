@@ -3,6 +3,8 @@ term: Surrogate pair
 slug: surrogate-pair
 aliases:
   - surrogates
+keywords:
+  - surrogates
 level: advanced
 depth: core
 summary: >-
