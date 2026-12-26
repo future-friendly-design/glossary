@@ -1,11 +1,13 @@
 # 0009. Disambiguation-hub entries may replace the middle beats with custom sections
 
 **Status:** Accepted
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 
 > Revision note (2026-12-25): the example below is out of date.
 > Mark was rewritten with the standard sections on 2026-06-24 and is now at `language-terms/writing-systems-and-scripts/mark.md`.
 > No entry uses this exception today; whether to keep it is open, and it still applies until then.
+>
+> Revision note (2026-12-26): the shape is now in `maintainer-docs/entry-templates/short-pages.md`; see [0035](0035-one-folder-holds-the-entry-templates.md).
 
 ### What we learned:
 The canonical entry scaffold (Definition, Why it matters, Example, optional Common mistake and In practice for deep entries, Related terms, Further reading) assumes a term that names one thing.
@@ -27,4 +29,4 @@ Use the exception sparingly, only when a term genuinely carries multiple indepen
 The custom sections should still read in voice and gloss their jargon like any other beat.
 
 ### Documented in:
-No entry at present; `glossary-canonical-entry-format.md`; the `glossary-entry` authoring standard.
+No entry at present; `maintainer-docs/entry-templates/short-pages.md`.
