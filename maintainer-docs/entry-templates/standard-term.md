@@ -34,6 +34,6 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: Example became optional when the Definition already shows the case, because most pages show it there |
-| Older shape | Of this kind, only Diacritic has the References layout |
+| Older shape | Every page that is not converted to the References layout. For the converted ones, [every-page.md](every-page.md#state-of-the-shared-parts) has the command that lists them |
 | Differs | [Script](../../language-terms/writing-systems-and-scripts/script.md), [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) and [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) have their examples inside "Why it matters", under a `####` heading. [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) has In practice without a Common mistake. Sam wrote these pages, so they stay as they are |
 | Open | Whether "In practice" becomes "Do and don't" here too; see [typography-term.md](typography-term.md) |

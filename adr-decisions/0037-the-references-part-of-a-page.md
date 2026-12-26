@@ -50,6 +50,8 @@ It cannot see whether a reason is true, or whether a goal fits its terms, so a p
 Pages are converted one cluster at a time, and every shape passes until then.
 On 2026-12-26 Line height has this layout, and so do Thai script and Diacritic, as examples for Sam. The pages in Language & linguistics have the groups of 0036, and all others have one A to Z list.
 
+**Added 2026-12-26:** all 60 pages of Writing systems & scripts were converted later the same day.
+
 **Open:** a page with a parent no longer links the landing page of its section. Whether it should is not decided.
 
 ### Documented in:

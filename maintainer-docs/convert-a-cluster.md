@@ -19,11 +19,13 @@ When you are also rewriting the text above it, finish and check that first, beca
 ## For the whole cluster, first
 
 1. **List the pages** under the section in `SUMMARY.md`, not from the folder. Leave out the landing page (`README.md`), topic pages (`entry_type: overview`) and placeholders (`summary: Entry in progress.`).
-2. **Settle the parents.** Each page has at most one, in `child_of`. When a page has none and its own text says what it is a kind of or a part of, add the field, and the term to `related`. When it does not say, AGENTS.md gives the main term of the section as the parent, under "How terms connect". Name each choice like that in the pull request.
+2. **Settle the parents.** Each page has at most one, in `child_of`. When a page has none and its own text says what it is a kind of or a part of, add the field, and the term to `related`. When it does not say, AGENTS.md gives the main term of the section as the parent, under "How terms connect". That main term, such as Language, gets no parent itself when it is the top of its section. Name each choice like that in the pull request.
+
+Then run `python3 scripts/references.py --terms PAGE` on every page of the cluster and save the answers before you convert the first one, because each converted page changes the answers for the others.
 
 ## For each page
 
-3. **Read the page in full,** then list its terms: `python3 scripts/references.py --terms PAGE`. It finds them in the text, the tables, the old list, and the `related` and `contrasts_with` fields, and says where each one goes. Run it on every page of the cluster and save the answers before you convert the first one, because each converted page changes the answers for the others.
+3. **Read the page in full,** then take its list of terms from `--terms`. It finds them in the text, the tables, the old list, and the `related` and `contrasts_with` fields, and says where each one goes. Use the answers you saved before the first page was converted.
 4. **Decide what it leaves to you.** The rules behind it:
 
    | The term | Where it goes |
@@ -93,5 +95,5 @@ If `main` has moved, merge it into your branch and run step 9's second command a
 | | |
 | --- | --- |
 | State | New on 2026-12-26 |
-| Tried on | [Measure](../design-terms/typography/measure.md), from the oldest shape, and then [Autonym](../language-terms/linguistics/autonym.md), from the groups. Two fresh agents did it on scratch copies on 2026-12-26, one page each, and both ended with 0 problems. Neither page is converted yet. Then the first whole cluster, the 60 pages of Writing systems & scripts, the same day. The steps above include what its writer learned, and nobody has followed this version yet. The test in step 16 is a rule from Sam, 2026-12-26 |
+| Tried on | [Measure](../design-terms/typography/measure.md), from the oldest shape, and then [Autonym](../language-terms/linguistics/autonym.md), from the groups. Two fresh agents did it on scratch copies on 2026-12-26, one page each, and both ended with 0 problems. Then the first whole cluster, the 60 pages of Writing systems & scripts, the same day. The steps above include what its writer learned, and nobody has followed this version yet. The test in step 16 is a rule from Sam, 2026-12-26 |
 | Decided by | The steps are Claude's. The layout is Sam's; see [record 0037](../adr-decisions/0037-the-references-part-of-a-page.md) |
