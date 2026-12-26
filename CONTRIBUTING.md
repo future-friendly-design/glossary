@@ -143,6 +143,8 @@ Design token, design system and systems thinking entries have a shape with two m
 
 Typography entries open with "In typography, ...", with typography linked, and give the clearest example straight after the definition, as in [Ascender](https://github.com/future-friendly-design/glossary/blob/main/design-terms/typography/ascender.md). "Why it matters in design systems" starts from a problem people can see, then gives short bullets, one decision each. Leave out "Example" when it would repeat the one at the top. Older typography entries are still being changed to match.
 
+Language & linguistics entries are being changed to a shape of their own, as in [Phoneme](https://github.com/future-friendly-design/glossary/blob/main/language-terms/linguistics/phoneme.md). "Why it matters in design systems" opens by saying when the term matters most, then says what it affects in a design system, in the words a team would use, such as "speech-to-text" or "form fields". **Do and don't** comes next, a short table that takes the place of "In practice", then "Common mistake" and "Example". Leave out any of these three that would add nothing. These entries are `deep` when they have a "Common mistake", and `core` when they do not. For these entries, this order and these depths replace the ones on this page.
+
 ### Two depths
 
 * **core** has Definition, Why it matters in design systems, Example, and Also called where it applies. This is enough: a core entry is complete and lookup-ready.
