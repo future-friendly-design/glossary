@@ -94,7 +94,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 <summary>To choose a maximum width: how long can a line get before reading is hard? (4)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): at its strictest level, the WCAG 2.2 standard says that readers can get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean
-* [Design token](../design-token.md): a named design decision that tools and code share. Save the maximum width as a token, so that a wide layout does not decide the measure
+* [Design token](../design-token.md): a named design decision that tools and code share. Save the maximum width as a token, in a unit that grows with the text and not in pixels
 * [Line height](line-height.md): how much space each line takes up. Longer lines usually need more, so check the line height when the measure changes
 * [Readability](readability.md): how comfortably a reader moves through a block of text. In a long line, the start of the next line is harder to find
 
@@ -107,7 +107,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 * [Character](../../programming-terms/text-in-software/character.md): the unit that measure is usually counted in. A letter, a digit and a space each count as one
 * [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not mean 66 characters
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Each one counts as a character in the measure
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as `e` or `é`. Each of those two usually counts as one character in the measure
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts `é` as one character, and it can also count as two
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it adds a character to the count, and adds nothing to the length of the line
 
 </details>
@@ -117,7 +117,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 <summary>To change the typeface or add a language: does the old maximum still fit? (7)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a good line holds about half as many
-* [Language](../../language-terms/linguistics/language.md): a new language can bring another script, and a good number of characters may be different there
+* [Language](../../language-terms/linguistics/language.md): a new language can bring another script, and then the comfortable number of characters in a line may be a different one
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the advice of 45 to 90 characters is for Latin letters, so do not use that range for every script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Set a maximum measure for each script, and check it with real text
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowels sit above the letters, so a line can hold more characters than its length suggests

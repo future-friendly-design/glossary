@@ -71,7 +71,7 @@ In a font file, "descender" is also the name of a number, and it is written as a
 <summary>To give text enough room: what has to change when descenders are longer? (6)</summary>
 
 * [Design system](../design-system.md): decides how much room there is below a line of text. Look at that decision again when the typeface or the language changes
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. It also stores a number called "descender", which is about the whole font and not about one letter
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Its "descender" number tells software how much room to leave below the baseline
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, descenders can touch the ascenders in the next line
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has longer descenders, check each text style again
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. Some typefaces have longer descenders than others, so the old line height can be too tight
@@ -81,13 +81,13 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>To add a language: what do the descenders meet in the next line? (5)</summary>
+<summary>To add a language: what changes below the line? (5)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): in Chinese, Japanese and Korean fonts for horizontal and vertical text, the "descender" number marks the bottom of the box around each glyph, not the end of a tail
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean fonts can store a "descender" number that has nothing to do with the tail of a letter
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `gyp` above `ÉÀ`
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders
-* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. A font that is made for this and for horizontal text can use its "descender" number in another way
+* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. In Chinese, Japanese and Korean fonts that are made for vertical and horizontal text, the "descender" number marks the bottom of each glyph's box
 
 </details>
 
@@ -96,7 +96,7 @@ In a font file, "descender" is also the name of a number, and it is written as a
 <summary>To name the parts of a letter: which word is right? (7)</summary>
 
 * [Ascender](ascender.md): the opposite, the part of a letter that rises above the short lowercase letters
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The descent is sometimes called "descender" in a font file, so ask which one somebody means
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The descent is often called "descender" in a font file, so ask which one somebody means
 * [Baseline](baseline.md): the invisible line that letters are lined up on. The part of a letter below it is the descender
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase p is a character, and its shape in a font has a descender
 * [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 3, 4, 5, 7 and 9 usually have descenders

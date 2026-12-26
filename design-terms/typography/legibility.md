@@ -85,7 +85,7 @@ A test string for another script has to be written with somebody who reads that 
 <summary>To choose a typeface: is it clear enough for what people have to read? (5)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand picks a typeface that looks like handwriting, labels and form fields need a second one
-* [Design system](../design-system.md): names a clear typeface for buttons, form fields and other functional text, even when the headings use a decorative one
+* [Design system](../design-system.md): may need one typeface for headings and a clearer one for buttons, form fields and other functional text
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is usually less legible, so keep it away from labels and passwords
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. It decides whether l, I and 1 look alike
 * [x-height](x-height.md): the height of the lowercase letters. At small sizes, it matters more for legibility than the height of the capitals
@@ -99,7 +99,7 @@ A test string for another script has to be written with somebody who reads that 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. Legibility asks whether a reader can tell one character from another
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Not every font has a second zero with a line through it, so look at the zeros again when the font changes
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Two characters are easy to mix up when their glyphs are too alike
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. One of them swaps the zero for a zero with a line through it, if the font has one
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. One of them can put a line through the zero, and in a few fonts it takes the line away
 
 </details>
 
@@ -108,10 +108,10 @@ A test string for another script has to be written with somebody who reads that 
 <summary>To test it in every script: which shapes are easy to mix up? (5)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many letters share one base shape and differ only in their dots, so the dots have to stay clear in small text
-* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has lowercase letters, so the x-height matters for small text in Cyrillic
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has uppercase and lowercase letters. A test string in Latin letters does not show which Cyrillic letters look alike
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters says nothing about another script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The shapes that are easy to mix up are different in each script, so ask somebody who reads it to write the test
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The typeface decides how easily a reader can tell one symbol from another
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the symbols that look alike at the smallest size your text will have
 
 </details>
 

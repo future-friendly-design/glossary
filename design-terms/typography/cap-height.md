@@ -79,8 +79,8 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as the accent on É. The cap height leaves it out, so it sits outside a box that is trimmed to the capitals
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital letters, so a rule about cap height can work for Greek text
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no capitals. CSS still gives every font a cap height, and the number may not match anything a reader sees
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital letters, and some languages put accents above them. The cap height does not count those accents
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above a capital are not part of the cap height
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital letters. The ones with accents reach above the cap height, so test a label with a letter such as É
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A capital can carry one or more, and the cap height stays the same
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. If it has no capitals, ask somebody who reads it what an icon should line up with
 
 </details>

@@ -78,9 +78,9 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <summary>To say which script you mean: a style of typeface, or the letters of a language? (6)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a script in the other meaning, a set of symbols. Its letters are connected in plain typefaces too, so connected letters do not show a handwriting style
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a script in the other meaning, a set of symbols. Its letters are connected in plain typefaces too
 * [Design token](../design-token.md): a named design decision that tools and code share. A token called `script` can be read both ways, so choose a clearer name
-* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A language is written in a script, and that is the other meaning of the word
+* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A language that is written uses a script, in the other meaning of the word
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): a direction of writing. "A right-to-left script" is a set of symbols, such as Arabic, and not a style of typeface
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write languages, such as Latin or Arabic. This is what the word means almost everywhere else in the glossary
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A script typeface is one way to draw a set of symbols
@@ -101,8 +101,8 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <summary>To carry the feeling into another script: does handwriting mean the same there? (3)</summary>
 
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): the script used to write Chinese. Kai, a style with clear handwriting features, has another job there: it is common in official documents and textbooks
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. Joined letters follow that rule in every typeface, handwritten or plain
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): the script used to write Chinese. Kai, a style with clear handwriting features, is common in official documents and textbooks
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. The rule holds in every typeface, so joined letters are no sign of a handwriting style
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): printed Latin letters usually stand apart, so connected letters look like handwriting
 
 </details>
@@ -111,7 +111,7 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <summary>To explain what it is: which words come up? (2)</summary>
 
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A typeface is a design for symbols and marks together
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A script typeface draws the marks in the same handwriting style as the letters
 * [Typography](../../terms/typography.md): the work of deciding how text looks. Choosing a handwriting style is one of those decisions
 
 </details>

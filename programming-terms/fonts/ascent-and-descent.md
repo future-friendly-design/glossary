@@ -77,9 +77,9 @@ Many font files also store a top and a bottom limit for Windows, and some Window
 <summary>To change the font: why did the text or the row around it move? (4)</summary>
 
 * [Fallback font](fallback-font.md): the font software uses when the main one cannot show the text. It has an ascent and a descent of its own, so the text can jump when one font replaces the other
-* [Leading](../../design-terms/typography/leading.md): in CSS, the space that is left of the line height after the ascent and the descent are taken away
+* [Leading](../../design-terms/typography/leading.md): in CSS, what is left of the line height after the ascent and the descent are taken away. A new font can change it, although the line height is the same
 * [Line height](../../design-terms/typography/line-height.md): when it is set to Auto in Figma or `normal` in CSS, software works it out from the font's own measurements, so a new font can change it
-* [Typeface](typeface.md): the design that a font file carries. A new font file usually has another ascent and descent, so a centred label may move
+* [Typeface](typeface.md): the design that a font file carries. A new font file has its own ascent and descent, so a centred label may move
 
 </details>
 
@@ -98,7 +98,7 @@ Many font files also store a top and a bottom limit for Windows, and some Window
 
 * [Ascender](../../design-terms/typography/ascender.md): the part of one letter that rises above the short ones, such as the top of an h. The ascent is about the whole font
 * [Baseline](../../design-terms/typography/baseline.md): the invisible line that letters are lined up on. The ascent is measured up from it, and the descent down
-* [Character](../text-in-software/character.md): one unit of text, such as a letter. The ascent and the descent do not have to match the height of any one character
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. If the main font has no glyph for it, a fallback font with another ascent and descent shows it
 * [Descender](../../design-terms/typography/descender.md): the part of one letter that drops below the baseline, such as the tail of a p. The descent is about the whole font
 * [Glyph](glyph.md): the shape a font holds for a character. It can be shorter than the ascent, or reach past it
 

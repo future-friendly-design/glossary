@@ -109,7 +109,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 
 * [Baseline](baseline.md): the invisible line that letters are lined up on. It is a common bottom edge, and descenders hang below it
 * [Cap height](cap-height.md): the height of the capital letters. It is a common top edge, and it can be different in each typeface
-* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. A few characters reach higher or lower than the rest, and fonts often keep room for them. A trim removes that room
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. A few characters reach higher or lower than the rest, and fonts often keep room for them. A trim can remove that room
 * [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. It hangs out of a box that is trimmed at the baseline
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. The font decides where each edge is, so a trimmed box can get taller or shorter when the font changes
 * [Leading](leading.md): in CSS, the extra space that line height adds above and below the letters. A trim takes it off above the first line and below the last
@@ -122,9 +122,9 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 <summary>To add a language: does the edge exist in its script, and what ends up outside the box? (8)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): CSS has a draft of other edges for Chinese, Japanese and Korean text. Test them before you use them, because browsers may not support them yet
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): a script that hangs from a top line, so the capitals and the bottom baseline are not the edges its readers see
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): a script that hangs from a top line, so a label that is trimmed at the bottom baseline may look wrong to a reader
 * [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): the top line that the symbols of some scripts hang from. In these scripts, the top edge that matters is not the cap height
-* [Language](../../language-terms/linguistics/language.md): two languages can share a script and still need different edges. Vietnamese stacks marks above its letters, and English does not
+* [Language](../../language-terms/linguistics/language.md): two languages can share a script and still need a different trim. Vietnamese stacks marks above its letters, and English does not
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capitals, so the cap height can be an edge. Accents above the capitals still end up outside the box
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Leave room for the marks outside the box, or do not trim
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The top of the capitals is an edge only in a script that has capitals

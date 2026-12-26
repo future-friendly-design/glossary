@@ -85,7 +85,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 <summary>To add a language in another script: how far up do its letters reach? (4)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its ascenders tend to reach further from the baseline than Latin ones, so a line height that works for English can be too tight
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): b, d, h, k and l have ascenders. Do not take their height as the limit for other scripts
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): lowercase letters such as b, d and h have ascenders. Do not take their height as the limit for other scripts
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Some scripts have no lowercase letters, and their tall parts can still be called ascenders
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks reach well above Latin ascenders, so test the line height with real Thai text
 
@@ -95,7 +95,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 <summary>To name the parts of a letter: which word is right? (8)</summary>
 
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is sometimes called "ascender" in a font file, so ask which one somebody means
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is often called "ascender" in a font file, so ask which one somebody means
 * [Baseline](baseline.md): the invisible line that letters are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
 * [Cap height](cap-height.md): the height of the capital letters. The word ascender is mostly used for lowercase letters
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase b is a character, and its shape in a font has an ascender

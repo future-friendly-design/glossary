@@ -95,13 +95,13 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 <summary>To make a paragraph comfortable to read: which settings work together? (7)</summary>
 
-* [Design token](../design-token.md): a named design decision that tools and code share. A change to one can make text easier or harder to read in every component that uses it
-* [Leading](leading.md): an older word for line height, so advice about leading is about the space between lines
-* [Letter spacing](letter-spacing.md): the name of the control for the space between letters in Figma and CSS
+* [Design token](../design-token.md): a named design decision that tools and code share. When a token holds the line height, one change makes text easier or harder to read in every component that uses it
+* [Leading](leading.md): an older word for line height. It can also mean only the extra space between lines, so ask which one a piece of advice is about
+* [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. Some readers change it themselves to make text easier to read
 * [Line height](line-height.md): how much space each line takes up. Lines that are too close are hard to follow, and lines that are too far apart stop looking like a paragraph
 * [Measure](measure.md): the length of a line. When a line is too long, the start of the next one is hard to find
-* [Tracking](tracking.md): even space added between the letters of a text. It is one of the settings that decide how comfortable a paragraph is
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. One typeface can look bigger than another at the same size, so check the other settings when it changes
+* [Tracking](tracking.md): space added evenly between letters. Very small lowercase text often gets a little more, to keep the letters apart
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. A new one can look bigger or smaller, so check the size, the line height and the measure again
 
 </details>
 
@@ -109,7 +109,7 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 <summary>To include more readers: what do they need, or change for themselves? (3)</summary>
 
-* [Accessibility](../design-systems/accessibility.md): some people change the spacing of text themselves. Nothing may get lost when they do, up to the values that the WCAG 2.2 standard sets
+* [Accessibility](../design-systems/accessibility.md): some people change the spacing of text themselves. The WCAG 2.2 standard requires that nothing is lost when they do, up to set values
 * [Component](../component.md): a reusable part of an interface, such as a card. Let it grow with its text, or text may be cut off when a reader adds space
 * [L2 speakers](../../language-terms/linguistics/l2-speakers.md): people who read in a language they learned later. For them, choose plain words as well as comfortable type
 
@@ -120,9 +120,9 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 <summary>To add a language: which limits change with the script? (6)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a comfortable line holds about half as many
-* [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so set a real paragraph and ask somebody who reads it whether it is comfortable
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the marks and letters of some other scripts reach further than Latin ones, so a line height that suits Latin text can be too tight for them
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above and below the letters need more space between lines
+* [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so set a real paragraph and ask somebody who reads that script if it is comfortable
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height that is comfortable in English can be too tight
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above and below the letters can need more space between lines
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The comfortable number of characters in a line, and the space between lines, can change with it
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): needs more space between lines than Latin text, because its letters and marks reach further
 

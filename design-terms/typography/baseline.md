@@ -77,7 +77,7 @@ Thinking about a multi-language design system, it's important to remember that t
 * [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md): a type of script in which marks change the vowel of a consonant. The type does not tell you the baseline: Devanagari hangs from a top line, and Tamil sits on a bottom one
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols fill a square and line up by its edges, not on a letter baseline
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols hang from a top line, so check that line as well as the bottom baseline
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols hang from a top line, not from the bottom baseline that Latin letters sit on
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): rests on a baseline like Latin. It has one case, so there is no cap height or x-height to measure from the baseline
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters sit on the alphabetic baseline, and descenders drop below it. Other scripts can work differently
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): the symbols sit on a bottom baseline, so a line that mixes Tamil and Latin shares one
@@ -89,7 +89,7 @@ Thinking about a multi-language design system, it's important to remember that t
 <summary>To line text up without a bottom baseline: what do you use instead? (3)</summary>
 
 * [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Text in these scripts may look wrong to a reader when it is centred or trimmed by the bottom baseline
-* [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. The letters hang from it, so it matters as much as the bottom baseline
+* [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. Most letters hang from it, so check that line as well as the bottom baseline
 * [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md): vertical Japanese text. The symbols line up along the middle of a column, not on a bottom baseline
 
 </details>
@@ -103,8 +103,8 @@ Thinking about a multi-language design system, it's important to remember that t
 * [Cap height](cap-height.md): the distance from the baseline to the top of flat capital letters, such as H
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a g
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Its heights are measured from the baseline
-* [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English text. The heights of a font are measured from the baseline in this direction and in right-to-left text
-* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew text. The direction changes, and the heights are still measured from the baseline
+* [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English text. Turning the direction around does not move the line that heights are measured from
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew text. The heights are still measured from the baseline, and that does not mean that they are the same as in Latin
 * [x-height](x-height.md): the distance from the baseline to the top of short lowercase letters, such as x
 
 </details>
@@ -113,7 +113,7 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <summary>To set the space around lines of text: what depends on the baseline? (3)</summary>
 
-* [Leading](leading.md): an older word for line height, which is usually measured from one baseline to the next
+* [Leading](leading.md): an older word for line height. In CSS it means something else, only the extra space, so do not read a CSS leading value as the step between baselines
 * [Line height](line-height.md): usually measured from one baseline to the next. When symbols reach further from the baseline, the line height may have to go up
 * [Vertical trim](vertical-trim.md): a setting that can cut the text box at the baseline. Descenders then hang below the box
 

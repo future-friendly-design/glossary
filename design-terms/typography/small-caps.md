@@ -99,7 +99,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <summary>To use real small caps: does the font hold them? (6)</summary>
 
-* [Faux bold](../../programming-terms/fonts/faux-bold.md): bold that software imitates when there is no bold font. Browsers usually imitate small caps in the same way when the font holds none
+* [Faux bold](../../programming-terms/fonts/faux-bold.md): bold that software imitates when there is no bold font. Browsers usually imitate small caps too, when the font holds none
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Not every font has small caps, so check before you design with them
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the small caps, so ask for `smcp` and `c2sc` by name
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Real small caps are glyphs of their own, not capitals made smaller
@@ -112,10 +112,10 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <summary>To translate a label in small caps: does the other script have capitals? (8)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has no capitals, so small caps change nothing. Show the emphasis in another way
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has no capitals, so small caps change nothing. Mark the label in another way
 * [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): has capital and lowercase letters, so a font can hold small caps for Armenian
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital and lowercase letters. Check that the font holds small caps for Cyrillic, and not only for Latin
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has no capitals, so a label in small caps loses its emphasis when it is translated into Hindi
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has no capitals, so a heading in small caps loses that style when it is translated into Hindi
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital and lowercase letters, so test the small caps with real Greek text
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has one set of letters, so there are no capitals to make small
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital and lowercase letters, and small caps let an acronym such as UNICEF blend in with the words around it
@@ -127,7 +127,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <summary>To set them in a design: which settings go with them? (4)</summary>
 
-* [Design system](../design-system.md): when it changes to a font with no small caps, the text style still asks for them, and that is easy to miss
+* [Design system](../design-system.md): when it changes to a font with no small caps, a browser usually imitates them, and that is easy to miss
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
 * [Letter spacing](letter-spacing.md): extra space between letters. Give small caps more of it than the text around them
 * [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Give small caps a text style of their own

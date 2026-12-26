@@ -4,6 +4,7 @@ slug: figure-styles
 aliases:
   - numeral styles
   - figures
+  - alternate figures
   - tabular figures
   - tabular numbers
   - monospace figures
@@ -13,6 +14,7 @@ aliases:
 keywords:
   - numeral styles
   - figures
+  - alternate figures
   - tabular figures
   - tabular numbers
   - monospace figures
@@ -132,9 +134,9 @@ None of these is a rule you must follow. Butterick's Practical Typography says i
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text. A figure style changes how a digit looks, and the character stays the same
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has digits of its own, ० to ९. Test whether the font has figure styles for them
 * [Language](../../language-terms/linguistics/language.md): the language and its readers decide which digits to use. That comes before any figure style
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is used with the digits 0 to 9, and so are many other scripts
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is used with the digits 0 to 9. The examples of figure styles on this page use those digits
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Many scripts have their own digits, and a font may not have figure styles for them
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has digits of its own, ๐ to ๙, and the digits 0 to 9 are used beside Thai text as well
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has digits of its own, ๐ to ๙. They are other characters, not a style of 0 to 9, and Thai text can use both
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. The digits 0 to 9 are used in many writing systems
 
 </details>
@@ -155,7 +157,7 @@ None of these is a rule you must follow. Butterick's Practical Typography says i
 <summary>To tell it apart from what looks similar: is this a figure style? (3)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Text in them can use full-width digits, and the setting for those is separate from the figure styles
-* [Full-width](../../programming-terms/text-in-software/full-width.md): a digit that fills one square cell in Chinese, Japanese or Korean text. Tabular figures share a width too, and it does not have to be a full cell
+* [Full-width](../../programming-terms/text-in-software/full-width.md): a character that fills one square cell in Chinese, Japanese or Korean text. Tabular digits share a width too, and it does not have to be a full cell
 * [Legibility](legibility.md): how easily a reader can tell characters apart. A zero with a line through it helps with that, and it is a separate feature from the figure styles
 
 </details>

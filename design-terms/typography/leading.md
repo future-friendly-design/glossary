@@ -82,7 +82,7 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 * [Baseline](baseline.md): the invisible line that letters are lined up on. In print, leading is usually the distance from one baseline to the next
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese typesetting, the step between lines is usually measured from the centre of the frames around the characters, not from a baseline
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. If the number is leading in the CSS meaning, add the height that the font sets aside to get the line height
-* [Line height](line-height.md): the name that Figma and CSS use for the whole step. Save the value under this name, so that nobody has to ask which meaning you used
+* [Line height](line-height.md): the name that Figma and CSS use for the whole step. Save the whole step under this name, so that nobody has to ask what you meant
 
 </details>
 

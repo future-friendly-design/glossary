@@ -92,12 +92,13 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <details>
 
-<summary>To support another script or language: does the x-height still help you? (6)</summary>
+<summary>To support another script or language: does the x-height still help you? (7)</summary>
 
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean text has no lowercase letters. CSS can compare two fonts by the space of one full character instead
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. For Chinese, Japanese and Korean fonts, CSS can match sizes by the space of one full character, not by the x-height
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean text has no lowercase letters, so there is no x-height to compare
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has lowercase letters, so you can compare typefaces by their x-height
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as an accent. A very large x-height leaves less room for accents above the lowercase letters
-* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no lowercase letters. Hebrew letters are commonly a little taller than the Latin x-height, so compare the two by eye
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no lowercase letters. Its letters are commonly a little taller than the Latin x-height, so check text that mixes the two by eye
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has lowercase letters, and the measurement is named after its x
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The x-height only means something in a script that has lowercase letters
 
@@ -105,12 +106,11 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <details>
 
-<summary>To compare the heights of a typeface: which measurement is which? (7)</summary>
+<summary>To compare the heights of a typeface: which measurement is which? (6)</summary>
 
 * [Ascender](ascender.md): the part of a letter that rises above the x-height, such as the top of an h
 * [Baseline](baseline.md): the invisible line that letters are lined up on. The x-height is measured up from it
 * [Cap height](cap-height.md): the matching measurement for capital letters, such as H
-* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Two fonts can show the same character at different heights, even at one font size
 * [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. The x-height does not include it
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A flat one, such as x, is easier to measure than a round one, such as o
 * [Small caps](small-caps.md): capitals in a smaller design. They are usually a little taller than the x-height
