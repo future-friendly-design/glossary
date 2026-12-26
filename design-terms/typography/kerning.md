@@ -4,13 +4,15 @@ slug: kerning
 aliases: []
 level: intermediate
 depth: deep
-summary: Kerning is the adjustment of space between two specific characters so the pair looks evenly spaced.
+summary: In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.
 related:
   - tracking
   - leading
+  - typography
+  - letter-spacing
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -23,6 +25,10 @@ further_reading:
   - title: Kerning (Butterick's Practical Typography)
     url: https://practicaltypography.com/kerning.html
     type: authority
+child_of: typography
+contrasts_with:
+  - tracking
+  - letter-spacing
 license: CC-BY-4.0
 tags:
   - typography
@@ -32,23 +38,21 @@ tags:
 
 ## Definition
 
-Kerning is the adjustment of space between two specific characters so the pair looks evenly spaced.<sup>1</sup>
+In [typography](../../terms/typography.md), kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.<sup>1</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), such as a letter or a digit. A font can also adjust three or more glyphs together.<sup>2</sup>
 
-Kerning is one of the spacing decisions in [typography](../../terms/typography.md), the work of deciding how written text looks.<sup>2</sup>
-
-The adjustment normally comes with the [font](../../programming-terms/fonts/font.md), the file that holds the shapes software uses to show text. The type designer finds the pairs that sit badly together and records how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>3</sup> Kerning is not the same as [tracking](tracking.md), which changes the space between all the letters in a piece of text by one amount, or [letter spacing](letter-spacing.md), the name that design tools and CSS, the code that styles web pages, give the control for tracking.<sup>4</sup>
+The adjustment normally comes with the font, the file that holds the shapes software uses to show text. The type designer finds the pairs that sit badly together and records how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>3</sup> Kerning is not the same as [tracking](tracking.md), which changes the space between all the letters in a piece of text by one amount, or [letter spacing](letter-spacing.md), the name that design tools and CSS, the code that styles web pages, give the control for tracking.<sup>4</sup>
 
 ### Why it matters in design systems
 
 Set the word "To" at a large size and look at the gap between the two letters. In most fonts the "o" sits a little under the arm of the "T", closer than its own width would put it. That small move is kerning, and it is the example given in the specification for [OpenType](../../programming-terms/fonts/opentype.md), a font format.<sup>5</sup>
 
-A [typeface](../../programming-terms/fonts/typeface.md), the design that a set of letters shares, has spacing built in, and that spacing is meant to look even whichever letters meet. A few combinations defeat it. Pairs such as LT, VA or To look gappy and loose, and kerning is the extra adjustment made to those pairs.<sup>6</sup>
+A [typeface](../../programming-terms/fonts/typeface.md), the design that a set of symbols and marks shares, has spacing built in, and that spacing is meant to look even whichever letters meet. A few combinations defeat it. Pairs such as LT, VA or To look gappy and loose, and kerning is the extra adjustment made to those pairs.<sup>6</sup>
 
 It is easy to think of kerning as hand work that a designer does to every headline. Most of it is not. It helps to name who does what:
 
 | Who          | What they do                                                                                                                                                                                                                                                                                                                                     |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| The font     | Holds the kerning. A [glyph](../../programming-terms/fonts/glyph.md) is a shape a font holds for a [character](../../programming-terms/text-in-software/character.md), and the font lists pairs of glyphs with an adjustment for each. In OpenType the list is a [feature](../../programming-terms/fonts/opentype-features.md), a named group of instructions in the font. This one is named `kern` and is kept in [GPOS](../../programming-terms/fonts/gpos.md), the part of the font that says where glyphs are placed.<sup>7</sup> |
+| The font     | Holds the kerning. The font lists pairs of glyphs with an adjustment for each. In OpenType the list is a [feature](../../programming-terms/fonts/opentype-features.md), a named group of instructions in the font. This one is named `kern` and is kept in [GPOS](../../programming-terms/fonts/gpos.md), the part of the font that says where glyphs are placed.<sup>7</sup> |
 | Software     | Chooses whether to use what the font holds. On the web, the CSS property `font-kerning` controls the kerning that comes from the font's own data,<sup>8</sup> so it changes nothing when the font holds no kerning.<sup>9</sup>                                                                              |
 | The designer | Adjusts a pair by hand now and then, for the largest type. See In practice below.                                                                                                                                                                                                                                                                |
 
@@ -89,7 +93,7 @@ Reaching for the letter spacing field to fix one ugly gap, with the whole word s
 ### Sources
 
 1. "Kerning is the adjustment of specific pairs of letters to improve spacing and fit" - Kerning, Butterick's Practical Typography [https://practicaltypography.com/kerning.html](https://practicaltypography.com/kerning.html)
-2. "Typography encompasses all the considerations about the visual appearance of type" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
+2. "lookups for this feature can apply to runs of more than two glyphs" - Registered features, k-o: Tag 'kern' (OpenType 1.9.1), Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-kern](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-kern)
 3. "Most fonts come with hundreds and sometimes thousands of kerning pairs inserted by the font designer" - Kerning, Butterick's Practical Typography [https://practicaltypography.com/kerning.html](https://practicaltypography.com/kerning.html)
 4. "It’s distinct from letterspacing, which affects all pairs" - Kerning, Butterick's Practical Typography [https://practicaltypography.com/kerning.html](https://practicaltypography.com/kerning.html)
 5. "The o is shifted closer to the T in the combination" - Registered features, k-o: Tag 'kern' (OpenType 1.9.1), Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-kern](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-kern)
