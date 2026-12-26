@@ -173,7 +173,7 @@ A term that a table on the page links is in a group too.
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
 - **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. With many terms, add a group before one passes eight. Do not make a group for one leftover term if it fits another.
-- **There is no limit on the number of groups,** and each one has to help a reader. Sam, about the 13 on Language: "13 groups closed isn't too many if they are genuinely helpful. Thats why they are in collapsible." (2026-12-26)
+- **There is no limit on the number of groups,** and each one has to help a reader. This is Claude's reading of what Sam decided about the 13 on Language: "13 groups closed isn't too many if they are genuinely helpful. Thats why they are in collapsible." (2026-12-26)
 - **A term that the page links only to explain a word** goes in a group too, with how it is connected as its reason.
 - **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). That name is the `term` in the other page's frontmatter, which can differ from its heading. The groups keep the order you give them: put what a reader needs first at the top.
 - **A term is in one group,** the one it fits best.
