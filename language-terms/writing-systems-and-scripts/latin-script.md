@@ -137,8 +137,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. If yours has no `ế`, one letter of a Vietnamese word can appear in another font
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. One that works for English may not have the letters and marks Vietnamese needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A label such as "supports Latin" is not enough, so check each language, and the names that people type
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for `é`, software may borrow it from another font, and one letter looks different from the rest
@@ -159,7 +160,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Latin vowels are letters of their own, so they appear in the order they are stored
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so test a word such as Tiếng Việt in every one your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. In Latin text, it can join "fi" into one shape or put an accent on its letter
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The basic Latin letters are in one block, but Vietnamese needs characters from at least four
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The basic Latin letters are in one block, but Vietnamese needs characters from at least four
 
 </details>
 
@@ -178,7 +179,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Latin sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Latin text around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Latin text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Latin runs in. It is the default on the web, so it is easy to build a layout that works in no other direction
 * [Right-to-left](right-to-left.md): the opposite direction to Latin. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -188,10 +189,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. List the languages you support, not only "Latin", because they can need different letters and line heights
 * [Design token](../../design-terms/design-token.md): saves one design decision, such as the line height, for design tools and code to share. A theme can then give Vietnamese a taller one
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for Vietnamese can bring a taller line height than the one for English, so you do not need a second set of components
 
 </details>
 

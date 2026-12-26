@@ -135,8 +135,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Devanagari, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Devanagari, it also needs instructions for forming conjuncts and placing marks
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses Devanagari, not only for Hindi
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A font can have every single Devanagari consonant and still not have the merged shapes for conjuncts
@@ -164,9 +165,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To space the text well: will one value work for every language? (7)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Devanagari vowel marks can reach slightly above it
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Devanagari vowel marks can reach slightly higher than Latin ascenders
 * [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. For Devanagari, check the top line as well as the bottom baseline
-* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the baseline, such as the tail of `g`. Devanagari marks can reach slightly below it
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Devanagari marks can reach slightly lower than Latin descenders
 * [Hanging baseline](hanging-baseline.md): an invisible line at the top that symbols hang from. When Devanagari and Latin share a line, their tops do not line up by default
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Devanagari, adding space breaks the line that joins the top of a word
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. A value that just fits English may be too tight for Devanagari vowel marks
@@ -189,10 +190,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as which typeface to use for Devanagari
 * [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Devanagari may need its own line height, because the one for English may be too tight
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Devanagari can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

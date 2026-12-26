@@ -130,8 +130,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Canadian Aboriginal Syllabics, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If the bold file for Canadian Aboriginal Syllabics is not loaded, a browser makes a rough copy by thickening the regular shapes
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses Canadian Aboriginal Syllabics, because a font can have the common Cree set and miss the rest
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. If one is missing, change the font. Do not flip another: ᐱ (pi) turned over is ᐯ (pe), a different syllable
@@ -179,10 +180,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share decisions. Write down there what you learn about Canadian Aboriginal Syllabics, because the rules may not be in any library yet
-* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it by its role, such as `font-family-body`, so that it can hold one typeface for Latin and another for Canadian Aboriginal Syllabics
+* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it for its role, such as body text, so that it can hold one typeface for Latin and another for Canadian Aboriginal Syllabics
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Canadian Aboriginal Syllabics can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

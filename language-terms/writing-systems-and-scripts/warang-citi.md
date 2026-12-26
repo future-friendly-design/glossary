@@ -99,10 +99,10 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Alphabet](alphabet.md): the type of script Warang Citi is. Its vowels are full letters, so a font test has to include them as well as the consonants
 * [Conjunct](conjunct.md): one combined shape for consonants with no vowel between them. Warang Citi has only a few, which makes them easy to forget in a test
-* [Ligature](../../programming-terms/fonts/ligature.md): one shape that stands for two or more characters. A conjunct is one kind. Other ligatures in a Warang Citi font are optional
+* [Ligature](../../programming-terms/fonts/ligature.md): one shape that stands for two or more characters. In a Warang Citi font, look for the conjuncts first, because other ligatures are a style choice
 * [Mark](mark.md): a symbol that changes or goes with another symbol. Warang Citi vowels are not marks, so there are no vowel marks to place above or below a letter
-* [Ol Chiki script](ol-chiki.md): another alphabet from India with full letters for vowels. Ol Chiki has no capital letters, so a style with capitals can work in Warang Citi and does nothing in Ol Chiki
-* [Script](script.md): a set of symbols, marks and rules for writing. To support Warang Citi, plan for a font, a keyboard layout and a test with real words
+* [Ol Chiki script](ol-chiki.md): another alphabet from India with full letters for vowels. A style in all capitals can work in Warang Citi, but changes nothing in Ol Chiki, which has no capital letters
+* [Script](script.md): a set of symbols, marks and rules for writing. Warang Citi is one, and it is used for the Ho language
 * [Script rules](script-rules.md): say how the symbols of a script behave. Warang Citi has capital and small letters, unlike most scripts of its region, so check what happens when software changes the case
 * [Symbol](symbol.md): one visual element of a script. Warang Citi has its own digits as well as letters, so check that numbers show correctly too
 * [Wancho script](wancho-script.md): another alphabet from India with full letters for vowels. Wancho has tone marks to place, so a test that passes for Warang Citi is not enough for Wancho
@@ -114,7 +114,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To support a language that uses the script: what is different for each language? (9)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. If a language menu offers a choice of scripts, show this one as 𑢹𑣗𑣁𑣜𑣊 𑣏𑣂𑣕𑣂
-* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Ho early, because your product has to supply any format that is missing
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Ho early, because your team has to write any format that is missing
 * [Devanagari script](devanagari.md): another script that Ho is written in, in some places. A Devanagari font does not show Warang Citi, so a product with both needs shapes for both
 * [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Poor support on devices is a different problem, so a missing font for Warang Citi does not show that a language is at risk
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when a person presses a key. Check that people can type both the capital and the small letters of Warang Citi with it
@@ -127,14 +127,15 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If the bold file for Warang Citi is not loaded, a browser makes a rough copy by thickening the regular shapes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Warang Citi, or readers whose device has none see empty boxes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If no bold file for Warang Citi is loaded, a browser makes a rough copy by thickening the regular shapes
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Warang Citi, check the capital letters, the small letters and the digits, or some may show as empty boxes
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A new font changes every glyph but not the stored text, so Warang Citi text that shows as boxes can still be correct
-* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Warang Citi covers this one, but ask people who read the script if they like to read it in that style
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Warang Citi is the one for this script, so ask people who read it if they find it easy to read
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A file in this format holds only the shapes somebody drew, so the name does not promise that Warang Citi is included
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Most Warang Citi text needs none, so a font can look complete and still not form the few conjuncts
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Most Warang Citi text needs none, so a font can look complete and still not have the few conjuncts
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Your brand's Latin typeface may not include Warang Citi, so choose a second typeface that does, and ask someone who reads the script to judge it
 
 </details>
@@ -143,7 +144,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A conjunct in Warang Citi is asked for with an extra character, the zero width joiner, so the text can hold more characters than a reader sees
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Warang Citi conjunct is made with an extra character that nobody sees, so the text can hold more characters than a reader counts
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Warang Citi needs only a little, so ordinary words can look right while a conjunct is wrong
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Warang Citi the vowels are letters in the line, so none has to move to the other side of a consonant
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Different tools can use different ones, so look at Warang Citi text in every tool your team uses, not only the browser
@@ -175,10 +176,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share decisions. Write down there what you learn about Warang Citi, because the rules may not be in any library yet
-* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it by its role, such as `font-family-body`, so that it can hold one typeface for Latin and another for Warang Citi
+* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it for its role, such as body text, so that it can hold one typeface for Latin and another for Warang Citi
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Warang Citi can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

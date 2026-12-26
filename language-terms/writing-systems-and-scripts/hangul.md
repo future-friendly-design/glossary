@@ -118,18 +118,19 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To support a language that uses the script: what is different for each language? (6)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For Hangul, it is 한글
-* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Korean is missing there, the community can add it
-* [Language](../linguistics/language.md): Hangul is used to write Korean
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Korean is missing there, people who use the language can propose it
+* [Language](../linguistics/language.md): a system of words and grammar that a community uses. Korean is written in Hangul, so test with real Korean text and not with single letters
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Korean with text in Hangul
-* [Orthography](orthography.md): the rules one language has for using a script. For Hangul, these are the rules for writing Korean
+* [Orthography](orthography.md): the rules one language has for using a script. Take the ones for Korean from people who read it, and do not copy them from English
 * [Writing system](writing-system.md): the symbols and rules for writing one language. The writing system for Korean uses Hangul and, in part, Han characters
 
 </details>
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Hangul, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Hangul, the letters of each block have to fit into an even square
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for whole Hangul blocks, and for separate letters if your text is stored that way
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Modern Hangul uses one for each whole block, not one for each letter
@@ -158,7 +159,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Korean sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Korean around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Korean around them
 * [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Hangul runs in, so Korean text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to horizontal Hangul. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -169,10 +170,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as whether your product supports vertical Korean text
-* [Design token](../../design-terms/design-token.md): saves one design decision, such as the typeface for Hangul, for design tools and code to share
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. The token for body text can hold another typeface for Korean, under the same name
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for Korean can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

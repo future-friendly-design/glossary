@@ -124,12 +124,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (8)</summary>
+<summary>To choose a font: does it have everything the script needs? (9)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Cyrillic, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A label such as "supports Cyrillic" does not say whether it has the shapes that Serbian or Bulgarian readers expect
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support, because some use Cyrillic letters that others do not
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One Cyrillic letter can have different shapes, and the wrong one can look foreign to a Bulgarian reader
-* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. A setting for it changes nothing if the font has no kerning for Cyrillic letters
+* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. On a web page, the setting for it changes nothing if the font has no kerning for Cyrillic letters
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Cyrillic as well as Latin, so one font can serve both
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still have no shapes made for Serbian or Bulgarian, so check
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. One of them, `locl`, lists the Cyrillic shapes to swap in for a language such as Bulgarian
@@ -147,7 +148,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Cyrillic vowels are letters of their own, so they appear in the order they are stored
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so check Serbian and Bulgarian text in every one your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. In code, mark which language Cyrillic text is in, so that this step can pick the right shapes
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Cyrillic is in several blocks, so a font that covers only the main one can miss letters a language needs
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. Cyrillic is in several blocks, so a font that covers only the main one can miss letters a language needs
 
 </details>
 
@@ -156,7 +157,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Cyrillic sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Cyrillic text around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Cyrillic text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Cyrillic runs in, so Cyrillic text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Cyrillic. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -166,10 +167,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. List the languages you support, not only "Cyrillic", because they can need different letters and shapes
 * [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Name it for its role, such as body text, so that Cyrillic can have its own typeface
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Cyrillic can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

@@ -68,7 +68,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 <summary>To see where it fits: what is it part of, and what kinds are there? (4)</summary>
 
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A diacritic is one kind of mark
-* [Script](script.md): a set of symbols, marks and rules for writing. Languages that share one can need different diacritics: Vietnamese can put two on one vowel, and French uses one
+* [Script](script.md): a set of symbols, marks and rules for writing. Languages that share a script can need different diacritics: Vietnamese can put two on the same vowel, where French puts one
 * [Symbol](symbol.md): one visual element of a script. A diacritic is added to one, such as the `c` in `façade`
 * [Tone mark](tone-mark.md): a diacritic that shows the tone of a syllable. In some languages, a different tone makes a different word
 

@@ -122,8 +122,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Thai, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Thai, it also needs instructions for placing the marks
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses the Thai script, not only for Thai
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has no shape for a Thai character, the character cannot be shown in that font
@@ -143,7 +144,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. A Thai vowel written on the left is already stored first, so code must not move it again
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Design tools can differ in how well they do it, so test Thai in the ones your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Thai looks wrong even with the right font
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Thai ones are together in one block, so a developer can check that a font covers the whole block
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Thai ones are together in one block, so a developer can check that a font covers the whole block
 
 </details>
 
@@ -151,8 +152,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To space the text well: will one value work for every language? (5)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Thai marks can reach well above it
-* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Thai text can reach well below it
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Thai marks can reach well above Latin ascenders
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Thai text can reach well below Latin descenders
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Thai, adding more does not show the reader where words end
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Thai needs more than Latin, or its marks can touch the next line or be cut off
 * [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Thai marks end up outside the text box
@@ -164,7 +165,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Thai sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Thai around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Thai around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Thai runs in, so Thai text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Thai. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -184,10 +185,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as the typeface and the line height for Thai
-* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Give Thai its own line height token, because a value chosen for English can be too small
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. One line height token can hold a taller value for Thai, so Thai does not need a token of its own
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Thai can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

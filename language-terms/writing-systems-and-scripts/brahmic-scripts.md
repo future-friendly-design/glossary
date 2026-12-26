@@ -131,8 +131,9 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (5)</summary>
+<summary>To choose a font: does it have everything the script needs? (6)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one for each Brahmic script you support, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Choose one for the exact Brahmic script you need, not for a related script
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check each language too, because languages that share a Brahmic script can use different symbols
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. For a Brahmic script with conjuncts, the font needs glyphs for them too
@@ -147,7 +148,7 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Once it works for one Brahmic script, test the next separately
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Devanagari and Tamil need it for some vowel marks, and Thai does not
-* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. In a Brahmic script, it has to read the virama to form the right group of consonants
+* [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. In Brahmic scripts that use a virama to join consonants, it has to read that mark to form the right group
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Brahmic scripts look wrong even with the right font
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It warns software makers not to assume that South Indian scripts work just as Devanagari does
 
@@ -173,10 +174,11 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <details>
 
-<summary>To support more languages and scripts: what changes when you add one? (2)</summary>
+<summary>To support more languages and scripts: what changes when you add one? (3)</summary>
 
-* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. When you add a Brahmic script, write the rules you learn about it into your tokens
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. When you add a Brahmic script, save the values you choose in tokens, and write down the reasons beside them
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. If a language has no data yet, its community can offer some through the CLDR Survey Tool
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for each language can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

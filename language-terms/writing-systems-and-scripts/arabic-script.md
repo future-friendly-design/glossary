@@ -124,19 +124,20 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name that a user types separate, so that it cannot change the order of the Arabic text around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Arabic text around them
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. One component can often serve Arabic and English, so make a separate version only when the Arabic layout is truly different
 * [Left-to-right](left-to-right.md): the opposite direction to Arabic. Numbers, web addresses and Latin names run this way inside an Arabic line
 * [Right-to-left](right-to-left.md): the direction Arabic runs in. On the web, a developer has to set it, because naming the language as Arabic does not set the direction
-* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. In an Arabic layout, space made for the left of a word ends up on the wrong side, so use start and end
+* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. In an Arabic layout, space on the left of a word ends up on the wrong side, so name the sides "start" and "end", not "left" and "right"
 * [Text direction](text-direction.md): the script rule that says which way text runs. Arabic runs right to left, so navigation and alignment are mirrored, but the controls of a media player are not
 
 </details>
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers the Arabic script, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Arabic, it also needs instructions for joining the letters and placing the marks
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Persian, Urdu and other languages use letters that Arabic does not, so check every language you support
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One Arabic letter may have four, and the letters beside it decide which one is shown
@@ -167,7 +168,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Direction is a separate job, so Arabic can run the correct way and still have letters that do not join
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Tools can use different ones, so test a joined Arabic word in every tool your team uses, not only in the browser
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Arabic comes out as separate letters even with the right font
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Arabic ones are in several blocks, so a font that covers only the main block can miss letters that other languages need
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Arabic ones are in several blocks, so a font that covers only the main block can miss letters that other languages need
 
 </details>
 
@@ -176,10 +177,10 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. The Arabic script is called الأبجدية العربية, and in a menu that name needs its direction set too
-* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates. For counting, it lists six word forms for the Arabic language and two for English, so plan labels for more than two
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates. For counting, it lists six word forms for the Arabic language and two for English, so plan for labels with more than two forms
 * [Language](../linguistics/language.md): the Arabic script is used to write many, such as Arabic, Persian, Urdu and Pashto
 * [Language family](../linguistics/language-family.md): languages that share an origin. Hindi and Urdu are in one family, but Urdu is written in the Arabic script, so it needs a different font and a right-to-left layout
-* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With `ar-EG`, for Arabic in Egypt, numbers can appear in the digits of the Arabic script, so leave room for both kinds
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With `ar-EG`, for Arabic in Egypt, numbers can appear in the digits of the Arabic script, so leave room for those as well as 0 to 9
 * [Orthography](orthography.md): the rules one language has for using a script. Arabic, Persian and Urdu share the Arabic script, but differ in some symbols and digits
 * [Writing system](writing-system.md): a script together with the orthography of one language. A font can pass a check for the Arabic script and still fail for one language, so check each one
 
@@ -187,10 +188,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
-* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can name a font for Arabic, but each tool still has to join the letters, so test every tool
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can set a font for Arabic, but each tool still has to join the letters, so test every tool
 * [Design token](../../design-terms/design-token.md): saves one design decision. Name it for its role, such as body text, so that it can stand for one typeface in Latin text and another in Arabic text
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in the Arabic script can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

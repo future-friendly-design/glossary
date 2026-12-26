@@ -119,9 +119,10 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (8)</summary>
+<summary>To choose a font: does it have everything the script needs? (9)</summary>
 
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If the bold file for Wancho is not loaded, a browser makes a rough copy by thickening the regular shapes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Wancho, or readers whose device has none see empty boxes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If no bold file for Wancho is loaded, a browser makes a rough copy by thickening the regular shapes
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Wancho, check the tone marks and digits as well as the letters, or some may show as empty boxes
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A Wancho tone mark in the wrong place is not a missing glyph: the shape is there, but it was not placed correctly
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Wancho covers this one, but ask people who read the script if they like to read it in that style
@@ -168,10 +169,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share decisions. Write down there what you learn about Wancho, because the rules may not be in any library yet
-* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it by its role, such as `font-family-body`, so that it can hold one typeface for Latin and another for Wancho
+* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it for its role, such as body text, so that it can hold one typeface for Latin and another for Wancho
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Wancho can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

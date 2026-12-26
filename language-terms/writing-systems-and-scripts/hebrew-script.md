@@ -108,7 +108,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Abjad](abjad.md): the type of script Hebrew is. Its letters are consonants, and in the Hebrew language the vowels are normally left out
 * [Arabic script](arabic-script.md): an abjad that runs right to left, as Hebrew does. Most Arabic letters connect, but Hebrew letters do not
-* [Joining](joining.md): a script rule that makes letters connect and change shape. Hebrew does not have it: five letters look different at the end of a word, but no letters connect
+* [Joining](joining.md): a script rule that makes letters connect. Hebrew letters do not connect. Five of them have another shape at the end of a word, and each of those is a character of its own
 * [Mark](mark.md): a symbol that is added to another symbol. Hebrew vowel marks are optional, so search has to match a word with them and without them
 * [Script](script.md): a set of symbols, marks and rules for writing. Hebrew is one, and several languages use it
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as which way Hebrew runs and where its marks sit
@@ -120,19 +120,20 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name that a user types separate, so that it cannot change the order of the Hebrew text around it
-* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. One component can serve Hebrew and English, so test it with both directions in one line
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Hebrew text around them
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. The same component can hold Hebrew and English, so test it with both directions in one line
 * [Left-to-right](left-to-right.md): the opposite direction to Hebrew. Numbers, web addresses and Latin names run this way inside a Hebrew line
 * [Right-to-left](right-to-left.md): the direction Hebrew runs in. On the web, a developer has to set it, because naming the language as Hebrew does not set the direction
-* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. In a Hebrew layout, space made for the left of a word ends up on the wrong side, so use start and end
-* [Text direction](text-direction.md): the script rule that says which way text runs. Hebrew runs right to left, so navigation and alignment are mirrored, but the controls of a media player are not
+* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. In a Hebrew layout, space on the left of a word ends up on the wrong side, so name the sides "start" and "end", not "left" and "right"
+* [Text direction](text-direction.md): the script rule that says which way text runs. Hebrew runs right to left, so navigation and alignment are mirrored, but fast-forward and rewind buttons are not
 
 </details>
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Hebrew, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Hebrew, it also needs instructions for placing the marks
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Hebrew, check the vowel marks and the five letters with a different shape at the end of a word
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A missing one can show as an empty box, so test a word with an end-of-word letter, such as שלום
@@ -152,7 +153,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Hebrew needs it to place marks, but not to join letters, because Hebrew letters do not connect
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Tools can use different ones, so test a Hebrew word with vowel marks in every tool your team uses, not only in the browser
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Hebrew marks are in the wrong place even with the right font
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Hebrew ones are in one block, so a developer can check that a font covers all of it, with the vowel marks and end-of-word letters
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Hebrew ones are in one block, so check that a font covers all of it, with the vowel marks
 
 </details>
 
@@ -179,10 +180,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
-* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can name a font for Hebrew, but each tool still has to place the marks, so test every tool
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can set a font for Hebrew, but each tool still has to place the marks, so test every tool
 * [Design token](../../design-terms/design-token.md): saves one design decision. Name it for its role, such as body text, so that it can stand for one typeface in Latin text and another in Hebrew text
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Hebrew can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

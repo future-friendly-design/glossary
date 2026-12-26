@@ -135,8 +135,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Bengali and Assamese, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Bengali-Assamese, it also needs instructions for forming conjuncts and placing marks
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Assamese, check that the font has ৰ and ৱ, which Bengali does not use
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A Bengali-Assamese font also needs glyphs for conjuncts, where consonants combine
@@ -175,10 +176,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as which typeface to use for Bengali and for Assamese
 * [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. A letter spacing chosen for Latin can break the top line of Bengali-Assamese, so save a separate value
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for Bengali and one for Assamese can each bring a typeface and line height, so you do not need a second set of components
 
 </details>
 

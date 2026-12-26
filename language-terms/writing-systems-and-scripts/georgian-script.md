@@ -134,12 +134,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (8)</summary>
+<summary>To choose a font: does it have everything the script needs? (9)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Georgian, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font that looks complete can have no Georgian shapes at all
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for the everyday Georgian letters, and for Mtavruli if you use capitals
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for a Georgian character, software borrows one from another font or shows an empty box
-* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. A setting for it changes nothing if the font has no kerning for Georgian letters
+* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. On a web page, the setting for it changes nothing if the font has no kerning for Georgian letters
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Load the one made for Georgian, Noto Sans Georgian, because no single Noto font covers every script
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The name tells you how the file is arranged, not whether it has Georgian letters
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Georgian can be written correctly without special ones, and a font can offer some as a choice, such as ligatures
@@ -156,7 +157,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Georgian vowels are letters of their own, so they appear in the order they are stored
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so check Georgian text in every one your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Georgian letters do not change shape with their position in a word
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Georgian is in more than one block, and Mtavruli has its own, so a developer has to check the font for each
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. Mtavruli letters are in a different block from the everyday letters, so check the font for both if you use Mtavruli
 
 </details>
 
@@ -165,7 +166,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Georgian sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Georgian text around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Georgian text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Georgian runs in, so Georgian text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Georgian. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -175,12 +176,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (4)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (5)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Write down when to use Mtavruli, because Georgian does not start a sentence with a capital
 * [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Name it for its role, such as body text, so that Georgian can have its own typeface
 * [Style](../../design-terms/design-systems/style.md): a set of settings saved under one name in Figma. Do not make one that enlarges Georgian letters to imitate capitals
 * [Text style](../../design-terms/design-systems/text-style.md): saves the settings for text together, such as the font and the letter case. Before you use one with all capitals, check that the font has Mtavruli letters
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Georgian can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

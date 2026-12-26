@@ -116,8 +116,9 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one for each CJK language you support, or the device chooses, and the result can differ
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. Choose a CJK font made for the language of your text, not one font for all of them
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each CJK script you need, not for CJK as a whole
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. CJK fonts are very large, so plan for this
@@ -144,15 +145,16 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 <summary>To set the direction: which way does the text run, and what if two directions meet? (2)</summary>
 
 * [Text direction](text-direction.md): the script rule that says which way text runs. CJK text is now often left to right, and was traditionally top to bottom
-* [Vertical text](../../terms/vertical-text.md): text set in columns that run from top to bottom. If you support traditional CJK text, plan for it from the start, because it is not a rare case
+* [Vertical text](../../terms/vertical-text.md): text set in columns that run from top to bottom. This is the traditional layout for CJK text, so if your readers expect it, plan for it from the start
 
 </details>
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (1)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
 
-* [Design token](../../design-terms/design-token.md): saves one design decision, such as which CJK font to use for Japanese, for design tools and code to share
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. The token for body text can hold a different typeface for Chinese, Japanese and Korean, under the same name
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for each CJK language can bring its own typeface, so you do not need a second set of components
 
 </details>
 

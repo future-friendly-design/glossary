@@ -105,7 +105,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Alphabet](alphabet.md): the type of script traditional Mongolian is. Consonants and vowels each have their own letters
 * [Joining](joining.md): the script rule that makes letters connect. Most Mongolian letters change shape for the start, middle or end of a word, or for standing alone
 * [Mark](mark.md): a symbol that is added to another symbol. The Mongolian script has no vowel marks, because its vowels are letters
-* [Script](script.md): a set of symbols, marks and rules for writing. Traditional Mongolian is one, and it is used to write Mongolian
+* [Script](script.md): a set of symbols, marks and rules for writing. Mongolian has two in use, traditional Mongolian and Cyrillic, so ask which one your readers use
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as how Mongolian letters join and which way Mongolian runs
 * [Symbol](symbol.md): one visual element of a script. In the Mongolian script, the letters are its symbols
 * [Tone mark](tone-mark.md): a mark that shows the tone of a syllable. The Mongolian script has none
@@ -114,28 +114,38 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+<summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside Mongolian text, so one column can hold two directions
-* [Bidirectional text](bidirectional-text.md): text with two directions in one line. Keep a name that a user types separate, so that it cannot change the order of the Mongolian text around it
+* [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Mongolian text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Right-to-left](right-to-left.md): the direction of scripts such as Arabic and Hebrew. Mongolian does not run this way: its text runs down, and its columns go from left to right
 * [Text direction](text-direction.md): the script rule that says which way text runs. Traditional Mongolian runs from top to bottom, so a layout made for horizontal lines cannot simply be reused
-* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. Columns of traditional Mongolian go from left to right, but Japanese ones go from right to left, so each needs its own setting
+* [Truncation](../../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit its space. In vertical Mongolian text the line ends at the bottom, so that is where text is cut
+* [Vertical text](../../terms/vertical-text.md): text that runs from top to bottom, in columns. The next column is on the right in traditional Mongolian and on the left in Japanese, so each needs its own setting
 
 </details>
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers traditional Mongolian, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Mongolian, it also needs instructions for changing the shape of a letter inside a word
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Mongolian, check the joined shapes of the letters too, not only the basic ones
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One Mongolian letter can have several, for different places in a word
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Sans Mongolian for Mongolian text
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the instructions for joining Mongolian letters, so check
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The ones to look for hold the start, middle and end shapes of Mongolian letters
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The ones to look for tell software when to use the start, middle and end shapes of Mongolian letters
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin or Cyrillic will not show traditional Mongolian
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (1)</summary>
+
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. Mongolian letters connect, and added space can break them apart, so do not reuse a value chosen for Latin
 
 </details>
 
@@ -147,7 +157,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Mongolian joins its letters and is vertical too, so plan for more work than turning horizontal text on its side
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Tools can use different ones, so test a vertical Mongolian word in every tool your team uses, not only in the browser
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Mongolian looks wrong even with the right font
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Mongolian ones are in two blocks, Mongolian and Mongolian Supplement, so check what your font covers in each
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Mongolian ones are in two blocks, Mongolian and Mongolian Supplement, so check what your font covers in each
 
 </details>
 
@@ -167,10 +177,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
-* [Design system](../../design-terms/design-system.md): where teams share design decisions. Before it names a typeface for Mongolian, check that your tools can set columns that go from left to right
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. Write down which of your tools can set Mongolian columns, and which components have been tested in them
 * [Design token](../../design-terms/design-token.md): saves one design decision. Name it for its role, such as body text, so that it can stand for one typeface in Latin text and another in Mongolian text
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in traditional Mongolian can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

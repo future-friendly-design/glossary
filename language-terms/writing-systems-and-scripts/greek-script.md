@@ -128,12 +128,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (8)</summary>
+<summary>To choose a font: does it have everything the script needs? (9)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Greek, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Greek, it needs the vowels with accents, not only the plain letters
-* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Classical Greek spelling needs more of them than modern Greek, so check the one you use
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Classical Greek spelling needs more of them than modern Greek, so check the font for the spelling you use
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for a Greek character, software borrows one from another font or shows an empty box
-* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. A setting for it changes nothing if the font has no kerning for Greek letters
+* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. On a web page, the setting for it changes nothing if the font has no kerning for Greek letters
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Greek as well as Latin, so one font can serve both
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The name tells you how the file is arranged, not whether it has Greek letters
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. One of them gives small caps for Greek, but software may fake them when the font has none
@@ -151,7 +152,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Greek vowels are letters of their own, so they appear in the order they are stored
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so check Greek text in every one your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. It does not choose between σ and ς, so the right letter has to be in the stored text
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Modern Greek is in one block and classical spelling needs a second, so tell a developer which one you use
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. Classical Greek spelling needs a second block, so tell a developer if you use it
 
 </details>
 
@@ -160,7 +161,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Greek sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Greek text around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Greek text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Greek runs in, so Greek text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Greek. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -170,10 +171,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Write down whether you support classical Greek spelling, because it needs more from the font
 * [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Name it for its role, such as body text, so that Greek can have its own typeface
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Greek can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

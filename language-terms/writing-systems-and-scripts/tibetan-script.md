@@ -127,8 +127,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Tibetan, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Tibetan, it also needs instructions for building the stacks and placing the vowel marks
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses the Tibetan script, such as Dzongkha, not only for Tibetan
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A Tibetan consonant has a different form when it goes below another one, so test whole stacks, not single consonants
@@ -147,7 +148,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Tibetan is one of them, because its consonants stack
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Tools can use different ones, so test real Tibetan stacks in every tool your team uses, not only in the browser
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Tibetan consonants can sit side by side instead of in a stack, even with the right font
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Tibetan ones are in one block, so a developer can check that a font covers all of it, with the forms used in stacks
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Tibetan ones are in one block, so check that a font covers all of it, with the forms used in stacks
 
 </details>
 
@@ -156,7 +157,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside Tibetan text, so one line can hold two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name that a user types separate, so that it cannot change the order of the Tibetan text around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Tibetan text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Tibetan runs in, so Tibetan text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Tibetan. A product that adds a language with this direction has to mirror its layout, not only the text
@@ -179,10 +180,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
-* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can name a font for Tibetan, but each tool still has to build the stacks, so test every tool
-* [Design token](../../design-terms/design-token.md): saves one design decision. Tibetan needs more height than Latin, so save a line height for Tibetan instead of using the Latin one
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. It can set a font for Tibetan, but each tool still has to build the stacks, so test every tool
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Tibetan needs more height than Latin, and the same line height token can hold a taller value for it
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Tibetan can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

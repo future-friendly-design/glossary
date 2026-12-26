@@ -111,7 +111,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To support a language that uses the script: what is different for each language? (6)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For katakana, it is カタカナ
-* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Japanese is missing there, the community can add it
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Japanese is missing there, people who use the language can propose it
 * [Language](../linguistics/language.md): katakana is used to write Japanese, and an extended set of its symbols writes Ainu
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Japanese with Japanese text in katakana
 * [Orthography](orthography.md): the rules one language has for using a script. In Japanese, katakana can show that a word is a loanword, so do not change the script to fit a layout
@@ -121,8 +121,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (8)</summary>
+<summary>To choose a font: does it have everything the script needs? (9)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers katakana, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Japanese puts katakana, hiragana and Han characters on one line, so choose a font that has all three
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check that yours can show the sound marks of katakana, not just the base symbols
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Katakana, hiragana and Han characters share a line, so their weights have to look even
@@ -143,11 +144,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. A sound mark can be saved this way, for example in katakana symbols that write Ainu
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Katakana does not need it, so the work is in mixed scripts, vertical text and stored data
 * [Full-width](../../programming-terms/text-in-software/full-width.md): a character that fills a whole square. Katakana from older systems can be saved as narrower, half-width characters, so look for them in old data
-* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form. Use the kind called NFKC, which changes half-width katakana to full-width, or a search can miss the same word
+* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form. For search, the kind called NFKC changes half-width katakana to full-width. Keep the original text as well, because NFKC can lose details
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Horizontal katakana appears in the order it is stored in
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Test vertical katakana in the design tools your team uses, not only in a browser
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Vertical katakana needs this step to get its vertical shapes, even when the font has them
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Katakana has its own block, so to check a font for Japanese, check hiragana and Han characters too
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. Katakana has its own block, so to check a font for Japanese, check hiragana and Han characters too
 
 </details>
 
@@ -156,7 +157,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (8)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Japanese sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Japanese around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Japanese around them
 * [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction of horizontal Japanese text. Any tool with the right font can show katakana this way, but vertical text needs testing
 * [Right-to-left](right-to-left.md): the direction of Arabic and Hebrew. The columns of vertical Japanese text are ordered this way too, but each column is read from top to bottom
@@ -168,10 +169,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Record there which font covers katakana, hiragana and Han characters together
-* [Design token](../../design-terms/design-token.md): saves one design decision, such as the typeface for Japanese text in katakana, for design tools and code to share
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. The token for body text can hold another typeface for Japanese, under the same name
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for Japanese can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

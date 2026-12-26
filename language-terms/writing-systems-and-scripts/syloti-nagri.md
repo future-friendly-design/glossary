@@ -118,7 +118,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For this script, it is ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
 * [Bengali-Assamese script](bengali-assamese.md): another script that Sylheti is written in. Syloti Nagri has no digits of its own and generally uses the Bengali ones, so test numbers too
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Check what it has for Sylheti, and in which script
-* [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Conventions for an endangered script may not be recorded yet, so ask fluent readers
+* [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. A script can be at risk too, and its rules may not be written down yet, so ask fluent readers
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character each key types. Offer a layout for Syloti Nagri with the font, so that people can type the script
 * [Language](../linguistics/language.md): Syloti Nagri is used to write Sylheti, which is spoken in northeast Bangladesh and in southeast Assam in India
 * [Latin script](latin-script.md): another script that Sylheti is written in. Text in Latin letters can be Sylheti too, so do not guess the language from the script
@@ -130,8 +130,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Syloti Nagri, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Syloti Nagri, it also needs instructions for placing vowel marks and forming conjuncts
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font made for Bengali does not show Syloti Nagri, although Sylheti is written in both scripts
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A font can have all the Syloti Nagri shapes and still not place the marks correctly
@@ -146,7 +147,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Syloti Nagri consonant with its vowel mark can look like one unit and be several characters, so test character limits
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Syloti Nagri consonant and its vowel mark can look like one unit but are two characters, so test character limits
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in some scripts. Syloti Nagri needs it, because its symbols cannot simply be set side by side
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It reads the font's instructions, places the Syloti Nagri vowel marks and forms the conjuncts
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Syloti Nagri looks wrong even with the right font
@@ -163,16 +164,17 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Hebrew script](hebrew-script.md): runs right to left. Test Syloti Nagri text with a Hebrew name and punctuation in it, because the punctuation can land in the wrong place
 * [Left-to-right](left-to-right.md): the direction Syloti Nagri runs in, so Syloti Nagri text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Syloti Nagri. If you add a language that runs this way, the whole layout has to be mirrored, not only the text
-* [Text direction](text-direction.md): the script rule that says which way text runs. It is left to right for every language written in Syloti Nagri
+* [Text direction](text-direction.md): the script rule that says which way text runs. Sylheti can be written in Syloti Nagri, Bengali-Assamese or Latin, and all three run left to right
 
 </details>
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as the typeface for Syloti Nagri and the keyboard layout to offer with it
-* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. When fluent readers tell you a rule for Syloti Nagri, write it into your tokens
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. When fluent readers tell you a rule for Syloti Nagri, save the value in a token and write down the reason
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Syloti Nagri can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

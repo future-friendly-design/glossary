@@ -122,7 +122,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Santali early, because your product has to supply any format that is missing
 * [Devanagari script](devanagari.md): another script that Santali is written in, in some places. A Devanagari font does not show Ol Chiki, so a product with both needs shapes for both
 * [Dialect](../linguistics/dialect.md): a form of a language that one group of people uses. Ol Chiki is used mainly for the southern dialect of Santali, so do not assume that every Santali reader uses it
-* [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when a person presses a key. A product can show Ol Chiki perfectly, and people still cannot write in it without one
+* [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when a person presses a key. Without a layout for Ol Chiki, people can read the script in your product but cannot type it
 * [Language](../linguistics/language.md): Ol Chiki is a script, and Santali is the language. Santali is written in several scripts, so "supports Santali" does not say which one
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, used to look up things such as how numbers are written. Ol Chiki has its own digits, so ask which digits readers expect
 * [Orthography](orthography.md): the rules one language has for using a script, such as spelling. For Ol Chiki, ask people who read and write Santali, and do not change a spelling to fit a font
@@ -132,8 +132,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Ol Chiki, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If the bold file for Ol Chiki is not loaded, a browser makes a rough copy by thickening the regular shapes
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Ol Chiki, check the digits and modifier symbols as well as the letters, or some may show as empty boxes
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A new font changes every glyph but not the stored text, so Ol Chiki text that shows as boxes can still be correct
@@ -180,10 +181,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share decisions. Write down there what you learn about Ol Chiki, because the rules may not be in any library yet
-* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it by its role, such as `font-family-body`, so that it can hold one typeface for Latin and another for Ol Chiki
+* [Design token](../../design-terms/design-token.md): a design decision with a name and a value. Name it for its role, such as body text, so that it can hold one typeface for Latin and another for Ol Chiki
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Ol Chiki can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

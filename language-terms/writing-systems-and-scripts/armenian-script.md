@@ -116,15 +116,16 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Armenian there before you design those formats
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. The Armenian script is used for the Armenian language, so ask people who read it to check your text
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With a code for Armenian, software can look up how dates and numbers are written
-* [Orthography](orthography.md): the rules one language has for using a script, such as spelling and punctuation. For Armenian, take them from locale data, and do not copy them from English
+* [Orthography](orthography.md): the rules one language has for using a script, such as spelling and punctuation. Armenian has its own question mark, so do not copy the punctuation of English
 * [Writing system](writing-system.md): a script together with the orthography of one language. Supporting Armenian takes both: the letters in the font, and the rules for spelling and punctuation
 
 </details>
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Armenian, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font that looks complete can have no Armenian shapes at all
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for Armenian capitals, small letters and punctuation marks
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for an Armenian character, software borrows one from another font or shows an empty box
@@ -144,7 +145,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Armenian vowels are letters of their own, so they appear in the order they are stored
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so check Armenian text in every one your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Armenian letters do not change shape with their position in a word
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. The Armenian ones are together in one block, so a developer can check that a font covers the whole block
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number, in groups called blocks. The Armenian ones are together in one block, so a developer can check that a font covers the whole block
 
 </details>
 
@@ -152,7 +153,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To space the text well: will one value work for every language? (3)</summary>
 
-* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. A setting for it changes nothing if the font has no kerning for Armenian letters
+* [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. On a web page, the setting for it changes nothing if the font has no kerning for Armenian letters
 * [Leading](../../design-terms/typography/leading.md): an older word for the space between lines of text. It has two meanings, so say which one you mean when you give a number for Armenian
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Test it with Armenian question marks, which sit above a vowel and can be cut off
 
@@ -163,7 +164,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside an Armenian sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Keep a name or comment that a user types separate, so that it cannot change the order of the Armenian text around it
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Armenian text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Armenian runs in, so Armenian text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Armenian. A product that adds a language with this direction has to mirror its whole layout, not only the text
@@ -173,10 +174,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Write down which punctuation marks Armenian uses, so that nobody puts a Latin `?` at the end of a question
-* [Design token](../../design-terms/design-token.md): saves one design decision, such as the line height for Armenian, for design tools and code to share
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. The token for body text can hold another line height for Armenian, under the same name
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Armenian can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 

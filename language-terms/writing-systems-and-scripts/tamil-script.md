@@ -126,8 +126,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (7)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Tamil, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Tamil, it also needs instructions for placing the pulli and the vowel marks
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses the Tamil script, not only Tamil
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A font can have all the Tamil shapes and still not place the marks correctly
@@ -175,10 +176,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as which typeface to use for Tamil
 * [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Tamil may need its own letter spacing, because loose spacing can pull marks away from their consonants
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Tamil can bring its own typeface and line height, so you do not need a second set of components
 
 </details>
 
