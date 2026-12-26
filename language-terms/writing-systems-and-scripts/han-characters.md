@@ -139,7 +139,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Language](../linguistics/language.md): Han characters are used to write Chinese and, in part, Japanese and Korean. Tell software which language the text is in, or readers can see the wrong regional shapes
 * [Language family](../linguistics/language-family.md): languages that share an origin. Japanese and Mandarin Chinese both use Han characters, but are in different families, so a shared script does not mean related languages
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a code that says which language a text is in. Some browsers use it to choose a font with the Chinese, Japanese or Korean shapes, so add one to the text
-* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Chinese, Japanese and Korean each need their own
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Do not use one for all Chinese text, because Simplified and Traditional Chinese need different fonts
 * [Orthography](orthography.md): the rules one language has for using a script. Simplified Chinese, Traditional Chinese, Japanese and Korean differ in which Han characters and forms they use
 * [Writing system](writing-system.md): the symbols and rules for writing one language. The Japanese one mixes Han characters with hiragana, katakana and Latin
 
@@ -149,7 +149,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To choose a font: does it have everything the script needs? (9)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Han characters, or readers whose device has none see empty boxes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the next font in the list, for characters yours does not have. Make a list for each language. In one shared list the first font wins, and Japanese can get Chinese shapes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. A font for Han characters holds thousands, so the file is large, and you need to plan how it loads
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Chinese, Japanese and Korean use different sets of Han characters, so check for every language you support
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. A Han character left out of the copy is shown in another font, or as an empty box
@@ -180,7 +180,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (8)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Chinese sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Han text around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Han text around it
 * [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Han characters run in by default now. Add vertical text only where your languages call for it
 * [Right-to-left](right-to-left.md): the direction of Arabic and Hebrew. The columns of vertical Han text are ordered this way too, but each column is read from top to bottom
@@ -195,8 +195,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Record there which font goes with each language that uses Han characters
-* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. For Han characters, Chinese and Japanese text can each need a different typeface value
-* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for Chinese and one for Japanese can each bring the right typeface, so you do not need a second set of components
+* [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Under one name, it can hold another typeface for Simplified Chinese, Traditional Chinese and Japanese
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. Simplified Chinese, Traditional Chinese and Japanese can each have a theme with the right typeface, so you do not need a second set of components
 
 </details>
 

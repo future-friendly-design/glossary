@@ -107,7 +107,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Script](script.md): a set of symbols, marks and rules for writing. Cyrillic is one, and many languages use it
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as which way Cyrillic runs. The direction is the same for Russian and Bulgarian, even where the letter shapes differ
 * [Symbol](symbol.md): one visual element of a script. In Cyrillic, the letters are symbols, and they come as capitals and small letters
-* [Tone mark](tone-mark.md): shows the tone of a syllable in some languages. Cyrillic has none
+* [Tone mark](tone-mark.md): shows the tone of a syllable in some languages. Everyday Cyrillic text has none
 
 </details>
 
@@ -118,7 +118,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language picker, Serbian can appear twice, once for Cyrillic and once for Latin
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses Cyrillic
 * [Language](../linguistics/language.md): Cyrillic is used to write many, such as Russian, Ukrainian, Bulgarian, Serbian and Mongolian
-* [Language family](../linguistics/language-family.md): languages that share an origin. English and Russian are in one family, but Russian needs a font for Cyrillic, so do not choose fonts by family
+* [Language family](../linguistics/language-family.md): languages that share an origin. English and Russian are in one family, but Russian needs a font for Cyrillic, so do not choose fonts by language family
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Languages that share Cyrillic need different codes
 * [Orthography](orthography.md): the rules one language has for using a script, so two languages that share Cyrillic can have different rules
 * [Writing system](writing-system.md): a script together with the orthography of one language. Serbian has two, so let the reader choose Cyrillic or Latin
@@ -136,7 +136,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. On a web page, the setting for it changes nothing if the font has no kerning for Cyrillic letters
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Cyrillic as well as Latin, so one font can serve both
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still have no shapes made for Serbian or Bulgarian, so check
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. One of them, `locl`, lists the Cyrillic shapes to swap in for a language such as Bulgarian
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. One of them, called localized forms (`locl`), lists the shapes to swap in for a language such as Bulgarian
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Choose one for Cyrillic that sits well beside your Latin one, and ask somebody who reads Cyrillic to judge it
 
 </details>
@@ -160,7 +160,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Cyrillic sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Cyrillic text around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Cyrillic text around it
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Cyrillic runs in, so Cyrillic text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to Cyrillic. A product that adds a language with this direction has to mirror its whole layout, not only the text

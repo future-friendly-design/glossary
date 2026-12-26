@@ -123,7 +123,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Hebrew text around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Hebrew text around it
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. The same component can hold Hebrew and English, so test it with both directions in one line
 * [Left-to-right](left-to-right.md): the opposite direction to Hebrew. Numbers, web addresses and Latin names run this way inside a Hebrew line
 * [Right-to-left](right-to-left.md): the direction Hebrew runs in. On the web, a developer has to set it, because naming the language as Hebrew does not set the direction

@@ -81,7 +81,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <summary>To show it on screen: what does it need to look right? (2)</summary>
 
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of letters and marks. Check that yours has the diacritics your languages use
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of letters and marks. It needs the diacritics your languages use, and the instructions for placing them, so test real words
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. With too little, a diacritic can be cut off
 
 </details>

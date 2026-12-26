@@ -133,7 +133,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To choose a font: does it have everything the script needs? (8)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers Hangul, or readers whose device has none see empty boxes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one made for Korean, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Hangul, the letters of each block have to fit into an even square
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for whole Hangul blocks, and for separate letters if your text is stored that way
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Modern Hangul uses one for each whole block, not one for each letter
@@ -162,7 +162,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Korean sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Korean around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Korean around it
 * [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Hangul runs in, so Korean text is aligned to the left by default
 * [Right-to-left](right-to-left.md): the opposite direction to horizontal Hangul. A product that adds a language with this direction has to mirror its whole layout, not only the text
