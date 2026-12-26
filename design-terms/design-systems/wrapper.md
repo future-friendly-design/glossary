@@ -65,9 +65,11 @@ The word is used at different sizes, from a whole page to a single component.
 
 ### Future friendly approach to wrappers
 
-**Use the word as a message to your developer.** When a container is there only for spacing and alignment, put "wrapper" in its name. It says: this box is here to give its children some rules, and you may not need it in code. Design tools are not as flexible as code, so a designer sometimes has to add a container that a developer can do without. If they can build it in a better way, they should.
+**Use the word as a message to your developer.** When a container is there only for spacing and alignment, put "wrapper" in its name. It says: this box is here to give its children some rules. If your developer can build it in a better way, they should.
 
-What the container is allowed to have helps you tell the two apart.
+**Some wrappers are only for the design tool, and some translate into code.** Design tools and code don't always align, so sometimes we have to add extra wrappers in Figma, for rules that aren't required in code. An `icon-wrapper` is one of those. It makes sure that an icon lines up with the text it sits next to. A `text-wrapper` is different. It sets the spacing and alignment of the text inside it, so it translates into code.
+
+What a container is allowed to have helps you tell a wrapper from other parent containers.
 
 | | Wrapper | Other parent containers |
 | --- | --- | --- |
@@ -83,7 +85,7 @@ These wrappers are in the form field of Future Friendly UI, Sam Gordashko's desi
 | `label-wrapper` | Between the label and the description |
 | `control-wrapper` | Between the box you type in and the error message |
 
-The box is still there in code, and the space is real. That is why each of these has a [design token](../design-token.md), a design decision written down with a name, such as `form.field.label-wrapper.gap`.
+These three translate into code, and the space they set is real. That is why each of these has a [design token](../design-token.md), a design decision written down with a name, such as `form.field.label-wrapper.gap`.
 
 To try this in your own design file, start here.
 
