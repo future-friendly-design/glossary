@@ -23,7 +23,7 @@ related:
 child_of: ligature
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-26
+updated: 2026-06-18T00:00:00.000Z
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,7 +42,7 @@ tags:
 
 A conjunct is a combined consonant cluster [glyph](../../programming-terms/fonts/glyph.md) in Indic scripts, formed when consonants join without a vowel between them.
 
-For example, in [Devanagari](devanagari.md), क (ka) plus a [virama](virama.md) plus ष (ṣa) forms the single conjunct क्ष (kṣa).
+For example, in [Devanagari](devanagari.md), क (ka) plus a [virama](virama.md) plus ष (sha) forms the single conjunct क्ष (kṣa).
 
 ### Why it matters in design systems
 
