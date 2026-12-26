@@ -30,7 +30,7 @@ There is no Example and no In practice. What they would hold goes in the approac
 - **Why it matters in design systems:** names its own term early and explains it in the same breath. It says what goes wrong without it and what it lets a team do, with one small example. It has to hold for any team.
 - **How teams do it:** three or four published design systems side by side. Each name links to the page where the words were checked.
 - **Also called:** each name with a source. Where another team uses the same name for something else, say so.
-- **Common mistake:** it comes from what Future Friendly Design has seen first-hand in its work, so it is stated plainly. An agent's own idea of a mistake is advice, and goes in the next section. Never cut one because you cannot find where it came from; ask.
+- **Common mistake:** it comes from what Future Friendly Design has seen first-hand in its work, so it is stated plainly. An agent's own idea of a mistake comes out, or goes to Sam as a question. It does not go in the next section, which holds only her way. Never cut one because you cannot find where it came from; ask.
 - **Future friendly approach to ...:** one bold sentence with the idea, then her example and advice, as something to try. It ends by leaving room for another way.
 - Each section has to make sense to someone who reads only that section, and names its own term.
 - The page is `deep` when it has a Common mistake, and `core` when it does not.
