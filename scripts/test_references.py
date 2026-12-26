@@ -5,7 +5,9 @@
 
 Each case that must fail is the good site below with one thing changed.
 """
+import re
 import unittest
+import unittest.mock
 
 import backlinks
 import check_glossary
@@ -154,10 +156,47 @@ class References(unittest.TestCase):
             code, out, _ = run(change("the space in one pair", reason), check_glossary)
             self.assertEqual(code, 0, (reason, out))
 
+    def test_a_source_that_quotes_a_tag(self):
+        code, out, _ = run(change("1. None", '1. "The \\<details> element"'), check_glossary)
+        self.assertEqual(code, 0, out)
+
     def test_a_term_that_only_a_reason_links(self):
         files = change(PAGE[PAGE.index("<details>\n\n<summary>To read"):PAGE.index("<details>\n\n<summary>Backlinks")], "")
         files[S] = files[S].replace("the space in one pair", f"as in [text]({TEXT})")
         self.assertIn("its text links Text, which is in no group", run(files, references)[1])
+
+    def test_where_the_terms_go(self):
+        files = site()
+        files[M] = files[M].replace("Part of a [script](script.md).", f"With [text]({TEXT}).\n\n| A |\n| --- |\n| [Leading]({LEADING}) |").replace(
+            "[Script](script.md) · ", f"[Kerning]({KERNING}) · [Leading]({LEADING}) · [Script](script.md) · [Text]({TEXT}) · ")
+        files[K] = files[K].replace("[Script]", "[Mark](../../language-terms/scripts/mark.md) · [Script]")  # each only in the other's old list
+        files[L] = files[L].replace("[Type]", "[Mark](../../language-terms/scripts/mark.md) · [Type]")
+        code, out, _ = run(files, references, "--terms", M)
+        self.assertEqual(code, 0, out)
+        rows = {block.split(" (")[0]: block for block in re.split(r"\n(?=\S)", out)}
+        self.assertIn("drop it and NAME IT", rows["Kerning"], "the link in its old list, and Backlinks, do not last")
+        self.assertIn("here: old list", rows["Kerning"])
+        self.assertIn("the Backlinks have it", rows["Script"], "Script links Mark in its text")
+        self.assertIn("here: text, old list", rows["Text"])
+        self.assertIn("here: table, old list", rows["Leading"])
+        for name in ("Text", "Leading"):
+            self.assertTrue(rows[name].endswith("goes in: a group"), rows[name])
+        only = {**files, S: files[S].replace("A script has a [mark](mark.md).", "A script.").replace("[Mark](mark.md)\n\nThis page", f"[Leading]({LEADING})\n\nThis page")}
+        self.assertIn(f"[Mark](mark.md)", only[S], "still in the Backlinks")
+        self.assertRegex(run(only, references, "--terms", M)[1], r"Script \(.*\n.*lasts: no")
+
+    def test_an_empty_commit_is_refused(self):
+        self.assertTrue(run(good(), references, "--above", "", S)[0])
+
+    def test_the_text_above_the_line(self):
+        self.assertEqual(references.above("---\nterm: X\n---\n\n# X\n\nOne.\n\n***\n\n## References\n"), "# X\n\nOne.")
+        self.assertIsNone(references.above("# X\n\nOne.\n"))
+        with unittest.mock.patch("references.subprocess.run") as git:
+            git.return_value.returncode, git.return_value.stdout = 0, b"---\nterm: Y\n---\n# X\n\nOne.<sup>1</sup>\n\n***\nold\n"
+            page = "---\nterm: X\n---\n\n# X\n\nOne.<sup>%s</sup>\n\n***\n\nnew\n"
+            self.assertEqual(references.changed_above("main", ["x.md"], {"x.md": page % 1}), [])
+            self.assertIn("first here: One.<sup>2</sup>", references.changed_above("main", ["x.md"], {"x.md": page % 2})[0])
+            self.assertIn("first here: More.", references.changed_above("main", ["x.md"], {"x.md": (page % 1).replace("\n\n***", "\nMore.\n\n***")})[0])
 
     def test_accents(self):
         self.assertEqual(references.in_order(["Zebra", "Éclair", "apple", "Emphasis", "eclair"]), ["apple", "eclair", "Éclair", "Emphasis", "Zebra"])

@@ -31,7 +31,6 @@ It is one page and a few readers, so it is a hint. AI readers also see the text 
 ### Why it matters:
 A page is read as a lesson first and as a map second, and one heading now separates the two.
 A list of terms does not say how they are connected, and a reason does.
-With a group and a reason on every link, a script can list every relationship in the glossary in one table.
 
 ### Implementation notes:
 The groups are the full map, so a term that a table on the page already links is in a group too. The parent has its own line, and needs no group.
@@ -49,7 +48,7 @@ These details are Claude's choices:
 It cannot see whether a reason is true, or whether a goal fits its terms, so a person or an agent who has read the pages checks those.
 
 Pages are converted one cluster at a time, and every shape passes until then.
-On 2026-12-26 Line height is the only page with this layout, the pages in Language & linguistics have the groups of 0036, and all others have one A to Z list.
+On 2026-12-26 Line height has this layout, and so do Thai script and Diacritic, as examples for Sam. The pages in Language & linguistics have the groups of 0036, and all others have one A to Z list.
 
 **Open:** a page with a parent no longer links the landing page of its section. Whether it should is not decided.
 

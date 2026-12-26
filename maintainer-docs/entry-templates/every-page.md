@@ -160,6 +160,7 @@ The term in `child_of`, linked, by the name its page has. Leave the line out whe
 - One line for each other name, with a link to somebody who uses it: a specification, a tool, a team, or a book. A name with no such page stays in `aliases` and off this list.
 - Say who uses the name, and explain a word the reader may not know, as "the code that styles web pages" does.
 - When a name also means something else, say so. When it has a page of its own, link that page, and list the term in a group too.
+- The link is the source, so a name needs a number only when its line claims something that the linked page does not show.
 - Do not repeat the title. Leave the whole part out when the term has no other name.
 - When another common name helps somebody understand the term, it can be in the Definition as well, as leading is on Line height (proposed).
 
@@ -171,7 +172,8 @@ This is the full map of the term: every term the page links apart from the paren
 A term that a table on the page links is in a group too.
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
-- **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. Do not make a group for one leftover term if it fits another.
+- **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. With many terms, add a group before one passes eight. Do not make a group for one leftover term if it fits another.
+- **A term that the page links only to explain a word** goes in a group too, with how it is connected as its reason.
 - **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). The groups keep the order you give them: put what a reader needs first at the top.
 - **A term is in one group,** the one it fits best.
 - **Every term has a short reason,** after a colon: how it is connected to this page's term, and not what it means in general.
@@ -179,10 +181,10 @@ A term that a table on the page links is in a group too.
 
 **Writing a reason:**
 
-1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. On the first try, four guessed reasons said something that the term's page does not say.
+1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. On the first try, four guessed reasons said something that the term's page does not say. Often that page says nothing about your term. Then write the reason from the text and sources of your own page.
 2. Read it alone, because the terms are sorted and the line above can change. "How much room that is" broke when its neighbour moved.
 3. Name the thing. The usual faults are an unclear "it" or "which", a comparison with nothing to compare to ("reach further"), and a word the reader has not met.
-4. When a reason is true and the term's own page does not say it, that is a gap on the other page ([record 0031](../../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md)). Put it in the pull request. Do not fix it there.
+4. When a reason matters for a decision and the term's own page does not say it, that is a gap on the other page ([record 0031](../../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md)). Put it in the pull request. Do not fix it there.
 5. Have a fresh reviewer compare every reason with the term's page. On Line height a reviewer had a better wording for 13 of 29.
 
 ### Backlinks
@@ -201,14 +203,14 @@ It is closed, and last in Related terms and mentions. A page that nothing links 
 
 ### The two older shapes
 
-Pages are converted one cluster at a time, and all three shapes pass the checks. Never mix them on one page, and never convert a page in passing.
+[How to convert a cluster](../convert-a-cluster.md) has the steps. Pages are converted one cluster at a time, and all three shapes pass the checks. Never mix them on one page, and never convert a page in passing.
 
 - **Groups that are always visible,** each a bullet with a bold label and no reasons, then "This page is part of ...", and a Backlinks block. The pages in Language & linguistics have it.
 - **One A to Z line** with every term, joined by " · ", with the section's landing page last. All other pages have it.
 
 Both use the headings `### Also called`, `### Further reading` and `### Sources`.
 
-On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included.
+On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included. Thai script and Diacritic have the References layout, so that she can see it there first.
 
 ## State of the shared parts
 
@@ -216,5 +218,5 @@ On the pages in Writing systems & scripts, which Sam wrote, nothing changes unti
 | --- | --- |
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
 | Last changed | 2026-12-26: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks |
-| Converted | Line height. To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
+| Converted on 2026-12-26 | Line height, and Thai script and Diacritic as examples. To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |

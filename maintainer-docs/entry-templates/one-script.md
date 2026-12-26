@@ -112,7 +112,7 @@ Leave out the OpenType features here, because the rules table has them.
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: a Line height row of its own, because an agent that followed the Thai page did not find the advice (Claude's proposal). Before that, 2026-07-10: the rows that every page has, sorted A to Z |
-| Older shape | None. All 23 pages have the same sections and all seven shared rows. None has the References layout yet |
+| Older shape | None. All 23 pages have the same sections and all seven shared rows. Thai has the References layout, as an example for Sam, and the others do not yet |
 | With a Line height row | Arabic, Devanagari, Latin and Thai. Nobody has checked yet which other scripts need one |
 | Small slip | On [Syloti Nagri](../../language-terms/writing-systems-and-scripts/syloti-nagri.md), the Font row is out of A to Z order |
-| Before you edit | Sam wrote these pages. Suggest a change to her, and do not edit them. That includes links and everything under References, and no script writes here, until she has seen the change |
+| Before you edit | Sam wrote these pages. Suggest a change to her, and do not edit them. That includes links and everything under References, and no script writes here, until she has seen the change. The Backlinks of a page that is converted are the exception |
