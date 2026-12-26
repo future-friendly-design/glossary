@@ -128,7 +128,7 @@ This page is part of [Name of the section](./).
 - A term that the page's text links has to be in a group, in a table or in the Backlinks. The check says which one is missing.
 - **Backlinks are closed.** One `<details>` block holds the count and one paragraph for each section of the site. GitBook does not list another expandable block among what can go inside one ([GitBook docs](https://gitbook.com/docs/create-content/blocks/expandable.md), read 2026-12-26).
 
-**The older shape,** on every other page: one line with every term the page mentions, its related terms and every page that links to it, in A to Z order, joined by " · ", with the section's landing page last.
+**The older shape,** on every page outside Language & linguistics: one line with every term the page mentions, its related terms and every page that links to it, in A to Z order, joined by " · ", with the section's landing page last.
 
 Sam chose the groups on 2026-12-26: "It then turns into something useful a person or agent could use to understand how something is related and go learn more."
 A separate list of Backlinks, and closing long lists, were her ideas too.
@@ -148,5 +148,5 @@ On the pages in Writing systems & scripts, which Sam wrote, only this section ma
 | --- | --- |
 | State | Settled, apart from Related terms and mentions, which is being changed one cluster at a time |
 | Last changed | 2026-12-26: groups with a goal and a question, and closed Backlinks, because a long A to Z list did not say how terms are connected |
-| Pages with the older list | All of them except Language. To list them: `git grep -L "<summary>Backlinks" -- '*-terms/*.md' 'terms/*.md'` (landing pages, topic pages and the placeholder come up too, and do not count) |
+| Pages with the older list | All of them except the pages in Language & linguistics. To list them: `git grep -L "<summary>Backlinks" -- '*-terms/*.md' 'terms/*.md'` (landing pages, topic pages and the placeholder come up too, and do not count) |
 | Open | "Do and don't" or "In practice"; see [typography-term.md](typography-term.md) |
