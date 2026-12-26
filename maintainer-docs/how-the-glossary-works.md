@@ -56,7 +56,7 @@ Running a test question before and after is proposed.
 3. **Improve.** Where a fact on one page affects a decision on another, say so in one or two sentences on the page with the fact. Link to the page that holds the details.
 4. **Check both ends.** Does the text on each related page say what the relationship is? Where two pages only mention each other, the list at the bottom is enough. Put the map in the pull request.
 5. **Ask again.** Run the same question, compare, and update the results on this page.
-6. **Feed back.** If the round changed a page shape, or taught us something about another section, update this page in the same pull request.
+6. **Feed back.** If the round changed a page shape, update its [template](entry-templates/README.md) in the same pull request. If it taught us something about another section, update this page.
 7. **Hand over.** Put every new or reworded page on the maintainer's reading list; AGENTS.md says how, under "Decisions, follow-ups and reading list".
 
 **The limit:** do not "bloat every term with all the information".
@@ -64,36 +64,13 @@ Point to the path; do not copy the page.
 
 ## Page shapes
 
-Each topic can have its own template, and some topics have more than one kind of page.
+Each kind of page has a template of its own, in [entry-templates/](entry-templates/README.md).
+A template has the sections in order, the job of each one, when to leave it out, a page to copy, and whether the shape is settled.
+Open the template before you write a page, or a brief for somebody else, and copy the section names from it.
+
 Templates change as the sections shape each other, so expect it.
-Proposed: try a new shape on one or two real pages first, and settle it before changing the rest.
 Add a middle section only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
-Definition and the three closing sections are on every entry, and so is Why it matters, except on the pages about one script.
-Common mistake is worth keeping where there is a real one, because agents in earlier tests rated it highly.
-Leave Example out when the points and the Do and don't table already show the case (proposed).
-In one small test on Phoneme (one AI reader for each version), taking out the Example lost little, and taking out the table as well lost much more.
-[CONTRIBUTING.md](../CONTRIBUTING.md) has the standard format in full, and every entry ends with Related terms and mentions, Further reading and Sources.
-
-| Kind of page | Shape | Example | State |
-| -- | -- | -- | -- |
-| Standard term | Definition, Why it matters in design systems, then Example, Also called, Common mistake and In practice where they add something | [code-point](../programming-terms/text-in-software/code-point.md) | Settled |
-| One script | Definition, profile table, rules table, In practice. A guide to setting the script up in a design system | [armenian-script](../language-terms/writing-systems-and-scripts/armenian-script.md) | Settled |
-| A family of scripts | Definition, what the members share, a table of members, In practice | [brahmic-scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
-| Sam's own subjects: design tokens, design systems, systems thinking | Definition and Why it matters in design systems hold for any team. Then "How teams do it" where teams differ, Also called, Common mistake if there is one, and "Future friendly approach to ..." | [naming-convention](../design-terms/design-tokens/naming-convention.md) | Settled, [record 0028](../adr-decisions/0028-our-own-approach-has-its-own-section.md) |
-| Typography term | "In typography, ...", the clearest example straight after, then short bullets on why it matters. Other sections only when they add something new | [ascender](../design-terms/typography/ascender.md) | Settled on 2026-12-26; the older entries are still being changed to match |
-| Language & linguistics term | Definition with its example, then Why it matters: when the relationships are strongest, then what the term affects in a design system. Do and don't, Common mistake and Example only where they add something. Future friendly approach to ..., where Sam has her own way to share, as on [dialect](../language-terms/linguistics/dialect.md) | [phoneme](../language-terms/linguistics/phoneme.md) | Being settled; the bullets, table and Common mistake are proposed |
-
-**The model for "Why it matters in design systems"** is [writing-system](../language-terms/writing-systems-and-scripts/writing-system.md), which Sam wrote: "This is a great example of how this section should work."
-The mental model is the title itself: "the content needs to positively address that".
-Say why the term does matter, and what it affects in a design system, with a link to each of those terms.
-Use the words a team would use, such as "a voice assistant" or "a form field", so that a person or an agent who searches for them finds the term.
-The glossary is not grouped by project: "thats not the point of the glossary" ([record 0034](../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
-What to do and what to avoid go in a section of their own, "Do and don't", because guidance needs both.
-It names the goal, links to the design term it affects, and walks through one real case.
-Its opening says when to pay attention, through systems thinking: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...".
-Sam wrote that pattern for Phoneme, because a page that opens by saying how little a term matters is "easy to skip and ignore".
-
-A page about one script has no "Why it matters in design systems" section, so its rules table is where a script fact points to a design decision (proposed).
+[every-page.md](entry-templates/every-page.md) has what all pages share, such as how "Why it matters in design systems" works and how the terms at the bottom are grouped.
 
 ## A test question for each section
 

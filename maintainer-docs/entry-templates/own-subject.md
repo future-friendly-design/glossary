@@ -1,0 +1,46 @@
+# Template: Sam's own subjects
+
+For every entry in design tokens, design systems and systems thinking, including those directly in `design-terms/`.
+Sam Gordashko teaches these subjects, so the page keeps two things apart: what holds for any team, and her way of doing it ([record 0028](../../adr-decisions/0028-our-own-approach-has-its-own-section.md)).
+
+Read [every-page.md](every-page.md) for the parts that all pages share.
+
+**Page to copy:** [Naming convention](../../design-terms/design-tokens/naming-convention.md) for `core`, and [Design token](../../design-terms/design-token.md) for `deep`.
+
+## Headings, in order
+
+| Heading | On which pages |
+| --- | --- |
+| `## Definition` | Every one |
+| `### Why it matters in design systems` | Every one |
+| `### How teams do it` | Leave out when teams do not really differ |
+| `### Also called` | Every one so far |
+| `### Common mistake` | Only when there is one that has been seen first-hand |
+| `### Future friendly approach to ...` | Every one. The title ends with the topic |
+| `***` | Every one |
+| `### Related terms and mentions` | Every one |
+| `### Further reading` | Every one |
+| `### Sources` | Every one |
+
+There is no Example and no In practice. What they would hold goes in the approach section.
+
+## What is particular to this kind
+
+- **Definition:** Sam's own sentence first where she has one ([record 0020](../../adr-decisions/0020-design-system-terms-start-from-sams-teaching.md)), then text that holds for any team.
+- **Why it matters in design systems:** names its own term early and explains it in the same breath. It says what goes wrong without it and what it lets a team do, with one small example. It has to hold for any team.
+- **How teams do it:** three or four published design systems side by side. Each name links to the page where the words were checked.
+- **Also called:** each name with a source. Where another team uses the same name for something else, say so.
+- **Common mistake:** it comes from what Future Friendly Design has seen first-hand in its work, so it is stated plainly. An agent's own idea of a mistake is advice, and goes in the next section. Never cut one because you cannot find where it came from; ask.
+- **Future friendly approach to ...:** one bold sentence with the idea, then her example and advice, as something to try. It ends by leaving room for another way.
+- Each section has to make sense to someone who reads only that section, and names its own term.
+- The page is `deep` when it has a Common mistake, and `core` when it does not.
+
+## State
+
+| | |
+| --- | --- |
+| State | Settled |
+| Last changed | 2026-12-25: "How teams do it" and "Future friendly approach to ..." replaced Example and In practice, so that readers can tell the definition from one team's way of working |
+| Older shape | None. All 78 written entries have the approach section. The other one, [Pure alias](../../design-terms/design-tokens/pure-alias.md), is a placeholder. All have the older Related terms list |
+| Without "How teams do it" | [Extended collection](../../design-terms/design-systems/extended-collection.md), [Relationship](../../design-terms/systems-thinking/relationship.md) and [System](../../design-terms/systems-thinking/system.md) |
+| Decided by | Claude proposed the two sections, and Sam approved them for design tokens and design systems and named the second one. Using them for systems thinking, the number of design systems and the rule for `depth` are Claude's choices |

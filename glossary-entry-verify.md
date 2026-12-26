@@ -14,7 +14,8 @@ report. **Do not edit any files.**
 
 The glossary is a CC-BY reference mapping writing-system and linguistics terms to
 typography and design-system concepts. Readers are **designers and language
-communities, often ESL, not linguists**. House spec: `glossary-canonical-entry-format.md`.
+communities, often ESL, not linguists**. House spec: `CONTRIBUTING.md`, and the template for
+this kind of page in `maintainer-docs/entry-templates/`.
 
 ## The one rule that makes this worth running
 

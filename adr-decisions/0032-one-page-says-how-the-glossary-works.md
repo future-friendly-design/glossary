@@ -15,7 +15,8 @@ Someone new, or an agent with no memory of earlier work, starts from the same go
 
 ### Implementation notes:
 Other files point to the page and do not repeat it, apart from the goal in the README, which readers of the site see.
-The page shapes and test questions change as sections are worked on, so a round that changes one updates the page in the same pull request.
+The test questions change as sections are worked on, so a round that changes one updates the page in the same pull request.
+The page shapes were on it too until later on 2026-12-26, when they moved to a folder of their own; see [0035](0035-one-folder-holds-the-entry-templates.md).
 Most of the test questions are Claude's proposals, and the page marks them.
 
 ### Documented in:
