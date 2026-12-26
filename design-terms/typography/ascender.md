@@ -61,17 +61,76 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Baseline](baseline.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Cap height](cap-height.md) · [Character](../../programming-terms/text-in-software/character.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](descender.md) · [Design system](../design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Line height](line-height.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text style](../design-systems/text-style.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To give text enough room: what has to change when ascenders are taller? (6)</summary>
+
+* [Design system](../design-system.md): decides how much room the ascenders in a line of text get. Look at that decision again when the typeface or the script changes
+* [Font](../../programming-terms/fonts/font.md): keeps room for its ascenders, and often for a few characters that reach further. That empty room can make a label look off-centre in a button
+* [Line height](line-height.md): how much space each line takes up. If it is too tight, ascenders can touch the descenders in the line above
+* [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has taller ascenders, check each text style again
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. Some typefaces have taller ascenders than others, so the old line height can be too tight
+* [Vertical trim](vertical-trim.md): cuts off the empty room above the text. Ascenders that are taller than the capitals stick out of a box that is trimmed to the cap height
+
+</details>
+
+<details>
+
+<summary>To add a language in another script: how far up do its letters reach? (4)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its ascenders tend to reach further from the baseline than Latin ones, so a line height that works for English can be too tight
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): b, d, h, k and l have ascenders. Do not take their height as the limit for other scripts
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Some scripts have no lowercase letters, and their tall parts can still be called ascenders
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks reach well above Latin ascenders, so test the line height with real Thai text
+
+</details>
+
+<details>
+
+<summary>To name the parts of a letter: which word is right? (8)</summary>
+
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is sometimes called "ascender" in a font file, so ask which one somebody means
+* [Baseline](baseline.md): the invisible line that letters are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
+* [Cap height](cap-height.md): the height of the capital letters. The word ascender is mostly used for lowercase letters
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase b is a character, and its shape in a font has an ascender
+* [Descender](descender.md): the opposite, the part of a letter that drops below the baseline
+* [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 6 and the 8 usually have ascenders
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. An ascender is a part of that shape
+* [x-height](x-height.md): the height of short lowercase letters. The part of a letter above it is the ascender
+
+</details>
+
+<details>
+
+<summary>Backlinks: 19 pages that link to Ascender</summary>
+
+**Typography (6):** [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Figure styles](figure-styles.md) · [Line height](line-height.md) · [x-height](x-height.md)
+
+**Writing systems & script terms (4):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
+
+**Design systems (2):** [Design system](../design-system.md) · [Text style](../design-systems/text-style.md)
+
+**Font terms (5):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [OS/2 and Windows metrics table (OpenType specification, Microsoft Learn)](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
 * Foundations: [Typography terms and definitions (Monotype)](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 * Resource library: [Ascenders & descenders (Google Fonts Knowledge)](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
 
-### Sources
+## Cited sources
 
 1. "An ascender is an upward part of a letterform (often a vertical stroke) that extends above the x-height and usually above the cap height, such as the stem of a lowercase b or d" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
 2. "Any part in a lowercase letter that extends above the x-height" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)

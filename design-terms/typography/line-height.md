@@ -153,10 +153,11 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To choose or change a font: will the old line height still fit? (3)</summary>
+<summary>To choose or change a font: will the old line height still fit? (4)</summary>
 
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two numbers in a font file that say how much room the font needs
 * [Font](../../programming-terms/fonts/font.md): each file stores how much room it needs
+* [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is a different thing from the scripts, such as Thai, that can need taller lines
 * [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height
 
 </details>
@@ -186,9 +187,9 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 47 pages that link to Line height</summary>
+<summary>Backlinks: 46 pages that link to Line height</summary>
 
-**Typography (9):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Measure](measure.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Vertical trim](vertical-trim.md)
+**Typography (8):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md)
 
 **Writing systems & script terms (15):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
 

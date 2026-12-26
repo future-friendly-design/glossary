@@ -12,7 +12,6 @@ related:
   - line-height
   - tracking
   - baseline
-  - measure
   - typography
 status: voice-passed
 updated: 2026-12-26
@@ -64,19 +63,70 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 
 ***
 
-### Also called
+## References
 
-Line spacing. In design tools and in CSS, the control that sets it is called [line height](line-height.md) (Figma: Line height · CSS: `line-height`). WCAG treats the names as the same thing and writes "Line height (line spacing)".<sup>9</sup>
+**Parent:** [Typography](../../terms/typography.md)
+
+**Also called:**
+
+* Line height: the name in [Figma](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties) and in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height), the code that styles web pages. It is the main term, so it has [its own page](line-height.md)
+* Line spacing: in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing), the accessibility standard.<sup>9</sup> [Monotype](https://www.monotype.com/resources/expertise/typography-terms-and-definitions) writes it as one word
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Baseline](baseline.md) · [Character](../../programming-terms/text-in-software/character.md) · [Descender](descender.md) · [Design system](../design-system.md) · [Font](../../programming-terms/fonts/font.md) · [Kerning](kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](measure.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tracking](tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](vertical-trim.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To hand over a number: is it the whole step between lines, or only the extra space? (5)</summary>
+
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the height that a font sets aside for its letters. In the CSS meaning, leading is what is left of the line height after that height is taken away
+* [Baseline](baseline.md): the invisible line that letters are lined up on. In print, leading is usually the distance from one baseline to the next
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese typesetting, the step between lines is usually measured from the centre of the frames around the characters, not from a baseline
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. If the number is leading in the CSS meaning, add the height that the font sets aside to get the line height
+* [Line height](line-height.md): the name that Figma and CSS use for the whole step. Save the value under this name, so that nobody has to ask which meaning you used
+
+</details>
+
+<details>
+
+<summary>To check the value later: what can make it too tight? (2)</summary>
+
+* [Language](../../language-terms/linguistics/language.md): a new language can have marks that reach further up or down, and then the old value may be too tight
+* [Typeface](../../programming-terms/fonts/typeface.md): a new typeface may not fit the old line height, so check the value again
+
+</details>
+
+<details>
+
+<summary>To talk about space in text: which other words sound close? (2)</summary>
+
+* [Tracking](tracking.md): space between letters. Leading is about the space between lines
+* [Vertical trim](vertical-trim.md): removes the extra space above the first line and below the last one, and part of that is what CSS calls leading
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Leading</summary>
+
+**Typography (6):** [Baseline](baseline.md) · [Kerning](kerning.md) · [Line height](line-height.md) · [Readability](readability.md) · [Tracking](tracking.md) · [Vertical trim](vertical-trim.md)
+
+**Writing systems & script terms (3):** [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Vertical text](../../terms/vertical-text.md)
+
+**Design systems (2):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md)
+
+**Font terms (3):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Kerning, tracking, leading and spacing (TypeType)](https://typetype.org/blog/kerning-tracking-leading-and-spacing-in-typography/)
 
-### Sources
+## Cited sources
 
 1. "In the digital age it now means the vertical space between lines of text, from baseline to baseline. Also known as linespacing" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/studio/typography-terms](https://www.monotype.com/resources/studio/typography-terms)
 2. "The traditional term for line spacing is leading (rhymes with bedding), so named because traditional print shops put strips of lead between lines of type to increase vertical space" - Line spacing, Butterick's Practical Typography [https://practicaltypography.com/line-spacing.html](https://practicaltypography.com/line-spacing.html)

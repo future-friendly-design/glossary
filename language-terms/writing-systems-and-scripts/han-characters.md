@@ -201,13 +201,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 43 pages that link to Han characters script</summary>
+<summary>Backlinks: 41 pages that link to Han characters script</summary>
 
 **Writing systems & script terms (9):** [CJK](cjk.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
 
 **Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Phoneme](../linguistics/phoneme.md)
 
-**Typography (4):** [Baseline](../../design-terms/typography/baseline.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Measure](../../design-terms/typography/measure.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md)
+**Typography (2):** [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

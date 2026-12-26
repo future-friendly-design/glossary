@@ -99,11 +99,11 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <details>
 
-<summary>Backlinks: 34 pages that link to Diacritic</summary>
+<summary>Backlinks: 32 pages that link to Diacritic</summary>
 
 **Writing systems & script terms (12):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Harakat](harakat.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Punctuation mark](punctuation-mark.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md)
 
-**Typography (6):** [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
+**Typography (4):** [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Line height](../../design-terms/typography/line-height.md) · [x-height](../../design-terms/typography/x-height.md)
 
 **Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 

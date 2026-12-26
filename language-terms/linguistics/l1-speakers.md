@@ -114,11 +114,9 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 <details>
 
-<summary>Backlinks: 11 pages that link to L1 speakers</summary>
+<summary>Backlinks: 10 pages that link to L1 speakers</summary>
 
 **Language & linguistic terms (7):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
-
-**Typography (1):** [Readability](../../design-terms/typography/readability.md)
 
 **Design systems (3):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md)
 

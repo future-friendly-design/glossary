@@ -61,20 +61,67 @@ Many font files also store a top and a bottom limit for Windows, and some Window
 
 ***
 
-### Also called
+## References
 
-Type designers call these and similar measurements vertical metrics.<sup>7</sup> In a font file, the ascent is often stored under the name "ascender" and the descent under "descender".<sup>8</sup> When a developer says "the font's ascender", they may mean the ascent.
+**Parent:** [Font](font.md)
+
+**Also called:**
+
+* Vertical metrics: what type designers call these and similar measurements, as in the font editor [Glyphs](https://glyphsapp.com/learn/vertical-metrics)<sup>7</sup>
+* Ascender and descender: the names that a font file often uses for the two numbers, as in its [`hhea` table](https://learn.microsoft.com/en-us/typography/opentype/spec/hhea).<sup>8</sup> When a developer says "the font's ascender", they may mean the ascent
 
 ### Related terms and mentions
 
-[Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Character](../text-in-software/character.md) · [Descender](../../design-terms/typography/descender.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Glyph](glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Leading](../../design-terms/typography/leading.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Typeface](typeface.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To change the font: why did the text or the row around it move? (4)</summary>
+
+* [Fallback font](fallback-font.md): the font software uses when the main one cannot show the text. It has an ascent and a descent of its own, so the text can jump when one font replaces the other
+* [Leading](../../design-terms/typography/leading.md): in CSS, the space that is left of the line height after the ascent and the descent are taken away
+* [Line height](../../design-terms/typography/line-height.md): when it is set to Auto in Figma or `normal` in CSS, software works it out from the font's own measurements, so a new font can change it
+* [Typeface](typeface.md): the design that a font file carries. A new font file usually has another ascent and descent, so a centred label may move
+
+</details>
+
+<details>
+
+<summary>To add a language: do its marks fit in the room that the font leaves? (2)</summary>
+
+* [Language](../../language-terms/linguistics/language.md): a new language can have taller or deeper marks than the font leaves room for, so test the font with real text
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A mark can reach past the ascent or the descent
+
+</details>
+
+<details>
+
+<summary>To name what you measure: is it the whole font or one letter? (5)</summary>
+
+* [Ascender](../../design-terms/typography/ascender.md): the part of one letter that rises above the short ones, such as the top of an h. The ascent is about the whole font
+* [Baseline](../../design-terms/typography/baseline.md): the invisible line that letters are lined up on. The ascent is measured up from it, and the descent down
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. The ascent and the descent do not have to match the height of any one character
+* [Descender](../../design-terms/typography/descender.md): the part of one letter that drops below the baseline, such as the tail of a p. The descent is about the whole font
+* [Glyph](glyph.md): the shape a font holds for a character. It can be shorter than the ascent, or reach past it
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Ascent and descent</summary>
+
+**Font terms (4):** [Fallback font](fallback-font.md) · [Font](font.md) · [Glyph](glyph.md) · [Typeface](typeface.md)
+
+**Typography (6):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Leading](../../design-terms/typography/leading.md) · [Line height](../../design-terms/typography/line-height.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Ascent and descent metrics (CSS Inline Layout Module Level 3, W3C)](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 * Foundations: [Vertical metrics (Glyphs)](https://glyphsapp.com/learn/vertical-metrics)
 
-### Sources
+## Cited sources
 
 1. "CSS assumes that every font has font metrics that specify a characteristic height above the baseline" and "a characteristic depth below it", "which CSS uses for laying out text and boxes in an inline formatting context" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 2. "these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

@@ -177,13 +177,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 28 pages that link to Hiragana script</summary>
+<summary>Backlinks: 27 pages that link to Hiragana script</summary>
 
 **Writing systems & script terms (5):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Katakana script](katakana.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
-**Typography (2):** [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Measure](../../design-terms/typography/measure.md)
+**Typography (1):** [Letter spacing](../../design-terms/typography/letter-spacing.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

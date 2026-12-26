@@ -46,7 +46,7 @@ Think of the last time you copied a parcel number from a screen and had to guess
 
 Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-So the job of the text decides which typeface can do it. Typefaces with unusual shapes, such as ones that imitate handwriting, are less legible.<sup>4</sup> A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a brand changes to such a [script typeface](script-typeface.md), the [design system](../design-system.md) needs a second typeface for its labels and form fields.
+So the job of the text decides which typeface can do it. Typefaces with unusual shapes, such as ones that imitate handwriting, are less legible.<sup>4</sup> A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to such a [script typeface](script-typeface.md), the [design system](../design-system.md) needs a second typeface for its labels and form fields.
 
 The size of the text changes legibility again. At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup> A typeface that is clear in a heading has to be tested once more in a caption.
 
@@ -74,15 +74,77 @@ A test string for another script has to be written with somebody who reads that 
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Design system](../design-system.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Figure styles](figure-styles.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](measure.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Readability](readability.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](script-typeface.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [x-height](x-height.md) · [Typography](./)
+<details>
 
-### Further reading
+<summary>To choose a typeface: is it clear enough for what people have to read? (5)</summary>
+
+* [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand picks a typeface that looks like handwriting, labels and form fields need a second one
+* [Design system](../design-system.md): names a clear typeface for buttons, form fields and other functional text, even when the headings use a decorative one
+* [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is usually less legible, so keep it away from labels and passwords
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. It decides whether l, I and 1 look alike
+* [x-height](x-height.md): the height of the lowercase letters. At small sizes, it matters more for legibility than the height of the capitals
+
+</details>
+
+<details>
+
+<summary>To tell similar characters apart: what can you check in the font? (4)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. Legibility asks whether a reader can tell one character from another
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Not every font has a second zero with a line through it, so look at the zeros again when the font changes
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Two characters are easy to mix up when their glyphs are too alike
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. One of them swaps the zero for a zero with a line through it, if the font has one
+
+</details>
+
+<details>
+
+<summary>To test it in every script: which shapes are easy to mix up? (5)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many letters share one base shape and differ only in their dots, so the dots have to stay clear in small text
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has lowercase letters, so the x-height matters for small text in Cyrillic
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters says nothing about another script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The shapes that are easy to mix up are different in each script, so ask somebody who reads it to write the test
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The typeface decides how easily a reader can tell one symbol from another
+
+</details>
+
+<details>
+
+<summary>To make a whole page easy to read: what is left when every character is clear? (2)</summary>
+
+* [Measure](measure.md): the length of a line. A paragraph with clear characters can still be tiring when its lines are too long
+* [Readability](readability.md): how comfortably a reader moves through a block of text. Clear characters help, and they are not enough
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Legibility</summary>
+
+**Typography (4):** [Figure styles](figure-styles.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [x-height](x-height.md)
+
+**Design systems (1):** [Design system](../design-system.md)
+
+**Font terms (7):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Legibility, Readability, and Comprehension (Nielsen Norman Group)](https://www.nngroup.com/articles/legibility-readability-comprehension/)
 
-### Sources
+## Cited sources
 
 1. "Legibility is the lowest-level consideration in content usability: it's whether people are able to see, distinguish, and recognize the characters and words in your text" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
 2. "Use a reasonably large default font size and allow users to change the font size. Tiny text dooms legibility" - Legibility, Readability, and Comprehension: Making Users Read Your Words, Nielsen Norman Group [https://www.nngroup.com/articles/legibility-readability-comprehension/](https://www.nngroup.com/articles/legibility-readability-comprehension/)
