@@ -105,16 +105,57 @@ If another way suits your team, use it. What helps with any of them is that the 
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
+**Also called:**
+
+* Language variety, or only variety: in [ISO 639-3](https://iso639-3.sil.org/about/scope), the standard list of language codes, and in a [statement by the Linguistic Society of America](https://web.stanford.edu/~rickford/ebonics/LSAResolution.html)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To tell it apart from similar terms** (is it a dialect, a language or a group of languages?): [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Language family](language-family.md)
-* **To label it in code** (is there a code for it?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [ISO 639-3](iso-639-3.md) · [Glottolog](glottolog.md)
-* **To choose a spelling and write down why** (which dialect do you write in?): [Orthography](../writing-systems-and-scripts/orthography.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Architecture decision record](../../design-terms/architecture-decision-record.md)
-* **To build speech features** (which sounds change?): [Phoneme](phoneme.md)
+<summary>To tell it apart from similar terms: is it a dialect, a language or a group of languages? (3)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Language](language.md): a system of words and grammar that a community uses. No single test separates a language from a dialect, so ask the community which word it uses
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. Dialects can grow so far apart that they become separate languages in a family
+* [Macrolanguage](macrolanguage.md): a group of close languages with one code for the whole group. Chinese is one. Its varieties are often called dialects, but some of them, such as Cantonese, have a language code of their own
+
+</details>
+
+<details>
+
+<summary>To label a dialect in code: is there a code for it? (4)</summary>
+
+* [Glottolog](glottolog.md): a free catalogue that gives many dialects an ID of their own. Store that ID in a separate field, because it cannot be used as a language tag
+* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. It has none for a dialect, because the code of a language covers its dialects
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. It can add a region, as in `en-GB`, and it can name a few dialects, as in `en-scouse` for Liverpool
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, such as `en-CA`. Add one when readers there expect their own spelling, dates and prices
+
+</details>
+
+<details>
+
+<summary>To choose a spelling and keep to it: who decides, and where is it written down? (5)</summary>
+
+* [Architecture decision record](../../design-terms/architecture-decision-record.md): a note that keeps the reasons for a decision. Write one when somebody asks "colour or color?", so that the question is not asked again
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Choosing one dialect for your text is one of them. Write it down with its exceptions, such as code and product names
+* [Design token](../../design-terms/design-token.md): a design decision with a name that tools and code share. Never change the spelling of its name to match your dialect, or the code stops working
+* [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Set its spelling checker to one dialect, and leave code, the names of tokens and components, product names and quotations as they are
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Some dialects have spelling rules of their own, so "correct English" is not one answer
+
+</details>
+
+<details>
+
+<summary>To build for more than one dialect: what changes in the language picker and in voice features? (2)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. When you offer two kinds of French, name both and leave room, because "French (Canada)" is longer than "French"
+* [Phoneme](phoneme.md): the smallest sound that tells one word from another. A voice assistant can miss the sounds of one dialect, so test it with people who speak different ones
+
+</details>
 
 <details>
 
@@ -132,12 +173,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Language varies (Essentials of Linguistics)](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/)
 * Foundations: [ISO 639-3: Scope of denotation](https://iso639-3.sil.org/about/scope)
 
-### Sources
+## Cited sources
 
 1. "it simply identifies any sub-variety of a language such as might be based on geographic region, age, gender, social class, time period, or the like" - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
 2. "Canadian style is -our not -or" - Spelling, Editorial Style Guide, Saint Mary's University, Halifax [https://www.smu.ca/styleguide/spelling/](https://www.smu.ca/styleguide/spelling/)

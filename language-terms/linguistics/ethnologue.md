@@ -76,15 +76,43 @@ Ethnologue focuses on the languages people speak as their first language, and an
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To read a speaker number** (who was counted?): [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md)
-* **To check a fact in another catalogue** (do the sources agree?): [Glottolog](glottolog.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
-* **To go from a name to a code** (which code belongs in the product?): [ISO 639-3](iso-639-3.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md)
+<summary>To read a speaker number: who was counted, and can you trust it? (3)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write the edition and the year beside every speaker number, because a new edition comes out each year
+* [L1 speakers](l1-speakers.md): the people who learned a language first. The language with the most of them may not be the one people read and write
+* [L2 speakers](l2-speakers.md): the people who learned a language later. Check whether a number includes them before you compare two languages
+
+</details>
+
+<details>
+
+<summary>To check a fact in another catalogue: do the sources agree? (2)</summary>
+
+* [Glottolog](glottolog.md): a free catalogue of languages, dialects and families. Go there for dialects, language families and books about a language, and to Ethnologue for speakers and places
+* [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work on endangered languages. Use it to see how a language was described in 2010, and not for how things are today
+
+</details>
+
+<details>
+
+<summary>To go from a name to a product: which code, script, font and formats go with the language? (6)</summary>
+
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Its team tells people to check a code in Ethnologue and in other sources before they use it, because two languages can share a name
+* [ISO 639-3](iso-639-3.md): the standard set of three-letter language codes. Two languages can share a name, so check that the code is for the language you mean
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a web page. It can be shorter than the three-letter code in Ethnologue, so look the tag up and do not copy the Ethnologue code into it
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, which sets how dates and numbers are written. A speaker number does not tell you which one to choose
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Ask speakers which one they want to read on a screen, because a speaker number does not say
+* [SIL fonts](../../programming-terms/fonts/sil.md): fonts from SIL Global, the organization that also publishes Ethnologue. It has free fonts for many scripts, so look there when your font is missing symbols that a language needs
+
+</details>
 
 <details>
 
@@ -102,12 +130,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Ethnologue](https://www.ethnologue.com/)
 * Foundations: [Picking the Right Language Identifier (Unicode CLDR)](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
 
-### Sources
+## Cited sources
 
 1. "is the comprehensive reference work that catalogs all known living languages" - Ethnologue, SIL Global [https://www.sil.org/resources/publications/ethnologue](https://www.sil.org/resources/publications/ethnologue)
 2. "The first edition in 1951 was 10 mimeographed pages" and "Today Ethnologue is published annually in three volumes" - Ethnologue, SIL Global [https://www.sil.org/resources/publications/ethnologue](https://www.sil.org/resources/publications/ethnologue)

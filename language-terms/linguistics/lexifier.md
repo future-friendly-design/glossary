@@ -67,17 +67,45 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
+**Also called:**
+
+* Superstrate, or lexical base: in a [glossary of pidgin and creole terms](https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl) from Ohio State University
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To understand the languages it gave words to** (how did they form?): [Pidgin](pidgin.md) · [Creole](creole.md)
-* **To choose a language to show when one is missing** (what does the shared data suggest?): [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
-* **To see how else languages are connected** (do they share a history, or only words?): [Language family](language-family.md)
-* **To avoid calling a creole a dialect** (is it a variety of its lexifier?): [Dialect](dialect.md)
-* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
+<summary>To understand the languages it gave words to: are they a version of it? (4)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. "French-based" says where the words came from, and not that people can read French
+* [Dialect](dialect.md): a form of a language that one group of people uses. A creole is not a dialect of its lexifier, so do not list it as a version of that language
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. A lexifier gave another language its words, and that alone does not mean that somebody who reads one can read the other
+* [Pidgin](pidgin.md): a new language that forms between groups who share no language. English gave Nigerian Pidgin most of its words, but text in one is not text in the other
+
+</details>
+
+<details>
+
+<summary>To choose what to show when a translation is missing: is the lexifier the right choice? (3)</summary>
+
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It has a list of which language to try next, and that is not always the lexifier: the words of Mauritian Creole mostly come from French, and CLDR gives English
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Decide there which language people see when theirs is missing, after you have asked them
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code that names a language and often a place. Your team can choose a different fallback language from the one in the shared data
+
+</details>
+
+<details>
+
+<summary>To check the text itself: do the spelling and the font fit the new language? (2)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A test with French does not cover Haitian Creole, which uses `ò`, a letter French does not normally use
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. French writes "créole" and Haitian Creole writes "kreyòl", so a French spelling checker can mark correct words as mistakes
+
+</details>
 
 <details>
 
@@ -95,12 +123,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [JPCL Glossary of Pidgin and Creole Terms (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl)
 * Foundations: [Language Matching (Unicode CLDR)](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
 
-### Sources
+## Cited sources
 
 1. "The language which appears to provide most of the lexicon to a pidgin." - Lexifier language, JPCL Glossary of Pidgin and Creole Terms, Ohio State University [https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl](https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl)
 2. "the language from which a creole has evolved, having selected most of its vocabulary from it" - Pidgin and Creole Languages, Salikoko S. Mufwene, International Encyclopedia of the Social & Behavioral Sciences, 2015 [https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf](https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf)

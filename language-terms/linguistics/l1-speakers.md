@@ -70,17 +70,47 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
+**Also called:**
+
+* Mother tongue: at [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023), which counts only people who still understand the language
+* Native speakers: in a [glossary of pidgin and creole terms](https://linguistics.osu.edu/jpcl/resources/glossary/terms-pr) from Ohio State University
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To compare them with people who learned the language later** (which group does a number include?): [L2 speakers](l2-speakers.md)
-* **To find and check speaker numbers** (is it one language or a group?): [Ethnologue](ethnologue.md) · [Macrolanguage](macrolanguage.md)
-* **To see whether children are still learning the language** (will there be new L1 speakers?): [Endangered language](endangered-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
-* **To let people choose a language** (which name will they look for?): [Autonym](autonym.md)
-* **To plan for a first language that is signed** (is text enough?): [Sign language](sign-language.md)
+<summary>To find and check speaker numbers: who does a number count? (4)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write down whether a number counts L1 speakers, L2 speakers or both, with the source and the year
+* [Ethnologue](ethnologue.md): a catalogue of living languages, with speaker numbers. Check whether a number counts only the people who learned the language first
+* [L2 speakers](l2-speakers.md): the people who learned a language after their first. A language can have few L1 speakers and many L2 speakers, so one number does not show who can use your product
+* [Macrolanguage](macrolanguage.md): a group of close languages with a code for the group, while each language keeps its own. Check whether a number for "Arabic" means the group or one language
+
+</details>
+
+<details>
+
+<summary>To see whether children are still learning the language: will there be new L1 speakers? (2)</summary>
+
+* [Endangered language](endangered-language.md): a language at risk of falling out of use. One sign is that fewer children learn it, so the number of L1 speakers today does not show the risk
+* [UNESCO endangerment scale](unesco-endangerment-scale.md): six named levels of risk. They depend on which generations still speak the language, and not on how many people do
+
+</details>
+
+<details>
+
+<summary>To ask people about their languages: what does the form have to allow? (4)</summary>
+
+* [Autonym](autonym.md): the name people use for their own language. Use it in the list where people choose the language they want to read, and let them change it at any time
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a form field. A question about first languages has to accept more than one answer
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Agree on the wording and the type of field for each question about language, so that every form asks it in the same way
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. It can be somebody's first language, so written text may not be enough
+
+</details>
 
 <details>
 
@@ -94,12 +124,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [Mother tongue of person (Statistics Canada)](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
 * Foundations: [Ethnologue: Methodology](https://www.ethnologue.com/methodology/)
 
-### Sources
+## Cited sources
 
 1. "Mother tongue refers to the first language learned at home in childhood and still understood by the person at the time the data was collected" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
 2. "A person has two or more mother tongues only if those languages were learned at the same time at home before the person started school, and are still understood" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)

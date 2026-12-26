@@ -62,16 +62,50 @@ When you plan support for a language, treat the day its script enters Unicode as
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
+**Also called:**
+
+* Stanford Initiative on Language Inclusion and Conservation in Old and New Media: the full name, in the [announcement by the Unicode Consortium](https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To know which languages this is about** (is the language at risk, or only missing from devices?): [Endangered language](endangered-language.md)
-* **To check what a language still needs** (are the characters, the font, the keyboard and the language data ready?): [Unicode](../../programming-terms/text-in-software/unicode.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md)
-* **To see one script it works on** (what is missing after Unicode has the script?): [Wancho script](../writing-systems-and-scripts/wancho-script.md)
-* **To avoid a mix-up** (is this the group that makes the fonts?): [SIL fonts](../../programming-terms/fonts/sil.md)
+<summary>To know which languages this is about: is the language at risk, or only missing from devices? (2)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Endangered language](endangered-language.md): a language at risk of falling out of use. Many endangered languages have little digital support, and so do some languages with millions of speakers
+* [Language](language.md): a system of words and grammar that a community uses. One that common devices do not fully support is called digitally disadvantaged, and those are the languages SILICON works on
+
+</details>
+
+<details>
+
+<summary>To check what a language still needs: are the characters, the keyboard and the data ready? (5)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. List every one the language uses, and check each of them in your font and in your text fields
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Many platforms offer a language only when it has basic data here, so your team may have to supply the date and number formats until then
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan time for the font, the keyboard and the language data, because they often arrive after a script is added to Unicode
+* [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when somebody presses a key. It often comes many years after a script is added to Unicode, so ask what people use now
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Treat the day a script is added as the start of the work, and not the end
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it show the script well? (7)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. The first fonts for a new script can have problems, so ask readers whether real words look right
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it against the orthography of the language, and not only against the name of the script
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. It tells you which characters the font needs
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. One can be in Unicode for years and still have no good font
+* [SIL fonts](../../programming-terms/fonts/sil.md): fonts from SIL Global, which is not SILICON, although the names look alike. Look there for free fonts
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. For some scripts a better one is still being designed, so ask the community what it uses, and look for current projects, including SILICON's
+* [Wancho script](../writing-systems-and-scripts/wancho-script.md): used to write Wancho, a language of India. It has been in Unicode since 2019, and a project that SILICON supports says that the existing Wancho fonts still have problems, so test before you promise support
+
+</details>
 
 <details>
 
@@ -93,12 +127,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [SILICON (Stanford University)](https://silicon.stanford.edu/)
 * Foundations: [Digitally-disadvantaged languages (Internet Policy Review)](https://policyreview.info/glossary/digitally-disadvantaged-languages)
 
-### Sources
+## Cited sources
 
 1. "SILICON is interested in accelerating the timeline for digitally disadvantaged languages to be fully usable by their communities" and "aiming to promote and sustain Digitally Disadvantaged Languages" - The Unicode Blog, May 2, 2024 [https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html](https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html)
 2. "The Stanford Initiative on Language Inclusion & Conservation in Old & New Media (SILICON)" and "facilitating ongoing conversation between people involved in Unicode’s encoding work, designers of the fonts and keyboards, script and language communities, and technical experts, linguists, and technologists" - The Unicode Blog, May 2, 2024 [https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html](https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html)

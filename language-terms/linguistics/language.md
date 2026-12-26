@@ -159,25 +159,174 @@ Some languages are the example on another page:
 
 ***
 
+## References
+
 ### Related terms and mentions
-
-The table under "Why it matters in design systems" links to what can change when you add a language. These terms help with other questions about a language:
-
-* **To name it correctly** (is it a language, a dialect of one, or a group of several?): [Dialect](dialect.md) · [Macrolanguage](macrolanguage.md) · [Language family](language-family.md)
-* **To see how it is written** (which parts are shared with other languages, and which belong to this one?): [Writing system](../writing-systems-and-scripts/writing-system.md) · [Script](../writing-systems-and-scripts/script.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Symbol](../writing-systems-and-scripts/symbol.md)
-* **To label it in code** (which code is the right one?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
-* **To plan which languages to support** (who uses each one, how many people, and where can you look that up?): [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md)
-* **To work with its community** (which name do people prefer, and what is missing from their devices?): [Autonym](autonym.md) · [Exonym](exonym.md) · [Endangered language](endangered-language.md) · [SILICON](silicon.md)
-* **To learn about some kinds of language** (did it form through contact between groups, or does it build words by adding parts?): [Agglutinative language](agglutinative-language.md) · [Creole](creole.md) · [Pidgin](pidgin.md)
-* **To prepare your product first** (what should be ready before anybody translates?): [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md)
-
-This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 136 pages that link to Language</summary>
+<summary>To name what you have: is it one language, a form of one, or a group? (3)</summary>
 
-**Language & linguistic terms (20):** [Agglutinative language](agglutinative-language.md) · [Autonym](autonym.md) · [Creole](creole.md) · [Dialect](dialect.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Exonym](exonym.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+* [Dialect](dialect.md): a form of a language that one group of people uses. When you offer more than one dialect of a language, name each of them, as in "French (Canada)" and "French (France)"
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. One family can use many scripts, so check fonts and layout language by language
+* [Macrolanguage](macrolanguage.md): a group of close languages with one code for the whole group, such as Chinese. "Chinese" on a video does not say whether people will hear Mandarin or Cantonese
+
+</details>
+
+<details>
+
+<summary>To list languages in a language picker: what do you call each one, which code goes with it, and in what order? (7)</summary>
+
+* [Autonym](autonym.md): the name people use for their own language. Show it in the picker, as in `日本語`, because a reader may not be able to read the rest of the page
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of data about languages. It has the names of many languages, but ask speakers when a name is missing or looks wrong
+* [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. "A to Z" does not say where names in other scripts go, so decide on the order and write it down
+* [Exonym](exonym.md): the name outsiders use for a language, such as "German" for `Deutsch`. In a form that asks which languages somebody speaks, show the names in the language of the page
+* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. In your data, use a code and not a name as the ID, because two languages can have the same name. A web page needs the language tag, such as `fr` and not `fra`
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Give each name in the picker its own tag, so that a screen reader can change its pronunciation
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, such as `fr-CA`. Let people choose the two separately, because somebody can read one language and use the date format of another place
+
+</details>
+
+<details>
+
+<summary>To decide which languages to support: who uses each one, and where can you learn more? (6)</summary>
+
+* [Endangered language](endangered-language.md): a language at risk of falling out of use. A small number of speakers is not a reason to leave it out, so ask the community what it wants to do in its language
+* [Ethnologue](ethnologue.md): a catalogue of living languages, with the number of speakers. Check who a number counts, and compare it with a second source
+* [Glottolog](glottolog.md): a free catalogue of languages, dialects and families. It lists grammars and dictionaries, which help when nobody on your team knows the language
+* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Ask them which language they want to read, because it may be another one
+* [L2 speakers](l2-speakers.md): the people who learned a language after their first. Swahili has more of them than first-language speakers, so a count that leaves them out can mislead you
+* [SILICON](silicon.md): an initiative at Stanford University for languages that devices do not fully support. Look at its projects when a language has no good font or keyboard
+
+</details>
+
+<details>
+
+<summary>To plan for a kind of language: what does it change in your product? (4)</summary>
+
+* [Agglutinative language](agglutinative-language.md): a language that builds words by adding small parts, such as Turkish or Finnish. One long word may not wrap onto a second line, so test buttons and tabs with real text
+* [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. Haitian Creole needs its own text and its own code, `ht`, because French does not cover it
+* [Pidgin](pidgin.md): a new language that forms between groups who share no language. Nigerian Pidgin has its own code, `pcm`, so do not label its text as English
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Captions do not replace it, because written text is often a second language for people who sign
+
+</details>
+
+<details>
+
+<summary>To see how a language is written: which parts are shared with other languages, and which belong to this one? (4)</summary>
+
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A font can have every letter while the spelling, capitals or punctuation are still wrong
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Serbian is written in two, so the name of a language does not always say which script to show
+* [Symbol](../writing-systems-and-scripts/symbol.md): one visual element of a script. Two languages can share a script and need different symbols, as Urdu needs letters that Arabic does not
+* [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Check both, because supporting the script is not the same as supporting the language
+
+</details>
+
+<details>
+
+<summary>To add a language that runs right to left or top to bottom: what changes? (6)</summary>
+
+* [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. Urdu and Persian use letters that Arabic does not, so check them even when you support Arabic already
+* [Bidirectional text](../writing-systems-and-scripts/bidirectional-text.md): right-to-left and left-to-right text in one line, such as a Latin brand name in an Arabic sentence. Test components with both, because names, prices and web addresses bring the two together
+* [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but the font still needs instructions for placing the marks
+* [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. A layout made for horizontal lines cannot simply be reused
+* [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The whole layout is mirrored, and developers have to set the direction, because naming the language in the code does not do it
+* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. A new language in a direction you already support is a much smaller job than one that brings a new direction
+
+</details>
+
+<details>
+
+<summary>To add a language written in an alphabet that runs left to right: which letters, capitals and marks does it need? (8)</summary>
+
+* [Armenian script](../writing-systems-and-scripts/armenian-script.md): used to write Armenian. Its question mark sits above a vowel and can be cut off, so test the line height with real questions
+* [Cyrillic script](../writing-systems-and-scripts/cyrillic.md): used to write Russian, Ukrainian, Serbian and many other languages. "Supports Cyrillic" does not say that a font has the shapes Serbian or Bulgarian readers expect
+* [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. A Georgian sentence does not start with a capital, so do not copy the capital letters of English
+* [Greek script](../writing-systems-and-scripts/greek-script.md): used to write Greek. Most accents disappear in capitals, so keep the original text and do not store only the capitals
+* [Latin script](../writing-systems-and-scripts/latin-script.md): used to write English, French, Vietnamese and many other languages. A font or a line height that works for English can fail for Vietnamese, which can put two marks on one letter
+* [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md): used to write Santali. People may be able to read the script in your product and still not type it, so ask which keyboard they use
+* [Wancho script](../writing-systems-and-scripts/wancho-script.md): used to write Wancho. Check that the font and the keyboard have the tone marks, not only the letters
+* [Warang Citi script](../writing-systems-and-scripts/warang-citi.md): used to write Ho. It has capital and small letters, so check that the font and the keyboard have both
+
+</details>
+
+<details>
+
+<summary>To add a language whose marks go around the consonants: will each mark be in the right place, and will it fit? (6)</summary>
+
+* [Bengali-Assamese script](../writing-systems-and-scripts/bengali-assamese.md): used to write Bengali and Assamese. The two need some different letters, so a font tested only with Bengali may not be ready for Assamese
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi, Nepali and other languages. A font can have every character and still not join the consonants that should merge, so test real words
+* [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md): used to write Sylheti, which can be written in other scripts too. Ask which one the community uses before you choose a font
+* [Tamil script](../writing-systems-and-scripts/tamil-script.md): used to write Tamil and Badaga. Some vowel marks go on the left of the consonant or on both sides, so test with real words and not only single letters
+* [Thai script](../writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. It needs taller lines than Latin, and it has no spaces between words, so software needs a dictionary to break a line
+* [Tibetan script](../writing-systems-and-scripts/tibetan-script.md): used to write Tibetan and Dzongkha. Consonants stack on top of each other, so a row with a fixed height can cut them off
+
+</details>
+
+<details>
+
+<summary>To add a language whose symbols stand for syllables or words: does the font have every one? (6)</summary>
+
+* [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md): used to write Cree, Inuktitut, Ojibwe and other languages. A font can have the common Cree set and miss symbols that another language needs
+* [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md): used to write Amharic, Tigrinya and other languages. A font needs hundreds of shapes, so one with only part of the set leaves out real syllables
+* [Han characters script](../writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. Each expects some shapes to be drawn differently, so choose the font for the language, not only for the script
+* [Hangul script](../writing-systems-and-scripts/hangul.md): used to write Korean. Its letters are grouped into square blocks, one for each syllable, so check that the font has whole blocks and not only single letters
+* [Hiragana script](../writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. It shares a line with katakana and Han characters, so choose a font that has all three
+* [Katakana script](../writing-systems-and-scripts/katakana.md): one of the scripts used to write Japanese, often for words from other languages. An extended set of its symbols writes Ainu, so check the font for those too
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the language needs? (5)</summary>
+
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the main one has no shape for a character. Choose one for each script you support, or the device chooses for you
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. One made for Arabic may not have every letter that Urdu needs
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, because "supports Latin" does not mean that the Vietnamese letters are there
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When every letter appears and the word still looks wrong, look here
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn for Latin has nothing to offer Thai or Arabic, so choose another typeface for each of those scripts that looks good beside it
+
+</details>
+
+<details>
+
+<summary>To make components fit: what happens when the text gets longer, taller or changes direction? (5)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let it grow with its text, and set its spacing by the start and end of the text, not by left and right
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value chosen for English can cut off text in Arabic, Thai or Vietnamese
+* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): the growth in space that translated text needs. The shortest labels tend to grow the most, so check buttons and tabs first
+* [Truncation](../../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit. Make it the last choice, because it hides words from the reader
+* [Variant](../../design-terms/design-systems/variant.md): one version of a component. Give Arabic a variant of its own only when the layout has to be truly different
+
+</details>
+
+<details>
+
+<summary>To get your product ready for other languages: what should be in place, and what comes after? (5)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Say in the code which language each page is in, because WCAG 2.2, the web accessibility standard, requires it at Level A
+* [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md): the design and development work that lets a product hold other languages. Do it before the second language is asked for, because reworking a finished product is harder and slower
+* [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when somebody presses a key. For most of the world's languages, keyboards are missing or do not meet people's needs. Ask the people who write the language how they type, and test every text field that way
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to one language and place, once it is ready for that. It is more than translation, because dates, sorting, pictures and money can change too
+* [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md): a test that swaps your text for a fake translation. It helps you find labels that may be cut off, but it does not show whether a real script fits or looks right
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write down what each language needs there, so that every product does not have to find it out again
+* [Design token](../../design-terms/design-token.md): saves one design decision, such as a line height, under one name. Keep the same name for every language, and let a theme change the value
+* [Theme](../../design-terms/theme.md): a set of styling decisions for one context, such as a language. A theme can give the same token another typeface or line height
+
+</details>
+
+<details>
+
+<summary>Backlinks: 135 pages that link to Language</summary>
+
+**Language & linguistic terms (19):** [Agglutinative language](agglutinative-language.md) · [Autonym](autonym.md) · [Creole](creole.md) · [Dialect](dialect.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Exonym](exonym.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 **Writing systems & script terms (48):** [Abjad](../writing-systems-and-scripts/abjad.md) · [Abugida](../writing-systems-and-scripts/abugida.md) · [Alphabet](../writing-systems-and-scripts/alphabet.md) · [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Armenian script](../writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../writing-systems-and-scripts/bengali-assamese.md) · [Bidirectional text](../writing-systems-and-scripts/bidirectional-text.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../writing-systems-and-scripts/cjk.md) · [Conjunct](../writing-systems-and-scripts/conjunct.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md) · [Greek script](../writing-systems-and-scripts/greek-script.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Hanging baseline](../writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../writing-systems-and-scripts/hangul.md) · [Hebrew script](../writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../writing-systems-and-scripts/hiragana.md) · [Ideographic](../writing-systems-and-scripts/ideographic.md) · [Joining](../writing-systems-and-scripts/joining.md) · [Katakana script](../writing-systems-and-scripts/katakana.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Logographic](../writing-systems-and-scripts/logographic.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md) · [Nukta](../writing-systems-and-scripts/nukta.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pictographic](../writing-systems-and-scripts/pictographic.md) · [Punctuation mark](../writing-systems-and-scripts/punctuation-mark.md) · [Reph](../writing-systems-and-scripts/reph.md) · [Right-to-left](../writing-systems-and-scripts/right-to-left.md) · [Script](../writing-systems-and-scripts/script.md) · [Script rules](../writing-systems-and-scripts/script-rules.md) · [Shirorekha](../writing-systems-and-scripts/shirorekha.md) · [Stacking script](../writing-systems-and-scripts/stacking-script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Tamil script](../writing-systems-and-scripts/tamil-script.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Thai script](../writing-systems-and-scripts/thai-script.md) · [Tibetan script](../writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../writing-systems-and-scripts/tone-mark.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
 
@@ -199,12 +348,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [What even is language? (Essentials of Linguistics)](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/1-1-what-even-is-language/)
 * Foundations: [ISO 639-3: Scope of denotation](https://iso639-3.sil.org/about/scope)
 
-### Sources
+## Cited sources
 
 1. "some shared system that allows us to understand each other’s ideas through language. This shared system is what many linguists call the mental grammar" - What even is language?, Essentials of Linguistics, 2nd edition [https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/1-1-what-even-is-language/](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/1-1-what-even-is-language/)
 2. "language that is spoken, written or signed (through visual or tactile means) to communicate with humans" - Definition of human language, Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#dfn-human-language-s](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#dfn-human-language-s)

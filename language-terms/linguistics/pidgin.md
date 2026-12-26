@@ -70,15 +70,52 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 ***
 
+## References
+
+**Parent:** [Language](language.md)
+
 ### Related terms and mentions
 
-These terms help with the next question you may have:
+<details>
 
-* **To tell it apart from similar terms** (does it have native speakers, and where do its words come from?): [Creole](creole.md) · [Lexifier](lexifier.md)
-* **To understand who speaks it** (is it a first or a second language for them?): [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md)
-* **To add it to a product** (which name, code, spelling and font will you use?): [Autonym](autonym.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
+<summary>To tell it apart from similar terms: does it have native speakers, and where do its words come from? (2)</summary>
 
-This page is part of [Language & linguistics](./).
+* [Creole](creole.md): a language that formed when groups came into contact, and that became the native language of a community. The line between a pidgin and a creole is not clear, so do not decide from the name whether a language needs support
+* [Lexifier](lexifier.md): the language that most words of a pidgin come from. English is the lexifier of Nigerian Pidgin, and that does not make Nigerian Pidgin "broken English"
+
+</details>
+
+<details>
+
+<summary>To understand who speaks it: is it a first or a second language for them? (2)</summary>
+
+* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Nigerian Pidgin and Tok Pisin have them, although many linguists say that a pidgin does not
+* [L2 speakers](l2-speakers.md): the people who learned a language after their first. At first, everybody who speaks a pidgin is one of them
+
+</details>
+
+<details>
+
+<summary>To add a pidgin to a product: which name and code will you use, and in which formats? (6)</summary>
+
+* [Autonym](autonym.md): the name people use for their own language. Speakers can use more than one, such as "Broken" and "Pidgin" in Nigeria, so ask before you choose
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It gives a name for Nigerian Pidgin, but check that name with speakers
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. Give the pidgin its own option there, and do not put it under English
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan for a pidgin that people use every day as for any other language
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Nigerian Pidgin is `pcm`, so do not label its text as English
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code that tells software how to write dates and numbers. `pcm` can be used as one
+
+</details>
+
+<details>
+
+<summary>To write and show the text: which spelling will you use, and does the font have the letters? (3)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Test it with real words, because Nigerian Pidgin has letters with a dot below and an accent above
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Nigerian Pidgin, check `ẹ́` and `ọ́`, which a font made for English may not have
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A pidgin may have none that everybody accepts, so choose your spellings with speakers and keep a list of them
+
+</details>
 
 <details>
 
@@ -94,12 +131,12 @@ This page is part of [Language & linguistics](./).
 
 </details>
 
-### Further reading
+### Further learning
 
 * Foundations: [JPCL Glossary of Pidgin and Creole Terms: Pidgin (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-pr)
 * Foundations: [Nigerian Pidgin (Atlas of Pidgin and Creole Language Structures)](https://apics-online.info/surveys/17)
 
-### Sources
+## Cited sources
 
 1. "a means of communication among people who do not speak the same language" - The Acquisition of Creole Languages: How Children Surpass their Input (excerpt), Dany Adone, Cambridge University Press [https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf](https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf)
 2. "Pidgins do not have native speakers" - The Acquisition of Creole Languages: How Children Surpass their Input (excerpt), Dany Adone, Cambridge University Press [https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf](https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf)
