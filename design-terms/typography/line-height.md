@@ -47,9 +47,9 @@ The relationships between line height and a [design system](../design-system.md)
 * **Text that is cut off.** When a line is not tall enough, the letters and their marks reach past its top and bottom edges. A web browser still draws them, so they can run into the line above or below.<sup>5</sup> If a box is set to hide whatever goes past its edge, they are cut off.<sup>6</sup> In our test in Chrome, a one-line text field cut them off even without that setting. So check two things: the line height and the box. If text is cut off in one app and not in another, the font may be the cause, and [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) explains why.
 * **Support for more than one script or language.** A [mark](../../language-terms/writing-systems-and-scripts/mark.md) is a smaller [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) added to a letter, such as an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). Stacked marks take up more vertical space on a letter. That extra height needs room between lines, which is what line height controls.
   * [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) places vowel marks and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) one above the other, and can add marks below the line too.<sup>7</sup>
-  * In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the letters reach further up and down than letters in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) do. When marks are added, the line height needs to be significantly larger than for the Latin script.<sup>8</sup>
+  * In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the letters tend to reach further up and down than letters in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) do. When marks are added, the line height needs to be significantly larger than for the Latin script.<sup>8</sup>
   * Vietnamese and French are both written in the Latin script. One Vietnamese vowel can carry two marks at once,<sup>9</sup> as in Tiếng Việt ("Vietnamese"), so Vietnamese can need a larger line height than French.
-* **Spacing inside components.** A web browser shares the space of a line evenly. If the [font](../../programming-terms/fonts/font.md) asks for 20px and the line height is 24px, 2px of the extra goes above the letters and 2px goes below.<sup>10</sup> So a larger line height also makes a button or a table row taller, unless its height is fixed or it already has enough room.
+* **Spacing inside components.** A web browser shares the extra space in a line evenly. If the [font](../../programming-terms/fonts/font.md) asks for 20px and the line height is 24px, 2px goes above the font's 20px and 2px goes below.<sup>10</sup> So a larger line height also makes a button or a table row taller, unless its height is fixed or it already has enough room.
 * **Design tokens and themes.** Save the line height as a [design token](../design-token.md), a named design decision that tools and code share. Then a [theme](../theme.md) can change it for each script or [language](../../language-terms/linguistics/language.md).
 
 ### How teams do it
@@ -63,7 +63,7 @@ These two published design systems set body text in many languages. They do not 
 | Large: Burmese and Telugu<sup>20</sup> | 31 (`1.94`)<sup>21</sup> | Burmese: 32px on 18px (`1.78`)<sup>22</sup><br>Telugu: 30px on 18px (`1.67`)<sup>23</sup> |
 | Extra large: Nastaliq, a style of the Arabic script<sup>24</sup> | 41 (`2.56`)<sup>25</sup> | No separate value |
 
-The number in brackets is the line height divided by the font size, rounded to two decimals. For another text size, multiply that number by the size and round up to a whole pixel. For example, an Arabic button label at 14px could start at 14 × `1.69`, which is 24px. [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) is Google's design system. The [code of the BBC World Service sites](https://github.com/bbc/simorgh) is public. Narrower screens have their own values there. On most phones, Thai is 24px on 16px (`1.5`).<sup>26</sup>
+The number in brackets is the line height divided by the font size, rounded to two decimals. For other small text, multiply that number by the size and round up to a whole pixel. For example, an Arabic button label at 14px could start at 14 × `1.69`, which is 23.66, so 24px. Large headings usually need a smaller number. [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) is Google's design system. The [code of the BBC World Service sites](https://github.com/bbc/simorgh) is public. Narrower screens have their own values there. On most phones, Thai is 24px on 16px (`1.5`).<sup>26</sup>
 
 Look at Vietnamese. The BBC gives its paragraphs the same line height as English, and gives its large headings more: 58px on 44px text, where English gets 48px.<sup>27</sup>
 
@@ -78,10 +78,10 @@ A product in English adds Thai. Here is one decision, the line height of a 16px 
 | Figma, saved in a [variable](../figma-variable.md) with one [mode](../design-systems/mode.md), a set of values you can switch to, for each language | `24` | `28` | Pixels |
 | CSS | `1.5` | `1.75` | None |
 
-**In Figma, choose between a text style and a variable.**
+**In Figma, choose between a percentage and a variable.** A text style can hold either one.
 
-* **A percentage in a text style** follows the font size. It cannot switch with a mode, so you need a separate text style for each script.
-* **A number in a variable** can switch between English and Thai with a mode. A number variable holds a plain number, such as `24`,<sup>30</sup> and not a percentage. Figma's help page says that number variables work on line height,<sup>31</sup> and does not say which unit they use. In our own test in October 2026, Figma read the number as pixels, so `1.5` became 1.5 pixels. Save `28`, not `1.75`, and work out a new number for each font size.
+* **A percentage** follows the font size. It cannot switch with a mode, so you need a separate text style for each script.
+* **A number variable,** also inside a text style, can switch between English and Thai with a mode. It holds a plain number, such as `24`,<sup>30</sup> and not a percentage. Figma's help page says that number variables work on line height,<sup>31</sup> and does not say which unit they use. In our own test in October 2026, Figma read the number as pixels, so `1.5` became 1.5 pixels. Save `28`, not `1.75`, and work out a new number for each font size.
 
 **In CSS, the value can switch by itself.** The page has to say which language each part is in, with `lang="th"` in the HTML. Then `:lang(th)` finds the Thai text:<sup>32</sup>
 
@@ -92,9 +92,9 @@ A product in English adds Thai. Here is one decision, the line height of a 16px 
 p { font-size: 1rem; line-height: var(--line-height-body); }
 ```
 
-The first line saves the value for English and for any language without its own value. The second changes it for Thai, and the last one uses it. At the usual browser text size, `1rem` is 16px, so a line in an English paragraph is 24px tall and a line in a Thai paragraph is 28px. A few Thai words inside an English paragraph keep the English line height.
+The first line saves the value for English and for any other language, unless that text sits inside a Thai part. The second changes it for Thai, and the last one uses it. At the usual browser text size, `1rem` is 16px, so a line in an English paragraph is 24px tall and a line in a Thai paragraph is 28px. A few Thai words inside an English paragraph keep the English line height.
 
-To add Vietnamese, give it a line of its own with `:lang(vi)`, and a mode or a text style in Figma. Its paragraphs may be fine at `1.5`, which is between the two values in the table above. Its headings need a check of their own.
+To add Vietnamese, give it a line of its own with `:lang(vi)`, and a mode or a text style in Figma. Start its paragraphs at `1.69`, the larger value in the table above. The BBC uses `1.38`, so a smaller value may work if your test shows that no marks touch or are cut off.
 
 ### Do and don't
 
@@ -102,9 +102,9 @@ To add Vietnamese, give it a line of its own with `:lang(vi)`, and a mode or a t
 | --- | --- |
 | Give each script its own line height, and a language its own when its marks stack higher. Test it with real words that carry its tallest and lowest marks. Ẫ in Vietnamese and ที่นี่ in Thai show tall ones, and อยู่ in Thai shows a low one. | Use the value chosen for English everywhere. |
 | Store the token as a number with no unit, such as `1.75`, so that it follows the font size. | Store a fixed length, such as `28px`, as the only value. |
-| Give buttons, rows and fields a minimum height, and padding, which is space inside the box, so that they grow with the text. The [accessibility](../design-systems/accessibility.md) standard WCAG 2.2 requires that nothing is lost when a reader raises the line height to 1.5 times the font size (Level AA).<sup>33</sup> | Give a box that holds text a fixed height and hide what goes past it. |
+| Give buttons, rows and fields a minimum height, and padding, which is space inside the box, so that they grow with the text. The [accessibility](../design-systems/accessibility.md) standard WCAG 2.2 requires that no content or function is lost when a reader raises the line height to 1.5 times the font size and also widens the space between paragraphs, letters and words (Level AA).<sup>33</sup> | Give a box that holds text a fixed height and hide what goes past it. |
 | Check headings separately. Their lines are often set tighter, so marks can touch there first. | Fix the paragraphs and assume that the headings are fine. |
-| Leave [vertical trim](vertical-trim.md), which cuts the text box down to the letters, off when marks can rise above the capital letters and the box hides what goes past it. | Trim to the capital letters in every language. |
+| Turn off [vertical trim](vertical-trim.md), which cuts the text box down to the letters, when marks can rise above the capital letters and the box hides what goes past it. | Trim to the capital letters in every language. |
 
 What WCAG says in that row is a requirement. A minimum height and padding are one way to meet it, and the other rows are advice. Your own line height does not have to be 1.5. Your design has to keep working when a reader changes it to 1.5.<sup>34</sup> The advice to use at least 1.5 for paragraphs comes from MDN, a reference site for web developers.<sup>35</sup>
 
@@ -116,7 +116,7 @@ Figma: Line height · CSS: `line-height`. Also line spacing.<sup>36</sup>
 
 Saving a fixed line height in a [text style](../design-systems/text-style.md), and then changing the font. A fixed line height is a number that doesn't respond to the changes in the font. A percentage follows the font size, but not a change of typeface. Only Auto, Figma's default, follows the font,<sup>37</sup> as `normal` does in CSS.<sup>38</sup> Swap in a typeface for another script and each line stays the height that suited the old one. The new letters and their marks may need more room than that, and stacked marks can then touch the line above or be cut off.
 
-CSS has its own version of this. Set `24px` or `150%` on a whole section with 16px text, and everything inside it gets the same 24px, even a large heading. Set the plain number `1.5`, and it is worked out again for each font size.<sup>39</sup>
+CSS has its own version of this. Set `24px` or `150%` on a whole section with 16px text, and everything inside it that has no line height of its own gets the same 24px, even a large heading. Set the plain number `1.5`, and it is worked out again for each font size.<sup>39</sup>
 
 ### Future friendly approach to line height
 
