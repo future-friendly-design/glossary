@@ -27,7 +27,7 @@ contrasts_with:
   - condition
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -77,7 +77,7 @@ These are some kinds of variation in Future Friendly UI, Sam Gordashko's design 
 | Intention | What is it for? | A button can be `neutral`, `signature` (the brand's colour) or `danger` |
 | Emphasis | How much does it stand out? | `strong`, `standard`, `subtle` |
 | Size | How big is it? | `sm`, `md` (small and medium) |
-| Orientation | Which way is it laid out? | A form field can be `vertical` or `horizontal` |
+| Layout direction | Which way is it laid out? | A form field can be `vertical` or `horizontal` |
 
 Shape and [density](../design-tokens/density.md), how tight or roomy something is, are two more that you may need. You get to choose what you call each of these.
 

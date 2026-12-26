@@ -23,7 +23,7 @@ related:
 child_of: parent-component
 status: voice-passed
 version_added: 0.1
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -81,7 +81,7 @@ These wrappers are in the form field of Future Friendly UI, Sam Gordashko's desi
 | `label-wrapper` | Between the label and the description |
 | `control-wrapper` | Between the box you type in and the error message |
 
-The box may be missing in code, but the space is real. That is why each of these has a [design token](../design-token.md), a design decision written down with a name, such as `form.field.label-wrapper.gap`.
+The box is still there in code, and the space is real. That is why each of these has a [design token](../design-token.md), a design decision written down with a name, such as `form.field.label-wrapper.gap`.
 
 To try this in your own design file, start here.
 

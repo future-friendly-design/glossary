@@ -61,7 +61,7 @@ An entry has two parts: machine-readable frontmatter at the top, then the human-
 term: Line height            # canonical display name
 slug: line-height            # equals the filename, lowercase and hyphenated
 aliases: []                  # other names for the same thing; [] if none
-                             # a script writes `keywords` from these, for the site's search
+                             # `python3 scripts/keywords.py` copies these and `tool_names` to `keywords`, which the site's search reads
 tags: [typography]           # broader concepts this term is "about"
 level: foundational          # foundational | intermediate | advanced
 depth: deep                  # core | deep (see "Two depths" below)

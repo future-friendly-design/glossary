@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
 """Tests for keywords.py. Run: python3 scripts/test_keywords.py"""
+import contextlib
+import io
+import os
+import subprocess
+import sys
+import tempfile
 import unittest
 
 import yaml
@@ -19,6 +25,7 @@ class Keywords(unittest.TestCase):
     def test_wanted(self):
         self.assertEqual(k.wanted({"term": "Line height", "aliases": ["line spacing"], "tool_names": {"figma": "Line height", "css": "line-height"}}), ["line spacing"])
         self.assertEqual(k.wanted({"term": "Spacing", "aliases": ["space", "Space"], "tool_names": {"css": "gap, padding, spacing"}}), ["space", "gap", "padding"])
+        self.assertEqual(k.wanted({"term": "X", "aliases": [False, None, 2026, "a"], "tool_names": {"figma": None, "css": ["gap", "b"]}}), ["2026", "a", "gap", "b"])
         for none in ({}, {"aliases": []}, {"aliases": None, "tool_names": None}):
             self.assertEqual(k.wanted(none), [])
 
@@ -48,6 +55,34 @@ class Keywords(unittest.TestCase):
                 self.assertEqual({**data(after), "keywords": 0}, {**data(before), "keywords": 0})
                 self.assertEqual(after.split("\n---\n", 1)[1], before.split("\n---\n", 1)[1])
                 self.assertEqual(k.write(after), after)
+
+    def test_command(self):
+        """On real files: Windows line endings are kept, and a page it cannot write safely is left alone."""
+        def run(text, *args):
+            here, argv, out = os.getcwd(), sys.argv, io.StringIO()
+            with tempfile.TemporaryDirectory() as d:
+                subprocess.run(["git", "init", "-q", d], check=True)
+                os.mkdir(f"{d}/terms")
+                with open(f"{d}/terms/x.md", "wb") as f:
+                    f.write(text.encode())
+                os.chdir(d)
+                sys.argv = ["keywords.py", *args]
+                try:
+                    with contextlib.redirect_stdout(out), self.assertRaises(SystemExit) as end:
+                        k.main()
+                    with open("terms/x.md", "rb") as f:
+                        return end.exception.code, out.getvalue(), f.read().decode()
+                finally:
+                    os.chdir(here)
+                    sys.argv = argv
+        good = k.write(page("term: X\naliases: [one]\n"))
+        for text in (good, good.replace("\n", "\r\n")):
+            self.assertEqual(run(text, "--check")[0], 0)
+            self.assertEqual(run(text.replace("  - one", "  - old", 1))[2], text)
+        mixed = good.replace("  - one", "  - old", 1).replace("\n", "\r\n", 2)
+        self.assertEqual(run(mixed)[::2], (1, mixed))
+        odd = page("term: X\naliases:\n- one\n# a comment\n- two\n")
+        self.assertEqual(run(odd)[::2], (1, odd))
 
     def test_write_takes_them_out(self):
         self.assertEqual(k.write(page("term: X\naliases: []\nkeywords:\n  - old\ntags: [t]\n")), page("term: X\naliases: []\ntags: [t]\n"))

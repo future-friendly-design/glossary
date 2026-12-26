@@ -42,9 +42,10 @@ def same_word(name):
 
 def wanted(data):
     """The keywords an entry should have."""
-    names = [str(a) for a in as_list(data.get("aliases")) if a is not None]
+    names = [str(a) for a in as_list(data.get("aliases")) if isinstance(a, (str, int, float)) and not isinstance(a, bool)]
     tools = data.get("tool_names")
-    for value in tools.values() if isinstance(tools, dict) else ():
+    values = [v for value in (tools.values() if isinstance(tools, dict) else ()) for v in as_list(value)]
+    for value in values:
         names += [n for n in str(value).split(", ") if same_word(n) != same_word(str(data.get("term", "")))]
     found = {}
     for n in names:
@@ -106,6 +107,9 @@ def main():
     for p in pages:
         with open(p, encoding="utf-8", newline="") as f:
             text = f.read()
+        windows = text.count("\r\n")
+        end = "\n" if not windows else "\r\n" if windows == text.count("\n") else None
+        text = text.replace("\r\n", "\n")
         top = TOP.match(text)
         try:
             data = yaml.safe_load(top[1]) if top else None
@@ -120,14 +124,19 @@ def main():
         if args.check or "shorten" in found:
             fails.append(found)
             continue
+        if end is None:
+            fails.append(f"{p}: not changed, because it mixes Windows and other line endings. Save it with one kind first")
+            continue
         try:
             new = write(text)
-        except ValueError as e:
-            fails.append(f"{p}: not changed, because {e}")
+        except (ValueError, yaml.YAMLError):
+            fails.append(f"{p}: not changed, because its frontmatter could not be written safely. Write `aliases` as a plain list")
             continue
-        with open(p, "w", encoding="utf-8", newline="") as f:
+        with open(p, "w", encoding="utf-8", newline=end) as f:
             f.write(new)
         changed += 1
+    for p in sorted(WAITING & set(pages)):
+        print(f"note: {p} is left out until its own pull request is merged; see WAITING in scripts/keywords.py")
     for line in fails:
         print("PROBLEM:", printable(line))
     print(f"{len(pages)} entries {'checked' if args.check else f'read, {changed} changed'}, {len(fails)} problems")

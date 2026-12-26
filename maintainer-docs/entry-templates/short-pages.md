@@ -14,7 +14,7 @@ The frontmatter has `entry_type: pointer`, and `depth: core`.
 
 **Pages to copy:** [Alphasyllabary](../../language-terms/writing-systems-and-scripts/alphasyllabary.md) and [Logosyllabary](../../language-terms/writing-systems-and-scripts/logosyllabary.md).
 
-Most other names do not need a page. Put them in `aliases`, and under "Also called" when a reader needs to know more than the name.
+Most other names do not need a page. Put them in `aliases`, and under "Also called".
 When a design tool or a specification has its own word for a term, and people look that word up, it gets a full entry of its own and the two link to each other, as Tracking and [Letter spacing](../../design-terms/typography/letter-spacing.md) do.
 
 ## A word with several meanings
