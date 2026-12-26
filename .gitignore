@@ -20,7 +20,7 @@ check_entry.py
 # verified research packs (internal, may contain unpublished quotes)
 verified-sources-code-cluster.md
 
-# Local review artefacts from glossary-entry-verify — not glossary content
+# Local review reports — not glossary content
 findings-report-*.md
 
 # Python

@@ -124,7 +124,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Arabic text around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Arabic text around it
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. One component can often serve Arabic and English, so make a separate version only when the Arabic layout is truly different
 * [Left-to-right](left-to-right.md): the opposite direction to Arabic. Numbers, web addresses and Latin names run this way inside an Arabic line
 * [Right-to-left](right-to-left.md): the direction Arabic runs in. On the web, a developer has to set it, because naming the language as Arabic does not set the direction

@@ -133,7 +133,7 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <summary>To choose a font: does it have everything the script needs? (6)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one for each Brahmic script you support, or readers whose device has none see empty boxes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Put one in the list for each Brahmic script you support, or readers whose device has none see empty boxes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Choose one for the exact Brahmic script you need, not for a related script
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check each language too, because languages that share a Brahmic script can use different symbols
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. For a Brahmic script with conjuncts, the font needs glyphs for them too

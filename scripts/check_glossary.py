@@ -187,7 +187,7 @@ def check(files):
 
     # The site's navigation: how often each page is listed, and under which section
     section_pages = [f for d, f in landing.items()
-                     if d.count("/") == 1 and in_terms(f) and not d.startswith("browse-all-terms/")]
+                     if d.count("/") == 1 and in_terms(f)]
     listed, section_of, section = Counter(), {}, None
     for line in body.get("SUMMARY.md", "").splitlines():
         for _, path in links_in("SUMMARY.md", line):
