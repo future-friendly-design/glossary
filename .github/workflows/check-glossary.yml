@@ -31,6 +31,14 @@ jobs:
       - if: ${{ !cancelled() }}
         run: python3 scripts/test_check_safety.py
       - if: ${{ !cancelled() }}
+        run: python3 scripts/test_backlinks.py
+      - if: ${{ !cancelled() }}
+        run: python3 scripts/test_check_templates.py
+      # A reminder, never a failure: a page may be trying out a new shape
+      - if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        continue-on-error: true
+        run: python3 scripts/check_templates.py --compare HEAD^1
+      - if: ${{ !cancelled() }}
         run: python3 scripts/check_records.py ${{ github.event_name == 'pull_request' && '--compare HEAD^1' || '' }}
       # A contributor's branch is in their own fork, so they are never asked for these lines
       - if: ${{ !cancelled() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository }}
