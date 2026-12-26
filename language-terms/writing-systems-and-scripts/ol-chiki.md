@@ -191,9 +191,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 36 pages that link to Ol Chiki script</summary>
+<summary>Backlinks: 24 pages that link to Ol Chiki script</summary>
 
-**Writing systems & script terms (15):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Conjunct](conjunct.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (3):** [Alphabet](alphabet.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

@@ -180,9 +180,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 40 pages that link to Hangul script</summary>
+<summary>Backlinks: 27 pages that link to Hangul script</summary>
 
-**Writing systems & script terms (18):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Featural script](featural-alphabet.md) · [Han characters script](han-characters.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (5):** [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Featural script](featural-alphabet.md) · [Han characters script](han-characters.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

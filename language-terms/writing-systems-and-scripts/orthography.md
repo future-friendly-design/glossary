@@ -87,16 +87,89 @@ So orthography forks into two layers that must not be mixed. The words a person 
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Agglutinative language](../linguistics/agglutinative-language.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CJK](cjk.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Creole](../linguistics/creole.md) · [Cyrillic script](cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Dialect](../linguistics/dialect.md) · [Endangered language](../linguistics/endangered-language.md) · [Ethiopic script](ethiopic-script.md) · [Font](../../programming-terms/fonts/font.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glottolog](../linguistics/glottolog.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hanging baseline](hanging-baseline.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Lexifier](../linguistics/lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Phoneme](../linguistics/phoneme.md) · [Pidgin](../linguistics/pidgin.md) · [Punctuation mark](punctuation-mark.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Shirorekha](shirorekha.md) · [SILICON](../linguistics/silicon.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Token name](../../design-terms/design-tokens/token-name.md) · [Tone mark](tone-mark.md) · [Typography](../../terms/typography.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (5)</summary>
+
+* [Dialect](../linguistics/dialect.md): a form of a language that one group of people uses. Some dialects have their own spelling rules, which are part of their orthography
+* [Language](../linguistics/language.md): a system of words and grammar that a community uses. An orthography belongs to one language, and some languages have more than one
+* [Script](script.md): a set of symbols, marks and rules for writing. Languages that share a script can still have different orthographies
+* [Symbol](symbol.md): one visual element of a script. The script supplies the symbols, and the orthography decides how one language uses them
+* [Writing system](writing-system.md): has two parts, a script and an orthography. The orthography says how one language uses the script
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (12)</summary>
+
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things. It holds parts of an orthography, such as quotation marks and number formats
+* [Cyrillic script](cyrillic.md): one of the two scripts used to write Serbian. The other is Latin, so the name of the language does not tell you which orthography to use
+* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different. Ask readers what counts as one letter, because software can count differently
+* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. It can help people type the orthography they want
+* [Latin script](latin-script.md): used by many languages, each with its own orthography. In German every noun has a capital letter, and in English it does not
+* [Lexifier](../linguistics/lexifier.md): the language that gives a pidgin or a creole most of its words. Do not use its spelling checker: French writes créole, and Haitian Creole writes kreyòl
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `en-US`. Software uses it to look up many of the rules of an orthography
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): the work of adapting a product to one language and place. This includes its spelling, capital letters and quotation marks
+* [Phoneme](../linguistics/phoneme.md): a sound that tells one word from another. Spelling does not follow sound exactly: `fan` and `phone` start with the same one, so search needs to allow for that
+* [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. The rules for where a line can break can change with the orthography
+* [SILICON](../linguistics/silicon.md): an initiative at Stanford University that supports languages on digital devices. Its page says to check that a font has every character an orthography uses
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Text can have all the right characters and still break the spelling rules of a language
+
+</details>
+
+<details>
+
+<summary>To show it on screen: what does it need to look right? (3)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font can have every letter a language needs, but it does not know the spelling rules
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A capital letter and its small form have different glyphs, and the orthography says which to use
+* [Typography](../../terms/typography.md): the work of deciding how text looks. The orthography decides which shapes have to appear, such as French quotation marks
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): where teams share design decisions. Showing the script is not enough, because spelling and punctuation have to be right for each language
+* [Design token](../../design-terms/design-token.md): saves one design decision. Its type can be `color`, and that spelling stays the same in every language
+* [Token name](../../design-terms/design-tokens/token-name.md): what people and code use to ask for a design token. Do not change its spelling to match the language of the page
+
+</details>
+
+<details>
+
+<summary>Backlinks: 61 pages that link to Orthography</summary>
+
+**Writing systems & script terms (38):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hanging baseline](hanging-baseline.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Punctuation mark](punctuation-mark.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Tone mark](tone-mark.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
+
+**Language & linguistic terms (9):** [Creole](../linguistics/creole.md) · [Dialect](../linguistics/dialect.md) · [Endangered language](../linguistics/endangered-language.md) · [Glottolog](../linguistics/glottolog.md) · [Language](../linguistics/language.md) · [Lexifier](../linguistics/lexifier.md) · [Phoneme](../linguistics/phoneme.md) · [Pidgin](../linguistics/pidgin.md) · [SILICON](../linguistics/silicon.md)
+
+**Design tokens (2):** [Design token](../../design-terms/design-token.md) · [Token name](../../design-terms/design-tokens/token-name.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md)
+
+**Internationalization & localization terms (5):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+
+**Text encoding & character terms (3):** [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [W3C Internationalization (i18n)](https://www.w3.org/International/)
 * Code & specs: [CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/)
 
-### Sources
+## Cited sources
 
 1. "colour noun UK (US color)" - Cambridge Dictionary: colour [https://dictionary.cambridge.org/dictionary/english/colour](https://dictionary.cambridge.org/dictionary/english/colour)
 2. "organize verb [ T ] (UK usually organise)" - Cambridge Dictionary: organize [https://dictionary.cambridge.org/dictionary/english/organize](https://dictionary.cambridge.org/dictionary/english/organize)

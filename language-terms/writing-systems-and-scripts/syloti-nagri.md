@@ -180,9 +180,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 33 pages that link to Syloti Nagri script</summary>
+<summary>Backlinks: 20 pages that link to Syloti Nagri script</summary>
 
-**Writing systems & script terms (15):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (2):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

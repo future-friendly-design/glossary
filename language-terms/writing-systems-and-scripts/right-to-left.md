@@ -52,16 +52,72 @@ So for a [design system](../../design-terms/design-system.md), supporting RTL is
 
 ***
 
+## References
+
+**Also called:**
+
+* RTL: the short form, used in code as the value `rtl`. [W3C](https://www.w3.org/International/questions/qa-html-dir) gives both the short form and the full name
+
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component property](../../design-terms/design-systems/component-property.md) · [Cyrillic script](cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Spacing](../../design-terms/design-tokens/spacing.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (2)</summary>
+
+* [Script](script.md): Arabic and Hebrew are not the only scripts that run right to left. Adlam, N'Ko, Syriac and Thaana do as well
+* [Text direction](text-direction.md): the script rule that says which way text runs. On the web, right to left has to be set in the code, because it is never the default
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (5)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left, and its letters join. The direction can be correct while the letters still stand apart, so check both
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and web addresses in the code, so that they cannot change the order of the text around them
+* [Hebrew script](hebrew-script.md): runs right to left, but its numbers run left to right. Test a line with a price or a date in it, not just words
+* [Left-to-right](left-to-right.md): some things keep this direction in a right-to-left layout, such as a brand name in the Latin script and the controls of a media player
+* [Spacing](../../design-terms/design-tokens/spacing.md): space added to the left of a word ends up on the wrong side in a right-to-left page. Name the sides start and end, and it moves with the text
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): supporting right to left is more than turning the text around. Alignment, spacing and the icons that show direction have to be mirrored too
+* [Language](../linguistics/language.md): naming the language in the code, such as Arabic, does not make the text run right to left. Developers have to set the direction as well
+
+</details>
+
+<details>
+
+<summary>Backlinks: 43 pages that link to Right-to-left</summary>
+
+**Writing systems & script terms (28):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Script rules](script-rules.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+
+**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (2):** [Baseline](../../design-terms/typography/baseline.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md)
+
+**Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
+
+**Design systems (2):** [Component property](../../design-terms/design-systems/component-property.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (1):** [OpenType](../../programming-terms/fonts/opentype.md)
+
+**Internationalization & localization terms (5):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [dir (MDN HTML global attribute)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir)
 * Foundations: [Structural markup and right-to-left text in HTML (W3C)](https://www.w3.org/International/questions/qa-html-dir)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
-### Sources
+## Cited sources
 
 1. "It is essential to support languages that use right-to-left scripts such as Adlam, Arabic, Hebrew, N'Ko, Syriac, and Thaana." ... "Even if the language declaration has a script subtag it won't affect the directionality of the text in the user agent. You must always declare the directionality using the dir attribute." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)

@@ -62,16 +62,83 @@ On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Descender](../../design-terms/typography/descender.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](devanagari.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tibetan script](tibetan-script.md) · [Typography](../../terms/typography.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (5)</summary>
+
+* [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. Software lines up mixed text on the bottom one by default, even when one of the scripts hangs from the top
+* [Script](script.md): a set of symbols, marks and rules for writing. Whether it hangs is decided script by script, so do not guess from a related one
+* [Script rules](script-rules.md): say how the symbols of a script behave. The baseline is one of them, and getting it right does not mean the text is shaped or wrapped correctly
+* [Shirorekha](shirorekha.md): the line you can see along the top of a word in scripts such as Devanagari. It is part of the letters, while the hanging baseline is invisible and is there to line text up
+* [Symbol](symbol.md): one visual element of a script. When symbols hang from the top, do not centre text in a button by using the proportions of Latin
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (8)</summary>
+
+* [Bengali-Assamese script](bengali-assamese.md): hangs from a bar at the top that joins the letters, as in বাংলা. Added letter spacing can break that bar
+* [Brahmic scripts](brahmic-scripts.md): a family of related scripts that do not all share this. Devanagari hangs and Tamil does not, so check each member of the family
+* [Devanagari script](devanagari.md): hangs from the line at the top, as in नमस्ते. Check the alignment at the top of the word as well as at the bottom
+* [Language](../linguistics/language.md): the baseline belongs to the script. Alignment you have tested for Hindi can be used again for Marathi and Nepali, but their marks still need a check
+* [Latin script](latin-script.md): sits on a bottom baseline. Beside a script that hangs, the tops of the two do not line up, so check labels that mix them
+* [Orthography](orthography.md): the rules one language has for using a script. Check them after the script rules, because good alignment says nothing about spelling or punctuation
+* [Tamil script](tamil-script.md): sits on a bottom baseline, like Latin, although it is related to Devanagari. Do not copy alignment settings from one to the other
+* [Tibetan script](tibetan-script.md): hangs from a strong top edge, as in བོད་ཡིག. When sizes are mixed in a line, the tops of the letters should be at the same height
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (5)</summary>
+
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Marks in a script that hangs can go higher, so a Latin ascender is a poor guide to the space needed
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the bottom baseline, such as the tail of `g`. The marks below a script that hangs can drop further
+* [Design token](../../design-terms/design-token.md): saves one design decision, such as a line height. A single value for all scripts may not fit, so let it change for each script
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Scripts that hang usually need more than Latin, so test with words that have marks above and below
+* [Mark](mark.md): a symbol that is added to another symbol. Marks can sit above the top line, so the hanging baseline is not the highest point of the text
+
+</details>
+
+<details>
+
+<summary>To show it on screen: what does it need to look right? (3)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Devanagari, type a whole word and check that the top line runs across it, with no unexpected breaks
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. In Devanagari the top line is part of the letter shapes, so a font can have every letter and still have a line that does not connect
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Text can be lined up correctly and still be shaped wrongly, so check both
+
+</details>
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Hanging baseline</summary>
+
+**Writing systems & script terms (6):** [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Devanagari script](devanagari.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tibetan script](tibetan-script.md)
+
+**Typography (4):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [CSS Inline Layout Module Level 3: baseline values (W3C)](https://www.w3.org/TR/css-inline-3/)
 * Foundations: [Indic Layout Requirements (W3C)](https://www.w3.org/TR/ilreq/)
 
-### Sources
+## Cited sources
 
 1. "Glyphs 'hang' from a top bar (shiroreka) that runs across a word, and which can sometimes be treated as a baseline." - Devanagari Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
 2. "The hanging baseline is based on the top bar that joins the letters." - Bengali/Bangla Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/beng/bn.html](https://r12a.github.io/scripts/beng/bn.html)

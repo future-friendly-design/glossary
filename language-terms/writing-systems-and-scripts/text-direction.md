@@ -115,17 +115,131 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 ***
 
+## References
+
+**Also called:**
+
+* Directionality: a more technical word for which way text runs. [W3C](https://www.w3.org/International/questions/qa-html-dir) uses it when it explains how to set the direction of a web page
+* Writing direction: the name in the [Unicode glossary](https://www.unicode.org/glossary/#writing_direction)
+
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Character](../../programming-terms/text-in-software/character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [CJK](cjk.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](../../design-terms/component.md) · [Cyrillic script](cyrillic.md) · [Design element](../../design-terms/design-systems/design-element.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Font](../../programming-terms/fonts/font.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Latin script](latin-script.md) · [Leading](../../design-terms/typography/leading.md) · [Left-to-right](left-to-right.md) · [Line height](../../design-terms/typography/line-height.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Sign language](../linguistics/sign-language.md) · [Spacing](../../design-terms/design-tokens/spacing.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tategaki](tategaki.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (7)</summary>
+
+* [Left-to-right](left-to-right.md): the direction the web uses when none is set. It is easy to build a layout that works only this way without noticing
+* [Right-to-left](right-to-left.md): mirrors the whole layout, not just the text. On the web a developer has to set it, because naming the language is not enough
+* [Script](script.md): the direction comes from the script, not the language. Punjabi is written left to right in one script and right to left in another
+* [Script rules](script-rules.md): say how the symbols of a script behave. Text direction is one of these rules, so check the others before you call a script supported
+* [Symbol](symbol.md): one visual element of a script. Changing the direction changes the order you read the symbols in, and does not make them join or stack
+* [Tategaki](tategaki.md): the traditional Japanese form of vertical text. Digits and short Latin words follow their own rules inside it, so test with some in the text
+* [Vertical text](../../terms/vertical-text.md): runs from top to bottom in columns. Check which side the first column is on: Japanese starts at the right, and traditional Mongolian at the left
+
+</details>
+
+<details>
+
+<summary>To set the direction: which way does the text run, and what if two directions meet? (9)</summary>
+
+* [Arabic script](arabic-script.md): runs right to left, but an arrow for "next" has to flip and the play button of a media player does not. Decide icon by icon
+* [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate anything a user types, so that it cannot change the order of the text around it
+* [CJK](cjk.md): a name for Chinese, Japanese and Korean writing together. It usually runs in horizontal lines, but traditional text can need columns, so ask your readers
+* [Cyrillic script](cyrillic.md): runs left to right, like Latin. Serbian can be written in either script, and the layout does not have to change between them
+* [Devanagari script](devanagari.md): runs left to right, but do not treat it like Latin. Its symbols hang from a line at the top and need shaping to look right
+* [Greek script](greek-script.md): runs left to right and needs no special shaping, so a layout built for Latin text does not need a new direction for Greek
+* [Hebrew script](hebrew-script.md): runs right to left, but the numbers inside it run left to right. Test a line that has both
+* [Latin script](latin-script.md): runs left to right. A Latin-script product still needs a plan for direction if people can type names in other scripts
+* [Mongolian script (traditional)](mongolian-script.md): the traditional script runs down the page in columns. Many tools show it in horizontal lines instead, so check yours before you choose it
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (5)</summary>
+
+* [Joining](joining.md): a script rule about letters that connect. A page can run in the correct direction and still show Arabic letters standing apart
+* [Language](../linguistics/language.md): adding one that runs in a direction you support already is much less work than adding one that brings a new direction
+* [Orthography](orthography.md): the rules one language has for using a script. Two languages can share a direction and still need different punctuation or spelling
+* [Stacking script](stacking-script.md): arranges some symbols from top to bottom in a stack. This is not vertical text, because the line itself can still run horizontally
+* [Writing system](writing-system.md): a language can have more than one, so do not guess from where a person lives. Offer a setting to choose
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (4)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Vertical text needs vertical forms and spacing in the font, not only the horizontal ones
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Changing the direction does not add any, so Arabic text in a font made for Latin can show as empty boxes
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One drawn for Latin will not have Arabic, so a second direction often means choosing a second typeface
+* [Typography](../../terms/typography.md): the work of deciding how text looks. By default, left-to-right text lines up on the left and right-to-left text on the right, so check the alignment in each text style
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (3)</summary>
+
+* [Leading](../../design-terms/typography/leading.md): an older word for line spacing. Some people mean the whole step between lines and some mean only the gap, so say which when you set columns
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. In vertical text it decides how far apart the columns are, so check a value chosen for horizontal lines again
+* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. Name its sides start and end, or the space stays on the wrong side when the direction changes
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (3)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Letters have a direction of their own, but a comma or a space takes its place from the direction set for the text
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. It is a separate job from direction, so finishing one does not finish the other
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It gives the steps for ordering a line with two directions, and the software follows them
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
+
+* [Component](../../design-terms/component.md): a name such as `icon-right` stops being true when the direction changes. Use `icon-start` and `icon-end`, which are true in both
+* [Design element](../../design-terms/design-systems/design-element.md): a part that designers work with, such as an icon. List which icons flip with the direction and which do not, because it is not all of them
+* [Design system](../../design-terms/design-system.md): plan for a second direction early if you may ever need it. It touches typography, icons, components, page layouts and code
+
+</details>
+
+<details>
+
+<summary>Backlinks: 55 pages that link to Text direction</summary>
+
+**Writing systems & script terms (34):** [Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Tategaki](tategaki.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+
+**Language & linguistic terms (2):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md)
+
+**Typography (2):** [Baseline](../../design-terms/typography/baseline.md) · [Leading](../../design-terms/typography/leading.md)
+
+**Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
+
+**Design systems (3):** [Component](../../design-terms/component.md) · [Design element](../../design-terms/design-systems/design-element.md) · [Design system](../../design-terms/design-system.md)
+
+**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (5):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+**Browse by topic (2):** [Characters, encoding & text model](../../terms/characters-encoding.md) · [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [dir (MDN HTML global attribute)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir)
 * Foundations: [Structural markup and right-to-left text in HTML (W3C)](https://www.w3.org/International/questions/qa-html-dir)
 * Resource library: [Bidirectionality and RTL (Material Design 3)](https://m3.material.io/foundations/layout/bidirectionality-rtl)
 
-### Sources
+## Cited sources
 
 1. "Icons that communicate direction, like arrows, are mirrored" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
 2. "Note that not all images and icons should be mirrored. For example, common icons such as the fast-forward and rewind icons in media players, use the same orientation in both LTR and RTL layouts" - Mirroring (Microsoft Learn, Globalization) [https://learn.microsoft.com/en-us/globalization/fonts-layout/mirroring](https://learn.microsoft.com/en-us/globalization/fonts-layout/mirroring)

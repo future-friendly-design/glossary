@@ -198,9 +198,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 56 pages that link to Han characters script</summary>
+<summary>Backlinks: 43 pages that link to Han characters script</summary>
 
-**Writing systems & script terms (22):** [Bidirectional text](bidirectional-text.md) · [CJK](cjk.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Left-to-right](left-to-right.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Pictographic](pictographic.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (9):** [CJK](cjk.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
 
 **Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Phoneme](../linguistics/phoneme.md)
 

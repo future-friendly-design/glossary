@@ -179,9 +179,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 42 pages that link to Katakana script</summary>
+<summary>Backlinks: 30 pages that link to Katakana script</summary>
 
-**Writing systems & script terms (17):** [Bidirectional text](bidirectional-text.md) · [CJK](cjk.md) · [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (5):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

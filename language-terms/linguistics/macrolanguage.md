@@ -81,11 +81,11 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Macrolanguage</summary>
+<summary>Backlinks: 14 pages that link to Macrolanguage</summary>
 
 **Language & linguistic terms (5):** [Dialect](dialect.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md)
 
-**Writing systems & script terms (3):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Script](../writing-systems-and-scripts/script.md)
+**Writing systems & script terms (2):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
 
 **Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 

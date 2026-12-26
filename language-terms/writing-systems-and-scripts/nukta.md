@@ -44,15 +44,57 @@ A nukta (the word means "dot") is a small [combining mark](../../programming-ter
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Devanagari script](devanagari.md) · [Diacritic](diacritic.md) · [Language](../linguistics/language.md) · [Mark](mark.md) · [Matra](matra.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md) · [Script](script.md) · [Symbol](symbol.md) · [Virama](virama.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (4)</summary>
+
+* [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a symbol. A nukta does this too, because it changes the sound of a consonant
+* [Mark](mark.md): a symbol that changes or goes with another symbol. A nukta is a dot-shaped mark that sits below a consonant
+* [Matra](matra.md): a mark that writes a vowel. Like a nukta, a matra attaches to a consonant, but a nukta changes the consonant's own sound
+* [Virama](virama.md): a mark that cancels the vowel built into a consonant. A nukta does not do that: `क़` is "qa", and still has its vowel
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (4)</summary>
+
+* [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. A nukta lets an abugida such as Devanagari write extra sounds
+* [Brahmic scripts](brahmic-scripts.md): a family of related scripts of South and Southeast Asia. Many of the Indic ones use a nukta, but check each script, because the family differs
+* [Devanagari script](devanagari.md): one of the scripts that use a nukta, as in `क़` (qa). Its font needs instructions for the nukta as well as shapes for the letters
+* [Language](../linguistics/language.md): a system of words and grammar that a community uses. Many of the sounds written with a nukta were borrowed from other languages
+
+</details>
+
+<details>
+
+<summary>To store and search text: how is it saved, and will it match? (3)</summary>
+
+* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. A nukta can be stored this way, right after its consonant
+* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form, so that a word stored with a separate nukta matches the same word stored with precomposed characters
+* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with the mark already built in. A consonant with a nukta can often be stored this way, or as two characters
+
+</details>
+
+<details>
+
+<summary>Backlinks: 5 pages that link to Nukta</summary>
+
+**Writing systems & script terms (2):** [Devanagari script](devanagari.md) · [Mark](mark.md)
+
+**Text encoding & character terms (3):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Nuqta (Wikipedia)](https://en.wikipedia.org/wiki/Nuqta)
 
-### Sources
+## Cited sources
 
 1. "Many precomposed characters using a nukta diacritic in the Bangla/Bengali, Devanagari, Gurmukhi, or Odia/Oriya scripts, mostly consisting of additions to the core set of letters for those scripts." - Unicode Standard Annex #15: Unicode Normalization Forms [https://www.unicode.org/reports/tr15/](https://www.unicode.org/reports/tr15/)
 2. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence." - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)

@@ -52,14 +52,50 @@ Assuming a picture is universally understood. Pictographic legibility is cultura
 
 ***
 
+## References
+
+**Also called:**
+
+* Pictogram: the word for one pictographic symbol. The [Unicode glossary](https://www.unicode.org/glossary/#pictograph) gives it as another word for "pictograph"
+* Pictograph: the main word in the [Unicode glossary](https://www.unicode.org/glossary/#pictograph) for a symbol that looks like the thing it stands for
+
 ### Related terms and mentions
 
-[Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Language](../linguistics/language.md) · [Logographic](logographic.md) · [Script](script.md) · [Symbol](symbol.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (5)</summary>
+
+* [Ideographic](ideographic.md): describes a symbol that stands for an idea in a more abstract way, such as `♻` for recycling. A pictographic symbol looks like the thing it stands for
+* [Logographic](logographic.md): the type of script whose symbols stand for words of a language. Do not call Chinese characters pictograms, because each one stands for a word
+* [Script](script.md): a set of symbols, marks and rules for writing. "Pictographic" is listed among the types, but pictures came before full writing
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Its example of a pictographic symbol is `✈`, for an airplane
+* [Writing system](writing-system.md): the symbols and rules for writing one language. Not everything has a picture, so icons alone cannot replace text
+
+</details>
+
+<details>
+
+<summary>To make text readable for everyone: what do readers need? (2)</summary>
+
+* [Language](../linguistics/language.md): a system of words and grammar. An icon is not automatically understood in every language, so keep a text label beside it
+* [Symbol](symbol.md): icons and the symbols that help people find their way are modern pictograms. Test a new one with the people who will use it, because its meaning can depend on their culture
+
+</details>
+
+<details>
+
+<summary>Backlinks: 4 pages that link to Pictographic</summary>
+
+**Writing systems & script terms (3):** [Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Script](script.md)
+
+**Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Pictogram (Wikipedia)](https://en.wikipedia.org/wiki/Pictogram)
 
-### Sources
+## Cited sources
 
 1. "Any symbol that denotes an object by means of a more or less conventional visual likeness" (the entry's example is ✈, an airplane) - Unicode Glossary: Pictograph [https://www.unicode.org/glossary/#pictograph](https://www.unicode.org/glossary/#pictograph)

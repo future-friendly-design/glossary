@@ -160,9 +160,9 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <details>
 
-<summary>Backlinks: 42 pages that link to CJK</summary>
+<summary>Backlinks: 36 pages that link to CJK</summary>
 
-**Writing systems & script terms (14):** [Featural script](featural-alphabet.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Orthography](orthography.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (8):** [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Script](script.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Typography (7):** [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 

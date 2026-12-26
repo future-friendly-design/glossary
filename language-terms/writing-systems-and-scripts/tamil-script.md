@@ -186,9 +186,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 38 pages that link to Tamil script</summary>
+<summary>Backlinks: 24 pages that link to Tamil script</summary>
 
-**Writing systems & script terms (17):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Hanging baseline](hanging-baseline.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Matra](matra.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (3):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

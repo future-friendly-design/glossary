@@ -88,11 +88,9 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Creole</summary>
+<summary>Backlinks: 10 pages that link to Creole</summary>
 
 **Language & linguistic terms (4):** [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Pidgin](pidgin.md)
-
-**Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
 
 **Design systems (2):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Design system](../../design-terms/design-system.md)
 

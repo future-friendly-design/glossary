@@ -190,9 +190,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 36 pages that link to Canadian Aboriginal Syllabics script</summary>
+<summary>Backlinks: 25 pages that link to Canadian Aboriginal Syllabics script</summary>
 
-**Writing systems & script terms (13):** [Abugida](abugida.md) · [Bidirectional text](bidirectional-text.md) · [Featural script](featural-alphabet.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (2):** [Featural script](featural-alphabet.md) · [Syllabary](syllabary.md)
 
 **Language & linguistic terms (2):** [Language](../linguistics/language.md) · [Macrolanguage](../linguistics/macrolanguage.md)
 

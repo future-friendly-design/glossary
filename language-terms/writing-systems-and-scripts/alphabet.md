@@ -67,15 +67,75 @@ Check the whole [writing system](writing-system.md), not just the fact that it i
 
 ***
 
+## References
+
 ### Related terms and mentions
 
-[Abjad](abjad.md) · [Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Cyrillic script](cyrillic.md) · [Diacritic](diacritic.md) · [Featural script](featural-alphabet.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Georgian script](georgian-script.md) · [Greek script](greek-script.md) · [Hangul script](hangul.md) · [Ideographic](ideographic.md) · [Language](../linguistics/language.md) · [Latin script](latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Logographic](logographic.md) · [Mark](mark.md) · [Mongolian script](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (15)</summary>
+
+* [Abjad](abjad.md): a type of script that has letters for the consonants and usually leaves short vowels out. An alphabet has letters for both
+* [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel, and marks can change it. In an alphabet, each vowel has its own letter
+* [Arabic script](arabic-script.md): an abjad when it writes Arabic. In Kashmiri and Uyghur every vowel is written, so there it works as an alphabet: the label depends on the language
+* [Armenian script](armenian-script.md): an alphabet with capitals and its own punctuation. A font that looks complete may have no Armenian letters at all, so check
+* [Cyrillic script](cyrillic.md): an alphabet where some letters look the same as Latin ones, such as `а` and `a`, but are different characters. Russian, Serbian and Bulgarian also need different shapes for some letters
+* [Featural script](featural-alphabet.md): a type of script where related sounds have related shapes. In an ordinary alphabet, the shape of a letter is not based on its sound
+* [Georgian script (Mkhedruli)](georgian-script.md): an alphabet with no capital at the start of a word or a sentence. Styling text as uppercase can swap in a different set of letters, so test it
+* [Greek script](greek-script.md): an alphabet with accented vowels. Check that the font has those and not only the plain letters
+* [Latin script](latin-script.md): an alphabet, and the one many tools expect. Its capitals, spacing and direction are not true for every alphabet
+* [Mongolian script (traditional)](mongolian-script.md): an alphabet that runs from top to bottom, with letters that join. A layout made for horizontal lines cannot be reused for it
+* [Ol Chiki script](ol-chiki.md): an alphabet used to write Santali, with no capitals. Santali is written in other scripts too, so ask which one the community uses
+* [Script](script.md): a set of symbols, marks and rules for writing. An alphabet is one type of script, so do not plan as if every script has one letter for each sound
+* [Syllabary](syllabary.md): a type of script with one symbol for a whole syllable. An alphabet writes the same syllable with separate consonant and vowel letters
+* [Wancho script](wancho-script.md): an alphabet where tone marks sit on the vowels. Check that the font can place those marks, not only that it has the letters
+* [Warang Citi script](warang-citi.md): an alphabet with capital and small letters, which is unusual for scripts of its region. Check that the font has both
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (4)</summary>
+
+* [Language](../linguistics/language.md): a new language that uses the same alphabet may need little work on the fonts, but its longer words can still break a layout with fixed widths
+* [Orthography](orthography.md): the rules one language has for using a script. German gives every noun a capital and English does not, with the same alphabet
+* [Script rules](script-rules.md): say how the symbols of a script behave. Look here for what the word "alphabet" does not tell you, such as direction and capitals
+* [Writing system](writing-system.md): a script together with the orthography of one language. Check all of it before you choose a layout, because "alphabet" describes only one part
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (4)</summary>
+
+* [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a letter. A language can add many to an alphabet, as in the Vietnamese `ế`
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. "Supports Latin" is not enough: check every language you support, because each can add letters
+* [Mark](mark.md): a symbol that is added to another symbol. Marks can be cut off when the line height was chosen for plain letters, so test letters that carry them
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One drawn for one alphabet may have nothing for another, so choose one for each script you support
+
+</details>
+
+<details>
+
+<summary>Backlinks: 26 pages that link to Alphabet</summary>
+
+**Writing systems & script terms (21):** [Abjad](abjad.md) · [Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Featural script](featural-alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Hangul script](hangul.md) · [Ideographic](ideographic.md) · [Latin script](latin-script.md) · [Logographic](logographic.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
+
+**Typography (1):** [Letter spacing](../../design-terms/typography/letter-spacing.md)
+
+**Font terms (2):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (1):** [Collation](../../programming-terms/internationalization-and-localization/collation.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Unicode Glossary: Alphabet](https://www.unicode.org/glossary/#alphabet)
 
-### Sources
+## Cited sources
 
 1. "A writing system that consists of letters for the writing of both consonants and vowels is called an alphabet." - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)
 2. "An abjad is a writing system in which consonant sounds are written but short vowel sounds are typically omitted. The main letters are all consonants (or long vowels)" - The Unicode Standard, Version 18.0, Chapter 6: Writing Systems and Punctuation [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/)

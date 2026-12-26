@@ -186,9 +186,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 35 pages that link to Warang Citi script</summary>
+<summary>Backlinks: 24 pages that link to Warang Citi script</summary>
 
-**Writing systems & script terms (14):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Conjunct](conjunct.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Wancho script](wancho-script.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (3):** [Alphabet](alphabet.md) · [Ol Chiki script](ol-chiki.md) · [Wancho script](wancho-script.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

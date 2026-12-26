@@ -83,11 +83,9 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Pidgin</summary>
+<summary>Backlinks: 12 pages that link to Pidgin</summary>
 
 **Language & linguistic terms (5):** [Creole](creole.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Sign language](sign-language.md)
-
-**Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
 
 **Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 

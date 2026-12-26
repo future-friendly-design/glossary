@@ -179,9 +179,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 36 pages that link to Wancho script</summary>
+<summary>Backlinks: 25 pages that link to Wancho script</summary>
 
-**Writing systems & script terms (14):** [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Tone mark](tone-mark.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (3):** [Alphabet](alphabet.md) · [Ol Chiki script](ol-chiki.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (2):** [Language](../linguistics/language.md) · [SILICON](../linguistics/silicon.md)
 

@@ -95,16 +95,105 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 
 ***
 
+## References
+
+**Also called:**
+
+* Cursive joining: a longer name, used by [Unicode](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/) for how Arabic letters connect
+
 ### Related terms and mentions
 
-[Arabic script](arabic-script.md) · [Character](../../programming-terms/text-in-software/character.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Design system](../../design-terms/design-system.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Han characters script](han-characters.md) · [Handoff](../../design-terms/design-systems/handoff.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Language](../linguistics/language.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Mongolian script (traditional)](mongolian-script.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Orthography](orthography.md) · [Reph](reph.md) · [Script](script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](script-rules.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Stacking script](stacking-script.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) · [Tracking](../../design-terms/typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md) · [Writing systems & scripts](./)
+<details>
 
-### Further reading
+<summary>To see where it fits: what is it part of, and what kinds are there? (4)</summary>
+
+* [Ligature](../../programming-terms/fonts/ligature.md): one shape that stands for two or more characters. In English it is a style you can switch off, but joining is needed for the word to be readable
+* [Script](script.md): a set of symbols, marks and rules for writing. Arabic is not the only one that joins: Syriac, N'Ko and Adlam do as well
+* [Script rules](script-rules.md): say how the symbols of a script behave. A script usually has several, so a script that joins can have a direction to plan for too
+* [Symbol](symbol.md): one visual element of a script. Not every symbol joins on both sides, so a gap inside a word is not always a mistake
+
+</details>
+
+<details>
+
+<summary>To support more languages and scripts: what changes when you add one? (6)</summary>
+
+* [Arabic script](arabic-script.md): most of its letters join, as in كتب. If you see the same three letters standing apart, the text has not been shaped correctly
+* [Language](../linguistics/language.md): the rule comes from the script, so Persian and Urdu need joining as much as Arabic does. Test a real word in each
+* [Mongolian script (traditional)](mongolian-script.md): the letters of the traditional script join like Arabic ones. Its font needs the joined forms, so check a whole word before you choose it
+* [Orthography](orthography.md): the rules one language has for using a script. Letters that join correctly do not prove that the spelling and punctuation are right for the language
+* [Vertical text](../../terms/vertical-text.md): text that runs from top to bottom in columns. Traditional Mongolian joins its letters this way, so a tool needs to support both joining and columns
+* [Writing system](writing-system.md): a script together with the orthography of one language. If its script joins, that affects your fonts, your design tools and your code
+
+</details>
+
+<details>
+
+<summary>To store and show the text: how is it saved, and what happens before it appears? (3)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The stored letters stay the same when they join, so broken joining is not fixed by typing the word again
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): the name some tools use for this kind of shaping. In an office tool such as LibreOffice, look for a setting with this name
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When letters stand apart, first check whether the tool does this step
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have everything the script needs? (5)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. It needs the instructions for joining as well as the letters, and with a font that lacks them, the letters can stand apart
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A list of characters looks complete even when joining is missing, so test with a word, not a table of letters
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. One letter can need up to four: alone, start, middle and end
+* [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The name says how the file is arranged, and does not promise that the joined forms are inside
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Check for joined forms before you commit to one, because a typeface drawn for Latin has none for Arabic
+
+</details>
+
+<details>
+
+<summary>To space the text well: will one value work for every language? (3)</summary>
+
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): the setting that adds space between characters. Keep it at zero for a joining script, even in headings and labels where Latin has some
+* [Tracking](../../design-terms/typography/tracking.md): the typographer's word for spacing out a whole piece of text. Arabic is stretched by making the connections longer, which is a different thing
+* [Typography](../../terms/typography.md): the work of deciding how text looks. A text style made for Latin capitals often has added space, so do not reuse it for a joining script
+
+</details>
+
+<details>
+
+<summary>To save your decisions: where do they go, so that others can use them? (2)</summary>
+
+* [Design system](../../design-terms/design-system.md): letter spacing cannot be one value for every language. Set it for each script, so that a joining script stays at zero
+* [Handoff](../../design-terms/design-systems/handoff.md): when a design goes to the people who will build it. Test joined words before this point, because a design tool and a browser can show different results
+
+</details>
+
+<details>
+
+<summary>Backlinks: 30 pages that link to Joining</summary>
+
+**Writing systems & script terms (11):** [Arabic script](arabic-script.md) · [Han characters script](han-characters.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Mongolian script (traditional)](mongolian-script.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
+
+**Typography (3):** [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
+
+**Design systems (2):** [Design system](../../design-terms/design-system.md) · [Handoff](../../design-terms/design-systems/handoff.md)
+
+**Font terms (9):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [ArabicShaping.txt (Unicode Character Database)](https://www.unicode.org/Public/UCD/latest/ucd/ArabicShaping.txt)
 * Foundations: [Internationalization (W3C)](https://www.w3.org/International/)
 
-### Sources
+## Cited sources
 
 1. "Some written languages should not have any letter spacing applied. For instance, languages that use the Arabic script expect connected letters to remain visually connected" ... "Applying letter spacing may lead to the text looking broken." - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
 2. "The contextual analysis engine determines the correct contextual form the character should take, based on the character before and after it. The contextual shape maps to an OTL feature for that form (isol, init, medi, fina)." - Developing OpenType Fonts for Arabic Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/arabic](https://learn.microsoft.com/en-us/typography/script-development/arabic)

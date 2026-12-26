@@ -181,9 +181,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 44 pages that link to Greek script</summary>
+<summary>Backlinks: 35 pages that link to Greek script</summary>
 
-**Writing systems & script terms (15):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Bidirectional text](bidirectional-text.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Latin script](latin-script.md) · [Text direction](text-direction.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
