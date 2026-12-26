@@ -10,7 +10,7 @@ When you are also rewriting the text above it, finish and check that first, beca
 ## Before you start
 
 - A cluster is one section of `SUMMARY.md`. Check that no open pull request edits the same pages.
-- **Writing systems & script terms is Sam's own writing.** Do not convert those pages, and do not run a script that writes to them, until she has seen the change. This includes adding a link there.
+- **Writing systems & script terms is Sam's own writing.** Do not convert those pages, and do not run a script that writes to them, until she has seen the change. This includes adding a link on one of them. Linking to them from your pages is fine.
 - Work in your own worktree, on a new branch from the newest `origin/main`. Run every command from its root.
 - The scripts need the packages in `scripts/requirements.txt`. [CONTRIBUTING.md, "Check your work"](../CONTRIBUTING.md#check-your-work) has the two lines to run.
 - Run `python3 scripts/check_glossary.py`. It has to say 0 problems before you begin.
@@ -22,7 +22,7 @@ When you are also rewriting the text above it, finish and check that first, beca
 
 ## For each page
 
-3. **Read the page in full.** List the terms from four places: links above the `***`, links in tables, the old "Related terms and mentions" (its groups or its one line), and `contrasts_with`.
+3. **Read the page in full.** List the terms from four places: links above the `***`, links in tables, the old "Related terms and mentions" (its groups or its one line), and the `related` and `contrasts_with` fields.
 4. **Sort the list.** Take the first row that fits:
 
    | The term | Where it goes |
@@ -31,19 +31,20 @@ When you are also rewriting the text above it, finish and check that first, beca
    | The page names it only to say that it means something else | Nowhere, when it links here: the Backlinks have it. When it does not link here, a group, with that difference as the reason |
    | The text or a table links it | A group |
    | A reader would open it next, to answer a real question about this term | A group, even when the text does not link it |
-   | It was only in the old list, and links here | Nowhere. The script puts it in the Backlinks |
-   | It was only in the old list, and does not link here | Drop it, and name it in the pull request |
+   | It was only in the old list or `related`, and links here | Nowhere. The script puts it in the Backlinks |
+   | It was only in the old list or `related`, and does not link here | Drop it, and name it in the pull request |
 
    "Links here" means a link in the other page's text, its tables or its list, an old list included. To see which pages do, run `git grep -l "/SLUG.md\|(SLUG.md" -- '*-terms/*.md' 'terms/*.md'` with the slug of your page.
 
-5. **Write the groups and the reasons,** as [every-page.md](entry-templates/every-page.md#related-terms-and-mentions) says. Open every term's page for its reason. When it says nothing about your term, use your own page's text. Put the terms A to Z inside each group.
-6. **Write "Also called"** from `aliases`, `tool_names`, and the old section when there is one. Each name needs a link to somebody who uses it, and you have to open that page and see the name there. A page that the entry already cites will do. A name with no such page stays in `aliases` only. A name that the Definition explains still gets its line.
-7. **Rename and move,** although CONTRIBUTING.md tells other people to leave the older headings. The order is `***`, then `## References`, Parent, Also called, `### Related terms and mentions`, `### Further learning`, `## Cited sources`. Take out the line that links the section's landing page. Take out the old Backlinks block too, if there is one; step 9 writes it again.
+5. **Write the groups and the reasons,** as [every-page.md](entry-templates/every-page.md#related-terms-and-mentions) says. Open every term's page for its reason. When it says nothing about your term, use your own page's text. Put the terms A to Z inside each group. An old group's goal and question can stay when they still fit. The line that introduced the old groups goes.
+   A reason repeats what the page or the term's page already says, so it has no source number. A new fact belongs in the text above, with its source.
+6. **Write "Also called"** from `aliases`, `tool_names`, and the old section when there is one. Each name needs a link to somebody who uses it, and you have to open that page and see the name there. A page that the entry already cites will do. A name with no such page stays in `aliases` only. A name that the Definition explains still gets its line. When two groups use one name in different ways, say so in that line and link both.
+7. **Rename and move,** although CONTRIBUTING.md tells other people to leave the older headings. `### Further reading` becomes `### Further learning`, `### Sources` becomes `## Cited sources`, and the heading `### Also called` becomes the line. The order is `***`, then `## References`, Parent, Also called, `### Related terms and mentions`, `### Further learning`, `## Cited sources`. Take out the line that links the section's landing page. Take out the old Backlinks block too, if there is one; step 9 writes it again.
 8. **Check the source numbers** when anything with a number moved. They go up in reading order, and each claim still has its own source's words.
 
 ## Then the whole cluster again
 
-9. **Write the Backlinks after every page is converted,** because an old list counts as links until it is gone. Run `python3 scripts/backlinks.py PAGE PAGE ...` with every page of the cluster, then `python3 scripts/backlinks.py --all`, because pages converted earlier may have gained or lost a link. It writes only Backlinks blocks. Counts often go down.
+9. **Write the Backlinks after every page is converted,** because an old list counts as links until it is gone. Run `python3 scripts/backlinks.py PAGE PAGE ...` with every page of the cluster, then `python3 scripts/backlinks.py --all`, which writes the block again on every page that already has one, because those pages may have gained or lost a link. It writes only Backlinks blocks. Counts often go down.
 10. **Update `keywords`** if you changed `aliases`: `python3 scripts/keywords.py PAGE ...`. Set `updated` to today on each page.
 11. **Run the checks,** and do what each line says until there are 0 problems:
 
@@ -59,10 +60,10 @@ When you are also rewriting the text above it, finish and check that first, beca
     python3 scripts/check_safety.py
     ```
 
-    `references.py` also prints reminders: a term the text links that is in no group. Decide each one on your own pages, and name the ones you left out in the pull request.
+    `references.py` also prints reminders: a term the text links that is in no group. Only a term that the page names to say that it means something else may stay out. Name those in the pull request.
     `check_glossary.py` may say how many links have no link back yet. Leave those, because converting the other page adds them.
 12. **Read the diff.** Outside the cluster, only Backlinks blocks have changed. Inside it, nothing above the `***` has changed, apart from source numbers and the fields named here.
-13. **Look at the relationships together.** `python3 scripts/relationships.py` writes `relationships.html`, a table you can filter in a browser. Look at your cluster under "From section", and at pairs where each page gives a reason for the other: the two have to agree.
+13. **Look at the relationships together.** `python3 scripts/relationships.py` writes `relationships.html`, a table you can filter in a browser, and the same rows in `relationships.csv`. Look at your cluster under "From section", and at pairs where each page gives a reason for the other: the two have to agree.
 14. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, does the term's page support it, and is it clear when read alone? It also says of each group: does the goal fit every term in it?
 15. **Test the groups.** Give a fresh agent only the labels, terms and reasons of a few pages, with about twelve situations a reader could be in, and ask which page it would open. A wrong choice shows a label that does not fit.
 16. **Update the state tables** in the [templates](entry-templates/README.md) for your kind of page.
@@ -75,5 +76,5 @@ If `main` has moved, merge it into your branch and run step 9's second command a
 | | |
 | --- | --- |
 | State | New on 2026-12-26 |
-| Tried on | [Measure](../design-terms/typography/measure.md), by a fresh agent on a scratch copy, 2026-12-26. It followed steps 1 to 12 and ended with 0 problems. It had to guess in seven places, and the steps above are the version after those fixes. The page itself is not converted |
+| Tried on | [Measure](../design-terms/typography/measure.md), from the oldest shape, and then [Autonym](../language-terms/linguistics/autonym.md), from the groups. Two fresh agents did it on scratch copies on 2026-12-26, one page each, and both ended with 0 problems. Neither page is converted yet. The steps above are the version after their questions, and nobody has done steps 14 to 17, or a whole cluster |
 | Decided by | The steps are Claude's. The layout is Sam's; see [record 0037](../adr-decisions/0037-the-references-part-of-a-page.md) |
