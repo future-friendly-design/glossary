@@ -48,7 +48,7 @@ That is why each round looks back as well as forward.
 
 ## The loop for every round of work
 
-Record [0031](../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md) has Sam's decision behind steps 2 to 4; how those steps are done is Claude's choice.
+Record [0031](../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md) has Sam's decision behind steps 2 to 4, including which related terms to look at; the rest of how they are done is Claude's choice.
 Running a test question before and after is proposed.
 
 1. **Ask.** Give the section's test question to a fresh agent that may use only the glossary. Note where it gets stuck.
@@ -100,7 +100,7 @@ A test question is a problem someone really has, in the words they would use.
 - Use a fresh agent that has not seen the work.
 - It may use only the glossary (the files in this repo, until the site is published), lists every page it opens, and cites a page for each point.
 - It lists anything it knew from elsewhere separately.
-- Compare the answer, whether the pages led there, and how many pages it took.
+- Compare the answer and whether the pages led there. If you compare page counts, count pages read in full and in part the same way each time.
 
 One run shows where things break. It is not a score.
 
@@ -114,7 +114,7 @@ One run shows where things break. It is not a score.
 Each run still opened more than 20 pages.
 The runs did not count pages read in part the same way, so compare whether the pages lead there, not the page counts.
 
-Still missing in all three runs: a page that starts from "my text is cut off", the height measurements stored in a font, a line height for one language followed from token to design tool to code, a way to choose a starting value, and a page about Vietnamese.
+Still missing after the third run: a page that starts from "my text is cut off", a page of its own for the height measurements stored in a font, a line height for one language followed from token to design tool to code, a way to choose a starting value, and a page about Vietnamese.
 
 ## Always true
 
