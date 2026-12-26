@@ -1,7 +1,10 @@
 # 0018. Every link between two entries goes both ways
 
 **Status:** Accepted
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
+
+> Revision note (2026-12-26): on a page with the newer shape, the link back is in its Backlinks block, which a script writes.
+> A link inside a Backlinks block is not itself a link that needs one back; see [0036](0036-groups-of-related-terms-and-a-backlinks-block.md).
 
 ### What we learned:
 When one entry links to another, the second lists the first under "Related terms and mentions".
@@ -23,4 +26,4 @@ Leave a word alone when it is used in another sense, such as "the leading edge".
 Landing pages are left out, because they list their section by design, and a topic overview does not have to list the pages that link to it.
 
 ### Documented in:
-`scripts/check_glossary.py`, which fails a pull request with a missing link back; AGENTS.md ("When you add an entry, update these too"); [0012](0012-check-new-entries-with-a-github-action.md).
+`scripts/check_glossary.py`, which fails a pull request with a missing link back; `scripts/backlinks.py`; AGENTS.md ("When you add an entry, update these too"); [0012](0012-check-new-entries-with-a-github-action.md).

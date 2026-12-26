@@ -42,6 +42,10 @@ Claude proposed these steps, and Sam decided on 2026-12-26 ("Ok, that sounds goo
 
 When a real alternative was turned down, write a decision record too.
 
+A check on GitHub reminds us when a changed page has a section its template does not list, or lacks one that every page needs.
+It never fails. It reads the table under "Headings, in order" in each file, so keep that table's form: each heading in backticks, and "Every one" for a section that every page needs.
+To see the reminders for every page, run `python3 scripts/check_templates.py`.
+
 When you write a brief for an agent, link the template and do not list its sections from memory.
 On 2026-12-26 a brief written from memory left out "Future friendly approach", which 78 pages use.
 

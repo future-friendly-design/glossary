@@ -70,6 +70,7 @@ One malformed file fails the entire sync, not just that page.
 - The landing page (`README.md`) of its section links to it.
 - The entry has its Definition, Related terms and mentions, Further reading and Sources sections. Its other sections are in the [template](maintainer-docs/entry-templates/README.md) for its kind of page.
 - Every entry it links to lists it under "Related terms and mentions", and it lists them.
+  When that entry has a Backlinks block, do not type the link: run `python3 scripts/backlinks.py PAGE`, which writes the block and nothing else. `--check` changes nothing.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
 - If the entry has `child_of`, it is one slug with an entry, and the parents do not loop.
 - If the entry has `contrasts_with`, each slug has an entry that lists this one back.

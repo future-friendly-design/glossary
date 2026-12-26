@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Prove that the Backlinks checks catch each mistake, and leave a good page alone.
+
+    python3 scripts/test_backlinks.py
+
+Each case that must fail has a partner that must pass: the same small site before the mistake was made.
+"""
+import contextlib
+import io
+import os
+import subprocess
+import sys
+import tempfile
+import unittest
+
+import backlinks
+import check_glossary
+
+SUMMARY = """# Table of contents
+
+* [Introduction](README.md)
+
+## Language
+
+* [Scripts](language-terms/scripts/README.md)
+  * [Script](language-terms/scripts/script.md)
+  * [Mark](language-terms/scripts/mark.md)
+
+## Design
+
+* [Type](design-terms/type/README.md)
+  * [Kerning](design-terms/type/kerning.md)
+  * [Leading](design-terms/type/leading.md)
+
+## Browse by topic
+
+* [Text](terms/text.md)
+"""
+S, M = "language-terms/scripts/script.md", "language-terms/scripts/mark.md"
+K, L, T = "design-terms/type/kerning.md", "design-terms/type/leading.md", "terms/text.md"
+
+
+def entry(slug, text, related):
+    return (f"---\nterm: {slug.capitalize()}\nslug: {slug}\n---\n\n# {slug.capitalize()}\n\n## Definition\n\n{text}\n\n***\n\n"
+            f"### Related terms and mentions\n\n{related}\n\n### Further reading\n\n* None\n\n### Sources\n\n1. None\n")
+
+
+GROUPS = "* **To mark it** (what is added?): [Mark](mark.md)\n\nThis page is part of [Scripts](./)."
+BLOCK = """<details>
+
+<summary>Backlinks: 3 pages that link to Script</summary>
+
+**Scripts (1):** [Mark](mark.md)
+
+**Type (1):** [Kerning](../../design-terms/type/kerning.md)
+
+**Browse by topic (1):** [Text](../../terms/text.md)
+
+</details>"""
+
+
+def site():
+    """Script has the newer shape. Its text links Leading in a table only. The others have the older shape."""
+    return {
+        "SUMMARY.md": SUMMARY,
+        "README.md": "The categories in this release:\n\n1. Scripts\n2. Type\n",
+        "language-terms/scripts/README.md": "# Scripts\n\n[Script](script.md) [Mark](mark.md)\n",
+        "design-terms/type/README.md": "# Type\n\n[Kerning](kerning.md) [Leading](leading.md)\n",
+        S: entry("script", "A script has a [mark](mark.md).\n\n| Affects | Read |\n| --- | --- |\n| Lines | [Kerning](../../design-terms/type/kerning.md) |",
+                 GROUPS + "\n\n" + BLOCK),
+        M: entry("mark", "Part of a [script](script.md).", "[Script](script.md) · [Scripts](./)"),
+        K: entry("kerning", "Space in a [script](../../language-terms/scripts/script.md).",
+                 "[Script](../../language-terms/scripts/script.md) · [Type](./)"),
+        L: entry("leading", "Space between lines.", "[Type](./)"),
+        T: "---\nterm: Text\nslug: text\nentry_type: overview\n---\n\n# Text\n\nSee [script](../language-terms/scripts/script.md).\n",
+    }
+
+
+def run(files, *command):
+    """(exit code, what was printed, the files after) for a command in a small repo that holds these files."""
+    with tempfile.TemporaryDirectory() as d:
+        for path, text in files.items():
+            os.makedirs(os.path.dirname(f"{d}/{path}") or d, exist_ok=True)
+            with open(f"{d}/{path}", "w", encoding="utf-8") as f:
+                f.write(text)
+        subprocess.run(["git", "init", "-q", d], check=True)
+        here, out, code, argv = os.getcwd(), io.StringIO(), 0, sys.argv
+        os.chdir(d)
+        try:
+            sys.argv = [command[0].__file__, *command[1:]]
+            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+                try:
+                    command[0].main()
+                except SystemExit as e:
+                    code = e.code
+                    if isinstance(code, str):
+                        print(code)
+            after = {}
+            for path in files:
+                with open(path, encoding="utf-8") as f:
+                    after[path] = f.read()
+        finally:
+            sys.argv = argv
+            os.chdir(here)
+        return code, out.getvalue(), after
+
+
+def change(old, new, path=S):
+    files = site()
+    assert files[path].count(old) == 1, (files[path].count(old), old)
+    files[path] = files[path].replace(old, new)
+    return files
+
+
+# (what is wrong, the files, words that the message must hold)
+BAD = [
+    ("a page is missing", change("**Scripts (1):** [Mark](mark.md)\n\n", ""), f"add {M} to its Backlinks"),
+    ("a page that does not link here", change("[Kerning](../../design-terms/type/kerning.md)\n\n**Browse",
+     "[Kerning](../../design-terms/type/kerning.md) · [Leading](../../design-terms/type/leading.md)\n\n**Browse"), f"take {L} out"),
+    ("a page listed twice", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (2):** [Mark](mark.md) · [Mark](mark.md)"), "more than once"),
+    ("the total is wrong", change("Backlinks: 3 pages", "Backlinks: 4 pages"), "say 4 pages, and list 3"),
+    ("a section's count is wrong", change("**Type (1):**", "**Type (2):**"), "say Type (2), and that line lists 1"),
+    ("a line without a section", change("**Type (1):** ", ""), "does not start with a section and a count"),
+    ("the block is never closed", change("</details>", ""), "not whole"),
+    ("the block is never opened", change("<details>\n", ""), "not whole"),
+    ("the summary is never closed", change("</summary>", ""), "not whole"),
+    ("a second block", change("</details>", "</details>\n\n<details></details>"), "not whole"),
+    ("the summary says something else", change("Backlinks: 3 pages that link to Script", "Backlinks"), "should read"),
+    ("text after the block", change("</details>", "</details>\n\nMore."), "last in"),
+    ("groups and no block", change(BLOCK, ""), "add its Backlinks"),
+    ("a link in the text that is on no list", change("A script has a [mark](mark.md).",
+     "A script has a [mark](mark.md) and [leading](../../design-terms/type/leading.md)."), f"add {L} to a group"),
+    ("a new link from an older page", change("Space between lines.", "Space in a [script](../../language-terms/scripts/script.md).", L),
+     f"add {L} to its Backlinks"),
+    ("an older page with a missing link back", change("[Script](script.md) · ", "", M), f"{M}: add {S} to"),
+]
+
+
+class Backlinks(unittest.TestCase):
+    def test_good_page_passes(self):
+        for module, *args in ([check_glossary], [backlinks, "--check"], [backlinks, "--check", S]):
+            code, out, after = run(site(), module, *args)
+            self.assertEqual(code, 0, out)
+            self.assertNotIn("PROBLEM", out)
+            self.assertEqual(after, site(), "a check must change nothing")
+
+    def test_each_mistake_fails(self):
+        for name, files, words in BAD:
+            with self.subTest(name):
+                code, out, _ = run(files, check_glossary)
+                self.assertEqual(code, 1, out)
+                self.assertIn(words, out)
+                code, out, _ = run(files, check_glossary, "--link-backs-warn")
+                self.assertEqual(code, 0, "on main these are reminders: " + out)
+
+    def test_table_link_needs_no_group(self):
+        files = change("| Lines | [Kerning](../../design-terms/type/kerning.md) |", "| Lines | [Leading](../../design-terms/type/leading.md) |")
+        files[L] = files[L].replace("[Type](./)", "[Script](../../language-terms/scripts/script.md) · [Type](./)")
+        code, out, _ = run(files, backlinks, S)
+        self.assertEqual(code, 0, out)
+        files = run(files, backlinks, S)[2]
+        code, out, _ = run(files, check_glossary)
+        self.assertEqual(code, 0, out)
+
+    def test_backlinks_do_not_keep_each_other(self):
+        """Mark and Script list each other only in their Backlinks, so neither is a backlink."""
+        files = site()
+        files[S] = files[S].replace("a [mark](mark.md)", "a mark").replace("* **To mark it** (what is added?): [Mark](mark.md)",
+                                                                       "* **To space it** (how?): [Kerning](../../design-terms/type/kerning.md)")
+        files[M] = entry("mark", "Part of a script.", "* **To space it** (how?): [Kerning](../../design-terms/type/kerning.md)\n\n"
+                         "<details>\n\n<summary>Backlinks: 1 page that links to Mark</summary>\n\n**Scripts (1):** [Script](script.md)\n\n</details>")
+        out = run(files, check_glossary)[1]
+        self.assertIn(f"{S}: take {M} out of its Backlinks", out)
+        self.assertIn(f"{M}: take {S} out of its Backlinks", out)
+
+    def test_write_repairs_only_the_block(self):
+        for name, files, _ in BAD[:6] + [BAD[12]]:
+            with self.subTest(name):
+                code, out, after = run(files, backlinks, S)
+                self.assertEqual((code, after[S]), (0, site()[S]), out)
+                self.assertEqual({p: t for p, t in after.items() if p != S}, {p: t for p, t in files.items() if p != S})
+
+    def test_write_twice_changes_nothing(self):
+        code, out, after = run(site(), backlinks, "--all")
+        self.assertEqual((code, after), (0, site()), out)
+        self.assertIn("0 changed", out)
+
+    def test_write_refuses(self):
+        for name, files, page, words in [
+            ("an older page", site(), M, "still one line"),
+            ("a broken block", BAD[6][1], S, "not whole"),
+            ("text after the block", BAD[11][1], S, "text after its Backlinks"),
+            ("a page that is not an entry", site(), "README.md", "not an entry"),
+        ]:
+            with self.subTest(name):
+                code, out, after = run(files, backlinks, page)
+                self.assertTrue(code, out)
+                self.assertIn(words, out)
+                self.assertEqual(after, files)
+
+    def test_spacing_from_gitbook_passes(self):
+        files = change("**Type (1):** [Kerning](../../design-terms/type/kerning.md)", "**Type (1):** [Kerning](../../design-terms/type/kerning.md)&#x20;")
+        self.assertEqual(run(files, check_glossary)[0], 0)
+
+    def test_renamed_section_is_only_a_note(self):
+        files = site()
+        files["SUMMARY.md"] = SUMMARY.replace("* [Type]", "* [Typography]")
+        code, out, _ = run(files, backlinks, "--check")
+        self.assertEqual(code, 0, out)
+        self.assertIn("note:", out)
+        self.assertIn("**Typography (1):**", run(files, backlinks, S)[2][S])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Tests for check_templates.py, on the real templates. Run from the repo root: python3 scripts/test_check_templates.py"""
+import os
+import unittest
+
+import check_templates as c
+
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+NAMES = ("standard-term", "one-script", "family-of-scripts", "own-subject", "typography-term", "linguistics-term")
+TEMPLATES = {n: c.read_template(c.read(f"{c.FOLDER}/{n}.md")) for n in NAMES}
+END = ["### Related terms and mentions", "### Further reading", "### Sources"]
+WHY = "### Why it matters in design systems"
+SCRIPT = ["## Definition", "### Thai script profile", "### Thai script rules and digital use considerations", "### In practice", *END]
+FOLDERS = {"standard-term": "programming-terms/fonts", "own-subject": "design-terms/design-tokens", "typography-term": "design-terms/typography",
+           "linguistics-term": "language-terms/linguistics", "one-script": "language-terms/writing-systems-and-scripts",
+           "family-of-scripts": "language-terms/writing-systems-and-scripts"}
+GOOD = {
+    "standard-term": ["## Definition", WHY, "### Examples", "### Also called", "### Common mistake", "### In practice", *END],
+    "own-subject": ["## Definition", WHY, "### How teams do it", "### Also called", "### Future friendly approach to names", *END],
+    "typography-term": ["## Definition", WHY, *END],
+    "linguistics-term": ["## Definition", WHY, "### Do and don't", "### Future friendly approach to dialects", *END],
+    "one-script": SCRIPT,
+    "family-of-scripts": ["## Definition", "### What unites the members", "### Members", "### In practice", *END],
+}
+
+
+def found(name, headings, top="term: X\nstatus: voice-passed"):
+    page = f"---\n{top}\n---\n\n# X\n\n" + "\n\ntext\n\n".join(headings) + "\n"
+    return "\n".join(c.reminders({f"{FOLDERS[name]}/x.md": page}, TEMPLATES))
+
+
+class Templates(unittest.TestCase):
+    def test_every_template_has_its_headings(self):
+        for name in NAMES:
+            self.assertGreaterEqual(sum(every for _, _, every in TEMPLATES[name]), 5, name)
+
+    def test_good_pages_are_quiet(self):
+        for name, headings in GOOD.items():
+            self.assertEqual(found(name, headings), "", name)
+
+    def test_a_section_the_template_does_not_list(self):
+        for name, headings in GOOD.items():
+            self.assertIn('has the section "### Tips"', found(name, [*headings, "### Tips"]), name)
+        self.assertIn("In practice", found("linguistics-term", [*GOOD["linguistics-term"], "### In practice"]))
+
+    def test_a_section_every_page_needs(self):
+        for name, headings in GOOD.items():
+            self.assertIn('has no "### Sources"', found(name, headings[:-1]), name)
+        self.assertIn("Future friendly approach", found("own-subject", ["## Definition", WHY, "### Also called", *END]))
+        self.assertIn("{Script} profile", found("one-script", [h for h in SCRIPT if "profile" not in h]))
+
+    def test_left_alone(self):
+        self.assertEqual(found("standard-term", ["## Key terms"], "entry_type: overview"), "")
+        self.assertEqual(found("own-subject", ["## Definition"], "summary: Entry in progress."), "")
+        self.assertIn("Sources", found("own-subject", ["## Definition"], "status: drafted"), "a new draft is compared")
+        self.assertEqual(found("standard-term", [*GOOD["standard-term"][:2], "#### A small heading", "```\n### In code\n```", *END]), "")
+        self.assertEqual(found("standard-term", ["## Definition", WHY + "&#x20;", *END]), "")
+
+
+if __name__ == "__main__":
+    unittest.main()

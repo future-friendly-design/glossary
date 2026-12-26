@@ -24,18 +24,22 @@ What it checks:
 - Every section in SUMMARY.md: named in README.md's list of categories, and the other way round.
 - Every link between two entries: the page that is linked lists the other one under
   "Related terms and mentions". A topic overview does not have to list the pages that link to it.
-  With --link-backs-warn these are printed but do not fail.
+  Links inside a page's Backlinks block are not counted, because that block only repeats links from other pages.
+- Every page with a Backlinks block (the newer shape of that section): the block is whole, lists every page
+  that links here and no other, has the right counts, and each term the text links is in a group, a table or
+  the Backlinks. scripts/backlinks.py writes the block.
+  With --link-backs-warn the problems with link-backs and Backlinks are printed but do not fail.
 """
 import argparse
-import os
 import posixpath
 import re
-import subprocess
 import sys
-import urllib.parse
 from collections import Counter
 
 import yaml
+
+import backlinks
+from pages import RELATED_SECTION, links_in, list_files, printable, without_code
 
 # Topic tags in use that have no entry of their own yet. Remove one when its entry is written.
 TAGS_WITHOUT_ENTRY = {"writing-systems-scripts", "shaping-layout", "language-linguistics", "i18n-engineering"}
@@ -46,8 +50,6 @@ NOT_ON_THE_SITE = ("adr-decisions/", "maintainer-docs/")
 # Placeholder pages, still to be written. Remove one when its entry is written.
 UNFINISHED = {"design-terms/design-tokens/pure-alias.md"}
 SECTIONS = ("## Definition", "### Related terms and mentions", "### Further reading", "### Sources")
-# The section's text, up to the next heading. GitBook can leave "&#x20;" or an <a> anchor after a heading.
-RELATED_SECTION = re.compile(r"^#{2,3} Related terms and mentions(?:[ \t]|&#x20;|<a\b.*?</a>)*$(.*?)(?=^#{1,6} |\Z)", re.M | re.S)
 
 
 class Loader(yaml.SafeLoader):
@@ -59,37 +61,6 @@ class Loader(yaml.SafeLoader):
         if twice:
             raise yaml.YAMLError(f"{', '.join(twice)} is written twice")
         return super().construct_mapping(node, deep)
-
-
-def list_files():
-    """Every file in the repo, new ones included, leaving out what git ignores."""
-    out = subprocess.run(["git", "ls-files", "-coz", "--exclude-standard"], capture_output=True)
-    if out.returncode:
-        sys.exit("git could not list the files: run this from the glossary repo root")
-    return {f for f in out.stdout.decode("utf-8").split("\0") if f and os.path.isfile(f)}
-
-
-def printable(line):
-    """One line of output. A pull request chooses its file names and text, and GitHub obeys some printed lines."""
-    return re.sub(r"[\x00-\x1f\x7f\x85\u2028\u2029]+", " ", line).replace("##[", "# #[")
-
-
-def without_code(text):
-    text = re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[ \t]*$", "", text, flags=re.S | re.M)
-    return re.sub(r"(`+)(?!`).*?(?<!`)\1(?!`)", "", text)
-
-
-def links_in(page, text):
-    """(link as written, path from the repo root) for each relative link on a page."""
-    found = re.findall(r"\]\(\s*(?:<([^>\n]+)>|([^\s)]+))", text)
-    found = [a or b for a, b in found]
-    found += [b for _, b in re.findall(r"\b(?:href|src|url)=([\"'])(.*?)\1", text)]
-    for link in found:
-        if re.match(r"[a-z][a-z0-9+.-]*:|//|#", link, re.I):
-            continue
-        target = urllib.parse.unquote(re.split(r"[?#]", link)[0])
-        path = posixpath.normpath(posixpath.join(posixpath.dirname(page), target))
-        yield link, "" if path == "." else path
 
 
 def as_list(value):
@@ -246,12 +217,16 @@ def check(files):
     for name in sorted(in_readme - in_nav):
         fails.append(f"README.md: {name!r} is not a section in SUMMARY.md")
 
-    # Links between entries go both ways
+    # Links between entries go both ways. A Backlinks block repeats links from other pages, so it holds none of its own
+    targets = {p: {path for _, path in links_in(p, backlinks.own_text(body[p]))} for p in entries}
+    newer = {p for p in entries if backlinks.is_newer(body[p])}
     related = {}
     for p in entries:
         m = RELATED_SECTION.search(body[p])
         if m:
             related[p] = {path for _, path in links_in(p, m[1])}
+            if p in newer:
+                related[p] |= {path for _, path in links_in(p, backlinks.tables(body[p]))}
         elif entries[p].get("entry_type") == "overview":
             related[p] = targets[p]  # a topic overview is itself a list of terms, with no such section
         elif any(p in targets[q] for q in entries if q != p) or targets[p] & entries.keys():
@@ -260,10 +235,15 @@ def check(files):
         for q in sorted(targets[p] & entries.keys() - {p}):
             if entries[q].get("entry_type") == "overview":
                 continue
-            if q in related and p not in related[q]:
+            if q in related and q not in newer and p not in related[q]:
                 link_backs.append(f"{q}: add {p} to \"Related terms and mentions\", because that page links here")
             if p in related and q not in related[p]:
-                link_backs.append(f"{p}: add {q} to its own \"Related terms and mentions\", because it links there")
+                link_backs.append(f"{p}: add {q} to {'a group in ' if p in newer else ''}its own "
+                                  "\"Related terms and mentions\", because it links there")
+    if newer:
+        site = backlinks.Site({p: body[p] for p in entries}, body.get("SUMMARY.md", ""))
+        for p in newer:
+            link_backs += site.problems(p)
 
     return fails, sorted(set(link_backs)), len(entries), len(pages)
 

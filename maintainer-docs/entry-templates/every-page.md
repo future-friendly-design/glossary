@@ -94,7 +94,7 @@ A `core` page is complete. Do not add sections only to make a page `deep`.
 ## Related terms and mentions
 
 There are two shapes while the pages are being changed, one cluster at a time.
-Both pass the checks.
+Both pass the checks. Do not mix them on one page.
 
 **The newer shape,** on [Language](../../language-terms/linguistics/language.md):
 
@@ -110,11 +110,11 @@ This page is part of [Name of the section](./).
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Language</summary>
+<summary>Backlinks: 3 pages that link to Language</summary>
 
-**Name of a section (8):** [Term](term.md) · [Term](term.md)
+**Name of a section (2):** [Term](term.md) · [Term](term.md)
 
-**Name of another section (4):** [Term](term.md)
+**Name of another section (1):** [Term](term.md)
 
 </details>
 ```
@@ -123,6 +123,8 @@ This page is part of [Name of the section](./).
 - Leave out a term that a table on the page already links, unless readers look for it in both places, as with Autonym on Language.
 - A person or an agent who has read the pages writes the groups. A term with no honest group is either missing from the page's text, or does not belong in the list.
 - Then comes the line that links the section's landing page.
+- **A script writes the Backlinks,** and nothing else: `python3 scripts/backlinks.py PAGE`. Never type them. They count links from other pages' text, tables and related terms, and never from another page's Backlinks ([record 0036](../../adr-decisions/0036-groups-of-related-terms-and-a-backlinks-block.md)).
+- A term that the page's text links has to be in a group, in a table or in the Backlinks. The check says which one is missing.
 - **Backlinks are closed.** One `<details>` block holds the count and one paragraph for each section of the site. GitBook does not list another expandable block among what can go inside one ([GitBook docs](https://gitbook.com/docs/create-content/blocks/expandable.md), read 2026-12-26).
 
 **The older shape,** on every other page: one line with every term the page mentions, its related terms and every page that links to it, in A to Z order, joined by " · ", with the section's landing page last.
