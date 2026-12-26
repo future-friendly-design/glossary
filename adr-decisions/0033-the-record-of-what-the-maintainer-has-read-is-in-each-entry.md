@@ -32,7 +32,8 @@ A date in the page can also show that the wording has changed since, which a tic
 The field's name is proposed, not decided: `maintainer_reviewed`, holding a date.
 
 **In place:** a pull request from a branch in this repo that adds or changes an entry says so in a third line of its description, "Maintainer review:".
-A new entry has to be on the reading list in Linear, and the check fails if the line does not say it is.
+A new entry has to be on the reading list in Linear, and the check prints a reminder if the line does not say it is.
+**Changed 2026-12-26:** for its first hour the check failed instead. Sam approves every pull request by hand, and a failed one had to be approved twice, so it no longer blocks anything.
 The line and the check are Claude's choice, after Sam asked how to be sure that agents working on new terms remember the list: the instruction to make one was already written down for agents, and seven new entries were still left off it.
 The check cannot see Linear, so it cannot tell whether the entry really is on the list.
 
