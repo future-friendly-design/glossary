@@ -66,3 +66,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0029. A naming convention is the full set of rules, and the words are the controlled vocabulary](0029-a-naming-convention-is-the-full-set-of-rules.md) (proposed)
 - [0030. Older entries are reread when new ones arrive](0030-older-entries-are-reread-when-new-ones-arrive.md)
 - [0031. Each round of work maps the relationships, at both ends](0031-each-round-maps-relationships-at-both-ends.md)
+- [0032. One page says why the glossary exists and how it works, for people and agents](0032-one-page-says-how-the-glossary-works.md)

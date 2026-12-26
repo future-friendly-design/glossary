@@ -4,6 +4,7 @@ This file is for contributors using an AI coding assistant (Claude Code or simil
 The human-facing guide is [CONTRIBUTING.md](CONTRIBUTING.md), and it is the source of truth for the entry format and how to propose or edit a term.
 Read it first.
 The notes below are the operational rules an agent most often gets wrong.
+Before you add, change or review an entry, also read [maintainer-docs/how-the-glossary-works.md](maintainer-docs/how-the-glossary-works.md): the goal, the steps for a round of work, the page shapes and the test question for each section.
 If you are using the glossary to answer a question, not editing it, the next section is all you need.
 
 ## How to look something up
