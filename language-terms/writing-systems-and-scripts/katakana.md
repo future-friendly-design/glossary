@@ -123,7 +123,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To choose a font: does it have everything the script needs? (9)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one that covers katakana, or readers whose device has none see empty boxes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one made for Japanese, or the Han characters beside your katakana can get Chinese shapes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Japanese puts katakana, hiragana and Han characters on one line, so choose a font that has all three
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check that yours can show the sound marks of katakana, not just the base symbols
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Katakana, hiragana and Han characters share a line, so their weights have to look even
@@ -157,7 +157,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (8)</summary>
 
 * [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside a Japanese sentence, so one line holds two directions
-* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Japanese around them
+* [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Japanese around it
 * [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction of horizontal Japanese text. Any tool with the right font can show katakana this way, but vertical text needs testing
 * [Right-to-left](right-to-left.md): the direction of Arabic and Hebrew. The columns of vertical Japanese text are ordered this way too, but each column is read from top to bottom

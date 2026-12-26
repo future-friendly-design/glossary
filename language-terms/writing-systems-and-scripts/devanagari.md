@@ -126,7 +126,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Hindi, the script is called देवनागरी
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses Devanagari
 * [Language](../linguistics/language.md): Devanagari is used to write many, such as Hindi, Marathi, Sanskrit and Nepali
-* [Language family](../linguistics/language-family.md): languages that share an origin. English and Hindi are in one family, but Hindi needs a font for Devanagari, so do not choose fonts by family
+* [Language family](../linguistics/language-family.md): languages that share an origin. English and Hindi are in one family, but Hindi needs a font for Devanagari, so do not choose fonts by language family
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With it, software can look up what is usual for Hindi or for Nepali, which share Devanagari
 * [Orthography](orthography.md): the rules one language has for using a script, so two languages that share Devanagari can have different rules
 * [Writing system](writing-system.md): a script together with the orthography of one language. Devanagari can be part of more than one

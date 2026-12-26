@@ -191,7 +191,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (3)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A letter brings its own direction, but a space or a comma follows the direction that is set for the text, so set it
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A letter brings its own direction. A space or a comma between two directions follows the direction that is set for the text, so set it
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. It is a separate job from direction, so finishing one does not finish the other
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It gives the steps for ordering a line with two directions, and the software follows them
 
