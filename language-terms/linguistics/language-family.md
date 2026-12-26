@@ -47,7 +47,7 @@ The map shows history, and not how a language is written. Hindi and Urdu are bot
 
 The family can help with translation. Translation software for a language with little data can improve when it also learns from a similar language that has more.<sup>11</sup> The same family is a natural place to look for such a language. The text on the screen still needs a check by somebody who uses the language.
 
-The family can also help to group a long list. [Glottolog](glottolog.md), a free online catalogue of languages, places each language in a family tree, so an archive or a library site can use those names in a filter, for people who study languages. In a language picker, people look for their own language. Some lists put a shared name first, such as "Kurdish (Sorani)",<sup>12</sup> so that related languages sit together.<sup>13</sup>
+The family can also help to group a long list. [Glottolog](glottolog.md), a free online catalogue of languages, places each language in a family tree, so an archive or a library site can let people who study languages filter by family. In a language picker, people look for their own language. Some lists put a shared name first, such as "Kurdish (Sorani)",<sup>12</sup> so that related languages sit together.<sup>13</sup>
 
 ### Do and don't
 
@@ -98,7 +98,7 @@ Look up the family and the script separately. The family tells you about the his
 
 * [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Urdu, among others. Urdu is in the same family as English, and its layout runs from right to left
 * [Cyrillic script](../writing-systems-and-scripts/cyrillic.md): used to write Russian, among others. Russian and English are in the same family, and one font may not cover both
-* [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi, among others. Hindi and Urdu are in the same family and need different fonts
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi, among others. Hindi and Urdu are in the same family and may need different fonts
 * [Han characters script](../writing-systems-and-scripts/han-characters.md): used in both Chinese and Japanese. The two languages are in different families, so a shared script does not prove that languages are related
 * [Latin script](../writing-systems-and-scripts/latin-script.md): used to write English and Spanish, among others. They may be able to share a font, but check the letters of each one
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Look it up separately from the family, because the family says nothing about what the screen has to show
