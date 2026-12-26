@@ -46,7 +46,7 @@ class Keywords(unittest.TestCase):
         self.assertEqual(k.wanted({"term": "Leading", "aliases": ["leading"]}, "l.md", taken), ["leading"], "its own name is not another entry's")
 
     def test_names_that_are_not_text(self):
-        for bad in ({"aliases": [False]}, {"aliases": ["a", None]}, {"tool_names": {"css": ["gap", None]}}):
+        for bad in ({"aliases": [False]}, {"aliases": ["a", None]}, {"tool_names": {"css": ["gap", None]}}, {"tool_names": {"figma": False}}):
             self.assertIn("quotes", k.problem("x.md", {"term": "X", **bad}))
         for good in ({"aliases": ["no"]}, {"tool_names": {"figma": None}}):
             self.assertNotIn("quotes", k.problem("x.md", {"term": "X", **good}) or "")

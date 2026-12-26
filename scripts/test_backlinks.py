@@ -256,7 +256,6 @@ class Backlinks(unittest.TestCase):
         groups = ("<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>\n\n"
                   "<details>\n\n<summary>To space it: how? (1)</summary>\n\n* [Kerning](../../design-terms/type/kerning.md): one pair\n\n</details>")
         good = change(GROUPS, groups)
-        good[S] = good[S].replace("### Further reading", "### Further learning").replace("### Sources", "## Cited sources")
         self.assertEqual(run(good, check_glossary)[0], 0, run(good, check_glossary)[1])
         self.assertEqual(run(good, backlinks, S)[2], good)
         stale = {**good, S: good[S].replace("Backlinks: 3", "Backlinks: 9")}
@@ -267,7 +266,7 @@ class Backlinks(unittest.TestCase):
             broken = {**good, S: good[S].replace(old, new, 1)}
             self.assertNotEqual(broken, good)
             self.assertIn("not whole", run(broken, check_glossary)[1], old)
-        self.assertIn('add the section \'## Cited sources\'', run({**good, S: good[S].replace("## Cited sources", "## Other")}, check_glossary)[1])
+        self.assertIn('add the section \'## Cited sources\'', run({**good, S: good[S].replace("### Sources", "## Other")}, check_glossary)[1])
 
     def test_closed_groups_and_no_page_that_links_here(self):
         """Such a page needs no Backlinks, and the check must not ask for any."""

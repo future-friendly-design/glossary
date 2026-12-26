@@ -97,6 +97,11 @@ BAD = [
     ("the old heading for the other names", change("**Also called:**", "### Also called"), '"### Also called" becomes'),
     ("the parts in another order", change("### Further learning\n\n* None\n\n## Cited sources", "## Cited sources\n\n* None\n\n### Further learning"), "in this order"),
     ("no *** before it", change("***\n\n", ""), "put the ***"),
+    ("the heading in small letters", change("## References", "## references"), 'exactly "## References"'),
+    ("the heading at another level", change("## References", "### References"), 'exactly "## References"'),
+    ("the heading in bold", change("## References", "**References**"), 'exactly "## References"'),
+    ("the heading with code", change("## References", "## References `x`"), 'exactly "## References"'),
+    ("another heading below it", change("### Further learning", "#### More\n\n### Further learning"), "and no others"),
     ("a second ***", change("# Script\n\n## Definition", "# Script\n\n***\n\n## Definition"), "more than one ***"),
     ("no parent", change("**Parent:** [Mark](mark.md)\n\n", ""), "should read **Parent:** [Mark](mark.md)"),
     ("another parent", change("**Parent:** [Mark](mark.md)", f"**Parent:** [Kerning]({KERNING})"), "should read **Parent:** [Mark](mark.md)"),
@@ -139,6 +144,19 @@ class References(unittest.TestCase):
                 self.assertIn(words, out)
                 fatal = [line for line in run(files, check_glossary, "--link-backs-warn")[1].splitlines() if line.startswith("PROBLEM")]
                 self.assertEqual([f for f in fatal if "add the section" not in f], [], "on main the layout is a reminder")
+
+    def test_reasons_that_start_with_a_sign(self):
+        for reason in ("`@font-face`: loads it", "`{color.blue}` points here", "+4px", "“quoted” words", "كَتَبَ"):
+            code, out, _ = run(change("the space in one pair", reason), check_glossary)
+            self.assertEqual(code, 0, (reason, out))
+
+    def test_a_term_that_only_a_reason_links(self):
+        files = change(PAGE[PAGE.index("<details>\n\n<summary>To read"):PAGE.index("<details>\n\n<summary>Backlinks")], "")
+        files[S] = files[S].replace("the space in one pair", f"as in [text]({TEXT})")
+        self.assertIn("its text links Text, which is in no group", run(files, references)[1])
+
+    def test_accents(self):
+        self.assertEqual(references.in_order(["Zebra", "Éclair", "apple", "Emphasis", "eclair"]), ["apple", "eclair", "Éclair", "Emphasis", "Zebra"])
 
     def test_optional_parts(self):
         """No other name is fine, and so is no parent when there is no child_of."""

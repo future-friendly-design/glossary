@@ -29,7 +29,7 @@ What it checks:
   reminder: the script that writes the Backlinks adds it when that page is converted.
 - Every page with a Backlinks block: the block is whole, lists every page that links here and no other, has the
   right counts, and each term the text links is in a group, a table or the Backlinks. scripts/backlinks.py writes it.
-- Every page with the References layout ("## References"): the parts below the ***, their order, the parent, the other
+- Every page with the References layout: the parts below the ***, their order, the parent, the other
   names, and the groups of terms with their counts, reasons and A to Z order. See scripts/references.py.
 - Every entry: its search `keywords` match its `aliases` and `tool_names`. scripts/keywords.py writes them.
   With --link-backs-warn the problems with link-backs, Backlinks, References and keywords are printed but do not fail.

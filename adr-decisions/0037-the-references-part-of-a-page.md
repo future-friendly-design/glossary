@@ -41,11 +41,11 @@ These details are Claude's choices:
 
 - A to Z goes by the name shown and ignores capitals. The groups keep the order that their writer gave them, with the ones a reader needs first at the top.
 - A term is in one group, the one it fits best.
-- A term that the page names only to say that it means something else, such as Script (typeface) on Line height, can stay out of the groups. It is in the Backlinks when it links back.
+- A term that the page names only to say that it means something else, such as Script (typeface) on Line height, can stay out of the groups when it links back, because the Backlinks have it. When it does not link back, it goes in a group, with the difference as its reason.
 - A name that has a full entry of its own is not a search keyword on this page, so that a search finds that entry ([0022](0022-other-names-are-shown-on-the-page.md)).
 - While pages are converted, a link from a converted page to a page with the older list does not have to be linked back at once ([0018](0018-links-between-entries-go-both-ways.md)).
 
-`scripts/references.py` checks the layout, and `scripts/check_glossary.py` runs it on every page with the heading `## References`.
+`scripts/references.py` checks the layout, and `scripts/check_glossary.py` runs it on every page that has any of the layout's headings.
 It cannot see whether a reason is true, or whether a goal fits its terms, so a person or an agent who has read the pages checks those.
 
 Pages are converted one cluster at a time, and every shape passes until then.

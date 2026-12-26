@@ -175,7 +175,7 @@ A term that a table on the page links is in a group too.
 - **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). The groups keep the order you give them: put what a reader needs first at the top.
 - **A term is in one group,** the one it fits best.
 - **Every term has a short reason,** after a colon: how it is connected to this page's term, and not what it means in general.
-- A term that the page names only to say that it means something else can stay out, as Script (typeface) does on Line height. `references.py` prints a reminder about it.
+- A term that the page names only to say that it means something else can stay out when it links here, as Script (typeface) does on Line height, and `references.py` prints a reminder about it. When it does not link here, put it in a group, with the difference as its reason.
 
 **Writing a reason:**
 

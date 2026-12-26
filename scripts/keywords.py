@@ -48,7 +48,7 @@ def taken(entries):
 def not_text(data):
     """The names that YAML does not read as text, such as an unquoted `no` or an empty line in a list."""
     tools = data.get("tool_names")
-    names = as_list(data.get("aliases")) + [v for value in (tools.values() if isinstance(tools, dict) else ()) if isinstance(value, list) for v in value]
+    names = as_list(data.get("aliases")) + [v for value in (tools.values() if isinstance(tools, dict) else ()) if value is not None for v in as_list(value)]
     return [n for n in names if not isinstance(n, (str, int, float)) or isinstance(n, bool)]
 
 

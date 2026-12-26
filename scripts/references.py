@@ -6,7 +6,8 @@ Run from the repo root:
     python3 scripts/references.py             check every page that has the layout, and change nothing
     python3 scripts/references.py PAGE ...    check these pages, and change nothing
 
-scripts/check_glossary.py runs the same check, without the reminders. A page has the layout when it has the heading "## References".
+scripts/check_glossary.py runs the same check, without the reminders. A page has the layout when it has any heading or line
+that only the layout has, so a mistyped "## References" is a problem and does not switch the check off.
 What each part holds is in maintainer-docs/entry-templates/every-page.md. In short, in this order:
 
     ***
@@ -27,6 +28,7 @@ import argparse
 import posixpath
 import re
 import sys
+import unicodedata
 
 import backlinks
 from pages import links_in, printable, without_code
@@ -34,8 +36,8 @@ from pages import links_in, printable, without_code
 PARTS = ("## References", "### Related terms and mentions", "### Further learning", "## Cited sources")
 OLDER = {"### Also called": "**Also called:**, a line under ## References", "### Further reading": "### Further learning",
          "### Sources": "## Cited sources"}
-HEADING = re.compile(r"^(#{1,6} .+?)(?:[ \t]|&#x20;|<a\b.*?</a>)*$", re.M)
-HAS_IT = re.compile(r"^## References(?:[ \t]|&#x20;|<a\b.*?</a>)*$", re.M)
+START = re.compile(r"^## References(?:[ \t]|&#x20;|<a\b[^<]*</a>)*$", re.M)
+HAS_IT = re.compile(r"^(?:#{1,6} |\*\*)(?:References|Cited sources|Further learning)\b|^\*\*(?:Parent|Also called):?\*\*", re.M | re.I)
 GROUP = re.compile(r"<details\b[^>]*>\s*<summary>\s*(.*?)\s*</summary>(.*?)</details>", re.S | re.I)
 LABEL = re.compile(r"(.+?): (.+\?) \((\d+)\)", re.S)
 ITEM = re.compile(r"[*+-][ \t]+\[((?:\\.|[^\]\\])+)\]\(([^()\s]+)\)(.*)")
@@ -51,11 +53,26 @@ def clean(text):
     return text.replace("&#x20;", " ")
 
 
+def headings(text):
+    """The headings of a page, without what GitBook can leave after one."""
+    return [re.sub(r"&#x20;|<a\b[^<]*</a>", "", h).strip() for h in re.findall(r"^#{1,6} .+$", without_code(text), re.M)]
+
+
+def in_order(names):
+    """A to Z, ignoring capitals and accents."""
+    def key(name):
+        return "".join(c for c in unicodedata.normalize("NFKD", name) if not unicodedata.combining(c)).casefold(), name.casefold()
+    return sorted(names, key=key)
+
+
 def split(text):
-    """(the teaching text, the part under ## References, the part under Related terms) of a page with the layout."""
+    """(the teaching text, the part under ## References, the part under Related terms) of a page with the layout,
+    or None when it has no heading "## References" to start from."""
     body = re.sub(r"\A---\n.*?\n---(?:\n|\Z)", "", text, count=1, flags=re.S)
     body = clean(re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[ \t]*$", "", body, flags=re.S | re.M))
-    start = HAS_IT.search(body)
+    start = START.search(body)
+    if not start:
+        return None
     above, below = body[:start.start()], body[start.end():]
     related = re.search(r"^### Related terms and mentions[ \t]*(?:<a\b.*?</a>)?[ \t]*$", below, re.M)
     top = below[:related.start()] if related else re.split(r"^#{2,6} ", below, maxsplit=1, flags=re.M)[0]
@@ -71,7 +88,7 @@ def target(page, link):
 def groups(page, text):
     """[(goal, question, count, [(name, path, reason)], [lines that are not a term])] for each group. Not the Backlinks."""
     found = []
-    for label, body in GROUP.findall(split(text)[2]):
+    for label, body in GROUP.findall((split(text) or ("", "", ""))[2]):
         if label.startswith("Backlinks"):
             continue
         m = LABEL.fullmatch(" ".join(label.split()))
@@ -96,14 +113,16 @@ def problems(page, data, entries, paths):
     `data` is its frontmatter, `entries` {path: text} for every entry, and `paths` {slug: path}."""
     text = entries[page]
     fails, notes = [], []
-    above, top, related = split(text)
-    headings = HEADING.findall(without_code(text))
-
+    parts, found = split(text), headings(text)
+    if not parts or PARTS[0] not in found:
+        return [f"{page}: it has parts of the References layout, and no heading that reads exactly \"## References\""], notes
+    above, top, related = parts
     for old, new in OLDER.items():
-        if old in headings:
+        if old in found:
             fails.append(f"{page}: it has \"## References\", so \"{old}\" becomes \"{new}\"")
-    if [h for h in headings if h in PARTS] != list(PARTS):
-        fails.append(f"{page}: below the *** it needs these headings once each, in this order: {', '.join(PARTS)}")
+    below = found[found.index(PARTS[0]):]
+    if below != list(PARTS) or any(h in found[:found.index(PARTS[0])] for h in PARTS):
+        fails.append(f"{page}: below the *** it needs these headings once each, in this order, and no others: {', '.join(PARTS)}")
     if not re.search(r"^\*\*\*[ \t]*\s*\Z", above, re.M):
         fails.append(f"{page}: put the *** straight before \"## References\"")
     elif len(re.findall(r"^\*\*\*[ \t]*$", above, re.M)) > 1:
@@ -164,18 +183,19 @@ def problems(page, data, entries, paths):
                 continue
             if name != backlinks.term(path, entries[path]):
                 fails.append(f"{page}: in the group \"{goal}\", {name!r} should be {backlinks.term(path, entries[path])!r}, as that page calls itself")
-            if not re.match(r": +\w", re.sub(r"[`*_\"“‘'(\[]", "", reason)):
+            if not re.match(r":\s+.*\w", reason):
                 fails.append(f"{page}: in the group \"{goal}\", {name} needs a short reason after a colon")
             if path in home:
                 fails.append(f"{page}: {name} is in two groups, \"{home[path]}\" and \"{goal}\". Keep the one that fits best")
             home[path] = goal
         order = [name for name, _, _ in items]
-        right = sorted(order, key=str.casefold)
-        if [n.casefold() for n in order] != [n.casefold() for n in right]:
+        right = in_order(order)
+        if order != right:
             fails.append(f"{page}: put the group \"{goal}\" in A to Z order: {', '.join(right)}")
 
     # What the text links. A term that is only in the Backlinks may be named just to say what this page is not about
-    linked = {path for _, path in links_in(page, without_code(above + top))} & entries.keys() - {page, parent} - home.keys()
+    reasons = "\n".join(reason for group in found for _, _, reason in group[3])
+    linked = {path for _, path in links_in(page, without_code("\n".join((above, top, reasons))))} & entries.keys() - {page, parent} - home.keys()
     span = backlinks.block_span(text)
     in_backlinks = {path for _, path in links_in(page, text[slice(*span)])} if span else set()
     for path in sorted(linked):
@@ -201,7 +221,7 @@ def main():
         if p not in entries:
             sys.exit(f"not an entry: {printable(p)}. Give its path from the repo root")
         if not has_layout(entries[p]):
-            fails.append(f"{p}: it does not have the layout yet, because it has no heading \"## References\"")
+            fails.append(f"{p}: it does not have the layout yet, because it has none of its headings")
             continue
         more, look = problems(p, frontmatter(entries[p])[0] or {}, entries, paths)
         fails += more
