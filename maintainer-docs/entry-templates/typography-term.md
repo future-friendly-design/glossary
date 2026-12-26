@@ -3,7 +3,7 @@
 For every entry in `design-terms/typography/`.
 Read [every-page.md](every-page.md) for the parts that all pages share.
 
-**Page to copy:** [Line height](../../design-terms/typography/line-height.md), for the whole page. For a term with few connections, copy the length of [Ascender](../../design-terms/typography/ascender.md), and not its "Why it matters" or its older references.
+**Page to copy:** [Line height](../../design-terms/typography/line-height.md), for the whole page. For a term with few connections, copy the length of [Ascender](../../design-terms/typography/ascender.md).
 
 ## Headings, in order
 
@@ -36,7 +36,7 @@ Ascender needs only Definition, "Why it matters in design systems" and the refer
 
 ## "Do and don't", not "In practice"
 
-Line height, published on 2026-12-26, uses "Do and don't": a table with one piece of guidance in each row. The other pages follow it as they are reworked, and 7 still have "In practice".
+Line height, published on 2026-12-26, uses "Do and don't": a table with one piece of guidance in each row. The other pages follow it as they are reworked. To list the ones that still have the older section: `git grep -l "^### In practice" -- design-terms/typography`.
 Sam, before the two were tested: "I'm fine with do and don't if they performed better on agent tests."
 Ten small AI readers, five for each form, found 11.4 of 12 points on average in the table and 10.8 in the bullets, and neither group said anything wrong.
 The gap is small, and the person counting knew which answer was which, so it is a hint and not proof.
@@ -55,7 +55,7 @@ Sam, about Line height: "So the ways I do things today based on the ADRs you've 
 | --- | --- |
 | State | Still changing. The opening, and what "Why it matters" holds, are settled |
 | Last changed | 2026-12-26: "Why it matters" follows every-page.md, and short bullets are gone from it, because they lost the links between the parts. Earlier the same day: the References layout, Line height as the page to copy, and a table in "Why it matters" when a term has many connections. Earlier the same day: "Do and don't" was chosen, and Line height has the approach section. Earlier the same day: "Why it matters" no longer starts from a problem, because Sam said that a problem is a common mistake. Earlier the same day: "In typography, ...", the example at the top, and short bullets, because the example came too late and the text was hard to get into |
-| In the current shape | Line height. Ascender and Descender above the `***`, apart from "Why it matters", which still starts from a problem and has bullets |
-| Older shape | All 17 open with "In typography", and 14 still need the rest: Baseline, Cap height, Figure styles, Kerning, Leading, Legibility, Letter spacing, Measure, Readability, Script (typeface), Small caps, Tracking, Vertical trim, x-height |
+| In the current shape | Line height, for the whole page |
+| Older shape | To list the pages with the older part below the `***`: `git grep -L "^## References" -- 'design-terms/typography/*.md' ':!*README.md'` |
 | Open | Whether every typography page with a matching decision record gets "Future friendly approach to ...". Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |

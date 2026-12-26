@@ -3,7 +3,7 @@
 For every entry in `language-terms/linguistics/`.
 Read [every-page.md](every-page.md) for the parts that all pages share.
 
-**Pages to copy:** [Autonym](../../language-terms/linguistics/autonym.md) for the shape. [Dialect](../../language-terms/linguistics/dialect.md) when there is a Future friendly approach, and not for its "Why it matters", which still has separate bullets. [Line height](../../design-terms/typography/line-height.md) for everything from References down.
+**Pages to copy:** [Autonym](../../language-terms/linguistics/autonym.md) for the shape. [Dialect](../../language-terms/linguistics/dialect.md) for its Future friendly approach only. [Line height](../../design-terms/typography/line-height.md) for everything from References down.
 
 ## Headings, in order
 
@@ -42,7 +42,7 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | --- | --- |
 | State | Still changing |
 | Last changed | 2026-12-26: Autonym is the page to copy, and "Why it matters" follows every-page.md, because its bullets had become separate effects. Earlier the same day: the References layout; see [every-page.md](every-page.md#references). Earlier the same day: every page got groups of related terms, because a long A to Z list did not say how terms are connected. Earlier the same day: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. Example also became optional and the approach section was added on Dialect |
-| Older shape | "Why it matters", on the pages other than Autonym, until each one is rewritten. Otherwise none in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
+| Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
 | References layout | All 21 pages have it |
 | With an Example section | [Endangered language](../../language-terms/linguistics/endangered-language.md) |
 | Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. She approved the approach on Autonym (2026-12-26). The table and the order are Claude's proposals |

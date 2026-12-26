@@ -86,7 +86,7 @@ Two kinds of page do this in their own way. A term that is mostly about words ha
 
 1. Look at what the page already has. The case to follow is often there.
 2. Write down what changes what, with the page or source that says so beside each step. Start with what brings the term in or makes it change, such as a new language or a new font.
-3. Two effects of the same cause are not a chain. If you have only one step, read the pages the term links to, and never invent one. With several causes, finish one chain before you start the next.
+3. Two effects of the same cause are not a chain. If you have only one step, read the pages the term links to, and never invent one. If there is still only one, a few sentences are enough, as for many pages about a source or an organization. With several causes, finish one chain before you start the next.
 
 | The term is | Show | Such as |
 | --- | --- | --- |
@@ -106,7 +106,7 @@ Two kinds of page do this in their own way. A term that is mostly about words ha
 - **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. "When we zoom in and look at how a phoneme is connected ..." is Sam's sentence for Phoneme, so do not copy it. An opening that says how little a term matters is "easy to skip and ignore". Symbol, which Sam wrote, is the one exception.
 - **Be specific.** Name the thing and the person: Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
 - **Be honest.** Link each part of the chain to its page. Check each "decides", "changes" and "has to" against that page or the source, and write "may" where it says so.
-- **Use a mistaken idea only when teams really have it,** and correcting it shows the chain. Say it as a teammate would, then what is true in it, and why it is not enough, as on Script and Autonym. What breaks, and how to fix it, goes under Common mistake. If it fits both, Common mistake wins.
+- **Use a mistaken idea only when teams really have it,** and correcting it shows the chain. Say it as a teammate would, then what is true in it, and why it is not enough, as on Script and Autonym. What breaks, and how to fix it, goes under Common mistake. If it fits both, Common mistake wins. A term that is mostly about words is the exception: what goes wrong is part of this section.
 - **End on what a team decides,** or on what a person can then do.
 - **Move what is not part of the chain, and do not lose it.** Advice usually goes in the [section for guidance](#guidance). A fact goes in the section it fits, and comes out only when the page says it already or it has no source. An accessibility rule gets a place of its own, such as its row in the table on Line height. Check that no word loses its explanation in the move.
 - **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
@@ -266,5 +266,5 @@ The text on the pages in Writing systems & scripts is Sam's own writing. Agents 
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
 | Last changed | 2026-12-26: "Why it matters" shows how a change travels, and guidance names its term, because separate bullets had lost the connections. Earlier the same day: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks. Those groups were always visible, and no page has them any more |
 | Converted | To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
-| "Why it matters" in this shape | The four pages to copy. The others change when their cluster is reviewed. Writing systems & scripts is Sam's own text, so those pages stay as they are |
+| "Why it matters" in this shape | The pages to copy have it. Each other page changes when its cluster is reviewed. Writing systems & scripts is Sam's own text, so those pages stay as they are |
 | Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
