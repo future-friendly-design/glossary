@@ -126,7 +126,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To choose a font: does it have everything the script needs? (9)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. Name one made for Japanese, or the Han characters beside your katakana can get Chinese shapes
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the next font in the list, for characters yours does not have. Give Japanese its own list, with fonts made for Japanese, or the Han characters beside your katakana can get Chinese shapes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Japanese puts katakana, hiragana and Han characters on one line, so choose a font that has all three
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check that yours can show the sound marks of katakana, not just the base symbols
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Katakana, hiragana and Han characters share a line, so their weights have to look even
