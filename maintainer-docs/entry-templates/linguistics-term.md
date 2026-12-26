@@ -41,8 +41,8 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | | |
 | --- | --- |
 | State | Still changing |
-| Last changed | 2026-12-26: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. The same day, Example became optional and the approach section was added on Dialect |
+| Last changed | 2026-12-26: every page has the newer Related terms and mentions, because a long A to Z list did not say how terms are connected. Earlier the same day: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. Example also became optional and the approach section was added on Dialect |
 | Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
-| Older Related terms list | Every page except Language |
+| Older Related terms list | None |
 | With an Example section | [Endangered language](../../language-terms/linguistics/endangered-language.md) |
 | Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. The bullets, the table and the order are Claude's proposals |

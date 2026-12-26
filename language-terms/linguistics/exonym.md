@@ -72,7 +72,25 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Component](../../design-terms/component.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To name a language for the people who speak it** (what do they call it themselves?): [Autonym](autonym.md)
+* **To find the names and the codes** (which name does the data give?): [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [ISO 639-3](iso-639-3.md)
+* **To fit the names into an interface** (how long is the name in another language?): [Component](../../design-terms/component.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Exonym</summary>
+
+**Language & linguistic terms (2):** [Autonym](autonym.md) · [Language](language.md)
+
+**Design systems (2):** [Component](../../design-terms/component.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+
+</details>
 
 ### Further reading
 

@@ -56,10 +56,9 @@ To look up the level a language was given in 2010, use the [UNESCO Atlas of the 
 
 The six levels of the UNESCO endangerment scale, from safe to extinct, leave the report they came from and turn up in products, on maps, in filters and in plans. Their connection to a [design system](../../design-terms/design-system.md) is strongest when you show a language's status to people, or when you use it to help decide what to build. It affects:
 
-* **Status labels and filters.** A label [component](../../design-terms/component.md) that says "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The First Peoples' Cultural Council in British Columbia used "sleeping" for pentl’ach when it had no active speakers.<sup>5</sup>
+* **Status labels and filters.** A label [component](../../design-terms/component.md) that says "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The First Peoples' Cultural Council in British Columbia used "sleeping" for the pentl’ach language when it had no active speakers.<sup>5</sup>
 * **Maps and charts.** The Atlas marks the levels on its maps with colours.<sup>6</sup> Somebody who cannot tell two of the colours apart cannot tell the levels apart either, unless the map shows them in another way too.
-* **Language data.** Catalogues use different scales. [Glottolog](glottolog.md) sorts languages with labels such as threatened, shifting and nearly extinct. Most of its ratings first came from three sources, the Atlas among them, and others were added later.<sup>7</sup> If your [source of truth](../../design-terms/source-of-truth.md) stores only the label, it can mix two scales.
-* **Research and planning.** A shared set of words lets a team, a funder and a community talk about the same situation in the [documentation](../../design-terms/design-systems/documentation.md) for a project.
+* **Language data.** Catalogues use different scales. [Glottolog](glottolog.md), a free catalogue, sorts languages with labels such as threatened, shifting and nearly extinct. Some of its ratings came from the Atlas.<sup>7</sup> If your [source of truth](../../design-terms/source-of-truth.md) stores only the label, it can mix two scales.
 
 ### Do and don't
 
@@ -67,7 +66,7 @@ Only the row about colour holds a requirement. The others are advice.
 
 | Do | Don't |
 | --- | --- |
-| Write the level, the name of the scale, the source and the year together. | Write "endangered" with no source, or work out a level yourself. |
+| In your [documentation](../../design-terms/design-systems/documentation.md), write the level, the name of the scale, the source and the year together. | Write "endangered" with no source, or work out a level yourself. |
 | Show the level in words as well as colour. WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires at Level A that colour is not the only cue.<sup>8</sup> | Use a scale from green to red with no text. |
 | Ask the community how it describes its own language, and use that word. | Correct a community with a label from a database. |
 
@@ -79,7 +78,24 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Source of truth](../../design-terms/source-of-truth.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To understand what the levels describe** (what puts a language at risk?): [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md)
+* **To look up a level** (what does each source say?): [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Glottolog](glottolog.md)
+* **To show and store a level** (where did the label come from?): [Source of truth](../../design-terms/source-of-truth.md)
+* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 9 pages that link to UNESCO endangerment scale</summary>
+
+**Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+
+**Design systems (5):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Source of truth](../../design-terms/source-of-truth.md)
+
+</details>
 
 ### Further reading
 

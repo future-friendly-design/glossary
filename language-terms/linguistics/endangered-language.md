@@ -48,14 +48,14 @@ Endangered does not mean finished. Many communities are working to keep their la
 
 ### Why it matters in design systems
 
-Sending a message to your family in your own language takes more than knowing the language. The device has to hold its characters, show them and let you type them. This is where an endangered language, one at risk of falling out of use, is connected most strongly to a [design system](../../design-terms/design-system.md), because a product decides whether the language can be typed, shown and read in it. It affects:
+Sending a message to your family in your own language takes more than knowing the language. The device has to hold its characters, show them and let you type them. This is where an endangered language, one at risk of falling out of use, is connected most strongly to a [design system](../../design-terms/design-system.md). It affects:
 
 * **Characters.** Every symbol in the language's [orthography](../writing-systems-and-scripts/orthography.md), its agreed way of writing, has to be writable in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses. A symbol can be one character, or a letter followed by one or more [marks](../writing-systems-and-scripts/mark.md).
 * **[Fonts](../../programming-terms/fonts/font.md).** The font needs a shape for each character, which is called [font coverage](../../programming-terms/fonts/font-coverage.md). When a shape is missing, people often see an empty box, called [tofu](../../programming-terms/fonts/tofu.md).
 * **Typing.** People need a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) with the right keys, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), software that turns what they type into the characters they mean.
 * **Name fields.** A form that rejects a letter or a mark rejects a person's name. In 2021, a member of the Heiltsuk (Haíɫzaqv) Nation asked provincial and federal agencies in Canada to restore the correct spelling of their name on identity documents, and was told that the existing systems could not hold the marks.<sup>4</sup> Under the United Nations Declaration on the Rights of Indigenous Peoples, Indigenous peoples have the right to use and pass on their own writing systems, and to keep their own names for communities, places and people.<sup>5</sup>
 
-Adding a [script](../writing-systems-and-scripts/script.md) or a letter to Unicode is only the beginning of the work, because fonts and keyboards still have to follow.<sup>6</sup> Languages that common devices, operating systems, browsers and apps do not fully support are called digitally disadvantaged. That is not the same as endangered. Some endangered languages, such as Irish, have strong digital support.<sup>7</sup> [SILICON](silicon.md), the Stanford Initiative on Language Inclusion and Conservation in Old and New Media, aims to help by bringing together language communities, the people who add scripts to Unicode, and the designers of fonts and keyboards.<sup>8</sup>
+Adding a [script](../writing-systems-and-scripts/script.md) or a letter to Unicode is only the beginning of the work, because fonts and keyboards still have to follow.<sup>6</sup> Languages that common devices and apps do not fully support are called digitally disadvantaged. That is not the same as endangered: Irish is endangered, and it has strong digital support.<sup>7</sup> [SILICON](silicon.md), an initiative at Stanford University, works on this gap.<sup>8</sup>
 
 Some endangered languages are [signed](sign-language.md), and some are not written.<sup>9</sup> Video matters for signed languages, and audio or video for languages that are not written.
 
@@ -66,12 +66,13 @@ This table is advice, not a requirement from a standard.
 | Do | Don't |
 | --- | --- |
 | Ask the community, or the organization it has chosen, about spelling, names and which characters are needed. | Decide the spelling, or simplify it so that it fits the font you have. |
+| Agree with the community on how you may use its words, stories and recordings. The United Nations declaration says that Indigenous peoples have the right to control their cultural heritage.<sup>10</sup> | Copy a word list or a recording into a product without asking. |
 | Test with the keyboard the community uses. Type the text, save it, search for it and read it on another device. | Say that a language is supported because Unicode has its characters, or because they look right in a design file. |
 | In a language picker, list the language by its [autonym](autonym.md), the name its own community uses. | Show only a name that outsiders gave it. |
 
 ### Common mistake
 
-Deciding from the number of speakers that a language is not worth supporting. UNESCO's expert group wrote in 2003 that no number can be read on its own, although a small community is always at risk.<sup>10</sup> Look also at whether people use the language and pass it on. The same report warned that new media, the internet included, usually strengthen the dominant language.<sup>11</sup> Ask what the community wants to do in its language, and whether your product stops them.
+Deciding from the number of speakers that a language is not worth supporting. UNESCO's expert group wrote in 2003 that no number can be read on its own, although a small community is always at risk.<sup>11</sup> Look also at whether people use the language and pass it on. Ask what the community wants to do in its language, and whether your product stops them.
 
 ### Example
 
@@ -85,7 +86,33 @@ So when a letter will not show, check Unicode first, then the font, then the key
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md) · [Language & linguistics](./)
+These terms help with the next question you may have:
+
+* **To understand the level of risk** (are children still learning the language?): [UNESCO endangerment scale](unesco-endangerment-scale.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [L1 speakers](l1-speakers.md)
+* **To make the language work on a device** (can it be stored, shown and typed?): [Unicode](../../programming-terms/text-in-software/unicode.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
+* **To see who works on support for devices** (is there a project for languages like this one?): [SILICON](silicon.md)
+* **To plan for a language that is signed** (is text enough?): [Sign language](sign-language.md)
+* **To show its name** (what does its community call it?): [Autonym](autonym.md)
+
+This page is part of [Language & linguistics](./).
+
+<details>
+
+<summary>Backlinks: 21 pages that link to Endangered language</summary>
+
+**Language & linguistic terms (5):** [L1 speakers](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+
+**Writing systems & script terms (8):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Tofu](../../programming-terms/fonts/tofu.md)
+
+**Internationalization & localization terms (2):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md)
+
+**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+
+</details>
 
 ### Further reading
 
@@ -103,10 +130,10 @@ So when a letter will not show, check Unicode first, then the font, then the key
 5. "to revitalize, use, develop and transmit to future generations their histories, languages, oral traditions, philosophies, writing systems and literatures, and to designate and retain their own names for communities, places and persons" - United Nations Declaration on the Rights of Indigenous Peoples, Article 13 [https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf](https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf)
 6. "While the script’s inclusion in Unicode is a significant step, it is only the beginning of a longer journey" - Script Encoding and Cultural Identity: Navigating Digital Exclusion, Maroua Bezzaoui, The Unicode Blog, October 29, 2024 [https://blog.unicode.org/2024/10/script-encoding-and-cultural-identity.html](https://blog.unicode.org/2024/10/script-encoding-and-cultural-identity.html)
 7. "unsupported across mainstream devices, operating systems, browsers, and applications" and "Languages like Taiwanese Hokkien are digitally unsupported" and "some endangered languages (e.g., Irish Gaelic) enjoy substantial digital infrastructure due to state investment" - How Can AI Support Language Digitization and Digital Inclusion?, white paper, Stanford Institute for Human-Centered AI (HAI) and SILICON, February 26, 2026 [https://hai.stanford.edu/assets/files/hai-silicon-white-paper-how-can-ai-support-language-digitization.pdf](https://hai.stanford.edu/assets/files/hai-silicon-white-paper-how-can-ai-support-language-digitization.pdf)
-8. "facilitating ongoing conversation between people involved in Unicode’s encoding work, designers of the fonts and keyboards, script and language communities, and technical experts, linguists, and technologists" - SILICON Joins as Supporting Member of the Unicode Consortium, The Unicode Blog, May 2, 2024 [https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html](https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html)
+8. "aiming to promote and sustain Digitally Disadvantaged Languages" - SILICON Joins as Supporting Member of the Unicode Consortium, The Unicode Blog, May 2, 2024 [https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html](https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html)
 9. "speech or endangered-language communities also refer also to sign language communities" and "No orthography available to the community" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
-10. "It is impossible to provide a valid interpretation of absolute numbers, but a small speech community is always at risk" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
-11. "new media, including broadcast media and the Internet, usually serve only to expand the scope and power of the dominant language at the expense of endangered languages" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+10. "Indigenous peoples have the right to maintain, control, protect and develop their cultural heritage, traditional knowledge and traditional cultural expressions" - United Nations Declaration on the Rights of Indigenous Peoples, Article 31 [https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf](https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf)
+11. "It is impossible to provide a valid interpretation of absolute numbers, but a small speech community is always at risk" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
 12. "Bella Bella, located on Campbell Island, remains the heart of our territory on the Central Coast of British Columbia" - Heiltsuk Nation [https://www.heiltsuk.ca/index.html](https://www.heiltsuk.ca/index.html). The Nation's site also writes the village's name as "Wáglísla (Bella Bella)"
 13. "The language has had its own orthography" and "since the 1970s" - Why is it so hard to type in Indigenous languages?, Mark Turin and N̓a̓ṇ̓gáinúx̌v - Robyn Humchitt, UBC Magazine, January 3, 2025 [https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
 14. "until version 16.0 of the standard, released in September 2024, two capital letters needed to write Haíɫzaqvḷa remained absent" - Why is it so hard to type in Indigenous languages?, Mark Turin and N̓a̓ṇ̓gáinúx̌v - Robyn Humchitt, UBC Magazine, January 3, 2025 [https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
