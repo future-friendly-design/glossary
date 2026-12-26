@@ -116,7 +116,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
 
-* [Arabic script](arabic-script.md): runs right to left. An Arabic name keeps that direction inside Mongolian text, so one column can hold two directions
+* [Arabic script](arabic-script.md): runs right to left. A vertical column can still hold an Arabic name, so test one, because the two scripts run in different directions
 * [Bidirectional text](bidirectional-text.md): text with two directions in one line. Isolate names and other text that people type, so that they cannot change the order of the Mongolian text around them
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Right-to-left](right-to-left.md): the direction of scripts such as Arabic and Hebrew. Mongolian does not run this way: its text runs down, and its columns go from left to right

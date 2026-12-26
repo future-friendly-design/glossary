@@ -110,7 +110,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Mark](mark.md): a symbol that is added to another symbol. Ethiopic has no separate vowel marks, because the vowel is part of the shape of each symbol
 * [Script](script.md): a set of symbols, marks and rules for writing. Ethiopic is one, and several languages use it
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as how Ethiopic shows vowels and which way Ethiopic runs
-* [Syllabary](syllabary.md): a type of script where each symbol is a whole syllable. Ethiopic can look like one, but it is an abugida: its symbols for one consonant have related shapes
+* [Syllabary](syllabary.md): a type of script where each symbol is a whole syllable, and symbols for similar syllables do not have to look alike. In Ethiopic, the symbols for one consonant do, so it is an abugida
 * [Symbol](symbol.md): one visual element of a script. In Ethiopic, each symbol stands for a syllable, and ሰላም is written with three symbols
 * [Tone mark](tone-mark.md): a mark that shows the tone of a syllable. Ethiopic has none
 
