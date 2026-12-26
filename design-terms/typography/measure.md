@@ -64,7 +64,7 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 
 | Do | Don't |
 | --- | --- |
-| Give paragraphs a maximum width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Put that limit on a whole page or column, on headings or on code. |
+| Give paragraphs a maximum measure, as a width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Put that limit on a whole page or column, on headings or on code. |
 | Save the width in `rem`, a unit that follows the text size a reader has set in the browser.<sup>12</sup> | Save it in pixels. When a reader makes the text larger, fewer characters fit. A line that held about 66 characters at 12px holds about 50 at 16px.<sup>13</sup> |
 | Give longer lines more space between them when they need it, as they usually do, so that the eye finds the next line.<sup>14</sup> | Make a column wider and keep the old line height without looking at the text again. |
 | Set a measure for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>15</sup> Treat that as the outer limit. | Count in English and use the number for every script. |
