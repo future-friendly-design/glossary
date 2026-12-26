@@ -12,7 +12,6 @@ depth: core
 summary: CLDR is a shared public collection of data that records how each language writes things such as dates, numbers and sorted lists in each place it is used, so that software can look those conventions up instead of every product working them out.
 related: [icu, locale, collation, internationalization]
 status: voice-passed
-version_added: 0.1
 updated: 2026-10-13
 contributors: [sam-gordashko]
 further_reading:

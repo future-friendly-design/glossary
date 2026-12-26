@@ -23,7 +23,6 @@ related:
   - component-specific-token
 child_of: figma-variable
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-25
 contributors:
   - sam-gordashko

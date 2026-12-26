@@ -12,7 +12,6 @@ depth: core
 summary: Collation is the set of rules that software follows to put text in order, for example when it sorts a list of names.
 related: [locale, icu, cldr, localization]
 status: voice-passed
-version_added: 0.1
 updated: 2026-10-14
 contributors: [sam-gordashko]
 further_reading:

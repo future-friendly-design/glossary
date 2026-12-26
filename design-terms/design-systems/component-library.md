@@ -30,7 +30,6 @@ child_of: design-system
 contrasts_with:
   - design-system
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-25
 contributors:
   - sam-gordashko

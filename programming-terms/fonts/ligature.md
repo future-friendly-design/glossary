@@ -13,7 +13,6 @@ related:
   - opentype-features
   - conjunct
 status: voice-passed
-version_added: 0.1
 updated: 2026-10-14
 contributors:
   - sam-gordashko

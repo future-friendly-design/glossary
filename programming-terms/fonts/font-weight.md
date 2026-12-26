@@ -19,7 +19,6 @@ related:
   - variable-font
   - typeface
 status: voice-passed
-version_added: 0.1
 updated: 2026-10-14T00:00:00.000Z
 contributors:
   - sam-gordashko

@@ -75,7 +75,6 @@ related: [leading, vertical-trim, measure, typography] # connected terms, by slu
 child_of: typography         # the one term it is nested under; leave out if you are not sure
 contrasts_with: [leading]    # terms it is easily confused with; leave out if there is none
 status: drafted              # always drafted for a new entry; a maintainer changes it
-version_added: 0.1           # leave as it is
 updated: 2026-06-18          # the date you wrote it
 contributors: []             # your id from contributors.yml, if you want to be named
 further_reading:             # typed list; see "Further reading" below

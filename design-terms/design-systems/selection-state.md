@@ -24,7 +24,6 @@ child_of: condition
 contrasts_with:
   - interaction-state
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-25
 contributors:
   - sam-gordashko

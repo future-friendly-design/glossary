@@ -22,7 +22,6 @@ related:
   - endangered-language
 child_of: syllabary
 status: voice-passed
-version_added: 0.1
 updated: 2026-12-26
 contributors:
   - sam-gordashko

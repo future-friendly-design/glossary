@@ -8,7 +8,6 @@ depth: core
 summary: A locale is a short code that names a language and a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.
 related: [internationalization, localization, collation, text-expansion]
 status: voice-passed
-version_added: 0.1
 updated: 2026-10-13
 contributors: [sam-gordashko]
 further_reading:
