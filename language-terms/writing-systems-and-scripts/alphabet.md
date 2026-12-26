@@ -119,11 +119,9 @@ Check the whole [writing system](writing-system.md), not just the fact that it i
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Alphabet</summary>
+<summary>Backlinks: 25 pages that link to Alphabet</summary>
 
 **Writing systems & script terms (21):** [Abjad](abjad.md) · [Abugida](abugida.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Featural script](featural-alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Hangul script](hangul.md) · [Ideographic](ideographic.md) · [Latin script](latin-script.md) · [Logographic](logographic.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
-
-**Typography (1):** [Letter spacing](../../design-terms/typography/letter-spacing.md)
 
 **Font terms (2):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

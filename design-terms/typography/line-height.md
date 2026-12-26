@@ -61,21 +61,21 @@ For scripts with tall marks, start higher than you would for English. Google's [
 
 | Do | Don't |
 | --- | --- |
-| Test the line height in each language, with real words that have marks above or below, such as MẪU in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
+| Test the line height in each language, with real words that have marks above or below, such as MẪU and Việt in Vietnamese or อยู่ in Thai. | Test with English and call every language done. |
 | Check the line height of headings as well as paragraphs, because the lines of a heading are often tighter. | Fix the paragraphs and stop there. |
 
 ### Common mistake
 
 **Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup>
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>12</sup> Check these, in this order:
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is `overflow: hidden` in CSS,<sup>12</sup> or Clip content on a frame in Figma.<sup>13</sup> Check these, in this order:
 
-1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is marked as Thai.<sup>13</sup> Another rule on the same text can override it, so check the result. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
+1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is marked as Thai.<sup>14</sup> For Vietnamese, write `:lang(vi)`. Another rule on the same text can override it, so check the result. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
 2. **The box.** Give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.
 3. **[Vertical trim](vertical-trim.md).** Turn it off, or leave room for the marks outside the box.
 4. **The font.** If the marks are cut off in one app and not in another, the [limits stored in the font](../../programming-terms/fonts/ascent-and-descent.md) may be the cause.
 
-**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>14</sup> So check each text style again with the new font.
+**Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>15</sup> So check each text style again with the new font.
 
 ### Future friendly approach to line height
 
@@ -108,7 +108,7 @@ If another way suits your team, use it.
 **Also called:**
 
 * `line-height`: the name in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height), the code that styles web pages
-* Line spacing: also used in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing), the accessibility standard<sup>15</sup>
+* Line spacing: also used in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing), the accessibility standard<sup>16</sup>
 * Leading: an older word, from [metal type](https://fonts.google.com/knowledge/glossary/line_height_leading). It has a second meaning, so it has [its own page](leading.md)
 
 ### Related terms and mentions
@@ -187,9 +187,9 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 46 pages that link to Line height</summary>
+<summary>Backlinks: 45 pages that link to Line height</summary>
 
-**Typography (8):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md)
+**Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md)
 
 **Writing systems & script terms (15):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
 
@@ -229,6 +229,7 @@ If another way suits your team, use it.
 10. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium, and `md.sys.typescale.body-large.size` is 16. Arabic, Hindi, Thai and Vietnamese are in that group - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
 11. "using a unitless value ensures that the line height will scale proportionately" - line-height, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
 12. "Overflow content is clipped at the element's padding box" - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
-13. "The :lang() CSS pseudo-class matches elements based on the language they are determined to be in" - :lang(), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:lang](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang)
-14. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-15. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+13. "Clip Content: Hide any objects within the frame that extend beyond the frame's bounds" - Frames in Figma Design, Figma Learn [https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design](https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design)
+14. "The :lang() CSS pseudo-class matches elements based on the language they are determined to be in" - :lang(), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:lang](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang)
+15. "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+16. "Line height (line spacing) to at least 1.5 times the font size" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.12 Text Spacing (Level AA) [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)

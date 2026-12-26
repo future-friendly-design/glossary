@@ -190,13 +190,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 25 pages that link to Georgian script (Mkhedruli)</summary>
+<summary>Backlinks: 24 pages that link to Georgian script (Mkhedruli)</summary>
 
 **Writing systems & script terms (2):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
-
-**Typography (1):** [Kerning](../../design-terms/typography/kerning.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

@@ -54,7 +54,7 @@ Those decisions are made once and then used on every screen, which is why they a
 
 But they do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, to another. When a design system adds a [language](../language-terms/linguistics/language.md), look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), identify which typography properties it maps to, and decide again for that script.
 
-The same script is no promise either. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. Each of those [components](../design-terms/component.md) reads the line height from a [design token](../design-terms/design-token.md), a named design decision that tools and code share, and a [theme](../design-terms/theme.md) can give that token another value for Vietnamese. That is one language, one setting and one chain. A team follows the same steps for each decision in the text style.
+The same script is no promise either. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those [components](../design-terms/component.md) get their line height from a [design token](../design-terms/design-token.md), a named design decision that tools and code share, a [theme](../design-terms/theme.md) can give that token another value for Vietnamese. That is one setting. A team asks the same questions about each of the others in the text style.
 
 ***
 
@@ -144,6 +144,24 @@ The same script is no promise either. A line height tuned for English can be too
 
 * [Figure styles](../design-terms/typography/figure-styles.md): different designs for digits. The tabular ones line up in a column of prices
 * [Small caps](../design-terms/typography/small-caps.md): capitals in a smaller design. They only work in a script that has capital letters
+
+</details>
+
+<details>
+
+<summary>Backlinks: 43 pages that link to Typography</summary>
+
+**Writing systems & script terms (9):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md)
+
+**Typography (17):** [Ascender](../design-terms/typography/ascender.md) · [Baseline](../design-terms/typography/baseline.md) · [Cap height](../design-terms/typography/cap-height.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Script (typeface)](../design-terms/typography/script-typeface.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
+
+**Design tokens (6):** [Brand](../design-terms/design-tokens/brand.md) · [Composite token](../design-terms/design-tokens/composite-token.md) · [Density](../design-terms/design-tokens/density.md) · [Scale](../design-terms/design-tokens/scale.md) · [Token type](../design-terms/design-tokens/token-type.md) · [White-label](../design-terms/design-tokens/white-label.md)
+
+**Design systems (5):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md) · [Style](../design-terms/design-systems/style.md) · [Text style](../design-terms/design-systems/text-style.md)
+
+**Font terms (5):** [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Glyph](../programming-terms/fonts/glyph.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
+
+**Text encoding & character terms (1):** [Character](../programming-terms/text-in-software/character.md)
 
 </details>
 

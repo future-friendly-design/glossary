@@ -151,7 +151,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <summary>Backlinks: 13 pages that link to Small caps</summary>
 
-**Typography (3):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [x-height](x-height.md)
+**Typography (3):** [Figure styles](figure-styles.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Design systems (1):** [Style](../design-systems/style.md)
 

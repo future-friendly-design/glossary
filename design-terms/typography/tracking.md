@@ -149,6 +149,24 @@ So one value cannot serve every language. A team decides the tracking for each s
 
 </details>
 
+<details>
+
+<summary>Backlinks: 12 pages that link to Tracking</summary>
+
+**Typography (5):** [Kerning](kerning.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Small caps](small-caps.md)
+
+**Writing systems & script terms (2):** [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md)
+
+**Design tokens (1):** [Design token](../design-token.md)
+
+**Design systems (2):** [Design system](../design-system.md) · [Style](../design-systems/style.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
 ### Further learning
 
 * Code & specs: [Tracking: the letter-spacing property (CSS Text Module Level 3, W3C)](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property)

@@ -188,13 +188,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Tamil script</summary>
+<summary>Backlinks: 23 pages that link to Tamil script</summary>
 
 **Writing systems & script terms (3):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
-**Typography (2):** [Baseline](../../design-terms/typography/baseline.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md)
+**Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

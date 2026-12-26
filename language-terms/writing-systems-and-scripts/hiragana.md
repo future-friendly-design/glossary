@@ -183,7 +183,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
-**Typography (1):** [Letter spacing](../../design-terms/typography/letter-spacing.md)
+**Typography (1):** [Tracking](../../design-terms/typography/tracking.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

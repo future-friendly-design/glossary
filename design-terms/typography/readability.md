@@ -139,9 +139,9 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Readability</summary>
+<summary>Backlinks: 14 pages that link to Readability</summary>
 
-**Typography (5):** [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Measure](measure.md) · [Tracking](tracking.md)
+**Typography (4):** [Legibility](legibility.md) · [Line height](line-height.md) · [Measure](measure.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (1):** [Vertical text](../../terms/vertical-text.md)
 
