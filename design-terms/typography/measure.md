@@ -29,7 +29,7 @@ license: CC-BY-4.0
 
 In [typography](../../terms/typography.md), measure is the length of a line of text, usually counted in characters per line.<sup>1</sup> A [character](../../programming-terms/text-in-software/character.md) here is one letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) of a script, or one digit, [punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) or space.
 
-"Line length" is the everyday name for the same thing, the distance from one edge of a block of text to the other.<sup>2</sup> It is counted in characters because a width in centimetres or pixels holds more letters when the type is small and fewer when it is large, so the width alone does not say how much a reader takes in on each line.<sup>3</sup> Measure works together with [leading](leading.md), the distance from one line to the next, which is set with the [line height](line-height.md) control.
+"Line length" is the everyday name for the same thing, the distance from one edge of a block of text to the other.<sup>2</sup> It is counted in characters because a width in centimetres or pixels holds more letters when the type is small and fewer when it is large, so the width alone does not say how much a reader takes in on each line.<sup>3</sup> Measure works together with [line height](line-height.md), which is how much space each line takes up.
 
 ### Why it matters in design systems
 
@@ -57,21 +57,24 @@ Here is a sentence of 78 characters, counting spaces.
 
 > Large text that's as dependable as your morning coffee, balanced and readable.
 
-Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. That is inside the 45 to 90 range and under the 80 in the accessibility requirement. A sentence of a known length works as a ruler in any tool, with no character counter needed.
+Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. That is inside the 45 to 90 range and under the 80 in the accessibility requirement. A sentence of a known length works as a ruler in any tool, with no character counter needed. Set it in the font and the size you use, because another font makes the same sentence wider or narrower.
 
-In CSS, the unit `ch` does a similar job. A box with `max-width: 66ch` is 66 times as wide as the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>15</sup> Letters are not all as wide as a zero, so this gives roughly 66 characters on a line, and it is an estimate.<sup>16</sup>
+### Do and don't
+
+| Do | Don't |
+| --- | --- |
+| Give paragraphs a maximum width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Put that limit on a whole page or column, on headings or on code. |
+| Save the width in `rem`, a unit that follows the text size a reader has set in the browser.<sup>15</sup> | Save it in pixels. When a reader makes the text larger, fewer characters fit. A line that held about 66 characters at 12px holds about 50 at 16px.<sup>16</sup> |
+| Give longer lines more space between them, so that the eye finds the next line.<sup>17</sup> | Make a column wider and keep the old line height. |
+| Set a limit for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>18</sup> Treat that as the outer limit. | Count in English and use the number for every language. |
 
 ### Common mistake
 
-Letting the container decide. Text that fills its container looks fine on a phone. On a wide screen the same paragraph runs far past every number in the table above, and nothing looks broken, so nobody fixes it. Overly long lines are a common problem and an easy one to correct.<sup>17</sup> Give the text a maximum width of its own.
+**Letting the container decide.** Text that fills its container looks fine on a phone. On a wide screen the same paragraph runs far past every number in the table above, and nothing looks broken, so nobody fixes it. Overly long lines are a common problem and an easy one to correct.<sup>19</sup> Give the text a maximum width of its own.
 
-A width fixed in pixels has the opposite problem. When a reader makes the text larger, fewer characters fit, and a line that held about 66 characters at 12px holds about 50 at 16px.<sup>18</sup>
+**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>20</sup> Most letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters. We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026). For a line of about 80 characters, one CSS specialist suggests about `60ch`.<sup>21</sup>
 
-### In practice
-
-* **Set the maximum width in a unit that follows the font.** Use `ch`, or a maximum width [token](../design-token.md), which is a named design decision that tools and code share. For Chinese, Japanese and Korean text, CSS also defines the unit `ic`, which stands for the typical width of one of those characters.<sup>19</sup>
-* **Give longer lines more space between them.** A longer line is a longer trip back to the start of the next one. For Japanese, the layout requirements suggest a gap between lines of half the character size for short lines, and close to the full character size past 35 characters.<sup>20</sup>
-* **Set a limit for each script.** WCAG's guidance advises lines of no more than 80 characters, or 40 for Chinese, Japanese and Korean text. Treat that as the outer limit, and choose a shorter everyday target inside it. Check each one with real text in that script, because a count taken from English says little about any other.
+Chinese, Japanese and Korean text is different, because its characters are about the same width. The CSS unit `ic` stands for the typical width of one of them.<sup>22</sup>
 
 ***
 
@@ -100,9 +103,11 @@ A width fixed in pixels has the opposite problem. When a reader makes the text l
 12. "The best line length (number of characters per line) is around 52 characters, maximum, in vertical writing mode, and 40 characters, maximum, in horizontal writing mode" - Requirements for Japanese Text Layout, W3C Working Group Note, 11 August 2020 [https://www.w3.org/TR/2020/NOTE-jlreq-20200811/](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/)
 13. "Thai places vowel and tone marks above base characters, one above the other" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
 14. "Lines should not exceed 80 characters or glyphs (40 if CJK), where glyphs are the element of writing in the writing system for the text" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
-15. The ch unit is "measured as the used advance measure of the “0” (ZERO, U+0030) glyph in the font used to render it" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
-16. "This measurement is an approximation (and in monospace fonts, an exact measure) of a single narrow glyph's advance measure, thus allowing measurements based on an expected glyph count" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
-17. "Overly long lines are a common problem, but they're easy to correct" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
-18. "With text rendering at 12 px this would result in a measure of approximately 66 characters per line. If your reader increases the text size to 16 px then the measure reduces to 50 characters per line" - Choose a comfortable measure, The Elements of Typographic Style Applied to the Web [https://webtypography.net/2.1.2](https://webtypography.net/2.1.2)
-19. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
-20. "Half-em spacing can be chosen in cases where the line length is short, but one em spacing or close to it is more appropriate when the line length is longer than 35 characters" - Requirements for Japanese Text Layout, W3C Working Group Note, 11 August 2020 [https://www.w3.org/TR/2020/NOTE-jlreq-20200811/](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/)
+15. "Represents the font-size of the root element (typically \<html>)", and "A common browser default is 16px, but user-defined preferences may modify this" - length, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/length](https://developer.mozilla.org/en-US/docs/Web/CSS/length)
+16. "With text rendering at 12 px this would result in a measure of approximately 66 characters per line. If your reader increases the text size to 16 px then the measure reduces to 50 characters per line" - Choose a comfortable measure, The Elements of Typographic Style Applied to the Web [https://webtypography.net/2.1.2](https://webtypography.net/2.1.2)
+17. "Longer lines usually require more line height" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)
+18. "Lines should not exceed 80 characters or glyphs (40 if CJK)" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
+19. "Overly long lines are a common problem, but they're easy to correct" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
+20. The ch unit is "measured as the used advance measure of the “0” (ZERO, U+0030) glyph in the font used to render it" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
+21. "if you want an 80-character column width and you’re going to use ch to size it, aim for about 60ch" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
+22. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)

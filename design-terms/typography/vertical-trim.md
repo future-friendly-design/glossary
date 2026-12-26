@@ -44,7 +44,7 @@ tags:
 
 In [typography](../../terms/typography.md), vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.<sup>1</sup> The [cap height](cap-height.md) is the height of the capital letters, and the [baseline](baseline.md) is the invisible line that letters are lined up on.
 
-A text box is normally taller than the letters inside it, for two reasons. The [font](../../programming-terms/fonts/font.md), the file that holds the letter shapes, sets aside a height big enough for all of its [characters](../../programming-terms/text-in-software/character.md), from the tallest to the lowest.<sup>2</sup> And [line height](line-height.md), the setting for how much room each line gets, adds space above and below the letters, which CSS calls [leading](leading.md). Both kinds of space can be trimmed.<sup>3</sup> The trim is taken from above the first line and below the last line of the text,<sup>4</sup> so the lines in between stay the same distance apart.
+A text box is normally taller than the letters inside it, for two reasons. The [font](../../programming-terms/fonts/font.md), the file that holds the letter shapes, often sets aside more height than most [characters](../../programming-terms/text-in-software/character.md) need, to leave room for the few that reach higher or lower.<sup>2</sup> And [line height](line-height.md), the setting for how much room each line gets, adds space above and below the letters, which CSS calls [leading](leading.md). Both kinds of space can be trimmed.<sup>3</sup> The trim is taken from above the first line and below the last line of the text,<sup>4</sup> so the lines in between stay the same distance apart.
 
 ### Why it matters in design systems
 
@@ -64,19 +64,22 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 
 ### Common mistake
 
-Copying the CSS that Figma shows for a trimmed layer. Figma Learn says that Dev Mode, the view developers use to inspect a design, shows `leading-trim: both;` for a layer with vertical trim turned on,<sup>15</sup> and that the setting translates to `leading-trim` and `text-edge`.<sup>16</sup> Those are the names from the earlier draft. The properties in the current specification are `text-box-trim` and `text-box-edge`, so the copied lines are not the ones to ship, and a component built from them comes out taller than the design. Write the current properties by hand, and say in the [handoff](../design-systems/handoff.md) notes that the layer is trimmed.
+**Copying the CSS that Figma shows for a trimmed layer.** Figma Learn says that Dev Mode, the view developers use to inspect a design, shows `leading-trim: both;` for a layer with vertical trim turned on,<sup>15</sup> and that the setting translates to `leading-trim` and `text-edge`.<sup>16</sup> Those are the names from the earlier draft. The properties in the current specification are `text-box-trim` and `text-box-edge`, so the copied lines are not the ones to ship, and a component built from them comes out taller than the design. Write the current properties by hand, and say in the [handoff](../design-systems/handoff.md) notes that the layer is trimmed.
 
-### In practice
+### Do and don't
 
-* **Check support before relying on it.** MDN marks `text-box-trim` as newly available. It has worked across the latest devices and browser versions since August 2026, and it might not work in older ones (read on 24 December 2026).<sup>17</sup> Where it is not supported, the text keeps its untrimmed box, so check that the layout still holds.
-* **Choose the edges per script.** The capitals and the baseline suit labels in a script that has capital letters. For other scripts, look at what the text aligns to before you trim, and test with real words. Where no edge fits, leave the text untrimmed.
-* **Record it in the component spec.** A padding [token](../design-token.md), a named design decision that tools and code share, describes a different distance on a trimmed layer than on an untrimmed one. State which one each component uses.
+| Do | Don't |
+| --- | --- |
+| Choose the edges for each script, and test with real words. The capitals and the baseline suit a script that has capital letters. Where no edge fits, leave the text untrimmed. | Use the capitals and the baseline for every script. |
+| Look at the height of the whole component after you trim. The text box gets shorter, so a button or a row can shrink too,<sup>17</sup> most of all beside an icon. | Trim the label and keep the old padding. |
+| Say in the component's notes that its text is trimmed. A padding [token](../design-token.md), a named design decision that tools and code share, describes a different distance on a trimmed layer. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
+| Check that the layout still works without the trim. MDN says that `text-box-trim` has worked in the latest browsers since August 2026, and may not work in older ones (read on 26 December 2026).<sup>18</sup> | Rely on it for text that would not fit without it. |
 
 ***
 
 ### Also called
 
-Figma: Vertical trim · CSS: `text-box-trim`, used together with `text-box-edge`, or both at once with the shorthand `text-box`.<sup>18</sup> Earlier drafts of the CSS specification called the two properties `leading-trim` and `text-edge`, which is where the name "leading trim" comes from.<sup>19</sup>
+Figma: Vertical trim · CSS: `text-box-trim`, used together with `text-box-edge`, or both at once with the shorthand `text-box`.<sup>19</sup> Earlier drafts of the CSS specification called the two properties `leading-trim` and `text-edge`, which is where the name "leading trim" comes from.<sup>20</sup>
 
 ### Related terms and mentions
 
@@ -90,7 +93,7 @@ Figma: Vertical trim · CSS: `text-box-trim`, used together with `text-box-edge`
 ### Sources
 
 1. "Use vertical trim to remove the extra space above and below text" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties); in CSS the matching property "specifies which of the over and under edges of text content to trim" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
-2. "In digital font files, the height contains all characters, including capital letters, ascenders, descenders, etc" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
+2. "the ascent and descent font metrics themselves often include extra space above and below the most typical glyph shapes in order to accommodate occasional characters and diacritics that ascend or descend beyond the typical bounds" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 3. "This can include the leading at the text's block-start edge and block-end edges and the spacing defined inside the font" - text-box-edge, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-edge](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-edge)
 4. "trim the block-start side of the first formatted line to the specified metric of its root inline box" and "trim the block-end side of the last formatted line to the specified metric of its root inline box" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 5. "This allows text layers to behave like other components in your layout by removing ambiguity around the bounding box of text content" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
@@ -105,6 +108,7 @@ Figma: Vertical trim · CSS: `text-box-trim`, used together with `text-box-edge`
 14. "This setting won't change the measurements or properties of the text layer, but it may change the final dimensions of its parent layer" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 15. "If vertical trim is enabled on a text layer, you'll see leading-trim: both; in the Typography section in Dev Mode" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 16. "Vertical trim translates to two CSS properties in Dev Mode: leading-trim and text-edge. It's worth noting that both of these properties are draft features that aren't widely supported by web browsers" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-17. "Since August 2026, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
-18. "The text-box CSS shorthand property corresponds to the text-box-trim and text-box-edge properties" - text-box, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box)
-19. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+17. "This setting won't change the measurements or properties of the text layer, but it may change the final dimensions of its parent layer" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+18. "Since August 2026, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
+19. "The text-box CSS shorthand property corresponds to the text-box-trim and text-box-edge properties" - text-box, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box)
+20. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

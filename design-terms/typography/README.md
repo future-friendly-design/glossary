@@ -74,7 +74,7 @@ Line height is how much space each line takes up, including the text. Leading is
 
 [**Leading**](leading.md)
 
-In typography, leading is the distance from one line of text to the next, usually measured from one baseline to the next.
+In typography, leading is an older word for line height, which is the distance from one line of text to the next, usually measured from one baseline to the next.
 
 [**Line height**](line-height.md)
 
