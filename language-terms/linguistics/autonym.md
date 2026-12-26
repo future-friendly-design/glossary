@@ -51,7 +51,7 @@ An autonym, the name that people use for their own language, is a small part of 
 
 Somebody on a team might say, "The language picker is already built, so adding Japanese is just one more word in the list!"
 
-It's true that the autonym is one word and stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But it also brings the writing of its language into the picker.
+It's true that the autonym is one word and stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the name also brings the writing of its language into the picker.
 
 The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Those symbols decide whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
 
