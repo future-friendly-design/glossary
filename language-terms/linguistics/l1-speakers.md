@@ -50,7 +50,7 @@ The idea of an L1, a first language, turns up in two places: in the speaker coun
 
 * **Speaker counts in research.** "Number of speakers" has no clear meaning until you know who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse.
 * **Form fields that ask about language.** A field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field [component](../../design-terms/component.md).
-* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup> The length of the lines and the space between them matter as well, and [Readability](../../design-terms/typography/readability.md) explains that part.
+* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader, who learned it later, may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup>
 
 ### Do and don't
 

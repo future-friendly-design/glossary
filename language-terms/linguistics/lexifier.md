@@ -37,7 +37,7 @@ tags:
 
 A lexifier is the language that most of the words in a pidgin or creole come from.<sup>1</sup><sup>2</sup>
 
-For example, French is the lexifier of Haitian Creole,<sup>3</sup> and English is the lexifier of Nigerian Pidgin.<sup>4</sup> A [pidgin](pidgin.md) and a [creole](creole.md) are both [languages](language.md) that formed when groups who spoke different languages came into contact. Linguists do not agree on where one ends and the other begins, but the word "lexifier" is used for both.
+For example, French is the lexifier of Haitian Creole,<sup>3</sup> and English is the lexifier of Nigerian Pidgin.<sup>4</sup> A [pidgin](pidgin.md) and a [creole](creole.md) are both [languages](language.md) that formed when groups who spoke different languages came into contact. The word "lexifier" is used for both.
 
 A few pidgins and creoles draw heavily on two languages. Saramaccan, a creole spoken in Suriname, draws on English and Portuguese.<sup>5</sup> The words also tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>6</sup>
 
@@ -45,7 +45,7 @@ The name comes from "lexicon", the word linguists use for the vocabulary of a la
 
 ### Why it matters in design systems
 
-A lexifier is the language that gave a pidgin or a creole most of its words. The relationships between a lexifier and the parts of a [design system](../../design-terms/design-system.md) are strongest when a translation is missing, and software or a team has to choose which language to show instead. A lexifier often looks like the obvious choice. For example:
+The relationships between a lexifier, the language that gave a pidgin or a creole most of its words, and the parts of a [design system](../../design-terms/design-system.md) are strongest when a translation is missing, and software or a team has to choose which language to show instead. A lexifier often looks like the obvious choice, because the two languages share so many words. For example:
 
 * **The backup language of an app.** When a product does not have a person's language, software can show another one, called a fallback. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> It does not work in the other direction, so a reader of French is not sent to Haitian Creole.<sup>10</sup> The team that sets up each [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, can choose another fallback. Showing French does not mean that Haitian Creole is covered, because only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains.
 * **Spelling.** A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. French writes créole, and Haitian Creole writes kreyòl.<sup>11</sup> A spelling checker set to French can mark the correct word as a mistake.

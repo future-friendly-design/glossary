@@ -54,7 +54,7 @@ How languages are grouped by descent, gathered into broader identities, and give
 
 [**Dialect**](dialect.md)
 
-A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.
+A dialect is a variety, or form, of a language that one group of people uses, such as people from the same region, age group or social class.
 
 [**ISO 639-3**](iso-639-3.md)
 

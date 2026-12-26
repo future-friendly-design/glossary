@@ -47,8 +47,8 @@ The online Atlas is no longer at its old UNESCO address (checked December 26, 20
 
 A team that wants to add a language often starts by searching for facts about it, and copies what it finds into a plan or a spreadsheet. The UNESCO Atlas of the World's Languages in Danger is connected to a [design system](../../design-terms/design-system.md) most strongly at that point, when facts from a reference work become product data. It affects:
 
-* **Research before you add a language.** The Atlas can tell you other names for an [endangered language](endangered-language.md), where it is spoken and which sources to read next. Its regional chapters explain the history behind the entries. It cannot tell you which characters or fonts the language needs. Its editors wanted to show which languages have a written form, and found that it was not possible to put on the maps.<sup>5</sup>
-* **Language lists and codes.** Names differ between sources, so match languages by ISO 639-3 code and not by name. Show people the [autonym](autonym.md), the name the community uses, which may not be the name in the Atlas.
+* **Research before you add a language.** The Atlas can tell you other names for an [endangered language](endangered-language.md), where it is spoken and which sources to read next. Its regional chapters explain the history behind the entries. It cannot tell you which characters or fonts the language needs, and its maps do not show whether it has a written form.<sup>5</sup>
+* **Language lists and codes.** Names differ between sources, so match languages by their three-letter ISO 639-3 code and not by name. Show people the [autonym](autonym.md), the name the community uses, which may not be the name in the Atlas.
 * **Your [source of truth](../../design-terms/source-of-truth.md).** An online reference can move or close, and this one did. Keep a copy of each fact you use in your [documentation](../../design-terms/design-systems/documentation.md), so that you still have it when a link breaks.
 
 ### Do and don't

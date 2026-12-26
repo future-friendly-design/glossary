@@ -5,7 +5,7 @@ aliases:
   - language variety
 level: foundational
 depth: deep
-summary: A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.
+summary: A dialect is a variety, or form, of a language that one group of people uses, such as people from the same region, age group or social class.
 related:
   - language
   - macrolanguage
@@ -36,7 +36,7 @@ tags:
 
 ## Definition
 
-A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.<sup>1</sup>
+A dialect is a variety, or form, of a language that one group of people uses, such as people from the same region, age group or social class.<sup>1</sup>
 
 For example, British English, Canadian English and American English are three dialects of English, and each has smaller dialects within it. People often confuse Canadian English with the other two, because it shares some spellings with each of them:
 
