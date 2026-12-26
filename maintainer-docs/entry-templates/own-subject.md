@@ -41,6 +41,6 @@ There is no Example and no In practice. Her examples and her advice go in the ap
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-25: "How teams do it" and "Future friendly approach to ..." replaced Example and In practice, so that readers can tell the definition from one team's way of working |
-| Older shape | None. All 77 written entries have the approach section. The 78th page, [Pure alias](../../design-terms/design-tokens/pure-alias.md), is a placeholder. None has the References layout yet |
+| Older shape | None. All 77 written entries have the approach section. The 78th page, [Pure alias](../../design-terms/design-tokens/pure-alias.md), is a placeholder. For the pages with the References layout, [every-page.md](every-page.md#state-of-the-shared-parts) has the command that lists them |
 | Without "How teams do it" | [Extended collection](../../design-terms/design-systems/extended-collection.md), [Relationship](../../design-terms/systems-thinking/relationship.md) and [System](../../design-terms/systems-thinking/system.md) |
 | Decided by | Claude proposed the two sections, and Sam approved them for design tokens and design systems and named the second one. Using them for systems thinking, the number of design systems and the rule for `depth` are Claude's choices |

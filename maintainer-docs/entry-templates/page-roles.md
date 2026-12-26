@@ -26,5 +26,5 @@ Decided on 2026-10-14: a parent names its pieces in its Definition, a child's se
 | | |
 | --- | --- |
 | State | Proposed |
-| Counted on 2026-12-26 | `child_of` is on 111 of the 235 entries. None of the pages in Writing systems & scripts, Internationalization & localization, Text encoding & characters or Text shaping & layout has it |
-| Before you edit | In Writing systems & scripts, suggest a parent to Sam and do not add it, because she wrote those pages |
+| Counted on 2026-12-26 | `child_of` is on 170 of the 235 entries. In Writing systems & scripts, every page but Writing system has it. None of the pages in Internationalization & localization, Text encoding & characters or Text shaping & layout has it |
+| Before you edit | In Writing systems & scripts, the Definition is Sam's own writing, so suggest a change to her when it does not name its parent |

@@ -56,5 +56,5 @@ What does not carry over is in the Definition, in the last column of Members, an
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-07-07: the first version, made from the template for one script |
-| Older shape | None. Both pages match. Neither has the References layout yet |
-| Before you edit | Sam wrote the pages in this section. Suggest a change to her, and do not edit them, links and References included |
+| Older shape | None. Both pages match, and both have the References layout |
+| Before you edit | The text on these pages is Sam's own writing. Agents add only the part below the `***`. They may correct a fact that a primary source shows to be wrong, with the source, and tell her afterwards. Suggest any other change to her |
