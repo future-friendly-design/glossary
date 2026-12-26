@@ -234,7 +234,7 @@ class Backlinks(unittest.TestCase):
         self.assertEqual(run(stale, backlinks, S)[2], files)
 
     def test_hard_names(self):
-        for name, term in [("'It''s [a] <b> mark'", "It's [a] <b> mark"), ('"M\\u00e1rk"', "M\u00e1rk"), ("Mark # a note", "Mark"), ("'`a` \\ [b] (c) *d* _e_ & f'", "`a` \\ [b] (c) *d* _e_ & f"), ("2026-02-31", "2026-02-31"), ("ꠍꠤꠟꠐꠤ", "ꠍꠤꠟꠐꠤ")]:
+        for name, term in [("'It''s [a] <b> mark'", "It's [a] <b> mark"), ('"M\\u00e1rk"', "M\u00e1rk"), ("Mark # a note", "Mark"), ("'`a` \\ [b] (c) *d* _e_ & f'", "`a` \\ [b] (c) *d* _e_ & f"), ("ꠍꠤꠟꠐꠤ", "ꠍꠤꠟꠐꠤ")]:
             for page in (M, S):
                 files = site()
                 files[page] = files[page].replace(f"term: {'Mark' if page == M else 'Script'}", f"term: {name}")
@@ -242,6 +242,10 @@ class Backlinks(unittest.TestCase):
                 code, out, _ = run(after, check_glossary)
                 self.assertEqual(code, 0, (name, page, out))
                 self.assertEqual(backlinks.term(page, after[page]), term)
+
+    def test_a_name_that_does_not_parse(self):
+        for name, shown in (("2026-02-31", "2026-02-31"), ('""', "mark"), ('"open', '"open')):
+            self.assertEqual(backlinks.term(M, f"---\nterm: {name}\n---\n"), shown)
 
     def test_renamed_section_is_only_a_note(self):
         files = site()
