@@ -81,7 +81,7 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 
 <summary>To read the levels it gives: what do they mean, and are they still true? (4)</summary>
 
-* [Ethnologue](ethnologue.md): a catalogue of living languages, with a new edition every year. Use it to check a fact that the Atlas gave in 2010
+* [Ethnologue](ethnologue.md): a catalogue of living languages, with a new edition every year. Use it for newer facts about where a language is spoken and by how many people, and compare the numbers with a second source
 * [Glottolog](glottolog.md): a free catalogue of languages. The Atlas is one of the sources for its status labels, so a label there may repeat an old level from the Atlas
 * [Language](language.md): a system of words and grammar that a community uses. Ask the community before you call its language extinct. The Atlas lists the pentl’ach language as extinct. Its community never accepted that, and in 2023 the language was announced as living
 * [UNESCO endangerment scale](unesco-endangerment-scale.md): the six levels that the Atlas uses. The Atlas does not list languages at the level "safe", so a language that is missing from it may be safe, or may have been missed

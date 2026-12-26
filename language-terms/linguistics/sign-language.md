@@ -80,7 +80,7 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 <summary>To plan for people who sign: is text enough? (4)</summary>
 
-* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires captions at Level A for recorded video, and signing only at Level AAA, so signing has to be your own decision
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires captions at Level A for recorded video with sound, and signing only at Level AAA, so signing has to be your own decision
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a video player. Leave a place for the signer that captions, buttons and logos do not cover
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan the signer and the captions in its video player from the start, because some people want both together
 * [L2 speakers](l2-speakers.md): the people who learned a language after their first. A written language is often the second one for people who sign, so captions do not replace signing

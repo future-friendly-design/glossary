@@ -231,7 +231,7 @@ Some languages are the example on another page:
 * [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but the font still needs instructions for placing the marks
 * [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. A layout made for horizontal lines cannot simply be reused
 * [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The whole layout is mirrored, and developers have to set the direction, because naming the language in the code does not do it
-* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. A new language in a direction you already support is a much smaller job than one that brings a new direction
+* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. A new language is a much bigger job when it brings a new direction or a new script
 
 </details>
 
