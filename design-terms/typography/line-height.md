@@ -179,7 +179,7 @@ If another way suits your team, use it.
 <summary>To space text well: which other spacing words will you meet? (3)</summary>
 
 * [Leading](leading.md): an older word for it, which can also mean only the extra space between lines
-* [Measure](measure.md): how long a line runs, and longer lines need more space between them
+* [Measure](measure.md): how long a line runs, and longer lines usually need more space between them
 * [Vertical trim](vertical-trim.md): removes the extra space above and below text, so that the label in a button can look centred
 
 </details>
