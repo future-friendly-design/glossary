@@ -223,6 +223,8 @@ def check(files):
     related = {}
     for p in entries:
         m = RELATED_SECTION.search(body[p])
+        if bool(m) != bool(backlinks.related(text[p])):
+            fails.append(f"{p}: take the code out of the heading \"Related terms and mentions\", or the section cannot be checked")
         if m:
             related[p] = {path for _, path in links_in(p, m[1])}
             if p in newer:
