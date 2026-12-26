@@ -105,7 +105,7 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 <summary>To ask people about their languages: what does the form have to allow? (4)</summary>
 
-* [Autonym](autonym.md): the name people use for their own language. Use it in the list where people choose the language they want to read, and let them change it at any time
+* [Autonym](autonym.md): the name people use for their own language. Use it in the list where people choose the language they want to read, and let them change their choice at any time
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a form field. A question about first languages has to accept more than one answer
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Agree on the wording and the type of field for each question about language, so that every form asks it in the same way
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. It can be somebody's first language, so written text may not be enough

@@ -83,7 +83,7 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 
 * [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. "French-based" says where the words came from, and not that people can read French
 * [Dialect](dialect.md): a form of a language that one group of people uses. A creole is not a dialect of its lexifier, so do not list it as a version of that language
-* [Language family](language-family.md): a group of languages that developed from the same earlier one. A lexifier gave another language its words, and that alone does not mean that somebody who reads one can read the other
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. A lexifier gave another language most of its words, and that alone does not mean that somebody who reads one can read the other
 * [Pidgin](pidgin.md): a new language that forms between groups who share no language. English gave Nigerian Pidgin most of its words, but text in one is not text in the other
 
 </details>
