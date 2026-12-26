@@ -69,10 +69,10 @@ Look up the family and the script separately. The family tells you about the his
 
 These terms help with the next question you may have:
 
-* **To tell it from terms close to it** (how close are the languages?): [Macrolanguage](macrolanguage.md) · [Dialect](dialect.md) · [Language](language.md)
+* **To tell it apart from similar terms** (how close are the languages?): [Macrolanguage](macrolanguage.md) · [Dialect](dialect.md) · [Language](language.md)
 * **To check what the screen has to show** (which script does each language use?): [Script](../writing-systems-and-scripts/script.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 * **To look up a family** (who are the relatives of this language?): [Glottolog](glottolog.md)
-* **To see another way to group languages** (are they related, or only built the same way?): [Agglutinative language](agglutinative-language.md)
+* **To see another way to group languages** (do they share a history, or only build words the same way?): [Agglutinative language](agglutinative-language.md)
 
 This page is part of [Language & linguistics](./).
 

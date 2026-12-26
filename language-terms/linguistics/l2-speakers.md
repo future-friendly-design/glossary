@@ -78,8 +78,8 @@ Trusting a readability score. These tools measure things like the length of word
 
 These terms help with the next question you may have:
 
-* **To compare them with people who grew up with the language** (which group does a number count?): [L1 speakers](l1-speakers.md) · [Ethnologue](ethnologue.md)
-* **To make text easier to read and use** (are the words and the layout clear?): [Readability](../../design-terms/typography/readability.md) · [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md)
+* **To compare them with people who grew up with the language** (which group does a number include?): [L1 speakers](l1-speakers.md) · [Ethnologue](ethnologue.md)
+* **To make text easier to read and use** (are the words and the layout clear?): [Readability](../../design-terms/typography/readability.md) · [Accessibility](../../design-terms/design-systems/accessibility.md)
 * **To plan for people who sign** (is the written text their second language?): [Sign language](sign-language.md)
 * **To see how a second language can become a first one** (what happens when children grow up with it?): [Pidgin](pidgin.md) · [Creole](creole.md)
 

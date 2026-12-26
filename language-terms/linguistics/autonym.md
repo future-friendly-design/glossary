@@ -72,10 +72,10 @@ The second row rests on a requirement. At Level AA, WCAG 2.2, the [accessibility
 
 These terms help with the next question you may have:
 
-* **To name a language for people who do not speak it** (which name do they already know?): [Exonym](exonym.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+* **To name a language for people who do not speak it** (which name do they already know?): [Exonym](exonym.md)
 * **To show every name on the screen** (does a font have all the shapes?): [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Tofu](../../programming-terms/fonts/tofu.md)
 * **To label and store the names** (which code goes with a name, and where does the name come from?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Source of truth](../../design-terms/source-of-truth.md)
-* **To put the names in order** (what comes first when the scripts differ?): [Collation](../../programming-terms/internationalization-and-localization/collation.md)
+* **To put the names in order** (what comes first when the names use different scripts?): [Collation](../../programming-terms/internationalization-and-localization/collation.md)
 
 This page is part of [Language & linguistics](./).
 

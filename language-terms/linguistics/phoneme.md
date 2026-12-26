@@ -70,9 +70,10 @@ Respelling a word in a hidden label so that a screen reader says it correctly. A
 These terms help with the next question you may have:
 
 * **To see how sounds are written** (which symbols stand for a sound?): [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Writing system](../writing-systems-and-scripts/writing-system.md)
-* **To sort and show names by how they are said** (in what order, and with how much space?): [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Line height](../../design-terms/typography/line-height.md)
+* **To sort names by how they are said** (what order do readers expect?): [Collation](../../programming-terms/internationalization-and-localization/collation.md)
+* **To show how a word is said** (is there room for small text above it?): [Line height](../../design-terms/typography/line-height.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md)
 * **To plan for more than one way of saying a word** (does everybody say it the same way?): [Dialect](dialect.md)
-* **To learn how the idea works without sound** (what are the parts of a sign?): [Sign language](sign-language.md)
+* **To see how the idea works in languages without sound** (what are the parts of a sign?): [Sign language](sign-language.md)
 * **To start from the bigger idea** (what counts as a language?): [Language](language.md)
 
 This page is part of [Language & linguistics](./).

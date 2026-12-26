@@ -73,7 +73,7 @@ First ask which language the content is in, and whether it is written or spoken.
 
 These terms help with the next question you may have:
 
-* **To tell it from terms close to it** (is it a language, a dialect or a family?): [Language](language.md) · [Dialect](dialect.md) · [Language family](language-family.md)
+* **To tell it apart from similar terms** (is it a language, a dialect or a family?): [Language](language.md) · [Dialect](dialect.md) · [Language family](language-family.md)
 * **To label it in code** (the broad code or the narrow one?): [ISO 639-3](iso-639-3.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md)
 * **To show each language on the screen** (do they share a script?): [Script](../writing-systems-and-scripts/script.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
 

@@ -78,7 +78,7 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 These terms help with the next question you may have:
 
-* **To tell it from terms close to it** (did it start as a pidgin, and where do its words come from?): [Pidgin](pidgin.md) · [Lexifier](lexifier.md)
+* **To tell it apart from similar terms** (did it start as a pidgin, and where do its words come from?): [Pidgin](pidgin.md) · [Lexifier](lexifier.md)
 * **To find the people who grew up with it** (who needs it as their own language?): [L1 speakers](l1-speakers.md)
 * **To add it to a product** (which name, code and spelling will you use?): [Autonym](autonym.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
 

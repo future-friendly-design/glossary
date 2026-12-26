@@ -37,7 +37,7 @@ tags:
 
 An agglutinative language is a language that builds words by adding small parts one after another, and each part usually has one meaning, such as "more than one" or "my".<sup>1</sup>
 
-Turkish is a standard example.<sup>2</sup> In Turkish, `ev` means "house". Add `ler`, which means more than one, and `im`, which means "my", and the result is one word, `evlerim`, "my houses".<sup>3</sup> Linguists call the smallest parts that carry meaning morphemes. Finnish is also grouped with the agglutinative [languages](language.md).<sup>4</sup>
+Turkish is a standard example.<sup>2</sup> In Turkish, `ev` means "house". Add `ler`, which means more than one, and `im`, which means "my", and the result is one word, `evlerim`, "my houses".<sup>3</sup> Linguists call these parts morphemes. Finnish is also grouped with the agglutinative [languages](language.md).<sup>4</sup>
 
 Other languages build words in other ways. In a fusional language, one ending can hold several meanings at once. The `ó` in Spanish `habló` says that he or she spoke, and that it was in the past.<sup>5</sup> In an isolating language, such as Vietnamese, words do not change to show grammar. Separate words do that.<sup>6</sup> These types are a rough guide, because one language can show features of several.<sup>7</sup>
 
@@ -73,9 +73,9 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 These terms help with the next question you may have:
 
 * **To make room for long words** (will the text still fit?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Component](../../design-terms/component.md)
-* **To test before the translation is ready** (does the layout hold one very long word?): [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
-* **To let the browser break a word** (does the code say which language it is?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
-* **To see another way to group languages** (are they related, or only built the same way?): [Language family](language-family.md)
+* **To test before the translation is ready** (does the layout still work with one very long word?): [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+* **To let a browser split a long word** (does the code say which language it is?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
+* **To see another way to group languages** (do they share a history, or only build words the same way?): [Language family](language-family.md)
 
 This page is part of [Language & linguistics](./).
 

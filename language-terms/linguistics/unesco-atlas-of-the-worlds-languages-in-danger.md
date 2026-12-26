@@ -49,7 +49,7 @@ A team that wants to add a language often starts by searching for facts about it
 
 * **Research before you add a language.** The Atlas can tell you other names for an [endangered language](endangered-language.md), where it is spoken and which sources to read next. Its regional chapters explain the history behind the entries. It cannot tell you which characters or fonts the language needs, and its maps do not show whether it has a written form.<sup>5</sup>
 * **Language lists and codes.** Names differ between sources, so match languages by their three-letter ISO 639-3 code and not by name. Show people the [autonym](autonym.md), the name the community uses, which may not be the name in the Atlas.
-* **Your [source of truth](../../design-terms/source-of-truth.md).** An online reference can move or close, and this one did. Keep a copy of each fact you use in your [documentation](../../design-terms/design-systems/documentation.md), so that you still have it when a link breaks.
+* **Your [source of truth](../../design-terms/source-of-truth.md).** An online reference can move or close, as the online Atlas did. Keep a copy of each fact you use in your [documentation](../../design-terms/design-systems/documentation.md), so that you still have it when a link breaks.
 
 ### Do and don't
 
