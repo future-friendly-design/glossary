@@ -70,6 +70,8 @@ Proposed: try a new shape on one or two real pages first, and settle it before c
 Add a middle section only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
 Definition and the three closing sections are on every entry, and so is Why it matters, except on the pages about one script.
 Common mistake is worth keeping where there is a real one, because agents in earlier tests rated it highly.
+Leave Example out when the points and the Do and don't table already show the case (proposed).
+In a test on Phoneme, readers found the same guidance without the Example, and lost much of it without the table.
 [CONTRIBUTING.md](../CONTRIBUTING.md) has the standard format in full, and every entry ends with Related terms and mentions, Further reading and Sources.
 
 | Kind of page | Shape | Example | State |
