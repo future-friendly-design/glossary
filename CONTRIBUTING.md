@@ -46,7 +46,7 @@ Contributors who agree to be named are listed in [`CONTRIBUTORS.md`](https://git
 
 ## How terms are organized
 
-Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic (if two fit, choose the one with the most similar terms) and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation, and a link on the category's overview page. Every entry you link to should also list yours under its own "Related terms and mentions"; if you get stuck on that part, say so in your pull request. A check on your pull request tells you if one of these is missing. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
+Each term is its own markdown file under [`language-terms/`](https://github.com/future-friendly-design/glossary/tree/main/language-terms), [`design-terms/`](https://github.com/future-friendly-design/glossary/tree/main/design-terms), [`programming-terms/`](https://github.com/future-friendly-design/glossary/tree/main/programming-terms) or [`terms/`](https://github.com/future-friendly-design/glossary/tree/main/terms). Most sit in a topic subfolder, such as `design-terms/typography/`; put a new term in the subfolder for its topic (if two fit, choose the one with the most similar terms) and add a line for it in [`SUMMARY.md`](https://github.com/future-friendly-design/glossary/blob/main/SUMMARY.md), which is the site's navigation, and a link on the category's overview page. An entry you link to should also list yours at the bottom; if you get stuck on that part, say so in your pull request and a maintainer will do it. A check on your pull request tells you if one of these is missing. The filename is the term's **slug** (lowercase, hyphenated): `line-height.md`, `grapheme-cluster.md`. The slug is permanent, even if the file moves to another folder, so it can be linked to as a stable address. One concept, one file.
 
 A term belongs to one or more categories. This release covers ten (writing systems & scripts; language & linguistics; typography; design tokens; design systems; systems thinking; fonts; internationalization & localization; text shaping & layout; text encoding & characters), and the set will expand as the glossary grows into a broader design-system reference. Each category also has an **overview** page, the `README.md` in its folder, that introduces the area and links its member terms.
 
@@ -97,7 +97,7 @@ Put the parent and the contrasted terms in `related` as well.
 
 ### Body
 
-Sections run in this fixed order. Definition and the closing sections are on every entry, and most also have "Why it matters in design systems". "Common mistake" and "In practice" are added only for **deep** entries that have real practitioner value to add. Only Definition is a `##` heading; every other section is `###`.
+Sections run in this fixed order. Definition and everything from References down are on every entry, and most also have "Why it matters in design systems". "Common mistake" and "In practice" are added only for **deep** entries that have real practitioner value to add. Only Definition, References and Cited sources are `##` headings; every other section is `###`.
 
 ```markdown
 # Line height            (the term's display name)
@@ -122,21 +122,36 @@ tells it.
 
 ***
 
-### Also called          (only when the term has another name)
-What tools and specs call this, e.g. "Figma: Line height. CSS: line-height."
+## References            (every entry)
+
+**Parent:** [Typography](../../terms/typography.md)   (only when the entry has `child_of`)
+
+**Also called:**         (only when the term has another name)
+
+* `line-height`: the name in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height). Each name links to somebody who uses it.
 
 ### Related terms and mentions   (every entry)
-Links to the related terms, every glossary term the entry mentions, and the overview page of its category.
 
-### Further reading      (every entry)
+<details>
+
+<summary>To choose or change a font: will the old line height still fit? (2)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): a short reason that says how the two are connected
+* [Typeface](../../programming-terms/fonts/typeface.md): the terms go A to Z inside each group
+
+</details>
+
+### Further learning     (every entry)
 The typed source links from frontmatter, rendered out.
 
-### Sources              (every entry)
+## Cited sources         (every entry)
 A numbered list: the quoted words, the page they come from, and its link. Each number
 matches a raised number, `<sup>1</sup>`, on the claim it backs up in the text above.
 ```
 
-**Related terms and mentions**, **Further reading** and **Sources** are mandatory on every entry. An entry without them is incomplete.
+**References**, **Related terms and mentions**, **Further learning** and **Cited sources** are mandatory on every entry. An entry without them is incomplete. Every glossary term that the entry links, apart from the parent, goes in one of the groups. A script adds one more closed block, called Backlinks, for the pages that link to yours; you do not have to write it. [Line height](https://github.com/future-friendly-design/glossary/blob/main/design-terms/typography/line-height.md) shows all of this on a real page, and [the shared template](https://github.com/future-friendly-design/glossary/blob/main/maintainer-docs/entry-templates/every-page.md#references) explains each part.
+
+Most older entries still have an earlier version of this part, with the headings Also called, Further reading and Sources. When you edit one of those, leave its headings as they are.
 
 Some kinds of entry have a shape of their own, and each has a template that lists its sections in order. Use the template in place of the order and the depths on this page:
 

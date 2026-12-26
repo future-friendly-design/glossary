@@ -8,15 +8,16 @@ import check_templates as c
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NAMES = ("standard-term", "one-script", "family-of-scripts", "own-subject", "typography-term", "linguistics-term")
 TEMPLATES = {n: c.read_template(c.read(f"{c.FOLDER}/{n}.md")) for n in NAMES}
-END = ["### Related terms and mentions", "### Further reading", "### Sources"]
+END = ["## References", "### Related terms and mentions", "### Further learning", "## Cited sources"]
+OLD = ["### Related terms and mentions", "### Further reading", "### Sources"]
 WHY = "### Why it matters in design systems"
 SCRIPT = ["## Definition", "### Thai script profile", "### Thai script rules and digital use considerations", "### In practice", *END]
 FOLDERS = {"standard-term": "programming-terms/fonts", "own-subject": "design-terms/design-tokens", "typography-term": "design-terms/typography",
            "linguistics-term": "language-terms/linguistics", "one-script": "language-terms/writing-systems-and-scripts",
            "family-of-scripts": "language-terms/writing-systems-and-scripts"}
 GOOD = {
-    "standard-term": ["## Definition", WHY, "### Examples", "### Common mistake", "### In practice", "***", "### Also called", *END],
-    "own-subject": ["## Definition", WHY, "### How teams do it", "### Future friendly approach to names", "***", "### Also called", *END],
+    "standard-term": ["## Definition", WHY, "### Examples", "### Common mistake", "### In practice", "***", *END],
+    "own-subject": ["## Definition", WHY, "### How teams do it", "### Future friendly approach to names", "***", *END],
     "typography-term": ["## Definition", WHY, *END],
     "linguistics-term": ["## Definition", WHY, "### Do and don't", "### Future friendly approach to dialects", *END],
     "one-script": SCRIPT,
@@ -45,24 +46,29 @@ class Templates(unittest.TestCase):
 
     def test_a_section_every_page_needs(self):
         for name, headings in GOOD.items():
-            self.assertIn('has no "### Sources"', found(name, headings[:-1]), name)
-        self.assertIn("Future friendly approach", found("own-subject", ["## Definition", WHY, "### Also called", *END]))
+            self.assertIn('has no "## Cited sources"', found(name, headings[:-1]), name)
+        self.assertIn("Future friendly approach", found("own-subject", ["## Definition", WHY, *END]))
         self.assertIn("{Script} profile", found("one-script", [h for h in SCRIPT if "profile" not in h]))
 
     def test_also_called_too_high(self):
-        page = ["## Definition", WHY, "### Also called", "***", *END]
+        page = ["## Definition", WHY, "### Also called", "***", *OLD]
         self.assertIn("too high", found("standard-term", page))
-        self.assertEqual(found("standard-term", ["## Definition", WHY, "***", "### Also called", *END]), "")
+        self.assertEqual(found("standard-term", ["## Definition", WHY, "***", "### Also called", *OLD]), "")
 
-    def test_newer_references(self):
-        page = ["## Definition", WHY, "***", "## References", END[0], "### Further learning", "## Cited sources"]
-        self.assertEqual(found("typography-term", page), "")
-        self.assertIn('no "### Sources"', found("typography-term", page[:-1]))
+    def test_older_references(self):
+        """A page that is not converted is compared only above the ***. One that is converted has no older heading."""
+        for name in NAMES:
+            above = [h for h in GOOD[name] if h not in END]
+            self.assertEqual(found(name, [*above, *OLD]), "", name)
+            self.assertIn('no "## Cited sources"', found(name, [*above, *OLD[:-1]]), name)
+            self.assertNotIn("Also called", found(name, [*above, "### Also called", *OLD]), name)
+        for old in ("### Also called", "### Further reading", "### Sources"):
+            self.assertIn(f'has the section "{old}"', found("typography-term", ["## Definition", WHY, *END, old]))
 
     def test_left_alone(self):
         self.assertEqual(found("standard-term", ["## Key terms"], "entry_type: overview"), "")
         self.assertEqual(found("own-subject", ["## Definition"], "summary: Entry in progress."), "")
-        self.assertIn("Sources", found("own-subject", ["## Definition"], "status: drafted"), "a new draft is compared")
+        self.assertIn("Cited sources", found("own-subject", ["## Definition"], "status: drafted"), "a new draft is compared")
         self.assertEqual(found("standard-term", [*GOOD["standard-term"][:2], "#### A small heading", "```\n### In code\n```", *END]), "")
         self.assertEqual(found("standard-term", ["## Definition", WHY + "&#x20;", *END]), "")
 

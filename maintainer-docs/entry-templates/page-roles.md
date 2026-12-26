@@ -10,7 +10,7 @@ So there is one list of roles, and no template for each combination.
 | Role | What it adds | How to tell |
 | --- | --- | --- |
 | Parent | Its Definition names its children, linked, and says how they connect | Other entries name it in `child_of` |
-| Child | Its Definition names its parent | It has `child_of` |
+| Child | Its Definition names its parent, and so does the Parent line under References | It has `child_of` |
 | Half of a pair that people mix up | Both pages say how the two differ. Today `AGENTS.md` asks this of only one of them, so this would change it | It has `contrasts_with` |
 | Landing page | It lists the terms of its section; see [landing-page.md](landing-page.md) | It is the `README.md` of a topic folder |
 

@@ -32,9 +32,9 @@ The shapes moved as they were. Where the documents disagreed, this is what settl
 - **What makes a page `deep`:** the pages. A page with a Common mistake is `deep` and one without is `core`, on 232 of the 233 entries that have a depth.
 - **Where Example goes:** the pages, and `CONTRIBUTING.md`, which already said that linguistics has an order of its own. It comes before Common mistake on a standard term, and after it on a linguistics term.
 - **Whether every page needs an Example section:** Sam, 2026-12-26: "not every entry needs the full templates". Only 22 pages have the section, and `CONTRIBUTING.md` already let a short example go in the Definition.
-- **What Related terms and mentions holds:** Sam chose groups of terms on 2026-12-26, and Backlinks in a closed block were her idea. One block for all of them is Claude's choice. Both shapes are described until the older pages are changed.
+- **What Related terms and mentions holds:** Sam chose groups of terms on 2026-12-26, and Backlinks in a closed block were her idea. One block for all of them is Claude's choice. The whole part below the `***` got its own layout later that day; see [0037](0037-the-references-part-of-a-page.md).
 - **Which pages to copy:** a page that has the current shape today. Letter spacing is no longer one of them, because it does not have the current typography shape yet.
-- **"Do and don't" or "In practice":** still open. Both are written down as they are used.
+- **"Do and don't" or "In practice":** settled for linguistics and typography, which use "Do and don't". Sam, 2026-12-26: "I'm fine with do and don't if they performed better on agent tests." It is still open for standard terms.
 
 ### Documented in:
 `maintainer-docs/entry-templates/`; `scripts/check_templates.py`; `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`; `maintainer-docs/how-the-glossary-works.md` ("Page shapes").

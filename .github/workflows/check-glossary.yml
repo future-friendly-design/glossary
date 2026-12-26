@@ -33,6 +33,8 @@ jobs:
       - if: ${{ !cancelled() }}
         run: python3 scripts/test_backlinks.py
       - if: ${{ !cancelled() }}
+        run: python3 scripts/test_references.py
+      - if: ${{ !cancelled() }}
         run: python3 scripts/test_keywords.py
       - if: ${{ !cancelled() }}
         run: python3 scripts/test_check_templates.py

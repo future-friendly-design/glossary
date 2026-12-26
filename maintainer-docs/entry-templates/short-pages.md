@@ -10,17 +10,17 @@ The frontmatter has `entry_type: pointer`, and `depth: core`.
 | Heading | What it holds |
 | --- | --- |
 | `## Definition` | What the name means and how it differs from the main term. The first sentence links the main term |
-| `***`, then the closing sections | The same as on every entry |
+| `***`, then everything from `## References` down | The same as on every entry |
 
 **Pages to copy:** [Alphasyllabary](../../language-terms/writing-systems-and-scripts/alphasyllabary.md) and [Logosyllabary](../../language-terms/writing-systems-and-scripts/logosyllabary.md).
 
-Most other names do not need a page. Put them in `aliases`, and under "Also called".
+Most other names do not need a page. Put them in `aliases`, and under "Also called" in the References.
 When a design tool or a specification has its own word for a term, and people look that word up, it gets a full entry of its own and the two link to each other, as Tracking and [Letter spacing](../../design-terms/typography/letter-spacing.md) do.
 
 ## A word with several meanings
 
 For a word that names several different things, where the job of the page is to send the reader to the right one.
-Definition, "Why it matters in design systems" and the closing sections stay as they are.
+Definition, "Why it matters in design systems" and the References stay as they are.
 The sections between them can be replaced by custom ones, such as "The four senses of ...".
 Use it only when each meaning has, or needs, a page of its own ([record 0009](../../adr-decisions/0009-disambiguation-hub-entries-may-use-custom-sections.md)).
 

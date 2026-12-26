@@ -31,11 +31,14 @@ These parts are still Claude's proposals:
 - An alias means the same thing as the term. A broader, narrower or related word gets a link or its own entry.
 - Where another team uses the name for something else, the page says so.
 - Each name has a source.
+- A name that has a full entry of its own is not a keyword here, so that a search finds that entry. `scripts/keywords.py` leaves it out. A short page that only points here does not count.
 - A common other name can also be in the Definition, when it helps somebody understand the term.
 
 The section moved on 85 pages in one pull request, and its wording did not change. Its source numbers did, so that they still go up in reading order.
 Line height was rewritten the same day, and its section moved then.
 Most older entries that have aliases do not have the section yet.
+
+On a page with the References layout ([0037](0037-the-references-part-of-a-page.md)), "Also called" is a line and a list under `## References`, and no longer a heading. Each name links somebody who uses it.
 
 ### Documented in:
 `maintainer-docs/entry-templates/every-page.md` ("Also called"); `scripts/keywords.py`; `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.

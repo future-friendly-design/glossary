@@ -18,9 +18,10 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `### Members` | Every one: a table of the scripts |
 | `### In practice` | Every one |
 | `***` | Every one |
+| `## References` | Every one |
 | `### Related terms and mentions` | Every one |
-| `### Further reading` | Every one |
-| `### Sources` | Every one |
+| `### Further learning` | Every one |
+| `## Cited sources` | Every one |
 
 There is no "Why it matters in design systems". The last column of the first table does that job.
 
@@ -55,5 +56,5 @@ What does not carry over is in the Definition, in the last column of Members, an
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-07-07: the first version, made from the template for one script |
-| Older shape | None. Both pages match. Both have the older Related terms list |
-| Before you edit | Sam wrote the pages in this section. Suggest a change to her, and do not edit them |
+| Older shape | None. Both pages match. Neither has the References layout yet |
+| Before you edit | Sam wrote the pages in this section. Suggest a change to her, and do not edit them, links and References included |

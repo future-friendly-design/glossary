@@ -3,6 +3,10 @@
 **Status:** Accepted
 **Last updated:** 2026-12-26
 
+> Revision note (2026-12-26, later): [0037](0037-the-references-part-of-a-page.md) replaces the shape of the groups.
+> They are closed, each term has a reason, and a term that a table links is in a group as well.
+> The Backlinks block is as described here.
+
 ### What we learned:
 "Related terms and mentions" held one long A to Z list, with the terms a page explains and every page that links to it mixed together.
 On Language it had 137 terms, and Sam Gordashko said: "I'm not sure how the majority of them are connected."

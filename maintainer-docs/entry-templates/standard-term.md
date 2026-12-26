@@ -17,10 +17,10 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | `### Common mistake` | `deep` only |
 | `### In practice` | `deep` only |
 | `***` | Every one |
-| `### Also called` | Only when the term has another name |
+| `## References` | Every one. Holds the parent, and the other names when there are any |
 | `### Related terms and mentions` | Every one |
-| `### Further reading` | Every one |
-| `### Sources` | Every one |
+| `### Further learning` | Every one |
+| `## Cited sources` | Every one |
 
 ## What is particular to this kind
 
@@ -34,6 +34,6 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: Example became optional when the Definition already shows the case, because most pages show it there |
-| Older shape | All pages of this kind have the older Related terms list |
+| Older shape | No page of this kind has the References layout yet |
 | Differs | [Script](../../language-terms/writing-systems-and-scripts/script.md), [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) and [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) have their examples inside "Why it matters", under a `####` heading. [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) has In practice without a Common mistake. Sam wrote these pages, so they stay as they are |
 | Open | Whether "In practice" becomes "Do and don't" here too; see [typography-term.md](typography-term.md) |

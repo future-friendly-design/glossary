@@ -61,6 +61,22 @@ def related(text):
     return m and m.span(1)
 
 
+def broken(part):
+    """None when every closed block is whole and none is inside another, or the label of the first one that is not."""
+    want, label = 0, ""
+    order = ("<details", "<summary", "</summary", "</details")
+    for m in re.finditer(r"(</?(?:details|summary))\b[^>]*>", masked(part), re.I):
+        tag = m[1].lower()
+        if tag == "<summary":
+            label = " ".join(re.split(r"<|\n\s*\n", part[m.end():].lstrip(), maxsplit=1)[0].split())[:80]
+        elif tag == "<details" and not want:
+            label = ""
+        if tag != order[want]:
+            return label or "one with no label"
+        want = (want + 1) % 4
+    return (label or "one with no label") if want else None
+
+
 def is_newer(text):
     """Whether the page has the newer shape, or the start of it: groups of terms, or a block that opens and closes."""
     span = related(text)
@@ -160,13 +176,16 @@ class Site:
             return [f"{page}: it has no \"Related terms and mentions\" section to hold its Backlinks"]
         start, end = related(text)
         part, expected = masked(text)[start:end], self.expected(page)
-        if not START.search(part) and "<summary>" not in part and not re.search(r"</?details\b", part, re.I):
-            return [f"{page}: add its Backlinks; {fix}"] if expected else []
-        tags = [len(re.findall(tag, part, re.I)) for tag in (r"<details\b", r"</details>", r"<summary>", r"</summary>")]
-        m = BLOCK.search(part)
         # The groups of terms can be closed blocks too, each one whole and none inside another
-        whole = len(set(tags)) == 1 and len(re.findall(r"<details\b(?:(?!<details\b).)*?</details>", part, re.S | re.I)) == tags[0]
-        if not whole or not m or len(re.findall(r"<summary>\s*Backlinks\b", part, re.I)) != 1:
+        label = broken(text[start:end])
+        if label and not label.startswith("Backlinks"):
+            return [f"{page}: a closed block in \"Related terms and mentions\" is not whole: {label}. Each one needs <details>, "
+                    "<summary>, </summary> and </details>, in that order, and none inside another. Repair it by hand"]
+        count = len(re.findall(r"<summary>\s*Backlinks\b", part, re.I))
+        if not count and not label:
+            return [f"{page}: add its Backlinks; {fix}"] if expected else []
+        m = BLOCK.search(part)
+        if label or not m or count != 1:
             return [f"{page}: its Backlinks block is not whole. It needs one <details>, one <summary> that starts "
                     f"with \"Backlinks:\", and one </details>, in that order; {fix}"]
         if masked(text)[start:end][m.start():m.end()] != text[start:end][m.start():m.end()]:
@@ -180,7 +199,7 @@ class Site:
                 continue
             paths = [path for _, path in links_in(page, line)]
             head = PARAGRAPH.match(line)
-            if not head or re.search(r"://|\bwww\.", head[1]):
+            if not head or re.search(r"://|\w\.\w", head[1]):
                 fails.append(f"{page}: a line in its Backlinks does not start with a section and a count, "
                              f"as in \"**Typography (3):**\"; {fix}")
             elif int(head[2]) != len(paths):
@@ -224,9 +243,9 @@ class Site:
             return None, "its related terms are still one line. Write the groups first; see maintainer-docs/entry-templates/every-page.md"
         old = block_span(text)
         part = masked(text)[slice(*span)]
-        tags = [len(re.findall(tag, part, re.I)) for tag in (r"<details\b", r"</details>")]
-        if tags[0] != tags[1] or len(re.findall(r"<summary>\s*Backlinks\b", part, re.I)) != bool(old):
-            return None, "its <details> block is not whole. Repair or delete it by hand first"
+        label = broken(text[slice(*span)])
+        if label or len(re.findall(r"<summary>\s*Backlinks\b", part, re.I)) != bool(old):
+            return None, f"a <details> block is not whole: {label or 'there is more than one for the Backlinks'}. Repair or delete it by hand first"
         if old and text[old[1]:span[1]].replace("&#x20;", "").strip():
             return None, "there is text after its Backlinks. Move that text above the block first"
         above = text[:old[0] if old else span[1]].rstrip()

@@ -6,15 +6,15 @@ The template for each kind says which sections it has and in what order; [the li
 ## Headings
 
 - `# Term` is the title of the page, and matches `term` in the frontmatter. GitBook takes the page title from it. There is only one.
-- `## Definition` is the only `##` heading.
+- `## Definition`, `## References` and `## Cited sources` are the only `##` headings.
 - Every other section is `###`.
-- A line with `***` comes after the last teaching section, and nowhere else. It separates the teaching from the references: Also called, when the page has it, then Related terms and mentions, Further reading and Sources.
+- A line with `***` comes after the last teaching section, and nowhere else. It separates the teaching from the [References](#references).
 
 [Topic pages](topic-page.md) and [landing pages](landing-page.md) are the exceptions, and say so in their own files.
 
 ## The sections, and the one job of each
 
-Definition and the closing sections (Related terms and mentions, Further reading, Sources) are on every entry.
+Definition and everything from References down are on every entry.
 Every other section is there only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
 
 | Section | Its job | Leave it out when |
@@ -27,11 +27,11 @@ Every other section is there only when it adds something, because "not every ent
 | In practice | What to do about it, as bullets | It would add nothing |
 | Common mistake | The one people really make | There is no real one. Never invent one |
 | Future friendly approach to ... | Sam Gordashko's own way, as something to try | She has no way of her own to share |
-| Also called | What tools, specs and other teams call it | It has no other name |
-| Related terms and mentions | Which terms to read next, and what each group helps with | Never |
-| Backlinks, inside Related terms and mentions | Every page that links here, in one closed block | The page still has the older list |
-| Further reading | Where to learn more | Never |
-| Sources | The evidence for each numbered claim | Never |
+| References, with Parent and Also called | The term above this one, and what tools, specs and other teams call it | Never. Each of the two lines is there only when it applies |
+| Related terms and mentions | How this term is connected to others, with a reason for each | Never |
+| Backlinks, inside Related terms and mentions | Every page that links here, in one closed block | No page links here |
+| Further learning | Where to learn more | Never |
+| Cited sources | The evidence for each numbered claim | Never |
 
 "Do and don't" and "In practice" do the same job, so a page has one or the other.
 Which one a kind of page uses is in its template.
@@ -66,6 +66,8 @@ It names the goal, links to the design term it affects, and walks through one re
 - What to do and what to avoid go in the section for guidance, not here.
 - Keep up to about four points as bullets. With more than that, or when the points have the same shape, use a table: what changes, an example, and the pages to read (proposed, and used on [Language](../../language-terms/linguistics/language.md)).
 
+- Name the term early, and say in a few words what it is, even though the Definition did. Some readers and tools see only this section. On 2026-12-26, 7 of 20 linguistics pages did not name their term here. To test it, give a fresh reader this section alone, without the title, and ask what it is about.
+
 ## Example
 
 An example is on almost every page, most often in the Definition.
@@ -82,18 +84,17 @@ Keep one distinct mistake that is documented or that we have seen, in plain word
 It does not repeat "Why it matters" or the example.
 It is worth keeping where there is a real one, because agents in earlier tests rated it highly.
 
-## Also called
-
-It comes first in the reference part of the page, after the `***`.
-When another common name helps somebody understand the term, it can be in the Definition as well, as leading is on [Line height](../../design-terms/typography/line-height.md) (proposed).
-
-The names a reader might search for are in `aliases`. GitBook's search does not read that field, so a script copies them to `keywords`: `python3 scripts/keywords.py PAGE`. Edit `aliases`, and never `keywords`; see [record 0022](../../adr-decisions/0022-other-names-are-shown-on-the-page.md).
-
 ## Tables
 
 - A table of scripts or languages "that do X" opens with a line that says the glossary does not cover every one, and to select a linked term to read more. That line has no source number.
 - Check each row against a source of its own, never by family.
 - Add rows and links as pages are written.
+
+## Length
+
+About 450 to 900 words above the `***` is normal for a page with several sections, and many pages need fewer. This is a guide and not a target.
+Line height has about 670 words before its Future friendly approach, and about 1,000 with it. Its first draft had 2,035, and Sam said: "I don't even want to read it all."
+Cut before you add, and never add words to reach a number.
 
 ## Depth
 
@@ -102,61 +103,118 @@ A page with a Common mistake is `deep`, and a page without one is `core`.
 On 2026-12-26 this was true of all but one of the 233 entries that have a depth: [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) is `deep` with In practice and no Common mistake.
 A `core` page is complete. Do not add sections only to make a page `deep`.
 
-## Related terms and mentions
+## References
 
-There are two shapes while the pages are being changed, one cluster at a time.
-Both pass the checks. Do not mix them on one page.
-
-**The newer shape,** on [Language](../../language-terms/linguistics/language.md):
+Everything below the `***` is one part of the page ([record 0037](../../adr-decisions/0037-the-references-part-of-a-page.md)).
+The page to copy is [Line height](../../design-terms/typography/line-height.md).
+Sam, when she saw it on the site: "The bottom section in gitbook looks awesome!"
 
 ```markdown
+***
+
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
+**Also called:**
+
+* `line-height`: the name in [CSS](https://...), the code that styles web pages
+* Leading: an older word, from [metal type](https://...). It has a second meaning, so it has [its own page](leading.md)
+
 ### Related terms and mentions
-
-One line that says what the groups are for.
-
-* **To label it in code** (which code is the right one?): [Language tag](language-tag.md) · [ISO 639-3](iso-639-3.md)
-* **To see how it is written** (which parts are shared?): [Script](script.md) · [Orthography](orthography.md)
-
-This page is part of [Name of the section](./).
 
 <details>
 
-<summary>Backlinks: 3 pages that link to Language</summary>
+<summary>To choose or change a font: will the old line height still fit? (2)</summary>
 
-**Name of a section (2):** [Term](term.md) · [Term](term.md)
-
-**Name of another section (1):** [Term](term.md)
+* [Font](../../programming-terms/fonts/font.md): each file stores how much room it needs
+* [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height
 
 </details>
+
+<details>
+
+<summary>Backlinks: 1 page that links to Line height</summary>
+
+**Typography (1):** [Ascender](ascender.md)
+
+</details>
+
+### Further learning
+
+* Code & specs: [line-height (MDN)](https://...)
+
+## Cited sources
+
+1. "The quoted words" - the page they come from [https://...](https://...)
 ```
 
-- **The groups are always visible.** Each label is a goal and the question it answers. In two small tests, a goal with a question helped an agent choose its next page more than plain topic names did.
-- Leave out a term that a table on the page already links, unless readers look for it in both places, as with Autonym on Language.
-- A person or an agent who has read the pages writes the groups. A term with no honest group is either missing from the page's text, or does not belong in the list.
-- Then comes the line that links the section's landing page.
-- **A script writes the Backlinks,** and nothing else: `python3 scripts/backlinks.py PAGE`. Never type them. They count links from other pages' text, tables and related terms, and never from another page's Backlinks ([record 0036](../../adr-decisions/0036-groups-of-related-terms-and-a-backlinks-block.md)).
-- A term that the page's text links has to be in a group, in a table or in the Backlinks. The check says which one is missing.
-- **Backlinks are closed.** One `<details>` block holds the count and one paragraph for each section of the site. GitBook does not list another expandable block among what can go inside one ([GitBook docs](https://gitbook.com/docs/create-content/blocks/expandable.md), read 2026-12-26).
+`python3 scripts/references.py PAGE` checks the layout, and says what to change.
 
-**The older shape,** on every page outside Language & linguistics, apart from Line height: one line with every term the page mentions, its related terms and every page that links to it, in A to Z order, joined by " · ", with the section's landing page last.
+### Parent
 
-Sam chose the groups on 2026-12-26: "It then turns into something useful a person or agent could use to understand how something is related and go learn more."
-A separate list of Backlinks, and closing long lists, were her ideas too.
-One block for all of them, and the wording of the labels, are Claude's choices.
-On the pages in Writing systems & scripts, which Sam wrote, only this section may change, and she sees the group labels first.
+The term in `child_of`, linked, by the name its page has. Leave the line out when the page has no `child_of`.
 
-## Further reading and Sources
+### Also called
+
+- One line for each other name, with a link to somebody who uses it: a specification, a tool, a team, or a book. A name with no such page stays in `aliases` and off this list.
+- Say who uses the name, and explain a word the reader may not know, as "the code that styles web pages" does.
+- When a name also means something else, say so. When it has a page of its own, link that page, and list the term in a group too.
+- Do not repeat the title. Leave the whole part out when the term has no other name.
+- When another common name helps somebody understand the term, it can be in the Definition as well, as leading is on Line height (proposed).
+
+The names a reader might search for are in `aliases`. GitBook's search does not read that field, so a script copies them to `keywords`: `python3 scripts/keywords.py PAGE`. Edit `aliases`, and never `keywords`. The script leaves out a name that has an entry of its own; see [record 0022](../../adr-decisions/0022-other-names-are-shown-on-the-page.md).
+
+### Related terms and mentions
+
+This is the full map of the term: every term the page links apart from the parent, and the ones a reader would go to next.
+A term that a table on the page links is in a group too.
+
+- **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
+- **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. Do not make a group for one leftover term if it fits another.
+- **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). The groups keep the order you give them: put what a reader needs first at the top.
+- **A term is in one group,** the one it fits best.
+- **Every term has a short reason,** after a colon: how it is connected to this page's term, and not what it means in general.
+- A term that the page names only to say that it means something else can stay out when it links here, as Script (typeface) does on Line height, and `references.py` prints a reminder about it. When it does not link here, put it in a group, with the difference as its reason.
+
+**Writing a reason:**
+
+1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. On the first try, four guessed reasons said something that the term's page does not say.
+2. Read it alone, because the terms are sorted and the line above can change. "How much room that is" broke when its neighbour moved.
+3. Name the thing. The usual faults are an unclear "it" or "which", a comparison with nothing to compare to ("reach further"), and a word the reader has not met.
+4. When a reason is true and the term's own page does not say it, that is a gap on the other page ([record 0031](../../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md)). Put it in the pull request. Do not fix it there.
+5. Have a fresh reviewer compare every reason with the term's page. On Line height a reviewer had a better wording for 13 of 29.
+
+### Backlinks
+
+**A script writes this block,** and nothing else: `python3 scripts/backlinks.py PAGE`. Never type in it.
+It lists every page that links here from its text, tables or groups, and never one that only has this page in its own Backlinks ([record 0036](../../adr-decisions/0036-groups-of-related-terms-and-a-backlinks-block.md)).
+It is closed, and last in Related terms and mentions. A page that nothing links to has none.
+
+### Further learning and Cited sources
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) has the types of further reading and the rules for sources.
 
-- `<sup>1</sup>` marks a claim. The numbers go up in reading order, tables included, and each has one line under Sources.
+- `<sup>1</sup>` marks a claim. The numbers go up in reading order, tables and "Also called" included, and each has one line under Cited sources.
 - When one page backs up two claims, it is listed twice, each time with the words that support that claim.
+- When you move a section that has numbers, write the numbers and the list again. Then compare each claim with its source's words, not only the numbers.
+
+### The two older shapes
+
+Pages are converted one cluster at a time, and all three shapes pass the checks. Never mix them on one page, and never convert a page in passing.
+
+- **Groups that are always visible,** each a bullet with a bold label and no reasons, then "This page is part of ...", and a Backlinks block. The pages in Language & linguistics have it.
+- **One A to Z line** with every term, joined by " · ", with the section's landing page last. All other pages have it.
+
+Both use the headings `### Also called`, `### Further reading` and `### Sources`.
+
+On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included.
 
 ## State of the shared parts
 
 | | |
 | --- | --- |
-| State | Settled, apart from Related terms and mentions, which is being changed one cluster at a time |
-| Last changed | 2026-12-26: groups with a goal and a question, and closed Backlinks, because a long A to Z list did not say how terms are connected |
-| Pages with the older list | All of them except the pages in Language & linguistics, and Line height. To list them: `git grep -L "<summary>Backlinks" -- '*-terms/*.md' 'terms/*.md'` (landing pages, topic pages and the placeholder come up too, and do not count) |
-| Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Typography uses "Do and don't" |
+| State | Settled. Pages are being converted to the References layout one cluster at a time |
+| Last changed | 2026-12-26: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks |
+| Converted | Line height. To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
+| Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |

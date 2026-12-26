@@ -27,13 +27,14 @@ What the page sections hold, for a reader (a page has only the ones it needs, an
 | Common mistake | The pitfall practitioners hit |
 | In practice | What to do about it in design, code and content; a page has this or "Do and don't" |
 | Future friendly approach to ... | How Sam Gordashko does it, as something to try; it is one way, not the definition |
-| Also called | What tools, specs and other teams call it, first in the reference part of the page |
-| Related terms and mentions | Links to connected entries. On newer pages, groups that say what each one helps with |
+| References | Everything below the line, on pages in the newer layout. It starts with the Parent, the term this one is nested under |
+| Also called | What tools, specs and other teams call it, each with a link to who uses the name |
+| Related terms and mentions | How the term is connected to others. On newer pages, closed groups by what a reader wants to do, with a reason beside each term |
 | Backlinks | Every page that links to this one, in a closed block at the end of Related terms and mentions, on newer pages |
-| Further reading | Pages to learn more from |
-| Sources | The numbered sources behind the small raised numbers in the text, most with the quoted words and a link |
+| Further learning, or Further reading | Pages to learn more from |
+| Cited sources, or Sources | The numbered sources behind the small raised numbers in the text, most with the quoted words and a link |
 
-To back up a fact, quote and link the source listed under Sources, not only the glossary page.
+To back up a fact, quote and link the source listed under Cited sources or Sources, not only the glossary page.
 
 **What `status` tells you:** it runs `drafted`, `voice-passed`, `expert-reviewed`, `published` (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 `voice-passed` means the writing has been edited for voice.
@@ -68,8 +69,9 @@ One malformed file fails the entire sync, not just that page.
 `scripts/check_glossary.py` fails until these are done:
 - `SUMMARY.md` lists the entry once, under its section.
 - The landing page (`README.md`) of its section links to it.
-- The entry has its Definition, Related terms and mentions, Further reading and Sources sections. Its other sections are in the [template](maintainer-docs/entry-templates/README.md) for its kind of page.
-- Every entry it links to lists it under "Related terms and mentions", and it lists them.
+- The entry has its Definition, and everything below the `***` in the layout of [every-page.md, "References"](maintainer-docs/entry-templates/every-page.md#references). `python3 scripts/references.py PAGE` says what to change. Its other sections are in the [template](maintainer-docs/entry-templates/README.md) for its kind of page.
+- Every entry it links to, apart from its parent, is in one of its groups, with a reason. When the other entry links back, the check only prints a reminder, so also read what `references.py` prints: only a term that the page names to say that it means something else may stay out.
+- Every entry it links to lists it under "Related terms and mentions". The check only reminds you when that entry still has the older one-line list, because converting that page adds it.
   When that entry has a Backlinks block, do not type the link: run `python3 scripts/backlinks.py PAGE`, which writes the block and nothing else. `--check` changes nothing.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
 - If the entry has `aliases` or `tool_names`, its search `keywords` match them: run `python3 scripts/keywords.py PAGE`, and never type them.

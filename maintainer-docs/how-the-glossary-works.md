@@ -54,7 +54,7 @@ Running a test question before and after is proposed.
 1. **Ask.** Give the section's test question to a fresh agent that may use only the glossary. Note where it gets stuck.
 2. **Map.** List how the term relates to the rest: its parent, its children, the terms it contrasts with, and the older pages it affects.
 3. **Improve.** Where a fact on one page affects a decision on another, say so in one or two sentences on the page with the fact. Link to the page that holds the details.
-4. **Check both ends.** Does the text on each related page say what the relationship is? Where two pages only mention each other, the list at the bottom is enough. Put the map in the pull request.
+4. **Check both ends.** Does the text on each related page say what the relationship is? Where two pages only mention each other, the References at the bottom are enough. Put the map in the pull request.
 5. **Ask again.** Run the same question, compare, and update the results on this page.
 6. **Feed back.** If the round changed a page shape, update its [template](entry-templates/README.md) in the same pull request. If it taught us something about another section, update this page.
 7. **Hand over.** Put every new or reworded page on the maintainer's reading list; AGENTS.md says how, under "Decisions, follow-ups and reading list".
@@ -70,7 +70,7 @@ Open the template before you write a page, or a brief for somebody else, and cop
 
 Templates change as the sections shape each other, so expect it.
 Add a middle section only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
-[every-page.md](entry-templates/every-page.md) has what all pages share, such as how "Why it matters in design systems" works and how the terms at the bottom are grouped.
+[every-page.md](entry-templates/every-page.md) has what all pages share, such as how "Why it matters in design systems" works and what the References below the line hold.
 
 ## A test question for each section
 

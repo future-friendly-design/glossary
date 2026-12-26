@@ -25,11 +25,14 @@ What it checks:
 - Every link between two entries: the page that is linked lists the other one under
   "Related terms and mentions". A topic overview does not have to list the pages that link to it.
   Links inside a page's Backlinks block are not counted, because that block only repeats links from other pages.
-- Every page with a Backlinks block (the newer shape of that section): the block is whole, lists every page
-  that links here and no other, has the right counts, and each term the text links is in a group, a table or
-  the Backlinks. scripts/backlinks.py writes the block.
+  When the page that links has the References layout and the other has the older list, a missing link back is only a
+  reminder: the script that writes the Backlinks adds it when that page is converted.
+- Every page with a Backlinks block: the block is whole, lists every page that links here and no other, has the
+  right counts, and each term the text links is in a group, a table or the Backlinks. scripts/backlinks.py writes it.
+- Every page with the References layout: the parts below the ***, their order, the parent, the other
+  names, and the groups of terms with their counts, reasons and A to Z order. See scripts/references.py.
 - Every entry: its search `keywords` match its `aliases` and `tool_names`. scripts/keywords.py writes them.
-  With --link-backs-warn the problems with link-backs, Backlinks and keywords are printed but do not fail.
+  With --link-backs-warn the problems with link-backs, Backlinks, References and keywords are printed but do not fail.
 """
 import argparse
 import posixpath
@@ -41,6 +44,7 @@ import yaml
 
 import backlinks
 import keywords
+import references
 from pages import RELATED_SECTION, links_in, list_files, printable, without_code
 
 # Topic tags in use that have no entry of their own yet. Remove one when its entry is written.
@@ -51,8 +55,8 @@ RELATED_WITHOUT_ENTRY = {("terms/reference-sources.md", "i18n-engineering")}
 NOT_ON_THE_SITE = ("adr-decisions/", "maintainer-docs/")
 # Placeholder pages, still to be written. Remove one when its entry is written.
 UNFINISHED = {"design-terms/design-tokens/pure-alias.md"}
-# The last two have new names on pages with the newer layout, which is being tried on one page first
-SECTIONS = ("## Definition", "### Related terms and mentions", "### Further reading|### Further learning", "### Sources|## Cited sources")
+# The last two have the older name on pages that are not converted to the References layout yet
+SECTIONS = ("## Definition", "### Related terms and mentions", "### Further learning|### Further reading", "## Cited sources|### Sources")
 
 
 class Loader(yaml.SafeLoader):
@@ -64,6 +68,16 @@ class Loader(yaml.SafeLoader):
         if twice:
             raise yaml.YAMLError(f"{', '.join(twice)} is written twice")
         return super().construct_mapping(node, deep)
+
+
+def frontmatter(text):
+    """(the fields at the top of a page, or None when there are none, what is wrong with them or None)"""
+    m = re.match(r"---\n(.*?)\n---(?:\n|$)", text, re.S)
+    try:
+        data = yaml.load(m.group(1), Loader) if m else None
+    except (yaml.YAMLError, ValueError) as e:  # ValueError: a date that does not exist
+        return {}, f"the frontmatter does not parse: {' '.join(str(e).split())}"
+    return (data, None) if isinstance(data, dict) else ({}, "no frontmatter at the top of the page")
 
 
 def as_list(value):
@@ -115,7 +129,7 @@ def check_connections(entries, by_slug):
 
 
 def check(files):
-    fails, link_backs = [], []
+    fails, link_backs, waiting, loose = [], [], 0, 0
     landing = {posixpath.dirname(f): f for f in files if posixpath.basename(f) == "README.md"}
     # skill.md is GitBook's own syntax reference, so its links are only examples
     pages = sorted(f for f in files if f.endswith(".md") and f != "skill.md")
@@ -142,15 +156,9 @@ def check(files):
         entry = in_terms(p) and posixpath.basename(p) != "README.md"
         if not entry and not text[p].startswith("---\n"):
             continue
-        m = re.match(r"---\n(.*?)\n---(?:\n|$)", text[p], re.S)
-        try:
-            data = yaml.load(m.group(1), Loader) if m else None
-        except (yaml.YAMLError, ValueError) as e:  # ValueError: a date that does not exist
-            fails.append(f"{p}: the frontmatter does not parse: {' '.join(str(e).split())}")
-            data = {}
-        if not isinstance(data, dict):
-            fails.append(f"{p}: no frontmatter at the top of the page")
-            data = {}
+        data, wrong = frontmatter(text[p])
+        if wrong:
+            fails.append(f"{p}: {wrong}")
         if not entry:
             continue
         entries[p] = data
@@ -220,11 +228,13 @@ def check(files):
     for name in sorted(in_readme - in_nav):
         fails.append(f"README.md: {name!r} is not a section in SUMMARY.md")
 
-    link_backs += filter(None, (keywords.problem(p, data) for p, data in entries.items() if data))
+    taken = keywords.taken(entries)
+    link_backs += filter(None, (keywords.problem(p, data, taken) for p, data in entries.items() if data))
 
     # Links between entries go both ways. A Backlinks block repeats links from other pages, so it holds none of its own
     targets = {p: {path for _, path in links_in(p, backlinks.own_text(body[p]))} for p in entries}
     newer = {p for p in entries if backlinks.is_newer(text[p])}
+    layout = {p for p in entries if references.has_layout(text[p])}
     related = {}
     for p in entries:
         m = RELATED_SECTION.search(body[p])
@@ -243,25 +253,37 @@ def check(files):
             if entries[q].get("entry_type") == "overview":
                 continue
             if q in related and q not in newer and p not in related[q]:
-                link_backs.append(f"{q}: add {p} to \"Related terms and mentions\", because that page links here")
-            if p in related and q not in related[p]:
+                if p in layout:
+                    waiting += 1
+                else:
+                    link_backs.append(f"{q}: add {p} to \"Related terms and mentions\", because that page links here")
+            if p in related and p not in layout and q not in related[p]:
                 link_backs.append(f"{p}: add {q} to {'a group in ' if p in newer else ''}its own "
                                   "\"Related terms and mentions\", because it links there")
     if newer:
         site = backlinks.Site({p: text[p] for p in entries}, body.get("SUMMARY.md", ""))
         for p in newer:
             link_backs += site.problems(p)
+    for p in sorted(layout):
+        more, look = references.problems(p, entries[p], {q: text[q] for q in entries}, by_slug)
+        link_backs += more
+        loose += len(look)
 
-    return fails, sorted(set(link_backs)), len(entries), len(pages)
+    return fails, sorted(set(link_backs)), waiting, loose, len(entries), len(pages)
 
 
 def main():
     parser = argparse.ArgumentParser(description="Check the glossary's entries and the pages that list them.")
     parser.add_argument("--link-backs-warn", action="store_true", help="print missing link-backs without failing")
     args = parser.parse_args()
-    fails, link_backs, entries, pages = check(list_files())
+    fails, link_backs, waiting, loose, entries, pages = check(list_files())
     if not entries:
         sys.exit("no entries found: run this from the repo root")
+    if waiting:
+        print(f"reminder: {waiting} links from pages with the References layout have no link back yet, because the other page has "
+              "the older list. Leave them: converting that page adds them")
+    if loose:
+        print(f"reminder: {loose} terms that a text links are in no group. To see them, run: python3 scripts/references.py")
     if args.link_backs_warn:
         for line in link_backs:
             print("reminder:", printable(line))

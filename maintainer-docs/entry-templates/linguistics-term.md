@@ -3,7 +3,7 @@
 For every entry in `language-terms/linguistics/`.
 Read [every-page.md](every-page.md) for the parts that all pages share.
 
-**Pages to copy:** [Phoneme](../../language-terms/linguistics/phoneme.md) for the shape. [Dialect](../../language-terms/linguistics/dialect.md) when there is a Future friendly approach. [Language](../../language-terms/linguistics/language.md) for the newer Related terms and mentions.
+**Pages to copy:** [Phoneme](../../language-terms/linguistics/phoneme.md) for the shape. [Dialect](../../language-terms/linguistics/dialect.md) when there is a Future friendly approach. [Line height](../../design-terms/typography/line-height.md) for everything from References down.
 
 ## Headings, in order
 
@@ -17,10 +17,10 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | `### Example` | Only when the points and the table do not already show the case |
 | `### Future friendly approach to ...` | Only where Sam has her own way to share. The title ends with the topic |
 | `***` | Every one |
-| `### Also called` | Only when the term has another name. No page here has it yet |
+| `## References` | Every one. Holds the parent, and the other names when there are any |
 | `### Related terms and mentions` | Every one |
-| `### Further reading` | Every one |
-| `### Sources` | Every one |
+| `### Further learning` | Every one |
+| `## Cited sources` | Every one |
 
 There is no In practice. "Do and don't" takes its place.
 Here Example comes after Common mistake. On a [standard term](standard-term.md) it comes before.
@@ -41,8 +41,8 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | | |
 | --- | --- |
 | State | Still changing |
-| Last changed | 2026-12-26: every page has the newer Related terms and mentions, because a long A to Z list did not say how terms are connected. Earlier the same day: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. Example also became optional and the approach section was added on Dialect |
+| Last changed | 2026-12-26: the References layout; see [every-page.md](every-page.md#references). Earlier the same day: every page got groups of related terms, because a long A to Z list did not say how terms are connected. Earlier the same day: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. Example also became optional and the approach section was added on Dialect |
 | Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
-| Older Related terms list | None |
+| References layout | None yet. All 21 have groups that are always visible, with no reasons |
 | With an Example section | [Endangered language](../../language-terms/linguistics/endangered-language.md) |
 | Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. The bullets, the table and the order are Claude's proposals |
