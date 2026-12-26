@@ -151,7 +151,7 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 <summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Once it works for one Brahmic script, test the next separately
-* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Devanagari and Tamil need it for some vowel marks, and Thai does not
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Devanagari and Tamil need it for the vowel marks on the left, and Thai stores those vowels first
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. In Brahmic scripts that use a virama to join consonants, it has to read that mark to form the right group
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Brahmic scripts look wrong even with the right font
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It warns software makers not to assume that South Indian scripts work just as Devanagari does
