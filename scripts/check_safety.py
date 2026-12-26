@@ -49,7 +49,8 @@ ATTRIBUTES = set("href src alt id width height lang dir align start rowspan cols
 BLOCKS = {"hint", "endhint", "tabs", "endtabs", "tab", "endtab", "content-ref", "endcontent-ref"}
 NEVER = re.compile(r"<\s*/?\s*(script|iframe|object|embed|svg|math|form|input|button|style|link|meta|base|video|audio)\b", re.I)
 # Not pages: these hold rules and syntax examples for contributors and AI tools, so a person reviews each change to them
-INSTRUCTIONS = {"AGENTS.md", "CLAUDE.md", "skill.md", "glossary-entry-verify.md"}
+INSTRUCTIONS = {"AGENTS.md", "CLAUDE.md", "skill.md"}
+# glossary-entry-verify.md is no longer in the repo; the name stays here so that adding a file of that name is pointed out
 RUNS_OR_INSTRUCTS = re.compile(r"^(\.github/|\.claude/|\.cursor|scripts/|\.gitbook\.yaml$|\.gitignore$)"
                                r"|(^|/)(AGENTS|CLAUDE|GEMINI|skill|glossary-entry-verify)\.md$", re.I)
 TO_AN_AI = re.compile(
