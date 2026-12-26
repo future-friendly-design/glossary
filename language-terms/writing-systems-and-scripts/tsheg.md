@@ -72,7 +72,7 @@ So for a [design system](../../design-terms/design-system.md), the tsheg is what
 
 <summary>To wrap, search and shorten text: where can it be split? (3)</summary>
 
-* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it, such as Tibetan. Breaking lines is a separate job, so test both
+* [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Tibetan needs it to build its stacks, so test the stacks as well as the line breaks at the tsheg
 * [Design system](../../design-terms/design-system.md): write down that Tibetan lines break mainly at the tsheg. There is a second kind of tsheg that does not allow a break, so developers need to know about both
 * [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. The tsheg shows where a syllable ends but not where a word ends, so do not use it to count words
 

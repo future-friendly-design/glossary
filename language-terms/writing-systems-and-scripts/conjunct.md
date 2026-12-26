@@ -86,7 +86,7 @@ So for a [design system](../../design-terms/design-system.md), a font that conta
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as which font to use. For conjuncts, the font and the shaping software both have to be right
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. A font can have all the consonants and still not have the conjuncts
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font can cover every Devanagari letter and still not form the conjuncts, so test real words
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. In a conjunct, two or more consonants appear as one combined shape
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A conjunct can be one merged shape, or a half-form of the first consonant beside the next one, so check real words in your font
 * [Matra](matra.md): a mark that changes the vowel of a consonant. To test a font and a tool, type a Devanagari word that has both a conjunct and a left-side matra, such as हिन्दी
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. Its rules tell software which conjuncts to make
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Different tools can use different engines, so check that conjuncts form in every tool your team uses

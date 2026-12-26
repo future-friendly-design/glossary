@@ -78,9 +78,9 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (4)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Unicode gives each punctuation character a number, as it does for letters
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The Arabic question mark and the Ethiopic full stop are characters of their own, so the translated text has to use them
 * [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. A punctuation mark does not attach to another character
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The punctuation that ends a sentence can have a different glyph in another language
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Another font can change how a question mark looks, but it cannot turn it into the Arabic one
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It puts punctuation in a group of its own, apart from letters and combining marks
 
 </details>
