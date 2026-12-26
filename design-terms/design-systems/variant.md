@@ -104,7 +104,7 @@ To try this in your own design file, start here.
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Variation](variation.md) · [Versioning](versioning.md) · [Design systems](./)
+[Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Language](../../language-terms/linguistics/language.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Variation](variation.md) · [Versioning](versioning.md) · [Design systems](./)
 
 ### Further reading
 
