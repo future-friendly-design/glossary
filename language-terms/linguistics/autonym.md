@@ -69,9 +69,9 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 | Do | Don't |
 | --- | --- |
-| In a language picker, show the autonym together with the name in the language of the page, which is its [exonym](exonym.md): `日本語 (Japanese)`. The W3C, which writes standards for the web, says that the exonym is not always needed.<sup>14</sup> | Show only the exonym, such as "French" for `français`.<sup>15</sup> Somebody who cannot read the page may not find their language. |
+| In a language picker, show the autonym together with the name in the language of the page, which is its [exonym](exonym.md): `日本語 (Japanese)`. The W3C, which writes standards for the web, says that the exonym is not always necessary or desirable.<sup>14</sup> The language of the page itself needs only its autonym. | Show only the exonym, such as "French" for `français`.<sup>15</sup> Somebody who cannot read the page may not find their language. |
 | Translate only the exonym: `日本語 (Japanese)` on an English page becomes `日本語 (japani)` on a Finnish one. | Translate the autonym, or leave every exonym in English.<sup>16</sup> |
-| Give each autonym its own language tag in the code, and set the direction of autonyms in Arabic or Hebrew.<sup>17</sup> Test the picker with a screen reader, software that reads the page aloud, because it may read the autonyms in a list of links as if they were in the language of the page.<sup>18</sup> | Let the autonyms take the language tag of the page. |
+| Give each autonym, but not the exonym beside it, its own language tag in the code, and set the direction of autonyms in Arabic or Hebrew.<sup>17</sup> Test the picker with a screen reader, software that reads the page aloud, because it may read the autonyms in a list of links as if they were in the language of the page.<sup>18</sup> | Let the autonyms take the language tag of the page. |
 | Choose a fallback font for each script that the autonyms use. | Check the autonyms only on your own device, which may have fonts that a reader's device does not. |
 | Ask speakers of the language when CLDR, the shared language data, has no autonym for it. | Guess the autonym, or leave the language out. |
 | Mark the picker with a picture, such as a globe, and each language in it with its autonym. | Use a flag for a language. A flag stands for a country, and many countries share a language or have more than one.<sup>19</sup> Or expect everyone to understand the words "Select language".<sup>20</sup> |
@@ -95,11 +95,11 @@ The language tag in the third row rests on a requirement. At Level AA, WCAG 2.2,
 <summary>To build a language picker: which languages and names does it show, and in what order? (6)</summary>
 
 * [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. A to Z cannot sort `Deutsch` and `日本語` in one list, so decide on the order and write it down
-* [Component](../../design-terms/component.md): a reusable piece of an interface, such as the picker itself. Leave room for a hint beside each name, as in `日本語 (Japanese)`, because the length of the hint changes with the language of the page
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as the picker itself. Leave room for the exonym beside each autonym, as in `日本語 (Japanese)`, because its length changes with the language of the page
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Decide there how languages are named and sorted, so that every product has the same picker
 * [Exonym](exonym.md): the name that outsiders use. In a form that asks which languages somebody speaks, show the names in the language of the form. Show autonyms when people choose the language they want to read
 * [Language](language.md): what each option in the picker stands for. Start from the languages your readers use, because a list built from countries repeats some languages and leaves others out
-* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to one language and place. The autonyms in a language picker stay the same in every version, so tell translators to change only the hints beside them
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to one language and place. The autonyms in a language picker stay the same in every version, so tell translators to change only the exonyms beside them
 
 </details>
 
