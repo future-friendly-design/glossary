@@ -81,9 +81,9 @@ This page is part of [Language & linguistics](./).
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Glottolog</summary>
+<summary>Backlinks: 15 pages that link to Glottolog</summary>
 
-**Language & linguistic terms (6):** [Ethnologue](ethnologue.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (7):** [Dialect](dialect.md) · [Ethnologue](ethnologue.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Writing systems & script terms (2):** [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md)
 

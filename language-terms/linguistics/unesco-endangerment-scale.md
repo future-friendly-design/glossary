@@ -83,6 +83,7 @@ These terms help with the next question you may have:
 * **To understand what the levels describe** (what puts a language at risk?): [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md)
 * **To look up a level** (what does each source say?): [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [Glottolog](glottolog.md)
 * **To show and store a level** (where did the label come from?): [Source of truth](../../design-terms/source-of-truth.md)
+* **To start from the bigger idea** (what counts as a language?): [Language](language.md)
 
 This page is part of [Language & linguistics](./).
 

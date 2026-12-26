@@ -109,7 +109,7 @@ If another way suits your team, use it. What helps with any of them is that the 
 These terms help with the next question you may have:
 
 * **To tell it apart from similar terms** (is it a dialect, a language or a group of languages?): [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Language family](language-family.md)
-* **To label it in code** (is there a code for it?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [ISO 639-3](iso-639-3.md)
+* **To label it in code** (is there a code for it?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [ISO 639-3](iso-639-3.md) · [Glottolog](glottolog.md)
 * **To choose a spelling and write down why** (which dialect do you write in?): [Orthography](../writing-systems-and-scripts/orthography.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Architecture decision record](../../design-terms/architecture-decision-record.md)
 * **To build speech features** (which sounds change?): [Phoneme](phoneme.md)
 

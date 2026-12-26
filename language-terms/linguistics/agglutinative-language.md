@@ -72,8 +72,8 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 
 These terms help with the next question you may have:
 
-* **To make room for long words** (will the text still fit?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Component](../../design-terms/component.md)
-* **To test before the translation is ready** (does the layout still work with one very long word?): [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+* **To make room for long words** (will the text still fit?): [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [Component](../../design-terms/component.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+* **To test before the translation is ready** (does the layout still work with one very long word?): [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md)
 * **To let a browser split a long word** (does the code say which language it is?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
 * **To see another way to group languages** (do they share a history, or only build words the same way?): [Language family](language-family.md)
 

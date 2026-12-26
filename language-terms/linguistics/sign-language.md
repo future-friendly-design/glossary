@@ -75,7 +75,7 @@ These terms help with the next question you may have:
 
 * **To plan for people who sign** (is the written text their second language?): [L2 speakers](l2-speakers.md) · [Accessibility](../../design-terms/design-systems/accessibility.md)
 * **To label and list a sign language** (which code does it have?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
-* **To adapt a video for each country** (which sign language do people use there?): [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+* **To adapt a video for other audiences** (does each sign language need its own film?): [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 * **To understand how signs are built** (what are the parts of a sign?): [Phoneme](phoneme.md)
 * **To see how a new language can form between groups** (why do some people compare International Sign to one?): [Pidgin](pidgin.md)
 

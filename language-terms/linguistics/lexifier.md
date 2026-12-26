@@ -41,7 +41,7 @@ For example, French is the lexifier of Haitian Creole,<sup>3</sup> and English i
 
 A few pidgins and creoles draw heavily on two languages. Saramaccan, a creole spoken in Suriname, draws on English and Portuguese.<sup>5</sup> The words of a pidgin or a creole tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>6</sup>
 
-The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. It does not say that people who speak a pidgin or a creole can understand its lexifier, or that the two are written the same way. Some linguists call it the superstrate.<sup>7</sup>
+The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. It does not say that people who speak a pidgin or a creole can understand its lexifier, or that the two are written the same way. Some linguists call a lexifier the superstrate.<sup>7</sup>
 
 ### Why it matters in design systems
 
