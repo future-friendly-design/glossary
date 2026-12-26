@@ -124,6 +124,7 @@ BAD = [
     ("typed text beside a link", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) · Typed"), "not a link to an entry"),
     ("a link to another site", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) · [Noto](https://noto.test)"), "not a link to an entry"),
     ("a link as a section's name", change("**Scripts (1):**", "**[Buy](https://evil.test) (1):**"), "does not start with a section"),
+    ("an address as a section's name", change("**Scripts (1):**", "**https://evil.test (1):**"), "does not start with a section"),
     ("code beside a link", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) `typed`"), "hold code"),
     ("a code block", change("</details>", "```\ntyped\n```\n\n</details>"), "hold code"),
     ("a wrong name", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Glyph](mark.md)"), "calls itself 'Mark'"),
@@ -234,7 +235,7 @@ class Backlinks(unittest.TestCase):
         self.assertEqual(run(stale, backlinks, S)[2], files)
 
     def test_hard_names(self):
-        for name, term in [("'It''s [a] <b> mark'", "It's [a] <b> mark"), ('"M\\u00e1rk"', "M\u00e1rk"), ("Mark # a note", "Mark"), ("'`a` \\ [b] (c) *d* _e_ & f'", "`a` \\ [b] (c) *d* _e_ & f"), ("ꠍꠤꠟꠐꠤ", "ꠍꠤꠟꠐꠤ")]:
+        for name, term in [("'It''s [a] <b> mark'", "It's [a] <b> mark"), ('"M\\u00e1rk"', "M\u00e1rk"), ("Mark # a note", "Mark"), ("Non-breaking space (&nbsp;)", "Non-breaking space (&nbsp;)"), ("A & B", "A & B"), ("'`a` \\ [b] (c) *d* _e_ & f'", "`a` \\ [b] (c) *d* _e_ & f"), ("ꠍꠤꠟꠐꠤ", "ꠍꠤꠟꠐꠤ")]:
             for page in (M, S):
                 files = site()
                 files[page] = files[page].replace(f"term: {'Mark' if page == M else 'Script'}", f"term: {name}")
@@ -242,6 +243,13 @@ class Backlinks(unittest.TestCase):
                 code, out, _ = run(after, check_glossary)
                 self.assertEqual(code, 0, (name, page, out))
                 self.assertEqual(backlinks.term(page, after[page]), term)
+
+    def test_code_in_the_heading_does_not_stop_the_check(self):
+        for heading in ("### Related `x`terms and mentions", "`x`### Related terms and mentions"):
+            code, out, _ = run(change("### Related terms and mentions", heading), check_glossary)
+            self.assertEqual(code, 1, out)
+            self.assertIn(f"{S}: ", out)
+            self.assertIn("entries and", out, "it reached the end")
 
     def test_a_name_that_does_not_parse(self):
         for name, shown in (("2026-02-31", "2026-02-31"), ('""', "mark"), ('"open', '"open')):
