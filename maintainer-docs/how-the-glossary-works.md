@@ -73,11 +73,11 @@ Proposed: try a new shape on one or two real pages first, and settle it before c
 | -- | -- | -- | -- |
 | Standard term | Definition, Why it matters in design systems, then Example, Also called, Common mistake and In practice where they add something | [code-point](../programming-terms/text-in-software/code-point.md) | Settled |
 | One script | Definition, profile table, rules table, In practice. A guide to setting the script up in a design system | [armenian-script](../language-terms/writing-systems-and-scripts/armenian-script.md) | Settled |
-| A family of scripts | Definition, what the members share, a table of members, Why it matters in design systems, In practice | [brahmic-scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
+| A family of scripts | Definition, what the members share, a table of members, In practice | [brahmic-scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
 | Sam's own subjects: design tokens, design systems, systems thinking | Definition and Why it matters in design systems hold for any team. Then "How teams do it" where teams differ, Common mistake if there is one, and "Future friendly approach to ..." | [naming-convention](../design-terms/design-tokens/naming-convention.md) | Settled, [record 0028](../adr-decisions/0028-our-own-approach-has-its-own-section.md) |
 | Typography term | "In typography, ...", the clearest example straight after, then short bullets on why it matters. Other sections only when they add something new | [ascender](../design-terms/typography/ascender.md) | Being settled |
 
-A script page has no "Why it matters" section, so its rules table is where a script fact points to a design decision (proposed).
+A page about one script has no "Why it matters in design systems" section, so its rules table is where a script fact points to a design decision (proposed).
 
 ## A test question for each section
 
