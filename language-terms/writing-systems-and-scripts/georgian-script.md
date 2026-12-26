@@ -22,7 +22,7 @@ related:
   - font-coverage
 child_of: alphabet
 status: voice-passed
-updated: 2026-07-06T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,7 +66,7 @@ These properties of the Georgian script apply to any [language](../linguistics/l
 | [Marks](mark.md)                     | No combining vowel or [tone marks](tone-mark.md); Georgian is written with base letters and uses essentially no [diacritics](diacritic.md)                                                                                                                                                         |
 | Numerals                             | Common ASCII digits                                                                                                                                                                                                                                                |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                                                                                                                                                            |
-| [Symbols](symbol.md)                 | Separate letters for consonants and vowels, a single set with no case                                                                                                                                                                                              |
+| [Symbols](symbol.md)                 | Separate letters for consonants and vowels, a single set with no case in everyday text                                                                                                                                                                                              |
 
 ### Georgian script rules and digital use considerations
 
