@@ -27,7 +27,7 @@ It takes the sections, with their names and their order, from `SUMMARY.md`, and 
 
 `scripts/check_glossary.py` checks each page that has the block: it is whole, it lists every page that links here and nothing else, and its names and counts are right.
 A term that the page's text links has to be in a group, a table or the Backlinks.
-A section that was renamed gives a note and does not fail, so that a change in the sidebar never blocks somebody else's pull request.
+It does not compare the names of the sections with `SUMMARY.md`, so that a change in the sidebar never blocks somebody else's pull request. `python3 scripts/backlinks.py --check` prints a note about those.
 
 Pages are changed one cluster at a time, and both shapes pass until then.
 An older page's one list mixes both kinds of link, so all of it still counts.

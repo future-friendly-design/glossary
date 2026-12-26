@@ -32,7 +32,7 @@ from pages import RELATED_SECTION, links_in, list_files, printable, without_code
 START = re.compile(r"<details\b[^>]*>\s*<summary>\s*Backlinks\b", re.I)
 BLOCK = re.compile(r"<details\b[^>]*>\s*<summary>\s*(Backlinks\b[^<]*?)\s*</summary>(.*?)</details>", re.S | re.I)
 GROUP = re.compile(r"^[ \t]*[*+-][ \t]+(?:\*\*|__)", re.M)
-PARAGRAPH = re.compile(r"^\*\*(.+?) \((\d+)\):\*\*(.*)$")
+PARAGRAPH = re.compile(r"^\*\*([^\[\]<>*_`]+) \((\d+)\):\*\*(.*)$")  # a section's name is plain text
 LINK = re.compile(r"\[((?:\\.|[^\]\\])+)\]\(([^()\s]+)\)")
 
 
@@ -46,7 +46,7 @@ def masked(text):
 
 def shown(name):
     """A name as it is written inside a link, so that it cannot break the block."""
-    return re.sub(r"([\\\[\]])", r"\\\1", name).replace("<", "&lt;")
+    return re.sub(r"[\\\[\]<>`*_]", lambda m: f"&#{ord(m[0])};", name)
 
 
 def plain(name):
@@ -95,11 +95,12 @@ def tables(text):
 def term(path, text):
     """The name a page is listed by: `term` in the frontmatter."""
     top = re.match(r"---\n(.*?)\n---(?:\n|$)", text, re.S)
-    name = re.search(r"^term:[ \t]*(.+?)[ \t]*$", top[1], re.M) if top else None
+    line = re.search(r"^term:[ \t]*(.+?)[ \t]*$", top[1], re.M) if top else None
     try:
-        return " ".join(str(yaml.safe_load(name[1])).split())
-    except (TypeError, yaml.YAMLError):  # no term, or one that does not parse
-        return posixpath.basename(path)[:-3]
+        name = yaml.safe_load(line[1]) if line else None
+    except (ValueError, yaml.YAMLError):  # it does not parse, or it is a date that does not exist
+        name = line[1]
+    return " ".join(str(name or "").split()) or posixpath.basename(path)[:-3]
 
 
 def read_sections(summary):
@@ -125,7 +126,7 @@ class Site:
     def __init__(self, entries, summary):
         self.text = entries
         self.section = read_sections(summary)
-        self.links = {p: {path for _, path in links_in(p, own_text(without_code(t)))} for p, t in entries.items()}
+        self.links = {p: {path for _, path in links_in(p, without_code(own_text(t)))} for p, t in entries.items()}
 
     def expected(self, page):
         """[(section, [pages])] for the pages that link here."""
@@ -148,7 +149,7 @@ class Site:
         lines = [f"**{name} ({len(pages)}):** " + " · ".join(
             f"[{shown(term(p, self.text[p]))}]({posixpath.relpath(p, here)})" for p in pages) for name, pages in groups]
         count = "1 page that links" if total == 1 else f"{total} pages that link"
-        return (f"<details>\n\n<summary>Backlinks: {count} to {term(page, self.text[page]).replace('<', '&lt;')}</summary>\n\n"
+        return (f"<details>\n\n<summary>Backlinks: {count} to {shown(term(page, self.text[page]))}</summary>\n\n"
                 + "\n\n".join(lines) + "\n\n</details>")
 
     def problems(self, page):
@@ -163,6 +164,8 @@ class Site:
         if tags != [1, 1, 1, 1] or not m:
             return [f"{page}: its Backlinks block is not whole. It needs one <details>, one <summary> that starts "
                     f"with \"Backlinks:\", and one </details>, in that order; {fix}"]
+        if masked(text)[start:end][m.start():m.end()] != text[start:end][m.start():m.end()]:
+            return [f"{page}: its Backlinks hold code, and they can only hold links; {fix}"]
         if part[m.end():].replace("&#x20;", "").strip():
             return [f"{page}: put the Backlinks block last in \"Related terms and mentions\""]
         fails, listed = [], []
@@ -182,7 +185,7 @@ class Site:
                 fails.append(f"{page}: a line in its Backlinks holds something that is not a link to an entry; {fix}")
             for name, link in LINK.findall(rest):
                 p = next((path for _, path in links_in(page, f"[x]({link})")), None)
-                if p in self.text and plain(name) != plain(term(p, self.text[p])):
+                if p in self.text and plain(name) != term(p, self.text[p]):
                     fails.append(f"{page}: its Backlinks call {p} {plain(name)!r}, and that page calls itself {term(p, self.text[p])!r}; {fix}")
             listed += paths
         wanted = {p for _, pages in expected for p in pages}
@@ -193,7 +196,7 @@ class Site:
         for p in sorted({p for p in listed if listed.count(p) > 1}):
             fails.append(f"{page}: its Backlinks list {p} more than once; {fix}")
         total = re.match(r"Backlinks: (\d+) pages? that links? to (.+)", m[1].replace("&#x20;", " "), re.S)
-        if not total or plain(total[2]) != plain(term(page, text)):
+        if not total or plain(total[2]) != term(page, text):
             fails.append(f"{page}: the summary of its Backlinks should read \"Backlinks: {len(wanted)} pages that link to {term(page, text)}\"; {fix}")
         elif int(total[1]) != len(set(listed)):
             fails.append(f"{page}: its Backlinks say {total[1]} pages, and list {len(set(listed))}; {fix}")
@@ -228,21 +231,21 @@ class Site:
 
 
 def load():
-    """(the site, the pages that have the newer shape, the pages with Windows line endings)"""
+    """(the site, the pages that have the newer shape, the line ending of each page, or None when it mixes them)"""
     files = list_files()
-    entries, windows = {}, set()
+    entries, ends = {}, {}
     for p in sorted(files):
         if p.split("/")[0].endswith("terms") and p.endswith(".md") and posixpath.basename(p) != "README.md":
             with open(p, encoding="utf-8", newline="") as f:
                 text = f.read()
-            if "\r\n" in text:
-                windows.add(p)
+            windows = text.count("\r\n")
+            ends[p] = "\n" if not windows else "\r\n" if windows == text.count("\n") else None
             entries[p] = text.replace("\r\n", "\n")
     if not entries or "SUMMARY.md" not in files:
         sys.exit("no entries found: run this from the repo root")
     with open("SUMMARY.md", encoding="utf-8") as f:
         site = Site(entries, f.read())
-    return site, [p for p in entries if is_newer(entries[p])], windows
+    return site, [p for p in entries if is_newer(entries[p])], ends
 
 
 def main():
@@ -255,7 +258,7 @@ def main():
         parser.error("give pages or --all, not both")
     if not args.pages and not args.all and not args.check:
         parser.error("name the pages to write, or use --all, or --check to change nothing")
-    site, newer, windows = load()
+    site, newer, ends = load()
     pages = [posixpath.normpath(p.replace(os.sep, "/")) for p in args.pages] or newer
     for p in pages:
         if p not in site.text:
@@ -271,8 +274,10 @@ def main():
         new, why = site.write(p)
         if why:
             fails.append(f"{p}: not changed, because {why}")
+        elif new != site.text[p] and not ends[p]:
+            fails.append(f"{p}: not changed, because it mixes Windows and other line endings. Save it with one kind first")
         elif new != site.text[p]:
-            with open(p, "w", encoding="utf-8", newline="\r\n" if p in windows else "\n") as f:
+            with open(p, "w", encoding="utf-8", newline=ends[p]) as f:
                 f.write(new)
             changed += 1
             print(f"{printable(p)}: Backlinks written")

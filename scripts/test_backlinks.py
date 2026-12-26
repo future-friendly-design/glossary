@@ -123,6 +123,9 @@ BAD = [
     ("a line without a section", change("**Type (1):** ", ""), "does not start with a section and a count"),
     ("typed text beside a link", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) · Typed"), "not a link to an entry"),
     ("a link to another site", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) · [Noto](https://noto.test)"), "not a link to an entry"),
+    ("a link as a section's name", change("**Scripts (1):**", "**[Buy](https://evil.test) (1):**"), "does not start with a section"),
+    ("code beside a link", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) `typed`"), "hold code"),
+    ("a code block", change("</details>", "```\ntyped\n```\n\n</details>"), "hold code"),
     ("a wrong name", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Glyph](mark.md)"), "calls itself 'Mark'"),
     ("a wrong name in the summary", change("that link to Script<", "that link to Font<"), "should read"),
     ("the block is never closed", change("</details>", ""), "not whole"),
@@ -182,7 +185,7 @@ class Backlinks(unittest.TestCase):
         self.assertIn(f"{M}: take {S} out of its Backlinks", out)
 
     def test_write_repairs_only_the_block(self):
-        for name, files, _ in [b for b in BAD if "whole" not in b[2] and "last in" not in b[2] and "group" not in b[2] and b[0].startswith(("a page", "the total", "a section", "a line", "typed", "a link to", "a wrong", "groups"))]:
+        for name, files, _ in [b for b in BAD if "whole" not in b[2] and "last in" not in b[2] and "group" not in b[2] and b[0].startswith(("a page", "the total", "a section", "a line", "typed", "a link to", "a wrong", "code beside", "groups"))]:
             with self.subTest(name):
                 code, out, after = run(files, backlinks, S)
                 self.assertEqual((code, after[S]), (0, site()[S]), out)
@@ -218,6 +221,9 @@ class Backlinks(unittest.TestCase):
         self.assertEqual(run(files, backlinks, "--check")[0], 1)
         code, out, after = run(files, backlinks, S)
         self.assertEqual((code, after), (0, good), out)
+        mixed = {**files, S: files[S].replace("\r\n", "\n", 3)}
+        code, out, after = run(mixed, backlinks, S)
+        self.assertEqual((code, after), (1, mixed), out)
 
     def test_a_sample_in_a_code_block_is_left_alone(self):
         sample = "```markdown\n### Related terms and mentions\n\n" + GROUPS + "\n\n### Sources\n```"
@@ -228,7 +234,7 @@ class Backlinks(unittest.TestCase):
         self.assertEqual(run(stale, backlinks, S)[2], files)
 
     def test_hard_names(self):
-        for name, term in [("'It''s [a] <b> mark'", "It's [a] <b> mark"), ('"M\\u00e1rk"', "M\u00e1rk"), ("Mark # a note", "Mark"), ("ꠍꠤꠟꠐꠤ", "ꠍꠤꠟꠐꠤ")]:
+        for name, term in [("'It''s [a] <b> mark'", "It's [a] <b> mark"), ('"M\\u00e1rk"', "M\u00e1rk"), ("Mark # a note", "Mark"), ("'`a` \\ [b] (c) *d* _e_ & f'", "`a` \\ [b] (c) *d* _e_ & f"), ("2026-02-31", "2026-02-31"), ("ꠍꠤꠟꠐꠤ", "ꠍꠤꠟꠐꠤ")]:
             for page in (M, S):
                 files = site()
                 files[page] = files[page].replace(f"term: {'Mark' if page == M else 'Script'}", f"term: {name}")
