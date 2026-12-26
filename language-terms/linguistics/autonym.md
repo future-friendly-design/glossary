@@ -74,7 +74,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 | Give each autonym its own language tag in the code, and set the direction of autonyms in Arabic or Hebrew.<sup>17</sup> Test the picker with a screen reader, software that reads the page aloud, because it may read the autonyms in a list of links as if they were in the language of the page.<sup>18</sup> | Let the autonyms take the language tag of the page. |
 | Choose a fallback font for each script that the autonyms use. | Check the autonyms only on your own device, which may have fonts that a reader's device does not. |
 | Ask speakers of the language when CLDR, the shared language data, has no autonym for it. | Guess the autonym, or leave the language out. |
-| Mark the picker with a picture, such as a globe, and each language in it with its autonym. | Use a flag for a language, because many countries share a language or have more than one.<sup>19</sup> Expect everyone to understand the words "Select language".<sup>20</sup> |
+| Mark the picker with a picture, such as a globe, and each language in it with its autonym. | Use a flag for a language. A flag stands for a country, and many countries share a language or have more than one.<sup>19</sup> Or expect everyone to understand the words "Select language".<sup>20</sup> |
 
 The language tag in the third row rests on a requirement. At Level AA, WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, asks that software can tell the language of each phrase, with exceptions such as proper names.<sup>21</sup> The W3C page that explains this rule uses a list of language names as an example.<sup>22</sup> Everything else in the table is advice.
 
