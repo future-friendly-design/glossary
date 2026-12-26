@@ -4,24 +4,29 @@ slug: dialect
 aliases:
   - language variety
 level: foundational
-depth: core
-summary: >-
-  A dialect is a regional or social variety of a language with its own
-  distinctive words, pronunciation, or grammar.
+depth: deep
+summary: A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.
 related:
+  - language
   - macrolanguage
   - language-family
   - autonym
   - orthography
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-19T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
-  - title: Dialect (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Dialect
+  - title: Language varies (Essentials of Linguistics)
+    url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/
     type: authority
+  - title: 'ISO 639-3: Scope of denotation'
+    url: https://iso639-3.sil.org/about/scope
+    type: authority
+child_of: language
+contrasts_with:
+  - language
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -31,29 +36,105 @@ tags:
 
 ## Definition
 
-A dialect is a regional or social variety of a [language](language.md) with its own distinctive words, pronunciation, or grammar.<sup>1</sup> The line between a dialect and a separate language is often social and political rather than purely linguistic,<sup>2</sup> so the same variety can be called either depending on who is asking.
+A dialect is a variety of a language that one group of people uses, such as people from the same region, age group or social class.<sup>1</sup>
+
+For example, British English, Canadian English and American English are three dialects of English, and each has smaller dialects within it. People often confuse Canadian English with the other two, because it shares some spellings with each of them:
+
+| British English | Canadian English | American English |
+| --- | --- | --- |
+| colour | colour<sup>2</sup> | color<sup>3</sup> |
+| paediatrician | pediatrician<sup>4</sup> | pediatrician<sup>5</sup> |
+
+Words can be different too. The same machine is a "lift" in British English and an "elevator" in American English.<sup>6</sup>
+
+Dialects can differ in their words, their grammar and their pronunciation. Everybody who uses a [language](language.md) uses some dialect of it.<sup>7</sup> Linguists often say "variety" instead, because many people hear "dialect" as a judgement.<sup>8</sup>
+
+No single test separates a dialect from a language. Swedish and Norwegian speakers generally understand each other, yet people call them two separate languages. Speakers of different varieties of Chinese often cannot understand each other, yet people often call these varieties dialects.<sup>9</sup> The name people use usually depends on social and political reasons more than linguistic ones.<sup>10</sup>
 
 ### Why it matters in design systems
 
-It is tempting to treat one variety as the "correct" language and the rest as deviations, but that ranking does not hold linguistically: standard varieties are just dialects that gained prestige,<sup>3</sup> captured in an often-quoted line that the linguist Max Weinreich made famous: "a language is a dialect with an army and navy."<sup>4</sup> For product work this is why choices of spelling, terminology, and regional variant are content and [locale](../../programming-terms/internationalization-and-localization/locale.md) decisions, not questions linguistics settles for you. Let the community's own sense of its language guide the default, and model regional varieties as locale variants rather than as one right answer.
+A dialect can change a word, a spelling or a sound while the language stays the same. The relationships with a [design system](../../design-terms/design-system.md) are strongest when people read, search or speak in their own words. For example:
 
-### Example
+* **Interface text and the style guide.** Some dialects have their own spelling rules, which are part of their [orthography](../writing-systems-and-scripts/orthography.md). Which one a button or label uses is a content decision for each [locale](../../programming-terms/internationalization-and-localization/locale.md), a code for a language and a location, such as `en-CA`, `en-GB` or `en-US`.
+* **The language picker component.** If you offer only one kind of French, the option can say "French". If you offer two, name both, such as "French (Canada)" and "French (France)".<sup>11</sup> Longer names need room in the [component](../../design-terms/component.md).
+* **Speech-to-text.** A voice assistant can work well for one dialect and badly for another. A 2020 study tested five speech-to-text systems on recorded interviews in the United States. They made about 35 errors in every 100 words for the 73 Black speakers, and about 19 for the 42 white speakers.<sup>12</sup> The Black speakers used African American Vernacular English to varying degrees, and the researchers suggest that the systems had trouble with its sounds more than its words or grammar.<sup>13</sup> Sounds that tell words apart are called [phonemes](phoneme.md).
+* **The data behind the interface.** [ISO 639-3](iso-639-3.md), a standard list of language codes, gives no code to a dialect, because the code for a language covers its dialects.<sup>14</sup> Some varieties that people call dialects, such as Cantonese (`yue`), count as languages in that list, so they do have one.<sup>15</sup> A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code that labels a text with its language, can add a region, as in `en-GB`. It can also name some dialects, as in `en-scouse` for the English of Liverpool.<sup>16</sup>
 
-British and American English are dialects of English that differ in spelling ("colour" versus "color") and vocabulary ("lift" versus "elevator"). That spelling split is where a dialect meets [orthography](../writing-systems-and-scripts/orthography.md): orthography is the set of rules for writing a language, and a dialect that has been standardized usually carries its own spelling conventions, so the same language ends up written two slightly different ways. Neither is more correct; they map to different locales (`en-GB`, `en-US`), which makes "which spelling do we ship" a locale and content decision rather than a matter of right and wrong.
+### Do and don't
+
+This table is advice, not a requirement.
+
+| Do | Don't |
+| --- | --- |
+| Let search find the same thing under different words, such as "lift" and "elevator". | Show "no results" because somebody used the word from their own dialect. |
+| Test voice features with speakers of different dialects. | Test only with the voices on your team. |
+| Ask the community whether they call it a language or a dialect. | Decide from a map, or from how similar the two look. |
+
+### Common mistake
+
+**Letting the dialect decide how every word is written.** Code has its own spelling. The CSS property is `color`,<sup>17</sup> and it stays `color` on a site written in Canadian English, where the word in a sentence is "colour". If somebody "corrects" it in a technical guide, the example stops working. The same is true for the names of [design tokens](../../design-terms/design-token.md) and components: copy them exactly as they are. This glossary does the same, with Canadian spelling in its sentences and `color` in code.
+
+**Treating one dialect as the correct language and the others as mistakes.** The "standard" form of a language is a dialect too. It has more social prestige, and it is not better as a language.<sup>18</sup> The linguist Max Weinreich made a saying about this well known: "a language is a dialect with an army and navy".<sup>19</sup> It means that power often decides what gets called a language.
+
+In a product, this can look like a form that marks a local word as a spelling error, or a picker that puts a community's language under the heading "Dialects". Both can tell people that the way they speak is wrong. When you choose one form for your own text, call it a choice and not the correct form.
+
+### Future friendly approach to dialects
+
+**Record which dialect you write in, and list the exceptions.** Three people on one team can write "colour", "color" and `color` on the same page, and each of them has a reason. Choosing a dialect for your content is a decision about your design system, so give it an [architecture decision record](../../design-terms/architecture-decision-record.md), a note that keeps the reasons. The moment to write one is when the team is discussing "should this be X or Y?"<sup>20</sup> When somebody asks "why is this spelled differently?", the answer is already written down.
+
+This is what a record could say for a team that writes its [documentation](../../design-terms/design-systems/documentation.md) in UK English. The team is made up.
+
+| Heading | What it says |
+| --- | --- |
+| Decision name and date | We write our documentation in UK English. Last updated 2026-12-26 |
+| What we learned | Our writers use British, Canadian and American English, and the same word was spelled in different ways on different pages |
+| Why it matters | Most of our readers are in the United Kingdom. One spelling makes the documentation easier to search and to trust |
+| Implementation notes | Use one named dictionary. Set the spelling checker and the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) to `en-GB`. Exceptions: code (`color`, `center`), the names of tokens and components, product names, and quotations |
+| Documented in | The style guide, with a list of the words we use most |
+
+**If your audience is international,** and you have to choose between three kinds of English, try the first three in order. The last two help with any choice.
+
+* **Check if the choice is already made.** A client, a government or your organization's style guide may ask for one.
+* **Look at who reads it.** If most of your readers are in one place, use the dialect of that place.
+* **If no single place has most of your readers, choose one and say which.** American English is common in technical writing for readers around the world. The [W3C](https://www.w3.org/guide/manual-of-style/), which writes web standards,<sup>21</sup> [MDN](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide), a reference site for web developers,<sup>22</sup> and [Google's developer documentation](https://developers.google.com/style/translation)<sup>23</sup> all use it.
+* **Use words that people everywhere know.** When a word is different from place to place, choose another one or explain it the first time.
+* **Make a second version only when it helps.** Offer another [locale](../../programming-terms/internationalization-and-localization/locale.md), such as `en-CA`, when readers there would misunderstand a word, or expect their own spelling, dates and prices.
+
+If another way suits your team, use it. What helps with any of them is that the choice and its exceptions are written in one place, where people and AI tools can find them.
 
 ***
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Language & linguistics](./)
+[Architecture decision record](../../design-terms/architecture-decision-record.md) · [Autonym](autonym.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Lexifier](lexifier.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Macrolanguage](macrolanguage.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Phoneme](phoneme.md) · [Language & linguistics](./)
 
 ### Further reading
 
-* Foundations: [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
+* Foundations: [Language varies (Essentials of Linguistics)](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/)
+* Foundations: [ISO 639-3: Scope of denotation](https://iso639-3.sil.org/about/scope)
 
 ### Sources
 
-1. "A dialect is a variety of language spoken by a particular group of people." "The dialects of the same language are mainly distinguished from each other by differences in linguistic features such as phonology, morphology, syntax and vocabulary." [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
-2. Where speakers of two varieties can communicate, "the existence of well-established distinct ethnolinguistic identities can be a strong indicator that they should nevertheless be considered to be different languages. This is particularly considered when there are political boundaries separating the language communities." [ISO 639-3: Scope of denotation (SIL)](https://iso639-3.sil.org/about/scope)
-3. In many societies "a particular dialect, often the sociolect of the elite class, comes to be identified as" the standard or proper version of a language. [Dialect (Wikipedia)](https://en.wikipedia.org/wiki/Dialect)
-4. "The witticism was popularized by the sociolinguist and Yiddish scholar Max Weinreich, who heard it from a member of the audience at one of his lectures in the 1940s." [A language is a dialect with an army and navy (Wikipedia)](https://en.wikipedia.org/wiki/A_language_is_a_dialect_with_an_army_and_navy)
+1. "it simply identifies any sub-variety of a language such as might be based on geographic region, age, gender, social class, time period, or the like" - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
+2. "Canadian style is -our not -or" - Spelling, Editorial Style Guide, Saint Mary's University, Halifax [https://www.smu.ca/styleguide/spelling/](https://www.smu.ca/styleguide/spelling/)
+3. "UK (US color)" - Cambridge Dictionary: colour [https://dictionary.cambridge.org/dictionary/english/colour](https://dictionary.cambridge.org/dictionary/english/colour)
+4. "style is simple ‘e’ instead of diphthongs ‘ae’ and ‘oe.’" The examples include "pediatrician" - Spelling, Editorial Style Guide, Saint Mary's University, Halifax [https://www.smu.ca/styleguide/spelling/](https://www.smu.ca/styleguide/spelling/)
+5. "UK (US pediatrician)" - Cambridge Dictionary: paediatrician [https://dictionary.cambridge.org/dictionary/english/paediatrician](https://dictionary.cambridge.org/dictionary/english/paediatrician)
+6. "UK (US elevator)" - Cambridge Dictionary: lift [https://dictionary.cambridge.org/dictionary/english/lift](https://dictionary.cambridge.org/dictionary/english/lift)
+7. "everyone has a dialect" - Language varies, Essentials of Linguistics, 2nd edition [https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/)
+8. "The term variety doesn’t have those same negative social connotations as dialect" - Language varies, Essentials of Linguistics, 2nd edition [https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/)
+9. "different varieties of Chinese are popularly regarded as "dialects," though their speakers cannot understand each other, but speakers of Swedish and Norwegian, which are regarded as separate "languages," generally understand each other" - Resolution on the Oakland "Ebonics" Issue, Linguistic Society of America, 1997 [https://web.stanford.edu/~rickford/ebonics/LSAResolution.html](https://web.stanford.edu/~rickford/ebonics/LSAResolution.html)
+10. "The distinction between "languages" and "dialects" is usually made more on social and political grounds than on purely linguistic ones." - Resolution on the Oakland "Ebonics" Issue, Linguistic Society of America, 1997 [https://web.stanford.edu/~rickford/ebonics/LSAResolution.html](https://web.stanford.edu/~rickford/ebonics/LSAResolution.html)
+11. "when there is only one variant of French shown in a menu, it is fine to just list the language" and "when there are multiple variants, it is clearer to show the variant information" - Language/Locale Names, Unicode CLDR [https://cldr.unicode.org/translation/displaynames/languagelocale-names](https://cldr.unicode.org/translation/displaynames/languagelocale-names)
+12. "to transcribe structured interviews conducted with 42 white speakers and 73 black speakers" and "an average word error rate (WER) of 0.35 for black speakers compared with 0.19 for white speakers" - Racial disparities in automated speech recognition, Proceedings of the National Academy of Sciences, 2020 [https://doi.org/10.1073/pnas.1915768117](https://doi.org/10.1073/pnas.1915768117)
+13. "dozens of black individuals who speak African American Vernacular English (AAVE)" "to varying degrees" and "the systems are confused by the phonological, phonetic, or prosodic characteristics of African American Vernacular English rather than the grammatical or lexical characteristics" - Racial disparities in automated speech recognition, Proceedings of the National Academy of Sciences, 2020 [https://doi.org/10.1073/pnas.1915768117](https://doi.org/10.1073/pnas.1915768117)
+14. "The dialects of a language are included within the denotation represented by the identifier for that language." - Scope of denotation for language identifiers, ISO 639-3, SIL [https://iso639-3.sil.org/about/scope](https://iso639-3.sil.org/about/scope)
+15. "Chinese is a macrolanguage." The page lists Mandarin Chinese (`cmn`) and Yue Chinese (`yue`), the code used for Cantonese, as individual languages - 639 Identifier Documentation: zho, SIL [https://iso639-3.sil.org/code/zho](https://iso639-3.sil.org/code/zho)
+16. "English Liverpudlian dialect known as ‘Scouse’" - The entry for the variant `scouse`, IANA Language Subtag Registry [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+17. "The color CSS property sets the foreground color value of an element's text" - color, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/color](https://developer.mozilla.org/en-US/docs/Web/CSS/color)
+18. "a so-called ‘standard language’ is not better in any linguistic way; it’s just the dialect that has more social prestige associated with it" - Language varies, Essentials of Linguistics, 2nd edition [https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-2-language-varies/)
+19. "The witticism was popularized by the sociolinguist and Yiddish scholar Max Weinreich" - A language is a dialect with an army and navy (Wikipedia) [https://en.wikipedia.org/wiki/A\_language\_is\_a\_dialect\_with\_an\_army\_and\_navy](https://en.wikipedia.org/wiki/A_language_is_a_dialect_with_an_army_and_navy)
+20. "The moment you're discussing "should this be X or Y?" - that's when you document it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
+21. "W3C uses U.S. English" - Manual of Style, W3C [https://www.w3.org/guide/manual-of-style/](https://www.w3.org/guide/manual-of-style/)
+22. "Use American-English spelling" - Writing style guide, MDN Web Docs [https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide)
+23. "We write our developer documentation in US English" - Write for a global audience, Google developer documentation style guide [https://developers.google.com/style/translation](https://developers.google.com/style/translation)

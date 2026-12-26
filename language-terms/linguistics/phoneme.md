@@ -37,7 +37,7 @@ tags:
 
 A phoneme is the smallest unit of sound in a language that can distinguish one word from another.<sup>1</sup>
 
-The English words `pat` and `bat` differ only in their first sound.<sup>2</sup> Change that one sound and you have a different word, so the two sounds are two phonemes of English. Some linguists also use the idea for [sign languages](sign-language.md), where the units are not sounds but parts of a sign, such as the handshape, the movement and the location, though linguists differ on which parts count as phonemes.<sup>3</sup>
+For example, the English words `pat` and `bat` differ only in their first sound.<sup>2</sup> Change that one sound and you have a different word, so the two sounds are two phonemes of English. Some linguists also use the idea for [sign languages](sign-language.md), where the units are not sounds but parts of a sign, such as the handshape, the movement and the location, though linguists differ on which parts count as phonemes.<sup>3</sup>
 
 In writing, the matching idea is the [grapheme](../../programming-terms/text-in-software/grapheme.md), the smallest unit of a [writing system](../writing-systems-and-scripts/writing-system.md). The two do not always line up. English `read` sounds like "reed" in "I will read the book" and like "red" in "I have read the book".<sup>4</sup>
 
@@ -67,7 +67,7 @@ Respelling a word in a hidden label so that a screen reader says it correctly. A
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Language](language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
+[Accessibility](../../design-terms/design-systems/accessibility.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Language](language.md) · [Line height](../../design-terms/typography/line-height.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [Symbol](../writing-systems-and-scripts/symbol.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
 
 ### Further reading
 

@@ -4,23 +4,28 @@ slug: lexifier
 aliases:
   - superstrate
 level: advanced
-depth: core
+depth: deep
 summary: >-
-  A lexifier is the language that supplies most of the vocabulary for a pidgin
-  or creole.
+  A lexifier is the language that most of the words in a pidgin or creole
+  come from.
 related:
+  - language
   - creole
   - pidgin
   - language-family
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-19T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
   - title: JPCL Glossary of Pidgin and Creole Terms (Ohio State)
     url: https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl
     type: authority
+  - title: Language Matching (Unicode CLDR)
+    url: https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html
+    type: authority
+child_of: language
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -30,27 +35,60 @@ tags:
 
 ## Definition
 
-A lexifier is the language that supplies most of the vocabulary for a [pidgin](pidgin.md) or [creole](creole.md).<sup>1</sup> The grammar of the contact language may come from other "substrate" languages or develop anew, so the lexifier accounts mainly for the words, not the structure. It is also called the superstrate.
+A lexifier is the language that most of the words in a pidgin or creole come from.<sup>1</sup><sup>2</sup>
+
+For example, French is the lexifier of Haitian Creole,<sup>3</sup> and English is the lexifier of Nigerian Pidgin.<sup>4</sup> A [pidgin](pidgin.md) and a [creole](creole.md) are both [languages](language.md) that formed when groups who spoke different languages came into contact. Linguists do not agree on where one ends and the other begins, but the word "lexifier" is used for both.
+
+A few pidgins and creoles draw heavily on two languages. Saramaccan, a creole spoken in Suriname, draws on English and Portuguese.<sup>5</sup> The words also tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>6</sup>
+
+The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. It does not say that people who speak one of the two languages can understand the other, or that both are written the same way. Some linguists call a lexifier the superstrate, and it means the same language.<sup>7</sup>
 
 ### Why it matters in design systems
 
-Many creoles are named after their lexifier, English-based or French-based, and that shorthand quietly encourages treating the creole as a [dialect](dialect.md) or a "version" of the lexifier. It is not: the lexifier label describes vocabulary, and says nothing about the creole's grammar or its standing as a full [language](language.md). For product work, resist the pull to fold a creole into its lexifier's setup by default. "French-based" tells you where some words came from, not that French [fonts](../../programming-terms/fonts/font.md), spelling, locale, or content will serve it correctly; the creole's own [orthography](../writing-systems-and-scripts/orthography.md) and [locale](../../programming-terms/internationalization-and-localization/locale.md) can differ from the lexifier's.
+The relationships between a lexifier and the parts of a [design system](../../design-terms/design-system.md) are strongest when a translation is missing, and software or a team has to choose which language to show instead. A lexifier often looks like the obvious choice. For example:
 
-### Example
+* **The backup language of an app.** When a product does not have a person's language, software can show another one, called a fallback. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> It does not work in the other direction, so a reader of French is not sent to Haitian Creole.<sup>10</sup> The team that sets up each [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, can choose another fallback.
+* **Spelling.** A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. French writes créole, and Haitian Creole writes kreyòl.<sup>11</sup> A spelling checker set to French can mark the correct word as a mistake.
+* **Fonts.** The letters can differ too. Haitian Creole uses `ò`,<sup>12</sup> which French spelling does not normally use.<sup>13</sup> A [font](../../programming-terms/fonts/font.md) that was tested only with French text has not been tested for Haitian Creole.
 
-French is the lexifier of Haitian Creole, which draws most of its vocabulary from French but has its own grammar and its own standardized orthography, distinct from French.<sup>2</sup>
+### Do and don't
+
+This table is advice, not a requirement from a standard.
+
+| Do | Don't |
+| --- | --- |
+| Ask speakers which language they would like to see when theirs is missing. | Assume it is the lexifier. |
+| Test fonts and spelling with real text in the pidgin or creole. | Count a test in the lexifier as a test of both. |
+
+### Common mistake
+
+Reading "French-based" as "French will do". Many creoles are described by their lexifier, as French-based or English-based, and that label can make a creole sound like a [dialect](dialect.md), a variety of that language. It describes the words and nothing else. CLDR does not always pick the lexifier either. Most words in Mauritian Creole come from French,<sup>14</sup> and CLDR, which calls the language Morisyen, gives English as its fallback.<sup>15</sup> What people can read depends on where they live and went to school, so ask them.
 
 ***
 
 ### Related terms and mentions
 
-[Creole](creole.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Language](language.md) · [Language family](language-family.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pidgin](pidgin.md) · [Language & linguistics](./)
+[CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Creole](creole.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Language](language.md) · [Language family](language-family.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Pidgin](pidgin.md) · [Language & linguistics](./)
 
 ### Further reading
 
 * Foundations: [JPCL Glossary of Pidgin and Creole Terms (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl)
+* Foundations: [Language Matching (Unicode CLDR)](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
 
 ### Sources
 
-1. "The language which appears to provide most of the lexicon to a pidgin." [JPCL Glossary of Pidgin and Creole Terms (Ohio State)](https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl)
-2. Haitian Creole: "Major lexifier: French". "Since that date, Creole has had an official orthography with a phonological basis" (the date is 1979). [APiCS Online survey chapter: Haitian Creole](https://apics-online.info/surveys/49)
+1. "The language which appears to provide most of the lexicon to a pidgin." - Lexifier language, JPCL Glossary of Pidgin and Creole Terms, Ohio State University [https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl](https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl)
+2. "the language from which a creole has evolved, having selected most of its vocabulary from it" - Pidgin and Creole Languages, Salikoko S. Mufwene, International Encyclopedia of the Social & Behavioral Sciences, 2015 [https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf](https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf)
+3. "Major lexifier: French" - Survey chapter: Haitian Creole, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/surveys/49](https://apics-online.info/surveys/49)
+4. "Major lexifier: English" - Structure dataset 17: Nigerian Pidgin, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/contributions/17](https://apics-online.info/contributions/17)
+5. "Major lexifiers: English, Portuguese" - Structure dataset 3: Saramaccan, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/contributions/3](https://apics-online.info/contributions/3)
+6. "the protovariety identified as lexifier, which was typically nonstandard" - Pidgin and Creole Languages, Salikoko S. Mufwene, International Encyclopedia of the Social & Behavioral Sciences, 2015 [https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf](https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf)
+7. "the superstrate , lexifier language or lexical base" - Dialect or language, JPCL Glossary of Pidgin and Creole Terms, Ohio State University [https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl](https://linguistics.osu.edu/jpcl/resources/glossary/terms-gl)
+8. "Haitian Creole French ht fr 20 →" - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
+9. "Nigerian Pidgin pcm en 20 →" - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
+10. "A → indicates that the distance is not symmetric: this is usually a fallback match." - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
+11. "Autoglossonym: kreyòl" and "French: créole haïtien" - Survey chapter: Haitian Creole, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/surveys/49](https://apics-online.info/surveys/49)
+12. "oò {on}" - Haitian Creole locale data (`ht.xml`), main exemplar characters, Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/ht.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/ht.xml)
+13. "m n oô œ p" - French locale data (`fr.xml`), main exemplar characters, which list `ô` and not `ò`, Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml)
+14. "Mauritian, and Seychellois (lexified by French)" - Pidgin and Creole Languages, Salikoko S. Mufwene, International Encyclopedia of the Social & Behavioral Sciences, 2015 [https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf](https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf)
+15. "Morisyen English mfe en 30 →" - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)

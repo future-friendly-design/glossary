@@ -6,24 +6,29 @@ aliases:
   - native speakers
   - mother-tongue speakers
 level: foundational
-depth: core
-summary: >-
-  L1 speakers are people who learned a language as their first or native
-  language, usually in childhood.
+depth: deep
+summary: "The L1 speakers of a language are the people who learned it as a first language, usually in early childhood, and still understand it."
 related:
   - l2-speakers
+  - language
   - ethnologue
   - endangered-language
   - macrolanguage
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-19T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
-  - title: 'Ethnologue: Methodology'
+  - title: "Mother tongue of person (Statistics Canada)"
+    url: https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023
+    type: authority
+  - title: "Ethnologue: Methodology"
     url: https://www.ethnologue.com/methodology/
     type: authority
+child_of: language
+contrasts_with:
+  - l2-speakers
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -33,27 +38,48 @@ tags:
 
 ## Definition
 
-L1 speakers are people who learned a language as their first or native language, usually in childhood.<sup>1</sup> "L1" is short for first [language](language.md), also called a native language or mother tongue; it contrasts with an [L2](l2-speakers.md), a language learned later in addition to the first.
+The L1 speakers of a language are the people who learned it as a first language, usually in early childhood, and still understand it.<sup>1</sup>
+
+L1 is short for "first language". Mother tongue and native language are other names for it. For example, someone raised speaking Spanish at home is an L1 speaker of Spanish, whatever other [languages](language.md) they learn later. A first language can also be a [sign language](sign-language.md).
+
+A person can have more than one L1. Statistics Canada, for example, counts two or more mother tongues when a person learned the languages at the same time at home, before starting school, and still understands them.<sup>2</sup> People who learned a language after their first are its [L2 speakers](l2-speakers.md). One person can be an L1 speaker of one language and an L2 speaker of another.
 
 ### Why it matters in design systems
 
-A "number of speakers" is ambiguous until you know which population it counts. Reference works such as [Ethnologue](ethnologue.md) report L1 speakers separately from [L2 speakers](l2-speakers.md), because the two answer different questions: a language can have few native speakers but many second-language users, or the reverse.<sup>2</sup> When you use speaker figures to prioritize which languages to support or localize for, be explicit about whether a number is L1, L2, or the total, and treat the figures as coming from specialist sources rather than guesswork. The distinction also bears on content: material aimed at native speakers can assume a fluency that second-language material should not.
+You meet L1 in two places, in the speaker count of a report and in a question on a form. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages. It affects:
 
-### Example
+* **Speaker counts in research.** "Number of speakers" has no clear meaning until you know who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse.
+* **Form fields that ask about language.** A field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field [component](../../design-terms/component.md).
+* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup> How the lines are set matters as well, and [Readability](../../design-terms/typography/readability.md) explains that part.
 
-For someone raised speaking Spanish at home, Spanish is their L1, whatever other languages they learn later.
+### Do and don't
+
+This table is advice, not a requirement from a standard.
+
+| Do | Don't |
+| --- | --- |
+| Write down whether a number counts L1 speakers, L2 speakers or both, with its source and its year. Keep that note in your [documentation](../../design-terms/design-systems/documentation.md). | Quote a "number of speakers" on its own, or compare two numbers that count different people. |
+| Ask people who read the language as their L1 to check translated text on the finished screen. | Treat a translation as finished when nobody who reads the language has seen it in place. |
+
+### Common mistake
+
+Assuming that a person's first language is the one they want to read. Some people who speak a language at home learned to read in another one.<sup>5</sup> If a product sets its language from an answer about mother tongue, it can hand somebody a page they cannot read well. Ask which language the person wants to read. Offer a list, show each language by its [autonym](autonym.md), the name its own speakers use, and let people change the choice at any time.
 
 ***
 
 ### Related terms and mentions
 
-[Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Language & linguistics](./)
+[Autonym](autonym.md) · [Component](../../design-terms/component.md) · [Creole](creole.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [Readability](../../design-terms/typography/readability.md) · [Sign language](sign-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Language & linguistics](./)
 
 ### Further reading
 
+* Foundations: [Mother tongue of person (Statistics Canada)](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
 * Foundations: [Ethnologue: Methodology](https://www.ethnologue.com/methodology/)
 
 ### Sources
 
-1. "A first language (L1), native language, native tongue, or mother tongue is a language a person has been exposed to and acquired from birth or within the critical period." [First language (Wikipedia)](https://en.wikipedia.org/wiki/First_language)
-2. Ethnologue's 2026 figures count first-language (L1) and second-language (L2) speakers separately, in millions: English 372 L1 and 1,121 L2; Mandarin Chinese 988 L1 and 194 L2; Modern Standard Arabic 0 L1 and 335 L2. [List of languages by total number of speakers (Wikipedia)](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers)
+1. "Mother tongue refers to the first language learned at home in childhood and still understood by the person at the time the data was collected" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
+2. "A person has two or more mother tongues only if those languages were learned at the same time at home before the person started school, and are still understood" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
+3. "Mother tongue refers to the first language learned in childhood that is still understood. Knowledge of a language refers to whether a person reported they could conduct a conversation in the language" - Indigenous language speakers in Canada, The Daily, Statistics Canada, March 31, 2025 [https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm](https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm)
+4. "Even when content is presented clearly and simply, people who have low literacy levels and other difficulties can find it hard to understand text" - Canada.ca Content Style Guide, Government of Canada [https://design.canada.ca/style-guide/](https://design.canada.ca/style-guide/)
+5. "the speakers may possess literacy, but not in their own tongue" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)

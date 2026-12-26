@@ -1,7 +1,7 @@
 # 0028. Our own approach has its own section, apart from the definition
 
 **Status:** Accepted
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 
 ### What we learned:
 Design teams name and organize things in different ways, and the first versions of the naming entries showed only one way: Sam Gordashko's.
@@ -11,6 +11,9 @@ Asked the same day whether to use the shape for the rest of the design token and
 "How teams do it" shows published design systems side by side.
 "Future friendly approach to ..." holds Sam's own way, as something to try, and its title is hers: "Its a play on the brand".
 The alternative was one voice through the whole entry, which reads well but hides which parts are one team's choice.
+
+On 2026-12-26 it reached the language and linguistics entries, where she has a way of her own to share.
+Reading the advice on Dialect, she said: "That last part is really back to the future friendly approach to ----- the pro tips to consider based on my experience."
 
 ### Why it matters:
 A reader whose team works another way can still trust the definition.
@@ -24,9 +27,10 @@ Every published design system that is named links to the page where the words we
 "Common mistake" is not a tip.
 It comes from what Future Friendly Design has seen first-hand in its work, so it is stated plainly.
 In these entries, the example and the advice from "In practice" move into the approach section.
+In language and linguistics entries, "Do and don't" and "Example" stay where they are (proposed by Claude).
 The title ends with the topic, so a check on it can only match its beginning.
 Each section has to make sense to someone who reads only that section, and should name its own term.
 Claude tests this by giving a small AI model one section and asking it to explain why the term matters.
 
 ### Documented in:
-`CONTRIBUTING.md` ("Body"); AGENTS.md (the table of page sections); the design token, design system and systems thinking entries, such as `design-terms/design-tokens/naming-convention.md`.
+`CONTRIBUTING.md` ("Body"); AGENTS.md (the table of page sections); the design token, design system and systems thinking entries, such as `design-terms/design-tokens/naming-convention.md`; `language-terms/linguistics/dialect.md`.

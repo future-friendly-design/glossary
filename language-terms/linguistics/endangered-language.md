@@ -4,26 +4,33 @@ slug: endangered-language
 aliases: []
 level: foundational
 depth: deep
-summary: >-
-  An endangered language is one at risk of falling out of use because it is not
-  being passed on to younger generations.
+summary: "An endangered language is a language at risk of falling out of use, as its community uses it in fewer places or passes it on to fewer children."
 related:
   - unesco-endangerment-scale
   - l1-speakers
   - unesco-atlas-of-the-worlds-languages-in-danger
   - dialect
+  - language
+  - silicon
 status: voice-passed
 version_added: 0.1
-updated: 2026-06-19T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
-  - title: UNESCO International Decade of Indigenous Languages
+  - title: "UNESCO International Decade of Indigenous Languages"
     url: https://www.unesco.org/en/decades/indigenous-languages
     type: authority
-  - title: Endangered language (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Endangered_language
+  - title: "First Peoples' Cultural Council: Report on the Status of B.C. First Nations Languages"
+    url: https://fpcc.ca/wp-content/uploads/2023/02/FPCC-LanguageReport-23.02.14-FINAL.pdf
     type: authority
+  - title: "Why is it so hard to type in Indigenous languages? (UBC Magazine)"
+    url: https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages
+    type: resource
+  - title: "SILICON: Stanford Initiative on Language Inclusion and Conservation in Old and New Media"
+    url: https://silicon.stanford.edu/
+    type: authority
+child_of: language
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -33,37 +40,74 @@ tags:
 
 ## Definition
 
-An endangered language is one at risk of falling out of use because it is not being passed on to younger generations.
+An endangered language is a language at risk of falling out of use, as its community uses it in fewer places or passes it on to fewer children.<sup>1</sup>
+
+One example is a [language](language.md) that only grandparents now speak, and that is no longer used at school or at work. The cause may be pressure from outside, such as military, economic, religious, cultural or educational force. It may also come from inside the community, often as a result of that outside pressure.<sup>2</sup>
+
+Endangered does not mean finished. Many communities are working to keep their languages in use, and it is the speakers who decide what happens to a language, not outsiders.<sup>3</sup> UNESCO's [endangerment scale](unesco-endangerment-scale.md) gives names to the levels of risk.
 
 ### Why it matters in design systems
 
-A [language](language.md) is considered endangered when its community of speakers shrinks and children stop learning it as a mother tongue, putting it on a path toward no longer being spoken. The clearest warning sign is the breakdown of intergenerational transmission: a language is endangered when its speakers "cease to pass it on from one generation to the next."<sup>1</sup> This is about communities and the knowledge, identity, and culture carried in a language, not a statistic, and the people working to keep a language alive are the authority on its situation. Bodies like UNESCO grade endangerment along a [scale](unesco-endangerment-scale.md), but the grading is a tool for those efforts, not a verdict on a community. For design work the consequence is direct: whether a language can be written and read on modern devices at all is part of what decides its future, so it is a responsibility, not an optional nicety.
+Sending a message to your family in your own language takes more than knowing the language. The device has to hold its characters, show them and let you type them. This is where an endangered language is connected most strongly to a [design system](../../design-terms/design-system.md), because a product decides whether the language can be typed, shown and read in it. It affects:
 
-### Example
+* **Characters.** Every symbol in the language's [orthography](../writing-systems-and-scripts/orthography.md), its agreed way of writing, has to be writable in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses. A symbol can be one character, or a letter followed by one or more [marks](../writing-systems-and-scripts/mark.md).
+* **[Fonts](../../programming-terms/fonts/font.md).** The font needs a shape for each character, which is called [font coverage](../../programming-terms/fonts/font-coverage.md). When a shape is missing, people often see an empty box, called [tofu](../../programming-terms/fonts/tofu.md).
+* **Typing.** People need a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) with the right keys, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), software that turns what they type into the characters they mean.
+* **Name fields.** A form that rejects a letter or a mark rejects a person's name. In 2021, a member of the Heiltsuk (Haíɫzaqv) Nation asked provincial and federal agencies in Canada to restore the correct spelling of their name on identity documents, and was told that the existing systems could not hold the marks.<sup>4</sup> Under the United Nations Declaration on the Rights of Indigenous Peoples, Indigenous peoples have the right to use and pass on their own writing systems, and to keep their own names for communities, places and people.<sup>5</sup>
 
-A language spoken fluently only by a small number of elderly people, with no children currently learning it, would generally be considered endangered. (Illustrative only; the status of any specific language must come from the community and specialist sources.)
+Adding a [script](../writing-systems-and-scripts/script.md) or a letter to Unicode is only the beginning of the work, because fonts and keyboards still have to follow.<sup>6</sup> Languages that common devices, operating systems, browsers and apps do not fully support are called digitally disadvantaged. That is not the same as endangered. Some endangered languages, such as Irish, have strong digital support.<sup>7</sup> [SILICON](silicon.md), the Stanford Initiative on Language Inclusion and Conservation in Old and New Media, aims to help by bringing together language communities, the people who add scripts to Unicode, and the designers of fonts and keyboards.<sup>8</sup>
+
+Some endangered languages are [signed](sign-language.md), and some are not written.<sup>9</sup> Video matters for signed languages, and audio or video for languages that are not written.
+
+### Do and don't
+
+This table is advice, not a requirement from a standard.
+
+| Do | Don't |
+| --- | --- |
+| Ask the community, or the organization it has chosen, about spelling, names and which characters are needed. | Decide the spelling, or simplify it so that it fits the font you have. |
+| Test with the keyboard the community uses. Type the text, save it, search for it and read it on another device. | Say that a language is supported because Unicode has its characters, or because they look right in a design file. |
+| In a language picker, list the language by its [autonym](autonym.md), the name its own community uses. | Show only a name that outsiders gave it. |
 
 ### Common mistake
 
-Treating endangerment as a number, or assuming "few speakers" means "not worth supporting." Vitality is about transmission and use, not just headcount, and digital support can be part of what helps a language continue rather than a reward for languages that are already secure.
+Deciding from the number of speakers that a language is not worth supporting. UNESCO's expert group wrote in 2003 that no number can be read on its own, although a small community is always at risk.<sup>10</sup> Look also at whether people use the language and pass it on. The same report warned that new media, the internet included, usually strengthen the dominant language.<sup>11</sup> Ask what the community wants to do in its language, and whether your product stops them.
 
-### In practice
+### Example
 
-* **Digital support is part of revitalization:** encoding, [fonts](../../programming-terms/fonts/font.md), keyboards, and input methods determine whether a language can be written and read on modern devices at all. Several [scripts](../writing-systems-and-scripts/script.md) in this glossary write languages under pressure (see [Ol Chiki](../writing-systems-and-scripts/ol-chiki.md), [Warang Citi](../writing-systems-and-scripts/warang-citi.md), [Wancho script](../writing-systems-and-scripts/wancho-script.md), [Syloti Nagri](../writing-systems-and-scripts/syloti-nagri.md), and [Canadian Aboriginal Syllabics](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md)), and [Unicode](../../programming-terms/text-in-software/unicode.md) encoding plus real [font coverage](../../programming-terms/fonts/font-coverage.md) is what makes them usable in products.
-* **Follow the community's lead:** decisions about [orthography](../writing-systems-and-scripts/orthography.md), naming, and representation belong to speakers and the people working with them. Treat language status, [autonym](autonym.md)s, and vitality as expert- and community-verified, never assumed.
-* **State no figures you have not sourced:** speaker counts and endangerment classifications are easy to get wrong and consequential when wrong. Cite a specialist source or leave the figure out.
+Haíɫzaqvḷa is the language of the Heiltsuk (Haíɫzaqv) Nation, whose traditional homeland is Bella Bella in British Columbia. It has had its own orthography since the 1970s.<sup>12</sup> But until September 2024, two capital letters that the language needs were missing from Unicode.<sup>13</sup>
+
+Heiltsuk Revitalization, the University of British Columbia and the type design company Typotheque worked together to add them.<sup>14</sup> Software that follows Unicode can now store and exchange the two letters. To type and see them, people also need an updated keyboard and font.<sup>15</sup>
+
+So when a letter will not show, check Unicode first, then the font, then the keyboard.
 
 ***
 
 ### Related terms and mentions
 
-[Autonym](autonym.md) · [Canadian Aboriginal Syllabics](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Ol Chiki](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [Syloti Nagri](../writing-systems-and-scripts/syloti-nagri.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi](../writing-systems-and-scripts/warang-citi.md) · [Language & linguistics](./)
+[Autonym](autonym.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../../programming-terms/text-in-software/character.md) · [Design system](../../design-terms/design-system.md) · [Dialect](dialect.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md) · [Language & linguistics](./)
 
 ### Further reading
 
 * Foundations: [UNESCO International Decade of Indigenous Languages](https://www.unesco.org/en/decades/indigenous-languages)
-* Foundations: [Endangered language (Wikipedia)](https://en.wikipedia.org/wiki/Endangered_language)
+* Foundations: [First Peoples' Cultural Council: Report on the Status of B.C. First Nations Languages](https://fpcc.ca/wp-content/uploads/2023/02/FPCC-LanguageReport-23.02.14-FINAL.pdf)
+* Foundations: [SILICON: Stanford Initiative on Language Inclusion and Conservation in Old and New Media](https://silicon.stanford.edu/)
+* Resource library: [Why is it so hard to type in Indigenous languages? (UBC Magazine)](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
 
 ### Sources
 
-1. "A language is in danger when its speakers cease to use it, use it in an increasingly reduced number of communicative domains, and cease to pass it on from one generation to the next." [Language Vitality and Endangerment (UNESCO Ad Hoc Expert Group, 2003)](https://webarchive.unesco.org/web/20151107062217/http://unesdoc.unesco.org/images/0018/001836/183699E.pdf)
+1. "A language is in danger when its speakers cease to use it, use it in an increasingly reduced number of communicative domains, and cease to pass it on from one generation to the next" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+2. "Language endangerment may be the result of external forces such as military, economic, religious, cultural, or educational subjugation, or it may be caused by internal forces, such as a community’s negative attitude towards its own language" and "Internal pressures often have their source in external ones" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+3. "In the end, it is the speakers, not outsiders, who maintain or abandon languages" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+4. "reclaim the correct spelling of their name" and "the existing backend systems were unable to accommodate the representation of diacritic marks" - Why is it so hard to type in Indigenous languages?, Mark Turin and N̓a̓ṇ̓gáinúx̌v - Robyn Humchitt, UBC Magazine, January 3, 2025 [https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
+5. "to revitalize, use, develop and transmit to future generations their histories, languages, oral traditions, philosophies, writing systems and literatures, and to designate and retain their own names for communities, places and persons" - United Nations Declaration on the Rights of Indigenous Peoples, Article 13 [https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf](https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf)
+6. "While the script’s inclusion in Unicode is a significant step, it is only the beginning of a longer journey" - Script Encoding and Cultural Identity: Navigating Digital Exclusion, Maroua Bezzaoui, The Unicode Blog, October 29, 2024 [https://blog.unicode.org/2024/10/script-encoding-and-cultural-identity.html](https://blog.unicode.org/2024/10/script-encoding-and-cultural-identity.html)
+7. "unsupported across mainstream devices, operating systems, browsers, and applications" and "Languages like Taiwanese Hokkien are digitally unsupported" and "some endangered languages (e.g., Irish Gaelic) enjoy substantial digital infrastructure due to state investment" - How Can AI Support Language Digitization and Digital Inclusion?, white paper, Stanford Institute for Human-Centered AI (HAI) and SILICON, February 26, 2026 [https://hai.stanford.edu/assets/files/hai-silicon-white-paper-how-can-ai-support-language-digitization.pdf](https://hai.stanford.edu/assets/files/hai-silicon-white-paper-how-can-ai-support-language-digitization.pdf)
+8. "facilitating ongoing conversation between people involved in Unicode’s encoding work, designers of the fonts and keyboards, script and language communities, and technical experts, linguists, and technologists" - SILICON Joins as Supporting Member of the Unicode Consortium, The Unicode Blog, May 2, 2024 [https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html](https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html)
+9. "speech or endangered-language communities also refer also to sign language communities" and "No orthography available to the community" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+10. "It is impossible to provide a valid interpretation of absolute numbers, but a small speech community is always at risk" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+11. "new media, including broadcast media and the Internet, usually serve only to expand the scope and power of the dominant language at the expense of endangered languages" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+12. "The language has had its own orthography" - Why is it so hard to type in Indigenous languages?, Mark Turin and N̓a̓ṇ̓gáinúx̌v - Robyn Humchitt, UBC Magazine, January 3, 2025 [https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
+13. "until version 16.0 of the standard, released in September 2024, two capital letters needed to write Haíɫzaqvḷa remained absent" - Why is it so hard to type in Indigenous languages?, Mark Turin and N̓a̓ṇ̓gáinúx̌v - Robyn Humchitt, UBC Magazine, January 3, 2025 [https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
+14. "Through a partnership between Heiltsuk Revitalization, the University of British Columbia, and international type design company, Typotheque" - Why is it so hard to type in Indigenous languages?, Mark Turin and N̓a̓ṇ̓gáinúx̌v - Robyn Humchitt, UBC Magazine, January 3, 2025 [https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
+15. "It is also essential to have a keyboard that supports the new code points to align with the new codes in the font" - Haíɫzaqv Unicode 16.0, Heiltsuk Revitalization [https://heiltsukrevitalization.com/unicode/](https://heiltsukrevitalization.com/unicode/)

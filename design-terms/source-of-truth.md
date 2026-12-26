@@ -84,7 +84,7 @@ Whatever you choose, write down which place is the source for each kind of infor
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component library](design-systems/component-library.md) · [Component](component.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Documentation](design-systems/documentation.md) · [Figma variable](figma-variable.md) · [Governance](design-systems/governance.md) · [Main component](design-systems/main-component.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Theme](theme.md) · [Design systems](design-systems/)
+[Architecture decision record](architecture-decision-record.md) · [Autonym](../language-terms/linguistics/autonym.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Documentation](design-systems/documentation.md) · [Figma variable](figma-variable.md) · [Governance](design-systems/governance.md) · [Main component](design-systems/main-component.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Theme](theme.md) · [UNESCO Atlas of the World's Languages in Danger](../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md) · [Design systems](design-systems/)
 
 ### Further reading
 

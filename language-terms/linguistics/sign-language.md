@@ -6,9 +6,8 @@ aliases:
 level: foundational
 depth: deep
 summary: >-
-  A sign language is a natural language that uses the visual-manual mode,
-  conveying meaning through manual articulation such as handshape, movement, and
-  location combined with facial expression rather than through sound.
+  A sign language is a natural language that people make with their hands,
+  arms, face and body instead of their voice.
 related:
   - language
   - iso-639-3
@@ -17,13 +16,17 @@ related:
   - locale
 status: voice-passed
 version_added: 0.1
-updated: 2026-08-03T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
-  - title: Sign language (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Sign_language
+  - title: Sign Languages (W3C Web Accessibility Initiative)
+    url: https://www.w3.org/WAI/media/av/sign-languages/
     type: authority
+  - title: World Federation of the Deaf
+    url: https://wfdeaf.org/
+    type: authority
+child_of: language
 license: CC-BY-4.0
 tags:
   - language-linguistics
@@ -33,43 +36,72 @@ tags:
 
 ## Definition
 
-A sign language is a natural language that uses the visual-manual mode, conveying meaning through manual articulation such as handshape, movement, and location combined with facial expression rather than through sound.<sup>1</sup><sup>2</sup> Like spoken [languages](language.md), sign languages are full-fledged natural languages with their own grammar and lexicon,<sup>3</sup> not a spoken language expressed in signs and not invented by hearing people.<sup>4</sup> Nor are they an intuitive system of gestures or mime: like spoken words, many signs are arbitrary, without a necessary visual link to what they mean.<sup>5</sup> They are also not universal, and each is its own language, distinct from whatever spoken language happens to surround it.<sup>6</sup>
+A sign language is a natural language that people make with their hands, arms, face and body instead of their voice.<sup>1</sup> It grew among the people who use it, which is what "natural" means here.
+
+There is no universal sign language. American Sign Language (ASL) and British Sign Language (BSL) are two different [languages](language.md), and somebody who knows ASL may not understand BSL.<sup>2</sup> When deaf people from different countries meet, they may use International Sign. Some researchers call it a [pidgin](pidgin.md). In 2010, the World Federation of the Deaf was reported as saying that it does not recognize it as a language.<sup>3</sup>
+
+A sign language has its own grammar, and it is not a spoken language turned into signs.<sup>4</sup> It is not mime either. Someone who does not know the language usually cannot guess what is being signed, and sentences follow rules.<sup>5</sup> Some linguists compare the parts of a sign, such as the handshape and the movement, to [phonemes](phoneme.md), the smallest sounds that separate one spoken word from another.<sup>6</sup>
+
+You will see both "deaf" and "Deaf". Where people use both, the capital D stands for a shared language and culture, and the small d for hearing loss.<sup>7</sup> The World Federation of the Deaf writes "deaf people",<sup>8</sup> as this page does, and the National Association of the Deaf in the United States lists "Deaf" among the most accepted terms.<sup>9</sup> Ask people how they describe themselves.
 
 ### Why it matters in design systems
 
-The common misconception is that there is one universal sign language, or that captioning a video in the surrounding spoken language gives a Deaf audience access to it. Neither holds. Because a sign language is a distinct natural language, usually with no written form, the localization playbook built for spoken languages, translate the strings, pick a [font](../../programming-terms/fonts/font.md), set the [text direction](../writing-systems-and-scripts/text-direction.md), does not apply: there is no text to localize. Support for a sign language lives in video: signed video content, captioning treated as a separate deliverable, and emerging avatar or animation approaches. This shapes representation too. A language picker or [locale](../../programming-terms/internationalization-and-localization/locale.md) model that lists only spoken languages quietly tells signers their language is not supported, even though stable identifiers for many sign languages exist, for example in [ISO 639-3](iso-639-3.md). Naming and specifics belong to the Deaf communities who use each language, with capital-D Deaf marking a cultural identity rather than an audiological status.
+When we look at how a sign language is connected to other parts of a [design system](../../design-terms/design-system.md), the relationships are strongest when a product uses video or speech, or lets people choose a language. For example:
 
-### Example
+* **The video player.** The player [component](../../design-terms/component.md) needs a place for the signer. W3C guidance also asks for a control to turn signing on and off, and a choice of sign languages.<sup>10</sup>
+* **Captions.** Captions are text in a written language, which is often a [second language](l2-speakers.md) for people who sign.<sup>11</sup> Some people want signing and captions together,<sup>12</sup> so leave space for both.
+* **The language picker.** Sign languages have their own [language tags](../../programming-terms/internationalization-and-localization/language-tag.md), the short codes that label content: `ase` for ASL and `bfi` for BSL.<sup>13</sup> The codes come from the standard [ISO 639-3](iso-639-3.md). Name the sign language, as in "Watch in BSL".
+* **Video calls.** A deaf person may need to see the interpreter and the speaker together, and to make the signer's window larger.<sup>14</sup>
+* **Localization.** [Localization](../../programming-terms/internationalization-and-localization/localization.md) is adapting a product to a language and a place. Most sign languages are not usually written,<sup>15</sup> so there may be no text to translate. Ways to write signs do exist, such as SignWriting, a set of symbols in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared standard for text on computers.<sup>16</sup> Budget one film for each sign language: English captions can serve both the United States and the United Kingdom, but one signed film cannot.
 
-American Sign Language (ASL) and British Sign Language (BSL) are quite different and mutually unintelligible, even though the hearing people of the United States and the United Kingdom share the same spoken language.<sup>7</sup> ASL, BSL, and French Sign Language (LSF) are each their own language, so "sign language" in the singular is as imprecise as "spoken language" would be. And because sign languages do not have a traditional or formal written form,<sup>8</sup> supporting one is a matter of recording and presenting video, not of translating and rendering strings of text.
+### Do and don't
+
+WCAG 2.2 is the W3C standard for web [accessibility](../../design-terms/design-systems/accessibility.md). Rows that name no level are advice.
+
+| Do | Don't |
+| --- | --- |
+| Add captions to video with sound. WCAG 2.2 requires them at Level A for recorded video, unless it only repeats text on the page and says so,<sup>17</sup> and at Level AA for live video.<sup>18</sup> | Publish the video first and leave the captions for later. |
+| Plan signing for the videos that matter most, such as health and safety. WCAG 2.2 requires it only at Level AAA, the strictest, for recorded video with sound.<sup>19</sup> | Skip it only because your policy does not ask for it. Most do not.<sup>20</sup> |
+| Keep the signer large, well lit and in clear contrast with the background. | Put captions, buttons or a logo on top of the signer. |
+| Work with deaf people and qualified interpreters. | Replace them with a signing avatar, a computer-made figure. One narrow case may be acceptable. In 2018, the World Federation of the Deaf and the interpreters' association WASLI said avatars might be used for recorded customer information that does not change, such as check-in instructions, if deaf people help to check the signing.<sup>21</sup> |
 
 ### Common mistake
 
-Treating captions in the spoken language as sign-language access. Captions render the surrounding spoken or written language, which for many Deaf people is a second language learned after their sign language, so captions are an accommodation in that spoken language, not a substitute for content in the sign language itself. If your audience includes a signing community, plan for signed video alongside captions, and do not count either one as delivering the other.
-
-### In practice
-
-* **Support sign languages with video, not text fields:** because most have no written form, there are no strings to translate, so budget for signed video, captioning as its own track, and, where it fits, avatar or animation rather than a [localization](../../programming-terms/internationalization-and-localization/localization.md) string table.
-* **Keep captions and signed content as separate deliverables:** caption for the spoken language and provide signed video for the sign language; conflating the two leaves signers with access to neither in their own language.
-* **Represent sign languages honestly in your language model:** stable codes exist to tag them, for example [ISO 639-3](iso-639-3.md), so a picker can name a sign language rather than omit it; defer the naming and the specifics to the Deaf communities who use it.
+Treating captions as sign language access. Some deaf people who sign do not read a written language well, especially at the speed of captions.<sup>22</sup> Signing does not replace captions either, because not everyone who is deaf knows a sign language.<sup>23</sup> Plan them as two separate pieces of work.
 
 ***
 
 ### Related terms and mentions
 
-[Endangered language](endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Phoneme](phoneme.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
+[Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Endangered language](endangered-language.md) · [Font](../../programming-terms/fonts/font.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Text direction](../writing-systems-and-scripts/text-direction.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [Writing system](../writing-systems-and-scripts/writing-system.md) · [Language & linguistics](./)
 
 ### Further reading
 
-* Foundations: [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+* Foundations: [Sign Languages (W3C Web Accessibility Initiative)](https://www.w3.org/WAI/media/av/sign-languages/)
+* Foundations: [World Federation of the Deaf](https://wfdeaf.org/)
 
 ### Sources
 
-1. "Sign languages use hand and arm movements, facial expressions, and body positions to convey meaning." [Sign Languages (W3C Web Accessibility Initiative)](https://www.w3.org/WAI/media/av/sign-languages/)
-2. "Sign languages (also known as signed languages) are languages that use the visual-manual modality to convey meaning rather than spoken words." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-3. "They are expressed through manual articulation in combination with non-manual markers, and are full-fledged natural languages with their own grammar and lexicon." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-4. "There is a common misconception that sign languages are spoken language expressed in signs, or that they were invented by hearing people." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-5. Sign languages are "not merely a collection of gestures". "sign languages are not fully iconic. On the one hand, there are also many arbitrary signs in sign languages" [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-6. "There is no universal sign language. Different sign languages are used in different countries or regions." "ASL is a language completely separate and distinct from English." [American Sign Language (NIDCD)](https://www.nidcd.nih.gov/health/american-sign-language)
-7. "British Sign Language (BSL) and American Sign Language (ASL) are quite different and mutually unintelligible, even though the hearing people of the United Kingdom and the United States share the same spoken language." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
-8. "Sign languages do not have a traditional or formal written form." [Sign language (Wikipedia)](https://en.wikipedia.org/wiki/Sign_language)
+1. "Sign languages use hand and arm movements, facial expressions, and body positions to convey meaning." - Sign Languages, W3C Web Accessibility Initiative [https://www.w3.org/WAI/media/av/sign-languages/](https://www.w3.org/WAI/media/av/sign-languages/)
+2. "British Sign Language (BSL) is a different language from ASL, and Americans who know ASL may not understand BSL." and "There is no universal sign language." - What Is American Sign Language (ASL)?, NIDCD [https://www.nidcd.nih.gov/health/american-sign-language](https://www.nidcd.nih.gov/health/american-sign-language)
+3. "The small number of empirical studies published to date variously call IS a pidgin" and "the WFD asserted that it does not recognize IS as a language" - Introduction: To International Sign or not to International Sign?, Rachel Rosenstock and Jemina Napier, International Sign: Linguistic, Usage, and Status Issues, Gallaudet University Press [https://ssl.gallaudet.edu/gupress/excerpts/ISIGN.pdf](https://ssl.gallaudet.edu/gupress/excerpts/ISIGN.pdf)
+4. "sign languages are full-fledged natural languages, structurally independent from the spoken languages with which they co-exist" - WFD Statement on Standardized Sign Language, World Federation of the Deaf, 2014 [https://wfdeaf.org/wp-content/uploads/WFD-Statement-on-Standardization-of-Sign-Languages-FINAL-20-MAY-2014.pdf](https://wfdeaf.org/wp-content/uploads/WFD-Statement-on-Standardization-of-Sign-Languages-FINAL-20-MAY-2014.pdf)
+5. "one very important feature of a pantomime is transparency" and "unlike pantomime improvised on the spot, sign languages have quite complex rules for forming sentences" - Sign language mythbusters, Surrey Morphology Group, University of Surrey, 2021 [https://morph.surrey.ac.uk/index.php/2021/05/12/sign-language-mythbusters/](https://morph.surrey.ac.uk/index.php/2021/05/12/sign-language-mythbusters/)
+6. "Stokoe’s suggestion was that the major units of signs are comparable to phonemes" - Sign language phonology: theoretical perspectives, Harry van der Hulst and Els van der Kooij [https://harry-van-der-hulst.uconn.edu/wp-content/uploads/sites/1733/2021/04/169-Sign-language-phonology.pdf](https://harry-van-der-hulst.uconn.edu/wp-content/uploads/sites/1733/2021/04/169-Sign-language-phonology.pdf)
+7. "Use of a lowercase d in “deaf” refers to audiological disability" and "“Deaf” is built more on a linguistic and cultural identity" - Fast Facts About Deaf Culture, Wesleyan University [https://www.wesleyan.edu/about/news/2023/06/fast-facts-about-deaf-culture.html](https://www.wesleyan.edu/about/news/2023/06/fast-facts-about-deaf-culture.html)
+8. "The preferred term is “deaf” or “deaf people”." - Frequently asked questions, World Federation of the Deaf [https://wfdeaf.org/contact/faqs/](https://wfdeaf.org/contact/faqs/)
+9. "the most commonly accepted terms have come to be Deaf, DeafBlind, DeafDisabled, Hard of Hearing, and Late-Deafened" and "How people identify themselves is personal" - Community and Culture: Frequently Asked Questions, National Association of the Deaf [https://nad.org/?p=4373](https://nad.org/?p=4373)
+10. "Support multiple sign-language tracks in several sign languages." and "Support the interactive activation/deactivation of a sign-language track by the user." - Media Accessibility User Requirements, W3C [https://www.w3.org/TR/media-accessibility-reqs/](https://www.w3.org/TR/media-accessibility-reqs/)
+11. "Written text, such as that found in captions, is often a second language" - Understanding SC 1.2.6: Sign Language (Prerecorded), W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/sign-language-prerecorded.html](https://www.w3.org/WAI/WCAG22/Understanding/sign-language-prerecorded.html)
+12. "Some people will want to have sign language and captions at the same time." - Sign Languages, W3C Web Accessibility Initiative [https://www.w3.org/WAI/media/av/sign-languages/](https://www.w3.org/WAI/media/av/sign-languages/)
+13. "Subtag: ase Description: American Sign Language" and "Subtag: bfi Description: British Sign Language" - Language Subtag Registry, IANA [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+14. "both a sign language interpreter and the person speaking (whose speech is being interpreted) are simultaneously visible" and "A user should have the ability to change the size of the window especially for sign language interpreters, certified deaf interpreters, and signing people." - RTC Accessibility User Requirements, W3C [https://www.w3.org/TR/raur/](https://www.w3.org/TR/raur/)
+15. "around the world have tended to maintain an “oral,” unwritten status" - Writing Signed Languages: What For? What Form?, Donald A. Grushkin, American Annals of the Deaf, 2017 [https://slla.lab.uconn.edu/wp-content/uploads/sites/1793/2017/06/Grushkin_2017.pdf](https://slla.lab.uconn.edu/wp-content/uploads/sites/1793/2017/06/Grushkin_2017.pdf)
+16. "a notational system developed in 1974 by Valerie Sutton and used for the transcription of many sign languages" - The Unicode Standard, Version 18.0, Chapter 21: Notational Systems [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-21/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-21/)
+17. "Captions are provided for all prerecorded audio content in synchronized media" and "except when the media is a media alternative for text and is clearly labeled as such" - Success Criterion 1.2.2 Captions (Prerecorded) (Level A), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#captions-prerecorded](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#captions-prerecorded)
+18. "Captions are provided for all live audio content in synchronized media" - Success Criterion 1.2.4 Captions (Live) (Level AA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#captions-live](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#captions-live)
+19. "Sign language interpretation is provided for all prerecorded audio content in synchronized media" - Success Criterion 1.2.6 Sign Language (Prerecorded) (Level AAA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#sign-language-prerecorded](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#sign-language-prerecorded)
+20. "Sign language is not required in most web accessibility policies." - Sign Languages, W3C Web Accessibility Initiative [https://www.w3.org/WAI/media/av/sign-languages/](https://www.w3.org/WAI/media/av/sign-languages/)
+21. "avatars might be used for pre-recorded static customer information, for example, in hotels or train stations where instructions might be given about where to check in or queue up" and "This is acceptable as long as deaf people have been involved in advising on the appropriateness of the signed sentences" - WFD and WASLI Statement on Use of Signing Avatars, 2018 [https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf](https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf)
+22. "Some do not read or understand written language well" and "especially at the speed of most captions" - Sign Languages, W3C Web Accessibility Initiative [https://www.w3.org/WAI/media/av/sign-languages/](https://www.w3.org/WAI/media/av/sign-languages/)
+23. "Not everyone who is Deaf knows sign language" - Sign Languages, W3C Web Accessibility Initiative [https://www.w3.org/WAI/media/av/sign-languages/](https://www.w3.org/WAI/media/av/sign-languages/)
