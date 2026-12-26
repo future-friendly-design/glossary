@@ -18,6 +18,7 @@ related:
   - complex-text-layout
   - left-to-right
   - right-to-left
+child_of: text-direction
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -79,6 +80,8 @@ Assuming that marking the block right to left is enough, and the algorithm will 
 ***
 
 ## References
+
+**Parent:** [Text direction](text-direction.md)
 
 **Also called:**
 

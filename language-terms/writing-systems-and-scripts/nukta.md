@@ -16,6 +16,7 @@ related:
   - devanagari
   - precomposed-character
   - normalization
+child_of: diacritic
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-25T00:00:00.000Z
@@ -45,6 +46,8 @@ A nukta (the word means "dot") is a small [combining mark](../../programming-ter
 ***
 
 ## References
+
+**Parent:** [Diacritic](diacritic.md)
 
 ### Related terms and mentions
 

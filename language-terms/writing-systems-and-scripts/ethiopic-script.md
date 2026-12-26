@@ -22,6 +22,7 @@ related:
   - font-coverage
   - complex-text-layout
   - segmentation
+child_of: abugida
 status: voice-passed
 version_added: 0.1
 updated: 2026-12-26
@@ -94,6 +95,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 ***
 
 ## References
+
+**Parent:** [Abugida](abugida.md)
 
 **Also called:**
 

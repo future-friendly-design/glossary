@@ -18,6 +18,8 @@ related:
   - matra
   - virama
   - complex-text-layout
+  - script
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-07-07T00:00:00.000Z
@@ -93,6 +95,8 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 ## References
 
+**Parent:** [Script](script.md)
+
 **Also called:**
 
 * Indic scripts: a name in the [Unicode Standard](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/). It can mean a smaller group, because the same page names the Tibetan and Southeast Asian scripts separately
@@ -147,7 +151,7 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 <summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Once it works for one Brahmic script, test the next separately
-* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Devanagari and Tamil need it for some vowel marks, and Thai does not
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Devanagari and Tamil need it for the vowel marks on the left, and Thai stores those vowels first
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. In Brahmic scripts that use a virama to join consonants, it has to read that mark to form the right group
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Brahmic scripts look wrong even with the right font
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It warns software makers not to assume that South Indian scripts work just as Devanagari does
@@ -184,9 +188,9 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <details>
 
-<summary>Backlinks: 33 pages that link to Brahmic scripts</summary>
+<summary>Backlinks: 34 pages that link to Brahmic scripts</summary>
 
-**Writing systems & script terms (14):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script](script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
+**Writing systems & script terms (15):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script](script.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
 
 **Typography (2):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md)
 

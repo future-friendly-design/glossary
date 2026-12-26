@@ -15,6 +15,7 @@ related:
   - bengali-assamese
   - tibetan-script
   - line-height
+child_of: baseline
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-30T00:00:00.000Z
@@ -63,6 +64,8 @@ On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline
 ***
 
 ## References
+
+**Parent:** [Baseline](../../design-terms/typography/baseline.md)
 
 ### Related terms and mentions
 

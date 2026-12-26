@@ -17,6 +17,7 @@ related:
   - script
   - character
   - unicode
+child_of: symbol
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-25T00:00:00.000Z
@@ -46,6 +47,8 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 ***
 
 ## References
+
+**Parent:** [Symbol](symbol.md)
 
 ### Related terms and mentions
 

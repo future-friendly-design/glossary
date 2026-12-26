@@ -19,6 +19,8 @@ related:
   - stacking-script
   - complex-text-layout
   - virama
+  - ligature
+child_of: ligature
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -53,6 +55,8 @@ So for a [design system](../../design-terms/design-system.md), a font that conta
 ***
 
 ## References
+
+**Parent:** [Ligature](../../programming-terms/fonts/ligature.md)
 
 **Also called:**
 

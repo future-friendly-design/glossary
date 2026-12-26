@@ -13,6 +13,7 @@ related:
   - abjad
   - syllabary
   - featural-alphabet
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -68,6 +69,8 @@ Check the whole [writing system](writing-system.md), not just the fact that it i
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 ### Related terms and mentions
 

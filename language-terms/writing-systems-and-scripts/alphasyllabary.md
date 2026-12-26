@@ -11,6 +11,7 @@ summary: >-
 related:
   - abugida
   - matra
+child_of: abugida
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-22T00:00:00.000Z
@@ -36,6 +37,8 @@ This glossary uses abugida as the main entry. See [abugida](abugida.md) for the 
 ***
 
 ## References
+
+**Parent:** [Abugida](abugida.md)
 
 ### Related terms and mentions
 

@@ -12,6 +12,7 @@ related:
   - mark
   - script
   - script-rules
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-23T00:00:00.000Z
@@ -82,6 +83,8 @@ The colon never changed. What it meant changed in every system it crossed: an as
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 ### Related terms and mentions
 

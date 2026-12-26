@@ -23,6 +23,7 @@ related:
   - hiragana
   - katakana
   - hangul
+child_of: logographic
 status: voice-passed
 version_added: 0.1
 updated: 2026-07-06T00:00:00.000Z
@@ -96,6 +97,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 ## References
 
+**Parent:** [Logographic](logographic.md)
+
 **Also called:**
 
 * Chinese characters: the usual English name. The [Unicode FAQ on Chinese and Japanese](https://www.unicode.org/faq/han_cjk.html) says so
@@ -135,7 +138,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Han characters need it, because there are too many for one key each
 * [Language](../linguistics/language.md): Han characters are used to write Chinese and, in part, Japanese and Korean. Tell software which language the text is in, or readers can see the wrong regional shapes
 * [Language family](../linguistics/language-family.md): languages that share an origin. Japanese and Mandarin Chinese both use Han characters, but are in different families, so a shared script does not mean related languages
-* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a code that says which language a text is in. Some browsers use it to choose a font with the Chinese, Japanese or Korean shapes, so add one to the text
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a code that says which language a text is in. Use it to choose the font list, so that Chinese, Japanese and Korean readers each get the shapes they expect
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Do not use one for all Chinese text, because Simplified and Traditional Chinese need different fonts
 * [Orthography](orthography.md): the rules one language has for using a script. Simplified Chinese, Traditional Chinese, Japanese and Korean differ in which Han characters and forms they use
 * [Writing system](writing-system.md): the symbols and rules for writing one language. The Japanese one mixes Han characters with hiragana, katakana and Latin

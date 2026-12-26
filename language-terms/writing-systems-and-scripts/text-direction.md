@@ -21,6 +21,8 @@ related:
   - left-to-right
   - right-to-left
   - tategaki
+  - script-rules
+child_of: script-rules
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -116,6 +118,8 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 ***
 
 ## References
+
+**Parent:** [Script rules](script-rules.md)
 
 **Also called:**
 

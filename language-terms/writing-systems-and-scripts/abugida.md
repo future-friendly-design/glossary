@@ -16,6 +16,8 @@ related:
   - syllabary
   - brahmic-scripts
   - matra
+  - script
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -61,6 +63,8 @@ So most abugidas need real [shaping](../../programming-terms/text-shaping-and-la
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 **Also called:**
 

@@ -20,6 +20,7 @@ related:
   - joining
   - reordering
   - stacking-script
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-22T00:00:00.000Z
@@ -103,6 +104,8 @@ These are not translation problems. They are structural problems, and they are s
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 ### Related terms and mentions
 

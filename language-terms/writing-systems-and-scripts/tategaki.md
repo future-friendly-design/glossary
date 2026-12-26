@@ -15,6 +15,7 @@ related:
   - text-direction
   - full-width
   - font-coverage
+child_of: text-direction
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -50,6 +51,8 @@ Setting it is more than turning a horizontal block ninety degrees. Digits and sh
 ***
 
 ## References
+
+**Parent:** [Text direction](text-direction.md)
 
 **Also called:**
 

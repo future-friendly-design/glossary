@@ -17,6 +17,8 @@ related:
   - reordering
   - complex-text-layout
   - tsheg
+  - script
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -63,6 +65,8 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 ### Related terms and mentions
 

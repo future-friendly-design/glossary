@@ -15,6 +15,8 @@ summary: >-
 related:
   - complex-text-layout
   - stacking-script
+  - punctuation-mark
+child_of: punctuation-mark
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -47,6 +49,8 @@ So for a [design system](../../design-terms/design-system.md), the tsheg is what
 ***
 
 ## References
+
+**Parent:** [Punctuation mark](punctuation-mark.md)
 
 **Also called:**
 

@@ -20,6 +20,7 @@ related:
   - complex-text-layout
   - ligature
   - script-rules
+child_of: script-rules
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-22T00:00:00.000Z
@@ -96,6 +97,8 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 ***
 
 ## References
+
+**Parent:** [Script rules](script-rules.md)
 
 **Also called:**
 

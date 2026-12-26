@@ -14,6 +14,7 @@ summary: >-
 related:
   - logographic
   - ideographic
+child_of: logographic
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-22T00:00:00.000Z
@@ -37,6 +38,8 @@ Logosyllabary is a more precise name for a [logographic](logographic.md) system 
 ***
 
 ## References
+
+**Parent:** [Logographic](logographic.md)
 
 ### Related terms and mentions
 

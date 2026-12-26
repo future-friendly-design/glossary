@@ -14,6 +14,7 @@ related:
   - alphabet
   - abugida
   - script
+child_of: script
 status: voice-passed
 version_added: 0.1
 updated: 2026-06-18T00:00:00.000Z
@@ -59,6 +60,8 @@ For example, the Arabic script writes Arabic as an abjad, with short vowels omit
 ***
 
 ## References
+
+**Parent:** [Script](script.md)
 
 **Also called:**
 
