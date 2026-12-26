@@ -117,6 +117,7 @@ A person makes this decision, never a script or an AI tool.
 3. Merge the pull request into `main`. GitBook updates the site from `main`.
 4. Open the page on the site and check that the change shows.
 5. Tell the person, if you can reach them, with a link to the page. Check that the issue is closed.
+6. If the change adds or rewords an entry, put the page on the maintainer's reading list; AGENTS.md says how. The check asks only maintainers for this, so a contributor's pull request does not remind you.
 
 ### 8. Look back
 

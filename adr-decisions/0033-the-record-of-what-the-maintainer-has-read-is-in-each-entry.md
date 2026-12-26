@@ -9,8 +9,10 @@ Sam Gordashko, 2026-12-26: "I have now lost the ability see which entries I have
 
 Two different questions had been sharing one place, so each gets its own:
 
-- **What does the maintainer still have to read?** That is a task, so it is a checklist in Linear, one per section. Sam: "I agree to keep linear as where I have tasks and action items so I know what is needed from me in 1 place across all my projects, thats separate from seeing on a part level whats been done."
-- **Which pages has the maintainer read, and when?** That is a fact about the page, so it is recorded in the page's frontmatter. Sam: "it makes the most sense to have the record be a single source of truth."
+- **What does the maintainer still have to read?** That is a task, so it is a checklist in Linear, one per section.
+  Sam: "I agree to keep linear as where I have tasks and action items so I know what is needed from me in 1 place across all my projects, thats separate from seeing on a part level whats been done."
+- **Which pages has the maintainer read, and when?** That is a fact about the page, so it is recorded in the page's frontmatter.
+  Sam: "it makes the most sense to have the record be a single source of truth."
 
 Claude proposed keeping the record in each entry, and Sam decided it.
 To see every page at once, Sam chose a view in Obsidian that reads the frontmatter ("I like the obsidian view options for now").
@@ -36,9 +38,10 @@ The check cannot see Linear, so it cannot tell whether the entry really is on th
 
 Only the maintainer ticks a page as read.
 When the wording of a page they have ticked changes, whoever changes it clears the tick and says what changed.
-Pages saved in GitBook go straight to `main`, so nobody is asked about those.
+Two ways in are not covered by the check: pages saved in GitBook go straight to `main`, and a contributor's pull request from a fork is not asked for the line.
+For the second, whoever merges it adds the page to the list, as the contribution process says.
 
 A maintainer's reading is not an expert review: that is `status`, and nothing here changes it.
 
 ### Documented in:
-AGENTS.md ("Decisions, follow-ups and reading list"); `maintainer-docs/how-the-glossary-works.md`; `scripts/check_records.py`; `.github/workflows/check-glossary.yml`.
+AGENTS.md ("Decisions, follow-ups and reading list"); `maintainer-docs/how-the-glossary-works.md`; `maintainer-docs/contribution-process.md`; `scripts/check_records.py`; `.github/workflows/check-glossary.yml`.

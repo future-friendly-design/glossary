@@ -185,8 +185,8 @@ def check_review(body, added, changed):
         return []
     if added:
         return [f"this adds {', '.join(added)}: put each new entry on the maintainer's reading list in Linear, "
-                "then add the line \"Maintainer review: in Linear\" to the description"]
-    return ["this changes entries, so the description needs a line \"Maintainer review:\" saying in Linear, "
+                "then give the description a line that says only: Maintainer review: in Linear"]
+    return ["this changes entries, so the description needs a line \"Maintainer review:\" saying only: in Linear, "
             "when a reworded page is on the maintainer's reading list, or none, when the wording is the same"]
 
 
