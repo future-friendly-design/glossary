@@ -45,9 +45,10 @@ In writing, the matching idea is the [grapheme](../../programming-terms/text-in-
 
 When we zoom in and look at how a phoneme is connected to other parts of a [design system](../../design-terms/design-system.md), the relationships are strongest when a product, website or tool supports text that is read out loud, or speech-to-text features, which need to consider how words are pronounced. For example:
 
-* **A voice assistant, or any app people talk to.** Speech-to-text software matches the sounds it hears to words it knows. Surnames and business names may need their pronunciation added,<sup>5</sup> so the names in your product are part of the design work.
-* **Any app or website with text.** Some people use a screen reader, software that reads a page aloud. It works out the sounds of each word and can get a word or a name wrong. Where a page shows how a word is said, East Asian writing often uses small text above or beside the word, called `ruby` in HTML,<sup>6</sup> which needs a larger [line height](../../design-terms/typography/line-height.md).
-* **A sign-up form or a contact list with Japanese names.** These names are often written in [Han characters](../writing-systems-and-scripts/han-characters.md), called kanji in Japanese, which can usually be said in more than one way.<sup>7</sup> That affects the name [component](../../design-terms/component.md) and how a list is sorted.
+* **Speech-to-text.** In a voice assistant, or any app people talk to, software matches the sounds it hears to words it knows. Surnames and business names may need their pronunciation added,<sup>5</sup> so the names in your product are part of the design work.
+* **Text that is read out loud.** Some people use a screen reader, software that reads a page aloud. It works out the sounds of each word and can get a word or a name wrong. Where a page shows how a word is said, East Asian writing often uses small text above or beside the word, called `ruby` in HTML,<sup>6</sup> which needs a larger [line height](../../design-terms/typography/line-height.md).
+* **Form fields and lists of names.** Japanese names are often written in [Han characters](../writing-systems-and-scripts/han-characters.md), called kanji in Japanese, which can usually be said in more than one way.<sup>7</sup> That affects the name [component](../../design-terms/component.md) and how a list is sorted.
+* **Search.** People may type a word the way it sounds. In English, the same first sound is spelled differently in `fan` and `phone`, so a search that matches only letters can miss what somebody means.
 
 ### Do and don't
 
