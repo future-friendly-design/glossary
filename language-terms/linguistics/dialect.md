@@ -54,11 +54,11 @@ No single test separates a dialect from a language. Swedish and Norwegian speake
 
 ### Why it matters in design systems
 
-A dialect can change a word, a spelling or a sound while the language stays the same. The relationships with a [design system](../../design-terms/design-system.md) are strongest when people read, search or speak in their own words.
+A dialect can change a word, a spelling or a sound while the language stays the same. That matters most to a [design system](../../design-terms/design-system.md) when people read, search or speak in their own words.
 
-When a product offers a second dialect, the first thing to change is the text. Some dialects have their own spelling rules, which are part of their [orthography](../writing-systems-and-scripts/orthography.md), so one language can need two versions of a button or a label. Each version belongs to a [locale](../../programming-terms/internationalization-and-localization/locale.md), a code for a language and a location, such as `en-CA`, `en-GB` or `en-US`. The language picker then changes too. If you offer only one kind of French, the option can say "French". If you offer two, it is clearer to name both, such as "French (Canada)" and "French (France)",<sup>11</sup> and the longer names need room in the [component](../../design-terms/component.md).
+When a product offers a second dialect, the first thing to change is the text. Some dialects have their own spelling rules, which are part of their [orthography](../writing-systems-and-scripts/orthography.md), so one language can need two versions of a button or a label. A version for one place can have its own [locale](../../programming-terms/internationalization-and-localization/locale.md), a code for a language and a location, such as `en-CA`, `en-GB` or `en-US`. The language picker then changes too. If you offer only one kind of French, the option can say "French". If you offer two, it is clearer to name both, such as "French (Canada)" and "French (France)",<sup>11</sup> and the longer names need room in the [component](../../design-terms/component.md).
 
-People search in their own words too, so a search that knows only "lift" fails somebody who types "elevator".
+People also search in the words of their own dialect, so search has to know the words of each dialect the product serves.
 
 Not every dialect has a code to label it with. [ISO 639-3](iso-639-3.md), a standard list of language codes, gives none to a dialect, because the code for a language covers its dialects.<sup>12</sup> Cantonese, which many people call a dialect, counts as a language in that list, so it has the code `yue`.<sup>13</sup> A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code that labels a text with its language, can add a region, as in `en-GB`. It can also name some dialects, as in `en-scouse` for the English of Liverpool.<sup>14</sup>
 
