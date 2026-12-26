@@ -181,6 +181,9 @@ A term that a table on the page links is in a group too.
 
 **Writing a reason:**
 
+A good reason helps somebody decide. It names what is easy to miss, or what changes because of it: "a new one may not fit the old line height", and not "related to fonts".
+An agent that helps a team take a design into code uses these lines to remember, in Sam's words, "all the little gotchas along the way" ([how people and agents use it](../how-the-glossary-works.md#how-people-and-agents-use-it)).
+
 1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. On the first try, four guessed reasons said something that the term's page does not say. Often that page says nothing about your term. Then write the reason from the text and sources of your own page.
 2. Read it alone, because the terms are sorted and the line above can change. "How much room that is" broke when its neighbour moved.
 3. Name the thing. The usual faults are an unclear "it" or "which", a comparison with nothing to compare to ("reach further"), and a word the reader has not met.
@@ -210,7 +213,7 @@ It is closed, and last in Related terms and mentions. A page that nothing links 
 
 Both use the headings `### Also called`, `### Further reading` and `### Sources`.
 
-On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included. Thai script and Diacritic have the References layout, so that she can see it there first.
+On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included. The Backlinks of a converted page are the exception. Thai script and Diacritic have the References layout, so that she can see it there first.
 
 ## State of the shared parts
 

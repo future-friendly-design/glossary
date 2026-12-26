@@ -222,9 +222,10 @@ def problems(page, data, entries, paths):
 
 
 def lasting(page, text):
-    """The pages that a page links in a way that lasts: its text, tables and groups. An old A to Z list goes when it is converted."""
+    """The pages that a page links in a way that lasts: its text and tables, and its groups once it has the layout.
+    An old A to Z list goes when the page is converted, and an older group can change then."""
     own = backlinks.own_text(text)
-    if not backlinks.is_newer(text) and backlinks.related(own):
+    if not has_layout(text) and backlinks.related(own):
         start, end = backlinks.related(own)
         own = own[:start] + own[end:]
     return {path for _, path in links_in(page, without_code(own))}
