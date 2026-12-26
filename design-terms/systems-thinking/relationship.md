@@ -74,7 +74,7 @@ To find the relationships in your own system, try these.
 
 * **Ask what passes between two parts.** Parts that belong to the same system usually share something, such as a value, a name or a file. If nothing passes between them, they may not be related.
 * **Follow a colour home.** Pick one colour on a screen and ask where it comes from. Which file does it live in? Who owns that file? Who has permission to change it? Each answer is a relationship.
-* **Write the relationship down when it bites.** If a change surprised you, add a note about the connection where the next person will look.
+* **Write down a connection that surprises you.** Say you made the text of a label bigger, and the icons in a menu grew too. Add a note beside the text's token, such as "changing this also changes the icon sizes". The next person can read it before they change anything.
 
 ***
 
