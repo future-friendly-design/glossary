@@ -51,19 +51,21 @@ It is often compared with [Glottolog](glottolog.md). Ethnologue is where you loo
 
 ### Why it matters in design systems
 
-Ethnologue is most useful at the start of a project, when a team is deciding which languages to support and needs to know who speaks them and where. Here is what it can affect:
+Ethnologue, a catalogue of the living languages of the world, matters most at the start of a project, when a team is deciding which languages to support and looks up who speaks them and where. What the team reads there can affect many later steps.
 
-* **The list of languages you support.** Speaker numbers help you compare languages, but they measure different things. [L1 speakers](l1-speakers.md) learned the language first, as children, and [L2 speakers](l2-speakers.md) learned it later. Check which group a number counts before you use it.
-* **The language code.** Two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> That way you catch a wrong code before it is in your product. The code for a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter.
-* **Reports and documentation.** Editions change every year. In your [documentation](../../design-terms/design-systems/documentation.md), write the edition and the year beside every number, and say whether it counts L1 speakers, L2 speakers or both.
-* **The budget for research.** Some of the information may need a paid subscription. In October 2019, SIL, which publishes Ethnologue, announced that people without one would see only limited information on each page.<sup>5</sup> Check what is free today before you plan around it.
+A number of speakers can put a language on the team's list. The language then leads to a code, a translation and a [script](../writing-systems-and-scripts/script.md), and the script leads to a font. If the number did not mean what the team thought, all of that work may be for the wrong language. Some numbers count only [L1 speakers](l1-speakers.md), who learned the language first, as children. Others include [L2 speakers](l2-speakers.md), who learned it later.
+
+The code can go wrong too, because two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> The code for a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter than the code in Ethnologue.
+
+A number from Ethnologue can also change, because a new edition comes out every year. So a number in your [documentation](../../design-terms/design-systems/documentation.md) needs its edition and year beside it, or it will be hard to check later. Some of the information may need a paid subscription. In October 2019, SIL, which publishes Ethnologue, announced that people without one would see only limited information on each page.<sup>5</sup> Check what is free today.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Compare a speaker number with a second source, such as a census. The CLDR team calls Ethnologue a great source to use with some caution, because many of its population figures are out of date or not well supported.<sup>6</sup> | Treat a speaker number as the number of people who will use your product. |
-| Ask speakers which language and which [script](../writing-systems-and-scripts/script.md) they want to read on a screen. | Choose a script or a [locale](../../programming-terms/internationalization-and-localization/locale.md), the code that sets how dates and numbers are written, from a speaker number. |
+| Compare a speaker number from Ethnologue with a second source, such as a census. The CLDR team calls Ethnologue a great source to use with some caution, because many of its population figures are out of date or not well supported.<sup>6</sup> | Treat a speaker number as the number of people who will use your product. |
+| Write the edition and the year beside the number, and say whether it counts L1 speakers, L2 speakers or both. | Write "according to Ethnologue" with no year. |
+| Ask speakers which language and which script they want to read on a screen. | Choose a script or a [locale](../../programming-terms/internationalization-and-localization/locale.md), the code that sets how dates and numbers are written, from a number in Ethnologue. |
 | Use the number to ask better questions. | Use a small number as the reason to leave a community out. |
 
 All of this is advice, not a requirement of a standard.

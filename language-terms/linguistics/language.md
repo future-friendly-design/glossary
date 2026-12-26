@@ -69,6 +69,8 @@ Supporting several languages is not as simple as choosing a new [typeface](../..
 | The language picker | Serbian can appear twice, once for Cyrillic and once for Latin.<sup>10</sup> | [Autonym](autonym.md), [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) |
 | Sound and video | A [sign language](sign-language.md), or a language that is not usually written, may need video or audio in place of text. | [Accessibility](../../design-terms/design-systems/accessibility.md) |
 
+The rows are connected too. A new language can bring a new script, and the script may need another font. If the text in that font is taller, the line height may have to grow, and with it each component that holds the text. So one more language can change the values of several tokens.
+
 The work that prepares a product for all of this is called [internationalization](../../programming-terms/internationalization-and-localization/internationalization.md), and that page explains how to do it. To see what one language needs, follow the steps in [Trace a language's requirements](#trace-a-languages-requirements).
 
 #### One language, several regions
