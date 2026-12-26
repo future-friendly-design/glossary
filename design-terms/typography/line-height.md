@@ -74,8 +74,6 @@ Figma: Line height · CSS: `line-height`. Also line spacing.<sup>10</sup>
 
 ### Future friendly approach to line height
 
-_Draft. This section is waiting for Sam Gordashko's yes, and is not published until she gives it._
-
 **Get the text right first, then change the app to suit the text.** You can't just take a font style, change the font family and the font weight, and expect it to work 100% of the time. If marks are cut off in Figma, make a copy. Set its line height to Auto, and let the height of the text layer follow its contents. If you can see the whole mark again, the line height, the box or both were the problem.
 
 ***
