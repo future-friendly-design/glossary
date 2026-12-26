@@ -49,13 +49,13 @@ The word is mostly used for lowercase letters.<sup>2</sup> Capital letters have 
 
 ### Why it matters in design systems
 
-Ascenders connect the shapes in a [typeface](../../programming-terms/fonts/typeface.md) to the space between two lines of text. In a [design system](../design-system.md), pay the most attention to them when the typeface changes, and when a product adds a language in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
+Ascenders need room above a line of text, and a [design system](../design-system.md) decides how much. That decision has to be looked at again when the [typeface](../../programming-terms/fonts/typeface.md) changes, and when a product adds a language in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
 
 Type two lines of text. The ascenders in the second line reach up towards the descenders in the first, and the [line height](line-height.md) saved in the [text style](../design-systems/text-style.md) decides how far apart they stay. In a typeface with taller ascenders, the same line height can be too tight, and they touch.<sup>4</sup> Then the line height has to go up, and every button, field and table row that holds this text may need to grow.
 
 A new script can change more than a new typeface. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) has no lowercase letters, so it has no x-height.<sup>5</sup> The word "ascender" is still used for the parts of its letters that reach high above the baseline, and they reach much further than ascenders in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>6</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask someone who reads the script.
 
-Ascenders also change the space around a label. The font keeps room for them and for the few characters and marks that reach further,<sup>7</sup> and that room can make a label look off-centre in a button with equal padding. [Vertical trim](vertical-trim.md) removes it.<sup>8</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
+Ascenders also change the space around a label. The font keeps room for them and for the few characters and marks that reach further,<sup>7</sup> and that empty room can make a label look off-centre in a button with equal padding. [Vertical trim](vertical-trim.md) removes the room.<sup>8</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
 
 In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells software how much room to leave above the baseline, and CSS, the code that styles web pages, calls it the [ascent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the ascender of any one glyph.<sup>10</sup>
 

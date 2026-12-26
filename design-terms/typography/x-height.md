@@ -48,13 +48,13 @@ A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for 
 
 ### Why it matters in design systems
 
-The x-height connects the typeface a team chooses to how big its text looks, and how easily people can read a small label. Pay the most attention to it when the typeface changes, and when you choose one for captions, labels and other small text.
+The x-height connects the typeface a team chooses to how big its text looks, and how easily people can read a small label. Check it when the typeface changes, and when you choose one for captions, labels and other small text.
 
-Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. Nothing is wrong with the size field. A font size measures an imaginary box around each letter, not the letter you see.<sup>5</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>6</sup>
+Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. A font size measures an imaginary box around each letter, not the letter you see.<sup>5</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>6</sup>
 
-So when the typeface changes, all the text can look bigger or smaller, although no size was changed. A team then has to choose the font sizes again. The line height and the length of the lines follow the size, so they have to be checked too.
+So when the typeface changes, all the text can look bigger or smaller, although no size was changed. A team then has to choose the font sizes again. The line height and the number of characters in a line depend on the size, so they have to be checked too.
 
-The x-height also changes [legibility](legibility.md), how easily a reader can tell one character from another. At small sizes, the size of the lowercase letters matters more than the size of the capitals.<sup>7</sup> Taller is not always better. In text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), a very large x-height leaves them less room.<sup>8</sup> A typeface that is easy to read in English can be harder to read in a language with many accents.
+The x-height also changes [legibility](legibility.md), how easily a reader can tell one character from another. At small sizes, the size of the lowercase letters matters more than the size of the capitals.<sup>7</sup> Taller is not always better. In text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), a very large x-height leaves less room for them above the letters.<sup>8</sup> A typeface that is easy to read in English can be harder to read in a language with many accents.
 
 All of this holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) with uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>9</sup> A script with one case has no lowercase x to measure. For Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text, CSS, the code that styles web pages, can use the space of one full [character](../../programming-terms/text-in-software/character.md) instead, 水 ("water").<sup>10</sup> When a product adds such a script, a team compares the two by eye, because one font size does not promise that they look the same size.
 
@@ -62,7 +62,7 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 | Do | Don't |
 | --- | --- |
-| When a typeface changes, set the old and the new one side by side, and adjust the sizes until they look alike.<sup>11</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
+| When a typeface changes, compare the x-heights. Set the old and the new one side by side, and adjust the sizes until they look alike.<sup>11</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
 | In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text, with your main typeface as the reference. This CSS property makes the lowercase letters of a fallback font match the height of your main one.<sup>12</sup> | Expect two fonts at 16px to look the same size. |
 | Check text that mixes scripts with a person who reads each one. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height.<sup>13</sup> |
 
