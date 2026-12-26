@@ -36,5 +36,5 @@ A locale is ...
 | --- | --- |
 | State | Settled on 2026-10-14 |
 | Last changed | 2026-10-14: cards in place of plain lists, so that a reader sees what each term means |
-| Older shape, a plain list with no summaries | [Language & linguistics](../../language-terms/linguistics/README.md), [Text encoding & characters](../../programming-terms/text-in-software/README.md) and [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/README.md), which is one of the pages Sam wrote |
+| Older shape, a plain list with no summaries | [Text encoding & characters](../../programming-terms/text-in-software/README.md), and [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/README.md), which is one of the pages Sam wrote |
 | Without an introduction | [Typography](../../design-terms/typography/README.md), [Design tokens](../../design-terms/design-tokens/README.md), [Design systems](../../design-terms/design-systems/README.md) and [Systems thinking](../../design-terms/systems-thinking/README.md) |
