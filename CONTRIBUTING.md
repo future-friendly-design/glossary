@@ -141,6 +141,8 @@ Some kinds of entry have their own middle sections, and are marked `depth: core`
 
 Design token, design system and systems thinking entries have a shape with two more sections. In them, as in [Naming convention](https://github.com/future-friendly-design/glossary/blob/main/design-terms/design-tokens/naming-convention.md), **How teams do it** comes after "Why it matters in design systems": published design systems side by side, each one linked to the page where you checked it. Leave it out when teams do not really differ. After "Common mistake", or after "Also called" when there is no common mistake, comes **Future friendly approach to** and the topic. It takes the place of "Example" and "In practice", and holds Sam Gordashko's own way of doing it, as something to try. These entries are `deep` when they have a "Common mistake", and `core` when they do not. Definition and "Why it matters in design systems" have to be true for any team ([decision record 0028](adr-decisions/0028-our-own-approach-has-its-own-section.md)).
 
+Typography entries open with "In typography, ...", with typography linked, and give the clearest example straight after the definition, as in [Ascender](https://github.com/future-friendly-design/glossary/blob/main/design-terms/typography/ascender.md). "Why it matters in design systems" starts from a problem people can see, then gives short bullets, one decision each. Leave out "Example" when it would repeat the one at the top. Older typography entries are still being changed to match.
+
 ### Two depths
 
 * **core** has Definition, Why it matters in design systems, Example, and Also called where it applies. This is enough: a core entry is complete and lookup-ready.
