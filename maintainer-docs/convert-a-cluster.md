@@ -22,7 +22,7 @@ When you are also rewriting the text above it, finish and check that first, beca
 
 ## For each page
 
-3. **Read the page in full,** then list its terms: `python3 scripts/references.py --terms PAGE`. It finds them in the text, the tables, the old list, and the `related` and `contrasts_with` fields, and says where each one goes. Run it before you change the page.
+3. **Read the page in full,** then list its terms: `python3 scripts/references.py --terms PAGE`. It finds them in the text, the tables, the old list, and the `related` and `contrasts_with` fields, and says where each one goes. Run it before you change the page, and not for several pages first, because each page you finish changes the answer for the next.
 4. **Decide what it leaves to you.** The rules behind it:
 
    | The term | Where it goes |
@@ -33,7 +33,7 @@ When you are also rewriting the text above it, finish and check that first, beca
    | The same, but no reader would open it next, and the other page links here in a way that lasts | Nowhere. The script puts it in the Backlinks |
    | The same, and the other page does not link here in a way that lasts | Drop it, and name it in the pull request |
 
-   **A link lasts** when it is in the other page's text, its tables or its groups. A link in an old list goes when that page is converted, and a link in a Backlinks block goes when yours does. Two pages that have each other only in those places would both lose the connection, and no check would say so. That is why you decide it and name it.
+   **A link lasts** when it is in the other page's text or tables, or in its groups once it has the References layout. A link in an old list goes when that page is converted, one in an older visible group can go then too, and a link in a Backlinks block goes when yours does. Two pages that have each other only in those places would both lose the connection, and no check would say so. That is why you decide it and name it.
 
    One exception to the second row: a term that the page names only to say that it means something else may stay out of the groups when it links here in a way that lasts.
 
@@ -63,7 +63,7 @@ When you are also rewriting the text above it, finish and check that first, beca
 
     `references.py` also prints reminders: a term the text links that is in no group. Only a term that the page names to say that it means something else may stay out. Name those in the pull request.
     `check_glossary.py` may say how many links have no link back yet. Leave those, because converting the other page adds them.
-12. **Prove that nothing else changed.** `python3 scripts/references.py --above origin/main PAGE PAGE ...` compares the text above the `***` with `main`, and has to say 0 problems. If you rewrote that text in an earlier step, compare with the commit that finished it. Then read the diff. Outside the cluster, only Backlinks blocks have changed. Inside it, only the part below the `***` and the fields named here have changed.
+12. **Prove that nothing else changed.** `python3 scripts/references.py --above origin/main PAGE PAGE ...` compares the text above the `***` with `main`, and has to say 0 problems. If you rewrote that text in an earlier step, compare with the commit that finished it. Then read the diff. On entries outside the cluster, only Backlinks blocks have changed. Inside it, only the part below the `***` and the fields named here have changed.
 13. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, does the term's page support it, and is it clear when read alone? It also says of each group: does the goal fit every term in it? Do this for every page: on Thai script and Diacritic, six of 53 reasons had to be corrected.
 14. **Update the state tables** in the [templates](entry-templates/README.md) for your kind of page.
 15. **Open the pull request.** Say in it: terms that were dropped, terms left out of a group, pages with no parent, and gaps, which are reasons that matter for a decision and that the term's own page does not say. AGENTS.md has the lines a description ends with.
