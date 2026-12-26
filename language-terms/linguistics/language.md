@@ -70,7 +70,7 @@ Supporting several languages is not as simple as choosing a new [typeface](../..
 | The language picker | Serbian can appear twice, once for Cyrillic and once for Latin.<sup>10</sup> | [Autonym](autonym.md), [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) |
 | Sound and video | A [sign language](sign-language.md), or a language that is not usually written, may need video or audio in place of text. | [Accessibility](../../design-terms/design-systems/accessibility.md) |
 
-The work that prepares a product for all of this is called [internationalization](../../programming-terms/internationalization-and-localization/internationalization.md), and that page explains how to do it.
+The work that prepares a product for all of this is called [internationalization](../../programming-terms/internationalization-and-localization/internationalization.md), and that page explains how to do it. To see what one language needs, follow the steps in [Trace a language's requirements](#trace-a-languages-requirements).
 
 #### One language, several regions
 
@@ -105,7 +105,21 @@ Building the list of languages from a list of countries. Many countries share a 
 
 Start from the languages your readers use. Then add a region where the words or the formats are different, such as `fr-CA` for Canada and `fr-FR` for France.
 
-### Languages in this glossary so far
+### Trace a language's requirements
+
+Start with one language and follow it through the glossary. Each step adds requirements to your list. This example follows Thai.
+
+| Step | Where to look | What you find for Thai |
+| --- | --- | --- |
+| 1. Find the script. | The table of languages below | [Thai](../writing-systems-and-scripts/thai-script.md), written left to right |
+| 2. Read what the script needs. | On the script page, the table of rules and digital use considerations. Its last column says what each rule means for a design system. | Marks above and below the letters need a larger line height. Words have no spaces between them, so software needs a dictionary to break a line. |
+| 3. Add what the language needs. | [Orthography](../writing-systems-and-scripts/orthography.md): spelling, punctuation and numbers | Several languages use the Thai script, so check the rules of the one you are adding with people who read it. |
+| 4. Add what the region needs. | [Locale](../../programming-terms/internationalization-and-localization/locale.md): dates, numbers and prices | The locale is `th-TH`, for Thai in Thailand. |
+| 5. Take the list to your design system. | The table under "Why it matters in design systems" above | A line height for Thai in your tokens, a font with every mark, and components that can grow taller. |
+
+When a language has more than one script, ask which one your readers use, and do step 2 for each script you support. Finish by testing real text in real components with people who read the language.
+
+#### Languages to start from
 
 The languages that the glossary's [script](../writing-systems-and-scripts/script.md) pages name are listed below; the list grows as new scripts are added. Many more languages use these scripts, and some languages here can also be written in others. Select a linked term to navigate to its glossary page.
 
