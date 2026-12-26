@@ -63,7 +63,7 @@ WCAG 2.2 is the W3C standard for web [accessibility](../../design-terms/design-s
 | Add captions to video with sound. WCAG 2.2 requires them at Level A for recorded video, unless it only repeats text on the page and says so,<sup>17</sup> and at Level AA for live video.<sup>18</sup> | Publish the video first and leave the captions for later. |
 | Plan signing for the videos that matter most, such as health and safety. WCAG 2.2 requires it only at Level AAA, the strictest, for recorded video with sound.<sup>19</sup> | Skip it only because your policy does not ask for it. Most do not.<sup>20</sup> |
 | Keep the signer large, well lit and in clear contrast with the background. | Put captions, buttons or a logo on top of the signer. |
-| Work with deaf people and qualified interpreters. | Replace them with a signing avatar, a computer-made figure. In 2018, the World Federation of the Deaf and the interpreters' association WASLI said avatars might be used for recorded customer information that does not change, such as check-in instructions, if deaf people advise.<sup>21</sup> |
+| Work with deaf people and qualified interpreters. | Replace them with a signing avatar, a computer-made figure. One narrow case may be acceptable. In 2018, the World Federation of the Deaf and the interpreters' association WASLI said avatars might be used for recorded customer information that does not change, such as check-in instructions, if deaf people help to check the signing.<sup>21</sup> |
 
 ### Common mistake
 

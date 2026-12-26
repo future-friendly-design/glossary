@@ -39,7 +39,7 @@ A lexifier is the language that most of the words in a pidgin or creole come fro
 
 French is the lexifier of Haitian Creole,<sup>3</sup> and English is the lexifier of Nigerian Pidgin.<sup>4</sup> A [pidgin](pidgin.md) and a [creole](creole.md) are both [languages](language.md) that formed when groups who spoke different languages came into contact. Linguists do not agree on where one ends and the other begins, but the word "lexifier" is used for both.
 
-A few draw heavily on two. Saramaccan, a creole spoken in Suriname, draws on English and Portuguese.<sup>5</sup> The words also tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>6</sup>
+A few pidgins and creoles draw heavily on two languages. Saramaccan, a creole spoken in Suriname, draws on English and Portuguese.<sup>5</sup> The words also tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>6</sup>
 
 The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. It does not say that people who speak one of the two languages can understand the other, or that both are written the same way. Some linguists call a lexifier the superstrate, and it means the same language.<sup>7</sup>
 

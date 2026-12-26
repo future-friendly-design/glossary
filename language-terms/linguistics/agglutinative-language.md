@@ -39,7 +39,7 @@ An agglutinative language is a language that builds words by adding small parts 
 
 Turkish is a standard example.<sup>2</sup> In Turkish, `ev` means "house". Add `ler`, which means more than one, and `im`, which means "my", and the result is one word, `evlerim`, "my houses".<sup>3</sup> Linguists call the smallest parts that carry meaning morphemes. Finnish is also grouped with the agglutinative [languages](language.md).<sup>4</sup>
 
-Other languages build words in other ways. In a fusional language, one ending can hold several meanings at once. The `ó` in Spanish `habló` says that he or she spoke, and that it was in the past.<sup>5</sup> In an isolating language, such as Vietnamese, words do not change to show grammar. Separate words do that,<sup>6</sup> though many words join two parts.<sup>7</sup> These types are a rough guide, because one language can show features of several.<sup>8</sup>
+Other languages build words in other ways. In a fusional language, one ending can hold several meanings at once. The `ó` in Spanish `habló` says that he or she spoke, and that it was in the past.<sup>5</sup> In an isolating language, such as Vietnamese, words do not change to show grammar. Separate words do that.<sup>6</sup> Many Vietnamese words are made of two smaller words,<sup>7</sup> but they still do not change their form. These types are a rough guide, because one language can show features of several.<sup>8</sup>
 
 ### Why it matters in design systems
 

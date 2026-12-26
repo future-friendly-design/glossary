@@ -43,7 +43,7 @@ Merchants who speak different [languages](language.md) can bargain in a trade pi
 
 A pidgin can change over time. Some stay small, and others grow until people use them in almost every part of life. Linguists call those expanded pidgins.<sup>4</sup> Nigerian Pidgin, spoken in Nigeria, and Tok Pisin, spoken in Papua New Guinea, are two of them. Their grammar is as complex as the grammar of a creole,<sup>5</sup> and both have people who learned them as a first language.<sup>6</sup><sup>7</sup>
 
-Linguists do not agree on where a pidgin ends and a [creole](creole.md) begins. Many draw the line at [native speakers](l1-speakers.md), the people who learn a language from early childhood. A creole has them, and a pidgin does not.<sup>8</sup> In that view, a pidgin can become a creole when children grow up speaking it.<sup>9</sup> One linguist gives Tok Pisin as an example, and adds that not every pidgin becomes a creole.<sup>10</sup> Another says that Tok Pisin and Nigerian Pidgin should not be called creoles.<sup>11</sup>
+Linguists do not agree on where a pidgin ends and a [creole](creole.md) begins. Many draw the line at [native speakers](l1-speakers.md), the people who learn a language from early childhood. In that view, a creole has them and a pidgin does not,<sup>8</sup> so Nigerian Pidgin and Tok Pisin do not fit neatly on either side. A pidgin can also become a creole when children grow up speaking it.<sup>9</sup> One linguist gives Tok Pisin as an example, and adds that not every pidgin becomes a creole.<sup>10</sup> Another says that Tok Pisin and Nigerian Pidgin should not be called creoles.<sup>11</sup>
 
 ### Why it matters in design systems
 
