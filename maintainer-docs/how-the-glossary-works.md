@@ -75,11 +75,13 @@ Proposed: try a new shape on one or two real pages first, and settle it before c
 | A family of scripts | Definition, what the members share, a table of members, In practice | [brahmic-scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
 | Sam's own subjects: design tokens, design systems, systems thinking | Definition and Why it matters in design systems hold for any team. Then "How teams do it" where teams differ, Also called, Common mistake if there is one, and "Future friendly approach to ..." | [naming-convention](../design-terms/design-tokens/naming-convention.md) | Settled, [record 0028](../adr-decisions/0028-our-own-approach-has-its-own-section.md) |
 | Typography term | "In typography, ...", the clearest example straight after, then short bullets on why it matters. Other sections only when they add something new | [ascender](../design-terms/typography/ascender.md) | Settled on 2026-12-26; the older entries are still being changed to match |
-| Language & linguistics term | Definition with its example, then Why it matters: when the relationships are strongest, short bullets that each name something to design, and one worked example | [phoneme](../language-terms/linguistics/phoneme.md) | Being settled; the bullets and example are proposed |
+| Language & linguistics term | Definition with its example, then Why it matters: when the relationships are strongest, then the projects where the term comes up. Then a Do and don't table that says which advice is a requirement, and one worked example | [phoneme](../language-terms/linguistics/phoneme.md) | Being settled; the bullets, table and example are proposed |
 
 **The model for "Why it matters in design systems"** is [writing-system](../language-terms/writing-systems-and-scripts/writing-system.md), which Sam wrote: "This is a great example of how this section should work."
 The mental model is the title itself: "the content needs to positively address that".
-Say why the term does matter, and what to do, not where it does not matter or what to avoid.
+Say why the term does matter, and start from the projects where it does, because Sam plans each term by asking "what kinds of projects might this be relevant information".
+Name a project in the words a team would use, such as "a voice assistant" or "a sign-up form", so that a person or an agent who searches for the project finds the term.
+What to do and what to avoid go in a section of their own, "Do and don't", because guidance needs both.
 It names the goal, links to the design term it affects, and walks through one real case.
 Its opening says when to pay attention, through systems thinking: "When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when ...".
 Sam wrote that pattern for Phoneme, because a page that opens by saying how little a term matters is "easy to skip and ignore".
