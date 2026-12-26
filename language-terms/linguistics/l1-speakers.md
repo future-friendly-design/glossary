@@ -46,7 +46,7 @@ A person can have more than one L1. Statistics Canada, for example, counts two o
 
 ### Why it matters in design systems
 
-You meet the term L1, which is short for first language, in two places: in the speaker count of a report and in a question on a form. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages. It affects:
+The idea of an L1, a first language, turns up in two places: in the speaker count of a report and in a question on a form. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages. It affects:
 
 * **Speaker counts in research.** "Number of speakers" has no clear meaning until you know who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse.
 * **Form fields that ask about language.** A field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field [component](../../design-terms/component.md).

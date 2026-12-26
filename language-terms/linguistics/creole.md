@@ -47,7 +47,7 @@ A creole is a full language. Its words and grammar can say everything its [nativ
 
 Linguists do not agree on where a [pidgin](pidgin.md) ends and a creole begins. A pidgin also forms when groups share no language, but it starts out small, with no native speakers. In an older, common view, a pidgin becomes a creole when children grow up speaking it,<sup>7</sup> and Tok Pisin, spoken in Papua New Guinea, is given as an example.<sup>8</sup> Some linguists doubt that creoles began as pidgins, because the history of the European colonies, where many creoles formed, does not support it.<sup>9</sup> One of them says that neither Tok Pisin nor Nigerian Pidgin should be called a creole.<sup>10</sup>
 
-Not every language that came from contact is a creole. Michif is the official language of the Métis Nation. One variety, called Heritage Michif or Southern Michif, combines French nouns with the grammar of nēhiyawēwin (Cree).<sup>11</sup> Linguists call Michif a mixed language.<sup>12</sup>
+Not every language that came from contact is a creole. Michif is the official language of the Métis Nation. One variety, called Heritage Michif or Southern Michif, combines French nouns with the grammar of nēhiyawēwin (Cree).<sup>11</sup> Linguists call this variety a mixed language.<sup>12</sup>
 
 "Creole" is a word for groups of people too, and that use is the older one.<sup>13</sup>
 
