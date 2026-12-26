@@ -47,7 +47,7 @@ When we zoom in and look at how a phoneme is connected to other parts of a [desi
 
 * **Speech-to-text.** In a voice assistant, or any app people talk to, software matches the sounds it hears to words it knows. Surnames and business names may need their pronunciation added,<sup>5</sup> so the names in your product are part of the design work.
 * **Text that is read out loud.** Some people use a screen reader, software that reads a page aloud. It works out the sounds of each word and can get a word or a name wrong. Where a page shows how a word is said, East Asian writing often uses small text above or beside the word, called `ruby` in HTML,<sup>6</sup> which needs a larger [line height](../../design-terms/typography/line-height.md).
-* **Form fields and lists of names.** Japanese names are often written in [Han characters](../writing-systems-and-scripts/han-characters.md), called kanji in Japanese, which can usually be said in more than one way.<sup>7</sup> The family name 東海林, for example, can be said Tōkairin or Shōji.<sup>8</sup> A name [component](../../design-terms/component.md) needs a place for people to say which one is right. Lists of Japanese names are usually sorted by how the names are said,<sup>9</sup> and the rules a [language](language.md) uses for sorting are called its [collation](../../programming-terms/internationalization-and-localization/collation.md).
+* **Form fields and lists of names.** Japanese names are often written in [Han characters](../writing-systems-and-scripts/han-characters.md), called kanji in Japanese, which can usually be said in more than one way.<sup>7</sup> The family name 東海林, for example, can be said Tōkairin or Shōji.<sup>8</sup> A name [component](../../design-terms/component.md) for Japanese names needs a place for people to say which one is right. Lists of Japanese names are usually sorted by how the names are said.<sup>9</sup> The rules a [language](language.md) uses for sorting are called its [collation](../../programming-terms/internationalization-and-localization/collation.md).
 * **Search.** One phoneme can be spelled in more than one way, as at the start of `fan` and `phone`, so people may type a word the way it sounds, such as `fone`. Search can also match words that sound alike.<sup>10</sup> Ask the developers which languages their method works for, because one common method, Soundex, is not very useful for names that are not English.<sup>11</sup>
 
 ### Do and don't
@@ -57,7 +57,7 @@ When we zoom in and look at how a phoneme is connected to other parts of a [desi
 | List the names your product uses, with how each one is said. Give the list to the developers. | Expect speech software to know every surname and business name. |
 | Let people correct the text when the app hears a word wrong. | Make people say the same word again as their only way to fix it. |
 | Show the pronunciation on the page when the meaning depends on it. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires a way to find it at Level AAA, the strictest of its three levels.<sup>12</sup> | Leave readers to guess between two words that are written the same way. |
-| Add a second field where people type how their name is said, if your product supports Japanese. Sort lists of names by that field. | Guess how a name is said from its characters. |
+| Add a second field where people type how their name is said, if your product supports Japanese. Sort Japanese names by that field. | Guess how a name is said from its characters. |
 
 ### Common mistake
 
