@@ -162,14 +162,14 @@ Some languages are the example on another page:
 
 ### Related terms and mentions
 
-The table under "Why it matters in design systems" links to what a language can change. These terms help with other questions:
+The table under "Why it matters in design systems" links to what can change when you add a language. These terms help with other questions about a language:
 
 * **To name it correctly** (is it a language, a dialect of one, or a group of several?): [Dialect](dialect.md) · [Macrolanguage](macrolanguage.md) · [Language family](language-family.md)
 * **To see how it is written** (which parts are shared with other languages, and which belong to this one?): [Writing system](../writing-systems-and-scripts/writing-system.md) · [Script](../writing-systems-and-scripts/script.md) · [Orthography](../writing-systems-and-scripts/orthography.md) · [Symbol](../writing-systems-and-scripts/symbol.md)
 * **To label it in code** (which code is the right one?): [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [ISO 639-3](iso-639-3.md)
-* **To decide whether to support it** (who uses it, how many people, and where can you look it up?): [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md)
+* **To plan which languages to support** (who uses each one, how many people, and where can you look that up?): [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md)
 * **To work with its community** (which name do people prefer, and what is missing from their devices?): [Autonym](autonym.md) · [Exonym](exonym.md) · [Endangered language](endangered-language.md) · [SILICON](silicon.md)
-* **To know what kind of language it is** (how was it formed, and how does it build its words?): [Agglutinative language](agglutinative-language.md) · [Creole](creole.md) · [Pidgin](pidgin.md)
+* **To learn about some kinds of language** (did it form through contact between groups, or does it build words by adding parts?): [Agglutinative language](agglutinative-language.md) · [Creole](creole.md) · [Pidgin](pidgin.md)
 * **To prepare your product first** (what should be ready before anybody translates?): [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md)
 
 This page is part of [Language & linguistics](./).
