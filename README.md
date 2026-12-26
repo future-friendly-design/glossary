@@ -1,6 +1,6 @@
 # Introduction
 
-An open glossary for design systems: clear, reusable definitions of the terms designers and developers reach for in real product work. Every term is a self-contained, plain-language definition, with the connections that make it useful in practice.
+A free, open source glossary that teaches what the key terms in design systems are, why they matter and how they connect, from language and typography to tokens, components and code. Written for beginners, and for AI agents that help teams turn designs into code.
 
 The goal of this open source project is to teach people what the key terms in design systems are, why they matter, and how they may be related to other parts in design systems. The aim is that you can start with a real problem, such as designing for a language you have not worked with before, and follow the links to what you need to consider. [How the glossary works](https://github.com/future-friendly-design/glossary/blob/main/maintainer-docs/how-the-glossary-works.md) explains more.
 
