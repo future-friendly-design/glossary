@@ -13,6 +13,12 @@ If you are using the glossary to answer a question, not editing it, the next sec
 - **By name or alias:** each entry's frontmatter holds its `term` and its `aliases` (other names for the same thing), and `tool_names` on a few entries.
   A plain text search finds both, for example `git grep -il "user-perceived character" -- '*.md'`; prefer the entry whose frontmatter matches over pages that only mention the words.
 - **By topic:** [SUMMARY.md](SUMMARY.md) lists every entry under its section, and each section's `README.md` introduces its terms.
+- **To answer "we need to design for a language":** start at [Language](language-terms/linguistics/language.md) and follow "Trace a language's requirements".
+  Then open the page for the script.
+  Do not answer from the font alone: direction, text length, line height, formats and components can all change.
+- **To help a team take a design into code:** use the pages to remember what is easy to miss, what it breaks, and which page to open next.
+- **Follow the reasons, not the whole list.** Links in the text, the tables and the groups say why they matter.
+  The Backlinks block only says which pages mention this one.
 - **If nothing matches,** the glossary has no entry for it yet; say so rather than treating a nearby term as the same thing.
 
 What the page sections hold, for a reader (a page has only the ones it needs, and some add their own; to write a page, use its [template](maintainer-docs/entry-templates/README.md)):
