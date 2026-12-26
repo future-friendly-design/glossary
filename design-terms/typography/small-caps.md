@@ -5,7 +5,7 @@ aliases:
   - small capitals
 level: intermediate
 depth: deep
-summary: In typography, small caps are glyphs shaped like capital letters and designed to sit well beside lowercase letters.
+summary: In typography, small caps are glyphs shaped like capital letters but shorter, designed to sit beside lowercase letters.
 related:
   - figure-styles
   - x-height
@@ -33,7 +33,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), small caps are glyphs shaped like capital letters and designed to sit well beside lowercase letters.<sup>1</sup> They are usually a little taller than a lowercase x.<sup>2</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), and the [x-height](x-height.md) is the height of short lowercase letters such as x.
+In [typography](../../terms/typography.md), small caps are glyphs shaped like capital letters but shorter, designed to sit beside lowercase letters.<sup>1</sup> They are usually a little taller than a lowercase x.<sup>2</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), and the [x-height](x-height.md) is the height of short lowercase letters such as x.
 
 Small caps are one of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.<sup>3</sup>
 

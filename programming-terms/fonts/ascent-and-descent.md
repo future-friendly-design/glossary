@@ -4,7 +4,6 @@ slug: ascent-and-descent
 aliases:
   - ascent
   - descent
-  - vertical metrics
 level: intermediate
 depth: core
 summary: Ascent and descent are two measurements in a font that tell software how much room to leave above and below the baseline.
@@ -50,14 +49,14 @@ They are easy to mix up with an [ascender](../../design-terms/typography/ascende
 
 Change the [typeface](typeface.md) in a design and the text can move up or down, even when the size stays the same. The new font has its own ascent and descent, so the letters sit in a different place.
 
-* **Line height.** When you leave the [line height](../../design-terms/typography/line-height.md) to the font, with Auto in Figma or `normal` in CSS, the code that styles web pages, it is worked out from the font's own measurements.<sup>3</sup> A new font then changes the space between lines too. Look at your text styles again whenever the font changes.
-* **Marks above and below.** The ascent has to leave room for stacked [marks](../../language-terms/writing-systems-and-scripts/mark.md). Google's guide for font makers sets it to the height of the Vietnamese letter Ắ, even in a font that does not support Vietnamese yet.<sup>4</sup> Not every font is made this way, so check each one with real text in every [language](../../language-terms/linguistics/language.md) you support.
-* **Text that is cut off.** Fonts made for Windows also store a limit for the top and the bottom. Some Windows software cuts off any part of a glyph above that top limit.<sup>5</sup> If marks are cut off in one app and not in another, the font may be the cause.
-* **Fallback fonts.** A [fallback font](fallback-font.md), the one software uses when your first choice is missing, has its own ascent and descent, so the page can jump when the fonts swap. In CSS, a developer can set both to match your main font with `ascent-override` and `descent-override`.<sup>6</sup>
+* **Line height.** When the [line height](../../design-terms/typography/line-height.md) is left to the font (Auto in Figma, `normal` in CSS, the code that styles web pages), software works it out from the font's own measurements.<sup>3</sup> A new font then changes the space between lines too. Look at your text styles again whenever the font changes.
+* **Marks above and below.** The ascent should leave room for stacked [marks](../../language-terms/writing-systems-and-scripts/mark.md). Google's guide for font makers strongly recommends making it at least as tall as the Vietnamese letter Ắ, even in a font that does not support Vietnamese yet.<sup>4</sup> Not every font is made this way, so check each one with real text in every [language](../../language-terms/linguistics/language.md) you support.
+* **Text that is cut off.** Many font files also store a top and a bottom limit for Windows. Some Windows software cuts off the parts of a glyph that go past them.<sup>5</sup> If marks are cut off in one app and not in another, the font may be the cause.
+* **Fallback fonts.** A [fallback font](fallback-font.md), the one software uses when your main font has no glyph for a character or is not available, has its own ascent and descent, so the page can jump when the fonts swap. In CSS, a developer can set both to match your main font with `ascent-override` and `descent-override`.<sup>6</sup>
 
 ### Also called
 
-Type designers call these and similar measurements vertical metrics.<sup>7</sup> In a font file, the ascent is often stored under the name "ascender" and the descent under "descender".<sup>8</sup> When a developer says "the font's ascender", they usually mean the ascent.
+Type designers call these and similar measurements vertical metrics.<sup>7</sup> In a font file, the ascent is often stored under the name "ascender" and the descent under "descender".<sup>8</sup> When a developer says "the font's ascender", they may mean the ascent.
 
 ***
 
@@ -75,8 +74,8 @@ Type designers call these and similar measurements vertical metrics.<sup>7</sup>
 1. "CSS assumes that every font has font metrics that specify a characteristic height above the baseline" and "a characteristic depth below it" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 2. "these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 3. "Determine the preferred line height automatically based on font metrics" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/); "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-4. "we now require that (typo/hhea)Ascender be equal to Abreveacute U+1EAE" and "Even if the font does not support Vietnamese yet" - Vertical metrics, Google Fonts guide [https://googlefonts.github.io/gf-guide/metrics.html](https://googlefonts.github.io/gf-guide/metrics.html)
-5. "Windows GDI will clip any portion of a TrueType glyph outline that appears above the usWinAscent value" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
-6. "We may override the metrics of a local fallback font to match the primary font, which is a web font" - CSS Fonts Module Level 4, W3C Working Draft, 4.11 Default font metrics overriding [https://www.w3.org/TR/css-fonts-4/#font-metrics-override-desc](https://www.w3.org/TR/css-fonts-4/#font-metrics-override-desc)
+4. "Abreveacute U+1EAE is a strongly recommended minimum" and "Even if the font does not support Vietnamese yet" - Vertical metrics, Google Fonts guide [https://googlefonts.github.io/gf-guide/metrics.html](https://googlefonts.github.io/gf-guide/metrics.html)
+5. "Windows GDI will clip any portion of a TrueType glyph outline that appears above the usWinAscent value" and "appears below (-1 × usWinDescent)" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
+6. "We may override the metrics of a local fallback font to match the primary font, which is a web font" and "This reduces layout shifting when switching from fallback to the primary font" - CSS Fonts Module Level 4, W3C Working Draft, 4.11 Default font metrics overriding [https://www.w3.org/TR/css-fonts-4/#font-metrics-override-desc](https://www.w3.org/TR/css-fonts-4/#font-metrics-override-desc)
 7. "the vertical metrics you enter for each of your masters: ascender, cap height, x-height and descender" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
 8. The 'hhea' table of a font holds "ascender Typographic ascent" and "descender Typographic descent" - hhea - Horizontal header table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/hhea](https://learn.microsoft.com/en-us/typography/opentype/spec/hhea)

@@ -110,7 +110,7 @@ Some typefaces come with extra designs for particular jobs, and one whole catego
 
 [**Small caps**](small-caps.md)
 
-In typography, small caps are glyphs shaped like capital letters and designed to sit well beside lowercase letters.
+In typography, small caps are glyphs shaped like capital letters but shorter, designed to sit beside lowercase letters.
 
 [**Figure styles**](figure-styles.md)
 
