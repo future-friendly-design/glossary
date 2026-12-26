@@ -12,6 +12,7 @@ related:
   - glyph
   - character
   - code-point
+  - phoneme
 status: voice-passed
 version_added: 0.1
 updated: 2026-08-04T00:00:00.000Z
@@ -21,6 +22,8 @@ further_reading:
   - title: Grapheme (Unicode Glossary)
     url: https://www.unicode.org/glossary/#grapheme
     type: authority
+contrasts_with:
+  - phoneme
 license: CC-BY-4.0
 tags:
   - characters-encoding
