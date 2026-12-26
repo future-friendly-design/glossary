@@ -9,7 +9,7 @@ Every other document links here, except [CONTRIBUTING.md](../../CONTRIBUTING.md)
 ## Which file to open
 
 Read [every-page.md](every-page.md) first, then the file for your kind of page.
-The page to copy for everything below the `***` is always [Line height](../../design-terms/typography/line-height.md). The other pages below show what goes above it, and most still have an older bottom part.
+The page to copy for everything below the `***` is always [Line height](../../design-terms/typography/line-height.md). The other pages below show what goes above it, and some still have the older bottom part.
 
 | The page is about | Open | Page to copy | State |
 | --- | --- | --- | --- |

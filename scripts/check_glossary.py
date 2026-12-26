@@ -27,8 +27,8 @@ What it checks:
   Links inside a page's Backlinks block are not counted, because that block only repeats links from other pages.
   When the page that links has the References layout and the other has the older list, a missing link back is only a
   reminder: the script that writes the Backlinks adds it when that page is converted.
-- Every page with a Backlinks block: the block is whole, lists every page that links here and no other, has the
-  right counts, and each term the text links is in a group, a table or the Backlinks. scripts/backlinks.py writes it.
+- Every page with a Backlinks block: the block is whole, lists every page that links here and no other, and has
+  the right counts. scripts/backlinks.py writes it. A page with a closed block has the References layout too.
 - Every page with the References layout: the parts below the ***, their order, the parent, the other
   names, and the groups of terms with their counts, reasons and A to Z order. See scripts/references.py.
 - Every entry: its search `keywords` match its `aliases` and `tool_names`. scripts/keywords.py writes them.
@@ -242,8 +242,6 @@ def check(files):
             fails.append(f"{p}: take the code out of the heading \"Related terms and mentions\", or the section cannot be checked")
         if m:
             related[p] = {path for _, path in links_in(p, m[1])}
-            if p in newer:
-                related[p] |= {path for _, path in links_in(p, backlinks.tables(body[p]))}
         elif entries[p].get("entry_type") == "overview":
             related[p] = targets[p]  # a topic overview is itself a list of terms, with no such section
         elif any(p in targets[q] for q in entries if q != p) or targets[p] & entries.keys():
@@ -257,13 +255,15 @@ def check(files):
                     waiting += 1
                 else:
                     link_backs.append(f"{q}: add {p} to \"Related terms and mentions\", because that page links here")
-            if p in related and p not in layout and q not in related[p]:
-                link_backs.append(f"{p}: add {q} to {'a group in ' if p in newer else ''}its own "
-                                  "\"Related terms and mentions\", because it links there")
+            if p in related and p not in layout | newer and q not in related[p]:
+                link_backs.append(f"{p}: add {q} to its own \"Related terms and mentions\", because it links there")
     if newer:
         site = backlinks.Site({p: text[p] for p in entries}, body.get("SUMMARY.md", ""))
         for p in newer:
             link_backs += site.problems(p)
+            if p not in layout:
+                link_backs.append(f"{p}: it has a closed block and no \"## References\". Give it the whole layout; "
+                                  "see maintainer-docs/entry-templates/every-page.md")
     for p in sorted(layout):
         more, look = references.problems(p, entries[p], {q: text[q] for q in entries}, by_slug)
         link_backs += more

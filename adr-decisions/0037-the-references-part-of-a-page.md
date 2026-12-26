@@ -52,6 +52,14 @@ On 2026-12-26 Line height has this layout, and so do Thai script and Diacritic, 
 
 **Added 2026-12-26:** all 60 pages of Writing systems & scripts were converted later the same day.
 
+**Added 2026-12-26, later:** all 21 pages of Language & linguistics were converted too.
+No page has the always visible groups of 0036 any more, so the templates and the checks no longer know that shape.
+A page with a closed block and none of the layout's headings is a problem now, because it is a mix of two shapes.
+The one A to Z list still passes.
+
+**Added 2026-12-26, the number of groups:** asked whether the 13 groups on [Language](../language-terms/linguistics/language.md) are too many, Sam decided: "13 groups closed isn't too many if they are genuinely helpful. Thats why they are in collapsible."
+Claude reads this as a rule for every page: there is no fixed limit, and each group has to help a reader.
+
 **Open:** a page with a parent no longer links the landing page of its section. Whether it should is not decided.
 
 ### Documented in:

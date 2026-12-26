@@ -153,7 +153,7 @@ Sam, when she saw it on the site: "The bottom section in gitbook looks awesome!"
 
 ### Parent
 
-The term in `child_of`, linked, by the name its page has. Leave the line out when the page has no `child_of`.
+The term in `child_of`, linked, by the `term` in that page's frontmatter. Leave the line out when the page has no `child_of`.
 
 ### Also called
 
@@ -173,10 +173,11 @@ A term that a table on the page links is in a group too.
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
 - **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. With many terms, add a group before one passes eight. Do not make a group for one leftover term if it fits another.
+- **There is no limit on the number of groups,** and each one has to help a reader. This is Claude's reading of what Sam decided about the 13 on Language: "13 groups closed isn't too many if they are genuinely helpful. Thats why they are in collapsible." (2026-12-26)
 - **A term that the page links only to explain a word** goes in a group too, with how it is connected as its reason.
-- **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). The groups keep the order you give them: put what a reader needs first at the top.
+- **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). That name is the `term` in the other page's frontmatter, which can differ from its heading. The groups keep the order you give them: put what a reader needs first at the top.
 - **A term is in one group,** the one it fits best.
-- **Every term has a short reason,** after a colon: how it is connected to this page's term, and not what it means in general.
+- **Every term has a short reason,** after a colon: how it is connected to this page's term. A few words on what the term means can come first, and are never the whole reason.
 - A term that the page names only to say that it means something else can stay out when it links here, as Script (typeface) does on Line height, and `references.py` prints a reminder about it. When it does not link here, put it in a group, with the difference as its reason.
 
 **Writing a reason:**
@@ -185,10 +186,9 @@ A good reason helps somebody decide. It names what is easy to miss, or what chan
 An agent that helps a team take a design into code uses these lines to remember, in Sam's words, "all the little gotchas along the way" ([how people and agents use it](../how-the-glossary-works.md#how-people-and-agents-use-it)).
 
 1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. On the first try, four guessed reasons said something that the term's page does not say. Often that page says nothing about your term. Then write the reason from the text and sources of your own page.
-2. Read it alone, because the terms are sorted and the line above can change. "How much room that is" broke when its neighbour moved.
-3. Name the thing. The usual faults are an unclear "it" or "which", a comparison with nothing to compare to ("reach further"), and a word the reader has not met.
-4. When a reason matters for a decision and the term's own page does not say it, that is a gap on the other page ([record 0031](../../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md)). Put it in the pull request. Do not fix it there.
-5. Have a fresh reviewer compare every reason with the term's page. On Line height a reviewer had a better wording for 13 of 29.
+2. Check it with the six questions in [How to convert a cluster, step 5](../convert-a-cluster.md#for-each-page), for a single new reason too.
+3. When a reason matters for a decision and the term's own page does not say it, that is a gap on the other page ([record 0031](../../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md)). Put it in the pull request. Do not fix it there.
+4. Have a fresh reviewer compare every reason with the term's page. On Line height a reviewer had a better wording for 13 of 29.
 
 ### Backlinks
 
@@ -204,14 +204,11 @@ It is closed, and last in Related terms and mentions. A page that nothing links 
 - When one page backs up two claims, it is listed twice, each time with the words that support that claim.
 - When you move a section that has numbers, write the numbers and the list again. Then compare each claim with its source's words, not only the numbers.
 
-### The two older shapes
+### The older shape
 
-[How to convert a cluster](../convert-a-cluster.md) has the steps. Pages are converted one cluster at a time, and all three shapes pass the checks. Never mix them on one page, and never convert a page in passing.
+A page that is not converted yet has one A to Z line with every term, joined by " · ", with the section's landing page last. Its headings are `### Also called`, `### Further reading` and `### Sources`.
 
-- **Groups that are always visible,** each a bullet with a bold label and no reasons, then "This page is part of ...", and a Backlinks block. The pages in Language & linguistics that are not converted yet have it.
-- **One A to Z line** with every term, joined by " · ", with the section's landing page last. All other pages that are not converted yet have it.
-
-Both use the headings `### Also called`, `### Further reading` and `### Sources`.
+[How to convert a cluster](../convert-a-cluster.md) has the steps. Pages are converted one cluster at a time, and both shapes pass the checks. Never mix them on one page, and never convert a page in passing.
 
 The text on the pages in Writing systems & scripts is Sam's own writing. Agents add only the part below the `***`. They may correct a fact that a primary source shows to be wrong, with the source, and tell her afterwards. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
 
@@ -220,6 +217,6 @@ The text on the pages in Writing systems & scripts is Sam's own writing. Agents 
 | | |
 | --- | --- |
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
-| Last changed | 2026-12-26: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks |
+| Last changed | 2026-12-26: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks. Those groups were always visible, and no page has them any more |
 | Converted | To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |

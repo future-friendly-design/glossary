@@ -45,7 +45,15 @@ def entry(slug, text, related):
             f"### Related terms and mentions\n\n{related}\n\n### Further reading\n\n* None\n\n### Sources\n\n1. None\n")
 
 
-GROUPS = "* **To mark it** (what is added?): [Mark](mark.md)\n\nThis page is part of [Scripts](./)."
+def layout(slug, text, related):
+    """An entry in the References layout."""
+    return entry(slug, text, related).replace("### Related", "## References\n\n### Related").replace(
+        "### Further reading", "### Further learning").replace("### Sources", "## Cited sources")
+
+
+MARKS = "<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>"
+SPACES = "<details>\n\n<summary>To space it: how? (1)</summary>\n\n* [Kerning](../../design-terms/type/kerning.md): one pair\n\n</details>"
+GROUPS = MARKS + "\n\n" + SPACES
 BLOCK = """<details>
 
 <summary>Backlinks: 3 pages that link to Script</summary>
@@ -60,13 +68,13 @@ BLOCK = """<details>
 
 
 def site():
-    """Script has the newer shape. Its text links Leading in a table only. The others have the older shape."""
+    """Script has the References layout. The others have the older list."""
     return {
         "SUMMARY.md": SUMMARY,
         "README.md": "The categories in this release:\n\n1. Scripts\n2. Type\n",
         "language-terms/scripts/README.md": "# Scripts\n\n[Script](script.md) [Mark](mark.md)\n",
         "design-terms/type/README.md": "# Type\n\n[Kerning](kerning.md) [Leading](leading.md)\n",
-        S: entry("script", "A script has a [mark](mark.md).\n\n| Affects | Read |\n| --- | --- |\n| Lines | [Kerning](../../design-terms/type/kerning.md) |",
+        S: layout("script", "A script has a [mark](mark.md).\n\n| Affects | Read |\n| --- | --- |\n| Lines | [Kerning](../../design-terms/type/kerning.md) |",
                  GROUPS + "\n\n" + BLOCK),
         M: entry("mark", "Part of a [script](script.md).", "[Script](script.md) · [Scripts](./)"),
         K: entry("kerning", "Space in a [script](../../language-terms/scripts/script.md).",
@@ -127,20 +135,21 @@ BAD = [
     ("an address as a section's name", change("**Scripts (1):**", "**https://evil.test (1):**"), "does not start with a section"),
     ("a bare address as a section's name", change("**Scripts (1):**", "**evil.test (1):**"), "does not start with a section"),
     ("code beside a link", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) `typed`"), "hold code"),
-    ("a code block", change("</details>", "```\ntyped\n```\n\n</details>"), "hold code"),
+    ("a code block", change(BLOCK, BLOCK.replace("</details>", "```\ntyped\n```\n\n</details>")), "hold code"),
     ("a wrong name", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Glyph](mark.md)"), "calls itself 'Mark'"),
     ("a wrong name in the summary", change("that link to Script<", "that link to Font<"), "should read"),
-    ("the block is never closed", change("</details>", ""), "not whole"),
-    ("the block is never opened", change("<details>\n", ""), "not whole"),
-    ("the summary is never closed", change("</summary>", ""), "not whole"),
-    ("a second block", change("</details>", "</details>\n\n<details></details>"), "not whole"),
+    ("the block is never closed", change(BLOCK, BLOCK.replace("</details>", "")), "not whole"),
+    ("the block is never opened", change(BLOCK, BLOCK.replace("<details>\n", "")), "not whole"),
+    ("the summary is never closed", change(BLOCK, BLOCK.replace("</summary>", "")), "not whole"),
+    ("a second block", change(BLOCK, BLOCK + "\n\n<details></details>"), "not whole"),
     ("the summary says something else", change("Backlinks: 3 pages that link to Script", "Backlinks"), "should read"),
-    ("text after the block", change("</details>", "</details>\n\nMore."), "last in"),
+    ("text after the block", change(BLOCK, BLOCK + "\n\nMore."), "last in"),
     ("groups and no block", change(BLOCK, ""), "add its Backlinks"),
     ("a link in the text that is on no list", change("A script has a [mark](mark.md).",
      "A script has a [mark](mark.md) and [leading](../../design-terms/type/leading.md)."), f"add {L} to a group"),
     ("a new link from an older page", change("Space between lines.", "Space in a [script](../../language-terms/scripts/script.md).", L),
      f"add {L} to its Backlinks"),
+    ("closed blocks without the layout", {**site(), S: entry("script", "A script has a [mark](mark.md).", GROUPS + "\n\n" + BLOCK)}, "it has a closed block and no"),
     ("an older page with a missing link back", change("[Script](script.md) · ", "", M), f"{M}: add {S} to"),
 ]
 
@@ -166,22 +175,12 @@ class Backlinks(unittest.TestCase):
                 code, out, _ = run(files, check_glossary, "--link-backs-warn")
                 self.assertEqual(code, 0, "on main these are reminders: " + out)
 
-    def test_table_link_needs_no_group(self):
-        files = change("| Lines | [Kerning](../../design-terms/type/kerning.md) |", "| Lines | [Leading](../../design-terms/type/leading.md) |")
-        files[L] = files[L].replace("[Type](./)", "[Script](../../language-terms/scripts/script.md) · [Type](./)")
-        code, out, _ = run(files, backlinks, S)
-        self.assertEqual(code, 0, out)
-        files = run(files, backlinks, S)[2]
-        code, out, _ = run(files, check_glossary)
-        self.assertEqual(code, 0, out)
-
     def test_backlinks_do_not_keep_each_other(self):
         """Mark and Script list each other only in their Backlinks, so neither is a backlink."""
         files = site()
-        files[S] = files[S].replace("a [mark](mark.md)", "a mark").replace("* **To mark it** (what is added?): [Mark](mark.md)",
-                                                                       "* **To space it** (how?): [Kerning](../../design-terms/type/kerning.md)")
-        files[M] = entry("mark", "Part of a script.", "* **To space it** (how?): [Kerning](../../design-terms/type/kerning.md)\n\n"
-                         "<details>\n\n<summary>Backlinks: 1 page that links to Mark</summary>\n\n**Scripts (1):** [Script](script.md)\n\n</details>")
+        files[S] = files[S].replace("a [mark](mark.md)", "a mark").replace(MARKS + "\n\n", "")
+        files[M] = layout("mark", "Part of a script.", SPACES + "\n\n<details>\n\n<summary>Backlinks: 1 page that links to Mark</summary>\n\n"
+                          "**Scripts (1):** [Script](script.md)\n\n</details>")
         out = run(files, check_glossary)[1]
         self.assertIn(f"{S}: take {M} out of its Backlinks", out)
         self.assertIn(f"{M}: take {S} out of its Backlinks", out)
@@ -200,7 +199,7 @@ class Backlinks(unittest.TestCase):
 
     def test_write_refuses(self):
         for name, files, page, words in [
-            ("an older page", site(), M, "still one line"),
+            ("an older page", site(), M, "not in closed groups yet"),
             ("a broken block", bad("the block is never closed"), S, "not whole"),
             ("text after the block", bad("text after the block"), S, "text after its Backlinks"),
             ("a page that is not an entry", site(), "README.md", "not an entry"),
@@ -241,7 +240,7 @@ class Backlinks(unittest.TestCase):
                 files = site()
                 files[page] = files[page].replace(f"term: {'Mark' if page == M else 'Script'}", f"term: {name}")
                 after = run(files, backlinks, S)[2]
-                code, out, _ = run(after, check_glossary)
+                code, out, _ = run(after, backlinks, "--check")
                 self.assertEqual(code, 0, (name, page, out))
                 self.assertEqual(backlinks.term(page, after[page]), term)
 
@@ -253,11 +252,7 @@ class Backlinks(unittest.TestCase):
             self.assertIn("entries and", out, "it reached the end")
 
     def test_groups_in_closed_blocks(self):
-        groups = ("<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>\n\n"
-                  "<details>\n\n<summary>To space it: how? (1)</summary>\n\n* [Kerning](../../design-terms/type/kerning.md): one pair\n\n</details>")
-        good = change(GROUPS, groups)
-        self.assertEqual(run(good, check_glossary)[0], 0, run(good, check_glossary)[1])
-        self.assertEqual(run(good, backlinks, S)[2], good)
+        good = site()
         stale = {**good, S: good[S].replace("Backlinks: 3", "Backlinks: 9")}
         self.assertEqual(run(stale, check_glossary)[0], 1)
         self.assertEqual(run(stale, backlinks, S)[2], good)
@@ -266,16 +261,15 @@ class Backlinks(unittest.TestCase):
             broken = {**good, S: good[S].replace(old, new, 1)}
             self.assertNotEqual(broken, good)
             self.assertIn("not whole", run(broken, check_glossary)[1], old)
-        self.assertIn('add the section \'## Cited sources\'', run({**good, S: good[S].replace("### Sources", "## Other")}, check_glossary)[1])
+        self.assertIn('add the section \'## Cited sources\'', run({**good, S: good[S].replace("## Cited sources", "## Other")}, check_glossary)[1])
 
     def test_closed_groups_and_no_page_that_links_here(self):
         """Such a page needs no Backlinks, and the check must not ask for any."""
         files = site()
-        files[M] = entry("mark", "Part of writing.", "[Scripts](./)")
         files[K] = entry("kerning", "Space.", "[Type](./)")
         files[T] = files[T].replace("See [script](../language-terms/scripts/script.md).", "Nothing.")
-        files[S] = entry("script", "A script.", "<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>")
-        files[M] = files[M].replace("[Scripts](./)", "<details>\n\n<summary>Backlinks: 1 page that links to Mark</summary>\n\n**Scripts (1):** [Script](script.md)\n\n</details>")
+        files[S] = layout("script", "A script.", MARKS)
+        files[M] = layout("mark", "Part of writing.", SPACES + "\n\n<details>\n\n<summary>Backlinks: 1 page that links to Mark</summary>\n\n**Scripts (1):** [Script](script.md)\n\n</details>")
         code, out, _ = run(files, check_glossary)
         self.assertEqual(code, 0, out)
         self.assertEqual(run(files, backlinks, S)[2], files)
@@ -283,8 +277,7 @@ class Backlinks(unittest.TestCase):
         self.assertIn(f"{S}: add its Backlinks", run(owed, check_glossary)[1])
 
     def test_the_message_names_the_block_that_is_broken(self):
-        group = "<details>\n\n<summary>To mark it: what is added? (1)</summary>\n\n* [Mark](mark.md): it adds a mark\n\n</details>"
-        good = change(GROUPS, group)
+        group, good = MARKS, site()
         for old, new in ((group, group.replace("\n\n</details>", "")), (group, group.replace("<details>\n\n", "")),
                          (group, group.replace("<details>\n\n<summary>To mark it: what is added? (1)</summary>", "<summary>To mark it: what is added? (1)</summary>\n\n<details>"))):
             out = run({**good, S: good[S].replace(old, new)}, check_glossary)[1]

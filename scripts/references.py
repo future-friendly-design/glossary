@@ -223,7 +223,7 @@ def problems(page, data, entries, paths):
 
 def lasting(page, text):
     """The pages that a page links in a way that lasts: its text and tables, and its groups once it has the layout.
-    An old A to Z list goes when the page is converted, and an older group can change then."""
+    An old A to Z list goes when the page is converted."""
     own = backlinks.own_text(text)
     if not has_layout(text) and backlinks.related(own):
         start, end = backlinks.related(own)
