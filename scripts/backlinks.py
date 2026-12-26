@@ -19,10 +19,13 @@ See adr-decisions/0036.
 The sections, their names and their order come from SUMMARY.md, with the page's own section first.
 """
 import argparse
+import html
 import os
 import posixpath
 import re
 import sys
+
+import yaml
 
 from pages import RELATED_SECTION, links_in, list_files, printable, without_code
 
@@ -30,18 +33,37 @@ START = re.compile(r"<details\b[^>]*>\s*<summary>\s*Backlinks\b", re.I)
 BLOCK = re.compile(r"<details\b[^>]*>\s*<summary>\s*(Backlinks\b[^<]*?)\s*</summary>(.*?)</details>", re.S | re.I)
 GROUP = re.compile(r"^[ \t]*[*+-][ \t]+(?:\*\*|__)", re.M)
 PARAGRAPH = re.compile(r"^\*\*(.+?) \((\d+)\):\*\*(.*)$")
+LINK = re.compile(r"\[((?:\\.|[^\]\\])+)\]\(([^()\s]+)\)")
+
+
+def masked(text):
+    """The text with code blanked out, and every other character in the same place."""
+    def blank(m):
+        return re.sub(r"[^\n]", " ", m[0])
+    text = re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[ \t]*$", blank, text, flags=re.S | re.M)
+    return re.sub(r"(`+)(?!`).*?(?<!`)\1(?!`)", blank, text)
+
+
+def shown(name):
+    """A name as it is written inside a link, so that it cannot break the block."""
+    return re.sub(r"([\\\[\]])", r"\\\1", name).replace("<", "&lt;")
+
+
+def plain(name):
+    """A name as a reader sees it."""
+    return " ".join(html.unescape(re.sub(r"\\(.)", r"\1", name)).split())
 
 
 def related(text):
     """(start, end) of what is under "Related terms and mentions", or None."""
-    m = RELATED_SECTION.search(text)
+    m = RELATED_SECTION.search(masked(text))
     return m and m.span(1)
 
 
 def is_newer(text):
     """Whether the page has the newer shape, or the start of it: groups of terms, or a block that opens and closes."""
     span = related(text)
-    part = text[slice(*span)] if span else ""
+    part = masked(text)[slice(*span)] if span else ""
     return bool(GROUP.search(part) or re.search(r"</?(?:details|summary)\b", part, re.I))
 
 
@@ -50,6 +72,7 @@ def block_span(text):
     span = related(text)
     if not span:
         return None
+    text = masked(text)
     m = START.search(text, *span) or re.compile(r"<summary>\s*Backlinks\b", re.I).search(text, *span)
     if not m:
         return None
@@ -73,12 +96,10 @@ def term(path, text):
     """The name a page is listed by: `term` in the frontmatter."""
     top = re.match(r"---\n(.*?)\n---(?:\n|$)", text, re.S)
     name = re.search(r"^term:[ \t]*(.+?)[ \t]*$", top[1], re.M) if top else None
-    if not name:
+    try:
+        return " ".join(str(yaml.safe_load(name[1])).split())
+    except (TypeError, yaml.YAMLError):  # no term, or one that does not parse
         return posixpath.basename(path)[:-3]
-    name = name[1]
-    if name[0] == name[-1] == "'":
-        return name[1:-1].replace("''", "'")
-    return name[1:-1].replace('\\"', '"') if name[0] == name[-1] == '"' else name
 
 
 def read_sections(summary):
@@ -125,16 +146,16 @@ class Site:
             return ""
         here = posixpath.dirname(page)
         lines = [f"**{name} ({len(pages)}):** " + " · ".join(
-            f"[{term(p, self.text[p])}]({posixpath.relpath(p, here)})" for p in pages) for name, pages in groups]
+            f"[{shown(term(p, self.text[p]))}]({posixpath.relpath(p, here)})" for p in pages) for name, pages in groups]
         count = "1 page that links" if total == 1 else f"{total} pages that link"
-        return (f"<details>\n\n<summary>Backlinks: {count} to {term(page, self.text[page])}</summary>\n\n"
+        return (f"<details>\n\n<summary>Backlinks: {count} to {term(page, self.text[page]).replace('<', '&lt;')}</summary>\n\n"
                 + "\n\n".join(lines) + "\n\n</details>")
 
     def problems(self, page):
         """What is wrong with this page's Backlinks. Spacing that GitBook changes when it saves a page is not a problem."""
         text, fix = self.text[page], f"run: python3 scripts/backlinks.py {page}"
         start, end = related(text)
-        part, expected = text[start:end], self.expected(page)
+        part, expected = masked(text)[start:end], self.expected(page)
         if not START.search(part) and "<summary>" not in part and not re.search(r"</?details\b", part, re.I):
             return [f"{page}: add its Backlinks; {fix}"] if expected else []
         tags = [len(re.findall(tag, part, re.I)) for tag in (r"<details\b", r"</details>", r"<summary>", r"</summary>")]
@@ -156,6 +177,13 @@ class Site:
                              f"as in \"**Typography (3):**\"; {fix}")
             elif int(head[2]) != len(paths):
                 fails.append(f"{page}: its Backlinks say {head[1]} ({head[2]}), and that line lists {len(paths)}; {fix}")
+            rest = head[3] if head else line
+            if LINK.sub("", rest).replace("·", "").strip() or len(LINK.findall(rest)) != len(paths):
+                fails.append(f"{page}: a line in its Backlinks holds something that is not a link to an entry; {fix}")
+            for name, link in LINK.findall(rest):
+                p = next((path for _, path in links_in(page, f"[x]({link})")), None)
+                if p in self.text and plain(name) != plain(term(p, self.text[p])):
+                    fails.append(f"{page}: its Backlinks call {p} {plain(name)!r}, and that page calls itself {term(p, self.text[p])!r}; {fix}")
             listed += paths
         wanted = {p for _, pages in expected for p in pages}
         for p in sorted(wanted - set(listed)):
@@ -164,9 +192,9 @@ class Site:
             fails.append(f"{page}: take {p} out of its Backlinks, because that page does not link here; {fix}")
         for p in sorted({p for p in listed if listed.count(p) > 1}):
             fails.append(f"{page}: its Backlinks list {p} more than once; {fix}")
-        total = re.match(r"Backlinks: (\d+) pages? that links? to \S", m[1])
-        if not total:
-            fails.append(f"{page}: the summary of its Backlinks should read \"Backlinks: {len(wanted)} pages that link to ...\"; {fix}")
+        total = re.match(r"Backlinks: (\d+) pages? that links? to (.+)", m[1].replace("&#x20;", " "), re.S)
+        if not total or plain(total[2]) != plain(term(page, text)):
+            fails.append(f"{page}: the summary of its Backlinks should read \"Backlinks: {len(wanted)} pages that link to {term(page, text)}\"; {fix}")
         elif int(total[1]) != len(set(listed)):
             fails.append(f"{page}: its Backlinks say {total[1]} pages, and list {len(set(listed))}; {fix}")
         return fails
@@ -187,7 +215,7 @@ class Site:
         if not is_newer(text):
             return None, "its related terms are still one line. Write the groups first; see maintainer-docs/entry-templates/every-page.md"
         old = block_span(text)
-        part = text[slice(*span)]
+        part = masked(text)[slice(*span)]
         tags = [len(re.findall(tag, part, re.I)) for tag in (r"<details\b", r"</details>")]
         if tags != ([1, 1] if old else [0, 0]):
             return None, "its <details> block is not whole. Repair or delete it by hand first"
@@ -200,18 +228,21 @@ class Site:
 
 
 def load():
-    """(the site, the pages that have the newer shape)"""
+    """(the site, the pages that have the newer shape, the pages with Windows line endings)"""
     files = list_files()
-    entries = {}
+    entries, windows = {}, set()
     for p in sorted(files):
         if p.split("/")[0].endswith("terms") and p.endswith(".md") and posixpath.basename(p) != "README.md":
             with open(p, encoding="utf-8", newline="") as f:
-                entries[p] = f.read()
+                text = f.read()
+            if "\r\n" in text:
+                windows.add(p)
+            entries[p] = text.replace("\r\n", "\n")
     if not entries or "SUMMARY.md" not in files:
         sys.exit("no entries found: run this from the repo root")
     with open("SUMMARY.md", encoding="utf-8") as f:
         site = Site(entries, f.read())
-    return site, [p for p in entries if is_newer(entries[p])]
+    return site, [p for p in entries if is_newer(entries[p])], windows
 
 
 def main():
@@ -224,7 +255,7 @@ def main():
         parser.error("give pages or --all, not both")
     if not args.pages and not args.all and not args.check:
         parser.error("name the pages to write, or use --all, or --check to change nothing")
-    site, newer = load()
+    site, newer, windows = load()
     pages = [posixpath.normpath(p.replace(os.sep, "/")) for p in args.pages] or newer
     for p in pages:
         if p not in site.text:
@@ -241,7 +272,7 @@ def main():
         if why:
             fails.append(f"{p}: not changed, because {why}")
         elif new != site.text[p]:
-            with open(p, "w", encoding="utf-8", newline="") as f:
+            with open(p, "w", encoding="utf-8", newline="\r\n" if p in windows else "\n") as f:
                 f.write(new)
             changed += 1
             print(f"{printable(p)}: Backlinks written")

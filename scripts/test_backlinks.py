@@ -81,7 +81,7 @@ def run(files, *command):
     with tempfile.TemporaryDirectory() as d:
         for path, text in files.items():
             os.makedirs(os.path.dirname(f"{d}/{path}") or d, exist_ok=True)
-            with open(f"{d}/{path}", "w", encoding="utf-8") as f:
+            with open(f"{d}/{path}", "w", encoding="utf-8", newline="") as f:
                 f.write(text)
         subprocess.run(["git", "init", "-q", d], check=True)
         here, out, code, argv = os.getcwd(), io.StringIO(), 0, sys.argv
@@ -97,7 +97,7 @@ def run(files, *command):
                         print(code)
             after = {}
             for path in files:
-                with open(path, encoding="utf-8") as f:
+                with open(path, encoding="utf-8", newline="") as f:
                     after[path] = f.read()
         finally:
             sys.argv = argv
@@ -121,6 +121,10 @@ BAD = [
     ("the total is wrong", change("Backlinks: 3 pages", "Backlinks: 4 pages"), "say 4 pages, and list 3"),
     ("a section's count is wrong", change("**Type (1):**", "**Type (2):**"), "say Type (2), and that line lists 1"),
     ("a line without a section", change("**Type (1):** ", ""), "does not start with a section and a count"),
+    ("typed text beside a link", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) · Typed"), "not a link to an entry"),
+    ("a link to another site", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Mark](mark.md) · [Noto](https://noto.test)"), "not a link to an entry"),
+    ("a wrong name", change("**Scripts (1):** [Mark](mark.md)", "**Scripts (1):** [Glyph](mark.md)"), "calls itself 'Mark'"),
+    ("a wrong name in the summary", change("that link to Script<", "that link to Font<"), "should read"),
     ("the block is never closed", change("</details>", ""), "not whole"),
     ("the block is never opened", change("<details>\n", ""), "not whole"),
     ("the summary is never closed", change("</summary>", ""), "not whole"),
@@ -134,6 +138,10 @@ BAD = [
      f"add {L} to its Backlinks"),
     ("an older page with a missing link back", change("[Script](script.md) · ", "", M), f"{M}: add {S} to"),
 ]
+
+
+def bad(name):
+    return next(files for title, files, _ in BAD if title == name)
 
 
 class Backlinks(unittest.TestCase):
@@ -174,7 +182,7 @@ class Backlinks(unittest.TestCase):
         self.assertIn(f"{M}: take {S} out of its Backlinks", out)
 
     def test_write_repairs_only_the_block(self):
-        for name, files, _ in BAD[:6] + [BAD[12]]:
+        for name, files, _ in [b for b in BAD if "whole" not in b[2] and "last in" not in b[2] and "group" not in b[2] and b[0].startswith(("a page", "the total", "a section", "a line", "typed", "a link to", "a wrong", "groups"))]:
             with self.subTest(name):
                 code, out, after = run(files, backlinks, S)
                 self.assertEqual((code, after[S]), (0, site()[S]), out)
@@ -188,8 +196,8 @@ class Backlinks(unittest.TestCase):
     def test_write_refuses(self):
         for name, files, page, words in [
             ("an older page", site(), M, "still one line"),
-            ("a broken block", BAD[6][1], S, "not whole"),
-            ("text after the block", BAD[11][1], S, "text after its Backlinks"),
+            ("a broken block", bad("the block is never closed"), S, "not whole"),
+            ("text after the block", bad("text after the block"), S, "text after its Backlinks"),
             ("a page that is not an entry", site(), "README.md", "not an entry"),
         ]:
             with self.subTest(name):
@@ -201,6 +209,33 @@ class Backlinks(unittest.TestCase):
     def test_spacing_from_gitbook_passes(self):
         files = change("**Type (1):** [Kerning](../../design-terms/type/kerning.md)", "**Type (1):** [Kerning](../../design-terms/type/kerning.md)&#x20;")
         self.assertEqual(run(files, check_glossary)[0], 0)
+
+    def test_windows_line_endings(self):
+        good = {p: t.replace("\n", "\r\n") for p, t in site().items()}
+        code, out, _ = run(good, backlinks, "--check")
+        self.assertEqual((code, "1 pages checked, 0 problems" in out), (0, True), out)
+        files = {p: t.replace("\n", "\r\n") for p, t in bad("a page is missing").items()}
+        self.assertEqual(run(files, backlinks, "--check")[0], 1)
+        code, out, after = run(files, backlinks, S)
+        self.assertEqual((code, after), (0, good), out)
+
+    def test_a_sample_in_a_code_block_is_left_alone(self):
+        sample = "```markdown\n### Related terms and mentions\n\n" + GROUPS + "\n\n### Sources\n```"
+        files = change("A script has a [mark](mark.md).", "A script has a [mark](mark.md).\n\n" + sample)
+        self.assertEqual(run(files, backlinks, "--check")[0], 0)
+        stale = {**files, S: files[S].replace("Backlinks: 3", "Backlinks: 7")}
+        self.assertEqual(run(stale, check_glossary)[0], 1)
+        self.assertEqual(run(stale, backlinks, S)[2], files)
+
+    def test_hard_names(self):
+        for name, term in [("'It''s [a] <b> mark'", "It's [a] <b> mark"), ('"M\\u00e1rk"', "M\u00e1rk"), ("Mark # a note", "Mark"), ("ꠍꠤꠟꠐꠤ", "ꠍꠤꠟꠐꠤ")]:
+            for page in (M, S):
+                files = site()
+                files[page] = files[page].replace(f"term: {'Mark' if page == M else 'Script'}", f"term: {name}")
+                after = run(files, backlinks, S)[2]
+                code, out, _ = run(after, check_glossary)
+                self.assertEqual(code, 0, (name, page, out))
+                self.assertEqual(backlinks.term(page, after[page]), term)
 
     def test_renamed_section_is_only_a_note(self):
         files = site()

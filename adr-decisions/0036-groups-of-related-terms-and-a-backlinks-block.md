@@ -25,7 +25,7 @@ A person or an agent who has read the pages writes the groups, because a label i
 `scripts/backlinks.py` writes the block, and only the block.
 It takes the sections, with their names and their order, from `SUMMARY.md`, and puts the page's own section first.
 
-`scripts/check_glossary.py` checks each page that has the block: it is whole, it lists every page that links here and no other, and its counts are right.
+`scripts/check_glossary.py` checks each page that has the block: it is whole, it lists every page that links here and nothing else, and its names and counts are right.
 A term that the page's text links has to be in a group, a table or the Backlinks.
 A section that was renamed gives a note and does not fail, so that a change in the sidebar never blocks somebody else's pull request.
 
