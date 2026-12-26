@@ -7,7 +7,7 @@ aliases:
   - mother-tongue speakers
 level: foundational
 depth: deep
-summary: "The L1 speakers of a language are the people who learned it as a first language, usually in early childhood, and still understand it."
+summary: "The L1 speakers of a language are the people who learned it as a first language, usually in early childhood."
 related:
   - l2-speakers
   - language
@@ -38,7 +38,7 @@ tags:
 
 ## Definition
 
-The L1 speakers of a language are the people who learned it as a first language, usually in early childhood, and still understand it.<sup>1</sup>
+The L1 speakers of a language are the people who learned it as a first language, usually in early childhood.<sup>1</sup>
 
 L1 is short for "first language". Mother tongue and native language are other names for it. For example, someone raised speaking Spanish at home is an L1 speaker of Spanish, whatever other [languages](language.md) they learn later. A first language can also be a [sign language](sign-language.md).
 
@@ -46,11 +46,11 @@ A person can have more than one L1. Statistics Canada, for example, counts two o
 
 ### Why it matters in design systems
 
-You meet L1 in two places, in the speaker count of a report and in a question on a form. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages. It affects:
+You meet the term L1, which is short for first language, in two places: in the speaker count of a report and in a question on a form. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages. It affects:
 
 * **Speaker counts in research.** "Number of speakers" has no clear meaning until you know who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse.
 * **Form fields that ask about language.** A field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field [component](../../design-terms/component.md).
-* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup> How the lines are set matters as well, and [Readability](../../design-terms/typography/readability.md) explains that part.
+* **The wording of your text.** L1 speakers have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup> The length of the lines and the space between them matter as well, and [Readability](../../design-terms/typography/readability.md) explains that part.
 
 ### Do and don't
 

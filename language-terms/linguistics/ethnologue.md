@@ -55,7 +55,7 @@ Ethnologue is most useful at the start of a project, when a team is deciding whi
 * **The list of languages you support.** Speaker numbers help you compare languages, but they measure different things. [L1 speakers](l1-speakers.md) learned the language first, as children, and [L2 speakers](l2-speakers.md) learned it later. Check which group a number counts before you use it.
 * **The language code.** Two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> That way you catch a wrong code before it is in your product. The code for a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter.
 * **Reports and documentation.** Editions change every year. In your [documentation](../../design-terms/design-systems/documentation.md), write the edition and the year beside every number, and say whether it counts L1 speakers, L2 speakers or both.
-* **The budget for research.** Some of the information may need a paid subscription. In October 2019, SIL announced that people without one would see only limited information on each page.<sup>5</sup> Check what is free today before you plan around it.
+* **The budget for research.** Some of the information may need a paid subscription. In October 2019, SIL, which publishes Ethnologue, announced that people without one would see only limited information on each page.<sup>5</sup> Check what is free today before you plan around it.
 
 ### Do and don't
 
