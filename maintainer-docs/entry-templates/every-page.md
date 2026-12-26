@@ -209,11 +209,11 @@ It is closed, and last in Related terms and mentions. A page that nothing links 
 [How to convert a cluster](../convert-a-cluster.md) has the steps. Pages are converted one cluster at a time, and all three shapes pass the checks. Never mix them on one page, and never convert a page in passing.
 
 - **Groups that are always visible,** each a bullet with a bold label and no reasons, then "This page is part of ...", and a Backlinks block. The pages in Language & linguistics have it.
-- **One A to Z line** with every term, joined by " · ", with the section's landing page last. All other pages have it.
+- **One A to Z line** with every term, joined by " · ", with the section's landing page last. All other pages that are not converted yet have it.
 
 Both use the headings `### Also called`, `### Further reading` and `### Sources`.
 
-On the pages in Writing systems & scripts, which Sam wrote, nothing changes until she has seen it, links included. The Backlinks of a converted page are the exception. Thai script and Diacritic have the References layout, so that she can see it there first.
+The text on the pages in Writing systems & scripts is Sam's own writing. Agents add only the part below the `***`. They may correct a fact that a primary source shows to be wrong, with the source, and tell her afterwards.
 
 ## State of the shared parts
 
@@ -221,5 +221,5 @@ On the pages in Writing systems & scripts, which Sam wrote, nothing changes unti
 | --- | --- |
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
 | Last changed | 2026-12-26: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks |
-| Converted on 2026-12-26 | Line height, and Thai script and Diacritic as examples. To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
+| Converted on 2026-12-26 | Line height, and all 60 pages in Writing systems & scripts. To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
