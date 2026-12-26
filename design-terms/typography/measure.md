@@ -57,7 +57,7 @@ Here is a sentence of 78 characters, counting spaces.
 
 > Large text that's as dependable as your morning coffee, balanced and readable.
 
-Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. That is inside the 45 to 90 range and under the 80 in the accessibility requirement. A sentence of a known length works as a ruler in any tool, with no character counter needed. Set it in the font and the size you use, because another font makes the same sentence wider or narrower.
+Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. That is inside the 45 to 90 range and under the 80 in the accessibility requirement. A sentence of a known length works as a ruler in any tool, with no character counter needed. Set it in the font and the size you use, in the heaviest weight that your paragraphs use, because another font makes the same sentence wider or narrower.
 
 ### Do and don't
 
@@ -65,14 +65,14 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 | --- | --- |
 | Give paragraphs a maximum width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Put that limit on a whole page or column, on headings or on code. |
 | Save the width in `rem`, a unit that follows the text size a reader has set in the browser.<sup>15</sup> | Save it in pixels. When a reader makes the text larger, fewer characters fit. A line that held about 66 characters at 12px holds about 50 at 16px.<sup>16</sup> |
-| Give longer lines more space between them, so that the eye finds the next line.<sup>17</sup> | Make a column wider and keep the old line height. |
-| Set a limit for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>18</sup> Treat that as the outer limit. | Count in English and use the number for every language. |
+| Longer lines usually need more space between them, so that the eye finds the next line.<sup>17</sup> | Make a column wider and keep the old line height without looking at the text again. |
+| Set a limit for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>18</sup> Treat that as the outer limit. | Count in English and use the number for every script. |
 
 ### Common mistake
 
 **Letting the container decide.** Text that fills its container looks fine on a phone. On a wide screen the same paragraph runs far past every number in the table above, and nothing looks broken, so nobody fixes it. Overly long lines are a common problem and an easy one to correct.<sup>19</sup> Give the text a maximum width of its own.
 
-**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>20</sup> Most letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters. We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026). For a line of about 80 characters, one CSS specialist suggests about `60ch`.<sup>21</sup>
+**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>20</sup> Most letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>21</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026). So measure your width with the sentence, and save the result in `rem`.
 
 Chinese, Japanese and Korean text is different, because its characters are about the same width. The CSS unit `ic` stands for the typical width of one of them.<sup>22</sup>
 
@@ -109,5 +109,5 @@ Chinese, Japanese and Korean text is different, because its characters are about
 18. "Lines should not exceed 80 characters or glyphs (40 if CJK)" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
 19. "Overly long lines are a common problem, but they're easy to correct" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
 20. The ch unit is "measured as the used advance measure of the “0” (ZERO, U+0030) glyph in the font used to render it" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
-21. "if you want an 80-character column width and you’re going to use ch to size it, aim for about 60ch" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
+21. "despite what the letters ch might imply, ch units are not “character” units" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
 22. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)

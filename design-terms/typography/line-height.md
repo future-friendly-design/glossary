@@ -70,7 +70,7 @@ For scripts with tall marks, start higher than you would for English. Google's [
 
 **Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off.<sup>12</sup> Check these, in this order:
 
-1. **The line height.** Raise it for the language. In CSS, `:lang(th) { line-height: 1.69; }` does this for Thai, wherever the page says that the text is in Thai.<sup>13</sup>
+1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is marked as Thai.<sup>13</sup> Another rule on the same text can override it, so check the result. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
 2. **The box.** Give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.
 3. **[Vertical trim](vertical-trim.md).** Turn it off, or leave room for the marks outside the box.
 4. **The font.** If the marks are cut off in one app and not in another, the [limits stored in the font](../../programming-terms/fonts/ascent-and-descent.md) may be the cause.
@@ -81,7 +81,7 @@ For scripts with tall marks, start higher than you would for English. Google's [
 
 **Work out a percentage, so that you never need a fixed number of pixels.** This is how Future Friendly UI, Sam Gordashko's design system, does it for these [kinds of text](../design-systems/text-style.md). First choose the line height in pixels. Then save it as a percentage in Figma, and as a number with no unit in the token and the code.
 
-These values were worked out for text in the Latin script. For a script with taller marks, start from the higher numbers above. The token and the code can change the number for a language. A percentage typed into a Figma text style stays the same in every theme.
+These values do not cover text with taller marks, such as Vietnamese, Thai or Arabic. For those, see the higher numbers under "Why it matters in design systems", and test with real words.
 
 | Kind of text | How the line height is chosen | Example | In Figma | Why |
 | --- | --- | --- | --- | --- |
@@ -89,7 +89,7 @@ These values were worked out for text in the Latin script. For a script with tal
 | `body`, in the interface | About 1.33 times the font size, rounded up to an even pixel | 16px text, 22px line | `137.5%` | Short text, such as a note or a message, reads well with less space |
 | `body`, for long reading | 1.5 times the font size | 16px text, 24px line | `150%` | An article may need more space between lines |
 | `statement`, a heading | Font size plus 8px, and at least 120% of the font size | 24px text, 32px line | `133.34%` | Below 120%, accents can touch the line above |
-| `display`, very large text | At least 120% of the font size, and usually more if the font's accents need it | 88px text, 110px line | `125%` | Accents reach high, and large headlines go onto a second line on small screens |
+| `display`, very large text | At least 120% of the font size, and more if the font's accents need it | 88px text, 110px line | `125%` | Accents reach high, and large headlines go onto a second line on small screens |
 
 To work out your own:
 
