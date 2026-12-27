@@ -12,7 +12,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Design systems and what they are made of
 
-Design system is the parent of every term in this section. Components are one of the systems inside it, and design tokens, another one, have [a section of their own](../design-tokens/).
+Design system is the parent of every term in this section except CSS, the code that styles web pages. Components are one of the systems inside it, and design tokens, another one, have [a section of their own](../design-tokens/).
 
 [**Design system**](../design-system.md)
 
