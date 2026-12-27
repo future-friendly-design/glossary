@@ -116,7 +116,7 @@ To try this in your own system, start here.
 
 * [Composite token](design-tokens/composite-token.md): one token with several values that belong together, such as the font, size and line height of a heading. People choose one name and get them all, so nobody forgets a part
 * [Design Tokens Community Group](design-tokens/design-tokens-community-group.md): the group that writes the shared format for token files. The format says how to write a token and refuses a few characters in names, and it leaves your tiers to you
-* [Token description](design-tokens/token-description.md): an optional note on how to use a token. A note that says "dark grey" is wrong as soon as a theme changes the colour
+* [Token description](design-tokens/token-description.md): an optional note on how to use a token. A note that says "dark grey" can be wrong when a theme changes the colour
 * [Token name](design-tokens/token-name.md): the ID of the decision. Code asks for a token by its name, so a new name can break the code that uses it
 * [Token type](design-tokens/token-type.md): says what kind of value a token holds, such as a colour or a size. With the wrong type, a tool can offer the token in the wrong places
 * [Token value](design-tokens/token-value.md): the answer itself, such as the exact colour. When only the value changes, everything that asks for the token by name can follow
@@ -143,11 +143,11 @@ To try this in your own system, start here.
 <summary>To support another brand, theme or language: which values change while the names stay? (6)</summary>
 
 * [Brand](design-tokens/brand.md): one kind of theme. It is often more than one colour, because greys, typefaces and corners can change with the brand
-* [Language](../language-terms/linguistics/language.md): some languages need another typeface or line height. When a team saves both in tokens, a theme can change them for each language
-* [Line height](typography/line-height.md): when it is saved as a token with no unit, such as `1.5`, it still follows the font size after a theme raises it
+* [Language](../language-terms/linguistics/language.md): for some languages, a team chooses another typeface or line height. When it saves both in tokens, a theme can change them for each language
+* [Line height](typography/line-height.md): when it is saved as a token with no unit, such as `1.5`, it still follows the font size in code after a theme raises it. In Figma, check the value that arrives, because a tool can turn it into pixels
 * [Theme](theme.md): the styling decisions for one context, such as a brand or dark mode. It gives the same token another value, so the token's name has to be the same in every theme
 * [Theme dimension](design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. With separate switches, a team can add a brand and does not have to make a new theme for every mix
-* [Typeface](../programming-terms/fonts/typeface.md): the design of the letters and marks. A token named for a role, such as `font-family-body`, can hold another typeface for another script
+* [Typeface](../programming-terms/fonts/typeface.md): the design of symbols and marks. A token named for a role, such as `font-family-body`, can hold another typeface for another script
 
 </details>
 
@@ -166,7 +166,7 @@ To try this in your own system, start here.
 <summary>To turn tokens into code: what changes on the way? (6)</summary>
 
 * [Component](component.md): a part you reuse, such as a button. When its code uses tokens, a new value can reach it and nobody has to edit the button
-* [CSS](../programming-terms/css.md): the code that styles web pages. When a CSS rule uses the token's name, a new value can reach the page after somebody makes the CSS again and publishes the site
+* [CSS](../programming-terms/css.md): the code that styles web pages. When a CSS rule uses the token's name, a new value can reach the page after the CSS is made again and the site is published
 * [Handoff](design-systems/handoff.md): when a design goes to the people who build it. A shared token name saves them from measuring a picture or copying a colour code
 * [Platform](design-systems/platform.md): an environment that apps are built for, such as Android or iOS. Each one can need the same token in its own kind of code
 * [Style Dictionary](design-tokens/style-dictionary.md): a tool engineers use to turn tokens into code for each platform. It can change a token's name on the way, so ask to see one token at both ends

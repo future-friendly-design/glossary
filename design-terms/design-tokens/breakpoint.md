@@ -114,7 +114,7 @@ Your product may need more than two. To find out, try this.
 * [Decision token](decision-token.md): named for how a value is meant to be used. A heading can use the same name on a phone and a laptop, and get another size at the breakpoint
 * [Density](density.md): how tight or roomy the spacing in an interface is. It is about how much somebody wants to see, and not about the size of the screen
 * [Spacing](spacing.md): the empty space between things and inside them. It changes with the screen in some systems and not in others, so agree on it with your developers
-* [Text style](../design-systems/text-style.md): a saved set of choices for text. Large headings can shrink on a phone, while the text people read and the label on a button stay the same size
+* [Text style](../design-systems/text-style.md): a saved set of choices for text. Large headings can shrink on a phone, while the text people read and the label on a button can stay the same size
 
 </details>
 
@@ -124,7 +124,7 @@ Your product may need more than two. To find out, try this.
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. The design file and the CSS need the same width, so write the number down and give it to the developers
 * [Design system](../design-system.md): holds one list of breakpoints for everybody. If a design switches at 767 pixels and the code at 640, people on the screens in between see a layout nobody planned
-* [Figma variable](../figma-variable.md): a named value in Figma. It can hold one text size for mobile and another for desktop
+* [Figma variable](../figma-variable.md): a named value in Figma. It can hold one text size for mobile and another for desktop, if your Figma plan has modes
 * [Mode](../design-systems/mode.md): one of the sets of values you can switch between. People can choose light or dark, and at a breakpoint the code switches by itself when the width changes
 * [Platform](../design-systems/platform.md): an environment that apps are built for, such as Android or iOS. Android measures widths in `dp` and not in pixels, so write the unit in your list of breakpoints
 * [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. Screen size can be a switch too, and then it can mix with every brand

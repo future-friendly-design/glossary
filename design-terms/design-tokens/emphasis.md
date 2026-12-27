@@ -130,9 +130,9 @@ When you choose your own levels, try this.
 
 <summary>To show emphasis in text: does it work in every language? (4)</summary>
 
-* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation that software makes when there is no italic font. If emphasis means italics, check that every font has them
+* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation that software makes when there is no italic font. If emphasis means italics, check that every typeface has an italic font, and that the product loads it
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. If the product has no semibold font, semibold and bold text can look the same
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols and marks used to write a language. Not every script has italics, so ask people who read it how they show emphasis
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols, marks and rules used to write one or more languages. Not every script has italics, so ask people who read it how they show emphasis
 * [Text style](../design-systems/text-style.md): a saved set of choices for text. Two styles of the same size can differ only in emphasis, and use the same words as your buttons
 
 </details>

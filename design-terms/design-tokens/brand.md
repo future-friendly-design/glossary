@@ -145,7 +145,7 @@ When you set up your own brands, try this.
 * [Colour ramp](colour-ramp.md): one colour in steps, for jobs such as backgrounds, borders and text. Check the greys too, because a new brand that still has the old greys can look like the old brand
 * [Density](density.md): how tight or roomy the spacing in an interface is. A team can make it part of the brand, or give it a separate switch that works with every brand
 * [Spacing](spacing.md): the empty space between things and inside them. All your brands may share it, because some differ only in colour and typeface
-* [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. A brand's typeface covers the scripts it was drawn for, so Thai or Arabic text may need another one
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of symbols and marks. A brand's typeface covers the scripts it was drawn for, so Thai or Arabic text may need another one
 * [Typography](../../terms/typography.md): every choice about how text looks. A brand can bring a typeface and a choice of weights, such as regular and bold
 
 </details>

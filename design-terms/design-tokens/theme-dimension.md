@@ -120,7 +120,7 @@ When you plan your own switches, try this.
 
 * [Line height](../typography/line-height.md): how much space each line of text takes up. Before you build a density switch, ask if it changes with density, because people on one team can disagree
 * [Spacing](spacing.md): the empty space between things and inside them. Density and screen size can both change it, so decide which switch controls which spaces
-* [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. A brand and a language can both ask for one, so decide which switch has the last word
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of symbols and marks. A team can choose one for a brand and another for a language, so decide which switch has the last word
 * [White-label](white-label.md): a design system that could work for any brand. The word can also be the name of one brand theme, as in Future Friendly UI, so check which one people mean
 
 </details>
