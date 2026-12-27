@@ -201,7 +201,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 30 pages that link to Han characters script</summary>
+<summary>Backlinks: 26 pages that link to Han characters script</summary>
 
 **Writing systems & script terms (9):** [CJK](cjk.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](writing-system.md)
 

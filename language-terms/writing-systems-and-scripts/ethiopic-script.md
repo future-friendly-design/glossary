@@ -201,7 +201,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Ethiopic script</summary>
+<summary>Backlinks: 14 pages that link to Ethiopic script</summary>
 
 **Writing systems & script terms (1):** [Abugida](abugida.md)
 

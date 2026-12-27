@@ -197,7 +197,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Thai script</summary>
+<summary>Backlinks: 25 pages that link to Thai script</summary>
 
 **Writing systems & script terms (4):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Mark](mark.md) · [Script rules](script-rules.md)
 

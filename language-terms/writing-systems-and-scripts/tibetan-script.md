@@ -193,7 +193,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Tibetan script</summary>
+<summary>Backlinks: 14 pages that link to Tibetan script</summary>
 
 **Writing systems & script terms (6):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Tsheg](tsheg.md)
 

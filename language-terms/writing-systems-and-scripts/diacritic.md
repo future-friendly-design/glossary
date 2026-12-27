@@ -99,7 +99,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <details>
 
-<summary>Backlinks: 31 pages that link to Diacritic</summary>
+<summary>Backlinks: 30 pages that link to Diacritic</summary>
 
 **Writing systems & script terms (12):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Harakat](harakat.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Punctuation mark](punctuation-mark.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md)
 

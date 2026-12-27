@@ -119,7 +119,7 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <details>
 
-<summary>Backlinks: 12 pages that link to x-height</summary>
+<summary>Backlinks: 11 pages that link to x-height</summary>
 
 **Typography (6):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Legibility](legibility.md) · [Small caps](small-caps.md)
 

@@ -111,7 +111,7 @@ When you plan support for a language, treat the day its script enters Unicode as
 
 <details>
 
-<summary>Backlinks: 10 pages that link to SILICON</summary>
+<summary>Backlinks: 8 pages that link to SILICON</summary>
 
 **Language & linguistic terms (2):** [Endangered language](endangered-language.md) · [Language](language.md)
 

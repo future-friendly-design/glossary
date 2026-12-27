@@ -126,7 +126,7 @@ A test string for another script has to be written with somebody who reads that 
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Legibility</summary>
+<summary>Backlinks: 10 pages that link to Legibility</summary>
 
 **Typography (4):** [Figure styles](figure-styles.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [x-height](x-height.md)
 

@@ -142,7 +142,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 <details>
 
-<summary>Backlinks: 60 pages that link to Font coverage</summary>
+<summary>Backlinks: 57 pages that link to Font coverage</summary>
 
 **Font terms (10):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
@@ -154,7 +154,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 **Text shaping & layout terms (3):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (4):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Full-width](../text-in-software/full-width.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Character encoding](../text-in-software/character-encoding.md)
 
 </details>
 

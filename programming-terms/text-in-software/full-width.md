@@ -106,7 +106,7 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Full-width</summary>
+<summary>Backlinks: 7 pages that link to Full-width</summary>
 
 **Text encoding & character terms (1):** [Normalization](normalization.md)
 
@@ -114,7 +114,7 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 
 **Typography (1):** [Figure styles](../../design-terms/typography/figure-styles.md)
 
-**Font terms (3):** [Font coverage](../fonts/font-coverage.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md)
+**Font terms (2):** [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md)
 
 </details>
 

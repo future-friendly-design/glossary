@@ -130,7 +130,7 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Kerning</summary>
+<summary>Backlinks: 21 pages that link to Kerning</summary>
 
 **Typography (2):** [Letter spacing](letter-spacing.md) · [Tracking](tracking.md)
 

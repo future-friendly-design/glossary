@@ -149,7 +149,7 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>Backlinks: 38 pages that link to Typography</summary>
+<summary>Backlinks: 37 pages that link to Typography</summary>
 
 **Writing systems & script terms (9):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md)
 

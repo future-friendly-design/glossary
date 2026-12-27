@@ -97,7 +97,7 @@ It's important to remember that supporting another [language](../linguistics/lan
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Reph</summary>
+<summary>Backlinks: 8 pages that link to Reph</summary>
 
 **Writing systems & script terms (4):** [Conjunct](conjunct.md) · [Matra](matra.md) · [Script rules](script-rules.md) · [Virama](virama.md)
 

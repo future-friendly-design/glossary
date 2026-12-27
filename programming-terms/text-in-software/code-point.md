@@ -85,13 +85,13 @@ Two things surprise people. Not every code point is assigned to a character,<sup
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Code point</summary>
+<summary>Backlinks: 21 pages that link to Code point</summary>
 
 **Text encoding & character terms (11):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-8](utf-8.md)
 
 **Writing systems & script terms (7):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md)
 
-**Font terms (2):** [Font](../fonts/font.md) · [Glyph](../fonts/glyph.md)
+**Font terms (1):** [Glyph](../fonts/glyph.md)
 
 **Internationalization & localization terms (1):** [Truncation](../internationalization-and-localization/truncation.md)
 

@@ -106,7 +106,7 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Leading</summary>
+<summary>Backlinks: 12 pages that link to Leading</summary>
 
 **Typography (5):** [Baseline](baseline.md) · [Line height](line-height.md) · [Readability](readability.md) · [Tracking](tracking.md) · [Vertical trim](vertical-trim.md)
 

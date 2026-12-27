@@ -106,7 +106,7 @@ Many font files also store a top and a bottom limit for Windows, and some Window
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Ascent and descent</summary>
+<summary>Backlinks: 9 pages that link to Ascent and descent</summary>
 
 **Font terms (3):** [Fallback font](fallback-font.md) · [Font](font.md) · [Typeface](typeface.md)
 

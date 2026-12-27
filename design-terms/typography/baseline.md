@@ -135,7 +135,7 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Baseline</summary>
+<summary>Backlinks: 18 pages that link to Baseline</summary>
 
 **Typography (7):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 

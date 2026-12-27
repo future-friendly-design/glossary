@@ -88,7 +88,7 @@ Unicode is developed and maintained by the Unicode Consortium.<sup>5</sup> The p
 
 <details>
 
-<summary>Backlinks: 73 pages that link to Unicode</summary>
+<summary>Backlinks: 72 pages that link to Unicode</summary>
 
 **Text encoding & character terms (18):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
 
@@ -98,7 +98,7 @@ Unicode is developed and maintained by the Unicode Consortium.<sup>5</sup> The p
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (7):** [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [Noto fonts](../fonts/noto-fonts.md) · [OpenType](../fonts/opentype.md) · [SIL fonts](../fonts/sil.md) · [Tofu](../fonts/tofu.md)
+**Font terms (6):** [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [Noto fonts](../fonts/noto-fonts.md) · [OpenType](../fonts/opentype.md) · [SIL fonts](../fonts/sil.md)
 
 **Internationalization & localization terms (6):** [Case mapping](../internationalization-and-localization/case-mapping.md) · [CLDR](../internationalization-and-localization/cldr.md) · [ICU](../internationalization-and-localization/icu.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Keyboard layout](../internationalization-and-localization/keyboard-layout.md) · [Truncation](../internationalization-and-localization/truncation.md)
 

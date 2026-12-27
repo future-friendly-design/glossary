@@ -192,7 +192,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Canadian Aboriginal Syllabics script</summary>
+<summary>Backlinks: 13 pages that link to Canadian Aboriginal Syllabics script</summary>
 
 **Writing systems & script terms (2):** [Featural script](featural-alphabet.md) · [Syllabary](syllabary.md)
 

@@ -81,13 +81,11 @@ The Unicode Consortium was founded in 1988 and incorporated in 1991.<sup>5</sup>
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Unicode Standard</summary>
+<summary>Backlinks: 8 pages that link to Unicode Standard</summary>
 
 **Text encoding & character terms (3):** [Code point](code-point.md) · [Grapheme cluster](grapheme-cluster.md) · [Unicode](unicode.md)
 
 **Writing systems & script terms (3):** [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md)
-
-**Font terms (4):** [Font](../fonts/font.md) · [Glyph](../fonts/glyph.md) · [Noto fonts](../fonts/noto-fonts.md) · [SIL fonts](../fonts/sil.md)
 
 **Internationalization & localization terms (1):** [Collation](../internationalization-and-localization/collation.md)
 

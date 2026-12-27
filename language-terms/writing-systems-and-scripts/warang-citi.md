@@ -188,7 +188,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Warang Citi script</summary>
+<summary>Backlinks: 12 pages that link to Warang Citi script</summary>
 
 **Writing systems & script terms (3):** [Alphabet](alphabet.md) · [Ol Chiki script](ol-chiki.md) · [Wancho script](wancho-script.md)
 

@@ -81,7 +81,7 @@ Keep grapheme, [glyph](../fonts/glyph.md), and [code point](code-point.md) disti
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Grapheme</summary>
+<summary>Backlinks: 5 pages that link to Grapheme</summary>
 
 **Text encoding & character terms (1):** [Grapheme cluster](grapheme-cluster.md)
 
@@ -90,8 +90,6 @@ Keep grapheme, [glyph](../fonts/glyph.md), and [code point](code-point.md) disti
 **Language & linguistic terms (1):** [Phoneme](../../language-terms/linguistics/phoneme.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
-
-**Font terms (1):** [Glyph](../fonts/glyph.md)
 
 </details>
 

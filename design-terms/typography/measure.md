@@ -128,7 +128,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Measure</summary>
+<summary>Backlinks: 7 pages that link to Measure</summary>
 
 **Typography (3):** [Legibility](legibility.md) · [Line height](line-height.md) · [Readability](readability.md)
 

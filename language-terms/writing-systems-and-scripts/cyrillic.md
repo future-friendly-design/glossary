@@ -179,7 +179,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Cyrillic script</summary>
+<summary>Backlinks: 23 pages that link to Cyrillic script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Greek script](greek-script.md) · [Latin script](latin-script.md) · [Mongolian script (traditional)](mongolian-script.md) · [Orthography](orthography.md) · [Text direction](text-direction.md)
 

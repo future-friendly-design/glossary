@@ -103,11 +103,11 @@ For type and product work the defining consequence is scale. A logographic scrip
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Logographic</summary>
+<summary>Backlinks: 9 pages that link to Logographic</summary>
 
 **Writing systems & script terms (8):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Logosyllabary](logosyllabary.md) · [Pictographic](pictographic.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Symbol](symbol.md)
 
-**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md)
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 </details>
 

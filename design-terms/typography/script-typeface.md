@@ -118,7 +118,7 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Script (typeface)</summary>
+<summary>Backlinks: 5 pages that link to Script (typeface)</summary>
 
 **Typography (2):** [Legibility](legibility.md) · [Line height](line-height.md)
 
