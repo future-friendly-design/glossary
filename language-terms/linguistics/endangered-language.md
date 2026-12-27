@@ -49,11 +49,11 @@ Endangered does not mean finished. Many communities are working to keep their la
 
 Sending a message to your family in your own language takes more than knowing the language. The device has to hold its characters, show them and let you type them. This is where an endangered language, one at risk of falling out of use, is connected most strongly to a [design system](../../design-terms/design-system.md).
 
-Every symbol in the language's [orthography](../writing-systems-and-scripts/orthography.md), its agreed way of writing, has to be writable in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses. A symbol can be one character, or several, such as a letter followed by one or more [marks](../writing-systems-and-scripts/mark.md). If a symbol is missing from Unicode, people may need a special font, and a keyboard made for that font. On a device without the font, people can see an empty box or random characters in place of the symbol,<sup>4</sup> so a name that has the symbol may look wrong in a form.
+Every symbol in the language's [orthography](../writing-systems-and-scripts/orthography.md), its agreed way of writing, has to be writable in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses. What a reader sees as one symbol can be one character, or several, such as a letter followed by one or more [marks](../writing-systems-and-scripts/mark.md). If a symbol is missing from Unicode, people may need a special font, and a keyboard made for that font. On a device without the font, people can see an empty box or random characters in place of the symbol,<sup>4</sup> so a name that has the symbol may look wrong in a form.
 
-Adding a [script](../writing-systems-and-scripts/script.md) or a symbol to Unicode is only the beginning of the work, because fonts and keyboards still have to follow.<sup>5</sup> A [font](../../programming-terms/fonts/font.md) needs a shape for each character, and the characters it has shapes for are its [font coverage](../../programming-terms/fonts/font-coverage.md). When a shape is missing, people often see an empty box, called [tofu](../../programming-terms/fonts/tofu.md). To type the characters, people also need a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) with the right keys, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), software that turns what they type into the characters they mean.
+Adding a [script](../writing-systems-and-scripts/script.md) or a character to Unicode is only the beginning of the work, because fonts and keyboards still have to follow.<sup>5</sup> A [font](../../programming-terms/fonts/font.md) needs a shape for each character, and the characters it has shapes for are its [font coverage](../../programming-terms/fonts/font-coverage.md). When a shape is missing, people often see an empty box, called [tofu](../../programming-terms/fonts/tofu.md). To type the characters, people also need a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) with the right keys, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), software that turns what they type into the characters they mean.
 
-A product can also have a gap of its own. A form that rejects one symbol in a person's name rejects the name. In 2021, a member of the Heiltsuk (Haíɫzaqv) Nation asked provincial and federal agencies in Canada to restore the correct spelling of their name on identity documents, and was told that the existing systems could not hold the marks.<sup>6</sup> Under the United Nations Declaration on the Rights of Indigenous Peoples, Indigenous peoples have the right to use and pass on their own writing systems, and to keep their own names for communities, places and people.<sup>7</sup>
+A product can also have a gap of its own. A form that rejects one symbol or mark in a person's name rejects the name. In 2021, a member of the Heiltsuk (Haíɫzaqv) Nation asked provincial and federal agencies in Canada to restore the correct spelling of their name on identity documents, and was told that the existing systems could not hold the marks.<sup>6</sup> Under the United Nations Declaration on the Rights of Indigenous Peoples, Indigenous peoples have the right to use and pass on their own writing systems, and to keep their own names for communities, places and people.<sup>7</sup>
 
 Languages that common devices and apps do not fully support are called digitally disadvantaged.<sup>8</sup> [SILICON](silicon.md), an initiative at Stanford University, works on support for them.<sup>9</sup> Not every endangered language is one of them. Irish is endangered, and it has strong digital support.<sup>10</sup> Some endangered languages are [signed](sign-language.md), and some are not written.<sup>11</sup> Video matters for signed languages, and audio or video for languages that are not written.
 
@@ -76,7 +76,7 @@ Haíɫzaqvḷa is the language of the Heiltsuk (Haíɫzaqv) Nation, whose territ
 
 Heiltsuk Revitalization, the University of British Columbia and the type design company Typotheque worked together to add them.<sup>17</sup> Software that follows Unicode can now store and exchange the two letters. To type and see them, people also need an updated keyboard and font.<sup>18</sup>
 
-So when people cannot see or type a symbol, check Unicode first, then the font, then the keyboard.
+So when people cannot see or type a symbol or a mark, check Unicode first, then the font, then the keyboard.
 
 ***
 
@@ -100,21 +100,21 @@ So when people cannot see or type a symbol, check Unicode first, then the font, 
 
 <summary>To get the language onto a device: can people write it, or record it? (6)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A symbol can be one character, or several, such as a letter followed by marks, so check that a form accepts both
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. What a reader sees as one symbol can be one character, or several, such as a letter followed by marks, so check that a form accepts both
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Ask whether people use one, and test your text fields with it
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when somebody presses a key. Test with the one the community uses, because a symbol that shows well may still be impossible to type
 * [Mark](../writing-systems-and-scripts/mark.md): a symbol that is added to another symbol. A form that rejects marks rejects people's names
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some endangered languages are signed, so plan for video and not only for text
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Adding the symbols of a language to it is only the start, because fonts and keyboards still have to follow
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Adding the characters of a language to it is only the start, because fonts and keyboards still have to follow
 
 </details>
 
 <details>
 
-<summary>To show the language on screen: does the font have every symbol, and is the spelling right? (6)</summary>
+<summary>To show the language on screen: does the font have a shape for every symbol and mark, and is the spelling right? (6)</summary>
 
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If its name field rejects a symbol, or its font has no shape for it, every product that uses the system has the same fault, so test both with the characters the community needs
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. When people cannot see or type a symbol, check Unicode first, then the font, then the keyboard
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If its name field rejects a symbol or a mark, or its font has no shape for it, every product that uses the system has the same fault, so test both with the characters the community needs
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. When people cannot see or type a symbol or a mark, check Unicode first, then the font, then the keyboard
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Get the list of characters from the community, and check every one
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Never simplify the spelling so that it fits the font you have
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It can be in Unicode for years before good fonts and keyboards exist

@@ -54,7 +54,7 @@ These terms sit close to language:
 
 ### Why it matters in design systems
 
-Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has a shape for every symbol the new language uses, and test it with real text. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
+Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has a glyph, a shape, for every symbol and mark the new language uses, and test it with real text. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ The dates in this table are what software shows by default, and people in one pl
 | Do | Don't |
 | --- | --- |
 | Let a component grow, and let its text wrap onto another line. | Set a fixed width or height that only fits the first language. |
-| Set spacing and sides by the start and end of the text, so one component can work in both directions. | Set them by left and right. |
+| Set spacing and position by the start and end of the text, so one component can work in both directions. | Set them by left and right. |
 | Test each component with real text in every language you support. | Change the font and call the language supported. |
 | Store the language, the script and the region separately, because each can change without the others. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), such as `zh-Hant-HK` for Chinese in Traditional characters as used in Hong Kong, can hold all three. Use codes from [ISO 639-3](iso-639-3.md) when a language has no two-letter code. | Use a language's name as its ID. The same name is sometimes used for different languages.<sup>21</sup> |
 | Let people choose their language and their region in two separate settings. | Choose a language for them from the country they are in, or use a flag for a language. A flag represents a country.<sup>22</sup> |
@@ -213,7 +213,7 @@ Some languages are the example on another page:
 
 <summary>To see how a language is written: which parts are shared with other languages, and which belong to this one? (4)</summary>
 
-* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A font can have a shape for every symbol while the spelling, the punctuation or, in some scripts, the capitals are still wrong
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A font can have a shape for every symbol and mark while the spelling, the punctuation or, in some scripts, the capitals are still wrong
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Serbian is written in two, so the name of a language does not always say which script to show
 * [Symbol](../writing-systems-and-scripts/symbol.md): one visual element of a script. Two languages can share a script and need different symbols, as Urdu needs letters that Arabic does not
 * [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Check both, because supporting the script is not the same as supporting the language
@@ -281,7 +281,7 @@ Some languages are the example on another page:
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the main one has no shape for a character. Choose one for each script you support, or the device chooses for you
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. One made for Arabic may not have every letter that Urdu needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, because "supports Latin" does not mean that the Vietnamese letters are there
-* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When every symbol appears and the text still looks wrong, look here
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When every symbol and mark appears and the text still looks wrong, look here
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has no shapes for Thai or Arabic, so choose another typeface for each of those scripts that looks good beside it
 
 </details>
