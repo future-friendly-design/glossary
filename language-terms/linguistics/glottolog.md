@@ -59,12 +59,10 @@ A mistake in a catalogue can also end up in a product. Ethnologue once listed a 
 
 | Do | Don't |
 | --- | --- |
-| Keep a glottocode in a field of its own. | Put a glottocode in the `lang` attribute. The value there has to be a language tag.<sup>11</sup> |
+| Keep a glottocode in a field of its own. | Put a glottocode in the `lang` attribute. The HTML standard says that the value there has to be a language tag.<sup>11</sup> |
 | Write the version of Glottolog you used, such as Glottolog 5.4. | Treat its family tree as final. The editors say that it can change as research continues.<sup>12</sup> |
 | Check what Glottolog says about a dialect with people who speak it. Ask them too when another catalogue disagrees. | Rely on its list of dialects alone. The editors say that it has many errors they have not been able to correct yet.<sup>13</sup> |
 | Look up the [script](../writing-systems-and-scripts/script.md) and the [locale](../../programming-terms/internationalization-and-localization/locale.md) separately. | Expect a glottocode to say how text should look, or how dates and numbers are written. |
-
-The first row follows from the HTML standard. The other rows are advice.
 
 ***
 

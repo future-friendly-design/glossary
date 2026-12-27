@@ -59,8 +59,6 @@ Languages that common devices and apps do not fully support are called digitally
 
 ### Do and don't
 
-This table is advice, not a requirement from a standard.
-
 | Do | Don't |
 | --- | --- |
 | Ask the community of an endangered language, or the organization it has chosen, about spelling, names and which characters are needed. | Decide the spelling, or simplify it so that it fits the font you have. |

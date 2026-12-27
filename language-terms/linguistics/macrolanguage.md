@@ -51,8 +51,6 @@ The [script](../writing-systems-and-scripts/script.md) and the font can depend o
 
 ### Do and don't
 
-This table is advice, not a requirement.
-
 | Do | Don't |
 | --- | --- |
 | Look up the code in the ISO 639-3 list. The column called "Scope" says whether the code is for one language ("Individual") or for a group ("Macrolanguage"). | Expect every code to stand for exactly one language. |

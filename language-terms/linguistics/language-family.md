@@ -51,8 +51,6 @@ The family can also help to group a long list. [Glottolog](glottolog.md), a free
 
 ### Do and don't
 
-This table is advice, not a requirement.
-
 | Do | Don't |
 | --- | --- |
 | Give each language its own row in your list of supported languages, with its [writing system](../writing-systems-and-scripts/writing-system.md), [text direction](../writing-systems-and-scripts/text-direction.md), [font coverage](../../programming-terms/fonts/font-coverage.md) and [text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md). | Plan the work for a language from the needs of another one in its family. |
