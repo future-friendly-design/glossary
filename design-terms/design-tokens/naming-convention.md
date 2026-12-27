@@ -20,7 +20,7 @@ related:
   - design-token
 child_of: token-name
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -80,28 +80,54 @@ To write your own naming convention, try this.
 
 ***
 
-### Also called
+## References
 
-Teams also say naming rules. Some people say taxonomy, a word that some standards keep for agreed words arranged from wider to narrower. The [controlled vocabulary](controlled-vocabulary.md) page explains both meanings. Some people use "naming convention" for only one of the three parts. In programming, it can mean how the letters are written. MDN, a reference for web developers, says that kebab casing (words joined by hyphens) is often used as a naming convention for variables, the named values in code.<sup>6</sup> In this glossary, that part is [casing](casing.md), and it belongs to syntax. When a conversation about names goes in circles, ask whether you are talking about the words, the order or the formatting.
-
-The wide meaning is also the one in ISO/IEC 11179-5, an international standard for naming data. It calls a naming convention a set of rules for creating names.<sup>7</sup> If you know that standard, watch two of its words. Its "syntactic" rules are about the order of the words, which this glossary calls the naming pattern. Its "lexical" rules cover the list of words and the characters you can use.<sup>8</sup>
+**Parent:** [Token name](token-name.md)
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Brand](brand.md) · [Casing](casing.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token name](token-name.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To find out which rule is broken: is it the word, the order or the way it is written? (4)</summary>
+
+* [Casing](casing.md): how capital and small letters are used. Look here when the same kind of thing is called `Label` in one place and `label` in another
+* [Controlled vocabulary](controlled-vocabulary.md): which words to use and what each one means. Look here when a name has a word that nobody else uses
+* [Naming pattern](naming-pattern.md): which part of a name goes where. Look here when the words are right and one of them is in the wrong place
+* [Syntax](syntax.md): how a name is written. Look here when the words and the order are right, and one part has a hyphen where your other names have a period
+
+</details>
+
+<details>
+
+<summary>To write the rules down: what do they have to cover? (5)</summary>
+
+* [Architecture decision record](../architecture-decision-record.md): a note of a decision and its reasons. It tells the next person why a word or an order was chosen, before they change it
+* [Component](../component.md): a part you reuse, such as a button. Its name can appear inside the names of its tokens, so the rules have to fit both
+* [Component property](../design-systems/component-property.md): a setting on a component, such as its size. When it has the same name in the design file and the code, nobody has to translate
+* [Design system](../design-system.md): tokens, components and settings are all found by name, so rules that cover only tokens leave out the rest
+* [Design token](../design-token.md): a design decision with a name. With shared rules, people can guess the name of a token, and are less likely to make the same token twice
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Naming convention</summary>
+
+**Design tokens (8):** [Casing](casing.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token name](token-name.md)
+
+**Design systems (5):** [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Naming Tokens in Design Systems (Nathan Curtis)](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "The secondary color variant for a given token." and "The opposite of "muted", emphasis is a stronger color variant." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 2. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 3. "use the - dash character for CSS variables and . dot character for JavaScript" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 4. "Example ordinal scale are default, subtle, strong and sm, md, lg." - Reading design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-reading](https://design.gitlab.com/product-foundations/design-tokens-reading)
 5. "The full naming pattern includes: [group].[component].[variant/category].[element].[position].[relationship].[property].[type].[scale].[state]" - Authoring design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-authoring](https://design.gitlab.com/product-foundations/design-tokens-authoring)
-6. "Kebab casing is often used as a variable naming convention." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
-7. "set of rules for creating names and their associations" - ISO/IEC 11179-5:2005, 3.6 naming convention (a standard for naming data; a 2015 edition replaces it, and only the 2005 edition was read) [https://cdn.standards.iteh.ai/samples/35347/775e430277b149ba8fe4c5b823cc8967/ISO-IEC-11179-5-2005.pdf](https://cdn.standards.iteh.ai/samples/35347/775e430277b149ba8fe4c5b823cc8967/ISO-IEC-11179-5-2005.pdf)
-8. "syntactic rules covering required term order" and "lexical rules covering controlled term lists, name length, character set, language" - ISO/IEC 11179-5:2005, 6.2 Naming conventions [https://cdn.standards.iteh.ai/samples/35347/775e430277b149ba8fe4c5b823cc8967/ISO-IEC-11179-5-2005.pdf](https://cdn.standards.iteh.ai/samples/35347/775e430277b149ba8fe4c5b823cc8967/ISO-IEC-11179-5-2005.pdf)

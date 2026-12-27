@@ -23,7 +23,7 @@ contrasts_with:
   - composite-token
   - variable-collection
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -97,26 +97,69 @@ Try it with one of your longest names. Read it one part at a time, and ask wheth
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| Group | The short form, and the format's own word.<sup>14</sup> |
-| Collection | The format describes groups as logical collections.<sup>15</sup> In Figma it is a different thing: a [variable collection](../design-systems/variable-collection.md) contains groups.<sup>16</sup> |
-| Category | Also used for one level of a token name, such as color, [font](../../programming-terms/fonts/font.md) or space.<sup>17</sup> |
-| Namespace | Also used for a prefix that marks which system, [theme](../theme.md) or domain a name belongs to.<sup>18</sup> |
-| Set | The format's Resolver module, which covers combining token files, uses set for a collection of design tokens,<sup>19</sup> which is not the same as a group. |
+**Parent:** [Design token](../design-token.md)
+
+**Also called:**
+
+* Group: the short form, and the word in the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x6-groups)
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Hierarchy](hierarchy.md) · [Separator](separator.md) · [Spacing](spacing.md) · [Syntax](syntax.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To decide what goes in a group: will people want to open it? (7)</summary>
+
+* [Design system](../design-system.md): can hold hundreds of tokens. Without groups, people scroll past every colour to find a shadow
+* [Spacing](spacing.md): the empty space between things and inside them. With all the amounts in one group, people see the ones that exist and do not have to add another
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. It gives tokens other values, and a group does not
+* [Token description](token-description.md): an optional note on how to use a token. A group can have one too, for something that is true for every token in it
+* [Token name](token-name.md): how people and code ask for a token. Every group it sits in becomes part of the full name, so each extra group makes the name longer
+* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. A group keeps tokens together in a file, and a tier says what kind of decision they hold
+* [Token type](token-type.md): says what kind of value a token holds. A type written on the group is the default for the tokens inside that have no type of their own
+
+</details>
+
+<details>
+
+<summary>To use a group from somewhere else: what can it not do? (4)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. It cannot take a value from a group
+* [Composite token](composite-token.md): one token with several values that belong together. In a group, each token is separate and keeps its own name and value
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. In that format, a group is a container and not a token, and a tool must not guess the type from the group's name
+* [Token value](token-value.md): the answer a token holds. A group has none, and that is how tools tell a group and a token apart
+
+</details>
+
+<details>
+
+<summary>To move groups to Figma or to code: will they still be there? (3)</summary>
+
+* [Figma variable](../figma-variable.md): Figma's own stored value. Figma marks groups with slashes, and in a narrow panel you may see only the last part of the name
+* [Token flattening](token-flattening.md): joins the groups and the name into one long name for code. The groups are gone, and you cannot always read them back
+* [Variable collection](../design-systems/variable-collection.md): a set of variables in Figma, with room for groups inside. A mode belongs to the collection, so everything in the collection switches together
+
+</details>
+
+<details>
+
+<summary>Backlinks: 18 pages that link to Token group</summary>
+
+**Design tokens (13):** [Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Hierarchy](hierarchy.md) · [Separator](separator.md) · [Spacing](spacing.md) · [Syntax](syntax.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md)
+
+**Design systems (4):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Groups, Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/#x6-groups)
 * Design tools: [Create and manage variables and collections (Figma Learn)](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
 
-### Sources
+## Cited sources
 
 1. "Token paths are constructed by concatenating group names and token names with periods (.)." - Design Tokens Format Module 2025.10, 6.7.2 Path Construction [https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction)
 2. "Token paths are constructed by concatenating group names and token names with periods (.)." - Design Tokens Format Module 2025.10, 6.7.2 Path Construction [https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction)
@@ -131,9 +174,3 @@ Try it with one of your longest names. Read it one part at a time, and ask wheth
 11. "A plain JSON string describing the group's purpose" - Design Tokens Format Module 2025.10, 6.3 Group Properties [https://www.designtokens.org/tr/2025.10/format/#x6-3-group-properties](https://www.designtokens.org/tr/2025.10/format/#x6-3-group-properties)
 12. "tools MUST NOT try to infer any special meaning or typing of tokens based on a group they happen to be in." - Design Tokens Format Module 2025.10, 9.2 Groups versus composite tokens (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-2-groups-versus-composite-tokens](https://www.designtokens.org/tr/2025.10/format/#x9-2-groups-versus-composite-tokens)
 13. "A group is identified as a JSON object that does NOT contain a $value property." - Design Tokens Format Module 2025.10, 6.1 Group Structure [https://www.designtokens.org/tr/2025.10/format/#x6-1-group-structure](https://www.designtokens.org/tr/2025.10/format/#x6-1-group-structure)
-14. "Related tokens can be nested into groups to align with the team's naming conventions and/or mental model." - Design Tokens Format Module 2025.10, 6.10.1 File Authoring & Organization [https://www.designtokens.org/tr/2025.10/format/#x6-10-1-file-authoring-organization](https://www.designtokens.org/tr/2025.10/format/#x6-10-1-file-authoring-organization)
-15. "Groups organize design tokens into logical collections and provide a hierarchical structure for token files." - Design Tokens Format Module 2025.10, 6. Groups [https://www.designtokens.org/tr/2025.10/format/#x6-groups](https://www.designtokens.org/tr/2025.10/format/#x6-groups)
-16. "You can further organize variables by adding them to groups within a collection." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
-17. "Tokens exist within a prototypical category like color, font, or space." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
-18. "prepending namespace(s) to scope variables to a system, theme or domain can be essential." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
-19. "A set is a collection of design tokens in DTCG format." - Design Tokens Resolver Module 2025.10, 4.1.4 Sets [https://www.designtokens.org/tr/2025.10/resolver/#x4-1-4-sets](https://www.designtokens.org/tr/2025.10/resolver/#x4-1-4-sets)

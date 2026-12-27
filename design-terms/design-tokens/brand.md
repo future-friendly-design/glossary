@@ -184,9 +184,9 @@ When you set up your own brands, try this.
 
 <details>
 
-<summary>Backlinks: 41 pages that link to Brand</summary>
+<summary>Backlinks: 39 pages that link to Brand</summary>
 
-**Design tokens (19):** [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
+**Design tokens (17):** [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
 
 **Typography (3):** [Kerning](../typography/kerning.md) · [Legibility](../typography/legibility.md) · [Script (typeface)](../typography/script-typeface.md)
 

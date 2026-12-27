@@ -25,7 +25,7 @@ contrasts_with:
   - naming-pattern
   - syntax
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -92,21 +92,60 @@ Your words can be different from these. To find yours, try this.
 
 ***
 
-### Also called
+## References
 
-Teams also say semantic naming, terminology standards, or just "our words". Semantic naming is about the words in any name. It is different from semantic tokens, another name for [decision tokens](decision-token.md), which are one tier of tokens. Design systems writer Nathan Curtis writes about a team forming a controlled vocabulary.<sup>9</sup> The term comes from libraries and data work, where a standard describes it as a list of terms written out one by one<sup>10</sup> and asks for each one to have a clear definition.<sup>11</sup>
-
-You may also hear **taxonomy**. Many people, us included, use it for all the guidelines, patterns and decisions a team makes about names, which makes it another word for a naming convention. In that same standard it is narrower, a controlled vocabulary arranged as a hierarchy,<sup>12</sup> with wider terms above narrower ones. `action` above `button` is a small example.
+**Parent:** [Naming convention](naming-convention.md)
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Brand](brand.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To check a word before you use it: what else could it mean? (5)</summary>
+
+* [Brand](brand.md): one kind of theme. A team that already calls its main colour `primary` can keep it, if the word means nothing else in its names
+* [Decision token](decision-token.md): some teams call it a semantic token, and then "semantic" is the name of a tier. In a controlled vocabulary, "semantic" means "to do with meaning", for any name
+* [Emphasis](emphasis.md): how much something stands out. Teams use different words for its levels, such as `strong` or `boldest`, so write down which ones are yours
+* [Hierarchy](hierarchy.md): the order of importance on a page. `primary` can mean this, the main brand colour, or the strongest look
+* [Interaction state](../design-systems/interaction-state.md): a temporary change, such as when a pointer is over a button. The word for "nobody is touching it" is `rest` in some systems and `default` in others
+
+</details>
+
+<details>
+
+<summary>To keep the words apart from the other rules: what is not about words? (2)</summary>
+
+* [Naming pattern](naming-pattern.md): the order of the parts. A name can have the right words in the wrong order, and then the vocabulary is not the problem
+* [Syntax](syntax.md): how a name is written. `hover` and `Hover` are the same word, written in two ways
+
+</details>
+
+<details>
+
+<summary>To agree on the words: why write them down? (5)</summary>
+
+* [Architecture decision record](../architecture-decision-record.md): a note of a decision and its reasons. The list says what a word means, and this says why the other words were left out
+* [Component](../component.md): a part you reuse, such as a button. A button called `primary`, in a primary state, repeats one word for two ideas
+* [CSS](../../programming-terms/css.md): the code that styles web pages. If two words are equally good, the word that CSS uses saves web developers from translating
+* [Design system](../design-system.md): many people add names to it, so each word needs one meaning in a list that people and AI tools can read
+* [Design token](../design-token.md): a design decision with a name. An unclear word in the name, such as `bg`, can stop somebody from finding the token
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Controlled vocabulary</summary>
+
+**Design tokens (7):** [Decision token](decision-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token name](token-name.md)
+
+**Design systems (4):** [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Naming Tokens in Design Systems (Nathan Curtis)](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
 
-### Sources
+## Cited sources
 
 1. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 2. "The secondary color variant for a given token." and "The opposite of "muted", emphasis is a stronger color variant." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
@@ -116,7 +155,3 @@ You may also hear **taxonomy**. Many people, us included, use it for all the gui
 6. "Emphasis can range from subtlest to boldest." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
 7. "$button-primary", "$button-primary-hover", "$button-secondary" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
 8. "$border-subtle-01", "$border-strong-01" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
-9. "These equivalent terms are provided for inspiration as your team forms a controlled vocabulary." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
-10. "A list of terms that have been enumerated explicitly." - ANSI/NISO Z39.19-2005, controlled vocabulary [https://groups.niso.org/higherlogic/ws/public/download/6484/Guidelines%20for%20the%20Construction,%20Format,%20and%20Management%20of%20Monolingual%20Controlled%20Vocabularies.pdf](https://groups.niso.org/higherlogic/ws/public/download/6484/Guidelines%20for%20the%20Construction,%20Format,%20and%20Management%20of%20Monolingual%20Controlled%20Vocabularies.pdf)
-11. "All terms in a controlled vocabulary must have an unambiguous, non-redundant definition." - ANSI/NISO Z39.19-2005, controlled vocabulary (the standard's note calls this a design goal) [https://groups.niso.org/higherlogic/ws/public/download/6484/Guidelines%20for%20the%20Construction,%20Format,%20and%20Management%20of%20Monolingual%20Controlled%20Vocabularies.pdf](https://groups.niso.org/higherlogic/ws/public/download/6484/Guidelines%20for%20the%20Construction,%20Format,%20and%20Management%20of%20Monolingual%20Controlled%20Vocabularies.pdf)
-12. "A collection of controlled vocabulary terms organized into a hierarchical structure." - ANSI/NISO Z39.19-2005, taxonomy [https://groups.niso.org/higherlogic/ws/public/download/6484/Guidelines%20for%20the%20Construction,%20Format,%20and%20Management%20of%20Monolingual%20Controlled%20Vocabularies.pdf](https://groups.niso.org/higherlogic/ws/public/download/6484/Guidelines%20for%20the%20Construction,%20Format,%20and%20Management%20of%20Monolingual%20Controlled%20Vocabularies.pdf)
