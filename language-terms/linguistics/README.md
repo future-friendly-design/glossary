@@ -56,9 +56,9 @@ How languages are grouped by descent, gathered into broader identities, and give
 
 A dialect is a variety, or form, of a language that one group of people uses, such as people from the same region, age group or social class.
 
-[**ISO 639-3**](iso-639-3.md)
+[**ISO 639**](iso-639.md)
 
-ISO 639-3 is a standard set of three-letter codes that aims to include every known human language.
+ISO 639 is an international standard of short codes for languages and groups of languages.
 
 [**Language family**](language-family.md)
 

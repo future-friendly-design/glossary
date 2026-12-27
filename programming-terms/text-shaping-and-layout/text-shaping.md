@@ -18,7 +18,7 @@ related:
   - gpos
   - opentype
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,10 @@ Working out how much room text needs by counting its characters. A character lim
 
 ### In practice
 
-* **Say which language the text is in.** Shaping uses the script and the language of the text, as well as the characters and the font.<sup>19</sup> Languages that share a script can expect different shapes for the same character. Some [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters, for example, appear one way in Russian and another way in Bulgarian.<sup>20</sup> On the web, the browser reads the language marked on the content and uses it when it chooses and places glyphs.<sup>21</sup> So mark the language of every piece of text with a [language tag](../internationalization-and-localization/language-tag.md), a short code that names the language, including a single name or quotation in another language.
+* **Say which language the text is in.** Shaping uses the script and the language of the text, as well as the characters and the font.<sup>19</sup> Languages that share a script can expect different shapes for the same character. Some [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters, for example, can appear one way in Russian and another way in Bulgarian.<sup>20</sup> The picture below this point shows four of them, в, г, д and т, in one font. On the web, the browser reads the language marked on the content and uses it when it chooses and places glyphs.<sup>21</sup> So mark the language of every piece of text with a [language tag](../internationalization-and-localization/language-tag.md), a short code that names the language, including a single name or quotation in another language.
+
+<figure><img src="../../.gitbook/assets/language-code-changes-letter-shapes.png" alt="The Cyrillic letters в, г, д and т in two rows, and all four change. Marked as Russian, they look like small capital letters. Marked as Bulgarian, в is a tall letter with two loops, г is like a backwards s, д is like the Latin g, and т is like the Latin m."><figcaption><p>The same four letters in the same font, Commissioner, with two language codes. Tested in Chrome 159 and Firefox 162 on a Mac, December 2026.</p></figcaption></figure>
+
 * **Keep a word in one piece.** A shaping engine such as HarfBuzz works on one stretch of text at a time. A change of font, font size, script, language or direction inside the text starts a new stretch, and each stretch is shaped by itself.<sup>22</sup> The rules for web pages add that shaping must be broken where a border, or space added around part of the text (padding or a margin), comes between two symbols.<sup>23</sup> A change that leaves the glyphs alone, such as an underline, must not break shaping on a web page.<sup>24</sup> So if you give part of a word its own font, or put a border or padding around it, symbols that should connect across that point can come apart. Try the design on a word in a script that joins before you approve it.
 * **Be careful with effects that move symbols one at a time.** An animation that brings symbols in one by one, or a heading set along a curve, may treat each symbol as a separate piece. But the right form of an Arabic letter can only be chosen by looking at the letters around it.<sup>25</sup> And when text follows a curve, each glyph is usually turned by itself, so glyphs that were designed to connect may no longer meet.<sup>26</sup> Before you approve an effect like this, try it on an Arabic word, and ask a person who reads Arabic whether the letters still connect.
 
