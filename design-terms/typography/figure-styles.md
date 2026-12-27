@@ -175,13 +175,13 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Figure styles</summary>
+<summary>Backlinks: 13 pages that link to Figure styles</summary>
 
 **Typography (4):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Small caps](small-caps.md)
 
 **Design systems (1):** [Design system](../design-system.md)
 
-**Font terms (6):** [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (5):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Full-width](../../programming-terms/text-in-software/full-width.md)
 

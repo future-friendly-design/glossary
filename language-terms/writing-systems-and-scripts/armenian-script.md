@@ -186,7 +186,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 20 pages that link to Armenian script</summary>
+<summary>Backlinks: 15 pages that link to Armenian script</summary>
 
 **Writing systems & script terms (2):** [Alphabet](alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md)
 
@@ -196,7 +196,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (3):** [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

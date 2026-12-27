@@ -113,15 +113,13 @@ If you have more than one platform to think about, start here.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Platform</summary>
+<summary>Backlinks: 10 pages that link to Platform</summary>
 
 **Design systems (3):** [Component library](component-library.md) · [Design system](../design-system.md) · [Theme](../theme.md)
 
 **Design tokens (6):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Design token](../design-token.md) · [Style Dictionary](../design-tokens/style-dictionary.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token flattening](../design-tokens/token-flattening.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
-
-**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 
 </details>
 
