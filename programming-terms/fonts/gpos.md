@@ -42,7 +42,7 @@ The name is short for Glyph Positioning. A [glyph](glyph.md) is one of the shape
 
 ### Why it matters in design systems
 
-Change the font in a [text style](../../design-terms/design-systems/text-style.md), the text properties that a team sets once and reuses, and the marks in that text can move. A [mark](../../language-terms/writing-systems-and-scripts/mark.md) is a [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) that attaches to another symbol. When the mark is a separate glyph, the measurements for placing it come from the font. An OpenType font usually keeps them in its GPOS. A font can have glyphs for a [script](../../language-terms/writing-systems-and-scripts/script.md)'s marks and still lack the measurements for placing them, and then the marks appear, but they can float, collide or pile up.
+Choosing a font for a [design system](../../design-terms/design-system.md) usually means choosing its GPOS too, and that affects where [marks](../../language-terms/writing-systems-and-scripts/mark.md), the [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that attach to other symbols, sit in the labels. With the wrong choice, marks can float, collide or pile up. If somebody changes the font in a [text style](../../design-terms/design-systems/text-style.md), the text properties that a team sets once and reuses, the marks in that text can move. When a mark is a separate glyph, the measurements for placing it should come from the font. An OpenType font usually keeps them in its GPOS. A font can have a glyph for every mark in a [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages, and still lack the measurements for placing them.
 
 In a [language](../../language-terms/linguistics/language.md) that uses many marks, a mark in the wrong place can make a word hard to read or change what it says.<sup>4</sup> In Yoruba, no single [character](../text-in-software/character.md) holds ẹ́, a letter with one mark above it and one below, so software usually has to place at least one of its marks, with measurements from the font.<sup>5</sup>
 
@@ -93,9 +93,10 @@ The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script
 
 <details>
 
-<summary>To test a word: is each part in the right place? (7)</summary>
+<summary>To test a word: is each part in the right place? (8)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. One character can hold é with its accent, and a font may have one ready-made shape for it, so also test a letter with no character of its own, such as ẹ́
+* [Design system](../../design-terms/design-system.md): the labels of many components use its font, so test words with marks before you choose a font, and write down those words, to test them again when the font changes
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that changes a sound or a meaning. When it is stored as a separate character, the font needs measurements to place it
 * [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. An old font can have kerning and no GPOS, so good kerning does not prove that marks are placed well
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. When marks float, collide or pile up, the font may lack the measurements for them
