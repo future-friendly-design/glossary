@@ -25,7 +25,7 @@ related:
   - design-system
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -94,22 +94,71 @@ To make the next handoff easier, try this. If another way suits your team, use i
 
 ***
 
-### Also called
+## References
 
-Handover means the same thing. You may see design handoff or developer handoff, depending on who is speaking. Dev Mode is Figma's workspace for developers, and managing handoff is one of the things it is for.<sup>8</sup>
+**Parent:** [Design system](../design-system.md)
 
-Some people argue for no handoff at all, with designers and developers working at the same time. In the Hot Potato Process, from Dan Mall and Brad Frost, ideas are passed quickly back and forth between designer and developer for the whole project.<sup>9</sup>
+**Also called:**
+
+* Design handoff: the name in [Figma's guide to Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode), the part of Figma made for developers
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Interaction state](interaction-state.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Sibling component](sibling-component.md) · [Vertical trim](../typography/vertical-trim.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To give a developer names in place of measurements: what do both sides already share? (3)</summary>
+
+* [Component](../component.md): a reusable piece of an interface. If it has the same name in the design file and in code, nobody has to work out which button is meant
+* [Design token](../design-token.md): a design decision written down with a name. The developer can use that name, and does not have to copy a colour code
+* [Source of truth](../source-of-truth.md): the place a team trusts for the current version of a decision. When the design and the code show two different greys, the developer knows which one to use
+
+</details>
+
+<details>
+
+<summary>To show what a still picture cannot: what will the developer have to ask? (4)</summary>
+
+* [Accessibility](accessibility.md): whether people with disabilities can use what you make. Notes can say what a screen reader should read aloud, because the picture does not
+* [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision, so "why is it not blue?" has an answer after the meeting is forgotten
+* [Documentation](documentation.md): shows people how to use a part. It can say what happens when the text is long or when something fails
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. If the loading button is not drawn, the question can come two weeks later
+
+</details>
+
+<details>
+
+<summary>To avoid work that has to be done twice: what do you agree on early? (3)</summary>
+
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. A new name in the design file can turn into one, so tell the developer before you change it
+* [Governance](governance.md): how a team decides who can change the design system. If the design needs a part that the system does not have, both sides should know who to ask
+* [Sibling component](sibling-component.md): a separate component of the same family. Splitting a component into siblings can mean more upkeep for the design system and quicker checking for the developer, so it helps to decide together
+
+</details>
+
+<details>
+
+<summary>Backlinks: 12 pages that link to Handoff</summary>
+
+**Design systems (7):** [Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Interaction state](interaction-state.md) · [Sibling component](sibling-component.md)
+
+**Writing systems & script terms (1):** [Joining](../../language-terms/writing-systems-and-scripts/joining.md)
+
+**Typography (1):** [Vertical trim](../typography/vertical-trim.md)
+
+**Design tokens (1):** [Design token](../design-token.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+**Internationalization & localization terms (1):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Guide to Dev Mode (Figma Learn)](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode)
 * Foundations: [The Best Handoff Is No Handoff (Smashing Magazine)](https://www.smashingmagazine.com/2023/03/best-handoff-is-no-handoff/)
 
-### Sources
+## Cited sources
 
 1. "It involves transferring a designer's intent, knowledge and specifications for a design" - Design Handoffs, Interaction Design Foundation [https://ixdf.org/literature/topics/design-handoffs](https://ixdf.org/literature/topics/design-handoffs)
 2. "this toolkit fills a critical gap in the design-to-development workflow where important details often get lost." and "make semantic heading levels and landmark regions clear" and "Outline the focus order" - Annotation Toolkit, Primer (GitHub) [https://primer.style/accessibility/tools-and-resources/annotation-toolkit/](https://primer.style/accessibility/tools-and-resources/annotation-toolkit/)
@@ -118,5 +167,3 @@ Some people argue for no handoff at all, with designers and developers working a
 5. "You can also copy example code from the GOV.UK Design System to add styles, components and patterns into your prototype." - GOV.UK Prototype Kit [https://prototype-kit.service.gov.uk/docs/](https://prototype-kit.service.gov.uk/docs/)
 6. "Do not just copy prototype code into production." - Making prototypes, GOV.UK Service Manual [https://www.gov.uk/service-manual/design/making-prototypes](https://www.gov.uk/service-manual/design/making-prototypes)
 7. "It's never too early to bring a developer in." - The designer's handbook for developer handoff, Figma [https://www.figma.com/blog/the-designers-handbook-for-developer-handoff/](https://www.figma.com/blog/the-designers-handbook-for-developer-handoff/)
-8. "Figma's Dev Mode is a developer-focused workspace for inspecting designs, viewing properties and generated code, downloading assets, comparing changes, and managing design handoff." - Guide to Dev Mode, Figma Learn [https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode)
-9. "ideas are passed quickly back and forth from designer to developer and back to designer then back to developer for the entirety of a product creation cycle" - Vitaly Friedman, The Best Handoff Is No Handoff, Smashing Magazine [https://www.smashingmagazine.com/2023/03/best-handoff-is-no-handoff/](https://www.smashingmagazine.com/2023/03/best-handoff-is-no-handoff/)

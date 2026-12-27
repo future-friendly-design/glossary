@@ -134,11 +134,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Token flattening</summary>
+<summary>Backlinks: 11 pages that link to Token flattening</summary>
 
-**Design tokens (11):** [Alias token](alias-token.md) · [Casing](casing.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token group](token-group.md) · [Token name](token-name.md)
+**Design tokens (9):** [Casing](casing.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token group](token-group.md) · [Token name](token-name.md)
 
-**Design systems (2):** [Design system](../design-system.md) · [Platform](../design-systems/platform.md)
+**Design systems (1):** [Design system](../design-system.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 

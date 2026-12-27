@@ -21,7 +21,7 @@ related:
   - figma-variable
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -79,21 +79,66 @@ Whatever you choose, write down which place is the source for each kind of infor
 
 ***
 
-### Also called
+## References
 
-You may also read shared source of truth, or single source of truth, sometimes shortened to SSOT. Atlassian describes it as a central place where team members find the most accurate and up-to-date information about a project.<sup>7</sup>
+**Parent:** [Design system](design-system.md)
 
-Nathan Curtis gives a warning about component contracts, which are written descriptions of what a component is and does. Be careful with one that is called a single source of truth but keeps the same decisions in several places.<sup>8</sup>
+**Also called:**
+
+* Single source of truth, or SSOT: the name in [an article by Atlassian](https://www.atlassian.com/work-management/knowledge-sharing/documentation/building-a-single-source-of-truth-ssot-for-your-team)
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Autonym](../language-terms/linguistics/autonym.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Documentation](design-systems/documentation.md) · [Figma variable](figma-variable.md) · [Governance](design-systems/governance.md) · [Main component](design-systems/main-component.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Theme](theme.md) · [UNESCO Atlas of the World's Languages in Danger](../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md) · [Design systems](design-systems/)
+<details>
 
-### Further reading
+<summary>To choose the source of truth: which one does everybody trust? (6)</summary>
+
+* [Component](component.md): a reusable piece of an interface. Brad Frost, who writes about design systems, trusts the coded components for the design system as a whole
+* [Component library](design-systems/component-library.md): the collection of components a team publishes. The one in the design tool is often meant to represent the one in code, so tell people which library to trust
+* [Design token](design-token.md): a design decision written down with a name. A set of tokens in code can be the source, and design tools can get the values from there
+* [Design Tokens Community Group](design-tokens/design-tokens-community-group.md): writes a shared format for token files. Its glossary calls the design token itself the single source of truth for a design decision
+* [Figma variable](figma-variable.md): a value saved under a name in Figma. A team can work with variables only, and then the design file is where the decisions are kept
+* [Main component](design-systems/main-component.md): the original of a component in a design tool. It is the source for its linked copies, and it does not have to be the source for the code
+
+</details>
+
+<details>
+
+<summary>To keep the copies the same: what gets the new value? (4)</summary>
+
+* [Brand](design-tokens/brand.md): one kind of theme. One team can look after the brand's colour, and other teams can point to it and not type it in again
+* [Documentation](design-systems/documentation.md): shows people how to use the design system. A page that repeats a colour code goes out of date when the source changes
+* [Style Dictionary](design-tokens/style-dictionary.md): a tool that turns token files into code. It can build the files for the web and for an app from the same source
+* [Theme](theme.md): the styling decisions for one context, such as dark mode. When several tokens in a theme point to one grey, a new value for that grey reaches all of them
+
+</details>
+
+<details>
+
+<summary>To write down where the source is: who can change the source, and who knows about it? (2)</summary>
+
+* [Architecture decision record](architecture-decision-record.md): keeps the reason for a decision. It is one place to write down which source you chose for each kind of information
+* [Governance](design-systems/governance.md): how a team decides who can change a design system. Which place to trust is one question, and who may change it is another
+
+</details>
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Source of truth</summary>
+
+**Design systems (9):** [Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md)
+
+**Language & linguistic terms (3):** [Autonym](../language-terms/linguistics/autonym.md) · [UNESCO Atlas of the World's Languages in Danger](../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md)
+
+**Design tokens (3):** [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Style Dictionary](design-tokens/style-dictionary.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [The Design System Ecosystem (Brad Frost)](https://bradfrost.com/blog/post/the-design-system-ecosystem/)
 
-### Sources
+## Cited sources
 
 1. "A misconception about design systems is that once they're established, they become an omnipotent and unchangeable source of truth." - Brad Frost, Atomic Design, chapter 5 [https://atomicdesign.bradfrost.com/chapter-5/](https://atomicdesign.bradfrost.com/chapter-5/)
 2. "The single source of truth to name and store a design decision, distributed so teams can use it across design tools and coding languages." - Glossary, Design Tokens Community Group [https://www.designtokens.org/glossary/](https://www.designtokens.org/glossary/)
@@ -101,5 +146,3 @@ Nathan Curtis gives a warning about component contracts, which are written descr
 4. "In code, the design token source of truth is a repository of JSON files that define all theme values." - Brad Frost, The Design System Ecosystem [https://bradfrost.com/blog/post/the-design-system-ecosystem/](https://bradfrost.com/blog/post/the-design-system-ecosystem/)
 5. "Design token data is stored in the src/tokens directory. These tokens are compiled with style dictionary" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)
 6. "Variables in Figma Design store reusable values" - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383](https://help.figma.com/hc/en-us/articles/15339657135383)
-7. "A single source of truth is a central repository where all team members can find the most accurate and up-to-date information about a project or process." - Building a true Single Source of Truth (SSoT) for your team, Atlassian [https://www.atlassian.com/work-management/knowledge-sharing/documentation/building-a-single-source-of-truth-ssot-for-your-team](https://www.atlassian.com/work-management/knowledge-sharing/documentation/building-a-single-source-of-truth-ssot-for-your-team)
-8. "Be wary of contracts positioned as a "single source of truth" that then encode decisions in multiple locations." - Nathan Curtis, Component contracts and schemas [https://nathanacurtis.substack.com/p/component-contracts-and-schemas](https://nathanacurtis.substack.com/p/component-contracts-and-schemas)

@@ -24,7 +24,7 @@ related:
   - theme
 child_of: scale
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -107,20 +107,64 @@ If one ramp suits your team better, use one. Whichever way you go, try this.
 
 ***
 
-### Also called
+## References
 
-Color ramp is the same word in American spelling,<sup>18</sup> and colour scale means the same thing. Some people also say palette, which can mean one ramp or all the ramps together, so ask which one they mean.
+**Parent:** [Scale](scale.md)
+
+**Also called:**
+
+* Color ramp: the American spelling, as in [GitLab's design system](https://design.gitlab.com/product-foundations/color)
+* Color scale: the name in [Spectrum](https://spectrum.adobe.com/page/color-system/), Adobe's design system
+* Tonal palette: the name on [Android](https://developer.android.com/develop/ui/compose/designsystems/material3), for the tones of one colour. "Palette" by itself often means all the colours together, so ask which one people mean
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme](../theme.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To build a ramp: where do the steps come from? (4)</summary>
+
+* [Brand](brand.md): one kind of theme. If a brand has only one colour, a team can use a tool to build a ramp from it
+* [Design system](../design-system.md): many designs can share the same steps. If a team takes every blue from the ramp, a change to the ramp can reach every design that uses it
+* [Design token](../design-token.md): a design decision with a name. A step's name says which colour it is, and usually not what the colour is for
+* [Option token](option-token.md): a value you can choose from. Each step can be one, and two ramps for each colour mean twice as many to look after
+
+</details>
+
+<details>
+
+<summary>To use a step: does the number tell you what it is for? (3)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): text needs enough contrast with its background. In one light ramp, step 11 passes on step 3 and not on step 4, so measure every pair you use
+* [Component](../component.md): a part you reuse, such as a button. In some ramps, separate steps are made for its background, the same background under a pointer, and its border
+* [Decision token](decision-token.md): named for how a value is meant to be used. With one ramp for light and dark, this is where a background can switch from step 100 to step 900
+
+</details>
+
+<details>
+
+<summary>To plan light and dark: one ramp or two? (2)</summary>
+
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as light and dark. A pale blue that is a soft background on a white page is far too bright on a dark one
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. When light and dark each have a ramp, a theme can take its colours from one ramp or the other, and designers can use the same step in both
+
+</details>
+
+<details>
+
+<summary>Backlinks: 10 pages that link to Colour ramp</summary>
+
+**Design tokens (6):** [Brand](brand.md) · [Decision token](decision-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Option token](option-token.md) · [Scale](scale.md)
+
+**Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Understanding the scale (Radix Colors)](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
 * Foundations: [Contrast (Minimum), Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/#contrast-minimum)
 
-### Sources
+## Cited sources
 
 1. "Every color in the default palette includes 11 steps, with 50 being the lightest, and 950 being the darkest:" - Colors, Tailwind CSS [https://tailwindcss.com/docs/colors](https://tailwindcss.com/docs/colors)
 2. "bg-white dark:bg-gray-800" - Dark mode, Tailwind CSS [https://tailwindcss.com/docs/dark-mode](https://tailwindcss.com/docs/dark-mode)
@@ -139,4 +183,3 @@ Color ramp is the same word in American spelling,<sup>18</sup> and colour scale 
 15. "Use the custom color palette tool to generate a Radix Colors scale based just on a couple reference colors." - Custom palettes, Radix Colors [https://www.radix-ui.com/colors/docs/overview/custom-palettes](https://www.radix-ui.com/colors/docs/overview/custom-palettes)
 16. "The visual presentation of text and images of text has a contrast ratio of at least 4.5:1, except for the following:" and "Large-scale text and images of large-scale text have a contrast ratio of at least 3:1;" and "with at least 18 point or 14 point bold or font size that would yield equivalent size for Chinese, Japanese and Korean (CJK) fonts" and "Text or images of text that are part of an inactive user interface component, that are pure decoration," and "Text that is part of a logo or brand name has no contrast requirement." - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.3 Contrast (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#contrast-minimum](https://www.w3.org/TR/WCAG22/#contrast-minimum)
 17. "Steps 11 and 12" and "which are designed for text" and "are guaranteed to Lc 60 and Lc 90 APCA contrast ratio on top of a step 2 background from the same scale." - Understanding the scale, Radix Colors [https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)
-18. "Color ramp for light neutrals, and a separate color ramp for dark neutrals." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)

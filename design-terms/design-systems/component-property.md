@@ -27,7 +27,7 @@ related:
   - slot
 child_of: component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -92,29 +92,75 @@ Your names can be different from these. To find yours, try this.
 
 ***
 
-### Also called
+## References
 
-Figma: component property. People often say "prop" for short. **Props** is also a common word in code. In React, a common way of building interfaces, props are described as "knobs" that you can adjust.<sup>6</sup> Not all code uses that word. Angular says inputs, and for Web Components, a set of web technologies for making your own elements, the words are attributes and properties.<sup>7</sup>
+**Parent:** [Component](../component.md)
 
-The two do not always match one to one. A value such as `hover` may be something you choose only in the design file, because in code the browser already knows when someone is pointing at the button. A prop in code may change nothing you can see, so the design file may leave it out.
+**Also called:**
 
-A component property is not a CSS property. CSS, the code that styles web pages, has properties such as `color`, and each one controls a single part of how something looks.
+* Prop: the word in [React](https://react.dev/learn/passing-props-to-a-component), a common way of building interfaces in code
+* Input: the word in [Angular](https://angular.dev/guide/components/inputs), a set of code for building web applications
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Casing](../design-tokens/casing.md) · [Component](../component.md) · [Component library](component-library.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Naming convention](../design-tokens/naming-convention.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To choose the kind of property: what will people be able to change? (5)</summary>
+
+* [Design element](design-element.md): one part of a component, such as a box. Its round corners are a design property. A component property is a choice people can change on the whole component, such as its size
+* [Emphasis](../design-tokens/emphasis.md): how much something stands out. It can be one property with a few values, such as `strong`, `standard` and `subtle`
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. When it has a property of its own, a designer can combine `hover` with the other choices
+* [Slot](slot.md): one type of component property in Figma. It leaves an area open, for when nobody can know ahead of time what will go inside
+* [Variant](variant.md): one version of a component. In Figma, each new value of a variant property can add many versions, and a true or false property that shows or hides a layer adds none
+
+</details>
+
+<details>
+
+<summary>To name a property: will the name match the code, and still be right later? (5)</summary>
+
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Renaming a property that people already use can be one
+* [Casing](../design-tokens/casing.md): how capital letters are used in a name. `labelCopy` in code and `label-copy` in the design file are easier to match when a team has written down how one becomes the other
+* [Design system](../design-system.md): is shared by designers, developers and AI agents. If a property has one name in design and in code, nobody has to translate
+* [Naming convention](../design-tokens/naming-convention.md): a team's rules for names. With one rule, a choice is called `has-icon-start` on every component, and not `show-icon-start` on some of them
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. A property called `icon-left` is wrong there, and `icon-start` still works
+
+</details>
+
+<details>
+
+<summary>To use a property: where is it set up, and where do you choose? (2)</summary>
+
+* [Instance](instance.md): a linked copy. The person who designs a screen chooses the values there
+* [Main component](main-component.md): the original. The person who builds the component sets up the properties there
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Component property</summary>
+
+**Design systems (9):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Slot](slot.md) · [Variant](variant.md)
+
+**Writing systems & script terms (1):** [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md)
+
+**Design tokens (2):** [Casing](../design-tokens/casing.md) · [Naming convention](../design-tokens/naming-convention.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Explore component properties (Figma Learn)](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
 * Code & specs: [Passing Props to a Component (React)](https://react.dev/learn/passing-props-to-a-component)
 
-### Sources
+## Cited sources
 
 1. "Anyone using a component with component properties can view a single set of consolidated controls in the right panel" - Explore component properties, Figma Learn [https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
 2. "Properties define the dimensions that distinguish your variants (for example: Color, Size, State)." - Variants, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/variants/](https://help.penpot.app/user-guide/design-systems/variants/)
 3. "you can pass any JavaScript value through them, including objects, arrays, and functions." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
 4. "If you're familiar with other web frameworks, input properties are similar to props." - Accepting data with input properties, Angular [https://angular.dev/guide/components/inputs](https://angular.dev/guide/components/inputs)
 5. "Component properties come in different types" - Explore component properties, Figma Learn [https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
-6. "You can think of props like “knobs” that you can adjust." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
-7. "Always accept primitive data (strings, numbers, booleans) as either attributes or properties." - Custom Element Best Practices, web.dev [https://web.dev/articles/custom-elements-best-practices](https://web.dev/articles/custom-elements-best-practices)

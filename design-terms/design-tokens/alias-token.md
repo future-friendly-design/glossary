@@ -24,7 +24,7 @@ contrasts_with:
   - decision-token
   - token-structure
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -88,27 +88,76 @@ Try it with one value from your own system. Follow the references until you reac
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| Alias, reference | The format treats these two words as meaning the same thing.<sup>14</sup> |
-| Token alias | The same idea with the words turned around.<sup>15</sup> |
-| Token reference | Also used for the curly brace way of writing it.<sup>16</sup> |
-| Aliasing (Figma) | A [Figma variable](../figma-variable.md), Figma's own stored value, can reference another one, and Figma calls this aliasing.<sup>17</sup> |
+**Parent:** [Design token](../design-token.md)
 
-Two names can be confusing. "Reference token" is another name some people use for an [option token](option-token.md), a token at the very top of the structure that the others reference.<sup>18</sup> It is the official name for that tier in [Material Design](https://github.com/material-components/material-web/blob/main/docs/theming/README.md), by Google.<sup>19</sup> "Alias token" is also used as the name of the middle of three kinds of token, between primitive and component-specific.<sup>20</sup>
+**Also called:**
+
+* Alias, or reference: the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x7-aliases-references) uses both words for the same thing
+* Aliasing: [Figma's word](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes) for a variable that references another variable
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme](../theme.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To understand what somebody means by "alias": is it any reference, or one tier? (4)</summary>
+
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. It usually takes its value from another token, so it is usually an alias token as well
+* [Decision token](decision-token.md): named for how a value is meant to be used. Some teams call this whole tier "alias", and tokens in other tiers can reference another token too
+* [Option token](option-token.md): a value you can choose from. It is also called a reference token, and there it means the token that others reference, and not one that references another
+* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. If your team uses "alias" for a tier, write that down so a new person does not have to guess
+
+</details>
+
+<details>
+
+<summary>To follow a value to where it starts: what is in the chain? (5)</summary>
+
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. In that format a reference can point to another alias, and the references must not go in a circle
+* [Spacing](spacing.md): the empty space between things and inside them. A small space can be a chain of three tokens that all come to `0.5rem`
+* [Token group](token-group.md): holds related tokens together, like a folder. A reference has to include the names of the groups, as in `{spacing.dynamic.2}`
+* [Token name](token-name.md): how people and code ask for a token. An alias token gives a value a second name, which can say what it is for, such as `link-colour` for `blue-500`
+* [Token value](token-value.md): the answer a token holds. In an alias token it is the name of another token, so follow the names until you reach a value that is typed in
+
+</details>
+
+<details>
+
+<summary>To change something once: what follows by itself? (5)</summary>
+
+* [Brand](brand.md): one kind of theme. A brand's main colour can be an alias token, so a team can point it to another colour for a second brand
+* [Component](../component.md): a part you reuse, such as a button. When its tokens are aliases, a new colour can reach it and nobody has to edit its code
+* [Design system](../design-system.md): its designs can use one colour in hundreds of places. With alias tokens, the team changes that colour in one place
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between. An alias token can have a reference for each mode, and its name stays the same
+* [Theme](../theme.md): the styling decisions for one context, such as a brand or dark mode. A button asks for one name, so that name has to be the same in every theme
+
+</details>
+
+<details>
+
+<summary>To rebuild the chain in Figma: does the reference come along? (1)</summary>
+
+* [Figma variable](../figma-variable.md): Figma's own stored value. It can reference another variable of the same type, so a chain of tokens can be rebuilt there
+
+</details>
+
+<details>
+
+<summary>Backlinks: 18 pages that link to Alias token</summary>
+
+**Design tokens (14):** [Brand](brand.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Option token](option-token.md) · [Scale](scale.md) · [Style Dictionary](style-dictionary.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token structure](token-structure.md) · [Token value](token-value.md)
+
+**Design systems (4):** [Component](../component.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Aliases / References, Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/#x7-aliases-references)
 * Design tools: [Overview of variables, collections, and modes (Figma Learn)](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
 
-### Sources
+## Cited sources
 
 1. "A token value that is a reference to another token." - Glossary, Design Tokens Community Group [https://www.designtokens.org/glossary/](https://www.designtokens.org/glossary/)
 2. "The value of color.text.base is black, because it references color.palette.black" - Glossary, Design Tokens Community Group [https://www.designtokens.org/glossary/](https://www.designtokens.org/glossary/)
@@ -123,10 +172,3 @@ Two names can be confusing. "Reference token" is another name some people use fo
 11. "Tools MUST support JSON Pointer references as defined by [rfc6901], using the $ref property" - Design Tokens Format Module 2025.10, 6.6.2 JSON Pointer Support (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x6-6-2-json-pointer-support](https://www.designtokens.org/tr/2025.10/format/#x6-6-2-json-pointer-support)
 12. "Aliases MAY reference other aliases. In this case, tools MUST follow each reference until they find a token with an explicit value." - Design Tokens Format Module 2025.10, 7.2.2 Chained References (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references](https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references)
 13. "References MUST NOT be circular." - Design Tokens Format Module 2025.10, 7.2.3 Circular References (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x7-2-3-circular-references](https://www.designtokens.org/tr/2025.10/format/#x7-2-3-circular-references)
-14. "This spec considers the terms "alias" and "reference" to be synonyms and uses them interchangeably." - Design Tokens Format Module 2025.10, 7. Aliases / References [https://www.designtokens.org/tr/2025.10/format/#x7-aliases-references](https://www.designtokens.org/tr/2025.10/format/#x7-aliases-references)
-15. "due to the syntax used for token aliases" - Design Tokens Format Module 2025.10, 5.1.1 Character restrictions [https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions](https://www.designtokens.org/tr/2025.10/format/#x5-1-1-character-restrictions)
-16. "Curly Brace Syntax (Token References)" - Design Tokens Format Module 2025.10, 7.1.1 [https://www.designtokens.org/tr/2025.10/format/#x7-1-1-curly-brace-syntax-token-references](https://www.designtokens.org/tr/2025.10/format/#x7-1-1-curly-brace-syntax-token-references)
-17. "A variable can reference another variable. That is, you can apply a variable to another variable. Also called, "aliasing," this gives you the ability to implement design tokens." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-18. "Option tokens (also called primitive tokens, base tokens, core tokens, foundation tokens or reference tokens) define what styles can be used in the application." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#OptionTokensDefiningWhatDesignOptionsAreProvided](https://martinfowler.com/articles/design-token-based-ui-architecture.html#OptionTokensDefiningWhatDesignOptionsAreProvided)
-19. "Reference tokens hold concrete values, such as a hex color, pixel size, or font family name." - Theming, Material Web (Google) [https://github.com/material-components/material-web/blob/main/docs/theming/README.md](https://github.com/material-components/material-web/blob/main/docs/theming/README.md)
-20. "Primitive tokens are the primitive values. blue-700 Alias tokens relates to specific context. bg-color Component-specific tokens relate to a component." - Romina Kavcic, Design Tokens, The Design System Guide [https://thedesignsystem.guide/design-tokens](https://thedesignsystem.guide/design-tokens)
