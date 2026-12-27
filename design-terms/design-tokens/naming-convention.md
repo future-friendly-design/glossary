@@ -111,11 +111,11 @@ To write your own naming convention, try this.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Naming convention</summary>
+<summary>Backlinks: 10 pages that link to Naming convention</summary>
 
 **Design tokens (6):** [Casing](casing.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token name](token-name.md)
 
-**Design systems (5):** [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md)
+**Design systems (4):** [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md)
 
 </details>
 

@@ -92,27 +92,53 @@ To try this in your own design file, start here.
 
 ***
 
-### Also called
+## References
 
-* **Container** is the closest word, and some people use the two for the same thing.<sup>5</sup> Others separate them. One writer on CSS-Tricks, a website about building web pages, uses wrapper for something that goes around a single thing.<sup>6</sup>
-* **Div** is what a developer may say. In HTML, the code that gives a web page its structure, `<div>` is a general container with no meaning of its own.<sup>7</sup>
-* **Wrap** is something else in Figma. It is a layout setting that moves things to a new row or column when they no longer fit.<sup>8</sup>
+**Parent:** [Parent component](parent-component.md)
+
+**Also called:**
+
+* Container: some people use the two words for the same thing, as [an article on CSS-Tricks](https://css-tricks.com/best-way-implement-wrapper-css/) says, and others keep them apart
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Parent component](parent-component.md) · [Spacing](../design-tokens/spacing.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To decide whether you need a wrapper: what does the extra box do? (3)</summary>
+
+* [Child component](child-component.md): a component made only to go inside a parent. A wrapper can set the space around it, so nobody has to move it by hand
+* [Design element](design-element.md): a basic part of a design. A wrapper is a container, and once you give it a background or a border, people can see it, and a name such as `panel` fits better
+* [Spacing](../design-tokens/spacing.md): the empty space between things. With a wrapper around the label and the help text, those two can sit closer together than the rest of the field
+
+</details>
+
+<details>
+
+<summary>To hand a wrapper to a developer: will they know what the box is for? (3)</summary>
+
+* [Component](../component.md): a part you reuse. In code, "wrapper" can also mean something that goes around a finished component, to add to what it does
+* [Design system](../design-system.md): many people open its files, so a clear name saves them from asking what the extra box is for
+* [Design token](../design-token.md): a design decision written down with a name. When the space a wrapper sets is real in code, that space can have a token, such as `form.field.label-wrapper.gap`
+
+</details>
+
+<details>
+
+<summary>Backlinks: 6 pages that link to Wrapper</summary>
+
+**Design systems (5):** [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Parent component](parent-component.md)
+
+**Design tokens (1):** [Spacing](../design-tokens/spacing.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [The Best Way to Implement a “Wrapper” in CSS (CSS-Tricks)](https://css-tricks.com/best-way-implement-wrapper-css/)
 
-### Sources
+## Cited sources
 
 1. "To set up your layout you will need to create 2 wrappers." - Layout, GOV.UK Design System [https://design-system.service.gov.uk/styles/layout/](https://design-system.service.gov.uk/styles/layout/)
 2. "which sets the maximum width of the content but does not add any vertical margin or padding" - Layout, GOV.UK Design System [https://design-system.service.gov.uk/styles/layout/](https://design-system.service.gov.uk/styles/layout/)
 3. "You will often use the children prop for visual wrappers: panels, grids, etc." - Passing Props to a Component, React [https://react.dev/learn/passing-props-to-a-component](https://react.dev/learn/passing-props-to-a-component)
 4. "need to wrap a component in order to enhance it" - Composition, Material UI [https://mui.com/material-ui/guides/composition/](https://mui.com/material-ui/guides/composition/)
-5. "The terms wrapper and container can also mean the same thing depending on the developer and what they intend." - The Best Way to Implement a “Wrapper” in CSS, CSS-Tricks [https://css-tricks.com/best-way-implement-wrapper-css/](https://css-tricks.com/best-way-implement-wrapper-css/)
-6. "A wrapper, on the other hand, is something that wraps around a single object to provide more functionality and interface to it." - The Best Way to Implement a “Wrapper” in CSS, CSS-Tricks [https://css-tricks.com/best-way-implement-wrapper-css/](https://css-tricks.com/best-way-implement-wrapper-css/)
-7. "The `<div>` HTML element is the generic container for flow content." - `<div>`, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/div](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/div)
-8. "Wrap moves child objects to a new row or column when they no longer fit in the frame." - Guide to auto layout, Figma Learn [https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout)

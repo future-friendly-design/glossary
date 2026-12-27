@@ -17,7 +17,7 @@ related:
   - component
 child_of: component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -74,22 +74,50 @@ When you compose one of your own, try giving the parent what belongs to the whol
 
 ***
 
-### Also called
+## References
 
-Brad Frost's Atomic Design has names for the sizes. Small groups of elements are molecules,<sup>7</sup> and larger groups are organisms.<sup>8</sup> Both are composed. In this glossary, composed covers them all, whatever their size.
+**Parent:** [Component](../component.md)
 
-You may also hear **compound component**. In React, a common way of building interfaces, it is usually the name for one way of writing code, where the parts share information with each other behind the scenes.<sup>9</sup> A component can be composed without being written like that, so this glossary doesn't use the two words for the same thing.
+**Also called:**
+
+* Molecule and organism: the names in [Atomic Design](https://atomicdesign.bradfrost.com/chapter-2/), a method by Brad Frost. Molecules are small groups of elements, and organisms are larger ones
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To put a composed component together: what is each piece, and what belongs to the whole? (4)</summary>
+
+* [Child component](child-component.md): a piece made only for this parent, such as the arrow part of a split button
+* [Component anatomy](component-anatomy.md): the parts inside a component and how they are related. In a composed component, some of those parts are components too
+* [Nested component](nested-component.md): a piece that also works on its own, such as a button inside a pop-up window
+* [Parent component](parent-component.md): the composed component is the parent of its pieces. An error message can belong to the form field as a whole, so the box you type in does not need to know about it
+
+</details>
+
+<details>
+
+<summary>To share a composed component: the finished piece, the blocks, or both? (2)</summary>
+
+* [Component library](component-library.md): the collection of components a team publishes. The finished piece can come first there. It depends on the smaller ones, so leaving those out can cause trouble
+* [Design system](../design-system.md): its team can give people the finished piece, the blocks or both. A developer who can build from the same pieces can compare the design with the code more easily
+
+</details>
+
+<details>
+
+<summary>Backlinks: 5 pages that link to Composed component</summary>
+
+**Design systems (5):** [Child component](child-component.md) · [Component](../component.md) · [Design system](../design-system.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Atomic Design, chapter 2 (Brad Frost)](https://atomicdesign.bradfrost.com/chapter-2/)
 * Code & specs: [Understanding Your UI as a Tree (React)](https://react.dev/learn/understanding-your-ui-as-a-tree)
 
-### Sources
+## Cited sources
 
 1. "The TextField wrapper component is a complete form control including a label, input, and help text." - Text Field, Material UI documentation [https://mui.com/material-ui/react-text-field/](https://mui.com/material-ui/react-text-field/)
 2. "TextField is composed of smaller components" - Text Field, Material UI documentation [https://mui.com/material-ui/react-text-field/](https://mui.com/material-ui/react-text-field/)
@@ -97,6 +125,3 @@ You may also hear **compound component**. In React, a common way of building int
 4. "An error message displayed if the field control fails validation." - Field, Base UI documentation [https://base-ui.com/react/components/field](https://base-ui.com/react/components/field)
 5. "Combine labels, controls, and help text to compose accessible form fields and grouped inputs." - Field, shadcn/ui documentation [https://ui.shadcn.com/docs/components/base/field](https://ui.shadcn.com/docs/components/base/field)
 6. "Recipe components are specific compositions of design system components (for the most part) that are to be consistently used across a product, but aren't agnostic enough to live in the design system." - Design system components, recipes, and snowflakes, Brad Frost [https://bradfrost.com/blog/post/design-system-components-recipes-and-snowflakes/](https://bradfrost.com/blog/post/design-system-components-recipes-and-snowflakes/)
-7. "In interfaces, molecules are relatively simple groups of UI elements functioning together as a unit." - Atomic Design, chapter 2, Brad Frost [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-8. "Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms." - Atomic Design, chapter 2, Brad Frost [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-9. "The `<MenuButton>`, `<MenuList>`, and `<MenuItem>` components each access and/or manipulate that state, and it's all done implicitly." - React Hooks: Compound Components, Kent C. Dodds [https://kentcdodds.com/blog/compound-components-with-react-hooks](https://kentcdodds.com/blog/compound-components-with-react-hooks)
