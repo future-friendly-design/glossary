@@ -14,7 +14,7 @@ related:
   - text-expansion
   - pseudolocalization
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -85,16 +85,130 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 ***
 
+## References
+
+**Also called:**
+
+* i18n: the short form, also used by the [W3C](https://www.w3.org/International/questions/qa-i18n), which writes standards for the web
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Case mapping](case-mapping.md) · [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Child component](../../design-terms/design-systems/child-component.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Component](../../design-terms/component.md) · [Component library](../../design-terms/design-systems/component-library.md) · [Component property](../../design-terms/design-systems/component-property.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [ICU](icu.md) · [Input method editor (IME)](input-method-editor.md) · [Keyboard layout](keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Language tag](language-tag.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Segmentation](../text-in-software/segmentation.md) · [Slot](../../design-terms/design-systems/slot.md) · [Spacing](../../design-terms/design-tokens/spacing.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md) · [Unicode](../text-in-software/unicode.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To plan the work: what comes before translation, and what comes after? (2)</summary>
+
+* [Localization (l10n)](localization.md): adapting a product to one language and place. It comes after internationalization, because a translator can change the words and cannot make a button wider
+* [Pseudolocalization](pseudolocalization.md): a test that swaps your text for a fake translation. Run it before any translator starts, because it shows text that was typed into the code and labels that may be cut off
+
+</details>
+
+<details>
+
+<summary>To add a language: what do you find out first? (5)</summary>
+
+* [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. Show it in the language picker, because somebody who cannot read the rest of the page still has to find it
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Look up what a new one changes, from its script and its fonts to the size of your components
+* [Language tag](language-tag.md): a short code that says which language a piece of text is in. Without it, a screen reader can read French aloud as if it were English
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A language in a script you already support is usually a smaller job than one that brings a new script
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): a script together with the rules of one language. Check both, because two languages in one script can still have different spelling and punctuation
+
+</details>
+
+<details>
+
+<summary>To design components that hold any language: what happens when the words change? (5)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let its text wrap and its box grow, because a button drawn to fit "Search" may cut off a translation
+* [Component library](../../design-terms/design-systems/component-library.md): the components a team publishes for others to use. Say there what each one does with a long label, so that every product that uses it starts from the same answer
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Settle these questions in it, because the same choice would otherwise come up again on every screen
+* [Text expansion](text-expansion.md): the growth in space that translated text often needs. The shortest labels tend to grow the most, so test buttons and tabs first
+* [Truncation](truncation.md): cutting text short to fit. It hides words from the reader, so make it the last choice
+
+</details>
+
+<details>
+
+<summary>To name spacing, layers and properties: does the name still fit when the layout is mirrored? (5)</summary>
+
+* [Child component](../../design-terms/design-systems/child-component.md): a part made to go inside one component. Name an icon in a button `icon-start` and not `icon-left`, because it sits on the right in Arabic
+* [Component property](../../design-terms/design-systems/component-property.md): something you can change on a component. When it is about a side, use the words "start" and "end", so that the name fits both directions
+* [CSS](../css.md): the code that styles web pages. It can set the space at the start of a line with `padding-inline-start`, which follows the direction of the text. `padding-left` always stays on the left
+* [Design token](../../design-terms/design-token.md): a design decision saved under a name. A token for one side needs "start" or "end" in its name too, or the name is wrong in a mirrored layout
+* [Spacing](../../design-terms/design-tokens/spacing.md): the empty space around and between things. Look at the space between an icon and its label: it has to change sides when the layout is mirrored
+
+</details>
+
+<details>
+
+<summary>To support another direction: which way does the text run, and what moves? (7)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. A line starts on the right, so the arrow for "next" has to point left
+* [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): left-to-right and right-to-left text in one line, such as a brand name in Latin letters in an Arabic sentence. Test components with both, because names and web addresses bring the two together
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Numbers inside the text still run from left to right, so test a line that has both
+* [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English and of most scripts. It is what a web page uses when nobody sets a direction, so a team may not notice that it has assumed it
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. A developer has to set it for the page, because naming the language in the code does not do it
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Look it up for each script you plan to support, before you decide where labels and icons go
+* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom, as in traditional Mongolian. A row that grows wider with its text now has to grow taller
+
+</details>
+
+<details>
+
+<summary>To follow the habits of each reader: what should software look up, so that nobody types it in? (5)</summary>
+
+* [Case mapping](case-mapping.md): changing small letters to capitals, or back. A label set in capitals can come out wrong: in Turkish, the capital of `i` is `İ`
+* [CLDR](cldr.md): a shared collection of data about languages. It holds how dates, numbers and plurals are written, so your team does not have to collect that for each language
+* [Collation](collation.md): the rules for putting text in order. Swedish puts `ä` after `z` and German puts it with `a`, so a list has to be sorted for its reader
+* [ICU](icu.md): ready-made code that many products use to write dates and sort lists. It can also hold several versions of one message, such as one for a single guest and one for many
+* [Locale](locale.md): a code for a language and a place, such as `en-GB`. Software uses it to decide whether the day or the month comes first, so a component has to treat a date as a value that changes, and not as fixed text
+
+</details>
+
+<details>
+
+<summary>To show and store every name: what can go wrong with the text itself? (5)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. A reader can count one where software counts two, so say in your specification what a limit counts
+* [Character encoding](../text-in-software/character-encoding.md): the agreed way to store characters as numbers. When two tools use different ones, `é` can turn into `Ã©`
+* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. A name can be stored correctly and still appear as empty boxes, so check the font for every language you add
+* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. Thai has no spaces between words, so software needs a dictionary to find where a word ends
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Storing text with it makes room for many scripts, and you still need fonts to show them
+
+</details>
+
+<details>
+
+<summary>To let people type in their language: do your text fields work with it? (2)</summary>
+
+* [Input method editor (IME)](input-method-editor.md): software that turns key presses into the characters a person means, as many people use for Chinese or Japanese. A search that starts at each key press starts before the word is finished
+* [Keyboard layout](keyboard-layout.md): the setting that decides which character each key gives. A shortcut that is one key in the United States can need Shift in France, so check your shortcuts
+
+</details>
+
+<details>
+
+<summary>Backlinks: 27 pages that link to Internationalization (i18n)</summary>
+
+**Internationalization & localization terms (12):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Input method editor (IME)](input-method-editor.md) · [Keyboard layout](keyboard-layout.md) · [Language tag](language-tag.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
+
+**Writing systems & script terms (2):** [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Vertical text](../../terms/vertical-text.md)
+
+**Language & linguistic terms (1):** [Language](../../language-terms/linguistics/language.md)
+
+**Design tokens (2):** [Design token](../../design-terms/design-token.md) · [Spacing](../../design-terms/design-tokens/spacing.md)
+
+**Design systems (6):** [Child component](../../design-terms/design-systems/child-component.md) · [Component](../../design-terms/component.md) · [Component library](../../design-terms/design-systems/component-library.md) · [Component property](../../design-terms/design-systems/component-property.md) · [Design system](../../design-terms/design-system.md) · [Slot](../../design-terms/design-systems/slot.md)
+
+**Text encoding & character terms (4):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Segmentation](../text-in-software/segmentation.md) · [Unicode](../text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Internationalization (MDN)](https://developer.mozilla.org/en-US/docs/Glossary/Internationalization)
 * Foundations: [Localization vs. Internationalization (W3C)](https://www.w3.org/International/questions/qa-i18n)
 
-### Sources
+## Cited sources
 
 1. "Internationalization is the design and development of a product, application or document content that enables easy localization for target audiences that vary in culture, region, or language" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
 2. "Internationalization is sometimes abbreviated i18n because there are eighteen letters between the "I" and the "N" in the English word" - Internationalization Glossary, W3C Group Note: Internationalization [https://www.w3.org/TR/i18n-glossary/#dfn-i18n](https://www.w3.org/TR/i18n-glossary/#dfn-i18n)

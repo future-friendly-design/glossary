@@ -17,8 +17,10 @@ related:
   - utf-16
   - unicode
   - code-point
+  - characters-encoding
+child_of: characters-encoding
 status: voice-passed
-updated: 2026-08-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -77,16 +79,93 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 
 ***
 
+## References
+
+**Parent:** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+**Also called:**
+
+* `charset`: the name in [HTML](https://developer.mozilla.org/en-US/docs/Glossary/Character_encoding), the code that holds the content of a web page
+
 ### Related terms and mentions
 
-[Character](character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Design system](../../design-terms/design-system.md) · [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [Grapheme cluster](grapheme-cluster.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Normalization](normalization.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tofu](../fonts/tofu.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To find out why a name looks wrong: what do you see in its place? (5)</summary>
+
+* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. When only some letters of a name are boxes, or look like another font, check this and not the encoding
+* [Normalization](normalization.md): rewriting text into one consistent form. When a name looks right and a search still does not find it, the cause may be here
+* [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a quotation mark. In English text, a curly quotation mark that turns into odd letters is often the first sign of a wrong encoding
+* [Surrogate pair](surrogate-pair.md): two storage slots that hold one character, such as an emoji. When software cuts the text between the two, a reader can see `�`
+* [Tofu](../fonts/tofu.md): the empty box that appears when no font has a shape for a character. It can have a question mark or an X inside. The stored name is not damaged, so add a font
+
+</details>
+
+<details>
+
+<summary>To choose how text is stored: which encoding is it, and is it the same everywhere? (3)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. It is the same in every Unicode encoding, and only the way it is written into the file changes
+* [Unicode](unicode.md): the standard that gives every character a number. "We use Unicode" does not say which encoding a file has, so ask that as well
+* [UTF-8](utf-8.md): the encoding to use for files and the web. Ask for it in every tool, database, export and spreadsheet that a name passes through
+
+</details>
+
+<details>
+
+<summary>To set a limit on a name: what does the software count? (3)</summary>
+
+* [Code unit](code-unit.md): the smallest piece of storage an encoding uses. The length that code reports often counts these, so the same limit can allow fewer letters in one script than in another
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit that people see
+* [UTF-16](utf-16.md): an encoding that some programming languages use inside. Many emoji count as two there, so a counter can jump by two
+
+</details>
+
+<details>
+
+<summary>To see whose names are at risk: which text did older encodings leave out? (4)</summary>
+
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Latin-1, an older encoding, has no number for `न`, so software that uses it cannot store that letter
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar. Many older encodings covered only English and some European languages, so look for them in old files and databases
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Test each form with a name in a script your team does not use, because English text can look right in the wrong encoding
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Before Unicode, one encoding could not hold them all, and it was hard to support more than a few languages in one database
+
+</details>
+
+<details>
+
+<summary>To repair it in the right place: is it the stored text or the font? (5)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. If the wrong ones are saved, the text has to be repaired and not only the setting
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write in it that every step stores names as UTF-8, and who to ask when one does not
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Changing it does not repair `Ã©`, because the software is asking for the wrong characters
+* [Glyph](../fonts/glyph.md): the shape a font holds for a character. With the wrong encoding, the font shows the right shapes for the wrong characters
+* [Internationalization (i18n)](../internationalization-and-localization/internationalization.md): the work that prepares a product for other languages. Settle the encoding there, before people start to save names
+
+</details>
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Character encoding</summary>
+
+**Text encoding & character terms (8):** [Character](character.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (4):** [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [Tofu](../fonts/tofu.md)
+
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../internationalization-and-localization/internationalization.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Encoding Standard (WHATWG)](https://encoding.spec.whatwg.org/)
 * Foundations: [Character encodings: Essential concepts (W3C)](https://www.w3.org/International/articles/definitions-characters/)
 
-### Sources
+## Cited sources
 
 1. "The character encoding reflects the way the coded character set is mapped to bytes for manipulation in a computer" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
 2. "it is usually impossible to combine different encodings on the same Web page or in a database, so it is usually very difficult to support multilingual pages using 'legacy' approaches to encoding" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
