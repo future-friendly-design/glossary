@@ -146,6 +146,10 @@ Documentation is the part of a design system that shows people how to use it.
 
 Handoff is when a design goes from the people who designed it to the people who will build it.
 
+[**CSS**](../../programming-terms/css.md)
+
+CSS, short for Cascading Style Sheets, is the code that styles web pages, such as their colours, text, spacing and layout.
+
 [**Versioning**](versioning.md)
 
 Versioning is giving each release of a design system its own number, so people know which snapshot in time they are using.
