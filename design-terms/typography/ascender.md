@@ -43,7 +43,7 @@ In [typography](../../terms/typography.md), an ascender is the part of a [glyph]
 
 Look at the word `bold`. The `b`, the `l` and the `d` each have a tall stroke that rises above the `o`. The part of each stroke above the `o` is an ascender.
 
-The `o` in `bold` reaches about the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters are lined up on.
+The `o` in `bold` reaches about the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that symbols are lined up on.
 
 The word is mostly used for lowercase letters.<sup>2</sup> Capital letters have a measurement of their own, the [cap height](cap-height.md). Digits can have ascenders too. Some fonts hold digits that are designed to look like lowercase letters, a [figure style](figure-styles.md) called oldstyle, and in most typefaces the oldstyle 6 and 8 have ascenders.<sup>3</sup>
 
@@ -55,7 +55,7 @@ Type two lines of text. The ascenders in the second line reach up towards the de
 
 A new script can change more than a new typeface. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) has no lowercase letters, so it has no x-height.<sup>5</sup> The word "ascender" is still used for the parts of its letters that reach high above the baseline, and they reach much further than ascenders in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>6</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask someone who reads the script.
 
-Ascenders also change the space around a label. The font keeps room for them, and often for the few characters and marks that reach further,<sup>7</sup> and that empty room can make a label look off-centre in a button with equal padding. [Vertical trim](vertical-trim.md) removes the room.<sup>8</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
+The room for ascenders also changes the space around a label. The font keeps that room for them, and often for the few characters and marks that reach further,<sup>7</sup> and that empty room can make a label look off-centre in a button with equal padding. [Vertical trim](vertical-trim.md) removes the room.<sup>8</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
 
 In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells software how much room to leave above the baseline, and CSS, the code that styles web pages, calls it the [ascent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the ascender of any one glyph.<sup>10</sup>
 
@@ -75,14 +75,14 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 * [Font](../../programming-terms/fonts/font.md): keeps room for its ascenders, and often for a few characters that reach further. That empty room can make a label look off-centre in a button
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, ascenders can touch the descenders in the line above
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has taller ascenders, check each text style again
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. Some typefaces have taller ascenders than others, so the old line height can be too tight
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Some typefaces have taller ascenders than others, so the old line height can be too tight
 * [Vertical trim](vertical-trim.md): cuts off the empty room above the text. Ascenders that are taller than the capitals stick out of a box that is trimmed to the cap height
 
 </details>
 
 <details>
 
-<summary>To add a language in another script: how far up do its letters reach? (4)</summary>
+<summary>To add a language in another script: how far up do its symbols reach? (4)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its ascenders tend to reach further from the baseline than Latin ones, so a line height that works for English can be too tight
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): lowercase letters such as b, d and h have ascenders. Do not take their height as the limit for other scripts
@@ -93,16 +93,16 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 <details>
 
-<summary>To name the parts of a letter: which word is right? (8)</summary>
+<summary>To name the parts of a glyph: which word is right? (8)</summary>
 
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is often called "ascender" in a font file, so ask whether somebody means that number or the top of a letter
-* [Baseline](baseline.md): the invisible line that letters are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
 * [Cap height](cap-height.md): the height of the capital letters. The word ascender is mostly used for lowercase letters
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase b is a character, and its shape in a font has an ascender
-* [Descender](descender.md): the opposite, the part of a letter that drops below the baseline
+* [Descender](descender.md): the opposite, the part of a glyph that drops below the baseline
 * [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 6 and the 8 usually have ascenders
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. An ascender is a part of that shape
-* [x-height](x-height.md): the height of short lowercase letters. The part of a letter above it is the ascender
+* [x-height](x-height.md): the height of short lowercase letters. The part of a lowercase letter above it is the ascender
 
 </details>
 
