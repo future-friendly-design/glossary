@@ -36,7 +36,7 @@ CSS, short for Cascading Style Sheets, is the code that styles web pages, such a
 
 It works together with HTML, the language web pages are written in. HTML holds the content of a page and its structure,<sup>2</sup> and CSS says how to show them.
 
-For example, this piece of CSS gives the buttons on a page a blue background, and some space around their labels, called padding:
+For example, this piece of CSS gives the buttons on a page a blue background, and some space, called padding, around their labels:
 
 ```css
 button {
@@ -117,7 +117,7 @@ Many decisions in a design file are written in CSS as the value of a property, s
 * [Letter spacing](../design-terms/typography/letter-spacing.md): Figma reads a number variable on it as pixels, and not as a percentage, so check the value that reaches the CSS
 * [Line height](../design-terms/typography/line-height.md): in CSS, a line height with no unit grows with the text, and one in pixels does not
 * [Naming pattern](../design-terms/design-tokens/naming-pattern.md): a token name can end with the CSS property it is for, such as `background-color`
-* [Spacing](../design-terms/design-tokens/spacing.md): CSS has margin, the space outside something. Figma's auto layout, the feature that arranges layers for you, does not
+* [Spacing](../design-terms/design-tokens/spacing.md): CSS has margin, the space outside something. Figma's auto layout, the feature that arranges layers for you, has no margin
 * [Vertical trim](../design-terms/typography/vertical-trim.md): the CSS that Figma shows for it uses names from an earlier draft of the CSS specification, so do not copy those lines
 
 </details>
