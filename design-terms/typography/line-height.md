@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 In [typography](../../terms/typography.md), line height is how much space each line of text takes up, including the text itself.<sup>1</sup>
 
-For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the font size.<sup>2</sup> Raise it to `2` and each line gets 32px. The letters stay the same size, and the lines sit further apart.
+For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the font size.<sup>2</sup> Raise it to `2` and each line gets 32px. The text stays the same size, and the lines sit further apart.
 
 An older word is [leading](leading.md), from the strips of lead that printers put between lines of metal type.<sup>3</sup> It can mean only the extra space between the lines, without the text.<sup>4</sup>
 
@@ -50,7 +50,7 @@ Line height decides how much room text gets, and text is in almost every part of
 | [Readability](readability.md) | Lines that are too close together are hard to read. Lines that are too far apart stop looking like one paragraph.<sup>5</sup> |
 | [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, together with other text spacing (Level AA).<sup>6</sup> |
 | Multiple [languages](../../language-terms/linguistics/language.md) | Two languages can need different values, even when both are written in Latin letters. Vietnamese can stack two [marks](../../language-terms/writing-systems-and-scripts/mark.md) on one letter,<sup>7</sup> so it can need taller lines than French. |
-| [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of symbols used for writing, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup><sup>9</sup> |
+| [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of symbols used for writing, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup> <sup>9</sup> |
 | [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font file stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md). A new typeface, or a different font file, may no longer fit the old line height. |
 | [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
 | [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, with no unit, line height is changed in one place, and it still follows the font size on every screen. A theme can change it for a language. |

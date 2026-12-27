@@ -80,7 +80,7 @@ So, for tables, prices and timers, a team saves the figure style in the text [st
 
 A smaller copy of the same font can lose its figure styles. [Font subsetting](../../programming-terms/fonts/font-subsetting.md) removes what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and the four figure features are not on it.<sup>21</sup>
 
-A new language brings one more check. The features are not limited to any [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.<sup>22</sup><sup>23</sup> Whether a font holds them for another script's own digits depends on that font, so test it with those digits.
+A new language brings one more check. The features are not limited to any [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.<sup>22</sup> <sup>23</sup> Whether a font holds them for another script's own digits depends on that font, so test it with those digits.
 
 Two neighbours are easy to mix up with figure styles, and each is a separate feature. A slashed zero helps tell 0 from a capital O, which is a matter of [legibility](legibility.md).<sup>24</sup> [Full-width](../../programming-terms/text-in-software/full-width.md) forms fill one square cell in Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text.<sup>25</sup>
 
