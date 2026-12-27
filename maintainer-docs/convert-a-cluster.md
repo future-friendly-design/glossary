@@ -91,7 +91,7 @@ Then run `python3 scripts/references.py --terms PAGE` on every page of the clust
 14. **Update the state tables** in the [templates](entry-templates/README.md) for your kind of page.
 15. **Open the pull request.** Say in it: terms that were dropped, terms left out of a group, pages with no parent, and gaps, which are reasons that matter for a decision and that the term's own page does not say. End the description with the lines in [AGENTS.md](../AGENTS.md#decisions-follow-ups-and-reading-list-maintainers-and-their-agents) from the start: GitHub's check fails without "Decisions:" and "Follow-ups:", and the checks in step 11 do not read the description.
 16. **Test the finished pages, last.** Nothing is called ready for Sam before this is done and written down.
-    First read all the pages of the cluster once, in order. On Typography that found six places where two pages disagreed, after each page had passed its own review.
+    First read all the bottom parts of the cluster once, in order, and the text above too if you changed it. That found places where two pages disagreed, six on Typography and eight on Design tokens, after each page had passed its own review.
     Give a fresh agent only the glossary's files on your branch, and two tasks:
     - the section's test question in [how-the-glossary-works.md](how-the-glossary-works.md#a-test-question-for-each-section), starting from one of your pages, and not the most obvious one. It names every page it opens, and the group or reason that sent it there;
     - about twelve situations a reader could be in, with only the labels, terms and reasons of a few pages. It says which page it would open for each. A wrong choice shows a label or a reason that does not fit.
