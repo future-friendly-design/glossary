@@ -149,7 +149,7 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Case mapping</summary>
+<summary>Backlinks: 14 pages that link to Case mapping</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
 
@@ -157,7 +157,7 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 **Design tokens (2):** [Casing](../../design-terms/design-tokens/casing.md) · [Token description](../../design-terms/design-tokens/token-description.md)
 
-**Design systems (4):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 **Font terms (2):** [Font](../fonts/font.md) · [Font weight](../fonts/font-weight.md)
 

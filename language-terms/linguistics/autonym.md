@@ -126,7 +126,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 <details>
 
-<summary>Backlinks: 43 pages that link to Autonym</summary>
+<summary>Backlinks: 44 pages that link to Autonym</summary>
 
 **Language & linguistic terms (9):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Exonym](exonym.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
