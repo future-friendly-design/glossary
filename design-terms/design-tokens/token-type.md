@@ -130,7 +130,7 @@ To try this in your own system, start here.
 * [Line height](../typography/line-height.md): a multiplier such as `1.5` has no unit, so its type is `number` and not `dimension`
 * [Spacing](spacing.md): the empty space between things and inside them. An amount with a unit, such as `0.5rem`, has the type `dimension`
 * [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. The type `dimension` is something else, a size or a distance
-* [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. Its name, such as Inter, has the type `fontFamily`
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of symbols and marks. Its name, such as Inter, has the type `fontFamily`
 * [Typography](../../terms/typography.md): also the name of a type in token files, for text settings that belong together: font, weight, size, line height and letter spacing
 
 </details>
@@ -147,13 +147,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Token type</summary>
+<summary>Backlinks: 11 pages that link to Token type</summary>
 
 **Design tokens (10):** [Composite token](composite-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md)
 
 **Design systems (1):** [Design system](../design-system.md)
-
-**Font terms (2):** [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 </details>
 

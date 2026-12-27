@@ -19,8 +19,9 @@ related:
   - fallback-font
   - font-subsetting
   - unicode
+child_of: font
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -75,16 +76,72 @@ Because the collection is large, load only the families you need. If a family is
 
 ***
 
+## References
+
+**Parent:** [Font](font.md)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Brand](../../design-terms/design-tokens/brand.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glyph](glyph.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SIL fonts](sil.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To choose the families you need: which scripts do you have to show? (7)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has a family of its own, Noto Sans Arabic, so adding "Noto Sans" alone does not give you Arabic
+* [Brand](../../design-terms/design-tokens/brand.md): a brand's font may not cover every script. Noto can fill the gap, and the two have to look good in one line
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has its own family, Noto Sans Devanagari, for languages such as Hindi
+* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): has its own family, Noto Sans Ethiopic, for languages such as Amharic
+* [Language](../../language-terms/linguistics/language.md): Noto covers more than 1,000 languages. Look for the family by the script your language is written in
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Noto is split into families by script, so list your scripts first
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A family for your script can still lack a character that your language needs, so check
+
+</details>
+
+<details>
+
+<summary>To add Noto to a product: what do you set up? (4)</summary>
+
+* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the Noto families as fallbacks, after your main font
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Load only the families you need before you cut one down, and check that the copy keeps the symbols people type
+* [Font weight](font-weight.md): how thick the strokes are. Some Noto families may have only one weight, so check each family for the weights your styles use
+* [Tofu](tofu.md): the empty box people see when no available font has a shape for a character. Add the Noto family for the script that the boxes belong to
+
+</details>
+
+<details>
+
+<summary>To check whether Noto is right for your readers: what can it not promise? (8)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. A newly added one may not be in Noto yet, so check the ones your languages need
+* [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the family you add, because the collection is not finished
+* [Glyph](glyph.md): the shape a font holds for a character. A font can have them all, and a word can still look wrong, so test real words
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Look at where the marks sit in a real word, with somebody who reads the script
+* [SIL fonts](sil.md): free fonts from SIL Global, under the same licence. They are made around the needs of particular communities, so compare them for your language
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A community may expect a form that Noto does not show
+* [Typeface](typeface.md): the design that a font carries. Noto aims to look consistent across scripts, and readers may prefer one made by their own designers
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It keeps growing, so a new script can be in it before Noto has a font
+
+</details>
+
+<details>
+
+<summary>Backlinks: 36 pages that link to Noto fonts</summary>
+
+**Font terms (7):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
+
+**Writing systems & script terms (25):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+
+**Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [SIL Open Font License](https://openfontlicense.org/)
 * Foundations: [Noto Fonts (project site)](https://notofonts.github.io/)
 
-### Sources
+## Cited sources
 
 1. "We do intend to support all scripts encoded by Unicode" "Google provides the direction, planning, and final aesthetic decisions" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
 2. "Noto is a collection of high-quality fonts for all modern and ancient languages" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)

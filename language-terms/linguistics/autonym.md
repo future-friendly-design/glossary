@@ -126,7 +126,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 <details>
 
-<summary>Backlinks: 44 pages that link to Autonym</summary>
+<summary>Backlinks: 42 pages that link to Autonym</summary>
 
 **Language & linguistic terms (9):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Exonym](exonym.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
@@ -134,7 +134,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 **Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
-**Font terms (3):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Tofu](../../programming-terms/fonts/tofu.md)
+**Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
 
 **Internationalization & localization terms (5):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
 

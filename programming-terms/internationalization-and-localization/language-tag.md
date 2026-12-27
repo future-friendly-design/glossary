@@ -150,7 +150,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Language tag</summary>
+<summary>Backlinks: 20 pages that link to Language tag</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
 
@@ -159,8 +159,6 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 **Language & linguistic terms (12):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Design systems (2):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md)
-
-**Font terms (1):** [Font](../fonts/font.md)
 
 **Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 

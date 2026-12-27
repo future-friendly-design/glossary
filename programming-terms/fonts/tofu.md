@@ -14,8 +14,9 @@ related:
   - glyph
   - font
   - font-coverage
+child_of: glyph
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,16 +67,60 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 
 ***
 
+## References
+
+**Parent:** [Glyph](glyph.md)
+
+**Also called:**
+
+* `.notdef` glyph: the name of the shape in a font file, as in the [OpenType recommendations](https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph)
+
 ### Related terms and mentions
 
-[Autonym](../../language-terms/linguistics/autonym.md) · [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Language](../../language-terms/linguistics/language.md) · [Noto fonts](noto-fonts.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To find out what went wrong: is it the font or the text? (6)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. Each box stands for one that was stored correctly, so nobody has to type it again
+* [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong symbols, such as `Ã©` for `é`, point to this, and empty boxes point to a font
+* [Fallback font](fallback-font.md): the next font that software tries. A box means that every font in your list failed, and the fonts on the device too
+* [Font](font.md): the file that holds the shapes. The same page can show boxes on one device and text on another, because devices have different fonts
+* [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the font you want to add, before you ship it
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. If the text used to be right, the cut may have removed its shapes
+
+</details>
+
+<details>
+
+<summary>To make the boxes go away: which font do you add? (4)</summary>
+
+* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): the script of Amharic and other languages. When its text turns into boxes, a font such as Noto Sans Ethiopic has the shapes
+* [Language](../../language-terms/linguistics/language.md): people type names and messages in many languages. Find out which ones, and add a font for each script they use
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts, split into families. Look for the family for your script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Find out which one the boxes belong to, and add a font for it
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Tofu</summary>
+
+**Font terms (6):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md)
+
+**Language & linguistic terms (2):** [Autonym](../../language-terms/linguistics/autonym.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md)
+
+**Text encoding & character terms (4):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [OpenType recommendations: Glyph 0, the .notdef glyph (Microsoft)](https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph)
 * Foundations: [The Unicode Standard 18.0, chapter 5: Implementation Guidelines](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
 
-### Sources
+## Cited sources
 
 1. "tofu being the nickname for the blank boxes that are shown when a computer or site lacks font support for a particular character" - More than 800 languages in a single typeface: creating Noto for Google, Monotype case study [https://www.monotype.com/resources/case-studies/more-than-800-languages-in-a-single-typeface-creating-noto-for-google](https://www.monotype.com/resources/case-studies/more-than-800-languages-in-a-single-typeface-creating-noto-for-google)
 2. "If a particular character cannot be displayed using any font, the user agent should indicate by some means that a character is not being displayed" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/#font-style-matching](https://www.w3.org/TR/css-fonts-3/#font-style-matching)

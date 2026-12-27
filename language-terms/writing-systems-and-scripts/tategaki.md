@@ -89,15 +89,13 @@ Setting it is more than turning a horizontal block ninety degrees. Digits and sh
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Tategaki</summary>
+<summary>Backlinks: 9 pages that link to Tategaki</summary>
 
 **Writing systems & script terms (6):** [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Script rules](script-rules.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
 
 **Design systems (1):** [Component](../../design-terms/component.md)
-
-**Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
 
 **Text encoding & character terms (1):** [Full-width](../../programming-terms/text-in-software/full-width.md)
 

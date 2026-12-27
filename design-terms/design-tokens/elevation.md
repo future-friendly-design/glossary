@@ -127,7 +127,7 @@ Your levels can be different from these. To plan your own, try this.
 <summary>To save a level: what goes in it, and what do developers call it? (6)</summary>
 
 * [Alias token](alias-token.md): takes its value from another token. The colour inside a shadow can do that, so the colour can switch in dark mode while the size stays
-* [CSS](../../programming-terms/css.md): the code that styles web pages. It draws a shadow with a property called `box-shadow`, so "box shadow" is the name a developer knows
+* [CSS](../../programming-terms/css.md): the code that styles web pages. It draws a shadow with a property called `box-shadow`, so "box shadow" is the name a web developer knows
 * [Decision token](decision-token.md): named for how a value is meant to be used. Level names such as `low` and `high` stay true after the shadow changes, and `shadow-4px` may not
 * [Design system](../design-system.md): with shared levels, two menus do not float at different heights for no reason
 * [Design token](../design-token.md): a design decision with a name. One token for each level saves people from choosing the blur, the spread and the colour every time
