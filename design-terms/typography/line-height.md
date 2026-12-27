@@ -127,7 +127,7 @@ If another way suits your team, use it.
 <summary>To support more languages and scripts: what changes when you add one? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters reach further than Latin ones, and its marks add more height
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): lines can sit further apart when part of the text is shown in another font
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): when the line height is left to the font, lines can sit further apart where part of the text is shown in another font
 * [Language](../../language-terms/linguistics/language.md): two languages can need different line heights, even in the same script
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height chosen for English can be too tight
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): in some scripts, symbols and marks reach further up and down than in Latin

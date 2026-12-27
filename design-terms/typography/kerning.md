@@ -44,7 +44,7 @@ Kerning is not [tracking](tracking.md), which changes the space between all the 
 
 | Who | What they do |
 | --- | --- |
-| The type designer | Finds the pairs that sit badly together, and stores how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>6</sup> In [OpenType](../../programming-terms/fonts/opentype.md), a font file format, they usually belong to a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, which can be kept in [GPOS](../../programming-terms/fonts/gpos.md), the part of the font that says where glyphs go.<sup>7</sup> An older font can keep them in a table of its own.<sup>8</sup> |
+| The type designer | Finds the pairs that sit badly together, and stores how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>6</sup> In [OpenType](../../programming-terms/fonts/opentype.md), a font file format, they usually belong to a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in [GPOS](../../programming-terms/fonts/gpos.md), the part of the font that says where glyphs go.<sup>7</sup> An older font can keep them in a table of its own.<sup>8</sup> |
 | Software | Uses the pairs, or not. Some tools can work out spacing of their own instead, such as the Optical setting in Adobe InDesign.<sup>9</sup> In CSS, the code that styles web pages, the property is `font-kerning`.<sup>10</sup> It changes nothing in a font that holds no kerning.<sup>11</sup> |
 | The designer | Chooses the font, and adjusts a pair by hand now and then in very large type. |
 
