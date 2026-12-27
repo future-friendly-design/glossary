@@ -13,11 +13,13 @@ related:
   - leading
   - line-height
   - vertical-trim
+  - font
+  - component
   - hanging-baseline
   - script-rules
   - typography
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -39,28 +41,45 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), the baseline refers to an invisible line that aligns glyphs that are placed together in a line of text. For example, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the bottoms of the letters "x," "n," and "m" rest on top of the alphabetic baseline, while the tail of "g" (known as the [descender](descender.md)) drops below it.
+In [typography](../../terms/typography.md), the baseline refers to an invisible line that aligns glyphs that are placed together in a line of text. For example, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the bottoms of the letters "x," "n," and "m" rest on top of the alphabetic baseline, while the tail of "g" (known as the [descender](descender.md)) drops below it. The alphabetic baseline is the name of the line that Latin letters sit on.
 
-However, not every [script](../../language-terms/writing-systems-and-scripts/script.md) sits its [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) on top of a baseline. The line a script aligns to depends on the script, and there are several baseline types. While this glossary doesn't cover every script, here are some you may want to explore. Select a linked term to open its glossary page:
+However, not every [script](../../language-terms/writing-systems-and-scripts/script.md), the set of symbols, marks and rules used to write one or more languages, sits its [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) on top of a baseline. The line a script aligns to depends on the script, and there are several baseline types. While this glossary doesn't cover every script, here are some you may want to explore. Select a linked term to open its glossary page:
 
 | Script                                                                             | Example languages           | Baseline                                                                                 | How symbols sit                                                                                                                                                | Example          |
 | ---------------------------------------------------------------------------------- | --------------------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
 | [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md)          | English, French, Vietnamese | Alphabetic baseline                                                                      | Symbols sit on the baseline, and descenders drop below it.<sup>1</sup>                                                                                         | page             |
-| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)       | Hindi, Marathi, Nepali      | [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) | Symbols hang from a top line, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md).<sup>2</sup>                                    | नमस्ते (namaste) |
-| [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md)          | Tamil                       | Alphabetic baseline                                                                      | An [abugida](../../language-terms/writing-systems-and-scripts/abugida.md) like Devanagari, but its symbols sit on the baseline instead of hanging.<sup>3</sup> | தமிழ் (tamizh)   |
-| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) (Han, Hangul, Kana) | Chinese, Japanese, Korean   | Ideographic baseline                                                                     | [Glyphs](../../programming-terms/fonts/glyph.md) are designed in a square and align to its top and bottom edges, not the alphabetic baseline.<sup>4</sup>                                                                 | 你好 (nǐ hǎo)      |
+| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)       | Hindi, Marathi, Nepali      | [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) | Most symbols hang from a line near the top, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md).<sup>2</sup>                                    | नमस्ते (namaste) |
+| [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md)          | Tamil                       | Alphabetic baseline                                                                      | Related to Devanagari (both are [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md)), but its symbols sit on the baseline instead of hanging.<sup>3</sup> | தமிழ் (tamizh)   |
+| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) (Han, Hangul, Kana) | Chinese, Japanese, Korean   | Ideographic baseline: the bottom edge of the square that each symbol is designed in                                                                     | Each symbol is designed in a square of the same size. Symbols line up by the edges of that square, the bottom one or the top one, and not by the alphabetic baseline.<sup>4</sup>                                                                 | 你好 (nǐ hǎo)      |
 
 ### Why it matters in design systems
 
-At the script level of the [design system](../design-system.md), the position of symbols along its baseline is defined by the [script rules](../../language-terms/writing-systems-and-scripts/script-rules.md). When we zoom into the typography part of the system, the baseline determines many sizing properties and glyph alignment defined within the font styling design decisions. The baseline matters most when a product adds a [language](../../language-terms/linguistics/language.md) in another script.
+If we zoom out to look at the entire [design system](../design-system.md), the baseline is a part of the typography and text rendering parts of the system for horizontal text that runs [left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) (LTR) or [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) (RTL).
 
-In horizontal text, whether [left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) or [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md), the baseline is where a [font](../../programming-terms/fonts/font.md)'s heights are measured from. Which heights a script has depends on the script. Latin has uppercase and lowercase letters, so it has a [cap height](cap-height.md) and an [x-height](x-height.md). [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) rest on a baseline too, but they have no letter case, so they have neither.<sup>5</sup> Arabic's [ascenders](ascender.md) and descenders also reach much further from the baseline than Latin's.<sup>6</sup> A shared baseline does not mean shared heights.
+The job of the baseline in the design system is to keep a line of text level, even when it mixes sizes or fonts. An icon beside the text is often placed in another way: it is centred. So when the baseline moves up or down, the text moves with it, and the icon does not.
 
-That is why a new script changes more than the symbols. [Line height](line-height.md), which has the older name [leading](leading.md), is usually measured from one baseline to the next.<sup>7</sup> When symbols reach further from the baseline, the line height may have to go up, and the buttons and rows that hold the text may need to grow.
+Take a button with an icon and the word Save. The icon is centred in the button. The word sits on the baseline, and the [font](../../programming-terms/fonts/font.md) decides how high that line is inside the [line height](line-height.md), the space that one line of text takes up.<sup>5</sup> So when a team changes the font, and keeps the text size and the line height, the word can move a little higher or lower. The icon has not moved, so it may no longer look centred beside the word.<sup>6</sup>
 
-Some scripts line up on something else. Devanagari symbols hang from a top line, so a label that is centred or trimmed by its bottom baseline may not look right to a reader. Trimming means cutting off the empty space around the text, which is called [vertical trim](vertical-trim.md) in Figma and `text-box-trim` in CSS.<sup>8</sup> In vertical Japanese text, [tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md), symbols line up along the middle of a column.<sup>9</sup> In Japanese text, the step from line to line is usually measured between the centres of the [characters](../../programming-terms/text-in-software/character.md), not between baselines.<sup>10</sup>
+<figure><img src="../../.gitbook/assets/baseline-two-fonts.png" alt="The same button in two fonts, with an icon and the word Save. The icon is at the same height in both. The word is higher in Newsreader than in Open Sans."><figcaption><p>The same button in two fonts, Open Sans and Newsreader, with the same text size, line height and padding. Drawn in Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-Thinking about a multi-language design system, it's important to remember that the alphabetic baseline is one way of aligning text, it is not universal. Calculating typography design decisions using the baseline of one script (most commonly Latin for English language support) will not scale across all languages. Line height, vertical trim and any text alignment pinned to a bottom baseline may need to be rebuilt when adding support for new languages in your design system.
+So a new font can shift the text in every [component](../component.md) that uses it, such as buttons, menus and tabs. The same thing can happen when the product adds a [language](../../language-terms/linguistics/language.md) and the team chooses another font for it. Then look at the places where text sits beside an icon, and move the icon up or down where it no longer looks centred beside the text.
+
+Thinking about a multi-language design system, it's important to remember that the alphabetic baseline is one way of aligning text, it is not universal. Calculating typography design decisions using the baseline of one script (most commonly Latin for English language support) will not scale across all languages. Line height, [vertical trim](vertical-trim.md) and any text alignment pinned to a bottom baseline may need to be rebuilt when adding support for new languages in your design system.
+
+### What is measured from the baseline
+
+The first four are about Latin letters. The last two are for every script.
+
+| Measurement | What it is | Measured from the baseline? |
+| --- | --- | --- |
+| [Cap height](cap-height.md) | The height of the capital letters, such as H | Yes, up to the top of the H<sup>7</sup> |
+| [x-height](x-height.md) | The height of the short lowercase letters, such as x | Yes, up to the top of the x<sup>8</sup> |
+| [Ascender](ascender.md) | Only the part of a letter above the x-height, such as the top of a b<sup>9</sup> | It starts at the x-height. How high it reaches is measured from the baseline |
+| [Descender](descender.md) | Only the part of a letter below the baseline, such as the tail of a g | Yes, down to the end of the tail |
+| [Line height](line-height.md) | How much space each line of text takes up, including the text | No. When every line has the same line height, it is the distance from one baseline to the next<sup>10</sup> |
+| Font size | The number you set, such as 16px. It is the size of an imaginary box that each symbol is designed in, and not the height of a letter<sup>11</sup> | No |
+
+[Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) have no capital and lowercase letters, so there is no cap height or x-height to measure.<sup>12</sup>
 
 ***
 
@@ -72,10 +91,11 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <details>
 
-<summary>To add a script: where do its symbols sit? (7)</summary>
+<summary>To add a script: where do its symbols sit? (8)</summary>
 
 * [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md): a type of script in which marks change the vowel of a consonant. The type does not tell you the baseline: Devanagari hangs from a top line, and Tamil sits on a bottom one
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
+* [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md): the family that Devanagari and Tamil both belong to. Related scripts do not all use the same baseline, so check the alignment for each script
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols are designed in a square and line up by its edges, not on the alphabetic baseline
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. The symbols hang from a top line, so line up by that line as well as by the bottom baseline
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): rests on a baseline like Latin. It has no letter case, so there is no cap height or x-height to measure from the baseline
@@ -88,7 +108,7 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <summary>To line text up without a bottom baseline: what do you use instead? (3)</summary>
 
-* [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Text in these scripts may look wrong to a reader when it is centred or trimmed by the bottom baseline
+* [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Text in these scripts may look wrong to a reader when it is trimmed at the bottom baseline
 * [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. Most symbols hang from it, so check that line as well as the bottom baseline
 * [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md): vertical Japanese text. The symbols line up along the middle of a column, not on a bottom baseline
 
@@ -96,24 +116,25 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <details>
 
-<summary>To measure type: which heights start at the baseline? (8)</summary>
+<summary>To measure type: what is measured from the baseline? (8)</summary>
 
 * [Ascender](ascender.md): the part of a glyph that rises above the short lowercase letters. How far it reaches is measured from the baseline
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers in a font file. They say how much room to leave above and below the baseline
 * [Cap height](cap-height.md): the distance from the baseline to the top of flat capital letters, such as H
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a g
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Its heights are measured from the baseline
-* [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English text. Turning the direction around does not move the line that heights are measured from
-* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew text. The heights are still measured from the baseline, and that does not mean that they are the same as in Latin
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Its letters are measured from the baseline
+* [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English text. Turning the direction around does not move the baseline
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew text. Its letters are still measured from the baseline, and they can reach further from it than Latin ones
 * [x-height](x-height.md): the distance from the baseline to the top of short lowercase letters, such as x
 
 </details>
 
 <details>
 
-<summary>To set the space around lines of text: what depends on the baseline? (3)</summary>
+<summary>To set the space around lines of text: what depends on the baseline? (4)</summary>
 
-* [Leading](leading.md): an older word for line height. In CSS it means something else, only the extra space, so do not read a CSS leading value as the step between baselines
+* [Component](../component.md): a reusable piece of a user interface, such as a button. A new font can move the text in a component up or down while a centred icon stays where it is, so check every component that puts text beside an icon
+* [Leading](leading.md): an older word for line height. In CSS it means something else, only the extra space, so do not read a CSS leading value as the distance between baselines
 * [Line height](line-height.md): usually measured from one baseline to the next. When symbols reach further from the baseline, the line height may have to go up
 * [Vertical trim](vertical-trim.md): a setting that can cut the text box at the baseline. Descenders then hang below the box
 
@@ -123,7 +144,7 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <summary>To plan for several languages: what decides where symbols line up? (7)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese text, the step between lines is usually measured from the centre of the characters, not from a baseline
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese text, the distance between lines is usually measured from the centre of the characters, not from a baseline
 * [Design system](../design-system.md): alignment worked out from the baseline of one script does not work for every language that the system supports
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The baseline is the line that glyphs are placed along
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so check everything that lines up with the bottom baseline
@@ -155,12 +176,14 @@ Thinking about a multi-language design system, it's important to remember that t
 ## Cited sources
 
 1. The alphabetic baseline is "Used in writing Latin, Cyrillic, Greek, and many other scripts" and "corresponds to the bottom of most, but not all, their characters", so their symbols sit on it and descenders fall below - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-2. "In Indic scripts that have a hanging baseline, the top alignment point is the hanging baseline"; the languages named include Hindi, which is written in Devanagari - Indic Layout Requirements, W3C Working Draft, 29 May 2020 [https://www.w3.org/TR/2020/WD-ilreq-20200529/](https://www.w3.org/TR/2020/WD-ilreq-20200529/)
-3. Tamil is listed among the "Scripts that don't have hanging baseline such as Kannada, Tamil, Telugu, Malayalam, Odia etc", so its symbols sit on a lower baseline even though it is an abugida like Devanagari - Indic Layout Requirements, W3C Working Draft, 29 May 2020 [https://www.w3.org/TR/2020/WD-ilreq-20200529/](https://www.w3.org/TR/2020/WD-ilreq-20200529/)
+2. "In Indic scripts that have a hanging baseline, the top alignment point is the hanging baseline"; the languages named include Hindi, which is written in Devanagari - Indic Layout Requirements, W3C Working Draft, 29 May 2020 [https://www.w3.org/TR/2020/WD-ilreq-20200529/](https://www.w3.org/TR/2020/WD-ilreq-20200529/); the letters "'hang' from a top bar (shiroreka) that runs across a word" - Hindi orthography notes, r12a [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+3. Tamil is listed among the "Scripts that don't have hanging baseline such as Kannada, Tamil, Telugu" - Indic Layout Requirements, W3C Working Draft, 29 May 2020 [https://www.w3.org/TR/2020/WD-ilreq-20200529/](https://www.w3.org/TR/2020/WD-ilreq-20200529/); the other Indic scripts are "historically connected with the Devanagari script as descendants of the ancient Brahmi script", and "The Tamil script is descended from the South Indian branch of Brahmi" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
 4. The ideographic-over and ideographic-under baselines are defined as "Corresponds to the line-over design edge of CJK (Han/Hangul/Kana) text" and "Corresponds to the line-under design edge of CJK (Han/Hangul/Kana) text" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-5. Hebrew "uses the so-called 'alphabetic' baseline, which is the same as for Latin", and has "no case distinction", so it carries no cap height or x-height - Hebrew Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
-6. The Arabic script is unicameral (it has no letter case, and so no cap height or x-height) and sits on a baseline along which letters join; "Arabic ascenders and descenders extend much further than those of the Latin script" - Text Layout Requirements for the Arabic Script, W3C Group Draft Note, 2 October 2025 [https://www.w3.org/TR/2025/DNOTE-alreq-20251002/](https://www.w3.org/TR/2025/DNOTE-alreq-20251002/)
-7. "Leading (or line height) is the vertical distance between lines of text. More precisely, the distance between their baselines (from one line's baseline to the following line's baseline)" - Kerning, tracking, leading and spacing in typography (TypeType) [https://typetype.org/blog/kerning-tracking-leading-and-spacing-in-typography/](https://typetype.org/blog/kerning-tracking-leading-and-spacing-in-typography/)
-8. `text-box-trim` "specifies which of the over and under edges of text content to trim", and with `text-box-edge` you can trim "the under edge flush with the font's baseline" - text-box-trim (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
-9. In vertical typographic mode "the central baseline is used as the dominant baseline when text-orientation is mixed or upright" - CSS Writing Modes Level 4, W3C Candidate Recommendation, 30 July 2019 [https://www.w3.org/TR/2019/CR-css-writing-modes-4-20190730/](https://www.w3.org/TR/2019/CR-css-writing-modes-4-20190730/)
-10. "specify the character size, the line length (the number of characters per line), the number of lines per page, and the line gap", "Line feed is the distance between two adjacent lines measured from their reference points" and "in vertical writing mode the horizontal center of the character frame is usually used, and with horizontal writing mode, the vertical center of the character frame is used" - Requirements for Japanese Text Layout, W3C Working Group Note, 11 August 2020 [https://www.w3.org/TR/2020/NOTE-jlreq-20200811/](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/)
+5. "every font has font metrics that specify a characteristic height above the baseline", and the space that is left in the line height is shared: "Half-leading is applied equally to both sides of the text" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+6. Our own test, in one browser: with 16px text and a 24px line height, the baseline in the button was 2px higher in Newsreader than in Open Sans, and the centred icon did not move. Whether the icon still looks centred is judged by eye - measured in Chrome 159 on a Mac, December 2026
+7. "Cap height is the height of a typeface’s uppercase letters, measured from the baseline to the top of flat-topped glyphs" - Cap height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/cap_height](https://fonts.google.com/knowledge/glossary/cap_height)
+8. "measured from the type’s baseline to the height of lowercase glyphs, not including any ascender or overshoot" - x-height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/x_height](https://fonts.google.com/knowledge/glossary/x_height)
+9. "An ascender is an upward part of a letterform (often a vertical stroke) that extends above the x-height and usually above the cap height, such as the stem of a lowercase b or d" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
+10. "Leading (or line height) is the vertical distance between lines of text. More precisely, the distance between their baselines (from one line's baseline to the following line's baseline)" - Kerning, tracking, leading and spacing in typography (TypeType) [https://typetype.org/blog/kerning-tracking-leading-and-spacing-in-typography/](https://typetype.org/blog/kerning-tracking-leading-and-spacing-in-typography/)
+11. "The point size of a typeface refers to the size of the body, the imaginary area that encompasses each character in a font" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
+12. "Arabic has no case distinction" - Arabic orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html); for Hebrew, "There is no case distinction" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
