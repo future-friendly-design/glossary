@@ -111,7 +111,7 @@ When you start working with the format, try this.
 
 **Also called:**
 
-* DTCG: the short form on [the group's own site](https://www.designtokens.org/). People also say "DTCG tokens", or "the spec", for the format it writes
+* DTCG: the short form on [the group's own site](https://www.designtokens.org/). People also say "the spec" for the format the group writes. The format itself says that it is not a W3C Standard<sup>20</sup>
 
 ### Related terms and mentions
 
@@ -185,3 +185,4 @@ When you start working with the format, try this.
 17. "As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative." and "The key words MAY, MUST, MUST NOT, SHOULD, and SHOULD NOT in this document are to be interpreted as described in BCP 14" - Design Tokens Format Module 2025.10, 1. Conformance [https://www.designtokens.org/tr/2025.10/format/#x1-conformance](https://www.designtokens.org/tr/2025.10/format/#x1-conformance)
 18. "The token’s unit value must be set to px. Other values are not supported." - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 19. "Anyone may participate." and "No Membership is required." - About W3C Community and Business Groups, W3C [https://www.w3.org/community/about/](https://www.w3.org/community/about/)
+20. "It is not a W3C Standard nor is it on the W3C Standards Track." - Design Tokens Format Module 2025.10, Status of This Document [https://www.designtokens.org/tr/2025.10/format/#sotd](https://www.designtokens.org/tr/2025.10/format/#sotd)

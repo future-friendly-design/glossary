@@ -137,7 +137,7 @@ To try this in your own system, start here.
 <summary>To set options up in Figma: who should see them? (3)</summary>
 
 * [Figma variable](../figma-variable.md): Figma's own stored value. Every option that is saved as one shows up in the list designers choose from, until you hide or limit it
-* [Scoping](../design-systems/scoping.md): limits which properties a variable shows up for. It can keep a blue out of the list when somebody sets a corner, but it is not a lock
+* [Scoping](../design-systems/scoping.md): limits which properties a variable shows up for. It can keep a blue made for text out of the list when somebody picks a background, but it is not a lock
 * [Variable collection](../design-systems/variable-collection.md): a group of related variables. Options can have one of their own, apart from the variables people apply in designs
 
 </details>
