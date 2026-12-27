@@ -59,7 +59,7 @@ Readability comes from many decisions that work together, so a change to one of 
 
 ### Example
 
-Take one paragraph in which every character is clear, and make it hard to read three ways without changing the font. The reasons below come from the W3C's explanation of success criterion 1.4.8.
+Take one English paragraph in which every character is clear, and make it hard to read three ways without changing the font. The reasons below come from the W3C's explanation of success criterion 1.4.8.
 
 1. Let the lines run the full width of a wide screen. Long lines are a barrier for some readers, who have trouble keeping their place.<sup>17</sup>
 2. Pull the lines close together. Some readers find it difficult to track text where the lines are close together.<sup>18</sup>

@@ -50,7 +50,7 @@ A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for 
 
 The x-height changes how big a typeface looks, and how easily people can read a small label. Check it when the typeface changes, and when you choose one for captions, labels and other small text.
 
-Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. A font size measures an imaginary box around each symbol, not the symbol you see.<sup>5</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>6</sup>
+Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. A font size measures the imaginary box that each glyph is designed in, not the glyph you see.<sup>5</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>6</sup>
 
 So when the typeface changes, all the text can look bigger or smaller, although no size was changed. A team then has to choose the font sizes again. The line height and the number of characters in a line depend on the size, so they have to be checked too.
 
