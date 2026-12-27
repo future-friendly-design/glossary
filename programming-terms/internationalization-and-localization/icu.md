@@ -102,7 +102,7 @@ This is where ICU reaches into design. A message has to be written and translate
 
 <summary>To find the cause of a mistake: is it the code or something else? (3)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. If the characters themselves come out wrong, look at the encoding and the font, and not at the formats in ICU
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. If the text itself looks wrong, look at the encoding and the font, and not at the formats in ICU
 * [CLDR](cldr.md): the shared data that ICU reads. Check first that the product asked for the right locale. If it did, and only the name of a month is wrong, look at the data in CLDR
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Storing text with it does not write a date the way a reader expects. That is a job for code such as ICU
 

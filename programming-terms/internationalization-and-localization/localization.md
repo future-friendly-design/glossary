@@ -52,7 +52,7 @@ A language and a place come with habits that readers there expect a product to f
 | The direction of the text | English is written left to right. Arabic and Hebrew are written right to left<sup>9</sup> |
 | How a person's name is ordered | In the Chinese name Yao Ming, the family name, Yao, comes first<sup>10</sup> |
 | Pictures and icons | An image or icon can be misread, or give offence, in another culture<sup>11</sup> |
-| Money and typing | The currency can change, and so can the [keyboard layout](keyboard-layout.md), the arrangement of keys people type with<sup>12</sup> |
+| Money and typing | The currency can change, and so can the [keyboard layout](keyboard-layout.md), the setting that decides which character each key gives<sup>12</sup> |
 
 Nobody has to work these conventions out again for each product. Many of them are gathered in [CLDR](cldr.md), a shared collection of language and regional information that operating systems and programs read.<sup>13</sup> It is built by contributors, and a person can sign up to supply and check the information for their own language.<sup>14</sup>
 

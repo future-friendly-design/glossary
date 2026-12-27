@@ -55,9 +55,9 @@ The cost of a wrong order falls on the person looking for something. Someone who
 
 Language is not the only thing that changes the order. Inside a single language, a dictionary and a phone book can sort the same words differently.<sup>10</sup>
 
-Many [scripts](../../language-terms/writing-systems-and-scripts/script.md) are not alphabets at all, so there is no alphabetical order to fall back on. [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) can be sorted by how they are pronounced or by how they are drawn.<sup>11</sup> Sorting them by sound usually needs the pronunciation to be kept with the text,<sup>12</sup> which in a product can mean one more field in the form and one more column in the data.
+Not every [script](../../language-terms/writing-systems-and-scripts/script.md) has one fixed order to fall back on. [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) can be sorted by how they are pronounced or by how they are drawn.<sup>11</sup> Sorting them by sound usually needs the pronunciation to be kept with the text,<sup>12</sup> which in a product can mean one more field in the form and one more column in the data.
 
-Search follows sorting. If a language sorts two letters as the same letter, a search in that language should treat them as the same letter too.<sup>13</sup>
+Search follows sorting. If the rules of a language sort two symbols as the same one, a search in that language should treat them as the same one too.<sup>13</sup>
 
 The shared rulebook for all of this is the Unicode Collation Algorithm. It gives one starting order for every character, built so that it can be adjusted for each language.<sup>14</sup> It is published as Unicode Technical Standard #10, which is a specification of its own and not a part of the [Unicode Standard](../text-in-software/unicode-standard.md).<sup>15</sup> The adjustments for each language are published in [CLDR](cldr.md), a public collection of language conventions. Software chooses a set of rules from a [locale](locale.md), the code that says which language and regional conventions the reader expects. The order follows the reader and not the names: in a list of cities, a German reader expects a Swedish city in its German place too.<sup>16</sup>
 

@@ -36,7 +36,7 @@ CLDR sits beside [Unicode](../text-in-software/unicode.md), the standard that gi
 
 ### Why it matters in design systems
 
-Look at a list of files on a phone. Each file has a date beside it, a size, and a place in alphabetical order.<sup>6</sup> Change the phone's language and all three can change. The people who built the file list probably worked out none of it themselves, because all three are usually supplied by CLDR.<sup>7</sup>
+Look at a list of files on a phone. Each file has a date beside it, a size, and a place in the sorted order.<sup>6</sup> Change the phone's language and all three can change. The people who built the file list probably worked out none of it themselves, because all three are usually supplied by CLDR.<sup>7</sup>
 
 There are far too many of these conventions for one product team to collect, and they are easy to get wrong for a language nobody on the team reads. So the collecting is done once, in public, and every product shares the result.
 
