@@ -39,7 +39,7 @@ Before you add a new kind of section, search the glossary for one that already d
 
 ### Guidance
 
-For "Do and don't" and "In practice". The table to copy is on [Autonym](../../language-terms/linguistics/autonym.md). These rules are Claude's.
+For "Do and don't" and "In practice". The table to copy is on [Autonym](../../language-terms/linguistics/autonym.md). These rules are Claude's, after Sam asked: "do we even use the word autonym again that table?"
 
 - Say what to do first, and why second. What a tool cannot do is a reason, and never the advice itself.
 - Name the term, and start with the advice a designer needs most.
@@ -63,7 +63,7 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 ## Definition
 
 - The first sentence names the term, stands on its own and can be quoted. `summary` in the frontmatter is the same sentence, word for word.
-- Settle first what kind of term it is, from sources in its own field: a typography term, a CSS property, a tool's setting? Line height first opened as a CSS property, and it is a typography term.
+- Settle first what kind of term it is, from sources in its own field: a typography term, a CSS property, a tool's setting? Line height opened as a property in CSS and design tools, and it is a typography term.
 - It says what kind of thing the term is, not only what it looks like or does. A nukta is "a dot-shaped mark", not "a dot".
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
@@ -102,7 +102,7 @@ On design token, design system and systems thinking pages the same model applies
 | The term is | Show | Such as |
 | --- | --- | --- |
 | Part of a chain | What makes it matter, what changes next, and what changes after that | Script, Autonym |
-| Made of requirements, such as a font, a keyboard and data | Take one part away, and follow only that one: what fails first, what fails after it, and what a team then does | Endangered language, SILICON |
+| Made of requirements, such as a font, a keyboard and data | Take one part away at a time, in the order they are needed, and follow what fails | Endangered language, SILICON |
 | An outcome of many decisions | Which decisions change it, and at the end what a team then decides | Readability |
 | Mostly about words | Who can misunderstand it, and what then goes wrong, in place of the two steps | Symbol |
 
@@ -122,7 +122,7 @@ On design token, design system and systems thinking pages the same model applies
   - If nothing supports it, look for a link that something does support. Only then state the two facts without the "so". Never take out a true link to be safe.
   - Does somebody have to do something in between that a reader could miss? "The token changes, so the button turns blue" leaves out the person who runs the tool and publishes the site.
   - Write "may" or "often" where the source does, and link each part of the chain to its page.
-- **Use a mistaken idea only when teams really have it,** and correcting it shows the chain. Say it as a teammate would, then what is true in it, and why it is not enough, as on Script and Autonym. A thing that breaks goes under Common mistake, with its fix, unless it is a step in the chain or the term is mostly about words.
+- **Use a mistaken idea only when teams really have it,** and correcting it shows the chain. Say it as a teammate would, then what is true in it, and why it is not enough, as on Script and Autonym. What breaks, and how to fix it, goes under Common mistake. If it fits both, Common mistake wins. Two kinds of term do show it here: one that is mostly about words, and one made of requirements.
 - **End running text on the last true step,** such as what a team decides. End on what a person can then do only when the steps above show it, as on Autonym. A bigger closing sentence about people is where drafts claimed too much.
 - **Move what is not part of the chain, and do not lose it.** Advice usually goes in the [section for guidance](#guidance), and a fact in the section it fits. An accessibility rule gets a sentence or a row of its own, as on Line height. A fact with no source comes out, and the pull request says so. A table of facts that the next step needs can stay, as on [Tracking](../../design-terms/typography/tracking.md). Check that no word loses its explanation, and no claim its source.
 - **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
@@ -155,12 +155,12 @@ It does not repeat "Why it matters" or the example.
 ## Length
 
 About 450 to 900 words above the `***` is normal for a page with several sections, and many pages need fewer. This is a guide and not a target.
-Cut before you add, and never add words to reach a number.
+Cut before you add, and never add words to reach a number. Sam, about a draft of 2,035 words: "I don't even want to read it all."
 
 ## Depth
 
 `depth` in the frontmatter says how much a page holds.
-A page with a Common mistake is `deep`, and a page without one is `core`.
+A page with a Common mistake is `deep`, and a page without one is `core`, apart from [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md).
 A `core` page is complete. Do not add sections only to make a page `deep`.
 
 ## References
@@ -241,7 +241,7 @@ This is the full map of the term: every term the page links, tables included, ap
 **Writing a reason:**
 
 A good reason helps somebody decide. It names what is easy to miss, or what changes because of it: "a new one may not fit the old line height", and not "related to fonts".
-For agents these lines are "all the little gotchas along the way" ([how they use them](../how-the-glossary-works.md#how-people-and-agents-use-it)).
+For agents these lines are, in Sam's words, "all the little gotchas along the way" ([how they use them](../how-the-glossary-works.md#how-people-and-agents-use-it)).
 
 1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. When that page says nothing about your term, use the text and sources of your own page.
 2. Check it with the six questions in [How to convert a cluster, step 5](../convert-a-cluster.md#for-each-page), for a single new reason too.
@@ -275,6 +275,6 @@ The text on the pages in Writing systems & scripts is Sam's own writing, and age
 | | |
 | --- | --- |
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
-| Last changed | 2026-12-26: "Every sentence" is new, and every "so" is checked by itself, because fact checks had passed sentences that were not literally true. Older changes are in records 0036 to 0039 |
+| Last changed | 2026-12-26: "Every sentence" is new, because fact checks had passed sentences that were not literally true. Every "so" is checked by itself, because reviewers found more wrong links than wrong facts. Older changes are in records 0036 to 0039 |
 | Converted | To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
 | Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
