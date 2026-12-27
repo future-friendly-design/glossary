@@ -35,7 +35,7 @@ tags:
 
 ## Definition
 
-A language is a system of words and grammar that a community uses to communicate by speaking or signing, and often by writing too.<sup>1</sup><sup>2</sup>
+A language is a system of words and grammar that a community uses to communicate by speaking or signing, and often by writing too.<sup>1</sup> <sup>2</sup>
 
 For example, Punjabi, Yoruba and American Sign Language are all languages. No single definition says where one language ends and the next begins.<sup>3</sup>
 
