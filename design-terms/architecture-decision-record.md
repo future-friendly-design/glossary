@@ -26,7 +26,7 @@ child_of: design-system
 contrasts_with:
   - governance
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -99,22 +99,70 @@ To start your own, try this.
 
 ***
 
-### Also called
+## References
 
-ADR is the short form that most teams say. Some sources write architectural decision record.<sup>11</sup> The same community also uses "any decision record" for decisions outside software architecture, such as design.<sup>12</sup>
+**Parent:** [Design system](design-system.md)
 
-Decision log can mean two things. In this entry, the record is one living document that you keep adding decisions to. In other teams, each decision is its own file and the decision log is the whole collection.<sup>13</sup> Both work.
+**Also called:**
+
+* ADR: the short form, used by [adr.github.io](https://adr.github.io/), a community that collects templates and tools
+* Decision log: here it is one document that you keep adding to. For [the same community](https://adr.github.io/), it is the whole collection of a project's records
 
 ### Related terms and mentions
 
-[Breaking change](breaking-change.md) · [Component](component.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Dialect](../language-terms/linguistics/dialect.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Source of truth](source-of-truth.md) · [System boundary](systems-thinking/system-boundary.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
+<details>
 
-### Further reading
+<summary>To decide whether to write a record: what will people ask later? (5)</summary>
+
+* [Component](component.md): a reusable piece of an interface. Somebody may ask why a component was split or renamed, and the finished component does not say
+* [Design token](design-token.md): a design decision written down with a name. It shows which grey you chose, and not the greys you turned down
+* [Hierarchy](design-tokens/hierarchy.md): the order of importance, as in `primary` and `secondary`. The example on this page records why one team keeps those words out of its names
+* [Naming convention](design-tokens/naming-convention.md): a team's rules for names. When the record says why a word was chosen, nobody has to argue about it again
+* [System boundary](systems-thinking/system-boundary.md): the line between what is inside your system and what is outside it. When the line moves, the record can say why
+
+</details>
+
+<details>
+
+<summary>To keep the record beside other documents: what goes in the record, and what goes somewhere else? (4)</summary>
+
+* [Controlled vocabulary](design-tokens/controlled-vocabulary.md): a list of words a team has agreed on. The list holds the words, and the record can hold the reasons for them
+* [Documentation](design-systems/documentation.md): shows people how to use a part. The record shows why the part is the way it is
+* [Governance](design-systems/governance.md): how a team decides who can change the design system. The record keeps what they decided, and why
+* [Source of truth](source-of-truth.md): the place a team trusts for the current version of a decision. The record can say which place that is, and why
+
+</details>
+
+<details>
+
+<summary>When a decision changes: who needs the reason? (3)</summary>
+
+* [Breaking change](breaking-change.md): an update that makes an engineer change the code by hand. When it was a new name, the written reason helps to stop somebody from changing the name back
+* [Handoff](design-systems/handoff.md): when a design goes to the people who build it. "Why is it not blue?" already has an answer when the developer asks
+* [Versioning](design-systems/versioning.md): giving each release a number. A list of changes says what is new, and a link from it to the record says why
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Architecture decision record</summary>
+
+**Design systems (8):** [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md)
+
+**Language & linguistic terms (1):** [Dialect](../language-terms/linguistics/dialect.md)
+
+**Design tokens (4):** [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Design token](design-token.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md)
+
+**Systems thinking (1):** [System boundary](systems-thinking/system-boundary.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Documenting Architecture Decisions (Michael Nygard)](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
 * Resource library: [Design Tokens aren't enough (Sam Gordashko)](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 
-### Sources
+## Cited sources
 
 1. "Your design tokens (that shows the what) Your component documentation (that shows the how)" and "So for design systems, the ADR captures the reasoning behind your decisions" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 2. "ADRs will be numbered sequentially and monotonically. Numbers will not be reused. If a decision is reversed, we will keep the old one around, but mark it as superseded." - Michael Nygard, Documenting Architecture Decisions [https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
@@ -126,6 +174,3 @@ Decision log can mean two things. In this entry, the record is one living docume
 8. "The moment you're discussing "should this be X or Y?" - that's when you document it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 9. "When a pattern changes, update the date and add notes about what evolved." and "But if something is truly obsolete or conflicting information that could cause more confusion than clarity, go ahead and remove it." - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 10. "Let me show you an example from my Future Friendly UI system to make this concrete:" - Sam Gordashko, Design Tokens aren't enough. Architecture Decisions need a place in your Design System. [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-11. "An Architectural Decision Record (ADR) captures a single AD and its rationale" - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
-12. "ADR usage can be extended to design and other decisions ("any decision record")." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)
-13. "The collection of ADRs created and maintained in a project constitute its decision log." - Architectural Decision Records, adr.github.io [https://adr.github.io/](https://adr.github.io/)

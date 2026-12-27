@@ -25,7 +25,7 @@ child_of: design-system
 contrasts_with:
   - architecture-decision-record
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -103,21 +103,54 @@ To set up your own way of deciding, try this.
 
 ***
 
-### Also called
+## References
 
-You may also read governance model or governance process. A contribution model is one part of it. It says how people outside the team that looks after the system can add or fix something, and a contribution is a step of that work that you can point to when it is done.<sup>14</sup>
+**Parent:** [Design system](../design-system.md)
 
-Governance is not the same as recording decisions. An [architecture decision record](../architecture-decision-record.md) keeps what was decided and why. Governance is about who gets to decide, and how. You will want both.
+**Also called:**
+
+* Governance model: the name for one way of setting it up, in [a guide by Figma](https://www.figma.com/resource-library/design-system-governance/)
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Scale](../design-tokens/scale.md) · [Scaling](../systems-thinking/scaling.md) · [Source of truth](../source-of-truth.md) · [System boundary](../systems-thinking/system-boundary.md) · [Versioning](versioning.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To agree on a change: who decides, and about what? (5)</summary>
+
+* [Component library](component-library.md): the collection of components a team publishes. You can let only a few people publish it, and tell everybody else how to ask
+* [Scale](../design-tokens/scale.md): a range of sizes in order. A team can pick a size from the shared scale for its own shorter rows. The shared system does not change, so there is no shared change to agree on yet
+* [Scaling](../systems-thinking/scaling.md): doing more without the same amount of extra work. When more teams use one system, more people can ask for changes, so agree on how to handle a request before they ask
+* [Source of truth](../source-of-truth.md): the place a team trusts for the current version of a decision. Other teams can use it and add what they need in their own files, without changing it
+* [System boundary](../systems-thinking/system-boundary.md): the line between what is inside the design system and what is outside it. The boundary says what is inside, and governance says who may move that line
+
+</details>
+
+<details>
+
+<summary>To let people know: what happens after a change is agreed? (4)</summary>
+
+* [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision. Governance says who decides, and the record says what they decided and why
+* [Deprecation](deprecation.md): marks a part as no longer recommended while it still works. Somebody has to decide when the old part goes, and check that nobody uses it
+* [Documentation](documentation.md): shows people how to use the design system. When a new part moves into the shared system, it can get a page that says how to use it
+* [Versioning](versioning.md): giving each release a number. People can see which release has the change, and choose when to update
+
+</details>
+
+<details>
+
+<summary>Backlinks: 9 pages that link to Governance</summary>
+
+**Design systems (7):** [Architecture decision record](../architecture-decision-record.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md)
+
+**Systems thinking (2):** [Scaling](../systems-thinking/scaling.md) · [System boundary](../systems-thinking/system-boundary.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [A Design System Governance Process (Brad Frost)](https://bradfrost.com/blog/post/a-design-system-governance-process/)
 
-### Sources
+## Cited sources
 
 1. "Product teams' primary concern is getting work out the door, not to uphold the integrity of the design system." and "which may involve hacking styles, creating a slew of one-off components, or abandoning the design system altogether." - Brad Frost, A Design System Governance Process [https://bradfrost.com/blog/post/a-design-system-governance-process/](https://bradfrost.com/blog/post/a-design-system-governance-process/)
 2. "How are new pattern requests handled?" and "How are old patterns retired?" and "Who approves changes to the design system?" and "How will people find out about changes?" - Brad Frost, Atomic Design, chapter 5 [https://atomicdesign.bradfrost.com/chapter-5/](https://atomicdesign.bradfrost.com/chapter-5/)
@@ -132,4 +165,3 @@ Governance is not the same as recording decisions. An [architecture decision rec
 11. "a core team owns the foundations, while product teams contribute within agreed guardrails" - Design system governance, Figma [https://www.figma.com/resource-library/design-system-governance/](https://www.figma.com/resource-library/design-system-governance/)
 12. "A "snowflake", which is a one-off component that only really pertains to one specific product or use case" - Brad Frost, A Design System Governance Process [https://bradfrost.com/blog/post/a-design-system-governance-process/](https://bradfrost.com/blog/post/a-design-system-governance-process/)
 13. "it's absolutely essential to establish a governance process that best fits your organization." - Brad Frost, A Design System Governance Process [https://bradfrost.com/blog/post/a-design-system-governance-process/](https://bradfrost.com/blog/post/a-design-system-governance-process/)
-14. "a contribution is a measurable completion of a step in a process used to deliver a system output." - Nathan Curtis, Defining Design System Contributions [https://nathanacurtis.substack.com/p/defining-design-system-contributions-eb48e00e8898](https://nathanacurtis.substack.com/p/defining-design-system-contributions-eb48e00e8898)

@@ -22,7 +22,7 @@ related:
   - design-system
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -101,26 +101,64 @@ Two more things to try:
 
 ***
 
-### Also called
+## References
 
-People often just say version or version number. SemVer is short for Semantic Versioning, which is one set of rules. Two others sound close and are different:
+**Parent:** [Design system](../design-system.md)
 
-* **Version history** is the record a tool keeps of a file. Figma has one for the changes you make to a file.<sup>14</sup> It helps you go back to an earlier one. When you publish a library, Figma also lets you describe the changes for the people who use it.<sup>15</sup> A changelog can hold the full story.
-* **Calendar Versioning**, or CalVer, bases the number on the release calendar and not on the kind of change.<sup>16</sup>
+**Also called:**
 
-"Version" is also not a good word for a small or a red button. Those are [variations](variation.md) of one component, and they exist at the same time. The [Variant](variant.md) page explains how a design tool names them. On this page, "version" means a release.
+* Semantic Versioning, or SemVer: the name of [one set of rules](https://semver.org/) for the three numbers, and not another word for versioning
+* Calendar Versioning, or CalVer: [another set of rules](https://calver.org/), where a part of the number usually comes from the date of the release
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Governance](governance.md) · [Variant](variant.md) · [Variation](variation.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To choose the next number: what changed, and what has a number of its own? (5)</summary>
+
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. In Semantic Versioning, from 1.0.0 on, the first number goes up, even for one renamed token
+* [Component](../component.md): a reusable piece of an interface. Each one can have a number of its own, so a team can update the button and leave the rest
+* [Component library](component-library.md): the collection of components a team publishes. With one number for all of it, a big change to one component moves the number for every component
+* [Deprecation](deprecation.md): marks a part as no longer recommended while it still works. In Semantic Versioning, the middle number goes up when you add the mark, because nothing stops working yet
+* [Governance](governance.md): how a team decides who can change the design system. Somebody can check what was added and removed before the release goes out, and whether the number fits
+
+</details>
+
+<details>
+
+<summary>To say what is in a release: where do people read about it? (2)</summary>
+
+* [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision. A list of changes can link to it, so people can judge whether an update is worth the work
+* [Documentation](documentation.md): shows people how to use the design system. It can say what your three numbers mean, because not every team uses the same rules
+
+</details>
+
+<details>
+
+<summary>To say "version": do people hear a release or a look? (2)</summary>
+
+* [Variant](variant.md): one item in a set of versions in a design tool. Two designers can both have variant "small" and still be on different releases
+* [Variation](variation.md): one way of setting up a component, such as the red button. The red one and the blue one exist at the same time, so neither is a newer version
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Versioning</summary>
+
+**Design systems (10):** [Architecture decision record](../architecture-decision-record.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Governance](governance.md) · [Variant](variant.md) · [Variation](variation.md)
+
+**Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html)
 * Design tools: [View a file's version history (Figma Learn)](https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history)
 * Foundations: [Versioning Design Systems (Nathan Curtis)](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
 
-### Sources
+## Cited sources
 
 1. "GOV.UK Frontend's version number follows the format MAJOR.MINOR.PATCH" and "We aim to follow semantic versioning" - Staying up to date, GOV.UK Frontend [https://frontend.design-system.service.gov.uk/staying-up-to-date/](https://frontend.design-system.service.gov.uk/staying-up-to-date/)
 2. "The Carbon Design System team aims to follow Semantic Versioning (semver) for each of the packages that we ship." - Versioning, Carbon Design System (IBM) [https://github.com/carbon-design-system/carbon/blob/main/docs/guides/versioning.md](https://github.com/carbon-design-system/carbon/blob/main/docs/guides/versioning.md)
@@ -135,6 +173,3 @@ People often just say version or version number. SemVer is short for Semantic Ve
 11. "A design system versioning by library applies the same version number to all system assets simultaneously" - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
 12. "enables adopting teams to mix and match button version 5.3.1 with form checkbox 3.1.0 and radio 1.1.0 in the same page." - Nathan Curtis, Versioning Design Systems, on versioning by component [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
 13. "A changelog is a file which contains a curated, chronologically ordered list of notable changes for each version of a project." - Keep a Changelog 1.1.0 [https://keepachangelog.com/en/1.1.0/](https://keepachangelog.com/en/1.1.0/)
-14. "Keep track of changes you've made to your files with version history." - View a file's version history, Figma Learn [https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history](https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history)
-15. "This allows you to communicate decisions and changes to the people who use your library." - Publish a library, Figma Learn [https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library](https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library)
-16. "CalVer is a versioning convention based on your project's release calendar." - Calendar Versioning [https://calver.org/](https://calver.org/)

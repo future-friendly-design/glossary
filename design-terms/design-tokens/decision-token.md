@@ -146,11 +146,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Decision token</summary>
+<summary>Backlinks: 23 pages that link to Decision token</summary>
 
 **Design tokens (18):** [Alias token](alias-token.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
 
-**Design systems (6):** [Accessibility](../design-systems/accessibility.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md)
+**Design systems (5):** [Accessibility](../design-systems/accessibility.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md)
 
 </details>
 

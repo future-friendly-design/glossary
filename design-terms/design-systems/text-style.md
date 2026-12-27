@@ -22,7 +22,7 @@ related:
   - breakpoint
 child_of: style
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -103,20 +103,87 @@ To try this with your own text styles, start here.
 
 ***
 
-### Also called
+## References
 
-Some teams say type style.<sup>9</sup> The [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md), which publishes a format for token files, calls the token type `typography`,<sup>10</sup> so you may hear typography token as well. Be careful with "font style". In CSS, the code that styles web pages, `font-style` is only the setting for italic and slanted text.<sup>11</sup>
+**Parent:** [Style](style.md)
+
+**Also called:**
+
+* Type style: the name in [Carbon](https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview), by IBM
+* `typography`: the name of the matching type of token in [the shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
 
 ### Related terms and mentions
 
-[Ascender](../typography/ascender.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Composite token](../design-tokens/composite-token.md) · [Descender](../typography/descender.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Emphasis](../design-tokens/emphasis.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Hierarchy](../design-tokens/hierarchy.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](style.md) · [Theme](../theme.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To name a text style: will the name still be right later? (4)</summary>
+
+* [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. The size of a style can change there while its name stays the same
+* [Emphasis](../design-tokens/emphasis.md): how much something stands out. A word such as `strong` still fits when semi-bold becomes bold
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. A style with `bold` in its name is wrong on the day the weight changes
+* [Hierarchy](../design-tokens/hierarchy.md): the order of importance. `H1` and `H2` are levels on a web page, so a style with that name is hard to use for anything else
+
+</details>
+
+<details>
+
+<summary>To fill in a text style: what does a text style hold? (4)</summary>
+
+* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a text. In Figma, a percentage goes into the style itself, because a number variable is read as pixels
+* [Line height](../typography/line-height.md): how much space each line takes up. It is saved with the size, because the two only look right together
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): extra options built into a font. In Figma, a text style can save them, and a font that does not have them cannot show them
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. It is one of the settings, and it can come from a variable
+
+</details>
+
+<details>
+
+<summary>To use a text style in more languages and themes: what has to be checked again? (4)</summary>
+
+* [Figma variable](../figma-variable.md): a value saved under a name in Figma. It can hold another typeface for each language, so check which text styles use it
+* [Language](../../language-terms/linguistics/language.md): try each style with real text in every language you support
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): the set of symbols a language is written with. A line height that suits English can be too tight for the marks in another script
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. Only the parts of the style that use variables can change with it
+
+</details>
+
+<details>
+
+<summary>To share a text style with developers: what is it called in the tokens? (4)</summary>
+
+* [Composite token](../design-tokens/composite-token.md): one token with several values that belong together. A typography token is one of these, and it may not hold everything that the text style holds
+* [Design system](../design-system.md): with one set of names for its text styles, designers and developers can use the same name
+* [Design token](../design-token.md): a design decision written down with a name. The text style is a way to use one in Figma, and it is not the token
+* [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md): writes a shared format for token files. The format has a type called `typography`, so a developer may say typography token
+
+</details>
+
+<details>
+
+<summary>Backlinks: 18 pages that link to Text style</summary>
+
+**Design systems (4):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Style](style.md) · [Theme](../theme.md)
+
+**Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
+
+**Typography (4):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Line height](../typography/line-height.md) · [Tracking](../typography/tracking.md)
+
+**Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
+
+**Font terms (3):** [Font weight](../../programming-terms/fonts/font-weight.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Typography type, Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
 * Design tools: [Create and apply text styles (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles)
 
-### Sources
+## Cited sources
 
 1. "Use the table below to see which properties are included in text styles." and "Color / fill" and "Horizontal and vertical alignment" and "Resizing behavior" - Create and apply text styles, Figma Learn [https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles](https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles)
 2. "you can choose whether to include color and alignment as part of the style." - Text Styles, Sketch [https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/)
@@ -126,6 +193,3 @@ Some teams say type style.<sup>9</sup> The [Design Tokens Community Group](../de
 6. "heading-01 Type: IBM Plex Sans Size: 14px", "heading-03 Type: IBM Plex Sans Size: 20px" and "heading-07 Type: IBM Plex Sans Size: 54px" - Type sets, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/typography/type-sets/](https://carbondesignsystem.com/elements/typography/type-sets/)
 7. "Type-based size and family utilities" and ".font-heading-lg" - Font size and family, U.S. Web Design System [https://designsystem.digital.gov/utilities/font-size-and-family/](https://designsystem.digital.gov/utilities/font-size-and-family/)
 8. "CSS property: font-weight" and ".text-bold" - Text styles, U.S. Web Design System [https://designsystem.digital.gov/utilities/text-styles/](https://designsystem.digital.gov/utilities/text-styles/)
-9. "controlled usage of type styles helps manage the display of content" - Typography, Carbon Design System [https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview](https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview)
-10. "The $type property MUST be set to the string typography." - Design Tokens Format Module 2025.10, 9.8 Typography [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
-11. "The font-style CSS property sets whether a font should be styled with a normal, italic, or oblique face from its font-family." - font-style, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-style](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-style)
