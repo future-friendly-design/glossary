@@ -65,7 +65,7 @@ Each script expects something different. This glossary does not cover every scri
 
 A reader can change the tracking too. WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, requires that no content is lost when somebody sets it to 0.12 times the font size, together with other text spacing (Level AA).<sup>18</sup><sup>19</sup> Text in a script that does not use letter spacing is an exception.<sup>20</sup> More space makes a label longer, so its button needs room to grow. The [Readability](readability.md) page has the whole rule.
 
-So a value chosen for English cannot serve every language. A team decides the tracking for each script, and zero is a real choice. When tracking is saved as a [design token](../design-token.md), a named design decision that tools and code share, a [theme](../theme.md) can give it another value for a language in the code. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
+A team can choose zero for one language and keep some tracking for another. When tracking is saved as a [design token](../design-token.md), a named design decision that tools and code share, a [theme](../theme.md) can give it another value for a language in the code. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
 
 ### Do and don't
 
