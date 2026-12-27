@@ -54,7 +54,7 @@ While it's tempting to use the terms font and typeface interchangeably, they are
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | What should our product look like?                                                                | The typeface.                                                                                    |
 | What do we hold a licence for?                                                                    | The fonts. A licence is permission to use font software.<sup>4</sup>                             |
-| What does a page download?                                                                        | The fonts, each one a separate file.                                                                   |
+| What does a page download?                                                                        | The font files.                                                                   |
 | What does a [design token](../../design-terms/design-token.md) such as `font-family-body` hold? | A typeface, by its family name. Software then has to match that name to a font file.<sup>5</sup> |
 | Which [languages](../../language-terms/linguistics/language.md) can we show text in?                                                                      | The fonts, because the shapes are held in the files.<sup>6</sup>                                 |
 

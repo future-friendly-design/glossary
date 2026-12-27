@@ -78,8 +78,8 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 ### In practice
 
 * **Test one real word for each behaviour.** The table above is a test plan. Pick a word that joins, a word with a required ligature, a word with a conjunct and a word with a reordered mark, and put them into every tool your text passes through: the design tool, the browser, and anything that produces a PDF or an image. If you do not read the script, ask someone who does, because broken text can look fine to a person who cannot read it.
-* **Keep letter spacing at zero for scripts that join.** Extra space can pull joined symbols apart, depending on the tool, and readers of the Arabic script expect connected letters to stay connected.<sup>19</sup> If your [design system](../../design-terms/design-system.md) has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), give them the value zero for these scripts.
-* **Look for a second font setting in office tools.** LibreOffice keeps one font setting for text in the Latin script and a separate one for complex text layout.<sup>20</sup> Set your [brand](../../design-terms/design-tokens/brand.md) fonts in both when you build templates.
+* **Keep letter spacing at zero for scripts that join.** Extra space can pull joined symbols apart, depending on the tool, and readers of the Arabic script expect connected letters to stay connected.<sup>19</sup> If your [design system](../../design-terms/design-system.md) has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), give them the value zero for these scripts. Do not space out ordinary words in Devanagari either, because the bar along the top of a word breaks wherever space is added.<sup>20</sup>
+* **Look for a second font setting in office tools.** LibreOffice keeps one font setting for text in the Latin script and a separate one for complex text layout.<sup>21</sup> When you build templates, set your [brand](../../design-terms/design-tokens/brand.md) font in the first, and in the second a font that covers the other script you need, such as Arabic.
 
 ***
 
@@ -136,7 +136,7 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 
 <summary>To set up a design system for these scripts: what do you set, and what do you test? (4)</summary>
 
-* [Brand](../../design-terms/design-tokens/brand.md): in LibreOffice, choose the brand's font for these scripts in the second font setting, or the text may use another font
+* [Brand](../../design-terms/design-tokens/brand.md): in LibreOffice, the brand's font goes in the first font setting. It may not cover these scripts, so choose a font that does for the second
 * [Design system](../../design-terms/design-system.md): list the tools your team uses, and test each script in every one
 * [Design token](../../design-terms/design-token.md): a design decision with a name. In a theme for Arabic, a token for letter spacing can have the value zero
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): the space between all the characters. Keep it at zero for scripts that connect, because it can pull connected letters apart
@@ -201,4 +201,5 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 17. "HarfBuzz won't help you with bidirectionality" - What HarfBuzz doesn't do, HarfBuzz Manual [https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html](https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html)
 18. Of the scripts of South Asia: "With minor historical exceptions, they are written from left to right" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
 19. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
-20. "you can change the formatting for the following font types", which include "Western text font - Latin character sets" and "Complex text layout font - right-to-left text direction" - Font, LibreOffice Help [https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html](https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html)
+20. "The top bar is broken in letter spacing and the space letter is added between orthographic syllable" - Indic Layout Requirements, W3C Working Draft, 6. Letter Spacing [https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing](https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing)
+21. "you can change the formatting for the following font types", which include "Western text font - Latin character sets" and "Complex text layout font - right-to-left text direction" - Font, LibreOffice Help [https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html](https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html)
