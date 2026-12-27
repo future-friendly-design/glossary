@@ -65,7 +65,7 @@ Each script expects something different. This glossary does not cover every scri
 
 A reader can change the tracking too. WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, requires that no content is lost when somebody sets it to 0.12 times the font size, together with other text spacing (Level AA).<sup>18</sup><sup>19</sup> Text in a script that does not use letter spacing is an exception.<sup>20</sup> More space makes a label longer, so its button needs room to grow. The [Readability](readability.md) page has the whole rule.
 
-A team can choose zero for one language and keep some tracking for another. When tracking is saved as a [design token](../design-token.md), a named design decision that tools and code share, a [theme](../theme.md) can give it another value for a language in the code. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
+A team can choose zero for one language and keep some tracking for another. When tracking is saved as a [design token](../design-token.md), a named design decision that tools and code share, a [theme](../theme.md) in the code can give it another value for one language. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
 
 ### Do and don't
 
@@ -77,7 +77,7 @@ A team can choose zero for one language and keep some tracking for another. When
 
 ### Common mistake
 
-**Saying "kerning" when you mean tracking.** Google Fonts Knowledge says that many people who are new to typography do this.<sup>27</sup> A note such as "add some kerning to the labels" can send a developer to `font-kerning`. That CSS property controls the kerning stored in the font,<sup>28</sup> and it cannot space out a whole label. Say tracking or letter spacing, and give the value.
+**Saying "kerning" when you mean tracking.** Google Fonts Knowledge says that many people who are new to typography do this.<sup>27</sup> A note such as "add some kerning to the labels" can send a developer to `font-kerning`. That CSS property controls whether the kerning stored in the font is used,<sup>28</sup> and it cannot space out a whole label. Say tracking or letter spacing, and give the value.
 
 ***
 
@@ -126,7 +126,7 @@ A team can choose zero for one language and keep some tracking for another. When
 * [Design token](../design-token.md): a named design decision that tools and code share. Save tracking as a share of the font size, and check that each tool reads it that way
 * [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. A tracking of 50 is `0.05em` in CSS and `5%` in Figma
 * [Text style](../design-systems/text-style.md): saves tracking together with the font, the weight, the size and the line height, so that every label gets the same
-* [Theme](../theme.md): can give the tracking token another value for a language in the code, such as zero for Arabic
+* [Theme](../theme.md): in the code, it can give the tracking token another value for one language, such as zero for Arabic
 
 </details>
 
@@ -145,7 +145,7 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <summary>To talk about space in text: which other words sound close? (2)</summary>
 
-* [Kerning](kerning.md): the space between one pair of letters. Tracking is added on top of it, to every pair
+* [Kerning](kerning.md): a change to the space between one pair of letters. Tracking is added on top of it, to every pair
 * [Leading](leading.md): space between lines, and not between letters
 
 </details>

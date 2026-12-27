@@ -59,7 +59,7 @@ The second trap comes with a new language. Think of a wedding invitation or the 
 
 In Arabic, connected letters are not a clue to a style, because the script is connected in print as well.<sup>4</sup> The letters kāf ك, tāʾ ت and bāʾ ب are written كتب, joined, in plain typefaces and ornate ones alike. This is a rule of the script, called [joining](../../language-terms/writing-systems-and-scripts/joining.md). Other scripts have handwriting styles with other jobs. Kai, a style for Chinese text with clear handwriting features, is commonly used in official documents and textbooks.<sup>5</sup>
 
-So the choice may not carry over. For each new script, a team asks a designer who reads it which style carries the same feeling. It may not be a handwriting style at all. The product can then have a different typeface for each language.
+So the choice may not carry over. For each new script, a team asks a designer who reads it which style carries the same feeling. It may not be a handwriting style at all. The product can then have a different typeface for each script.
 
 ***
 
@@ -76,7 +76,7 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <details>
 
-<summary>To say which script you mean: a style of typeface, or the letters of a language? (6)</summary>
+<summary>To say which script you mean: a style of typeface, or a set of symbols used for writing? (6)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a script in the other meaning, a set of symbols. Its letters are connected in plain typefaces too
 * [Design token](../design-token.md): a named design decision that tools and code share. A token called `script` can be read both ways, so choose a clearer name

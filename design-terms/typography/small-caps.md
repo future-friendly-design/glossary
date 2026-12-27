@@ -57,9 +57,9 @@ A word in capital letters stands out in a paragraph. Sometimes that is the point
 
 So they depend on the font. When a [design system](../design-system.md) changes to a font that holds none, the text [style](../design-systems/style.md) still asks for them, and a browser will usually imitate them,<sup>13</sup> unless it is told not to.<sup>14</sup> The word may no longer blend in, and that is easy to miss.
 
-They depend on the script too, which is the set of symbols a language is written with. A script with one set of letters has no capitals to make small. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>15</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>16</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>17</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>18</sup>
+They depend on the script too, which is the set of symbols a language is written with. A script with one set of letters has no capitals, and so no small caps. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>15</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>16</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>17</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>18</sup>
 
-When a label in small caps is translated into Arabic or Hindi, the style has nothing to change. Whatever the small caps were there to show, such as a heading or a category, is gone. A team then has to show it another way in that script, and decide how with somebody who reads it.
+When a label in small caps is translated into Arabic or Hindi, the style has nothing to change. What the small caps were there to show, such as that the text is a heading or a category, is lost. A team then has to show it another way in that script, and decide how with somebody who reads it.
 
 ### Examples
 
@@ -79,7 +79,7 @@ Each of these uses the same font, one that holds real small caps.
 
 ### Common mistake
 
-**Letting software fake them.** When small caps are requested in CSS and the font holds none, software should imitate them, for example by replacing the lowercase letters with scaled-down capitals.<sup>26</sup> The result is an imitation of the same kind as [faux bold](../../programming-terms/fonts/faux-bold.md). Fake small caps come out too tall, and their vertical strokes are too light beside the rest of the font.<sup>27</sup> Imitation of this kind is a fallback, and it does not reach the quality of a design made for the purpose.<sup>28</sup>
+**Letting software fake them.** When small caps are requested in CSS and the font holds none, the CSS rules say that software should imitate them, for example by replacing the lowercase letters with scaled-down capitals.<sup>26</sup> The result is an imitation of the same kind as [faux bold](../../programming-terms/fonts/faux-bold.md). Fake small caps come out too tall, and their vertical strokes are too light beside the rest of the font.<sup>27</sup> Imitation of this kind is a fallback, and it does not reach the quality of a design made for the purpose.<sup>28</sup>
 
 Nothing warns you when it happens, and the text still looks like small caps at a glance.
 
@@ -117,7 +117,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital and lowercase letters. Check that the font holds small caps for Cyrillic, and not only for Latin
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has no capitals, so a heading in small caps loses that style when it is translated into Hindi
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital and lowercase letters, so test the small caps with real Greek text
-* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has one set of letters, so there are no capitals to make small
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has one set of letters, so it has no capitals and no small caps
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital and lowercase letters, and small caps let an acronym such as UNICEF blend in with the words around it
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Small caps only work in a script that has capital and lowercase letters
 

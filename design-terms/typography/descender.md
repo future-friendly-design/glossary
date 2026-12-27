@@ -48,7 +48,7 @@ In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-scr
 
 ### Why it matters in design systems
 
-Descenders need room below a line of text, before the next line or the edge of a button. A [design system](../design-system.md) decides how much, and has to look again when the [typeface](../../programming-terms/fonts/typeface.md) changes or a product adds a language.
+Descenders need room below a line of text, before the next line or the edge of a button. A [design system](../design-system.md) decides how much, and its team has to look again when the [typeface](../../programming-terms/fonts/typeface.md) changes or a product adds a language.
 
 Put the word `page` in a button and `HELLO` in the one beside it. If [vertical trim](vertical-trim.md) cuts the text box at the baseline, which CSS, the code that styles web pages, allows,<sup>4</sup> the tails of the `p` and the `g` hang below the box. The padding is the same number in both buttons, and it looks tighter under `page`.
 

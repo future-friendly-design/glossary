@@ -52,7 +52,7 @@ In a [design system](../design-terms/design-system.md), typography is a [composi
 
 Those decisions are made once and then used on every screen, which is why they are worth making on purpose.
 
-But they do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, to another. When a design system adds a [language](../language-terms/linguistics/language.md), look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), identify which typography properties it maps to, and decide again for that script.
+But they do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, to another. When a product adds a [language](../language-terms/linguistics/language.md), look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), identify which typography properties it maps to, and decide again for that script.
 
 Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those [components](../design-terms/component.md) get their line height from a [design token](../design-terms/design-token.md), a named design decision that tools and code share, a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code. Line height is one setting. A team checks each of the others in the text style the same way.
 
@@ -77,12 +77,12 @@ Two languages that share a script can need different values too. A line height t
 
 <summary>To set the space around text: which setting do you need? (7)</summary>
 
-* [Kerning](../design-terms/typography/kerning.md): the space between one pair of letters. Most of it is already in the font
+* [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of letters. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
 * [Letter spacing](../design-terms/typography/letter-spacing.md): the name for tracking in Figma and CSS
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It often has to change when you add a language
 * [Measure](../design-terms/typography/measure.md): the length of a line. Lines that are too long make the next one hard to find
-* [Tracking](../design-terms/typography/tracking.md): even space between all the letters of a text. In a script with connected letters, it can break the words
+* [Tracking](../design-terms/typography/tracking.md): a change to the space between all the letters of a text, by the same amount. In a script with connected letters, it can break the connections
 * [Vertical trim](../design-terms/typography/vertical-trim.md): removes the extra space above and below the text, so that a label can look centred in a button
 
 </details>

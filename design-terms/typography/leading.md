@@ -59,7 +59,7 @@ The whole step does not start at a baseline everywhere. Japanese typesetting has
 
 Take 16px text with 24px from one baseline to the next. That is 150% of the size of the type.
 
-Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of those 24 for its letters. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above the letters and 2.5px below. Both people are describing the same paragraph.
+Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px for its letters. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above the letters and 2.5px below. Both people are describing the same paragraph.
 
 ***
 
@@ -99,7 +99,7 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 
 <summary>To talk about space in text: which other words sound close? (2)</summary>
 
-* [Tracking](tracking.md): space between letters. Leading is about the space between lines
+* [Tracking](tracking.md): a change to the space between letters. Leading is about the space between lines
 * [Vertical trim](vertical-trim.md): removes the extra space above the first line and below the last one, and part of that is what CSS calls leading
 
 </details>

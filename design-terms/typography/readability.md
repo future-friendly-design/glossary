@@ -37,11 +37,11 @@ tags:
 
 In [typography](../../terms/typography.md), readability is how comfortably a reader can move through a block of text.<sup>1</sup>
 
-A block of text is a paragraph or more, which means several lines that follow one another. Readability also depends on the person and on the words, and typography decides how the block is set. The size of the type and the spacing around it are part of it.<sup>2</sup> So is the length of each line, called the [measure](measure.md).<sup>3</sup> The spacing has its own names. The space between lines is set with [line height](line-height.md), which has the older name [leading](leading.md). The space added evenly between letters is [tracking](tracking.md), set with the [letter spacing](letter-spacing.md) control.
+A block of text is a paragraph or more, which means several lines that follow one another. Readability also depends on the person and on the words, and typography decides how the block is set. The size of the type and the spacing around it are part of it.<sup>2</sup> So is the length of each line, called the [measure](measure.md).<sup>3</sup> The spacing has its own names. The space between lines is set with [line height](line-height.md), which has the older name [leading](leading.md). The space between all the letters is changed evenly with [tracking](tracking.md), set with the [letter spacing](letter-spacing.md) control.
 
 Readability is a different question from [legibility](legibility.md), which is how easily a reader can see and recognise [characters](../../programming-terms/text-in-software/character.md), and tell one from another. Text that is hard to make out is also harder to read. But every character in a paragraph can be clear, and the paragraph can still be tiring to read.
 
-The word also has a second meaning, used in writing and content work. There, readability measures how complex the words and sentences are, and it is usually reported as a reading level.<sup>4</sup> Formulas such as Flesch-Kincaid give the score.<sup>5</sup> That meaning is about the wording. This entry is about how the text is set.
+The word also has a second meaning, used in writing and content work. There, readability is a measure of how complex the words and sentences are, and it is usually reported as a reading level.<sup>4</sup> Formulas such as Flesch-Kincaid give the score.<sup>5</sup> That meaning is about the wording. This entry is about how the text is set.
 
 ### Why it matters in design systems
 
@@ -96,7 +96,7 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 * [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. Some readers change it themselves to make text easier to read
 * [Line height](line-height.md): how much space each line takes up. Lines that are too close are hard to follow, and lines that are too far apart stop looking like a paragraph
 * [Measure](measure.md): the length of a line. When a line is too long, the start of the next one is hard to find
-* [Tracking](tracking.md): space added evenly between letters. Very small lowercase text often gets a little more, to keep the letters apart
+* [Tracking](tracking.md): an even change to the space between letters. Very small lowercase text often gets a little more space, to keep the letters apart
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. A new one can look bigger or smaller, so check the size, the line height and the measure again
 
 </details>

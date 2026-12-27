@@ -58,7 +58,7 @@ This glossary uses tracking as the main entry. See [Tracking](tracking.md) for w
 
 A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>8</sup> So 50 becomes `0.05em`, and that is 0.8 pixels on 16 pixel text and 1.6 pixels on 32 pixel text. A positive value moves the characters apart, a negative value moves them closer together,<sup>9</sup> and zero adds nothing.<sup>10</sup>
 
-A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>11</sup> So check what a [design token](../design-token.md) for letter spacing turns into in each tool before you rely on it.
+A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>11</sup> So check how each tool reads a [design token](../design-token.md) for letter spacing before you rely on it.
 
 ***
 
@@ -77,7 +77,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <summary>To choose a value: how much space, and in which script? (2)</summary>
 
-* [Kerning](kerning.md): the space between one pair of letters. In Figma, the Letter spacing field changes only that pair when the cursor is between the two letters
+* [Kerning](kerning.md): a change to the space between one pair of letters. In Figma, the Letter spacing field changes only that pair when the cursor is between the two letters
 * [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have letters that must not be pulled apart
 
 </details>

@@ -55,7 +55,7 @@ Figure styles are some of the designs a [typeface](../../programming-terms/fonts
 
 "Figure" is the word typographers use for a digit.<sup>3</sup> A figure style is a set of [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) holds, for the same ten [characters](../../programming-terms/text-in-software/character.md), such as 0 to 9. Choosing a style changes how the digits look and how wide they are. It does not change which characters are in the text.<sup>4</sup>
 
-The examples here use the digits 0 to 9, which are used with the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) and with a large variety of other [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md).<sup>5</sup> Many [scripts](../../language-terms/writing-systems-and-scripts/script.md) also have digits of their own,<sup>6</sup> such as the digits ٠ to ٩ used with the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), ० to ९ in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and ๐ to ๙ in the [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md). Those are different characters. Choosing between them and 0 to 9 is a decision about a [language](../../language-terms/linguistics/language.md) and its readers, not a figure style.
+The examples here use the digits 0 to 9, which are used with the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) and with a large variety of [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md).<sup>5</sup> Many [scripts](../../language-terms/writing-systems-and-scripts/script.md) also have digits of their own,<sup>6</sup> such as the digits ٠ to ٩ used with the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), ० to ९ in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and ๐ to ๙ in the [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md). Those are different characters. Choosing between them and 0 to 9 is a decision about a [language](../../language-terms/linguistics/language.md) and its readers, not a figure style.
 
 There are two separate choices. One is about the shape of the digits and the other is about their width. [OpenType](../../programming-terms/fonts/opentype.md) is a font file format. Each style has an [OpenType feature](../../programming-terms/fonts/opentype-features.md), which is a named instruction in a font file that tells software how to swap or place the font's glyphs, and a value of the CSS property `font-variant-numeric`. CSS is the code that styles web pages.
 
@@ -76,7 +76,7 @@ Look at a bank statement. The amounts are easy to compare, because every digit s
 
 The font decides how wide its digits are. Tabular widths are usually the default, but not always,<sup>19</sup> and a font may hold only one set of figures.<sup>20</sup> When a [design system](../design-system.md) changes its font, the prices in a table can stop lining up.
 
-So a team names the figure style in the text [style](../design-systems/style.md) or the [design token](../design-token.md), a named design decision that tools and code share, for tables, prices and timers. Then the digits do not depend on what one font does by default. Each time the font changes, the team checks that the new one holds that style.
+So a team saves the figure style in the text [style](../design-systems/style.md) or the [design token](../design-token.md), a named design decision that tools and code share, for tables, prices and timers. Then the digits do not depend on what one font does by default. Each time the font changes, the team checks that the new one holds that style.
 
 A smaller copy of the same font can lose its figure styles. [Font subsetting](../../programming-terms/fonts/font-subsetting.md) removes what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and the four figure features are not on it.<sup>21</sup>
 
@@ -86,11 +86,11 @@ Two neighbours are easy to mix up with figure styles, and each is a separate fea
 
 ### Examples
 
-1. **A column of prices.** Use tabular lining figures, so the digits and decimal points sit under each other. Figma calls them monospace figures, and calls lining "uppercase".<sup>26</sup> To check whether a font's default figures are tabular, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>27</sup>
+1. **A column of prices.** Use tabular lining figures, so the digits and decimal points sit under each other. Figma calls tabular figures monospace figures, and calls lining "uppercase".<sup>26</sup> To check whether a font's default figures are tabular, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>27</sup>
 2. **A date inside a sentence.** The default figures of the font are fine here. If you want the year to blend in, try oldstyle proportional figures, so that "in 2019" sits in the line like the words around it.
 3. **Numbers beside capitals.** Use lining figures. In a heading such as "GATE 42", lining figures come closest to the height of the capitals, which is the [cap height](cap-height.md).<sup>28</sup>
 
-Butterick's Practical Typography, a style guide, says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>29</sup> Change them when the text has a job the default does not do.
+Butterick's Practical Typography, a style guide, says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>29</sup> Choose another figure style when the text has a job the default does not do.
 
 ***
 
@@ -110,8 +110,8 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 <summary>To line numbers up in a table: where do you set the style? (3)</summary>
 
 * [Design system](../design-system.md): when it changes its font, the prices in a table can stop lining up, so check the figure styles of the new font
-* [Design token](../design-token.md): a named design decision that tools and code share. Name the figure style in it, so that the digits do not depend on what one font does by default
-* [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Name the figure style in the text style for tables, prices and timers
+* [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in it, so that the digits do not depend on what one font does by default
+* [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Save the figure style in the text style for tables, prices and timers
 
 </details>
 
@@ -133,7 +133,7 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): text in Arabic can use digits such as ٠ to ٩. They are other characters, so no figure style changes 0 to 9 into them
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text. A figure style changes how a digit looks, and the character stays the same
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has digits of its own, ० to ९. Test whether the font has figure styles for them
-* [Language](../../language-terms/linguistics/language.md): the language and its readers decide which digits to use. That comes before any figure style
+* [Language](../../language-terms/linguistics/language.md): which digits to use depends on the language and its readers. Settle that before any figure style
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is used with the digits 0 to 9. The examples of figure styles on this page use those digits
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Many scripts have their own digits, and a font may not have figure styles for them
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has digits of its own, ๐ to ๙. They are other characters, not a style of 0 to 9, and Thai text can use both
@@ -158,7 +158,7 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Text in them can use full-width digits, and the setting for those is separate from the figure styles
 * [Full-width](../../programming-terms/text-in-software/full-width.md): a character that fills one square cell in Chinese, Japanese or Korean text. Tabular digits share a width too, and it does not have to be a full cell
-* [Legibility](legibility.md): how easily a reader can tell characters apart. A zero with a line through it helps with that, and it is a separate feature from the figure styles
+* [Legibility](legibility.md): how easily a reader can tell characters apart. A zero with a line through it helps with that, and it has a feature of its own, separate from the figure styles
 
 </details>
 

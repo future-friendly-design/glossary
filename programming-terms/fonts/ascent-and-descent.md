@@ -55,7 +55,7 @@ Change the [typeface](typeface.md) in a design, and the text can move up or down
 
 One page can also use two fonts. A [fallback font](fallback-font.md), the one software uses when your main font has no glyph for a character or is not available, has its own ascent and descent, so the text can jump at the moment when one font replaces the other. In CSS, a developer can set both to match your main font with `ascent-override` and `descent-override`.<sup>4</sup> Safari supports them only since version 27.3, from December 2026, so in older versions the text can still jump.<sup>5</sup>
 
-A new language tests whether the two numbers leave enough room. Google's guide for font makers asks for an ascent as tall as the Vietnamese letter Ắ, and strongly suggests planning for it even in a font that does not support Vietnamese yet.<sup>6</sup> Not every font is made this way, so check each one with real text in every language you support.
+A new language can show that the two numbers do not leave enough room. Google's guide for font makers asks for an ascent as tall as the Vietnamese letter Ắ, and strongly suggests planning for it even in a font that does not support Vietnamese yet.<sup>6</sup> Not every font is made this way, so check each one with real text in every language you support.
 
 Many font files also store a top and a bottom limit for Windows, and some Windows software cuts off the parts of a glyph that go past them.<sup>7</sup> If marks are cut off in one app and not in another, the font may be the cause, and a higher line height alone may not fix it.
 

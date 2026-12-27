@@ -54,11 +54,11 @@ Put a short label in a button with the same padding on every side, and it can st
 
 A trim cuts the box back to an edge, such as the top of the capitals. The font sets where that edge is, because the [cap height](cap-height.md) can be different in each typeface.<sup>7</sup> When the font changes, the trimmed box can get taller or shorter at the same font size, and the button changes with it.
 
-The [script](../../language-terms/writing-systems-and-scripts/script.md), the set of symbols a language is written with, decides whether an edge means anything to a reader. The top of the capital letters exists only in a script that has capitals. The baseline is shared by more scripts, such as [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md),<sup>8</sup> but [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) hangs from a top line, which is called the [hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md). CSS has a draft of other edges for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text,<sup>9</sup> but MDN, a reference site for web developers, does not list them among the valid values yet, so test before you count on them.<sup>10</sup>
+The [script](../../language-terms/writing-systems-and-scripts/script.md), the set of symbols a language is written with, decides whether an edge fits the text. The top of the capital letters exists only in a script that has capitals. The baseline is shared by more scripts, such as [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md),<sup>8</sup> but [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) hangs from a top line, which is called the [hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md). CSS has a draft of other edges for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text,<sup>9</sup> but MDN, a reference site for web developers, does not list them among the valid values yet, so test before you count on them.<sup>10</sup>
 
 The language matters just as much. English and Vietnamese are both written in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md) above its letters, as in Tiếng Việt ("Vietnamese"). In a box trimmed to the capitals, those marks can reach outside the box, where they are more likely to overlap what is above.<sup>11</sup>
 
-So before a team trims a label, it has to decide what text the [component](../component.md) will hold. If the team writes the words, in a script with capitals and with no accents above them, trimming gives the same space above the capitals and below the baseline. [Descenders](descender.md) still hang below the box. If the label is translated, or shows a person's name, leave room for the marks, or do not trim.
+So before a team trims a label, it has to decide what text the [component](../component.md) will hold. If the team writes the words, in a script with capitals and with no accents above them, equal padding on the trimmed label gives the same space above the capitals and below the baseline. [Descenders](descender.md) still hang below the box. If the label is translated, or shows a person's name, leave room for the marks, or do not trim.
 
 ### Example
 
@@ -72,7 +72,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 | --- | --- |
 | Choose the trim edges for each script, and test with real words. The capitals and the baseline suit text in a script with capital letters, when no accents rise above them. Where no edge fits, leave the text untrimmed. | Use the capitals and the baseline for every script. |
 | Look at the height of the whole component after you trim, because a button or a row around the text can get shorter.<sup>17</sup> | Trim the label and keep the old padding. |
-| Say in the component's notes that its text is trimmed. A padding [token](../design-token.md), a named design decision that tools and code share, describes a different distance on a trimmed layer. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
+| Say in the component's notes that its text is trimmed. A padding [token](../design-token.md), a named design decision that tools and code share, leaves a different space around the letters on a trimmed layer. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
 | Check that the layout still works without the trim. MDN says that `text-box-trim` has worked in the latest browsers since August 2026, and may not work in older ones (read on 26 December 2026).<sup>18</sup> | Rely on it for text that would not fit without it. |
 
 ### Common mistake
@@ -97,7 +97,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 <summary>To keep the spacing right in a button or a row: what else changes when you trim? (4)</summary>
 
 * [Component](../component.md): a button or a row can get shorter when its label is trimmed, so choose its padding again
-* [Design token](../design-token.md): a named design decision that tools and code share. The same padding token gives a different distance on a trimmed label than on an untrimmed one
+* [Design token](../design-token.md): a named design decision that tools and code share. The same padding token leaves a different space around the letters on a trimmed label than on an untrimmed one
 * [Handoff](../design-systems/handoff.md): when a design goes to the people who build it. Say which text layers are trimmed, because the code that Figma shows for them uses old names
 * [Spacing](../design-tokens/spacing.md): the empty space around the things in a container. After a trim, the padding is measured from the letters and not from the taller text box
 

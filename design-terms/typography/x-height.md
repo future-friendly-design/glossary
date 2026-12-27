@@ -82,9 +82,9 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <summary>To change the typeface: will text of the same size look bigger or smaller? (5)</summary>
 
-* [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because the x-height changed
+* [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because a new typeface has a different x-height
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. If its x-height is different, that text can look like another size
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of a typeface. It stores the x-height as a number
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of a typeface. It can store the x-height as a number
 * [Legibility](legibility.md): how easily a reader can tell characters apart. At small sizes, the x-height matters more than the height of the capitals
 * [Typeface](../../programming-terms/fonts/typeface.md): one with a large x-height looks bigger than others at the same font size
 
