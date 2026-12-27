@@ -138,9 +138,9 @@ Your names can be different from these. To find yours, try this.
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Component property</summary>
+<summary>Backlinks: 14 pages that link to Component property</summary>
 
-**Design systems (10):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Slot](slot.md) · [Variant](variant.md)
+**Design systems (9):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Main component](main-component.md) · [Slot](slot.md) · [Variant](variant.md)
 
 **Writing systems & script terms (1):** [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md)
 

@@ -27,7 +27,7 @@ contrasts_with:
   - theme
   - variant
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -104,22 +104,76 @@ To try this in your own file, start here.
 
 ***
 
-### Also called
+## References
 
-Figma: mode, or variable mode · CSS: `prefers-color-scheme`, for light and dark only. People also say "color mode". "Theme" is often used for the same thing, but a theme can be wider, because it can be made of several modes.
+**Parent:** [Variable collection](variable-collection.md)
 
-A mode is not a [variant](variant.md). In Figma, variants are similar versions of a [component](../component.md), a part you reuse such as a button, grouped into one container.<sup>16</sup> A mode is a set of values for variables.
+**Also called:**
+
+* Variable mode: another name for it in Figma, as in [its overview of variables](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+* Context: the word in [the shared format for token files](https://www.designtokens.org/tr/2025.10/resolver/), for one set of values
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Alias token](../design-tokens/alias-token.md) · [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Component](../component.md) · [Decision token](../design-tokens/decision-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Elevation](../design-tokens/elevation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Parent component](parent-component.md) · [Scale](../design-tokens/scale.md) · [Spacing](../design-tokens/spacing.md) · [Style](style.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md) · [Variable collection](variable-collection.md) · [Variant](variant.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To say what you are switching: a mode, a theme or a variant? (4)</summary>
+
+* [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md): writes a shared format for token files. It calls a set of values a context, so look for that word in the files
+* [Theme](../theme.md): the styling decisions for one context. Some teams use "theme" and "mode" for the same thing, and here a mode is how you switch to those decisions
+* [Theme dimension](../design-tokens/theme-dimension.md): one switch, such as light and dark, or brand. Each option in the switch can be a mode in Figma
+* [Variant](variant.md): one version of a component, such as the small button. You pick a variant for one copy of the component, and a mode switches the values of variables
+
+</details>
+
+<details>
+
+<summary>To set up a mode in Figma: what holds the values? (3)</summary>
+
+* [Design token](../design-token.md): a design decision written down with a name. The name is the same in every mode, and only the value is different
+* [Extended collection](extended-collection.md): a collection that follows a parent. It gets its modes from the parent, and you cannot add one there
+* [Figma variable](../figma-variable.md): a value saved under a name. It holds one value for each mode in its collection
+
+</details>
+
+<details>
+
+<summary>To use modes for more than light and dark: what else can switch? (4)</summary>
+
+* [Accessibility](accessibility.md): whether people with disabilities can use what you make. High contrast colours can be a mode
+* [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. If sizes and colours are in one collection, every screen size needs a mode for light and a mode for dark
+* [Language](../../language-terms/linguistics/language.md): the words on a screen can be values too, so one design can be checked in English and in French
+* [Spacing](../design-tokens/spacing.md): the empty space around things and between them. It can have one value for a phone and another for a desktop
+
+</details>
+
+<details>
+
+<summary>To switch a screen: what changes, and what does not? (2)</summary>
+
+* [Component](../component.md): a reusable piece of an interface. One button can work in light mode and in dark mode when its colours are variables with a value for each
+* [CSS](../../programming-terms/css.md): the code that styles web pages. A website can check whether a reader's device is set to light or dark, with `prefers-color-scheme`. The mode in your design file does not decide that
+
+</details>
+
+<details>
+
+<summary>Backlinks: 23 pages that link to Mode</summary>
+
+**Design systems (9):** [Accessibility](accessibility.md) · [Component](../component.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Parent component](parent-component.md) · [Style](style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Variant](variant.md)
+
+**Design tokens (13):** [Alias token](../design-tokens/alias-token.md) · [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Decision token](../design-tokens/decision-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Elevation](../design-tokens/elevation.md) · [Scale](../design-tokens/scale.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [prefers-color-scheme (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
 * Design tools: [Modes for variables (Figma Learn)](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 
-### Sources
+## Cited sources
 
 1. "A mode is a list of values for a variable in a collection, storing one value per variable." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
 2. "Primer Web provides light mode and dark mode using figma variables." - Primer in Figma, Primer (GitHub) [https://primer.style/product/getting-started/figma/](https://primer.style/product/getting-started/figma/)
@@ -136,4 +190,3 @@ A mode is not a [variant](variant.md). In Figma, variants are similar versions o
 13. "From the variables view, the default mode of a variable collection is the left-most column." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 14. "Professional, Education, Organization, Government, and Enterprise plans" - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 15. "Objects with variables have their modes set to Auto by default. This means they take on the mode of their parent container." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-16. "Variants allow you to group and organize similar components into a single container." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)

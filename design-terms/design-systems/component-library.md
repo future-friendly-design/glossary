@@ -30,7 +30,7 @@ child_of: design-system
 contrasts_with:
   - design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -87,25 +87,69 @@ To try this with your own library, start here.
 
 ***
 
-### Also called
+## References
 
-Figma: library · Penpot: shared library.<sup>10</sup> Nielsen Norman Group also uses the name design library.<sup>11</sup> Brad Frost uses pattern library as the main name, and gives UI library and component library as other names for it.<sup>12</sup>
+**Parent:** [Design system](../design-system.md)
 
-Two neighbours are easy to confuse with it.
+**Also called:**
 
-* **A pattern library** shows how the single pieces combine into larger groups and layouts.<sup>13</sup> Not everyone separates the two, so ask what a team means.
-* **A design system** is more than its library. It also includes the [design tokens](../design-token.md) (the named design decisions), the [documentation](documentation.md), and the decisions about how everything works together.
+* Shared library: the name in [Penpot](https://help.penpot.app/user-guide/design-systems/libraries/), a design tool
+* Design library: also used by [Nielsen Norman Group](https://www.nngroup.com/articles/design-systems-101/)
+* Pattern library: the main name in [Atomic Design](https://atomicdesign.bradfrost.com/chapter-1/), a method by Brad Frost. Other people use it for a library that shows how the single pieces combine, so ask what a team means
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component property](component-property.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Figma variable](../figma-variable.md) · [Governance](governance.md) · [Instance](instance.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Main component](main-component.md) · [Platform](platform.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Versioning](versioning.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To fill a library: what goes in, and what do people see first? (7)</summary>
+
+* [Child component](child-component.md): a piece made only to go inside a bigger one. You can keep it out of the way and still publish it, because the finished component depends on it
+* [Component](../component.md): a reusable piece of an interface. When one exists only in the design library and not in the code library, somebody finds out late
+* [Design token](../design-token.md): a design decision written down with a name. A Figma library can share the variables and styles that bring it into Figma
+* [Figma variable](../figma-variable.md): a value saved under a name in Figma. A Figma library can share variables too
+* [Main component](main-component.md): the original of a component in a design tool. When it is in a library, the copies in other files are linked to it
+* [Sibling component](sibling-component.md): a separate component of the same family. Each one has its own place in the list, so people can see that it exists
+* [Style](style.md): a set of settings saved in Figma, such as those for a heading. A Figma library can share styles too
+
+</details>
+
+<details>
+
+<summary>To change something in a library: how does the change reach people? (4)</summary>
+
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Tell people before you publish one, so that nobody is surprised
+* [Deprecation](deprecation.md): marks a part as no longer recommended while it still works. In the library, the mark helps people to choose the new button and not the old one
+* [Governance](governance.md): how a team decides who can change the design system. A team can limit who may publish the library
+* [Versioning](versioning.md): giving each release a number. Some teams give the whole library one number, and others number each component
+
+</details>
+
+<details>
+
+<summary>To help people find and trust a library: where do they look? (3)</summary>
+
+* [Documentation](documentation.md): shows people how to use the design system. The library holds the button, and the documentation says when to choose it
+* [Platform](platform.md): an environment that apps are built for, such as Android or iOS. When each has code of its own, a separate library for each can help developers find theirs
+* [Source of truth](../source-of-truth.md): the place a team trusts for the current version of a decision. If the design library and the code library disagree, it tells people which one to follow
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Component library</summary>
+
+**Design systems (15):** [Breaking change](../breaking-change.md) · [Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Deprecation](deprecation.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Governance](governance.md) · [Instance](instance.md) · [Main component](main-component.md) · [Platform](platform.md) · [Sibling component](sibling-component.md) · [Source of truth](../source-of-truth.md) · [Style](style.md) · [Versioning](versioning.md)
+
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Guide to libraries in Figma (Figma Learn)](https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma)
 * Foundations: [Design Systems 101 (Nielsen Norman Group)](https://www.nngroup.com/articles/design-systems-101/)
 
-### Sources
+## Cited sources
 
 1. "If you want those changes to be reflected in your library, you will also need to publish those changes to the library." - Guide to libraries in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma](https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma)
 2. "Anyone with can edit access to a file can review and accept or ignore the changes." - Guide to libraries in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma](https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma)
@@ -116,7 +160,3 @@ Two neighbours are easy to confuse with it.
 7. "USWDS 3 design assets are maintained in Figma and Sketch formats." - Getting started for designers, U.S. Web Design System [https://designsystem.digital.gov/documentation/getting-started-for-designers/](https://designsystem.digital.gov/documentation/getting-started-for-designers/)
 8. "In Figma, a library is a collection of design assets, like components, styles, and variables." - Guide to libraries in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma](https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma)
 9. "Google’s Material 3 Design system features a component library, which includes implementation guidelines and resources for specific development frameworks" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
-10. "You can publish any regular file as a shared library." - Libraries, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/libraries/](https://help.penpot.app/user-guide/design-systems/libraries/)
-11. "Component libraries (also known as design libraries) are what many people associate with design systems" - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)
-12. "Pattern libraries, also known as front-end style guides, UI libraries, or component libraries, are quickly becoming a cornerstone of modern interface design." - Atomic Design, chapter 1, Brad Frost [https://atomicdesign.bradfrost.com/chapter-1/](https://atomicdesign.bradfrost.com/chapter-1/)
-13. "Component libraries specify individual UI elements, while pattern libraries show how those elements combine into larger groupings and layouts." - Design Systems 101, Nielsen Norman Group [https://www.nngroup.com/articles/design-systems-101/](https://www.nngroup.com/articles/design-systems-101/)

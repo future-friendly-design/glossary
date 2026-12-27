@@ -152,13 +152,13 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Tracking</summary>
+<summary>Backlinks: 10 pages that link to Tracking</summary>
 
 **Typography (5):** [Kerning](kerning.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Small caps](small-caps.md)
 
 **Writing systems & script terms (2):** [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md)
 
-**Design systems (2):** [Design system](../design-system.md) · [Style](../design-systems/style.md)
+**Design systems (1):** [Design system](../design-system.md)
 
 **Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
