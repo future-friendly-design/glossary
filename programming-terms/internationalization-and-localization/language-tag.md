@@ -80,7 +80,7 @@ The order is fixed: language first, then script, then region.<sup>19</sup> The c
 
 A longer tag is not a better one. The rule is to keep the tag as short as possible and to add a piece only when it separates this text from something else.<sup>21</sup> Japanese is `ja`, not `ja-JP`, unless it matters that this is the Japanese of Japan.
 
-The pieces are not made up by each product. They are all listed in one public file, the IANA Language Subtag Registry.<sup>22</sup> A language gets its two-letter code if it has one, and a three-letter code if it does not.<sup>23</sup> Thousands of those three-letter codes come from a standard list of language codes called [ISO 639-3](../../language-terms/linguistics/iso-639-3.md).<sup>24</sup> This matters to a language community: a language with no two-letter code can still have a tag, and [CLDR](cldr.md) asks for the language's code before it adds the language.<sup>25</sup>
+The pieces are not made up by each product. They are all listed in one public file, the IANA Language Subtag Registry.<sup>22</sup> A language gets its two-letter code if it has one, and a three-letter code if it does not.<sup>23</sup> Thousands of those three-letter codes come from a standard list of language codes called [ISO 639-3](../../language-terms/linguistics/iso-639-3.md).<sup>24</sup> This matters to a language community: a language with no two-letter code can still have a tag, and [CLDR](cldr.md), a shared collection of data about languages, asks for the language's code before it adds the language.<sup>25</sup>
 
 ### Common mistake
 
