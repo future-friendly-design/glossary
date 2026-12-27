@@ -110,6 +110,6 @@ If `main` has moved, merge it into your branch and run step 9's second command a
 
 | | |
 | --- | --- |
-| State | In use. To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
-| Tried on | 2026-12-26: two pages by two fresh agents, then Writing systems & scripts (60 pages), Language & linguistics (21), Typography (17) and Design tokens (32). The steps include what their writers learned. The test in step 16 is a rule from Sam |
+| State | Every section is converted, apart from one page: [Vertical text](../terms/vertical-text.md), in Writing systems & scripts. To look for pages without the layout: `git grep -L "^## References" -- '*-terms/*.md' 'terms/*.md'`. It also lists the landing pages, the two [topic pages](entry-templates/topic-page.md) and the placeholder, which do not use it |
+| Tried on | 2026-12-26: two pages by two fresh agents, then Writing systems & scripts (60 pages), Language & linguistics (21), Typography (17, and the Typography page), Design tokens (32), Design systems (39), Systems thinking (6), Fonts (19), Internationalization & localization (13), Text shaping & layout (4) and Text encoding & characters (19). The CSS page was written in the layout. The steps include what their writers learned. The test in step 16 is a rule from Sam |
 | Decided by | The steps are Claude's. The layout is Sam's; see [record 0037](../adr-decisions/0037-the-references-part-of-a-page.md) |

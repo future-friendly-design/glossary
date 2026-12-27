@@ -57,6 +57,9 @@ No page has the always visible groups of 0036 any more, so the templates and the
 A page with a closed block and none of the layout's headings is a problem now, because it is a mix of two shapes.
 The one A to Z list still passes.
 
+**Added 2026-12-26, one page left:** the other sections are converted too, so 232 pages have the layout.
+Only [Vertical text](../terms/vertical-text.md) still has the A to Z list. It is in `terms/`, and not in the folder of its section, Writing systems & scripts.
+
 **Added 2026-12-26, the number of groups:** asked whether the 13 groups on [Language](../language-terms/linguistics/language.md) are too many, Sam decided: "13 groups closed isn't too many if they are genuinely helpful. Thats why they are in collapsible."
 Claude reads this as a rule for every page: there is no fixed limit, and each group has to help a reader.
 

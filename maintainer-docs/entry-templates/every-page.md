@@ -3,6 +3,8 @@
 The parts that are the same for every kind of entry.
 The template for each kind says which sections it has and in what order; [the list is in the README](README.md).
 
+On the pages in Writing systems & scripts, the text above the `***` is Sam's own writing, and agents add only the part below it. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
+
 ## Headings
 
 - `# Term` is the title of the page, and matches `term` in the frontmatter. GitBook takes the page title from it. There is only one.
@@ -258,22 +260,15 @@ It is closed, and last in Related terms and mentions.
 [CONTRIBUTING.md](../../CONTRIBUTING.md) has the types of further reading and the rules for sources.
 
 - `<sup>1</sup>` marks a claim. The numbers go up in reading order, tables and "Also called" included, and each has one line under Cited sources.
+- Two numbers side by side need a space between them, `<sup>8</sup> <sup>9</sup>`, because without it GitBook shows them as "89".
 - When one page backs up two claims, it is listed twice, each time with the words that support that claim.
 - When you move a section that has numbers, write the numbers and the list again. Then compare each claim with its source's words, not only the numbers.
-
-### The older shape
-
-A page that is not converted yet has one A to Z line with every term, joined by " · ", with the section's landing page last. Its headings are `### Also called`, `### Further reading` and `### Sources`.
-
-[How to convert a cluster](../convert-a-cluster.md) has the steps. Pages are converted one cluster at a time, and both shapes pass the checks. Never mix them on one page, and never convert a page in passing.
-
-The text on the pages in Writing systems & scripts is Sam's own writing, and agents add only the part below the `***`. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
 
 ## State of the shared parts
 
 | | |
 | --- | --- |
-| State | Settled. Pages are being converted to the References layout one cluster at a time |
+| State | Settled |
 | Last changed | 2026-12-26: "Every sentence" is new, because fact checks had passed sentences that were not literally true. Every "so" is checked by itself, because reviewers found more wrong links than wrong facts. Older changes are in records 0036 to 0039 |
-| Converted | To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
+| Older shape | Only [Vertical text](../../terms/vertical-text.md): one A to Z line of terms with no reasons, and the headings `### Further reading` and `### Sources`. It passes the checks as it is. Never mix the two shapes on one page, and never convert it in passing: [How to convert a cluster](../convert-a-cluster.md) has the steps |
 | Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
