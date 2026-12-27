@@ -107,7 +107,7 @@ To try this in your own design file, start here.
 * [Component](../component.md): a reusable piece of an interface. If only the content is different, you probably already have the one you need. If the job is different, it can be a new one
 * [Condition](condition.md): what is true about a component right now, such as a pointer over it. Nobody picks that when they make the page, but it can still need a variant in the design file
 * [Mode](mode.md): a set of values for variables, such as the colours for dark mode. When a button's colours are variables with a value for each mode, one button can work in both without a dark variant
-* [Sibling component](sibling-component.md): a separate component of the same family. Versions that people often swap, such as small and medium, can stay variants, and versions that nobody swaps can be split off
+* [Sibling component](sibling-component.md): a separate component of the same family. Versions that people often swap, such as small and medium, can stay variants. Versions that designers rarely swap, such as neutral and danger, can be split off
 * [Variation](variation.md): one way of setting up a component for a use, such as a button for deleting things. In Figma, it can be several variants, one for each state, or a component of its own
 
 </details>
