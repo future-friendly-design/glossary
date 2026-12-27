@@ -12,7 +12,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Design systems and what they are made of
 
-Design system is the parent of every term in this section. Components are one of the systems inside it, and design tokens, another one, have [a section of their own](../design-tokens/).
+Design system is the parent of every term in this section except CSS, the code that styles web pages. Components are one of the systems inside it, and design tokens, another one, have [a section of their own](../design-tokens/).
 
 [**Design system**](../design-system.md)
 
@@ -145,6 +145,10 @@ Documentation is the part of a design system that shows people how to use it.
 [**Handoff**](handoff.md)
 
 Handoff is when a design goes from the people who designed it to the people who will build it.
+
+[**CSS**](../../programming-terms/css.md)
+
+CSS, short for Cascading Style Sheets, is the code that styles web pages, such as their colours, text, spacing and layout.
 
 [**Versioning**](versioning.md)
 
