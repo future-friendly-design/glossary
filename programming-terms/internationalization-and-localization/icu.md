@@ -82,8 +82,8 @@ This is where ICU reaches into design. A message has to be written and translate
 
 <summary>To use it in a product: which jobs can it do for you? (3)</summary>
 
-* [Collation](collation.md): the rules for putting text in order. ICU can sort a list of names the way its readers expect, when it knows their locale
-* [Locale](locale.md): a code for a language and a place. ICU needs one with every date, number or list, and a wrong one gives a correct date in the wrong format
+* [Collation](collation.md): the rules for putting text in order. ICU can sort a list of names the way its readers usually expect, when it knows their locale
+* [Locale](locale.md): a code for a language and a place. ICU needs one with every date, number or list. With the wrong one, a reader can take 3 April for March 4
 * [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. ICU can find where a Thai word ends, which a search for spaces cannot do
 
 </details>
@@ -93,7 +93,7 @@ This is where ICU reaches into design. A message has to be written and translate
 <summary>To write a message that people can translate: what goes into it? (3)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface. Let it hold one whole message with its gaps, because a sentence built from separate pieces cannot be put in another order
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Each has its own rules for counting, and Arabic has six forms, so one message can need more versions than in English
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In Arabic, the word after a number can take six forms, so one message can need more versions than in English
 * [Localization (l10n)](localization.md): adapting a product to one language and place. A translator has to be able to move a gap such as `{guest}` to another place in the sentence
 
 </details>
@@ -102,8 +102,8 @@ This is where ICU reaches into design. A message has to be written and translate
 
 <summary>To find the cause of a mistake: is it the code or something else? (3)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. If the letters themselves come out wrong, look at how the text is stored and not at ICU's formats
-* [CLDR](cldr.md): the shared data that ICU reads. When only the name of a month is wrong, look at the data here. When every date is in the wrong style, look at the code first
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. If the letters themselves come out wrong, look at the encoding and the font, and not at the formats in ICU
+* [CLDR](cldr.md): the shared data that ICU reads. Check first that the product asked for the right locale. If it did, and only the name of a month is wrong, look at the data in CLDR
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Storing text with it does not write a date the way a reader expects. That is a job for code such as ICU
 
 </details>

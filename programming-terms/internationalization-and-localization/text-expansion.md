@@ -109,7 +109,7 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 <summary>To design a component: what happens when the text gets longer? (5)</summary>
 
 * [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md): a language that builds words from many small parts, such as Turkish or Finnish. One long word may not wrap onto a second line, so extra lines do not always help
-* [Component](../../design-terms/component.md): a reusable piece of an interface. Write down whether its text wraps, the box grows or the text is cut, and start with buttons and tabs, because the shortest labels tend to grow the most
+* [Component](../../design-terms/component.md): a reusable piece of an interface. Write down whether its text wraps or its box grows, and start with buttons and tabs, because the shortest labels tend to grow the most
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Do not plan one percentage for each, because the length of the original label changes the result a lot
 * [Pseudolocalization](pseudolocalization.md): a test that swaps your text for a longer fake translation. It shows which components break before you have a real translation
 * [Truncation](truncation.md): cutting text short to fit. It hides the end of a longer translation from the reader, so make it the last choice
@@ -135,7 +135,7 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. A translation into Arabic changes height and direction at the same time, so test both together
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. デスクトップ has one fewer than "desktop" and is much wider, so do not size a box by counting them
-* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The space you left after a label for a longer translation has to be on its other side
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. Space that you left to the right of a label for a longer translation has to be on its left
 
 </details>
 

@@ -87,8 +87,8 @@ The fix is the same in every case: let the composition finish before the product
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a counter should wait until they confirm
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. On some keyboards people press `^` and then `e` to write `ê`, so text that is not finished yet can happen in French too
-* [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. It can appear in the field first and then turn into another character, so do not search or show an error yet
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The ones in the field may still be replaced, so do not send a message at the first Enter, which can also mean "use this one"
+* [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. Its symbols can appear in the field first and then be replaced, so wait to search or to show an error until the person confirms
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
 
 </details>
 
@@ -96,7 +96,7 @@ The fix is the same in every case: let the composition finish before the product
 
 <summary>To know who types this way: which languages, and on which keyboards? (3)</summary>
 
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. It has far more characters than a keyboard has keys, so people type a sound and then choose
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. It has far more characters than a keyboard has keys, so people often type a sound and then choose
 * [Keyboard layout](keyboard-layout.md): the setting that decides which character each key gives. It always gives the same one, while an input method editor usually lets the person choose, so test with both
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Chinese, Japanese and Korean are the best-known cases, and word suggestions on a phone can work the same way in others
 

@@ -88,11 +88,11 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 
 <details>
 
-<summary>To read the test: what does each thing on the screen tell you? (5)</summary>
+<summary>To use the test: when do you run it, and what does the screen tell you? (5)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface. If one sentence in it has two pairs of brackets, it was built from pieces, and a translator cannot change their order
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Make this test part of how a component is reviewed there, because one component is quicker to repair than forty screens
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. The test adds them to every label it can reach, so a label without any was typed into the code
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. The test adds them to every text it can reach, so a label without any was probably typed into the code
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. The test makes every label longer. A real translation of a very short label can grow more than the test does
 * [Truncation](truncation.md): cutting text short to fit. When a label has an opening bracket and no closing one, its end was cut off
 
@@ -116,8 +116,8 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The accented letters may all look right in a font that has nothing for Thai or Arabic
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The test uses no real one, so only somebody who knows the language can say whether the words are right
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters most fake translations are made of. A design that passes with them can still cut off the marks of another script
-* [Localization (l10n)](localization.md): adapting a product to one language and place. The test comes before that work and does not replace a test of the translated product
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Many scripts need more height than Latin letters, and the test does not show that
+* [Localization (l10n)](localization.md): adapting a product to one language and place. The test can start before that work, and it does not replace a test of the translated product
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. In some, letters join, stack or change places, and only real text shows whether that works
 
 </details>
 

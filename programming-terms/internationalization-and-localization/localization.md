@@ -98,8 +98,8 @@ That gives designers two jobs here, even though they are not the ones translatin
 * [CLDR](cldr.md): a shared collection of data about languages. It has the date and number formats of many languages, so nobody has to translate those by hand
 * [Collation](collation.md): the rules for putting text in order. Sort a list again after it is translated, because the words have changed and the rules may be different too
 * [ICU](icu.md): ready-made code that many products use to write dates, numbers and messages. A message with a number in it may need more versions in the translation than in English
-* [Keyboard layout](keyboard-layout.md): the setting that decides which character each key gives. A shortcut that is one key in one country can need two in another, so check shortcuts for each place
-* [Locale](locale.md): a code for a language and a place. English for the United States (`en-US`) and for the United Kingdom (`en-GB`) are two locales, because their dates are written differently
+* [Keyboard layout](keyboard-layout.md): the setting that decides which character each key gives. A shortcut that is one key on one layout can need two on another, so check shortcuts on the layouts your readers use
+* [Locale](locale.md): a code for a language and a place. English for the United States (`en-US`) and for the United Kingdom (`en-GB`) are two locales, and their dates are written differently
 
 </details>
 

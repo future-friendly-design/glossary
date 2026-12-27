@@ -74,8 +74,8 @@ The larger problem is whether a layout exists at all. For most of the world's la
 
 <summary>To choose a shortcut or test a field: what does each key do? (3)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. The one printed on a key is only a hint: the key marked `2` in the United States gives `é` on a French layout
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Some layouts have a key that types nothing until the next letter, so a field that waits for a character at each press can go wrong
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. The key marked `2` in the United States gives `é` on a French layout, so a shortcut on `2` needs Shift there
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Some layouts have a key that types no finished character until the next letter, so a field should not show an error at that key
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Several layouts can be in use for one language, so its name does not tell you where the keys are
 
 </details>
@@ -84,11 +84,11 @@ The larger problem is whether a layout exists at all. For most of the world's la
 
 <summary>To support a language fully: can people type it, and not only read it? (6)</summary>
 
-* [CLDR](cldr.md): a shared collection of data about languages. It includes a format for describing layouts, and that format does not cover input method editors yet
+* [CLDR](cldr.md): a shared collection of data about languages. Its format for describing layouts does not cover input method editors, so look for those separately for Chinese or Japanese
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. When you add a language to it, ask people who write that language how they type today, and test every text field that way
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. With the right one people can read their language in your product, and may still have no way to type it
 * [Input method editor (IME)](input-method-editor.md): software that offers a list of characters to choose from. Some languages need one, because the keys do not offer every character that people want to write
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A phone or a computer may show a script well and have no keyboard for it, so check both
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The keyboard on a phone can also hide some of them behind a long press, so test how people reach each one
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. A script can be in it for many years before people have a keyboard for that script
 
 </details>

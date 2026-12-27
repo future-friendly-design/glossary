@@ -86,8 +86,8 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 **Also called:**
 
-* Truncate text: the setting in [Figma](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)<sup>17</sup>. Beside it, Max lines sets how many lines are shown first<sup>18</sup>
-* `text-overflow`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow) that adds the ellipsis to one line. To cut after several lines, CSS has `line-clamp`<sup>19</sup>
+* Truncate text: the setting in [Figma](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)<sup>17</sup>. Beside it, Max lines sets how many lines are shown before the cut<sup>18</sup>
+* `text-overflow`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow) that adds the ellipsis to one line. To cut after several lines, CSS has `line-clamp`<sup>19</sup>, which does not work in every browser yet
 
 ### Related terms and mentions
 
@@ -95,7 +95,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 <summary>To decide if text may be cut: what else can the component do? (5)</summary>
 
-* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. If a label is cut, give readers a way to the full text, such as showing it when they tab to the label
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. If a text is cut, give readers a way to all of it, such as showing it when they tab to the button or select it
 * [Component](../../design-terms/component.md): a reusable piece of an interface. It can also let the text wrap, or let the box grow. Say in its specification which one it does, and never cut a button label or an error message
 * [CSS](../css.md): the code that styles web pages. Its setting hides the end of the text and keeps the words. Other code can cut the text itself, and then the rest is gone
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Name there the text that may never be cut, so that each team does not have to decide this again
@@ -133,7 +133,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 * [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): left-to-right and right-to-left text in one line. The hidden part is what sits at the end of the line on the screen, so check that a name or a price is not the part that goes
 * [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. The end of the line is at the bottom, so the ellipsis goes there
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The line ends on the left, so an ellipsis drawn on the right is at the wrong end
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. The end of the line depends on it, so let the software place the ellipsis and do not type three dots after a label
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Set the direction in the code and let the software add the ellipsis, because three dots that somebody typed do not move to the other end
 * [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom, as Japanese can be set. The height of the column decides where the text is cut, and not its width
 
 </details>

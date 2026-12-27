@@ -79,12 +79,13 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 
 <details>
 
-<summary>To choose the order of a list: whose rules does it follow? (4)</summary>
+<summary>To choose the order of a list: whose rules does it follow? (5)</summary>
 
-* [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Two languages can use the same letters and still put them in a different order
+* [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and each language that uses an alphabet has its own
 * [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give `ch` a place of its own
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts `ä` after `z` and German puts it with `a`, so the same names can come in another order
 * [Locale](locale.md): a code for a language and a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's
+* [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
 
 </details>
 
@@ -93,20 +94,19 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 <summary>To sort names in several scripts: where does each one go? (4)</summary>
 
 * [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. A language picker puts these names in many scripts into one list, and there is no simple rule for their order
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. To sort names by sound, a form usually needs a second field for the pronunciation
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. To sort names by sound, software needs to know how each one is said, and a form can need a second field for that
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a script used to write languages all over the world. A button that says "A to Z" does not tell people where names in other scripts are
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Many scripts are not alphabets, so decide where their names go and write it down
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Many have no A to Z, so decide where the names written in them go
 
 </details>
 
 <details>
 
-<summary>To build the list: what happens when nobody chooses the rules? (4)</summary>
+<summary>To build the list: what happens when nobody chooses the rules? (3)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores, as a number. Code that sorts by those numbers puts `Zorn` before `anna`, which is not the order of any language
-* [Component](../../design-terms/component.md): a reusable piece of an interface. In the specification of each one that sorts, such as a table, say whose order it uses and what for
+* [Component](../../design-terms/component.md): a reusable piece of an interface. In the specification of each one that sorts, such as a table, say which language's order it uses, and if it sorts like a dictionary or like a phone book
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for sorted lists there, because somebody who does not see a name in its usual place may think that it is missing
-* [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
 
 </details>
 

@@ -119,7 +119,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 <summary>To design components that hold any language: what happens when the words change? (5)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let its text wrap and its box grow, because a button drawn to fit "Search" may cut off a translation
-* [Component library](../../design-terms/design-systems/component-library.md): the components a team publishes for others to use. Decide there what each one does with a long label, because every product that uses it starts from the same answer
+* [Component library](../../design-terms/design-systems/component-library.md): the components a team publishes for others to use. When you change what a component does with a long label, publish the library again, or products keep the old one
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Settle there whether text wraps, grows its box or is cut, because the same question comes up again on every screen
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. The shortest labels tend to grow the most, so test buttons and tabs first
 * [Truncation](truncation.md): cutting text short to fit. It hides words from the reader, so make it the last choice
@@ -154,9 +154,9 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 <details>
 
-<summary>To follow the habits of each reader: what should software look up, so that nobody types it in? (5)</summary>
+<summary>To follow the rules of each language and place: what should software look up, so that nobody types it in? (5)</summary>
 
-* [Case mapping](case-mapping.md): changing small letters to capitals, or back. The capital of `i` is `İ` in Turkish, so software needs to know the language of the text before it changes a label
+* [Case mapping](case-mapping.md): changing small letters to capitals, or back. The capital of `i` is `İ` in Turkish, so software needs to know the language of the text, and not only the language of the reader
 * [CLDR](cldr.md): a shared collection of data about languages. It holds how dates, numbers and plurals are written in many of them, so check that yours is there before you collect it yourself
 * [Collation](collation.md): the rules for putting text in order. Swedish puts `ä` after `z` and German puts it with `a`, so software needs to know whose rules to use
 * [ICU](icu.md): ready-made code that many products use to write dates and sort lists. It can also choose the right version of a message for the number in it, when somebody has written all the versions that the language needs
@@ -180,22 +180,20 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 <summary>To let people type in their language: do your text fields work with it? (2)</summary>
 
-* [Input method editor (IME)](input-method-editor.md): software that turns key presses into the characters a person means, as many people use for Chinese or Japanese. A search that starts at each key press starts before the word is finished
+* [Input method editor (IME)](input-method-editor.md): software that turns key presses into the characters a person means, as many people use for Chinese or Japanese. A search at each key press looks for characters the person has not chosen yet, so wait until they confirm
 * [Keyboard layout](keyboard-layout.md): the setting that decides which character each key gives. A shortcut that is one key on a United States layout can need Shift on a French one
 
 </details>
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Internationalization (i18n)</summary>
+<summary>Backlinks: 25 pages that link to Internationalization (i18n)</summary>
 
 **Internationalization & localization terms (12):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Input method editor (IME)](input-method-editor.md) · [Keyboard layout](keyboard-layout.md) · [Language tag](language-tag.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
 
 **Writing systems & script terms (2):** [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (1):** [Language](../../language-terms/linguistics/language.md)
-
-**Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
 
 **Design systems (6):** [Child component](../../design-terms/design-systems/child-component.md) · [Component](../../design-terms/component.md) · [Component library](../../design-terms/design-systems/component-library.md) · [Component property](../../design-terms/design-systems/component-property.md) · [Design system](../../design-terms/design-system.md) · [Slot](../../design-terms/design-systems/slot.md)
 

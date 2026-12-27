@@ -71,12 +71,11 @@ For a [design system](../../design-terms/design-system.md), this changes what co
 
 <details>
 
-<summary>To choose the right code: is it about the reader or about the text? (4)</summary>
+<summary>To choose the right code: is it about the reader or about the text? (3)</summary>
 
 * [Case mapping](case-mapping.md): changing small letters to capitals, or back. It follows the language of the text and not the locale of the reader, so a Turkish name on an English page still needs Turkish capitals
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. One language can have many locales, as English has `en-US`, `en-GB` and `en-CA`
 * [Language tag](language-tag.md): a short code that says which language a text is in. `fr-CA` can be a language tag or a locale, so ask whether you are describing the text or the reader's habits
-* [Localization (l10n)](localization.md): adapting a product to one language and place. A locale gives you the formats for that place, and people still have to translate the words and check the pictures
 
 </details>
 
@@ -85,18 +84,19 @@ For a [design system](../../design-terms/design-system.md), this changes what co
 <summary>To show dates, numbers and lists: where do the formats come from? (4)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. The locale `ar-EG` shows numbers in digits of this script, so check that your font has them
-* [CLDR](cldr.md): the shared data that holds the formats for each locale. When a date looks wrong, check the locale first and then this data, before you correct anything by hand
+* [CLDR](cldr.md): the shared data that holds the formats for many locales. When a date looks wrong, check the locale first and then this data, before you correct anything by hand
 * [Collation](collation.md): the rules for putting text in order. A locale does not always settle it: German has one order for dictionaries and another for phone books
-* [ICU](icu.md): ready-made code that writes a date or a number for the locale it is given. If the product gives it the wrong locale, the format is wrong and the date itself is still right
+* [ICU](icu.md): ready-made code that writes a date or a number for the locale it is given. With the wrong locale, the stored date is still right, but a reader can take 3 April for March 4
 
 </details>
 
 <details>
 
-<summary>To design for more than one locale: what has to stay flexible? (2)</summary>
+<summary>To design for more than one locale: what is left for people to do? (3)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A date or a price can come out longer, shorter or in other digits, so leave room for that in each component that shows one
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that dates, numbers and prices are values that software formats, so that nobody types them as fixed text
+* [Localization (l10n)](localization.md): adapting a product to one language and place. Software can look up the formats for a locale, and people still have to translate the words and check the pictures
 
 </details>
 

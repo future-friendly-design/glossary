@@ -96,7 +96,7 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 * [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. When only some letters of a name are boxes, or look like another font, check this and not the encoding
 * [Normalization](normalization.md): rewriting text into one consistent form. A name such as José can look right and still not be found, because `é` can be stored in two ways in the same encoding
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or an apostrophe. In English text, a curly apostrophe or quotation mark that turns into odd letters can be the first sign of a wrong encoding
-* [Surrogate pair](surrogate-pair.md): two UTF-16 storage slots that hold one character, such as an emoji. When software cuts the text between the two, a reader can see `�`, the sign for text that software cannot read
+* [Surrogate pair](surrogate-pair.md): two UTF-16 storage slots that hold one character, such as an emoji. When software cuts the text between the two, a reader can see `�`. A wrong encoding can show `�` too, so check both
 * [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. It can have a question mark or an X inside. The name is still stored correctly, so add a font for its script
 
 </details>
@@ -109,7 +109,7 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that every tool and database stores text as UTF-8, and that forms are tested with names in several scripts
 * [Internationalization (i18n)](../internationalization-and-localization/internationalization.md): the work that prepares a product for other languages. Choose the encoding as part of it, before people start to save their names
 * [Unicode](unicode.md): the standard that gives every character a number. "We use Unicode" does not say which encoding a file has, so ask that as well
-* [UTF-8](utf-8.md): the encoding to use for files and the web. Ask for it in every tool, database, export and spreadsheet that a name passes through
+* [UTF-8](utf-8.md): the encoding to use for files and the web. It takes one to four bytes for a character, so a database limit in bytes holds fewer Hindi letters than English ones
 
 </details>
 

@@ -97,7 +97,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 <summary>To tell it apart from Unicode: what does each one hold? (2)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. Unicode lists the characters, and CLDR says how a language uses them to write a date or a number
-* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Software may be able to store a language because of Unicode, and still have no date format for it because CLDR does not have the language
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Software can store text in a language because of Unicode, and still have no date format for it because CLDR does not have the language
 
 </details>
 
