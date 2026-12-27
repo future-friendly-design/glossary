@@ -99,7 +99,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 * [Component](../component.md): a button or a row can get shorter when its label is trimmed, so choose its padding again
 * [Design token](../design-token.md): a named design decision that tools and code share. The same padding token usually leaves less space above and below the symbols of a trimmed label than of an untrimmed one
 * [Handoff](../design-systems/handoff.md): when a design goes to the people who build it. Say which text layers are trimmed, because the code that Figma shows for them uses old names
-* [Spacing](../design-tokens/spacing.md): the empty space around the things in a container. After a trim, the padding is measured from the chosen edges and not from the taller text box
+* [Spacing](../design-tokens/spacing.md): the empty space around the things in a container. After a trim, the padding is measured from the edges you chose for the trim and not from the taller text box
 
 </details>
 

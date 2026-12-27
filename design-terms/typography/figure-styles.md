@@ -110,7 +110,7 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 <summary>To line numbers up in a table: where do you set the style? (3)</summary>
 
 * [Design system](../design-system.md): when it changes its font, the prices in a table can stop lining up, so check the figure styles of the new font
-* [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in a separate token, so that the digits do not depend on what one font does by default
+* [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in a token, so that the digits do not depend on what one font does by default
 * [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Save the figure style in the text style for tables, prices and timers
 
 </details>

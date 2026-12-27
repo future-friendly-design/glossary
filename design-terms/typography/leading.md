@@ -49,7 +49,7 @@ The same spelling has another meaning in components, where it sounds like "leade
 
 Leading is a word that moves between people and tools, so it matters most when a value is handed over: from a brand guideline to a design file, or from a design to the code.
 
-A brand guideline may say "16 point type with 24 point leading". For a print designer, that is the whole step, 24 points from one baseline to the next. In CSS, the leading is only what is left of the 24 after the height that the font sets aside, and half of it goes above the symbols and half below.<sup>7</sup> Somebody who reads the 24 as extra space adds it to the height of the symbols, and the lines end up much further apart. Then the design and the website have different line heights, and the cards and rows that hold this text can have different heights too.
+A brand guideline may say "16 point type with 24 point leading". For a print designer, that is the whole step, 24 points from one baseline to the next. In CSS, the leading is only what is left of the 24 after the height that the font sets aside, and half of it goes above that height and half below.<sup>7</sup> Somebody who reads the 24 as extra space adds it to that height, and the lines end up much further apart. Then the design and the website have different line heights, and the cards and rows that hold this text can have different heights too.
 
 So when a value arrives with the word leading, a team first asks which of the two it is. Then it saves the value as [line height](line-height.md), the name that Figma and CSS use. If the number was leading in the CSS meaning, the height that the font sets aside has to be added first. The Line height page says what changes the value later, such as a new [language](../../language-terms/linguistics/language.md) or a new [typeface](../../programming-terms/fonts/typeface.md).
 
@@ -59,7 +59,7 @@ The whole step does not start at a baseline everywhere. Japanese typesetting has
 
 Take 16px text with 24px from one baseline to the next. That is 150% of the size of the type.
 
-Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px for its symbols. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above the symbols and 2.5px below. Both people are describing the same paragraph.
+Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px for its symbols. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above those 19px and 2.5px below. Both people are describing the same paragraph.
 
 ***
 
