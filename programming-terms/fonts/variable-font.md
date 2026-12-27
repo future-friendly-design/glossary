@@ -90,13 +90,11 @@ A variable font is not automatically a smaller file than a standard font. The fi
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Variable font</summary>
+<summary>Backlinks: 7 pages that link to Variable font</summary>
 
 **Font terms (6):** [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font weight](font-weight.md) · [OpenType](opentype.md) · [Typeface](typeface.md)
 
 **Design systems (1):** [Variation](../../design-terms/design-systems/variation.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 </details>
 

@@ -87,7 +87,7 @@ For software, the key point is order. A matra is typed after its consonant but m
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Matra</summary>
+<summary>Backlinks: 20 pages that link to Matra</summary>
 
 **Writing systems & script terms (14):** [Abugida](abugida.md) · [Alphasyllabary](alphasyllabary.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Virama](virama.md)
 
@@ -95,7 +95,7 @@ For software, the key point is order. A matra is typed after its consonant but m
 
 **Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md)
 
-**Text encoding & character terms (3):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md)
 
 </details>
 

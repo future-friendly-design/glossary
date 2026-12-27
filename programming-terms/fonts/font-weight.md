@@ -142,7 +142,7 @@ For a design system this means three habits:
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Font weight</summary>
+<summary>Backlinks: 20 pages that link to Font weight</summary>
 
 **Font terms (8):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -155,8 +155,6 @@ For a design system this means three habits:
 **Systems thinking (1):** [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../internationalization-and-localization/case-mapping.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

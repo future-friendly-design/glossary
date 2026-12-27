@@ -119,7 +119,7 @@ Both failures are invisible to the team that caused them, because the team's own
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Font subsetting</summary>
+<summary>Backlinks: 14 pages that link to Font subsetting</summary>
 
 **Font terms (8):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
@@ -128,8 +128,6 @@ Both failures are invisible to the team that caused them, because the team's own
 **Typography (2):** [Figure styles](../../design-terms/typography/figure-styles.md) · [Small caps](../../design-terms/typography/small-caps.md)
 
 **Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 </details>
 

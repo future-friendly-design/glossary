@@ -127,15 +127,13 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Faux italic</summary>
+<summary>Backlinks: 5 pages that link to Faux italic</summary>
 
 **Font terms (3):** [Faux bold](faux-bold.md) · [Font](font.md) · [Typeface](typeface.md)
 
 **Design tokens (1):** [Emphasis](../../design-terms/design-tokens/emphasis.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 </details>
 
