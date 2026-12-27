@@ -15,6 +15,7 @@ A PROBLEM fails the check:
 - Hidden characters that can disguise text, such as ones that reverse its order on screen.
 - Notes a reader never sees but an AI tool does: HTML and YAML comments, link definitions, hover text.
 - HTML tags, attributes and GitBook blocks outside a short list of harmless ones.
+- A GitBook block that includes anything but a markdown file in .gitbook/includes/, which is checked like a page.
 - Links that are not to a web page or an email address, links that show one site and open another,
   and look-alike site names.
 - Images loaded from another site.
@@ -29,6 +30,7 @@ script can tell whether a page is true, kind or well meant. A person still reads
 """
 import argparse
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -47,6 +49,9 @@ TAGS = set("h1 h2 h3 h4 h5 h6 p a em strong s code pre blockquote ul ol li hr br
 ATTRIBUTES = set("href src alt id width height lang dir align start rowspan colspan data-view data-hidden data-type "
                  "data-card-target data-card-cover data-size".split())
 BLOCKS = {"hint", "endhint", "tabs", "endtabs", "tab", "endtab", "content-ref", "endcontent-ref"}
+# The one place a page may include text from. Every markdown file in it is checked like a page, so nothing comes in unread
+INCLUDES = ".gitbook/includes/"
+INCLUDE = re.compile(r'^\{% include "([A-Za-z0-9._/-]+)" %\}$', re.M)
 NEVER = re.compile(r"<\s*/?\s*(script|iframe|object|embed|svg|math|form|input|button|style|link|meta|base|video|audio)\b", re.I)
 # Not pages: these hold rules and syntax examples for contributors and AI tools, so a person reviews each change to them
 INSTRUCTIONS = {"AGENTS.md", "CLAUDE.md", "skill.md"}
@@ -258,13 +263,36 @@ def read_page(text):
     return page, [("https://" + u if u.lower().startswith("www.") else u) for u in urls + [url for url, _ in page.links]]
 
 
-def check_page(page, text):
+def check_includes(page, text, files):
+    """The page without its good includes, and what is wrong with the others. `files` is every file in the repo.
+
+    It reads the source as it is written. In the finished page, code, tags and images are gone from the text,
+    so a path read there could name another file than the one GitBook opens.
+    """
+    problems = []
+    for path in INCLUDE.findall(text):
+        path = posixpath.normpath(posixpath.join(posixpath.dirname(page), path))
+        if page.startswith(INCLUDES):
+            problems.append("an included file cannot include another one; write the text in this file")
+        elif not (path.startswith(INCLUDES) and path.endswith(".md")):
+            problems.append(f"it includes {path}; include only a markdown file in {INCLUDES}")
+        elif path not in files:
+            problems.append(f"it includes {path}, which is not in the repo")
+    rest = INCLUDE.sub("included text", text)  # a word, so that the lines around it keep their meaning
+    if re.search(r"\{%-?\s*include", rest, re.I):  # shown as code too, because GitBook may still act on it
+        problems.append(f'write an include alone on its line, as {{% include "../{INCLUDES}name.md" %}}, with only letters, digits and . _ - / in the path')
+    return rest, problems
+
+
+def check_page(page, text, files=()):
     problems, looks = [], []
     for number, name in hidden_characters(text):
         problems.append(f"{page}, line {number}: remove the hidden character {name}")
     if page in INSTRUCTIONS:
         return problems, looks
-    read, urls = read_page(text)
+    rest, wrong = check_includes(page, text, files)
+    problems += [f"{page}: {w}" for w in wrong]
+    read, urls = read_page(rest)
     problems += [f"{page}: {p}" for p in read.problems]
     if not problems:  # ones written as a code, such as &#x202e;
         problems += [f"{page}: remove the hidden character {name}" for _, name in hidden_characters("".join(read.text + ["\n", *read.alts]))]
@@ -324,10 +352,11 @@ def main():
     parser.add_argument("--compare", metavar="BASE", help="also list what changed since BASE that a person should look at")
     args = parser.parse_args()
     pages, problems, looks = {}, [], []
-    for path in sorted(f for f in list_files() if f.endswith((".md", ".yml", ".yaml"))):
+    files = list_files()
+    for path in sorted(f for f in files if f.endswith((".md", ".yml", ".yaml"))):
         with open(path, encoding="utf-8", newline="") as f:
             pages[path] = f.read().replace("\r\n", "\n")
-        found, look = check_page(path, pages[path]) if path.endswith(".md") else (
+        found, look = check_page(path, pages[path], files) if path.endswith(".md") else (
             [f"{path}, line {n}: remove the hidden character {name}" for n, name in hidden_characters(pages[path])], [])
         problems += found
         looks += look

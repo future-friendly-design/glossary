@@ -1,7 +1,7 @@
 # 0038. "Why it matters" shows how a change travels
 
 **Status:** Accepted
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-27
 
 ### What we learned:
 "Why it matters in design systems" shows the term as one part of a system: when to pay attention to it, and how one change leads to the next.
@@ -41,6 +41,18 @@ Sam has said "its just the mental model that we need to apply across all the clu
 
 **Added 2026-12-26, after 20 more pages were written this way (Claude's proposals):** a fourth kind of term, one made of requirements, where the section follows what fails when one part is missing.
 Every "so" is checked by itself, because reviewers found more wrong links between facts than wrong facts.
+
+**Added 2026-12-27, the opening:** pages written with these rules could still open too close to the subject.
+Sam said about several of them: "its lost the systems thinking approach to writing the why it matters in design systems sections."
+About Baseline she said: "WE also don't mention a design system until the end of the section."
+She then proposed a new first sentence for Baseline, "If we zoom out to look at the entire design system, the baseline is a part of the typography text rendering part of the system for horizontal languages that run ....".
+Claude tidied it and wrote the second sentence, and she said to the two together: "yes this is good."
+Later that day she changed "part" to "parts" in the first sentence: "text rendering part should be parts because typography and text rendering ad two parts of a system map".
+So a term can belong to more than one part of the map. The examples of parts in the template are Claude's.
+She asked for it to be passed on to the agents "who are struggling to understand how to write this section from a systems thinking perspective". The rest of that section is not approved yet.
+What the opening teaches is Claude's reading: zoom out and name the part or parts of the system map that the term belongs to, say what it helps a team decide on something they know, say when to pay attention to it, then follow one real case, and only then zoom in to the technology.
+A page takes the move and not the words, because the same first words on every page would read as copies.
+To make room in the template, the small trial behind "An AI reader has to be Opus" moved here: Opus caught the sentence that Sam had found 2 of 2 times, and Sonnet 0 of 4.
 
 ### Documented in:
 `maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems" and "Guidance"); `CONTRIBUTING.md` ("Entry format"); `language-terms/linguistics/autonym.md`.
