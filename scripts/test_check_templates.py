@@ -80,6 +80,11 @@ class Templates(unittest.TestCase):
         self.assertIn("gotchas", said("Two gotchas."))
         self.assertIn("is advice", said("This table is advice, not a requirement."))
         self.assertIn("are advice", said("The WCAG row is a requirement. The other rows are advice."))
+        self.assertIn("is only advice", said("This is only advice."))
+        self.assertIn("are only advice", said("The other rows are only advice."))
+        quote = '---\nterm: X\n---\n\ntext\n\n## Cited sources\n\n1. "this is advice"\n'
+        self.assertEqual(list(c.wording({"x.md": quote}, words)), [])
+        self.assertEqual(len(list(c.wording({"x.md": quote.replace("## Cited sources", "### Example")}, words))), 1)
         for fine in ("WCAG 2.2 requires this at Level A.", "Her advice is short.", "A dog bites.", "`where it bites`", "The trapdoor is quiet.", "[a page](the trap.md)"):
             self.assertEqual(said(fine), "", fine)
 

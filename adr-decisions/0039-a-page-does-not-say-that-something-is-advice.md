@@ -1,6 +1,6 @@
 # 0039. A page does not say that something is advice
 
-**Status:** Accepted, with one part proposed
+**Status:** Accepted, with the parts under "What Claude proposed" still proposed
 **Last updated:** 2026-12-26
 
 ### What we learned:
@@ -31,8 +31,8 @@ A reader can already see that "Do and don't" is advice, so the line is one more 
 A requirement is still clear, because its own row names the standard.
 
 ### Implementation notes:
-When this was written, 22 lines on 21 pages had such words, most in Language & linguistics. A page that still has one loses it when it is next changed.
-`scripts/check_templates.py` prints a reminder when a changed page says "is advice" or "are advice". It never fails, and it does not read the quotes under Cited sources.
+When this was written, 22 lines on 21 pages had such words, most in Language & linguistics. A page that still has one loses it when the text above its `***` is next edited, and not during a conversion.
+`scripts/check_templates.py` prints a reminder when a changed page says "is advice", "are advice", "is only advice" or "are only advice". It never fails, and it does not read the quotes under Cited sources.
 
 **Open:** whether a page may say that a rule from an outside source is only advice. Claude's reading is no: say what the source made the rule for.
 

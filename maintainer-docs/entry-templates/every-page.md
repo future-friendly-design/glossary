@@ -47,7 +47,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 - In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
 - Try the first row's advice literally on an odd case. A draft for Autonym gave `English (English)`.
 - "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
-- **No sentence says that something is advice,** here or anywhere else on a page. Sam: "We should never be stating something is advice." A real requirement is named in its own row or sentence, with the standard and the level, as on [Language](../../language-terms/linguistics/language.md): "The accessibility standard WCAG 2.2 requires this at Level A." See [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md).
+- **No sentence says that something is advice,** here or anywhere else on a page. Sam: "We should never be stating something is advice." A real requirement is named in its own row or sentence, with the standard and the level, as on [Language](../../language-terms/linguistics/language.md): "The accessibility standard WCAG 2.2 requires this at Level A." Naming it that way is Claude's proposal; see [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md).
 - To test it, cover the page's title. Can a reader say which term it is about, and which row matters most?
 
 ## Definition
