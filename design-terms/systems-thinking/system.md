@@ -18,7 +18,7 @@ related:
   - design-system
 child_of: systems-thinking
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,22 +66,54 @@ To describe a system you work on, try writing down four things, one idea per sti
 
 ***
 
-### Also called
+## References
 
-People rarely use another word for the whole, but the parts have many names. Donella Meadows, who wrote *Thinking in Systems*, calls them elements.<sup>2</sup> A course from MIT xPRO calls them entities.<sup>3</sup> The Open University calls them components,<sup>4</sup> which is confusing in design, where a component is a reusable piece of an interface. When a system is a part of a bigger one, you may hear subsystem. Brad Frost uses that word for the tokens, the colours, the icons and the components inside a design system.<sup>5</sup>
+**Parent:** [Systems thinking](systems-thinking.md)
+
+**Also called:**
+
+* Subsystem: the word [Brad Frost](https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/), who writes about design systems, uses for a system inside a bigger one
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Relationship](relationship.md) · [Scaling](scaling.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md) · [Systems thinking terms](./)
+<details>
 
-### Further reading
+<summary>To describe a system: what is inside it, what holds it together, and what can change it? (4)</summary>
+
+* [Relationship](relationship.md): how a change to one part influences another. Without relationships, a set of parts is not a system
+* [Scaling](scaling.md): doing more without the same amount of extra work. The number of people is an input, so 500 designers need other decisions than 5
+* [System boundary](system-boundary.md): the line between the system and everything around it. It says what is inside, and it can move when your question changes
+* [Systems map](systems-map.md): a picture of the parts and how they are related. A line you cannot draw is a question to ask
+
+</details>
+
+<details>
+
+<summary>To zoom in on a design system: what smaller parts do you find? (6)</summary>
+
+* [Component](../component.md): a reusable piece of an interface, and a small system of its own. The container of a button sets rules for the label and the icon inside it
+* [Component anatomy](../design-systems/component-anatomy.md): the parts inside a component and how they are related. It is what you see when you zoom in on one component
+* [Design system](../design-system.md): made of several systems, such as naming, theming and components. Each one can be good, and they still have to work together
+* [Design token](../design-token.md): a design decision written down with a name. When two parts of the system use the same one, a new value changes both
+* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between the characters in a text. It is one part of typography, and it can depend on the typeface and the size
+* [Line height](../typography/line-height.md): how much space each line takes up. It is one part of typography, and a taller line can mean that a button has to grow
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to System</summary>
+
+**Systems thinking (5):** [Relationship](relationship.md) · [Scaling](scaling.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md)
+
+**Design systems (2):** [Component anatomy](../design-systems/component-anatomy.md) · [Design system](../design-system.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Design Systems are for user interfaces (Brad Frost)](https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/)
 
-### Sources
+## Cited sources
 
 1. "Parts are often systems themselves, just as systems are generally parts of other systems." - Module 4: System Mapping, Policy Horizons Canada [https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml](https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml)
-2. "A system is an interconnected set of elements that is coherently organized in a way that achieves something." - Donella Meadows, Thinking in Systems, page 11, quoted in Susan Stepney's book review [https://www-users.cs.york.ac.uk/ss44/books/pages/m/DonellaHMeadows.htm](https://www-users.cs.york.ac.uk/ss44/books/pages/m/DonellaHMeadows.htm)
-3. "You'll be able to identify and describe the relationships among entities in systems" - System Thinking, MIT xPRO [https://learn-xpro.mit.edu/system-thinking](https://learn-xpro.mit.edu/system-thinking)
-4. "System components represented by blobs, and described in words or short phrases within the boundary." - Systems maps, OpenLearn, The Open University [https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps)
-5. "A design system often contains many subsystems that make an interface tick" - Brad Frost, Design Systems are for user interfaces [https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/](https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/)

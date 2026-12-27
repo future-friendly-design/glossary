@@ -44,7 +44,7 @@ A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set
 
 ### Why it matters in design systems
 
-A script typeface connects the feeling a [brand](../design-tokens/brand.md) wants to the letters people see. Pay the most attention to it when a brand picks a handwriting style, and when a product with such a brand adds a [language](../../language-terms/linguistics/language.md).
+A script typeface connects the feeling a [brand](../design-tokens/brand.md) wants to the symbols people see. Pay the most attention to it when a brand picks a handwriting style, and when a product with such a brand adds a [language](../../language-terms/linguistics/language.md).
 
 The word itself is the first trap. "Does the brand have a script?" and "Which scripts does the brand [font](../../programming-terms/fonts/font.md) support?" sound like the same subject. They are not:
 
@@ -59,7 +59,7 @@ The second trap comes with a new language. Think of a wedding invitation or the 
 
 In Arabic, connected letters are not a clue to a style, because the script is connected in print as well.<sup>4</sup> The letters kāf ك, tāʾ ت and bāʾ ب are written كتب, joined, in plain typefaces and ornate ones alike. This is a rule of the script, called [joining](../../language-terms/writing-systems-and-scripts/joining.md). Other scripts have handwriting styles with other jobs. Kai, a style for Chinese text with clear handwriting features, is commonly used in official documents and textbooks.<sup>5</sup>
 
-So the choice may not carry over. For each new script, a team asks a designer who reads it which style carries the same feeling. It may not be a handwriting style at all. The product can then have a different typeface for each language.
+So the choice may not carry over. For each new script, a team asks a designer who reads it which style carries the same feeling. It may not be a handwriting style at all. The product can then have a different typeface for each script.
 
 ***
 
@@ -76,7 +76,7 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <details>
 
-<summary>To say which script you mean: a style of typeface, or the letters of a language? (6)</summary>
+<summary>To say which script you mean: a style of typeface, or a set of symbols used for writing? (6)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a script in the other meaning, a set of symbols. Its letters are connected in plain typefaces too
 * [Design token](../design-token.md): a named design decision that tools and code share. A token called `script` can be read both ways, so choose a clearer name
@@ -111,22 +111,20 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <summary>To explain what it is: which words come up? (2)</summary>
 
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A script typeface draws the marks in the same handwriting style as the letters
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A script typeface draws the marks in the same handwriting style as the other symbols
 * [Typography](../../terms/typography.md): the work of deciding how text looks. Choosing a handwriting style is one of those decisions
 
 </details>
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Script (typeface)</summary>
+<summary>Backlinks: 5 pages that link to Script (typeface)</summary>
 
 **Typography (2):** [Legibility](legibility.md) · [Line height](line-height.md)
 
 **Writing systems & script terms (1):** [Script](../../language-terms/writing-systems-and-scripts/script.md)
 
 **Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

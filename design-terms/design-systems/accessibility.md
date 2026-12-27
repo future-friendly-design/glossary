@@ -23,7 +23,7 @@ related:
   - readability
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -108,22 +108,100 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-A11y is a short way to write it. The 11 stands for the letters between the a and the y.<sup>26</sup> It is handy in a file name or a hashtag, and it is not easy to read for someone who has never seen it, so write the full word in anything you publish.
+**Parent:** [Design system](../design-system.md)
 
-Usability and inclusive design are neighbours. The W3C describes accessibility, usability and inclusion as closely related.<sup>27</sup> They are not the same, because accessibility keeps its focus on people with disabilities.
+**Also called:**
+
+* A11y: the short form in [the name of The A11Y Project](https://www.a11yproject.com/about/). The 11 stands for the letters between the a and the y
 
 ### Related terms and mentions
 
-[Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Component](../component.md) · [Creole](../../language-terms/linguistics/creole.md) · [Decision token](../design-tokens/decision-token.md) · [Density](../design-tokens/density.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Elevation](../design-tokens/elevation.md) · [Emphasis](../design-tokens/emphasis.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Measure](../typography/measure.md) · [Mode](mode.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Readability](../typography/readability.md) · [Selection state](selection-state.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [Spacing](../design-tokens/spacing.md) · [Style](style.md) · [Theme](../theme.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md) · [Validation state](validation-state.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To choose colours: can everybody see the difference? (6)</summary>
+
+* [Brand](../design-tokens/brand.md): one kind of theme. White text can be easy to read on one brand's purple and hard to read on another's yellow, so check each brand
+* [Colour ramp](../design-tokens/colour-ramp.md): one colour in steps. The number of a step does not prove its contrast, so measure every pair. Most text needs 4.5 to 1 with its background. The parts you need to see to recognize a control need 3 to 1 with the colours beside them (WCAG 2.2, Level AA, with exceptions)
+* [Decision token](../design-tokens/decision-token.md): named for how a value is meant to be used. The colour of a button and the colour of the text on it can be chosen as a pair
+* [Elevation](../design-tokens/elevation.md): how far something looks lifted off the page. If only a shadow shows where a control is, it needs a contrast of 3 to 1 (WCAG 2.2, Level AA, with exceptions)
+* [Emphasis](../design-tokens/emphasis.md): how much something stands out. Subtle text still needs enough contrast to be read
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A pair of colours that passes in light mode can fail in dark mode, so measure both
+
+</details>
+
+<details>
+
+<summary>To plan the states of a component: what does somebody see, hear or reach with a keyboard? (3)</summary>
+
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. The focus indicator, which shows where the keyboard is, has to be visible, also when a pointer is over the same button (WCAG 2.2, Level AA)
+* [Selection state](selection-state.md): a choice that stays. Colour cannot be the only sign of it, and software has to be able to tell when it changes (WCAG 2.2, both Level A)
+* [Validation state](validation-state.md): the result of a check. The error has to be described in text (WCAG 2.2, Level A), and a red border does not do that
+
+</details>
+
+<details>
+
+<summary>To set text that people can read: what may they change themselves? (4)</summary>
+
+* [Line height](../typography/line-height.md): how much space each line takes up. Some readers raise it to 1.5 times the font size, and add space between paragraphs, words and characters as well. Test all four together, at the values WCAG 2.2 gives, because nothing may be lost (Level AA, with an exception for some languages and scripts)
+* [Measure](../typography/measure.md): how long a line of text is. At WCAG 2.2's strictest level, AAA, readers must be able to get lines of 80 characters or fewer, or 40 in Chinese, Japanese and Korean. The browser may already let them
+* [Readability](../typography/readability.md): how comfortably somebody can read a longer text. WCAG 2.2 (Level AA) asks that nothing is lost when a reader changes the spacing of the text. A line height of 1.5 in your design does not prove that
+* [Spacing](../design-tokens/spacing.md): the empty space around things and between them. Readers can enlarge text to 200 percent, and nothing may be lost (WCAG 2.2, Level AA, with exceptions). That is easier when the space and the box grow with the text
+
+</details>
+
+<details>
+
+<summary>To fit small screens and fingers: how close and how small is too much? (2)</summary>
+
+* [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. Somebody who zooms in on a laptop can get the small layout. A page that scrolls up and down has to work at 320 CSS pixels wide with no sideways scrolling (WCAG 2.2, Level AA, with exceptions)
+* [Density](../design-tokens/density.md): how tight or roomy the spacing is. Each area people tap needs 24 by 24 CSS pixels, or enough room around it, and a tight layout has less of both (WCAG 2.2, Level AA, with exceptions)
+
+</details>
+
+<details>
+
+<summary>To reach people in their own language: what has to come with the text or the video? (2)</summary>
+
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code for the language of a text. A screen reader uses it to choose how to say the words. The page needs one (WCAG 2.2, Level A), and so does a sentence in another language (Level AA)
+* [Sign language](../../language-terms/linguistics/sign-language.md): a language that uses the hands, face and body. For recorded video with sound, WCAG 2.2 requires captions at Level A, and signing only at Level AAA
+
+</details>
+
+<details>
+
+<summary>To share the work: what can the design system build in, and what is left to check? (3)</summary>
+
+* [Component](../component.md): a reusable piece of an interface. A fix to the button can reach every product, and the page around the button still has to be checked
+* [Documentation](documentation.md): shows people how to use a component. It can say what the design system team has tested, and what the product team still has to test
+* [Handoff](handoff.md): when a design goes to the people who build it. Notes can say what a screen reader should read aloud, because the picture does not
+
+</details>
+
+<details>
+
+<summary>Backlinks: 30 pages that link to Accessibility</summary>
+
+**Design systems (9):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Mode](mode.md) · [Selection state](selection-state.md) · [Style](style.md) · [Validation state](validation-state.md)
+
+**Language & linguistic terms (8):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md)
+
+**Typography (4):** [Line height](../typography/line-height.md) · [Measure](../typography/measure.md) · [Readability](../typography/readability.md) · [Tracking](../typography/tracking.md)
+
+**Design tokens (7):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Density](../design-tokens/density.md) · [Elevation](../design-tokens/elevation.md) · [Emphasis](../design-tokens/emphasis.md) · [Spacing](../design-tokens/spacing.md)
+
+**Internationalization & localization terms (2):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Web Content Accessibility Guidelines (WCAG) 2.2 (W3C)](https://www.w3.org/TR/WCAG22/)
 * Foundations: [Introduction to Web Accessibility (W3C)](https://www.w3.org/WAI/fundamentals/accessibility-intro/)
 
-### Sources
+## Cited sources
 
 1. "Web accessibility means that websites, tools, and technologies are designed and developed so that people with disabilities can use them." - Introduction to Web Accessibility, W3C Web Accessibility Initiative [https://www.w3.org/WAI/fundamentals/accessibility-intro/](https://www.w3.org/WAI/fundamentals/accessibility-intro/)
 2. "means enabling as many people as possible to use websites" - Accessibility, MDN Web Docs Glossary [https://developer.mozilla.org/en-US/docs/Glossary/Accessibility](https://developer.mozilla.org/en-US/docs/Glossary/Accessibility)
@@ -150,5 +228,3 @@ Usability and inclusive design are neighbours. The W3C describes accessibility, 
 23. "When buttons do not have a persistently displayed label, they must be annotated with a label that will be exposed on hover or focus." - Button accessibility, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/accessibility/](https://carbondesignsystem.com/components/button/accessibility/)
 24. "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target" - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 2.5.8 Target Size (Minimum), the Spacing exception [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 25. "Web accessibility evaluation tools can not determine accessibility, they can only assist in doing so." - Selecting Web Accessibility Evaluation Tools, W3C Web Accessibility Initiative [https://www.w3.org/WAI/test-evaluate/tools/selecting/](https://www.w3.org/WAI/test-evaluate/tools/selecting/)
-26. "“a11y” stands for “accessibility.”" and "It is a numeronym, with 11 representing the count of letters between the letter a and the letter y." - About, The A11Y Project [https://www.a11yproject.com/about/](https://www.a11yproject.com/about/)
-27. "Accessibility, usability, and inclusion are closely related aspects in creating a web that works for everyone." - Accessibility, Usability, and Inclusion, W3C Web Accessibility Initiative [https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/)

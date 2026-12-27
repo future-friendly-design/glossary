@@ -140,17 +140,17 @@ If another casing suits your team better, use it. These help with any of them.
 <summary>To work with other languages: does the text have capitals at all? (2)</summary>
 
 * [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): how software changes the case of text that people read. Casing is about names in files and code, and not about that text
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters that English uses. It has capital and small letters, and many scripts do not
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script that English and many other languages use. It has capital and small letters, and many scripts do not
 
 </details>
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Casing</summary>
+<summary>Backlinks: 5 pages that link to Casing</summary>
 
 **Design tokens (4):** [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md)
 
-**Design systems (3):** [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md)
+**Design systems (1):** [Component property](../design-systems/component-property.md)
 
 </details>
 

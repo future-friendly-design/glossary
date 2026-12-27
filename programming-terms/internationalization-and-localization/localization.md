@@ -33,30 +33,30 @@ tags:
 
 ## Definition
 
-Localization is the work of adapting a product to one particular language and place.<sup>1</sup>
+Localization is the work of adapting a product to one particular language and place.<sup>1</sup> For example, the English word "views" under a photo is "consultations" in the French version of the same product.<sup>2</sup>
 
-It is often written "l10n", because there are 10 letters between the l and the n.<sup>2</sup> For example, the English word "views" under a photo is "consultations" in the French version of the same product.<sup>3</sup>
+It is often written "l10n", because there are 10 letters between the l and the n.<sup>3</sup>
 
-Localization is the second half of a pair. The first half is [internationalization](internationalization.md), the design and development work that makes a product able to be adapted at all. The two are done by different people at different times: designers and developers internationalize a product first, so that translators and localizers, the people who do the adapting, can then localize it.<sup>4</sup>
+Localization is the second half of a pair. The first half is [internationalization](internationalization.md), the design and development work that makes a product able to be adapted at all. The two are usually done by different people at different times: designers and developers internationalize a product first, so that translators and localizers, the people who do the adapting, can then localize it.<sup>4</sup>
 
 ### Why it matters in design systems
 
 Most people meet localization as a [language](../../language-terms/linguistics/language.md) menu. You choose another language, and the words change. That makes it look like translation, and translation is only one part of it.<sup>5</sup>
 
-A language and a place come with habits that readers there expect a product to follow, and most of them are not words at all. Software has a name for one such set of language and regional preferences: a [locale](locale.md).<sup>6</sup> Here is some of what changes from one locale to the next:
+A language and a place come with habits that readers there expect a product to follow, and many of them are not words at all. Software looks many of them up with a [locale](locale.md), a short code for a language, and often a place.<sup>6</sup> Here is some of what changes from one language and place to the next:
 
 | What changes | An example |
 | ------------ | ---------- |
 | How a date is written | The date 03/04/02 is read month first in the United States, day first in most of Europe, and year first in Japan<sup>7</sup> |
-| The order of a sorted list (see [collation](collation.md)) | Swedish sorts ä as a letter of its own, after z. German sorts it with a<sup>8</sup> |
+| The order of a sorted list (see [collation](collation.md)) | Swedish sorts ä as a letter of its own, after z. German can sort it with a<sup>8</sup> |
 | The direction of the text | English is written left to right. Arabic and Hebrew are written right to left<sup>9</sup> |
 | How a person's name is ordered | In the Chinese name Yao Ming, the family name, Yao, comes first<sup>10</sup> |
 | Pictures and icons | An image or icon can be misread, or give offence, in another culture<sup>11</sup> |
-| Money and typing | The currency changes, and so does the [keyboard layout](keyboard-layout.md), the arrangement of keys people type with<sup>12</sup> |
+| Money and typing | The currency can change, and so can the [keyboard layout](keyboard-layout.md), the setting that decides which character each key gives<sup>12</sup> |
 
-Nobody has to work these conventions out again for each product. Many of them are gathered in [CLDR](cldr.md), a shared collection of language and regional information that operating systems and programs read.<sup>13</sup> It is built by contributors, and a person can sign up to supply and check the information for their own language.<sup>14</sup> So a language community does not have to wait for a company to describe its conventions. It can describe them itself.
+Nobody has to work these conventions out again for each product. Many of them are gathered in [CLDR](cldr.md), a shared collection of language and regional information that operating systems and programs read.<sup>13</sup> It is built by contributors, and a person can sign up to supply and check the information for their own language.<sup>14</sup>
 
-For a [design system](../../design-terms/design-system.md), localization is where earlier decisions are tested. A localizer can change the words. A localizer cannot make a button wider, turn a sentence around that was glued together from pieces, or move an icon to the other side of its label, because those things were fixed when the [component](../../design-terms/component.md) was designed. How easy a product is to localize depends on the internationalization done before it.<sup>15</sup>
+For a [design system](../../design-terms/design-system.md), localization is where earlier decisions are tested. A localizer can change the words. A localizer usually cannot make a button wider, turn a sentence around that was glued together from pieces, or move an icon to the other side of its label, because those things were fixed when the [component](../../design-terms/component.md) was designed and built. How easy a product is to localize depends on the internationalization done before it.<sup>15</sup>
 
 That gives designers two jobs here, even though they are not the ones translating. The first is to build components that can take what a localizer hands back: longer and shorter text (see [text expansion](text-expansion.md)), taller text, text in the other direction. The second is to hand over text that can be translated well. Keep each message whole, because when a sentence is split into pieces a translator may not be able to tell where a message begins and ends.<sup>16</sup>
 
@@ -115,7 +115,7 @@ That gives designers two jobs here, even though they are not the ones translatin
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Localization (l10n)</summary>
+<summary>Backlinks: 12 pages that link to Localization (l10n)</summary>
 
 **Internationalization & localization terms (4):** [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Pseudolocalization](pseudolocalization.md)
 
@@ -124,8 +124,6 @@ That gives designers two jobs here, even though they are not the ones translatin
 **Language & linguistic terms (6):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
-
-**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 </details>
 
@@ -137,8 +135,8 @@ That gives designers two jobs here, even though they are not the ones translatin
 ## Cited sources
 
 1. "Localization refers to the adaptation of a product, application or document content to meet the language, cultural and other requirements of a specific target market (a locale)" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
-2. "Localization is sometimes abbreviated as l10n because there are ten letters between the "L" and the "N" in the English word" - Internationalization Glossary, W3C Group Note: Localization [https://www.w3.org/TR/i18n-glossary/#dfn-localisation](https://www.w3.org/TR/i18n-glossary/#dfn-localisation)
-3. Table row "French consultations 2.6", in a table introduced as "comparative lengths of the word Flickr used for 'views' as a ratio" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
+2. Table row "French consultations 2.6", in a table introduced as "comparative lengths of the word Flickr used for 'views' as a ratio" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
+3. "Localization is sometimes abbreviated as l10n because there are ten letters between the "L" and the "N" in the English word" - Internationalization Glossary, W3C Group Note: Localization [https://www.w3.org/TR/i18n-glossary/#dfn-localisation](https://www.w3.org/TR/i18n-glossary/#dfn-localisation)
 4. "Designers and developers internationalize products, so that they can be easily localized by translators and localizers" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
 5. "Often thought of only as a synonym for translation of the user interface and documentation, localization is often a substantially more complex issue" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
 6. "An identifier (such as a language tag) for a set of international preferences" - Internationalization Glossary, W3C Group Note: Locale [https://www.w3.org/TR/i18n-glossary/#dfn-locale](https://www.w3.org/TR/i18n-glossary/#dfn-locale)

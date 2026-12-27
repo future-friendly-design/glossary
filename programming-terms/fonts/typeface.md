@@ -42,35 +42,35 @@ tags:
 
 A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive.<sup>1</sup>
 
-The typeface provides the visual identity of written content, and its [fonts](font.md) are the files that carry a typeface into software.<sup>2</sup>
+Choosing a typeface is one part of [typography](../../terms/typography.md), the work of deciding how written text looks. The typeface provides the visual identity of written content, and its [fonts](font.md) are the files that carry a typeface into software.<sup>2</sup>
 
 ### Why it matters in design systems
 
 When someone admires a poster and asks "what font is that?", the thing they are admiring is a typeface. Monotype, a type foundry, puts the whole difference in one line: "A font is what you use, and a typeface is what you see."<sup>3</sup>
 
-While it's tempting to use the terms font and typeface interchangeably, they are different things that work together. The typeface is the design, and the font is the file that carries it.
+While it's tempting to use the terms font and typeface interchangeably, they are different things that work together.
 
 | Question                                                                                          | Typeface or fonts?                                                                               |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | What should our product look like?                                                                | The typeface.                                                                                    |
 | What do we hold a licence for?                                                                    | The fonts. A licence is permission to use font software.<sup>4</sup>                             |
-| What does a page download?                                                                        | The fonts, one file at a time.                                                                   |
-| What does a [design token](../../design-terms/design-token.md) called "brand" or "body" point to? | A typeface, by its family name. Software then has to match that name to a font file.<sup>5</sup> |
-| Which [languages](../../language-terms/linguistics/language.md) can we show?                                                                      | The fonts, because the shapes are held in the files.<sup>6</sup>                                 |
+| What does a page download?                                                                        | The fonts, each one a separate file.                                                                   |
+| What does a [design token](../../design-terms/design-token.md) such as `font-family-body` hold? | A typeface, by its family name. Software then has to match that name to a font file.<sup>5</sup> |
+| Which [languages](../../language-terms/linguistics/language.md) can we show text in?                                                                      | The fonts, because the shapes are held in the files.<sup>6</sup>                                 |
 
 A typeface normally comes as a family, the same design in several weights, widths and slants.<sup>7</sup> Each member is delivered as its own font, unless the family is built as a [variable font](variable-font.md), where one file holds a range. So "we use this typeface" does not yet say which weights, which styles or which files, and a [design system](../../design-terms/design-system.md) has to say all three.
 
-The web has its own words for this. CSS, the styling language of the web, calls the family a font family, so a designer who writes "typeface" in a specification should expect to find it as `font-family` in the code.<sup>8</sup>
+The web has its own words for this. [CSS](../css.md), the styling language of the web, calls the family a font family, so a designer who writes "typeface" in a specification should expect to find it as `font-family` in the code.<sup>8</sup>
 
 ### Common mistake
 
-Choosing a typeface in one script and assuming it will be there in the others. A typeface is drawn for particular scripts, and one drawn for the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) has nothing to offer [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) or [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) text. Extending a design to another [script](../../language-terms/writing-systems-and-scripts/script.md) is new design work, and it needs someone who knows how that script is written and read.<sup>9</sup> Even the list of styles in a family does not carry across. Italic belongs to some traditions and not to others, and fonts for Chinese, Japanese and Korean almost always come without one,<sup>10</sup> so a rule such as "use italic for emphasis" has nothing to call on in those scripts. A [brand](../../design-terms/design-tokens/brand.md) typeface is a decision for the scripts it was drawn for. Every other script the product uses needs a decision of its own.
+Choosing a typeface in one script and assuming it will be there in the others. A typeface is drawn for particular scripts, and one drawn only for the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) has nothing to offer [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) or [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) text. Extending a design to another [script](../../language-terms/writing-systems-and-scripts/script.md) is new design work, and it needs someone who knows how that script is written and read.<sup>9</sup> Even the list of styles in a family does not carry across. Italic belongs to some traditions and not to others, and fonts for Chinese, Japanese and Korean almost always come without one,<sup>10</sup> so a rule such as "use italic for emphasis" usually has no real italic to use in those languages. A [brand](../../design-terms/design-tokens/brand.md) typeface is a decision for the scripts it was drawn for. Every other script the product uses needs a decision of its own.
 
 ### In practice
 
 * **Choose a companion typeface for each script.** For every script your languages are written in, pick a typeface that sits well beside the one you already have, in weight and in tone, and have someone who reads that script judge it. A person who cannot read the script can only compare shapes, not how the text reads.
-* **Name tokens by role, not by typeface.** A token called `font-family-body` can stand for one typeface in Latin text and another in Arabic text. A token named after a single typeface cannot do that without becoming untrue.
-* **Look at the family before you rely on it.** In Figma you choose the font family first, then a weight or style from the field directly beneath it.<sup>11</sup> That second menu shows what the family really has, and every family has its own selection.<sup>12</sup> A [weight](font-weight.md) or an italic that is missing there is missing in the product too, where software may fake it instead (see [faux bold](faux-bold.md) and [faux italic](faux-italic.md)).
+* **Name the tokens your designs use by role, not by typeface.** A token called `font-family-body` can stand for one typeface in Latin text and another in Arabic text. A token named after a single typeface cannot do that without becoming untrue.
+* **Look at the family before you rely on it.** In Figma you choose the font family first, then a weight or style from the field directly beneath it.<sup>11</sup> That second menu shows the styles Figma has for the family, and every family has its own selection.<sup>12</sup> Then check the font files your product loads, because the two can differ. Where a [weight](font-weight.md) or an italic has no file in the product, software may fake it instead (see [faux bold](faux-bold.md) and [faux italic](faux-italic.md)).
 
 ***
 
@@ -119,7 +119,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits, such as the ones that line up in a column of prices. Not every typeface has them
 * [Font weight](font-weight.md): how thick the strokes are. One typeface may come in nine weights, and another in only one
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters, drawn to sit beside lowercase ones. Not every typeface has them
-* [Variable font](variable-font.md): one file that holds a range of weights or other styles of a typeface, so you may be able to use a weight between two named ones
+* [Variable font](variable-font.md): one file that holds a range of styles of a typeface. When weight is one of them, you may be able to use a weight between two named ones
 
 </details>
 
@@ -127,10 +127,10 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 <summary>To change the typeface: what do you look at again? (5)</summary>
 
-* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has its own two numbers, so a label that looked centred may not
-* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell symbols apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
+* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has numbers of its own, so a label that looked centred may not
+* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for the new typeface
-* [Measure](../../design-terms/typography/measure.md): the length of a line. Symbols can be wider or narrower in the new typeface, so the same column holds a different number of characters
+* [Measure](../../design-terms/typography/measure.md): the length of a line. The shapes can be wider or narrower in the new typeface, so the same column holds a different number of characters
 * [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. A typeface with a large one looks bigger at the same font size
 
 </details>
@@ -149,7 +149,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 <details>
 
-<summary>Backlinks: 70 pages that link to Typeface</summary>
+<summary>Backlinks: 69 pages that link to Typeface</summary>
 
 **Font terms (11):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [SIL fonts](sil.md) · [Variable font](variable-font.md)
 
@@ -161,7 +161,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 **Design tokens (4):** [Brand](../../design-terms/design-tokens/brand.md) · [Design token](../../design-terms/design-token.md) · [Theme dimension](../../design-terms/design-tokens/theme-dimension.md) · [Token type](../../design-terms/design-tokens/token-type.md)
 
-**Design systems (7):** [Design system](../../design-terms/design-system.md) · [Figma variable](../../design-terms/figma-variable.md) · [Platform](../../design-terms/design-systems/platform.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
+**Design systems (6):** [Figma variable](../../design-terms/figma-variable.md) · [Platform](../../design-terms/design-systems/platform.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

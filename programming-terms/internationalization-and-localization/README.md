@@ -8,7 +8,7 @@ For example, the order a date appears in its numeric form is different between t
 
 ### Why it matters
 
-Almost none of this is translation. A design system supporting several languages has to decide what a text [style](../../design-terms/design-systems/style.md) does when the same label arrives three times as long, what a sort order means when the [alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) is not the one the code was written for, how a person types a language whose [characters](../text-in-software/character.md) outnumber the keys on their keyboard, and which of a date, a number, a name order, and a currency are allowed to be assumptions.
+Almost none of this is translation. A design system supporting several languages has to decide what a text [style](../../design-terms/design-systems/style.md) does when the same label arrives three times as long, what a sort order means when the [script](../../language-terms/writing-systems-and-scripts/script.md) is not the one the code was written for, how a person types a language that is written with more [characters](../text-in-software/character.md) than there are keys on their keyboard, and which of a date, a number, a name order, and a currency are allowed to be assumptions.
 
 Those are design decisions with visible consequences, made long before a translator sees a string.
 
@@ -46,7 +46,7 @@ A product needs a way to say which language and which regional conventions it is
 
 [**CLDR**](cldr.md)
 
-CLDR is a shared public collection of data that records how each language writes things such as dates, numbers and sorted lists in each place it is used, so that software can look those conventions up instead of every product working them out.
+CLDR is a shared public collection of data that records how different languages and places write things such as dates, numbers and sorted lists, so that software can look those conventions up instead of every product working them out.
 
 [**ICU**](icu.md)
 
@@ -58,7 +58,7 @@ A language tag is a short code that labels a piece of text or other content with
 
 [**Locale**](locale.md)
 
-A locale is a short code that names a language and a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.
+A locale is a short code that names a language, and often a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.
 
 #### What changes when the language changes
 
@@ -99,5 +99,5 @@ A keyboard layout is the set of rules that decides which character appears when 
 ### Where to go next
 
 * How the text itself is stored, counted, and compared is covered in [Text encoding & character terms](../text-in-software/).
-* Whether your type can render the languages you are adding is covered in [Font terms](../fonts/).
+* Whether your fonts have the glyphs for the languages you are adding is covered in [Font terms](../fonts/).
 * What the languages and [scripts](../../language-terms/writing-systems-and-scripts/script.md) themselves require is covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/) and [Language & linguistics](../../language-terms/linguistics/).

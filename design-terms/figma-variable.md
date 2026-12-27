@@ -135,7 +135,7 @@ To try this in your own file, start here.
 <summary>To switch a design: what can change with one click? (5)</summary>
 
 * [Brand](design-tokens/brand.md): one kind of theme. The same variable can hold a purple for one brand and a green for the next
-* [Component](component.md): a reusable piece of an interface. When its colours are variables with a value for each mode, you can switch the mode of the frame around it and leave the component alone
+* [Component](component.md): a reusable piece of an interface. When its colours are variables with a value for each mode, you can switch the mode of the frame around it, unless somebody set a mode on the component itself
 * [Language](../language-terms/linguistics/language.md): a variable can hold text, so one design can switch from English labels to French ones
 * [Theme](theme.md): the styling decisions for one context, such as dark mode. If you want to switch between themes in Figma, you need variables
 * [Typeface](../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. A variable can hold its name, so the typeface can change with the brand or the language
@@ -144,16 +144,17 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To type in a number: what will Figma do with it? (2)</summary>
+<summary>To type in a number: what will Figma do with it? (3)</summary>
 
-* [Letter spacing](typography/letter-spacing.md): the space between the characters in a text. Figma reads a number variable there as pixels and not as a percentage, so a value meant as a percentage comes out wrong
+* [Letter spacing](typography/letter-spacing.md): the adjustment of the space between the characters in a text. Figma reads a number variable there as pixels and not as a percentage, so a value meant as a percentage comes out wrong
+* [Line height](typography/line-height.md): how much space each line takes up. A value with no unit, such as 1.5, can arrive in Figma as 1.5 pixels, so check that after a tool has sent it
 * [Text style](design-systems/text-style.md): a saved set of text settings. A number you type there stays the same in every mode, and a variable can change
 
 </details>
 
 <details>
 
-<summary>To hand the file to a developer: will the names match the code? (1)</summary>
+<summary>To hand the file to a developer: will the code follow a change in Figma? (1)</summary>
 
 * [CSS](../programming-terms/css.md): the code that styles web pages. A CSS variable can have the same name and value, and a change in Figma does not reach it by itself
 
@@ -163,7 +164,7 @@ To try this in your own file, start here.
 
 <summary>Backlinks: 24 pages that link to Figma variable</summary>
 
-**Design systems (12):** [Component](component.md) · [Component library](design-systems/component-library.md) · [Extended collection](design-systems/extended-collection.md) · [Mode](design-systems/mode.md) · [Platform](design-systems/platform.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Theme](theme.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md)
+**Design systems (12):** [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Mode](design-systems/mode.md) · [Platform](design-systems/platform.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Theme](theme.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md)
 
 **Typography (1):** [Letter spacing](typography/letter-spacing.md)
 

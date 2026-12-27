@@ -37,29 +37,29 @@ tags:
 
 In [typography](../../terms/typography.md), readability is how comfortably a reader can move through a block of text.<sup>1</sup>
 
-A block of text is a paragraph or more, which means several lines that follow one another. Readability also depends on the person and on the words, and typography decides how the block is set. The size of the type and the spacing around it are part of it.<sup>2</sup> So is the length of each line, called the [measure](measure.md).<sup>3</sup> The spacing has its own names. The space between lines is set with [line height](line-height.md), which has the older name [leading](leading.md). The space added evenly between letters is [tracking](tracking.md), set with the [letter spacing](letter-spacing.md) control.
+A block of text is a paragraph or more, which means several lines that follow one another. Readability also depends on the person and on the words, and typography decides how the block is set. The size of the type and the spacing around it are part of it.<sup>2</sup> So is the length of each line, called the [measure](measure.md).<sup>3</sup> The spacing has its own names. The space between lines is set with [line height](line-height.md), which has the older name [leading](leading.md). The space between all the characters is changed evenly with [tracking](tracking.md), set with the [letter spacing](letter-spacing.md) control.
 
 Readability is a different question from [legibility](legibility.md), which is how easily a reader can see and recognise [characters](../../programming-terms/text-in-software/character.md), and tell one from another. Text that is hard to make out is also harder to read. But every character in a paragraph can be clear, and the paragraph can still be tiring to read.
 
-The word also has a second meaning, used in writing and content work. There, readability measures how complex the words and sentences are, and it is usually reported as a reading level.<sup>4</sup> Formulas such as Flesch-Kincaid give the score.<sup>5</sup> That meaning is about the wording. This entry is about how the text is set.
+The word also has a second meaning, used in writing and content work. There, readability is a measure of how complex the words and sentences are, and it is usually reported as a reading level.<sup>4</sup> Formulas such as Flesch-Kincaid give the score.<sup>5</sup> That meaning is about the wording. This entry is about how the text is set.
 
 ### Why it matters in design systems
 
-Readability comes from many decisions that work together, so a change to one of them can make a page tiring to read, even when every letter is clear. Pay the most attention to it when people have a lot to read, such as an article or a help page, and when the product adds a [language](../../language-terms/linguistics/language.md) or changes its typeface.
+Readability comes from many decisions that work together, so a change to one of them can make a page tiring to read, even when every symbol is clear. Pay the most attention to it when people have a lot to read, such as an article or a help page, and when the product adds a [language](../../language-terms/linguistics/language.md) or changes its typeface.
 
 | Connected to | How they are connected |
 | --- | --- |
 | [Measure](measure.md), the length of a line | When a column gets wider, its lines get longer, and the eye has to travel farther to find the next one.<sup>6</sup> The text then needs a maximum width, or more space between its lines. |
 | [Line height](line-height.md) | When lines move closer together, some people find it difficult to track the text.<sup>7</sup> When they move too far apart, they no longer look like a paragraph.<sup>8</sup> |
 | [Typeface](../../programming-terms/fonts/typeface.md) | At the same font size, one typeface can look much bigger than another.<sup>9</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
-| [Legibility](legibility.md) | Letters that are hard to tell apart make the whole text harder to read. Better spacing does not fix that. |
-| Languages and [scripts](../../language-terms/writing-systems-and-scripts/script.md) | A new language can bring a new script, which is a set of symbols used for writing. The limits change with it. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>10</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its letters and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>11</sup> |
+| [Legibility](legibility.md) | Symbols that are hard to tell apart make the whole text harder to read. Better spacing does not fix that. |
+| Languages and [scripts](../../language-terms/writing-systems-and-scripts/script.md) | A new language can bring a new script, which is a set of symbols used for writing. The limits change with it. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>10</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its consonants and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>11</sup> |
 | [Accessibility](../design-systems/accessibility.md) | Some people change the spacing of text themselves. WCAG 2.2, the standard for accessible web content, requires that nothing is lost when they do, up to set values (success criterion 1.4.12, Level AA).<sup>12</sup> At its strictest level, AAA, readers must also be able to get lines of no more than 80 characters, or 40 for CJK, with at least space-and-a-half between them (1.4.8).<sup>13</sup> The W3C's explanation counts that from the default spacing of the font,<sup>14</sup> and it lists a CSS line height between 1.5 and 2 as one way to meet it.<sup>15</sup> The browser may be what provides this.<sup>16</sup> |
 | [Components](../component.md) and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. Cards and table rows then need room to grow with their text. |
 
 ### Example
 
-Take one paragraph in which every character is clear, and make it hard to read three ways without changing the font. The reasons below come from the W3C's explanation of success criterion 1.4.8.
+Take one English paragraph in which every character is clear, and make it hard to read three ways without changing the font. The reasons below come from the W3C's explanation of success criterion 1.4.8.
 
 1. Let the lines run the full width of a wide screen. Long lines are a barrier for some readers, who have trouble keeping their place.<sup>17</sup>
 2. Pull the lines close together. Some readers find it difficult to track text where the lines are close together.<sup>18</sup>
@@ -70,8 +70,8 @@ Take one paragraph in which every character is clear, and make it hard to read t
 | Do | Don't |
 | --- | --- |
 | For good readability, choose the size, the line height and the line length together, for each kind of text, and store them so that they are used together. | Give body paragraphs, dense tables and large headings the same settings. |
-| Test with the reader's spacing as well as yours. Apply the four values of success criterion 1.4.12 to a real page: at least 1.5 times the font size for line height, 2 times for the space after a paragraph, 0.12 times between letters and 0.16 times between words.<sup>20</sup> Then look for text that is cut off or overlaps. | Test only the spacing that you designed. |
-| Set a real paragraph at its real width, in every script you ship, and ask somebody who reads that script whether it is comfortable. | Judge by a single line. It cannot show a line that is too long, or lines that are too close. |
+| Test with the reader's spacing as well as yours. Apply the four values of success criterion 1.4.12 to a real page: at least 1.5 times the font size for line height, 2 times for the space after a paragraph, 0.12 times between characters and 0.16 times between words.<sup>20</sup> Then look for text that is cut off or overlaps. | Test only the spacing that you designed. |
+| Set a real paragraph at its real width, in every language you ship, and ask somebody who reads that language whether it is comfortable. | Judge by a single line. It cannot show a line that is too long, or lines that are too close. |
 
 ### Common mistake
 
@@ -96,8 +96,8 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 * [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. Some readers change it themselves to make text easier to read
 * [Line height](line-height.md): how much space each line takes up. Lines that are too close are hard to follow, and lines that are too far apart stop looking like a paragraph
 * [Measure](measure.md): the length of a line. When a line is too long, the start of the next one is hard to find
-* [Tracking](tracking.md): space added evenly between letters. Very small lowercase text often gets a little more, to keep the letters apart
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. A new one can look bigger or smaller, so check the size, the line height and the measure again
+* [Tracking](tracking.md): an even change to the space between characters. Very small lowercase text often gets a little more space, to keep the letters apart
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. A new one can look bigger or smaller, so check the size, the line height and the measure again
 
 </details>
 
@@ -118,9 +118,9 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a comfortable line holds about half as many
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so set a real paragraph and ask somebody who reads that script if it is comfortable
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height that is comfortable in English can be too tight
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above and below the letters can need more space between lines
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above and below the other symbols can need more space between lines
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The comfortable number of characters in a line, and the space between lines, can change with it
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): needs more space between lines than Latin text, because its letters and marks reach further
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): needs more space between lines than Latin text, because its consonants and marks reach further
 
 </details>
 
@@ -129,13 +129,13 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 <summary>To name the problem: are the characters unclear, or is the text tiring? (2)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Every character can be clear while the paragraph is still tiring to read
-* [Legibility](legibility.md): how easily a reader can tell one character from another. If the letters are hard to tell apart, better spacing does not fix that
+* [Legibility](legibility.md): how easily a reader can tell one character from another. If the characters are hard to tell apart, better spacing does not fix that
 
 </details>
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Readability</summary>
+<summary>Backlinks: 8 pages that link to Readability</summary>
 
 **Typography (4):** [Legibility](legibility.md) · [Line height](line-height.md) · [Measure](measure.md) · [Tracking](tracking.md)
 
@@ -143,9 +143,7 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 **Language & linguistic terms (1):** [L2 speakers](../../language-terms/linguistics/l2-speakers.md)
 
-**Design systems (3):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+**Design systems (1):** [Accessibility](../design-systems/accessibility.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

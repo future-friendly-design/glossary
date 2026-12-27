@@ -203,7 +203,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 45 pages that link to Devanagari script</summary>
+<summary>Backlinks: 41 pages that link to Devanagari script</summary>
 
 **Writing systems & script terms (17):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
@@ -211,15 +211,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (6):** [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
 **Font terms (7):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (6):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
+**Text encoding & character terms (3):** [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
 
 </details>
 

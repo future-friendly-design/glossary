@@ -129,9 +129,9 @@ To try this with your own text styles, start here.
 
 <summary>To fill in a text style: what does a text style hold? (4)</summary>
 
-* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a text. In Figma, a percentage goes into the style itself, because a number variable is read as pixels
+* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between the characters in a text. In Figma, a percentage goes into the style itself, because a number variable is read as pixels
 * [Line height](../typography/line-height.md): how much space each line takes up. It is saved with the size, because the two only look right together
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): extra options built into a font. In Figma, a text style can save them, and a font that does not have them cannot show them
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): instructions built into a font, some of them optional. In Figma, a text style can save which of the optional ones are on, and a font that does not have one cannot show it
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. It is one of the settings, and it can come from a variable
 
 </details>
@@ -142,7 +142,7 @@ To try this with your own text styles, start here.
 
 * [Figma variable](../figma-variable.md): a value saved under a name in Figma. It can hold another typeface for each language, so check which text styles use it
 * [Language](../../language-terms/linguistics/language.md): try each style with real text in every language you support
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): the set of symbols a language is written with. A line height that suits English can be too tight for the marks in another script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols, marks and rules used to write one or more languages. A line height that suits English text can be too tight for the marks in another script
 * [Theme](../theme.md): the styling decisions for one context, such as a brand. Only the parts of the style that use variables can change with it
 
 </details>
@@ -160,9 +160,9 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Text style</summary>
+<summary>Backlinks: 15 pages that link to Text style</summary>
 
-**Design systems (4):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Style](style.md) · [Theme](../theme.md)
+**Design systems (2):** [Figma variable](../figma-variable.md) · [Style](style.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 

@@ -97,15 +97,11 @@ It's important to remember that supporting another [language](../linguistics/lan
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Reph</summary>
+<summary>Backlinks: 5 pages that link to Reph</summary>
 
 **Writing systems & script terms (4):** [Conjunct](conjunct.md) · [Matra](matra.md) · [Script rules](script-rules.md) · [Virama](virama.md)
 
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
 **Text shaping & layout terms (1):** [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 </details>
 

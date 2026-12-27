@@ -164,19 +164,17 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <details>
 
-<summary>Backlinks: 26 pages that link to CJK</summary>
+<summary>Backlinks: 23 pages that link to CJK</summary>
 
 **Writing systems & script terms (8):** [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Script](script.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Typography (7):** [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
 **Font terms (5):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
 
-**Text encoding & character terms (4):** [Code point](../../programming-terms/text-in-software/code-point.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+**Text encoding & character terms (2):** [Full-width](../../programming-terms/text-in-software/full-width.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md)
 
 </details>
 

@@ -139,15 +139,13 @@ Retyping text to make it look right. If a mark is on the wrong side, the stored 
 
 <details>
 
-<summary>Backlinks: 34 pages that link to Reordering</summary>
+<summary>Backlinks: 31 pages that link to Reordering</summary>
 
 **Text shaping & layout terms (3):** [Complex text layout](complex-text-layout.md) · [Shaping engine](shaping-engine.md) · [Text shaping](text-shaping.md)
 
 **Writing systems & script terms (25):** [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Matra](../../language-terms/writing-systems-and-scripts/matra.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Reph](../../language-terms/writing-systems-and-scripts/reph.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Virama](../../language-terms/writing-systems-and-scripts/virama.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 
 **Font terms (3):** [Font](../fonts/font.md) · [Glyph](../fonts/glyph.md) · [GSUB](../fonts/gsub.md)
-
-**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Segmentation](../text-in-software/segmentation.md)
 
 </details>
 

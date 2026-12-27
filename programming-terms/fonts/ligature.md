@@ -132,7 +132,7 @@ Treating ligatures as one switch. A type guideline that says "ligatures off" is 
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Ligature</summary>
+<summary>Backlinks: 17 pages that link to Ligature</summary>
 
 **Font terms (3):** [Glyph](glyph.md) · [GSUB](gsub.md) · [OpenType features](opentype-features.md)
 
@@ -140,7 +140,7 @@ Treating ligatures as one switch. A type guideline that says "ligatures off" is 
 
 **Text shaping & layout terms (2):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Normalization](../text-in-software/normalization.md)
+**Text encoding & character terms (1):** [Normalization](../text-in-software/normalization.md)
 
 </details>
 

@@ -122,13 +122,11 @@ All of this matters when you choose a font, because the swaps come from the font
 
 <details>
 
-<summary>Backlinks: 9 pages that link to GSUB</summary>
+<summary>Backlinks: 8 pages that link to GSUB</summary>
 
 **Font terms (6):** [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Ligature](ligature.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
 
 **Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 </details>
 

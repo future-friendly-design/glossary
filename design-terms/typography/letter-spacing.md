@@ -48,7 +48,7 @@ In [typography](../../terms/typography.md), letter spacing is another name for [
 
 It is the name of the setting in Figma<sup>2</sup> and in CSS, the code that styles web pages.<sup>3</sup> Some typographers use it as well. Butterick's Practical Typography, a style guide, writes it as one word, "letterspacing", and gives tracking as another name for it.<sup>4</sup>
 
-This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the scripts where space between letters can break the words. This page is about the numbers, because the two names often come with different units:
+This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the scripts where space between symbols can break the words. This page is about the numbers, because the two names often come with different units:
 
 | Where you meet it | How the same value is written |
 | --- | --- |
@@ -58,7 +58,7 @@ This glossary uses tracking as the main entry. See [Tracking](tracking.md) for w
 
 A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>8</sup> So 50 becomes `0.05em`, and that is 0.8 pixels on 16 pixel text and 1.6 pixels on 32 pixel text. A positive value moves the characters apart, a negative value moves them closer together,<sup>9</sup> and zero adds nothing.<sup>10</sup>
 
-A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>11</sup> So check what a [design token](../design-token.md) for letter spacing turns into in each tool before you rely on it.
+A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>11</sup> So check how each tool reads a [design token](../design-token.md) for letter spacing before you rely on it.
 
 ***
 
@@ -77,8 +77,8 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <summary>To choose a value: how much space, and in which script? (2)</summary>
 
-* [Kerning](kerning.md): the space between one pair of letters. In Figma, the Letter spacing field changes only that pair when the cursor is between the two letters
-* [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have letters that must not be pulled apart
+* [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. In Figma, the Letter spacing field changes only that pair when the cursor is between two characters
+* [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have symbols that must not be pulled apart
 
 </details>
 
@@ -94,7 +94,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Letter spacing</summary>
+<summary>Backlinks: 22 pages that link to Letter spacing</summary>
 
 **Typography (3):** [Kerning](kerning.md) · [Readability](readability.md) · [Tracking](tracking.md)
 
@@ -102,7 +102,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 **Design tokens (2):** [Composite token](../design-tokens/composite-token.md) · [Density](../design-tokens/density.md)
 
-**Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
+**Design systems (3):** [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
 
 **Systems thinking (1):** [System](../systems-thinking/system.md)
 
@@ -111,8 +111,6 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 **Font terms (1):** [Ligature](../../programming-terms/fonts/ligature.md)
 
 **Text shaping & layout terms (2):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

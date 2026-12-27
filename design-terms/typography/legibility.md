@@ -50,7 +50,7 @@ So the job of the text decides which typeface can do it. Typefaces with unusual 
 
 The size of the text changes legibility again. At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup> A typeface that is clear in a heading has to be tested once more in a caption.
 
-Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Some fonts hold a second zero with a diagonal stroke for this,<sup>7</sup> as one of their [OpenType features](../../programming-terms/fonts/opentype-features.md), named instructions in a font file. In CSS, the code that styles web pages, it is `font-variant-numeric: slashed-zero`.<sup>8</sup> It does nothing in a font without that zero. In a few fonts where the normal zero already has a line, it takes the line away, as we saw with Red Hat Mono in Chrome (December 2026). So when the font changes, look at the zeros again.
+Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Some fonts hold a second zero with a diagonal stroke for this,<sup>7</sup> and an [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, that swaps it in. In CSS, the code that styles web pages, `font-variant-numeric: slashed-zero` turns the feature on.<sup>8</sup> It does nothing in a font without that zero. In a few fonts where the normal zero already has a line, it takes the line away, as we saw with Red Hat Mono in Chrome (December 2026). So when the font changes, look at the zeros again.
 
 Legibility is a floor. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because [line length](measure.md) and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
 
@@ -64,13 +64,13 @@ Il1 S5 esa eco 0Oc
 turn tum
 ```
 
-The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line repeats the hardest groups the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum".
+The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line sets groups of characters that are easy to misread, the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum".
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 
-That string tests one script. Shapes that are easy to confuse exist in other scripts too, and they are different shapes. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>9</sup> The letters beh ب and teh ت are one such pair. Beh has a single dot below the shared shape and teh has two dots above it,<sup>10</sup> so in Arabic text the dots are what must stay clear when the text is small.
+That string tests a font in one script. Shapes that are easy to confuse exist in other scripts too, and they are different shapes. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>9</sup> The letters beh ب and teh ت are one such pair. Beh has a single dot below the shared shape and teh has two dots above it,<sup>10</sup> so in Arabic text the dots are what must stay clear when the text is small.
 
-A test string for another script has to be written with somebody who reads that script. A Latin string that passes tells you nothing about the text in any other script in the same product.
+A test string for another script has to be written with somebody who reads that script. A string in Latin letters tells you nothing about the text in any other script in the same product.
 
 ***
 
@@ -87,7 +87,7 @@ A test string for another script has to be written with somebody who reads that 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand picks a typeface that looks like handwriting, labels and form fields need a second one
 * [Design system](../design-system.md): may need one typeface for headings and a clearer one for buttons, form fields and other functional text
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is usually less legible, so keep it away from labels and passwords
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. It decides whether l, I and 1 look alike
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. It decides whether l, I and 1 look alike
 * [x-height](x-height.md): the height of the lowercase letters. At small sizes, it matters more for legibility than the height of the capitals
 
 </details>
@@ -126,15 +126,11 @@ A test string for another script has to be written with somebody who reads that 
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Legibility</summary>
+<summary>Backlinks: 7 pages that link to Legibility</summary>
 
 **Typography (4):** [Figure styles](figure-styles.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [x-height](x-height.md)
 
-**Design systems (1):** [Design system](../design-system.md)
-
 **Font terms (2):** [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

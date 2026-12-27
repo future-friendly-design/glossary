@@ -197,7 +197,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Thai script</summary>
+<summary>Backlinks: 21 pages that link to Thai script</summary>
 
 **Writing systems & script terms (4):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Mark](mark.md) · [Script rules](script-rules.md)
 
@@ -205,15 +205,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (8):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
 **Font terms (2):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 
 **Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (4):** [Character](../../programming-terms/text-in-software/character.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
+**Text encoding & character terms (2):** [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
 
 </details>
 

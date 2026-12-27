@@ -124,7 +124,7 @@ To try this in your own system, start here. If another way suits your team, use 
 
 * [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Removing the old part is one, and marking it is not
 * [Governance](governance.md): how a team decides who can change the design system. It can say who checks that nobody uses the old part, and who removes it
-* [Versioning](versioning.md): giving each release a number. In Semantic Versioning, the middle number goes up when you add the mark, and the first number goes up when you remove the part
+* [Versioning](versioning.md): giving each release a number. In Semantic Versioning, from 1.0.0 on, the middle number goes up when you mark a part as deprecated, and the first number goes up when you remove it
 
 </details>
 
@@ -154,4 +154,4 @@ To try this in your own system, start here. If another way suits your team, use 
 7. "When a component or style is deprecated it should remain available for at least one milestone before fully being removed from the UI kit." - Breaking changes, GitLab Pajamas [https://design.gitlab.com/get-started/uik-breaking-changes](https://design.gitlab.com/get-started/uik-breaking-changes)
 8. "Append (⚠️ DEPRECATED) to the page name." and "Deprecated pages have a color.red.100 background color" - Breaking changes, GitLab Pajamas [https://design.gitlab.com/get-started/uik-breaking-changes](https://design.gitlab.com/get-started/uik-breaking-changes)
 9. "The $deprecated property MAY be used to mark a token as deprecated, and optionally explain the reason." - Design Tokens Format Module 2025.10, Deprecated (optional) [https://www.designtokens.org/tr/2025.10/format/](https://www.designtokens.org/tr/2025.10/format/)
-10. "there should be at least one minor release that contains the deprecation so that users can smoothly transition to the new API." - Semantic Versioning 2.0.0, How should I handle deprecating functionality? (advice) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
+10. "there should be at least one minor release that contains the deprecation so that users can smoothly transition to the new API." - Semantic Versioning 2.0.0, How should I handle deprecating functionality? [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)

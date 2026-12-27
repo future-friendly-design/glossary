@@ -187,13 +187,11 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <details>
 
-<summary>Backlinks: 20 pages that link to Brahmic scripts</summary>
+<summary>Backlinks: 16 pages that link to Brahmic scripts</summary>
 
 **Writing systems & script terms (15):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script](script.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
 
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
-**Text encoding & character terms (4):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md)
 
 </details>
 

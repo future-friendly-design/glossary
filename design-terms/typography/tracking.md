@@ -40,13 +40,13 @@ In [typography](../../terms/typography.md), tracking is the adjustment of the sp
 
 For example, take the word SETTINGS on a button. With a little tracking, every gap between its letters opens by the same amount. With negative tracking, every gap gets smaller. Figma<sup>2</sup> and CSS, the code that styles web pages,<sup>3</sup> call this setting [letter spacing](letter-spacing.md).
 
-Tracking is not [kerning](kerning.md), which adjusts one pair of letters and leaves the others alone.<sup>4</sup> The two add up, because tracking comes on top of the kerning in the font.<sup>5</sup>
+Tracking is not [kerning](kerning.md), which adjusts one pair of glyphs, the shapes in a font, and leaves the others alone.<sup>4</sup> The two add up, because tracking comes on top of the kerning in the font.<sup>5</sup>
 
 Tracking is usually counted in thousandths of an em,<sup>6</sup> and an em is a length equal to the font size.<sup>7</sup> So a tracking of 50 is 5 percent of the font size, and the space grows and shrinks with the text. The Letter spacing page shows how to type that number into CSS and Figma.
 
 ### Why it matters in design systems
 
-A team saves tracking once and uses it in many places, but each script has rules of its own for the space between letters. Pay the most attention to it when the typeface changes, when text is small or in capitals, and when the product adds a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used for writing.
+A team saves tracking once and uses it in many places, but each script has rules of its own for the space between symbols. Pay the most attention to it when the typeface changes, when text is small or in capitals, and when the product adds a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used for writing.
 
 Take the small label on a button. Some [fonts](../../programming-terms/fonts/font.md), especially at different sizes and when the weights are a little bit thicker, start to look very smushy, and you may be tempted to add some spacing between those letters so that it's easier to read. In capitals the letters look even tighter, because capitals are designed to sit beside lowercase letters.<sup>8</sup> So the team adds a little tracking and saves it in the [text style](../design-systems/text-style.md), and every button gets it. That may work if you're only working in English.
 
@@ -58,26 +58,26 @@ Each script expects something different. This glossary does not cover every scri
 
 | Script | What it expects of the space between characters | Example |
 | --- | --- | --- |
-| [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) | Letters stand apart, so space can go between any two of them. Words in capitals are the usual place to add some.<sup>12</sup> | SETTINGS |
+| [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) | Letters usually stand apart, so space can usually go between them. Words in capitals are the usual place to add some.<sup>12</sup> | SETTINGS |
 | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) | Most letters in a word connect, so space can break the word. The same is true of a few more scripts, such as [Mongolian](../../language-terms/writing-systems-and-scripts/mongolian-script.md) and N'Ko.<sup>13</sup> | كتب |
-| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) | Space goes after each syllable and not after each letter.<sup>14</sup> The bar along the top of the word, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md), breaks at each space,<sup>15</sup> so do not space out ordinary words. | स्वा ग त म् |
+| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) | Space goes after each written syllable, one or more symbols that belong together, and not after each symbol.<sup>14</sup> The bar along the top of the word, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md), breaks at each space,<sup>15</sup> so do not space out ordinary words. | स्वा ग त म् |
 | [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) and [katakana](../../language-terms/writing-systems-and-scripts/katakana.md), as used for Japanese | Characters are normally placed with no extra space.<sup>16</sup> Equal space between them is added for particular jobs, such as a heading with only a few characters.<sup>17</sup> | ひらがな ("hiragana") |
 
 A reader can change the tracking too. WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, requires that no content is lost when somebody sets it to 0.12 times the font size, together with other text spacing (Level AA).<sup>18</sup><sup>19</sup> Text in a script that does not use letter spacing is an exception.<sup>20</sup> More space makes a label longer, so its button needs room to grow. The [Readability](readability.md) page has the whole rule.
 
-A team can choose zero for one language and keep some tracking for another. When tracking is saved as a [design token](../design-token.md), a named design decision that tools and code share, a [theme](../theme.md) can give it another value for a language in the code. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
+A team can choose zero for one language and keep some tracking for another. When tracking is saved as a [design token](../design-token.md), a named design decision that tools and code share, a [theme](../theme.md) in the code can give it another value for one language. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Decide the tracking for each script. Look for advice that was written for that writing system,<sup>21</sup> and ask somebody who reads it. | Copy the tracking of an English label into every language. |
+| Decide the tracking for each language. Look for advice that was written for its writing system,<sup>21</sup> and ask somebody who reads it. | Copy the tracking of an English label into every language. |
 | Add a little tracking to words in capitals, in a script that has them. Butterick's Practical Typography, a style guide, suggests `0.05em` to `0.12em`, which is 5 to 12 percent of the font size.<sup>22</sup> | Spread the letters so far that another letter would fit in the gap.<sup>23</sup> |
 | Start with no tracking for lowercase text at reading sizes, because it does not usually need any.<sup>24</sup> Typographers often add some below 9 point,<sup>25</sup> and take some away from headlines.<sup>26</sup> | Give every text style the same tracking. |
 
 ### Common mistake
 
-**Saying "kerning" when you mean tracking.** Google Fonts Knowledge says that many people who are new to typography do this.<sup>27</sup> A note such as "add some kerning to the labels" can send a developer to `font-kerning`. That CSS property controls the kerning stored in the font,<sup>28</sup> and it cannot space out a whole label. Say tracking or letter spacing, and give the value.
+**Saying "kerning" when you mean tracking.** Google Fonts Knowledge says that many people who are new to typography do this.<sup>27</sup> A note such as "add some kerning to the labels" can send a developer to `font-kerning`. That CSS property controls whether the kerning stored in the font is used,<sup>28</sup> and it cannot space out a whole label. Say tracking or letter spacing, and give the value.
 
 ***
 
@@ -94,13 +94,13 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <details>
 
-<summary>To set it for a language: do the letters stand apart? (8)</summary>
+<summary>To set it for a language: do the symbols stand apart? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most letters in a word connect, so space between them can break the word
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the letters hang from a line that breaks wherever space is added, so do not space out ordinary words
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols hang from a line that breaks wherever space is added, so do not space out ordinary words
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): in Japanese text, the characters are normally placed with no extra space between them
 * [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): used beside Han characters in Japanese text. Extra space is kept for particular jobs, such as a short heading
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that connects letters. Keep tracking at zero in a script with this rule, because space can break the joins
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that connects symbols. Keep tracking at zero in a script with this rule, because space can break the joins
 * [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md): used for some of the words in Japanese text. Like the other Japanese characters, it is normally set with no extra space
 * [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md): its letters connect, so CSS gives it the same rule for tracking as Arabic
 * [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. It breaks wherever space is added
@@ -111,11 +111,11 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <summary>To plan for several languages: why can one value not serve them all? (5)</summary>
 
-* [Language](../../language-terms/linguistics/language.md): a new language can bring a script with connected letters, so decide the tracking again
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters stand apart, so tracking works. Advice about capitals and small text may hold only for Latin letters
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check what a script allows between its letters before you choose a style
+* [Language](../../language-terms/linguistics/language.md): a new language can bring a script with connected symbols, so decide the tracking again
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters usually stand apart, so tracking works. Advice about capitals and small text may hold only for Latin letters
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check what a script allows between its symbols before you choose a style
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts, the symbols of a word are meant to touch
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): marks sit above and below the letters, so test any tracking with real Thai words
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): marks sit above and below the consonants, so test any tracking with real Thai words
 
 </details>
 
@@ -126,7 +126,7 @@ A team can choose zero for one language and keep some tracking for another. When
 * [Design token](../design-token.md): a named design decision that tools and code share. Save tracking as a share of the font size, and check that each tool reads it that way
 * [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. A tracking of 50 is `0.05em` in CSS and `5%` in Figma
 * [Text style](../design-systems/text-style.md): saves tracking together with the font, the weight, the size and the line height, so that every label gets the same
-* [Theme](../theme.md): can give the tracking token another value for a language in the code, such as zero for Arabic
+* [Theme](../theme.md): in the code, it can give the tracking token another value for one language, such as zero for Arabic
 
 </details>
 
@@ -134,8 +134,8 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <summary>To make text easy to read: when does more space help? (4)</summary>
 
-* [Accessibility](../design-systems/accessibility.md): some people add space between letters themselves. Nothing may be lost when they do, up to 0.12 times the font size
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Some fonts look crowded at small sizes, and a little tracking can keep the letters apart
+* [Accessibility](../design-systems/accessibility.md): some people themselves add space between characters. Nothing may be lost when they do, up to 0.12 times the font size
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Some fonts look crowded at small sizes, and a little tracking can keep Latin letters apart
 * [Readability](readability.md): how comfortably a reader moves through a block of text. Lowercase text at reading sizes does not usually need tracking
 * [Small caps](small-caps.md): capitals in a smaller design. They need extra tracking, like words in capitals
 
@@ -145,24 +145,20 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <summary>To talk about space in text: which other words sound close? (2)</summary>
 
-* [Kerning](kerning.md): the space between one pair of letters. Tracking is added on top of it, to every pair
-* [Leading](leading.md): space between lines, and not between letters
+* [Kerning](kerning.md): a change to the space between one pair of glyphs. Tracking is added on top of it, to every pair
+* [Leading](leading.md): space between lines, and not between characters
 
 </details>
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Tracking</summary>
+<summary>Backlinks: 9 pages that link to Tracking</summary>
 
 **Typography (5):** [Kerning](kerning.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Small caps](small-caps.md)
 
 **Writing systems & script terms (2):** [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md)
 
-**Design systems (1):** [Design system](../design-system.md)
-
 **Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

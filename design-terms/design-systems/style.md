@@ -131,7 +131,7 @@ To try this in your own file, start here.
 <summary>To save text settings: what has to stay together? (5)</summary>
 
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. When people set it by hand, two headings can end up almost the same
-* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a text. It can be right for one size and wrong for another, so save the two together
+* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between the characters in a text. It can be right for one size and wrong for another, so save the two together
 * [Line height](../typography/line-height.md): how much space each line takes up. It is easy to forget when somebody copies only the size
 * [Text style](text-style.md): the kind of style that holds the settings for text
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. The size and line height that suit one may not suit another, so save them together
@@ -151,9 +151,9 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Style</summary>
+<summary>Backlinks: 14 pages that link to Style</summary>
 
-**Design systems (8):** [Accessibility](accessibility.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md)
+**Design systems (5):** [Component library](component-library.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Variable collection](variable-collection.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 

@@ -131,7 +131,7 @@ To try this in your own system, start here.
 * [Token description](token-description.md): an optional note on how to use a token. Some tools search it, so it can hold a word that is not in the name
 * [Token group](token-group.md): holds related tokens together, like a folder. Inside the group `spacing`, a token can be called just `2`, and its full name is `spacing.2`
 * [Token type](token-type.md): says what kind of value a token holds. Tools can sort by the type, so the name does not have to start with it
-* [Token value](token-value.md): the answer itself, such as the exact colour. An option such as `blue-500` can have the colour in its name. If the name of a button background has a colour in it, that name is wrong as soon as the colour changes
+* [Token value](token-value.md): the answer itself, such as the exact colour. An option such as `blue-500` can have the colour in its name. If the name of a button background has a colour in it, that name is wrong as soon as the button changes to another colour
 
 </details>
 
@@ -151,13 +151,13 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 29 pages that link to Token name</summary>
+<summary>Backlinks: 27 pages that link to Token name</summary>
 
 **Design tokens (21):** [Alias token](alias-token.md) · [Brand](brand.md) · [Casing](casing.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
 **Writing systems & script terms (1):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
 
-**Design systems (6):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Selection state](../design-systems/selection-state.md) · [Theme](../theme.md) · [Validation state](../design-systems/validation-state.md)
+**Design systems (4):** [Breaking change](../breaking-change.md) · [Selection state](../design-systems/selection-state.md) · [Theme](../theme.md) · [Validation state](../design-systems/validation-state.md)
 
 **Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
 

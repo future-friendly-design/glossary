@@ -34,7 +34,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), leading is an older word for line height, which is the distance from one line of text to the next, usually measured from one baseline to the next.<sup>1</sup> A [baseline](baseline.md) is the invisible line that the letters of a line of text are lined up on.
+In [typography](../../terms/typography.md), leading is an older word for line height, which is the distance from one line of text to the next, usually measured from one baseline to the next.<sup>1</sup> A [baseline](baseline.md) is the invisible line that the symbols in a line of text are lined up on.
 
 The word is said like "bedding". It comes from metal type, when print shops put strips of lead between lines of type to add space.<sup>2</sup> Today, Figma and CSS, the code that styles web pages, say [line height](line-height.md). Adobe InDesign still says leading. So ask which of two measurements somebody means:
 
@@ -49,7 +49,7 @@ The same spelling has another meaning in components, where it sounds like "leade
 
 Leading is a word that moves between people and tools, so it matters most when a value is handed over: from a brand guideline to a design file, or from a design to the code.
 
-A brand guideline may say "16 point type with 24 point leading". For a print designer, that is the whole step, 24 points from one baseline to the next. In CSS, the leading is only what is left of the 24 after the height that the font sets aside, and half of it goes above the letters and half below.<sup>7</sup> Somebody who reads the 24 as extra space adds it to the height of the letters, and the lines end up much further apart. Then the design and the website have different line heights, and the cards and rows that hold this text can have different heights too.
+A brand guideline may say "16 point type with 24 point leading". For a print designer, that is the whole step, 24 points from one baseline to the next. In CSS, the leading is only what is left of the 24 after the height that the font sets aside, and half of it goes above that height and half below.<sup>7</sup> Somebody who reads the 24 as extra space adds it to that height, and the lines end up much further apart. Then the design and the website have different line heights, and the cards and rows that hold this text can have different heights too.
 
 So when a value arrives with the word leading, a team first asks which of the two it is. Then it saves the value as [line height](line-height.md), the name that Figma and CSS use. If the number was leading in the CSS meaning, the height that the font sets aside has to be added first. The Line height page says what changes the value later, such as a new [language](../../language-terms/linguistics/language.md) or a new [typeface](../../programming-terms/fonts/typeface.md).
 
@@ -59,7 +59,7 @@ The whole step does not start at a baseline everywhere. Japanese typesetting has
 
 Take 16px text with 24px from one baseline to the next. That is 150% of the size of the type.
 
-Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of those 24 for its letters. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above the letters and 2.5px below. Both people are describing the same paragraph.
+Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px for its symbols. In the first meaning of the word, the leading is 24px. In the CSS meaning it is 5px, with 2.5px placed above those 19px and 2.5px below. Both people are describing the same paragraph.
 
 ***
 
@@ -78,10 +78,10 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 
 <summary>To hand over a number: is it the whole step between lines, or only the extra space? (5)</summary>
 
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the height that a font sets aside for its letters. In the CSS meaning, leading is what is left of the line height after that height is taken away
-* [Baseline](baseline.md): the invisible line that letters are lined up on. In print, leading is usually the distance from one baseline to the next
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the height that a font sets aside for its symbols. In the CSS meaning, leading is what is left of the line height after that height is taken away
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. In print, leading is usually the distance from one baseline to the next
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese typesetting, the step between lines is usually measured from the centre of the frames around the characters, not from a baseline
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. If the number is leading in the CSS meaning, add the height that the font sets aside to get the line height
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. If the number is leading in the CSS meaning, add the height that the font sets aside to get the line height
 * [Line height](line-height.md): the name that Figma and CSS use for the whole step. Save the whole step under this name, so that nobody has to ask what you meant
 
 </details>
@@ -99,24 +99,20 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 
 <summary>To talk about space in text: which other words sound close? (2)</summary>
 
-* [Tracking](tracking.md): space between letters. Leading is about the space between lines
+* [Tracking](tracking.md): a change to the space between characters. Leading is about the space between lines
 * [Vertical trim](vertical-trim.md): removes the extra space above the first line and below the last one, and part of that is what CSS calls leading
 
 </details>
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Leading</summary>
+<summary>Backlinks: 10 pages that link to Leading</summary>
 
 **Typography (5):** [Baseline](baseline.md) · [Line height](line-height.md) · [Readability](readability.md) · [Tracking](tracking.md) · [Vertical trim](vertical-trim.md)
 
 **Writing systems & script terms (3):** [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
-**Design systems (2):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md)
-
 **Font terms (1):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

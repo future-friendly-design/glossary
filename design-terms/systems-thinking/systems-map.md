@@ -22,7 +22,7 @@ related:
   - design-system
 child_of: systems-thinking
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -90,20 +90,55 @@ A map can also be tidy, with rows and columns, or a list in a text file. The rig
 
 ***
 
-### Also called
+## References
 
-System map and systems map are the same thing, and the work of making one is called systems mapping.
+**Parent:** [Systems thinking](systems-thinking.md)
+
+**Also called:**
+
+* System map: also written like this in [a course by Policy Horizons Canada](https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml), a government team that studies possible futures
 
 ### Related terms and mentions
 
-[Design system](../design-system.md) · [Relationship](relationship.md) · [Scaling](scaling.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems thinking](systems-thinking.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Systems thinking terms](./)
+<details>
 
-### Further reading
+<summary>To draw a map: what goes on the notes, and what goes between them? (4)</summary>
+
+* [Relationship](relationship.md): how a change to one part influences another. On many maps it is a line. Some people add arrows and some leave them off, so ask what a line means before you compare two maps
+* [System](system.md): a set of related parts that work together. Each part can be one note, and one map can be about one part of a bigger system
+* [System boundary](system-boundary.md): the line between what is inside and what is outside. Some maps show the parts on both sides of it
+* [Theme dimension](../design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. A stack of notes can show which parts change with that switch
+
+</details>
+
+<details>
+
+<summary>To use a map: which question can it answer? (3)</summary>
+
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Before you rename something, a map can show what uses the old name. It can miss something, so ask the developers too
+* [Design system](../design-system.md): is spread over design files, code and people's heads. A map can show in one picture where a blue comes from and what uses it
+* [Scaling](scaling.md): doing more without the same amount of extra work. Before you add a brand, the map can show which parts the brand will reach
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Systems map</summary>
+
+**Systems thinking (5):** [Relationship](relationship.md) · [Scaling](scaling.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems thinking](systems-thinking.md)
+
+**Design tokens (1):** [Theme dimension](../design-tokens/theme-dimension.md)
+
+**Design systems (1):** [Design system](../design-system.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Systems maps (OpenLearn, The Open University)](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps)
 * Resource library: [Module 4: System Mapping (Policy Horizons Canada)](https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml)
 
-### Sources
+## Cited sources
 
 1. "Note: linking lines, arrows, etc. are not normally permitted elements." - Systems maps, OpenLearn, The Open University [https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps)
 2. "It shows the essential elements in the system, and which are related, but not the direction of the relationship." - Module 4: System Mapping, Policy Horizons Canada [https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml](https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml)

@@ -39,7 +39,7 @@ tags:
 
 In [typography](../../terms/typography.md), cap height is the distance from the baseline to the top of flat-topped capital letters, such as H.<sup>1</sup>
 
-The [baseline](baseline.md) is the invisible line that letters are lined up on. The measurement leaves out [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), the accents and other small [marks](../../language-terms/writing-systems-and-scripts/mark.md) that can sit above a capital, as in É.<sup>2</sup> Type designers record cap height as one of four vertical measurements of a [typeface](../../programming-terms/fonts/typeface.md). The other three are the [x-height](x-height.md), which is the height of short lowercase letters such as x, the height of the [ascenders](ascender.md), and the reach of the [descenders](descender.md) below the baseline.<sup>3</sup> The [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) of a font are different numbers.
+The [baseline](baseline.md) is the invisible line that symbols are lined up on. The measurement leaves out [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), the accents and other small [marks](../../language-terms/writing-systems-and-scripts/mark.md) that can sit above a capital, as in É.<sup>2</sup> Type designers record cap height as one of four vertical measurements of a [typeface](../../programming-terms/fonts/typeface.md). The other three are the [x-height](x-height.md), which is the height of short lowercase letters such as x, the height of the [ascenders](ascender.md), and the reach of the [descenders](descender.md) below the baseline.<sup>3</sup> The [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) of a font are different numbers.
 
 ### Why it matters in design systems
 
@@ -75,10 +75,10 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 <summary>To add a language: does the script have capitals, and do they carry accents? (7)</summary>
 
-* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital letters, so text in Cyrillic has a cap height to line up with
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital letters, so a Cyrillic font has a cap height to line up with
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as the accent on É. The cap height leaves it out, so it sits outside a box that is trimmed to the capitals
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital letters, so a rule about cap height can work for Greek text
-* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no capitals. CSS still gives every font a cap height, and the number may not match anything a reader sees
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no capitals. CSS still defines a cap height for every font, and the number may not match anything a reader sees
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital letters. The ones with accents reach above the cap height, so test a label with a letter such as É
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A capital can carry one or more, and the cap height stays the same
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. If it has no capitals, ask somebody who reads it what an icon should line up with
@@ -91,8 +91,8 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 * [Ascender](ascender.md): the tall part of a letter such as h. It can be taller than the capitals, so its height is measured separately from the cap height
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): how much room a font asks for above and below the baseline. The ascent is a different number from the cap height
-* [Baseline](baseline.md): the invisible line that the letters of a word are lined up on. The cap height is measured up from it
-* [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. The cap height does not include it
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. The cap height is measured up from it
+* [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a p. The cap height does not include it
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Lining digits are usually as tall as the capitals, so they suit a heading in capitals
 * [x-height](x-height.md): the matching measurement for short lowercase letters, such as x
 

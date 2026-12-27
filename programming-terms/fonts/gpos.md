@@ -115,15 +115,13 @@ You cannot edit GPOS in a design tool, although you can often switch kerning off
 
 <details>
 
-<summary>Backlinks: 8 pages that link to GPOS</summary>
+<summary>Backlinks: 7 pages that link to GPOS</summary>
 
 **Font terms (4):** [Font coverage](font-coverage.md) · [GSUB](gsub.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
 
 **Typography (1):** [Kerning](../../design-terms/typography/kerning.md)
 
 **Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 </details>
 

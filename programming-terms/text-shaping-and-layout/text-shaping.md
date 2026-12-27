@@ -165,7 +165,7 @@ Working out how much room text needs by counting its characters. A character lim
 
 <details>
 
-<summary>Backlinks: 50 pages that link to Text shaping</summary>
+<summary>Backlinks: 48 pages that link to Text shaping</summary>
 
 **Text shaping & layout terms (3):** [Complex text layout](complex-text-layout.md) · [Reordering](reordering.md) · [Shaping engine](shaping-engine.md)
 
@@ -173,11 +173,9 @@ Working out how much room text needs by counting its characters. A character lim
 
 **Language & linguistic terms (2):** [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md)
 
-**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+**Font terms (8):** [Fallback font](../fonts/fallback-font.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [OpenType](../fonts/opentype.md)
 
-**Font terms (7):** [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [OpenType](../fonts/opentype.md)
-
-**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Unicode](../text-in-software/unicode.md)
 
 </details>
 

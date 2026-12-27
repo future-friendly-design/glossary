@@ -29,17 +29,17 @@ license: CC-BY-4.0
 
 In [typography](../../terms/typography.md), measure is the length of a line of text, usually counted in characters per line.<sup>1</sup> A [character](../../programming-terms/text-in-software/character.md) here is one letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) of a script, or one digit, [punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) or space.
 
-"Line length" is the everyday name for the same thing, the distance from one edge of a block of text to the other.<sup>2</sup> It is counted in characters because a width in centimetres or pixels holds more letters when the type is small and fewer when it is large, so the width alone does not say how much a reader takes in on each line.<sup>3</sup> Measure works together with [line height](line-height.md), which is how much space each line takes up.
+"Line length" is the everyday name for the same thing, the distance from one edge of a block of text to the other.<sup>2</sup> It is counted in characters because a width in centimetres or pixels holds more characters when the type is small and fewer when it is large, so the width alone does not say how much a reader takes in on each line.<sup>3</sup> Measure works together with [line height](line-height.md), which is how much space each line takes up.
 
 ### Why it matters in design systems
 
-The width of a layout decides the measure, and the measure decides how easily a person can read the text. It matters most when a column gets wider, when the typeface changes, and when the product adds a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
+The width of a layout helps decide the measure, and the measure affects how easily a person can read the text. It matters most when a column gets wider, when the typeface changes, and when the product adds a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
 
 Open an article on a wide screen with the window at full size. If the text runs from edge to edge, you reach the end of a line and have trouble finding the start of the next one.<sup>4</sup> Nobody changed the text. The layout got wider, so the lines got longer, and reading got harder.
 
-The [typeface](../../programming-terms/fonts/typeface.md) changes the measure too. Its letters can be wider or narrower at the same font size, so the same column holds a different number of characters. When the typeface changes, the width has to be worked out again.
+The [typeface](../../programming-terms/fonts/typeface.md) changes the measure too. Its symbols can be wider or narrower at the same font size, so the same column holds a different number of characters. When the typeface changes, the width has to be worked out again.
 
-The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowels and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the letters,<sup>6</sup> so they add to the count and not to the length of the line.
+The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowel marks and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the consonants,<sup>6</sup> so they add to the count and not to the length of the line.
 
 So a measure is a number plus the script it was counted in. These are the numbers people quote, and the text that each one is about:
 
@@ -73,9 +73,9 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 
 **Letting the container decide.** Text that fills its container looks fine on a phone. On a wide screen the same paragraph runs far past every number in the table above, and nothing looks broken, so nobody fixes it. Overly long lines are a common problem and an easy one to correct.<sup>17</sup> Give the text a maximum width of its own.
 
-**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> Most letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>19</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026).
+**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> In most fonts, most Latin letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>19</sup> In a monospaced font, where every Latin character has the same width, the box holds 66.<sup>20</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026).
 
-Chinese, Japanese and Korean text is different, because its characters are about the same width. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
+Chinese, Japanese and Korean text is different, because its characters are about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>21</sup>
 
 ***
 
@@ -105,7 +105,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 <summary>To count the characters in a line: what counts, and what can mislead you? (5)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit that measure is usually counted in. A letter, a digit and a space each count as one
-* [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not mean 66 characters
+* [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not always mean 66 characters
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Each one counts as a character in the measure
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts `é` as one character, and it can also count as two
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it adds a character to the count, and adds nothing to the length of the line
@@ -120,15 +120,15 @@ Chinese, Japanese and Korean text is different, because its characters are about
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, and then the comfortable number of characters in a line may be a different one
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the range of 45 to 90 characters is for Latin letters, so do not use it for every script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Set a maximum measure for each script, and check it with real text
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowels sit above the letters, so a line can hold more characters than its length suggests
-* [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower letters, so the same column holds a different number of characters
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowel marks sit above the consonants, so a line can hold more characters than its length suggests
+* [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower symbols, so the same column holds a different number of characters
 * [Vertical text](../../terms/vertical-text.md): each line runs from top to bottom, so the measure is the height of a column and not its width
 
 </details>
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Measure</summary>
+<summary>Backlinks: 7 pages that link to Measure</summary>
 
 **Typography (3):** [Legibility](legibility.md) · [Line height](line-height.md) · [Readability](readability.md)
 
@@ -137,8 +137,6 @@ Chinese, Japanese and Korean text is different, because its characters are about
 **Design systems (1):** [Accessibility](../design-systems/accessibility.md)
 
 **Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 
@@ -170,4 +168,5 @@ Chinese, Japanese and Korean text is different, because its characters are about
 17. "Overly long lines are a common problem, but they're easy to correct" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
 18. The ch unit is "measured as the used advance measure of the “0” (ZERO, U+0030) glyph in the font used to render it" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
 19. "despite what the letters ch might imply, ch units are not “character” units" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
-20. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
+20. "In monospace (fixed-width) fonts, where all characters are the same width, 1ch equals one character" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
+21. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)

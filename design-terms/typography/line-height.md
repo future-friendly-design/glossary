@@ -55,7 +55,7 @@ Line height decides how much room text gets, and text is in almost every part of
 | [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
 | [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, with no unit, line height is changed in one place, and it still follows the font size on every screen. A theme can change it for a language. |
 
-For scripts with tall marks, start higher than you would for English. Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses about `1.69` on 16px text for Arabic, Hindi, Thai and Vietnamese.<sup>10</sup> Some fonts need more. When we measured the traditional looped style of Thai, in the font Noto Sans Thai Looped, it needed `1.85`, and Arabic with many marks can need more still.
+For languages written with tall marks, start higher than you would for English. Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses about `1.69` on 16px text for Arabic, Hindi, Thai and Vietnamese.<sup>10</sup> Some fonts need more. When we measured the traditional looped style of Thai, in the font Noto Sans Thai Looped, it needed `1.85`, and Arabic with many marks can need more still.
 
 ### Do and don't
 
@@ -127,10 +127,10 @@ If another way suits your team, use it.
 <summary>To support more languages and scripts: what changes when you add one? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters reach further than Latin ones, and its marks add more height
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): lines can sit further apart when part of the text is shown in another font
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): when the line height is left to the font, lines can sit further apart where part of the text is shown in another font
 * [Language](../../language-terms/linguistics/language.md): two languages can need different line heights, even in the same script
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height chosen for English can be too tight
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): in some scripts, letters and marks reach further up and down than in Latin
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): in some scripts, symbols and marks reach further up and down than in Latin
 * [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): a translation can be taller, not only longer
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks reach well beyond Latin letters, so it needs more space between lines
 * [Vertical text](../../terms/vertical-text.md): each line is a column, so line height sets its width and not its height
@@ -142,10 +142,10 @@ If another way suits your team, use it.
 <summary>To see what reaches past the line: how far up and down does text go, and from where? (7)</summary>
 
 * [Ascender](ascender.md): reaches up, towards the line above
-* [Baseline](baseline.md): the invisible line that letters sit on. Line height is usually measured from one to the next
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. Line height is usually measured from one to the next
 * [Descender](descender.md): reaches down, towards the line below
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that can add height above or below a letter, and can be cut off
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): two can stack on one letter, so the line needs more room
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that can add height above or below a symbol, and can be cut off
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): two can stack on one symbol, so the line needs more room
 * [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): puts symbols above and below each other, so the tallest stack sets the room you need
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): can sit on top of another mark, as in Vietnamese
 
@@ -187,7 +187,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 44 pages that link to Line height</summary>
+<summary>Backlinks: 43 pages that link to Line height</summary>
 
 **Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md)
 
@@ -197,7 +197,7 @@ If another way suits your team, use it.
 
 **Design tokens (5):** [Composite token](../design-tokens/composite-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token type](../design-tokens/token-type.md)
 
-**Design systems (7):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design element](../design-systems/design-element.md) · [Design system](../design-system.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
+**Design systems (6):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design element](../design-systems/design-element.md) · [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
 
 **Systems thinking (1):** [System](../systems-thinking/system.md)
 

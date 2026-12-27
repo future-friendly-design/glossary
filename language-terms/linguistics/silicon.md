@@ -54,9 +54,9 @@ SILICON is not part of SIL Global, the organization that makes [SIL fonts](../..
 
 A person can own a new phone, know their language well, and still have no way to write a message in it. SILICON, an initiative at Stanford University, works on that gap. SILICON's work matters most to a [design system](../../design-terms/design-system.md) when a product supports a language that common fonts, keyboards or platforms do not fully cover. SILICON's project pages show which languages and scripts its own projects cover, and who is doing the work.
 
-Closing that gap takes several steps, and a delay in one can hold up the next. While some of a language's characters are missing from Unicode, the shared list of characters that software uses, people may need a special font, and a keyboard made for that font. So on a device without the font, those characters can show in your product as empty boxes, or as other, random characters.<sup>8</sup>
+Closing that gap takes several steps, and a delay in one can hold up the next. While some of a language's symbols are missing from Unicode, the shared list of characters that software uses, people may need a special font, and a keyboard made for that font. So on a device without the font, those symbols can show in your product as empty boxes, or as other, random characters.<sup>8</sup>
 
-After a script is added to Unicode, type designers may still have to improve its fonts. The [Wancho script](../writing-systems-and-scripts/wancho-script.md) was added in 2019, and a [typeface](../../programming-terms/fonts/typeface.md) project that SILICON supports for 2027 says that the existing fonts still have problems.<sup>9</sup> So a team has to check the [font coverage](../../programming-terms/fonts/font-coverage.md) for every [character](../../programming-terms/text-in-software/character.md) in the language's [orthography](../writing-systems-and-scripts/orthography.md), its agreed way of writing, and ask readers whether real words look right. Being able to type often comes many years after a script is added to Unicode,<sup>10</sup> so people may be able to read your product and still have no [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) to search it with. Ask how they type now, and test your text fields that way.
+After a script is added to Unicode, type designers may still have to improve its fonts. The [Wancho script](../writing-systems-and-scripts/wancho-script.md) was added in 2019, and a [typeface](../../programming-terms/fonts/typeface.md) project that SILICON supports for 2027 says that the existing fonts still have problems.<sup>9</sup> So a team has to check the [font coverage](../../programming-terms/fonts/font-coverage.md) for every [character](../../programming-terms/text-in-software/character.md) that the language uses in its [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and ask readers whether real words look right. Being able to type often comes many years after a script is added to Unicode,<sup>10</sup> so people may be able to read your product and still have no [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) to search it with. Ask how they type now, and test your text fields that way.
 
 Many platforms let people choose a language only after it has basic data in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>11</sup> Another project that SILICON supports for 2027 plans to add that data for 19 African languages.<sup>12</sup> Until a language has this data, your team may have to supply the date and number formats, with help from people who use the language.
 
@@ -111,17 +111,13 @@ When you plan support for a language, treat the day its script enters Unicode as
 
 <details>
 
-<summary>Backlinks: 10 pages that link to SILICON</summary>
+<summary>Backlinks: 7 pages that link to SILICON</summary>
 
 **Language & linguistic terms (2):** [Endangered language](endangered-language.md) · [Language](language.md)
 
 **Writing systems & script terms (3):** [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md)
 
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
 **Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
-
-**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

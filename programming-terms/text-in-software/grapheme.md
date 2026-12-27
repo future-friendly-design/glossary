@@ -13,6 +13,8 @@ related:
   - character
   - code-point
   - phoneme
+  - writing-system
+child_of: writing-system
 status: voice-passed
 updated: 2026-12-26
 contributors:
@@ -48,15 +50,52 @@ Keep grapheme, [glyph](../fonts/glyph.md), and [code point](code-point.md) disti
 
 ***
 
+## References
+
+**Parent:** [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
+
 ### Related terms and mentions
 
-[Character](character.md) · [Code point](code-point.md) · [Design system](../../design-terms/design-system.md) · [Glyph](../fonts/glyph.md) · [Grapheme cluster](grapheme-cluster.md) · [Language](../../language-terms/linguistics/language.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Unicode](unicode.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To count text as a reader does: which unit do you use? (5)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. A form can count seven of them in a name whose owner counts five units, and then refuse the name
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that a limit follows what the reader counts, and that the database needs room for more characters than that
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character, worked out by software. It is the closest that software comes to a grapheme, so use it for limits
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Ask the people who write it what counts as one unit, because the answer is theirs and not the software's
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut that counts characters can stop in the middle of a grapheme, and then a name looks misspelled
+
+</details>
+
+<details>
+
+<summary>To choose the right word: is it writing, sound, shape or number? (4)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. One grapheme can have one number or several, so do not use the two words for the same thing
+* [Glyph](../fonts/glyph.md): the shape a font holds. An upright `a` and a slanted `a` are two glyphs and one grapheme in English
+* [Phoneme](../../language-terms/linguistics/phoneme.md): the smallest unit of sound that can change one word into another. Sounds and graphemes do not always match: "read" is spelled in one way and said in two
+* [Unicode](unicode.md): the standard that gives every character a number. Its glossary gives "grapheme" two meanings, so write "grapheme cluster" when you mean what a reader sees as one character
+
+</details>
+
+<details>
+
+<summary>Backlinks: 4 pages that link to Grapheme</summary>
+
+**Text encoding & character terms (1):** [Grapheme cluster](grapheme-cluster.md)
+
+**Writing systems & script terms (2):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md)
+
+**Language & linguistic terms (1):** [Phoneme](../../language-terms/linguistics/phoneme.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Grapheme (Unicode Glossary)](https://www.unicode.org/glossary/#grapheme)
 
-### Sources
+## Cited sources
 
 1. "A minimally distinctive unit of writing in the context of a particular writing system" - Unicode Glossary: Grapheme, sense 1 [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)
 2. "‹b› and ‹d› are distinct graphemes in English writing systems because there exist distinct words like big and dig. Conversely, a lowercase italiform letter a and a lowercase Roman letter a are not distinct graphemes because no word is distinguished on the basis of these two different forms" - Unicode Glossary: Grapheme [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)

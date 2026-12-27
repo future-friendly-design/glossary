@@ -135,9 +135,9 @@ When you plan your own, try this.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Validation state</summary>
+<summary>Backlinks: 7 pages that link to Validation state</summary>
 
-**Design systems (9):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Variation](variation.md)
+**Design systems (7):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Variation](variation.md)
 
 </details>
 
@@ -153,13 +153,13 @@ When you plan your own, try this.
 3. "If an input error is automatically detected, the item that is in error is identified and the error is described to the user in text." - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 3.3.1 Error Identification (a requirement, Level A) [https://www.w3.org/TR/WCAG22/#error-identification](https://www.w3.org/TR/WCAG22/#error-identification)
 4. "If an input error is automatically detected and suggestions for correction are known, then the suggestions are provided to the user, unless it would jeopardize the security or purpose of the content." - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 3.3.3 Error Suggestion (a requirement, Level AA) [https://www.w3.org/TR/WCAG22/#error-suggestion](https://www.w3.org/TR/WCAG22/#error-suggestion)
 5. "The text input and text area have multiple interactive states: enabled, active, focus, error, warning, disabled, skeleton, and read-only." - Text input usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
-6. "We recommend validating the user’s data before form submission." and "should happen as soon as the field loses focus." - Forms pattern, Carbon Design System (IBM) (advice) [https://carbondesignsystem.com/patterns/forms-pattern/](https://carbondesignsystem.com/patterns/forms-pattern/)
+6. "We recommend validating the user’s data before form submission." and "should happen as soon as the field loses focus." - Forms pattern, Carbon Design System (IBM) [https://carbondesignsystem.com/patterns/forms-pattern/](https://carbondesignsystem.com/patterns/forms-pattern/)
 7. "use a red border to visually connect the message and the question it belongs to" - Error message, GOV.UK Design System [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
-8. "Do not validate when the user moves away from a field." and "Wait until they try to move to the next part of the service" - Recover from validation errors, GOV.UK Design System (advice) [https://design-system.service.gov.uk/patterns/validation/](https://design-system.service.gov.uk/patterns/validation/)
+8. "Do not validate when the user moves away from a field." and "Wait until they try to move to the next part of the service" - Recover from validation errors, GOV.UK Design System [https://design-system.service.gov.uk/patterns/validation/](https://design-system.service.gov.uk/patterns/validation/)
 9. "`true` for valid, `false` for invalid, or `null` for no validation state." - Form group, GitLab Pajamas [https://design.gitlab.com/components/form-group](https://design.gitlab.com/components/form-group)
-10. "In most cases a success message isn't shown." - Forms, GitLab Pajamas (advice) [https://design.gitlab.com/patterns/forms](https://design.gitlab.com/patterns/forms)
+10. "In most cases a success message isn't shown." - Forms, GitLab Pajamas [https://design.gitlab.com/patterns/forms](https://design.gitlab.com/patterns/forms)
 11. "Validation is shown inline and may happen in real-time or on form submission." - Forms, GitLab Pajamas [https://design.gitlab.com/patterns/forms](https://design.gitlab.com/patterns/forms)
 12. "The error state of the text input." and "The success state of the text input." - Text input, U.S. Web Design System [https://designsystem.digital.gov/components/text-input/](https://designsystem.digital.gov/components/text-input/)
-13. "Only show error validation messages or stylings after a user has interacted with a particular field." - Text input, U.S. Web Design System (advice) [https://designsystem.digital.gov/components/text-input/](https://designsystem.digital.gov/components/text-input/)
-14. "In the error message explain what went wrong and how to fix it." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
-15. "Do not clear any form fields when showing the Error message component." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
+13. "Only show error validation messages or stylings after a user has interacted with a particular field." - Text input, U.S. Web Design System [https://designsystem.digital.gov/components/text-input/](https://designsystem.digital.gov/components/text-input/)
+14. "In the error message explain what went wrong and how to fix it." - Error message, GOV.UK Design System [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
+15. "Do not clear any form fields when showing the Error message component." - Error message, GOV.UK Design System [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)

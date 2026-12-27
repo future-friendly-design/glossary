@@ -193,15 +193,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Ol Chiki script</summary>
+<summary>Backlinks: 4 pages that link to Ol Chiki script</summary>
 
 **Writing systems & script terms (3):** [Alphabet](alphabet.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
-**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 </details>
 

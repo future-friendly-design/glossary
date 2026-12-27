@@ -38,30 +38,30 @@ tags:
 
 Tofu is the nickname for the empty box that appears in place of a character when no font available to the software has a glyph for it.<sup>1</sup>
 
-Tofu is what you see when every [font](font.md) available, the files that hold the shapes software uses to show text, falls short.<sup>2</sup>
+A [glyph](glyph.md) is the shape a [font](font.md) holds for a character, and the box shows that one is missing.<sup>2</sup>
 
 For example, the Amharic greeting ሰላም ("selam", "peace") is written with three [characters](../text-in-software/character.md) of [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). On a device with no font for Ethiopic, the same word appears as three empty boxes, as in the image below.
 
-<figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a font that has none, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a font that has none, with no other font to use, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
 
 ### Why it matters in design systems
 
 A row of small empty rectangles where words should be is easy to dismiss as a glitch. For the person reading, it is their name, their message or their [language](../../language-terms/linguistics/language.md) that has been replaced by boxes, and they cannot read any of it.
 
-Each box stands for one real character. The software received the character correctly and then could not find a font with a [glyph](glyph.md) for it.<sup>3</sup> So the text itself is not damaged. Nothing needs to be typed again, and the same text will read correctly anywhere a suitable font is present.
+Each box stands for one real character. The software received the character correctly and then could not find a font with a [glyph](glyph.md) for it.<sup>3</sup> So the text itself is not damaged. Nothing needs to be typed again, and the same text can be read anywhere that has a suitable font and software that shapes the script correctly.
 
 The box is put there on purpose. A font keeps one special shape to show when a character is missing, which font makers call `.notdef`,<sup>4</sup> and the recommended drawing for it is an empty rectangle, or a rectangle with a question mark or an X inside.<sup>5</sup> Some software shows the character's number in its place.<sup>6</sup> A visible box is far better than the alternative. If nothing were shown, a reader would see what looks like a space and never learn that something is missing.<sup>7</sup>
 
-Tofu is the last step of a longer search. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), then the fonts on the device.<sup>8</sup> A box means all of them failed. This is why tofu is a matter of [font coverage](font-coverage.md), the set of characters a font has shapes for, and why the same page can show boxes on one device and readable text on another.
+Tofu is the last step of a longer search. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), then the fonts on the device.<sup>8</sup> For text, a box means all of them failed. A box where an icon should be usually means that the icon font did not load.<sup>9</sup> This is why tofu is a matter of [font coverage](font-coverage.md), the set of characters a font has shapes for, and why the same page can show boxes on one device and readable text on another.
 
 Tofu is often confused with a different failure that looks just as broken.
 
 | What you see  | Example                  | What went wrong                                                                                                                                                          | What fixes it                                       |
 | ------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- |
-| Empty boxes   | □□□                      | No available font has a shape for these characters. This is tofu.                                                                                                        | A font that covers the [script](../../language-terms/writing-systems-and-scripts/script.md).                      |
-| Wrong letters | `Ã©` where `é` should be | The stored numbers were turned back into characters using the wrong list. This is a [character encoding](../text-in-software/character-encoding.md) failure.<sup>9</sup> | Reading the text with the encoding it was saved in. |
+| Empty boxes   | □□□                      | No available font has a shape for these characters. This is tofu.                                                                                                        | A font that has glyphs for these characters. Look for one made for their [script](../../language-terms/writing-systems-and-scripts/script.md).                      |
+| Wrong characters | `Ã©` where `é` should be | The stored numbers were turned back into characters using the wrong list. This is a [character encoding](../text-in-software/character-encoding.md) failure.<sup>10</sup> | Reading the text with the encoding it was saved in. |
 
-The word also gave a font collection its name. The [Noto fonts](noto-fonts.md) project says its name is short for "no tofu".<sup>10</sup>
+The word also gave a font collection its name. The [Noto fonts](noto-fonts.md) project says its name is short for "no tofu".<sup>11</sup>
 
 When you see tofu in a product, treat it as a missing font and act on that. Find out which script the boxes belong to. Add a font for that script to the product's list of fonts on purpose, so the result does not depend on what each device has. And if the product used to show that text correctly, ask whether the font file was cut down to make it smaller, which is called [font subsetting](font-subsetting.md), because a cut can remove the very shapes that are now missing.
 
@@ -82,8 +82,8 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 <summary>To find out what went wrong: is it the font or the text? (6)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Each box stands for one that was stored correctly, so nobody has to type it again
-* [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong symbols, such as `Ã©` for `é`, point to this, and empty boxes point to a font
-* [Fallback font](fallback-font.md): the next font that software tries. A box means that every font in your list failed, and the fonts on the device too
+* [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong characters, such as `Ã©` for `é`, point to this, and empty boxes point to a font
+* [Fallback font](fallback-font.md): the next font that software tries. For text, a box means that every font in your list failed, and the fonts on the device too
 * [Font](font.md): the file that holds the shapes. The same page can show boxes on one device and text on another, because devices have different fonts
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the font you want to add, before you ship it
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. If the text used to be right, the cut may have removed its shapes
@@ -103,13 +103,13 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Tofu</summary>
+<summary>Backlinks: 12 pages that link to Tofu</summary>
 
 **Font terms (6):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md)
 
 **Language & linguistic terms (2):** [Autonym](../../language-terms/linguistics/autonym.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md)
 
-**Text encoding & character terms (4):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (3):** [Character encoding](../text-in-software/character-encoding.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 
@@ -130,5 +130,6 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 6. "any unrenderable character can only be indicated by some placeholder, such as displaying the hexadecimal value of the code point" - The Unicode Standard, Version 18.0, section 5.3 Unknown and Missing Characters [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
 7. "This glyph should not be left without an outline as the user will only see what looks like a space if a glyph is missing and not be aware of the active font’s limitation" - OpenType font recommendations, Glyph 0: the .notdef glyph (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph](https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph)
 8. "If a document contains characters not supported by the character maps of the fonts contained in a font family list, a user agent may use a system font fallback procedure to locate an appropriate font that does. If no appropriate font can be found, some form of "missing glyph" character will be rendered by the user agent" - CSS Fonts Module Level 3, W3C Recommendation, section 2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-9. "Garbled or incorrectly rendered or processed characters, generally caused by using the wrong character encoding to interpret the bytes in a string or file" - Internationalization Glossary, W3C Group Note: Mojibake [https://www.w3.org/TR/i18n-glossary/#dfn-mojibake](https://www.w3.org/TR/i18n-glossary/#dfn-mojibake)
-10. "The name is also short for “no tofu,” as the project aims to eliminate the tofu-like blank rectangles that appear when no font is available for your text" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)
+9. "user agents must display some form of missing glyph symbol for that character rather than attempting installed font fallback for that codepoint" (about Private Use Area characters, which many icon fonts use) - CSS Fonts Module Level 4, W3C [https://www.w3.org/TR/css-fonts-4/#char-handling-issues](https://www.w3.org/TR/css-fonts-4/#char-handling-issues)
+10. "Garbled or incorrectly rendered or processed characters, generally caused by using the wrong character encoding to interpret the bytes in a string or file" - Internationalization Glossary, W3C Group Note: Mojibake [https://www.w3.org/TR/i18n-glossary/#dfn-mojibake](https://www.w3.org/TR/i18n-glossary/#dfn-mojibake)
+11. "The name is also short for “no tofu,” as the project aims to eliminate the tofu-like blank rectangles that appear when no font is available for your text" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)

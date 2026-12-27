@@ -43,15 +43,15 @@ tags:
 
 Font weight is how thick the strokes of a font are, from very thin to very heavy.<sup>1</sup>
 
-Font weight is one of the styling properties that describes a [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup>
+Font weight is one of the styling properties that describe a [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup>
 
-Regular and bold are two weights. A [typeface](typeface.md) may come in nine of them, or two, or only one. Each weight of a typeface is usually its own font file,<sup>3</sup> and in CSS, the code that styles web pages, the `font-weight` property chooses which one is used.<sup>4</sup>
+Regular and bold are two weights. A [typeface](typeface.md) may come in nine of them, or two, or only one. Each weight of a typeface is usually its own font file,<sup>3</sup> and in [CSS](../css.md), the code that styles web pages, the `font-weight` property tells the browser which one to look for.<sup>4</sup>
 
 ### Why it matters in design systems
 
-Bold text looks darker than the text around it, and that difference is weight. [Design systems](../../design-terms/design-system.md) use it all the time, because a change of weight is the simplest way to show that one piece of text matters more than another.
+Bold text looks darker than the text around it, and that difference is weight. [Design systems](../../design-terms/design-system.md) use it all the time, because a change of weight is a common way to show that one piece of text matters more than another.
 
-In software, weight is written as a number. The usual scale runs from 100 to 900 in steps of 100, and each step is at least as dark as the one before it.<sup>5</sup> Regular sits at 400, where a family may call it Regular, Book or Roman, and bold sits at 700.<sup>6</sup> These are the names that usually go with the numbers:<sup>7</sup>
+In CSS, and inside a font file, weight is written as a number. The usual scale runs from 100 to 900 in steps of 100, and each step is at least as dark as the one before it.<sup>5</sup> Regular sits at 400, where a family may call it Regular, Book or Roman, and bold sits at 700.<sup>6</sup> These are the names that usually go with the numbers:<sup>7</sup>
 
 | Number | Common name                 |
 | ------ | --------------------------- |
@@ -65,17 +65,17 @@ In software, weight is written as a number. The usual scale runs from 100 to 900
 | 800    | Extra Bold, or Ultra Bold   |
 | 900    | Black, or Heavy             |
 
-The names are habits, not rules, and the match between a name and a number is only rough. The scale is also relative: inside one family a bigger number never looks lighter,<sup>8</sup> but nothing promises that 500 in one family is as dark as 500 in another.
+The names are habits, not rules, and the match between a name and a number is only rough. The scale is also relative: inside one family a bigger number should never look lighter,<sup>8</sup> but nothing promises that 500 in one family is as dark as 500 in another.
 
-A weight is not a setting that software can apply to any text. Each font file records the weight of the shapes it holds.<sup>9</sup> A weight is available only when a file with that weight has been loaded.
+A weight is not a setting that software can apply to any text. Each font file records the weight of the shapes it holds.<sup>9</sup> A weight is available only when the software has a font file that holds it.
 
-When a design asks for a weight that has no file, software does not stop. It uses a nearby weight.<sup>10</sup> In a browser the rule has a direction. A request above 500 looks at heavier files first, so semibold (600) in a family that has only regular and bold comes out bold.<sup>11</sup> A request for 500 tries 400 first, so medium comes out regular.<sup>12</sup> And when a family has no bold at all, a browser will often make one by thickening the regular shapes, which is called [faux bold](faux-bold.md).<sup>13</sup>
+When a web page asks for a weight that has no file, the browser does not stop. It uses a nearby weight.<sup>10</sup> The rule has a direction. A request above 500 looks at heavier files first, so semibold (600) in a family that has only regular and bold comes out bold.<sup>11</sup> A request for 500 tries 400 first, so medium comes out regular.<sup>12</sup> And when a family has no bold at all, a browser will often make one by thickening the regular shapes, which is called [faux bold](faux-bold.md).<sup>13</sup>
 
-This is where products in more than one [script](../../language-terms/writing-systems-and-scripts/script.md) run into trouble. Software chooses a font for each [character](../text-in-software/character.md),<sup>14</sup> so text in each script is usually shown in a different font, and each of those fonts comes in its own set of weights. Families with only a few weights are common.<sup>15</sup> A weight [scale](../../design-terms/design-tokens/scale.md) designed around a family with nine weights can land, in the next script over, on a font that has two.
+This is where products in more than one [script](../../language-terms/writing-systems-and-scripts/script.md) run into trouble. Software chooses a font for each [character](../text-in-software/character.md),<sup>14</sup> so text in another script may be shown in a different font family, and each family comes in its own set of weights. Families with only a few weights are common.<sup>15</sup> A weight [scale](../../design-terms/design-tokens/scale.md) designed around a family with nine weights can land, in another script, on a family that has two.
 
-Here are four weight [tokens](../../design-terms/design-token.md) meeting two fonts in the same product, in a browser:
+Here are four weight [tokens](../../design-terms/design-token.md) meeting two font families in the same product, in a browser:
 
-| Token    | Number asked for | Font with 400, 500, 600 and 700 | Font with 400 and 700 only |
+| Token    | Number asked for | Family with 400, 500, 600 and 700 | Family with 400 and 700 only |
 | -------- | ---------------- | ------------------------------- | -------------------------- |
 | regular  | 400              | 400                             | 400                        |
 | medium   | 500              | 500                             | 400, the same as regular   |
@@ -84,11 +84,11 @@ Here are four weight [tokens](../../design-terms/design-token.md) meeting two fo
 
 Four levels of [emphasis](../../design-terms/design-tokens/emphasis.md) in one script have become two in the other, and nobody chose that.
 
-A [variable font](variable-font.md) works differently, because one file holds a range of weights and any number inside the range can be used, not only the hundreds.<sup>16</sup>
+A [variable font](variable-font.md) works differently, because one file can hold a range of weights, and then any number inside the range can be used, not only the hundreds.<sup>16</sup>
 
-For a design system this means three habits:
+For a design system, this means doing three things:
 
-* **Store weight tokens as numbers.** The names change from family to family, and the numbers do not.
+* **Record the number of each weight.** The names change from family to family, and the number is what CSS asks for.
 * **Write down which weights really exist.** Your font list is the ordered list of fonts your product names. For every font on it, in every script, record the weights it has.
 * **Decide what medium and semibold become where they do not exist.** If a faked bold is not acceptable, say so in code. The CSS property `font-synthesis` tells a browser whether it may make one.<sup>17</sup>
 
@@ -124,7 +124,7 @@ For a design system this means three habits:
 
 * [Faux bold](faux-bold.md): bold that software imitates when a family has no bold font. To spot it, compare one large word with the same word in a real bold
 * [Typeface](typeface.md): the design that a font carries. One may come in nine weights and another in one, so look at the family before you plan with it
-* [Variable font](variable-font.md): one file that holds a range of weights. You can use any number inside its range, and not only the hundreds
+* [Variable font](variable-font.md): one file that can hold a range of weights. You can use any number inside its range, and not only the hundreds
 
 </details>
 
@@ -136,13 +136,13 @@ For a design system this means three habits:
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Two or three scripts can share a line there, so their weights have to look even
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Medium and regular can look the same in a font that has no medium, so the difference is lost
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. If it looks too heavy or too light beside the main font, try another fallback
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Each script is usually shown in a font of its own, so list the weights for each one
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Another script is often shown in another font, so list the weights for each script
 
 </details>
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Font weight</summary>
+<summary>Backlinks: 19 pages that link to Font weight</summary>
 
 **Font terms (8):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -150,13 +150,11 @@ For a design system this means three habits:
 
 **Design tokens (3):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token type](../../design-terms/design-tokens/token-type.md)
 
-**Design systems (3):** [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
+**Design systems (2):** [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
 
 **Systems thinking (1):** [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../internationalization-and-localization/case-mapping.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

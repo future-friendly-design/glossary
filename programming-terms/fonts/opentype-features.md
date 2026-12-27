@@ -146,7 +146,7 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 
 <details>
 
-<summary>Backlinks: 40 pages that link to OpenType features</summary>
+<summary>Backlinks: 39 pages that link to OpenType features</summary>
 
 **Font terms (7):** [Fallback font](fallback-font.md) · [Font](font.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [OpenType](opentype.md)
 
@@ -158,7 +158,7 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 
 **Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Full-width](../text-in-software/full-width.md)
+**Text encoding & character terms (1):** [Full-width](../text-in-software/full-width.md)
 
 </details>
 

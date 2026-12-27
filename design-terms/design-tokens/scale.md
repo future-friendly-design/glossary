@@ -133,7 +133,7 @@ To try this in your own system, start here.
 
 <summary>To build a scale: how many steps, and how far apart? (4)</summary>
 
-* [Colour ramp](colour-ramp.md): a scale for one colour, from light to dark. The step number can mean how light the colour is or what it is for, so check which before you use a scale from somebody else
+* [Colour ramp](colour-ramp.md): a scale for one colour, in steps between light and dark. The step number can mean how light the colour is or what it is for, so check which before you use a scale from somebody else
 * [Option token](option-token.md): a value you can choose from. Each step of a scale can be one, so a long scale means a long list to look after
 * [Spacing](spacing.md): the empty space between things and inside them. Small steps can be close together and large ones further apart, because 72 and 80 pixels look nearly the same
 * [Typography](../../terms/typography.md): every choice about how text looks. A tool can work out a scale of text sizes from a number pattern, so you do not have to invent each size
@@ -173,11 +173,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Scale</summary>
+<summary>Backlinks: 10 pages that link to Scale</summary>
 
 **Design tokens (7):** [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Token flattening](token-flattening.md)
 
-**Design systems (3):** [Design system](../design-system.md) · [Governance](../design-systems/governance.md) · [Theme](../theme.md)
+**Design systems (1):** [Governance](../design-systems/governance.md)
 
 **Systems thinking (1):** [Scaling](../systems-thinking/scaling.md)
 

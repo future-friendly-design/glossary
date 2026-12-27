@@ -57,9 +57,9 @@ A word in capital letters stands out in a paragraph. Sometimes that is the point
 
 So they depend on the font. When a [design system](../design-system.md) changes to a font that holds none, the text [style](../design-systems/style.md) still asks for them, and a browser will usually imitate them,<sup>13</sup> unless it is told not to.<sup>14</sup> The word may no longer blend in, and that is easy to miss.
 
-They depend on the script too, which is the set of symbols a language is written with. A script with one set of letters has no capitals to make small. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>15</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>16</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>17</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>18</sup>
+They depend on the script too, which is the set of symbols a language is written with. A script without letter case has no capitals, and so no small caps. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>15</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>16</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>17</sup> are three examples. Under the CSS rules, software must not imitate small caps for characters that have no case.<sup>18</sup>
 
-When a label in small caps is translated into Arabic or Hindi, the style has nothing to change. Whatever the small caps were there to show, such as a heading or a category, is gone. A team then has to show it another way in that script, and decide how with somebody who reads it.
+When a label in small caps is translated into Arabic or Hindi, the style has nothing to change. What the small caps were there to show, such as that the text is a heading or a category, is lost. A team then has to show it another way in that script, and decide how with somebody who reads it.
 
 ### Examples
 
@@ -74,12 +74,12 @@ Each of these uses the same font, one that holds real small caps.
 | Do | Don't |
 | --- | --- |
 | Check that the font holds small caps before you design with them. In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>21</sup> so a font without small caps shows ordinary letters and the gap is easy to see. | Use the small caps button of a word processor. A style guide for typography, Butterick's Practical Typography, says never to, because it makes imitations, even when the font has real small caps.<sup>22</sup> |
-| Give small caps a text [style](../design-systems/style.md) of their own, with extra [tracking](tracking.md), which is space added evenly between letters. The same guide treats them like text in all capitals<sup>23</sup> and suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>24</sup> | Reuse the spacing of the text around them. |
+| Give small caps a text [style](../design-systems/style.md) of their own, with extra [tracking](tracking.md), an even change to the space between characters. The same guide treats them like text in all capitals<sup>23</sup> and suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>24</sup> | Reuse the spacing of the text around them. |
 | Ask for `smcp` and `c2sc` by name when somebody makes a smaller copy of a font file, which is called [font subsetting](../../programming-terms/fonts/font-subsetting.md). | Expect the tool to keep them. One widely used tool keeps a short list of features unless told otherwise, and these two are not on it.<sup>25</sup> |
 
 ### Common mistake
 
-**Letting software fake them.** When small caps are requested in CSS and the font holds none, software should imitate them, for example by replacing the lowercase letters with scaled-down capitals.<sup>26</sup> The result is an imitation of the same kind as [faux bold](../../programming-terms/fonts/faux-bold.md). Fake small caps come out too tall, and their vertical strokes are too light beside the rest of the font.<sup>27</sup> Imitation of this kind is a fallback, and it does not reach the quality of a design made for the purpose.<sup>28</sup>
+**Letting software fake them.** When small caps are requested in CSS and the font holds none, the CSS rules say that software should imitate them, for example by replacing the lowercase letters with scaled-down capitals.<sup>26</sup> The result is an imitation of the same kind as [faux bold](../../programming-terms/fonts/faux-bold.md). Fake small caps come out too tall, and their vertical strokes are too light beside the rest of the font.<sup>27</sup> Imitation of this kind is a fallback, and it does not reach the quality of a design made for the purpose.<sup>28</sup>
 
 Nothing warns you when it happens, and the text still looks like small caps at a glance.
 
@@ -100,7 +100,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 <summary>To use real small caps: does the font hold them? (6)</summary>
 
 * [Faux bold](../../programming-terms/fonts/faux-bold.md): bold that software imitates when there is no bold font. Browsers usually imitate small caps too, when the font holds none
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Not every font has small caps, so check before you design with them
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Not every font has small caps, so check before you design with them
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the small caps, so ask for `smcp` and `c2sc` by name
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Real small caps are glyphs of their own, not capitals made smaller
 * [OpenType](../../programming-terms/fonts/opentype.md): the font file format that offers small caps through named features
@@ -117,7 +117,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital and lowercase letters. Check that the font holds small caps for Cyrillic, and not only for Latin
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has no capitals, so a heading in small caps loses that style when it is translated into Hindi
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital and lowercase letters, so test the small caps with real Greek text
-* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has one set of letters, so there are no capitals to make small
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no letter case, so it has no capitals and no small caps
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital and lowercase letters, and small caps let an acronym such as UNICEF blend in with the words around it
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Small caps only work in a script that has capital and lowercase letters
 
@@ -130,7 +130,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 * [Design system](../design-system.md): when it changes to a font with no small caps, a browser usually imitates them, and that is easy to miss
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
 * [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Give small caps a text style of their own
-* [Tracking](tracking.md): space added evenly between letters. Give small caps more of it than the text around them
+* [Tracking](tracking.md): an even change to the space between characters. Give small caps more tracking than the text around them
 
 </details>
 
@@ -149,13 +149,11 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Small caps</summary>
+<summary>Backlinks: 8 pages that link to Small caps</summary>
 
 **Typography (3):** [Figure styles](figure-styles.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Font terms (4):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

@@ -183,7 +183,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Greek script</summary>
+<summary>Backlinks: 14 pages that link to Greek script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Latin script](latin-script.md) · [Text direction](text-direction.md)
 
@@ -191,13 +191,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (2):** [Cap height](../../design-terms/typography/cap-height.md) · [Small caps](../../design-terms/typography/small-caps.md)
 
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
 **Font terms (3):** [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 
-**Text encoding & character terms (4):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
+**Text encoding & character terms (1):** [UTF-8](../../programming-terms/text-in-software/utf-8.md)
 
 </details>
 

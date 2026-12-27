@@ -58,7 +58,7 @@ Font weight is how thick the strokes of a font are, from very thin to very heavy
 
 A variable font is a kind of font file that holds a range of styles of a typeface, such as its weights, in a single file.
 
-One more term shares the word "script" without sharing the meaning. A script typeface is a style of lettering that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write a [language](../../language-terms/linguistics/language.md). The category comes from Latin type; other scripts have handwriting-based styles of their own.
+One more term shares the word "script" without sharing the meaning. A script typeface is a style of typeface that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write a [language](../../language-terms/linguistics/language.md). The category comes from Latin type; other scripts have handwriting-based styles of their own.
 
 [**Script (typeface)**](../../design-terms/typography/script-typeface.md)
 
@@ -128,7 +128,7 @@ The Noto fonts are a collection of free fonts, directed by Google, that aims to 
 
 [**SIL fonts**](sil.md)
 
-SIL fonts are a collection of free fonts from SIL Global, made for languages that most fonts do not support well.
+SIL fonts are a collection of free fonts from SIL Global, many of them made for languages that other fonts do not support well.
 
 [**Font subsetting**](font-subsetting.md)
 

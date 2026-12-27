@@ -12,15 +12,16 @@ keywords:
 level: advanced
 depth: deep
 summary: >-
-  Normalization rewrites text into one consistent form, so that two pieces of
-  text that look the same to a reader also match when software compares them.
+  Normalization rewrites text into one consistent form, so that the same text,
+  stored in two different ways, matches when software compares it.
 related:
   - precomposed-character
   - combining-mark
   - grapheme-cluster
   - unicode
+child_of: unicode
 status: voice-passed
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,7 +41,7 @@ tags:
 
 ## Definition
 
-Normalization rewrites text into one consistent form, so that two pieces of text that look the same to a reader also match when software compares them.<sup>1</sup>
+Normalization rewrites text into one consistent form, so that the same text, stored in two different ways, matches when software compares it.<sup>1</sup>
 
 ### Why it matters in design systems
 
@@ -64,16 +65,51 @@ Comparing, searching, or deduplicating user text without normalizing first. Two 
 
 ***
 
+## References
+
+**Parent:** [Unicode](unicode.md)
+
 ### Related terms and mentions
 
-[Character](character.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Combining mark](combining-mark.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Full-width](full-width.md) · [Grapheme cluster](grapheme-cluster.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Ligature](../fonts/ligature.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md) · [Precomposed character](precomposed-character.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To find a name in a list: why do two that look the same not match? (5)</summary>
+
+* [Character](character.md): the basic unit of text that software compares. `é` can be one or two of them, so software finds a difference that nobody can see
+* [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. NFD, another of the four forms, keeps accents this way, so do not mix it with NFC in one list
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a search with an accent stored in both ways, because typing a name twice on one keyboard does not show the problem
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. People can type a mark above and a mark below in either order. Both look the same, and normalization puts the marks in one order
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several, such as `é`. NFC, one of the four forms, usually chooses it, so ask for NFC in the sign-up page, the database and the search alike
+
+</details>
+
+<details>
+
+<summary>To let a search ignore small differences: which ones can it leave out? (2)</summary>
+
+* [Full-width](full-width.md): the wide letters and digits used beside Chinese or Japanese text. NFKC, a stronger form, turns `Ａ` into `A`, so use it to compare text, and keep what the person typed
+* [Ligature](../fonts/ligature.md): one shape for two or more characters. Some are stored as one character, such as `ﬁ`. NFKC turns it into `fi`, so that a search for "file" finds the word
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Normalization</summary>
+
+**Text encoding & character terms (7):** [Character](character.md) · [Character encoding](character-encoding.md) · [Combining mark](combining-mark.md) · [Full-width](full-width.md) · [Grapheme cluster](grapheme-cluster.md) · [Precomposed character](precomposed-character.md) · [Unicode Standard](unicode-standard.md)
+
+**Writing systems & script terms (5):** [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [String.prototype.normalize() (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize)
 * Foundations: [UAX #15: Unicode Normalization Forms](https://unicode.org/reports/tr15/)
 
-### Sources
+## Cited sources
 
 1. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
 2. "The four Unicode Normalization Forms are summarized in Table 1" - Unicode Standard Annex #15: Unicode Normalization Forms, section 1.2 [https://www.unicode.org/reports/tr15/#Norm\_Forms](https://www.unicode.org/reports/tr15/#Norm_Forms)

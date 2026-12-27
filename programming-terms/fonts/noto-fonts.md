@@ -40,11 +40,11 @@ tags:
 
 ## Definition
 
-The Noto fonts are a collection of free [fonts](font.md), directed by Google, that aims to provide a font for every script in Unicode.<sup>1</sup>
+The Noto fonts are a collection of free [fonts](font.md), directed by Google, that aims to provide a font for every script in Unicode.<sup>1</sup><sup>2</sup>
 
-A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md), such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) or [Ethiopic](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in every script its own number. Each font has [glyphs](glyph.md) for some of those characters.
+A font is the file that holds the shapes software uses to show text.
 
-The Noto fonts are a collection of [fonts](font.md), the files that hold the shapes software uses to show text.<sup>2</sup>
+A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and rules used to write one or more [languages](../../language-terms/linguistics/language.md), such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) or [Ethiopic](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in every script its own number. Each font has [glyphs](glyph.md) for some of those characters.
 
 ### Why it matters in design systems
 
@@ -56,17 +56,17 @@ The counts in the table are the project's own, read in December 2026.
 
 | Question                | Answer                                                                                                                                                                                           |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| What is in it?          | Fonts in several [weights](font-weight.md) and widths, in styles with and without the small finishing strokes called serifs, and in other styles.<sup>4</sup>                                                      |
-| How much does it cover? | More than 1,000 languages and over 150 [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md).<sup>5</sup>                                                                                                                              |
-| Who makes it?           | Google sets the direction and makes the final design decisions.<sup>6</sup>                                                                                                                      |
-| What is the licence?    | The SIL Open Font License, version 1.1.<sup>7</sup> It lets you use, change and share the fonts, and include them inside a product you sell. The fonts may not be sold on their own.<sup>8</sup> |
-| Is it one font file?    | No. There are more glyphs in Noto than one font file can hold, so it is split into many families, such as Noto Sans Ethiopic for Ethiopic and Noto Sans Devanagari for Devanagari.<sup>9</sup>   |
+| What is in it?          | Fonts in several [weights](font-weight.md) and widths (some families may have only one), in styles with and without the small finishing strokes called serifs, and in other styles.<sup>4</sup>                                                      |
+| How much does it cover? | More than 1,000 languages and over 150 [scripts](../../language-terms/writing-systems-and-scripts/script.md), which the project calls writing systems.<sup>5</sup>                                                                                                                              |
+| Who makes it?           | Type designers and font companies, working with Google. Google sets the direction and makes the final design decisions.<sup>6</sup>                                                                                                                      |
+| What is the licence?    | The SIL Open Font License, version 1.1.<sup>7</sup> It lets you use, change and share the fonts, and include them inside a product you sell, as long as the copyright notice and the licence go with them. The fonts may not be sold on their own.<sup>8</sup> |
+| Is it one font file?    | No. There are more glyphs in Noto than one font can hold, so it is split into many families, such as Noto Sans Ethiopic for Ethiopic and Noto Sans Devanagari for Devanagari.<sup>9</sup>   |
 
-That last row shapes how Noto is used. You do not add "Noto" to a product. You add the families for the scripts you support, and you list them in order after your main font, as [fallback fonts](fallback-font.md). For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", "Noto Sans Devanagari", sans-serif`. With that list, the Amharic word ሰላም ("selam", "peace") and the Hindi word हिन्दी ("Hindi") are each shown with the Noto family made for their script, and not with whatever font the device happens to have.
+That last row shapes how Noto is used. You do not add "Noto" to a product. You add the families for the scripts you support, and you list them in order after your main font, as [fallback fonts](fallback-font.md). For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", "Noto Sans Devanagari", sans-serif`. With that list, and with the fonts loaded, the Amharic word ሰላም ("selam", "peace") and the Hindi word हिन्दी ("Hindi") are each shown in a Noto font, and not in whatever font the device happens to have.
 
 Noto has limits, and three of them matter when you choose it.
 
-**Covering a script is not the same as being the typeface its readers prefer.** A [typeface](typeface.md) is the design of a script's symbols and [marks](../../language-terms/writing-systems-and-scripts/mark.md), and many scripts have long traditions with several styles of their own. Noto is designed to look consistent across scripts.<sup>10</sup> Readers of each language review the designs,<sup>11</sup> and Google makes the final decisions. A community may read more comfortably in a typeface made by its own designers, or may expect a style Noto does not offer. Ask people who read the script before you settle on it.
+**Covering a script is not the same as being the typeface its readers prefer.** A [typeface](typeface.md) is the design of a script's symbols and [marks](../../language-terms/writing-systems-and-scripts/mark.md), and many scripts have long traditions with several styles of their own. Noto is designed to look consistent across scripts.<sup>10</sup> Readers of each living language review the designs,<sup>11</sup> and Google makes the final decisions. A community may read more comfortably in a typeface made by its own designers, or may expect a style Noto does not offer. Ask people who read the script before you settle on it.
 
 **The goal is not finished.** The project intends to support every script in Unicode, and that takes time.<sup>12</sup> Unicode keeps growing, and version 18.0 alone added three scripts,<sup>13</sup> so a newly added script may not have a Noto family yet. Check that the family for your script exists and has glyphs for the characters your languages need, which is its [font coverage](font-coverage.md).
 
@@ -101,7 +101,7 @@ Because the collection is large, load only the families you need. If a family is
 <summary>To add Noto to a product: what do you set up? (4)</summary>
 
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the Noto families as fallbacks, after your main font
-* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Load only the families you need before you cut one down, and check that the copy keeps the symbols people type
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Load only the families you need before you cut one down, and check that the copy covers the characters people type
 * [Font weight](font-weight.md): how thick the strokes are. Some Noto families may have only one weight, so check each family for the weights your styles use
 * [Tofu](tofu.md): the empty box people see when no available font has a shape for a character. Add the Noto family for the script that the boxes belong to
 
@@ -124,7 +124,7 @@ Because the collection is large, load only the families you need. If a family is
 
 <details>
 
-<summary>Backlinks: 37 pages that link to Noto fonts</summary>
+<summary>Backlinks: 35 pages that link to Noto fonts</summary>
 
 **Font terms (7):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
 
@@ -132,7 +132,7 @@ Because the collection is large, load only the families you need. If a family is
 
 **Text shaping & layout terms (1):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md)
 
-**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+**Text encoding & character terms (1):** [Unicode Standard](../text-in-software/unicode-standard.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 
@@ -150,9 +150,9 @@ Because the collection is large, load only the families you need. If a family is
 3. "The name is also short for “no tofu,” as the project aims to eliminate the tofu-like blank rectangles that appear when no font is available for your text" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)
 4. "Noto is a collection of high-quality fonts with multiple weights and widths in sans, serif, mono, and other styles" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)
 5. "in more than 1,000 languages and over 150 writing systems" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)
-6. "Google provides the direction, planning, and final aesthetic decisions" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
+6. "We work together with font foundries, design houses, and talented designers" "Google provides the direction, planning, and final aesthetic decisions" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
 7. "This Font Software is licensed under the SIL Open Font License, Version 1.1" - fonts/LICENSE, notofonts.github.io repository [https://github.com/notofonts/notofonts.github.io/blob/main/fonts/LICENSE](https://github.com/notofonts/notofonts.github.io/blob/main/fonts/LICENSE)
-8. "The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software" - SIL Open Font License, official text, Preamble [https://openfontlicense.org/open-font-license-official-text/](https://openfontlicense.org/open-font-license-official-text/)
+8. "The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software" "provided that each copy contains the above copyright notice and this license" - SIL Open Font License, official text, Preamble and Permission & Conditions [https://openfontlicense.org/open-font-license-official-text/](https://openfontlicense.org/open-font-license-official-text/)
 9. "A single file is not possible, because there are many more glyphs in Noto than can fit into a single font" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
 10. "Noto provides pan-language harmony, yet maintains authenticity" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
 11. "We then work with reviewers who are native readers of the languages" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)

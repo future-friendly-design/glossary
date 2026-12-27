@@ -162,9 +162,9 @@ If you want to try this with your own components, start here.
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Interaction state</summary>
+<summary>Backlinks: 15 pages that link to Interaction state</summary>
 
-**Design systems (12):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md)
+**Design systems (10):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Handoff](handoff.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md) · [Variant](variant.md)
 
 **Design tokens (4):** [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Controlled vocabulary](../design-tokens/controlled-vocabulary.md) · [Naming pattern](../design-tokens/naming-pattern.md)
 
@@ -189,8 +189,8 @@ If you want to try this with your own components, start here.
 8. "Not every token has a modifier. For example, color.text is our default body text color." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
 9. "Hovered and pressed states are temporary." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
 10. "Use hovered, pressed, selected, focused, or disabled tokens to create visual changes related to interaction states." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
-11. "Disabled buttons have poor contrast and can confuse some users, so avoid them if possible." - Button, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/button/](https://design-system.service.gov.uk/components/button/)
-12. "An inactive Button is an accessible alternative to a disabled Button." and "Unlike a disabled Button, an inactive Button can respond to user input." - Button guidelines, Primer (GitHub) (advice) [https://primer.style/product/components/button/guidelines/](https://primer.style/product/components/button/guidelines/)
+11. "Disabled buttons have poor contrast and can confuse some users, so avoid them if possible." - Button, GOV.UK Design System [https://design-system.service.gov.uk/components/button/](https://design-system.service.gov.uk/components/button/)
+12. "An inactive Button is an accessible alternative to a disabled Button." and "Unlike a disabled Button, an inactive Button can respond to user input." - Button guidelines, Primer (GitHub) [https://primer.style/product/components/button/guidelines/](https://primer.style/product/components/button/guidelines/)
 13. "The :focus-visible pseudo-class applies while an element matches the :focus pseudo-class and the UA (User Agent) determines via heuristics that the focus should be made evident on the element." - :focus-visible, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible)
 14. "The Boolean disabled attribute, when present, makes the element not mutable, focusable, or even submitted with the form." - HTML attribute: disabled, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled)
-15. "However, screen reader users are far less likely to discover disabled elements that are not focusable because moving focus is one of their primary methods of discovery." - Developing a Keyboard Interface, ARIA Authoring Practices Guide, W3C (advice) [https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/)
+15. "However, screen reader users are far less likely to discover disabled elements that are not focusable because moving focus is one of their primary methods of discovery." - Developing a Keyboard Interface, ARIA Authoring Practices Guide, W3C [https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/)

@@ -115,7 +115,7 @@ Many decisions in a design file are written in CSS as the value of a property, s
 * [Component property](../design-terms/design-systems/component-property.md): a setting on a component, such as its size. It is not a CSS property, which controls one part of how something looks
 * [Elevation](../design-terms/design-tokens/elevation.md): how high something seems to sit. If you mean the shadow, call it a box shadow, as CSS does
 * [Letter spacing](../design-terms/typography/letter-spacing.md): Figma reads a number variable on it as pixels, and not as a percentage, so check the value that reaches the CSS
-* [Line height](../design-terms/typography/line-height.md): in CSS, a line height with no unit grows with the text, and one in pixels does not
+* [Line height](../design-terms/typography/line-height.md): in CSS, a line height with no unit grows with the font size, and one in pixels does not
 * [Naming pattern](../design-terms/design-tokens/naming-pattern.md): a token name can end with the CSS property it is for, such as `background-color`
 * [Spacing](../design-terms/design-tokens/spacing.md): CSS has margin, the space outside something. Figma's auto layout, the feature that arranges layers for you, has no margin
 * [Vertical trim](../design-terms/typography/vertical-trim.md): the CSS that Figma shows for it uses names from an earlier draft of the CSS specification, so do not copy those lines
@@ -127,7 +127,7 @@ Many decisions in a design file are written in CSS as the value of a property, s
 <summary>To plan for every reader and screen: what else can change how a page looks? (4)</summary>
 
 * [Breakpoint](../design-terms/design-tokens/breakpoint.md): the width where the layout changes. The design and the code need the same number
-* [Fallback font](fonts/fallback-font.md): a developer lists the fonts in order in the CSS, and the browser tries the next one when a symbol is missing from the first
+* [Fallback font](fonts/fallback-font.md): a developer lists the fonts in order in the CSS, and the browser tries the next one when the first has no shape for a character in the text
 * [Interaction state](../design-terms/design-systems/interaction-state.md): if nobody designs a state, the page may show whatever the browser does by itself
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): decides which side "start" is on. Set it in the HTML, although CSS has a property for it too
 
@@ -135,7 +135,7 @@ Many decisions in a design file are written in CSS as the value of a property, s
 
 <details>
 
-<summary>Backlinks: 28 pages that link to CSS</summary>
+<summary>Backlinks: 29 pages that link to CSS</summary>
 
 **Design tokens (11):** [Breakpoint](../design-terms/design-tokens/breakpoint.md) · [Casing](../design-terms/design-tokens/casing.md) · [Controlled vocabulary](../design-terms/design-tokens/controlled-vocabulary.md) · [Design token](../design-terms/design-token.md) · [Elevation](../design-terms/design-tokens/elevation.md) · [Naming pattern](../design-terms/design-tokens/naming-pattern.md) · [Separator](../design-terms/design-tokens/separator.md) · [Spacing](../design-terms/design-tokens/spacing.md) · [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) · [Token flattening](../design-terms/design-tokens/token-flattening.md) · [Token name](../design-terms/design-tokens/token-name.md)
 
@@ -144,6 +144,8 @@ Many decisions in a design file are written in CSS as the value of a property, s
 **Font terms (8):** [Fallback font](fonts/fallback-font.md) · [Faux bold](fonts/faux-bold.md) · [Faux italic](fonts/faux-italic.md) · [Font subsetting](fonts/font-subsetting.md) · [Font weight](fonts/font-weight.md) · [Ligature](fonts/ligature.md) · [OpenType features](fonts/opentype-features.md) · [Typeface](fonts/typeface.md)
 
 **Internationalization & localization terms (3):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Truncation](internationalization-and-localization/truncation.md)
+
+**Text encoding & character terms (1):** [Full-width](text-in-software/full-width.md)
 
 </details>
 

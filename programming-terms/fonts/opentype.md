@@ -122,7 +122,7 @@ For your work, this changes the question to ask about a font. The answer to "Is 
 
 <details>
 
-<summary>Backlinks: 43 pages that link to OpenType</summary>
+<summary>Backlinks: 41 pages that link to OpenType</summary>
 
 **Font terms (7):** [Font](font.md) · [Font coverage](font-coverage.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [OpenType features](opentype-features.md) · [Variable font](variable-font.md)
 
@@ -132,7 +132,7 @@ For your work, this changes the question to ask about a font. The answer to "Is 
 
 **Text shaping & layout terms (3):** [Reordering](../text-shaping-and-layout/reordering.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Full-width](../text-in-software/full-width.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Full-width](../text-in-software/full-width.md)
 
 </details>
 
