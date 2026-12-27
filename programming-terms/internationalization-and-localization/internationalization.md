@@ -160,7 +160,7 @@ Then check the work. Pseudolocalization swaps a product's text for a fake transl
 * [CLDR](cldr.md): a shared collection of data about languages. It holds how dates, numbers and plurals are written in many of them, so check that yours is there before you collect it yourself
 * [Collation](collation.md): the rules for putting text in order. Swedish puts `ä` after `z` and German can put it with `a`, so software needs to know whose rules to use
 * [ICU](icu.md): ready-made code that many products use to write dates and sort lists. It can also choose the right version of a message for the number in it, when somebody has written all the versions that the language needs
-* [Locale](locale.md): a code for a language and a place, such as `en-GB`. Software uses it to decide whether the day or the month comes first, so treat a date in a component as a value that changes
+* [Locale](locale.md): a code for a language, and often a place, such as `en-GB`. Software uses it to decide whether the day or the month comes first, so treat a date in a component as a value that changes
 
 </details>
 
@@ -169,7 +169,7 @@ Then check the work. Pseudolocalization swaps a product's text for a fake transl
 <summary>To store, show and find every name: what can go wrong with the text itself? (6)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. What a reader counts as one can be two characters for the software, so a limit of 20 may stop a name too early
-* [Character encoding](../text-in-software/character-encoding.md): the agreed way to store characters as numbers. When two tools use different ones, `é` can turn into `Ã©`
+* [Character encoding](../text-in-software/character-encoding.md): the agreed way to store characters as bytes. When two tools use different ones, `é` can turn into `Ã©`
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. A new language can need another font, so choose one for each script you plan to support
 * [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. A name can be stored correctly and still appear as empty boxes, so check the font for every language you add
 * [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. Thai has no spaces between words, so a search that splits text at the spaces can treat a whole phrase as one word
