@@ -6,7 +6,7 @@ In programming, there are many processes that happen under the hood to ensure te
 
 ### Why it matters
 
-Computers store text as numbers. [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in the world's [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) its own number.
+Computers store text as numbers. [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in every [script](../../language-terms/writing-systems-and-scripts/script.md) its own number.
 
 Before that text appears on a screen, software has to pick the right shapes from a font and decide where each one goes. That step is called text shaping. When a [design system](../../design-terms/design-system.md) supports multiple languages, writing systems, and scripts, the text shaping process becomes more important.
 
@@ -32,7 +32,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### The shaping step
 
-What shaping is, what does it, and which scripts need more of it than others. Text shaping is the parent of every other term in this section: the software that does it, another name for it, the instructions it reads from the font, and what it produces.
+What shaping is, what does it, and which scripts need more of it than others. Text shaping is the main term of this section. The other terms are the software that does it, another name for it, the instructions it reads from the font, and what it produces.
 
 [**Text shaping**](text-shaping.md)
 
