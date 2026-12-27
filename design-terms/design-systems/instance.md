@@ -25,7 +25,7 @@ related:
   - variant
 child_of: component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -79,22 +79,52 @@ Take `button-neutral` in Future Friendly UI, Sam Gordashko's design system. On a
 
 ***
 
-### Also called
+## References
 
-Figma: instance · Sketch: instance<sup>11</sup> · Penpot: component copy, also known as instance.<sup>12</sup> In a design file, the changes you make to one instance are often called overrides.
+**Parent:** [Component](../component.md)
 
-In code, the same idea is using a component. A developer writes the button once and then uses it in as many places as needed.<sup>13</sup> There the choices are passed in as props, which are the code's version of component properties.
+**Also called:**
+
+* Component copy: the name in [Penpot](https://help.penpot.app/user-guide/design-systems/components/), a design tool
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Slot](slot.md) · [Variant](variant.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To change something on an instance: what can you do without breaking the link? (4)</summary>
+
+* [Component property](component-property.md): a choice the team has set up for you, such as the words on a button
+* [Nested component](nested-component.md): a component used inside another one. It can keep its own settings, apart from those of the instance around it
+* [Slot](slot.md): an area left open for your own content. In Figma you can add and arrange things there, which you cannot do in the rest of an instance
+* [Variant](variant.md): one version of the component, such as the small one. When you switch to another version, Figma needs matching layer names to keep the changes you made
+
+</details>
+
+<details>
+
+<summary>When the original changes: will your copy change too? (2)</summary>
+
+* [Component library](component-library.md): the collection a team publishes. When the original is in one, you may have to accept the update before your instance changes
+* [Main component](main-component.md): the original. Its changes can reach your instance, but not a copy that you have detached
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Instance</summary>
+
+**Design systems (7):** [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Slot](slot.md) · [Variant](variant.md)
+
+**Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Guide to components in Figma (Figma Learn)](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)
 * Code & specs: [Your First Component (React)](https://react.dev/learn/your-first-component)
 
-### Sources
+## Cited sources
 
 1. "Instances are linked to the main component and receive any updates made to the component." - Guide to components in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)
 2. "Figma lets you change text, fill, stroke, and effect properties." - Apply changes to instances, Figma Learn [https://help.figma.com/hc/en-us/articles/360039150733-Apply-overrides-to-instances](https://help.figma.com/hc/en-us/articles/360039150733-Apply-overrides-to-instances)
@@ -106,6 +136,3 @@ In code, the same idea is using a component. A developer writes the button once 
 8. "You will usually need to change specific things (like a text, a color or an icon) in a component while maintaining the inheritance of the rest of it properties." - Components, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/components/](https://help.penpot.app/user-guide/design-systems/components/)
 9. "Detach a component copy to unlink it from its Main component and transform it into a group layer." - Components, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/components/](https://help.penpot.app/user-guide/design-systems/components/)
 10. "Slots, a type of component property, are flexible areas placed inside main components that let you freely add, resize, and arrange content within an instance without having to detach it." - Create and use slots to build flexible components, Figma Learn [https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma](https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma)
-11. "When you create a component, we create both a source and an instance of it." - Components, Sketch documentation [https://www.sketch.com/docs/components-and-styles/components/](https://www.sketch.com/docs/components-and-styles/components/)
-12. "Component copy (also known as instance): A duplicate of the main component that inherits its properties." - Components, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/components/](https://help.penpot.app/user-guide/design-systems/components/)
-13. "you can define a component once, and then use it in as many places and as many times as you like." - Your First Component, React [https://react.dev/learn/your-first-component](https://react.dev/learn/your-first-component)

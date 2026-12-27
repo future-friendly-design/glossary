@@ -32,7 +32,7 @@ contrasts_with:
   - mode
   - sibling-component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -94,26 +94,69 @@ To try this in your own design file, start here.
 
 ***
 
-### Also called
+## References
 
-Figma: variant · Penpot: variant, also defined as one unique combination of values.<sup>9</sup>
-
-Two other uses are easy to mix up with this one.
-
-* **[Variation](variation.md)** is the idea, and variant is what a design tool calls the item in the set. A variation is an alternate configuration of a component for a specific use case, such as a button for deleting things. In Figma, that one variation can be several variants, one for each [state](interaction-state.md). It can also be a [separate component of the same family](sibling-component.md), and then it is not a variant any more.
-* **`variant` in code** is often the name of a single property. In Material UI, a library of ready-made components for developers who use React, a common way of building interfaces, `variant` on a button only chooses between `text`, `contained` and `outlined`.<sup>10</sup> In Figma's sense, that is one property with three values.
-
-A variant is not a [Figma variable](../figma-variable.md) either. A variable stores a value, such as a colour. A variant is a version of a component. A [mode](mode.md) is different too. It is a set of values for variables, such as the colours for dark mode.
+**Parent:** [Component](../component.md)
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Language](../../language-terms/linguistics/language.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Variation](variation.md) · [Versioning](versioning.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To decide what to build: a variant, a new component, or neither? (5)</summary>
+
+* [Component](../component.md): a reusable piece of an interface. If only the content is different, you probably already have the one you need. If the job is different, it can be a new one
+* [Condition](condition.md): what is true about a component right now, such as a pointer over it. Nobody picks that when they make the page, but it can still need a variant in the design file
+* [Mode](mode.md): a set of values for variables, such as the colours for dark mode. When a button's colours are variables with a value for each mode, one button can work in both without a dark variant
+* [Sibling component](sibling-component.md): a separate component of the same family. Versions that people often swap, such as small and medium, can stay variants, and versions that nobody swaps can be split off
+* [Variation](variation.md): one way of setting up a component for a use, such as a button for deleting things. In Figma, it can be several variants, one for each state, or a component of its own
+
+</details>
+
+<details>
+
+<summary>To keep a set of variants small: what adds variants, and what does a big set cost? (4)</summary>
+
+* [Design system](../design-system.md): shares its components with many people. In Figma, a large set can slow down the file of everybody who adds a copy
+* [Interaction state](interaction-state.md): how a component looks while somebody points at it or presses it. Six states and three levels of emphasis already make 18 variants
+* [Nested component](nested-component.md): a component used inside another one. In Figma, a table row with one small button can bring all 100 of the button's variants into the file
+* [Slot](slot.md): an open space for your own content. With a slot, a list of three items and a list of four do not need two variants
+
+</details>
+
+<details>
+
+<summary>To use a variant in a design: what do you pick, and what can go wrong? (2)</summary>
+
+* [Instance](instance.md): a linked copy of a component. You choose the variant on the copy, so nobody has to change the original
+* [Main component](main-component.md): the original that the copies are linked to. When its layers get new names, somebody who switches to another variant can lose the changes they made
+
+</details>
+
+<details>
+
+<summary>To talk about variants with a developer: do you both mean the same thing? (3)</summary>
+
+* [Component property](component-property.md): something you are allowed to change on a component. In code, `variant` is often the name of one of these, for how a button looks, and `size` is another
+* [Figma variable](../figma-variable.md): a stored value, such as a colour. The word looks like "variant", which is a version of a component
+* [Versioning](versioning.md): giving each release a number. If you call a variant "the small version", a developer can think of a release
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Variant</summary>
+
+**Design systems (13):** [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Variation](variation.md) · [Versioning](versioning.md)
+
+**Language & linguistic terms (1):** [Language](../../language-terms/linguistics/language.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Create and use variants (Figma Learn)](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
 
-### Sources
+## Cited sources
 
 1. "Figma places variants in a single container called a component set." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
 2. "All variants within the component set should use the same properties and values, but each variant needs to be a unique combination of them." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
@@ -123,5 +166,3 @@ A variant is not a [Figma variable](../figma-variable.md) either. A variable sto
 6. "Use the size prop to control the size of the button." and "Use the variant prop to control the visual style of the button." and "Use the color prop to assign a specific color." - Button, Radix Themes [https://www.radix-ui.com/themes/docs/components/button](https://www.radix-ui.com/themes/docs/components/button)
 7. "Every utility class in Tailwind can be applied conditionally by adding a variant to the beginning of the class name that describes the condition you want to target." - Hover, focus, and other states, Tailwind CSS [https://tailwindcss.com/docs/hover-focus-and-other-states](https://tailwindcss.com/docs/hover-focus-and-other-states)
 8. "Icon property has True and False values." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
-9. "Each variant is simply one unique combination of values across all properties (for example, Color=Primary + Size=Small + State=Hover)." - Variants, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/variants/](https://help.penpot.app/user-guide/design-systems/variants/)
-10. "The Button comes with three variants: text (default), contained, and outlined." - React Button component, Material UI [https://mui.com/material-ui/react-button/](https://mui.com/material-ui/react-button/)

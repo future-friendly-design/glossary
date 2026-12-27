@@ -81,7 +81,7 @@ Respelling a word in a hidden label so that a screen reader says it correctly. A
 * [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different. It is the written match for a phoneme, but the two do not always line up: English `read` can be said in two ways
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. `fan` and `phone` start with the same sound, so let search find a word when somebody types it the way it sounds, such as `fone` for `phone`
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some linguists use the idea of a phoneme for the parts of a sign, such as the shape of the hand
-* [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Spelling and sound do not always line up, so do not guess how a name is said from its letters
+* [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Spelling and sound do not always line up, so do not guess how a name is said from the way it is written
 
 </details>
 

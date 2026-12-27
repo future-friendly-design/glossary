@@ -22,7 +22,7 @@ related:
   - accessibility
 child_of: condition
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -98,24 +98,55 @@ When you plan your own, try this.
 
 ***
 
-### Also called
+## References
 
-Many people say error state. IBM's [Carbon](https://carbondesignsystem.com/components/text-input/usage/) uses it for a field whose input is invalid, with a red border, an icon and a message,<sup>16</sup> and keeps warning for a condition that might not be an error but can cause problems.<sup>17</sup>
+**Parent:** [Condition](condition.md)
 
-In code, the word is often invalid. WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has `aria-invalid`.<sup>18</sup> CSS, the language that styles web pages, has `:user-invalid`, which waits until the person has interacted with the field.<sup>19</sup>
+**Also called:**
 
-The words can mean something else on another component. A field moves to `success` by itself, after a check. A green "success" label is a [variation](variation.md), a style that someone chose when they made the page, and it stays that way. Ask whether the component changes between the values, or a person picks one.
+* Error state: the word in [Carbon](https://carbondesignsystem.com/components/text-input/usage/), by IBM, for a field with an invalid input
+* `aria-invalid`: the name in [WAI-ARIA](https://www.w3.org/TR/wai-aria-1.2/#aria-invalid), the W3C specification for describing controls to software such as screen readers
+* `:user-invalid`: the name in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid), the code that styles web pages, for a field that a person has used and whose value is not valid
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Token name](../design-tokens/token-name.md) · [Variation](variation.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To design a field that failed its check: what is easy to forget? (5)</summary>
+
+* [Accessibility](accessibility.md): whether people with disabilities can use what you make. WCAG 2.2 requires that the error is described in text (Level A), so a red border is not enough
+* [Component anatomy](component-anatomy.md): the parts inside a component. The error message is one of them, so plan a place for it although it is not always showing
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. People point at a field that failed its check, and type in it, so it needs those looks too
+* [Selection state](selection-state.md): a choice that stays. A select menu can fail its check while its list is open
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. The red of the border can have another value there
+
+</details>
+
+<details>
+
+<summary>To name and build a validation state: what did the check find, and who says so? (4)</summary>
+
+* [Component](../component.md): a part you reuse, such as a text field. The field starts out fine, and an answer from the browser or the server can change how it looks
+* [Design system](../design-system.md): can settle once, for every form, what each result looks like and where the message goes
+* [Token name](../design-tokens/token-name.md): how design and code ask for a token. `invalid` and `hover` can each have a place in it, so one name can say that both are true
+* [Variation](variation.md): a look that somebody picks when they make the page. A green "success" label can be one, and `success` on a field arrives after a check
+
+</details>
+
+<details>
+
+<summary>Backlinks: 9 pages that link to Validation state</summary>
+
+**Design systems (9):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Variation](variation.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Client-side form validation (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation)
 * Foundations: [Error message (GOV.UK Design System)](https://design-system.service.gov.uk/components/error-message/)
 
-### Sources
+## Cited sources
 
 1. "By default, invalid fields block forms from being submitted." - Forms, React Aria (Adobe) [https://react-spectrum.adobe.com/react-aria/forms.html](https://react-spectrum.adobe.com/react-aria/forms.html)
 2. "Validation done in the browser is called client-side validation, while validation done on the server is called server-side validation." - Client-side form validation, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation)
@@ -132,7 +163,3 @@ The words can mean something else on another component. A field moves to `succes
 13. "Only show error validation messages or stylings after a user has interacted with a particular field." - Text input, U.S. Web Design System (advice) [https://designsystem.digital.gov/components/text-input/](https://designsystem.digital.gov/components/text-input/)
 14. "In the error message explain what went wrong and how to fix it." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
 15. "Do not clear any form fields when showing the Error message component." - Error message, GOV.UK Design System (advice) [https://design-system.service.gov.uk/components/error-message/](https://design-system.service.gov.uk/components/error-message/)
-16. "Error states have three visual indicators to signify invalid content: a red border, an error icon indicator, and an error message." - Text input usage, IBM Carbon Design System [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
-17. "The condition might not be an error but can cause problems if not resolved." - Text input usage, IBM Carbon Design System, on the warning state [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
-18. "Indicates the entered value does not conform to the format expected by the application." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-invalid [https://www.w3.org/TR/wai-aria-1.2/#aria-invalid](https://www.w3.org/TR/wai-aria-1.2/#aria-invalid)
-19. "The :user-invalid CSS pseudo-class represents any validated form element whose value isn't valid based on their validation constraints, after the user has interacted with it." - :user-invalid, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid)

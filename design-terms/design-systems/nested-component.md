@@ -25,7 +25,7 @@ child_of: component
 contrasts_with:
   - child-component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -76,19 +76,57 @@ Before you nest a component many times in Figma, try checking what is inside it.
 
 ***
 
-### Also called
+## References
 
-Figma: nested instance, because what you place inside is an [instance](instance.md), a linked copy. There it means an instance inside another component, so a child component placed this way is a nested instance too. You can "expose" a nested instance, which shows its properties together with the properties of the component around it.<sup>7</sup>
+**Parent:** [Component](../component.md)
+
+**Also called:**
+
+* Nested instance: the name in [Figma](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties), for a linked copy that sits inside another component
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Variant](variant.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To say what a piece is: is it nested, or a child? (3)</summary>
+
+* [Child component](child-component.md): made only to go inside one parent. A nested component also works on its own, like a close button
+* [Composed component](composed-component.md): built from other parts. A button is nested only while it sits inside one
+* [Parent component](parent-component.md): holds other things and sets rules for them, such as the space around a nested button. The button can keep its own styling
+
+</details>
+
+<details>
+
+<summary>To change a nested component: where do you make the change? (2)</summary>
+
+* [Instance](instance.md): a linked copy. In Figma, that is what you place inside, so you change the original button and the places where it is nested can follow
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. You can set it on each nested button, so in a number field the plus can be disabled while the minus works
+
+</details>
+
+<details>
+
+<summary>Before you nest a component many times: what do you save, and what does it cost? (2)</summary>
+
+* [Design system](../design-system.md): has fewer pieces to look after when one close button is used in a window and in a search box
+* [Variant](variant.md): one version of a component. In Figma, a small button in a table row brings all of its variants into the file, so a button with fewer of them may be a better choice
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Nested component</summary>
+
+**Design systems (7):** [Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Variant](variant.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Explore component properties: expose nested instances (Figma Learn)](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
 
-### Sources
+## Cited sources
 
 1. "When you add an instance with variants to a file, Figma will import every variant in that component set." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
 2. "Slots, a type of component property, are flexible areas placed inside main components that let you freely add, resize, and arrange content within an instance without having to detach it." - Create and use slots to build flexible components in Figma Design, Figma Learn [https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma](https://help.figma.com/hc/en-us/articles/38231200344599-Use-slots-to-build-flexible-components-in-Figma)
@@ -96,4 +134,3 @@ Figma: nested instance, because what you place inside is an [instance](instance.
 4. "You can use the `<ng-content>` element as a placeholder to mark where content should go" - Content projection with ng-content, Angular documentation [https://angular.dev/guide/components/content-projection](https://angular.dev/guide/components/content-projection)
 5. "When asChild is set to true, Radix will not render a default DOM element, instead cloning the part's child and passing it the props and behavior required to make it functional." - Composition, Radix Primitives documentation [https://www.radix-ui.com/primitives/docs/guides/composition](https://www.radix-ui.com/primitives/docs/guides/composition)
 6. "Beyond simple nested yet generic components like a Button or Icon or Image, subcomponents are more specific" - Subcomponents, Nathan Curtis [https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a](https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a)
-7. "Expose specific nested instances to reveal their component properties alongside those of the top-level instance." - Explore component properties, Figma Learn [https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
