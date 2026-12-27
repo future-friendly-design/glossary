@@ -145,10 +145,10 @@ To try this in your own system, start here.
 
 <summary>To set text that people can read: what may they change themselves? (4)</summary>
 
-* [Line height](../typography/line-height.md): how much space each line takes up. Some readers raise it to 1.5 times the font size, and then no text may be cut off or lost (WCAG 2.2, Level AA)
+* [Line height](../typography/line-height.md): how much space each line takes up. Some readers raise it to 1.5 times the font size, and add space between paragraphs, words and characters as well. Test all four together, because nothing may be lost (WCAG 2.2, Level AA)
 * [Measure](../typography/measure.md): how long a line of text is. At WCAG 2.2's strictest level, AAA, readers must be able to get lines of 80 characters or fewer, or 40 in Chinese, Japanese and Korean. The browser may already let them
-* [Readability](../typography/readability.md): how comfortably somebody can read a longer text. Setting the line height to 1.5 yourself is not enough, because a box that cannot grow can still cut off a reader's text
-* [Spacing](../design-tokens/spacing.md): the empty space around things and between them. More of it does not help when a box has a fixed height, because larger text can still be cut off
+* [Readability](../typography/readability.md): how comfortably somebody can read a longer text. A line height of 1.5 in your design does not meet the requirement by itself. It is about what happens to the text when a reader changes the spacing
+* [Spacing](../design-tokens/spacing.md): the empty space around things and between them. Readers can enlarge text to 200 percent, and nothing may be lost (WCAG 2.2, Level AA, with exceptions). That is easier when the space and the box grow with the text
 
 </details>
 
@@ -156,7 +156,7 @@ To try this in your own system, start here.
 
 <summary>To fit small screens and fingers: how close and how small is too much? (2)</summary>
 
-* [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. Somebody who zooms in on a laptop can get the small layout, and that layout has to work at 320 CSS pixels wide with no sideways scrolling (WCAG 2.2, Level AA, with exceptions)
+* [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. Somebody who zooms in on a laptop can get the small layout. A page that scrolls up and down has to work at 320 CSS pixels wide with no sideways scrolling (WCAG 2.2, Level AA, with exceptions)
 * [Density](../design-tokens/density.md): how tight or roomy the spacing is. Each area people tap needs 24 by 24 CSS pixels, or enough room around it, and a tight layout has less of both (WCAG 2.2, Level AA, with exceptions)
 
 </details>

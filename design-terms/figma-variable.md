@@ -144,9 +144,10 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To type in a number: what will Figma do with it? (2)</summary>
+<summary>To type in a number: what will Figma do with it? (3)</summary>
 
-* [Letter spacing](typography/letter-spacing.md): the space between the characters in a text. Figma reads a number variable there as pixels and not as a percentage, so a value meant as a percentage comes out wrong
+* [Letter spacing](typography/letter-spacing.md): the adjustment of the space between the characters in a text. Figma reads a number variable there as pixels and not as a percentage, so a value meant as a percentage comes out wrong
+* [Line height](typography/line-height.md): how much space each line takes up. A value with no unit, such as 1.5, can arrive in Figma as 1.5 pixels, so look at it after a tool has sent it
 * [Text style](design-systems/text-style.md): a saved set of text settings. A number you type there stays the same in every mode, and a variable can change
 
 </details>

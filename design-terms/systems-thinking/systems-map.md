@@ -115,7 +115,7 @@ A map can also be tidy, with rows and columns, or a list in a text file. The rig
 
 <summary>To use a map: which question can it answer? (3)</summary>
 
-* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. A map can show what uses a name, but not everything that does
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. A map can miss something that uses the name, so ask the developers too
 * [Design system](../design-system.md): is spread over design files, code and people's heads. A map can show in one picture where a blue comes from and what uses it
 * [Scaling](scaling.md): doing more without the same amount of extra work. Before you add a brand, the map can show which parts the brand will reach
 
