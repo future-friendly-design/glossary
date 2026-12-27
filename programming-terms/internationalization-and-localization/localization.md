@@ -14,7 +14,7 @@ related:
   - text-expansion
   - collation
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,11 +54,11 @@ A language and a place come with habits that readers there expect a product to f
 | Pictures and icons | An image or icon can be misread, or give offence, in another culture<sup>11</sup> |
 | Money and typing | The currency can change, and so can the [keyboard layout](keyboard-layout.md), the setting that decides which character each key gives<sup>12</sup> |
 
-Nobody has to work these conventions out again for each product. Many of them are gathered in [CLDR](cldr.md), a shared collection of language and regional information that operating systems and programs read.<sup>13</sup> It is built by contributors, and a person can sign up to supply and check the information for their own language.<sup>14</sup>
+Nobody has to work these conventions out again for each product. Many of them are gathered in [CLDR](cldr.md), a shared collection of language and regional information that operating systems and programs read.<sup>13</sup> It is built by contributors, and a person can sign up to supply and check the information for their own language.<sup>14</sup> So a language community does not have to wait for a company to describe its conventions. It can describe them itself.<sup>15</sup>
 
-For a [design system](../../design-terms/design-system.md), localization is where earlier decisions are tested. A localizer can change the words. A localizer usually cannot make a button wider, turn a sentence around that was glued together from pieces, or move an icon to the other side of its label, because those things were fixed when the [component](../../design-terms/component.md) was designed and built. How easy a product is to localize depends on the internationalization done before it.<sup>15</sup>
+For a [design system](../../design-terms/design-system.md), localization is where earlier decisions are tested. A localizer can change the words. A localizer usually cannot make a button wider, turn a sentence around that was glued together from pieces, or move an icon to the other side of its label, because those things were fixed when the [component](../../design-terms/component.md) was designed and built. How easy a product is to localize depends on the internationalization done before it.<sup>16</sup>
 
-That gives designers two jobs here, even though they are not the ones translating. The first is to build components that can take what a localizer hands back: longer and shorter text (see [text expansion](text-expansion.md)), taller text, text in the other direction. The second is to hand over text that can be translated well. Keep each message whole, because when a sentence is split into pieces a translator may not be able to tell where a message begins and ends.<sup>16</sup>
+That gives designers two jobs here, even though they are not the ones translating. The first is to build components that can take what a localizer hands back: longer and shorter text (see [text expansion](text-expansion.md)), taller text, text in the other direction. The second is to hand over text that can be translated well. Keep each message whole, because when a sentence is split into pieces a translator may not be able to tell where a message begins and ends.<sup>17</sup>
 
 ***
 
@@ -148,5 +148,6 @@ That gives designers two jobs here, even though they are not the ones translatin
 12. Localization "can entail customization related to: Numeric, date and time formats Use of currency Keyboard layout and usage" (the first items of a bulleted list) - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
 13. "supplies key information and structures critical for programs and operating systems around the world to ensure that they feel natural, no matter which language users speak or where they live" - Unicode CLDR Project [https://cldr.unicode.org/](https://cldr.unicode.org/)
 14. "Contribute as an individual (vetter) for your language by setting up an account" - Unicode CLDR Project [https://cldr.unicode.org/](https://cldr.unicode.org/)
-15. "Internationalization significantly affects the ease of the product's localization" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
-16. "there is also a risk that the translator struggles to identify the beginning and end of such messages, especially if the strings are not supplied to the translator together and in order" - Working with Composite Messages, W3C Internationalization [https://www.w3.org/International/articles/composite-messages/](https://www.w3.org/International/articles/composite-messages/)
+15. "Other entities may apply to be recognized as a CLDR Organization." The examples include "Tribal governments" and "NGOs" - CLDR Organization, Unicode CLDR Project [https://cldr.unicode.org/index/survey-tool/cldr-organization](https://cldr.unicode.org/index/survey-tool/cldr-organization)
+16. "Internationalization significantly affects the ease of the product's localization" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
+17. "there is also a risk that the translator struggles to identify the beginning and end of such messages, especially if the strings are not supplied to the translator together and in order" - Working with Composite Messages, W3C Internationalization [https://www.w3.org/International/articles/composite-messages/](https://www.w3.org/International/articles/composite-messages/)
