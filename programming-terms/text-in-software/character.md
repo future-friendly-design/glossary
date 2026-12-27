@@ -70,7 +70,7 @@ This matters in search indexing and when your design system has form inputs with
 
 <summary>To set a limit or a counter: what does the software count? (6)</summary>
 
-* [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. Software may count it separately, so a name can use up a limit sooner than its owner expects
+* [Combining mark](combining-mark.md): a character that attaches to a character before it, such as an accent. Software may count it separately, so a name can use up a limit sooner than its owner expects
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that a counter in a form counts what a reader counts, so that every form gives the same answer
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Names can be longer in one than in another, so try a limit with real names in each

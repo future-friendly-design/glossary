@@ -23,7 +23,7 @@ Each row is a different answer to the question "how many characters is this?", u
 | [Glyph](../fonts/glyph.md)                  | the shape a font holds                      | one glyph, or two placed together    |
 | [Character encoding](character-encoding.md) | the rule for storing it as bytes            | in UTF-8, two bytes, or three        |
 
-The gap between the rows widens in scripts that combine symbols and marks. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader counting on their fingers will disagree.
+The gap between the rows widens in scripts that often combine symbols and marks. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader counting on their fingers will disagree.
 
 ***
 
@@ -56,7 +56,7 @@ A code point is a number, not a file. An encoding is the rule that turns those n
 
 #### Characters that combine
 
-Some characters attach to the one before them instead of standing on their own, which is one way to store an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), a vowel mark, or an enclosing shape. An accented letter such as `é` can be stored either as one character or as a base plus a mark, and normalization is what makes those two forms compare as equal.
+Some characters attach to a character before them instead of standing on their own, which is one way to store an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), a vowel mark, or an enclosing shape. An accented letter such as `é` can be stored either as one character or as a base plus a mark, and normalization is what makes those two forms compare as equal.
 
 * [Combining mark](combining-mark.md)
 * [Enclosing mark](enclosing-mark.md)

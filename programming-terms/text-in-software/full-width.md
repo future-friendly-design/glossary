@@ -42,7 +42,7 @@ A full-width character fills one full square cell, the same width as a typical C
 
 ### Why it matters in design systems
 
-Chinese<sup>2</sup> and Japanese<sup>3</sup> text is traditionally set on a grid: each character sits in its own square cell, and the cells line up down the column and across the line. A full-width [character](character.md) fills the cell, which in typographic terms is one em, the full width of the type size; a half-width character takes about half of it.<sup>4</sup> The two names come from older East Asian encodings, where a character took up one cell on the screen or two.<sup>5</sup> Latin letters and digits mixed into that text can be full-width or half-width. In horizontal Japanese text, letters usually keep the different widths of an ordinary font,<sup>6</sup> so the characters after them may no longer line up with the grid.
+Chinese<sup>2</sup> and Japanese<sup>3</sup> text is traditionally set on a grid: each character sits in its own square cell, and the cells line up down the column and across the line. A full-width [character](character.md) fills the cell, which in typographic terms is one em, the full width of the type size; a half-width character takes about half of it.<sup>4</sup> The two names come from older East Asian encodings, where a half-width character took up one narrow column on the screen, and a full-width one took up two.<sup>5</sup> Latin letters and digits mixed into that text can be full-width or half-width. In horizontal Japanese text, letters usually keep the different widths of an ordinary font,<sup>6</sup> so the characters after them may no longer line up with the grid.
 
 [Unicode](unicode.md) includes a Halfwidth and Fullwidth Forms block (U+FF00 to U+FFEF) that holds full-width Latin letters, digits, and punctuation, plus half-width Katakana and half-width Hangul, the Korean [script](../../language-terms/writing-systems-and-scripts/script.md).<sup>7</sup> Those exist mainly so that text from older character lists, the ones that predate Unicode, could be converted into Unicode and back without losing anything.<sup>8</sup>
 
@@ -57,7 +57,7 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 ### In practice
 
 * **CSS and [OpenType](../fonts/opentype.md):** `font-variant-east-asian: full-width` asks the font for its full-width shapes, and the text stays made of ordinary [code points](code-point.md). In the font, the wide shapes are the [OpenType feature](../fonts/opentype-features.md) `fwid`, and the half-width ones are `hwid`. See [font-variant-east-asian (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-east-asian).
-* **Compare and search with a normalized copy:** the NFKC form of [normalization](normalization.md) turns `Ａ` into `A`, so a search for one finds the other. Save the text as the person typed it, because NFKC also turns the Chinese comma `，` into an ordinary `,`.
+* **Search with a normalized copy:** the NFKC form of [normalization](normalization.md) turns `Ａ` into `A`, so a search for one finds the other. Save the text as the person typed it, because NFKC also turns the Chinese comma `，` into an ordinary `,`.
 * **Ask people who read the [language](../../language-terms/linguistics/language.md)** where they expect full-width or half-width digits and punctuation, and do not take the answer for Japanese as the answer for Chinese or Korean.
 
 ***
