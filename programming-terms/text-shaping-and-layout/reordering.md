@@ -111,7 +111,7 @@ Retyping text to make it look right. If a mark is on the wrong side, the stored 
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. The instructions in a Devanagari font expect glyphs that software has already put in order
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. A vowel mark that appears before its consonant can be correct, so ask a reader before you change anything
 * [OpenType](../fonts/opentype.md): the most widely used format for font files. For Devanagari, a font in this format is not meant to do the reordering
-* [Shaping engine](shaping-engine.md): the software that does the reordering, by rules for each script. A mark on the wrong side usually means that a tool did not do it
+* [Shaping engine](shaping-engine.md): the software that does the reordering, by its own rules for the scripts that need it. A mark on the wrong side usually means that a tool did not do it
 
 </details>
 
