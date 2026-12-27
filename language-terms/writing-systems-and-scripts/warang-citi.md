@@ -20,7 +20,7 @@ related:
   - endangered-language
 child_of: alphabet
 status: voice-passed
-updated: 2026-07-08T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -144,8 +144,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
 
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. An uppercase setting can swap the small letters of Warang Citi for capitals when the text is shown, so a word that looked right can turn into boxes if the font has no capitals. Try the setting on a real Ho word, and ask somebody who reads Ho whether the result is what they expect
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Warang Citi conjunct is made with an extra character that nobody sees, so the text can hold more characters than a reader counts
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Warang Citi needs only a little, so ordinary words can look right while a conjunct is wrong
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Warang Citi the vowels are letters in the line, so none has to move to the other side of a consonant
