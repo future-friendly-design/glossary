@@ -67,8 +67,8 @@ When somebody has written the text, and the picker, the language tag and the fon
 | Do | Don't |
 | --- | --- |
 | Give a creole its own language tag, such as `ht` for Haitian Creole. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires the main language of a page to be in the code at Level A,<sup>19</sup> and the language of each passage at Level AA, with a few exceptions such as proper names.<sup>20</sup> | Label Haitian Creole as French. A screen reader, software that reads a page aloud, uses the label to load its pronunciation rules,<sup>21</sup> so it may read Haitian Creole as if it were French. |
-| List a creole under the name its speakers use. This is advice. | Put it under another language in the picker, as if it were a version of that language. |
-| Use the official spelling of the creole where there is one, and ask speakers to review it. This is advice. | Make up spellings from the rules of its lexifier. |
+| List a creole under the name its speakers use. | Put it under another language in the picker, as if it were a version of that language. |
+| Use the official spelling of the creole where there is one, and ask speakers to review it. | Make up spellings from the rules of its lexifier. |
 
 ### Common mistake
 

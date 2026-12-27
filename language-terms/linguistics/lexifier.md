@@ -54,8 +54,6 @@ The shared words also hide what is different. A pidgin or a creole can have its 
 
 ### Do and don't
 
-This table is advice, not a requirement from a standard.
-
 | Do | Don't |
 | --- | --- |
 | Ask speakers of the pidgin or creole which language they would like to see when theirs is missing. | Assume it is the lexifier, the language that most of the words came from. |

@@ -59,8 +59,6 @@ L1 speakers also affect the wording. They have known the language since childhoo
 
 ### Do and don't
 
-This table is advice, not a requirement from a standard.
-
 | Do | Don't |
 | --- | --- |
 | Write down whether a number counts L1 speakers (first language), L2 speakers (a language learned later) or both, with its source and its year. Keep that note in your [documentation](../../design-terms/design-systems/documentation.md). | Quote a "number of speakers" on its own, or compare two numbers that count different people. |

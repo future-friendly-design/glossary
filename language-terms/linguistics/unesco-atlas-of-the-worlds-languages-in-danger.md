@@ -57,8 +57,6 @@ The Atlas can tell you other names for an [endangered language](endangered-langu
 
 ### Do and don't
 
-This table is advice, not a requirement from a standard.
-
 | Do | Don't |
 | --- | --- |
 | Look for a newer source than the UNESCO Atlas as well. [Glottolog](glottolog.md) is free, and it includes the Atlas among the sources for its own status labels.<sup>6</sup> [Ethnologue](ethnologue.md) is another catalogue. | Rely on one catalogue for a decision about a community's language. |

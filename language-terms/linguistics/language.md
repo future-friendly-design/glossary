@@ -69,23 +69,21 @@ Supporting several languages is not as simple as choosing a new [typeface](../..
 | The language picker | Serbian can appear twice, once for Cyrillic and once for Latin.<sup>10</sup> | [Autonym](autonym.md), [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) |
 | Sound and video | A [sign language](sign-language.md), or a language that is not usually written, may need video or audio in place of text. | [Accessibility](../../design-terms/design-systems/accessibility.md) |
 
-The rows are connected too. A new language can bring a new script, and the script may need another font. If the text in that font is taller, the line height may have to grow, and with it each component that holds the text. So one more language can change the values of several tokens.
-
 The work that prepares a product for all of this is called [internationalization](../../programming-terms/internationalization-and-localization/internationalization.md), and that page explains how to do it. To see what one language needs, follow the steps in [Trace a language's requirements](#trace-a-languages-requirements).
 
 #### One language, several regions
 
-The same language can change from one place to another. A code such as `fr-CA` names the language first and the region second.
+The same language can change from one place to another: the words, the dates, the numbers and the prices. A code such as `fr-CA` names the language first and the region second. Sometimes the script changes too. Punjabi is written in the Gurmukhi script in India, from left to right, and in a form of the [Arabic script](../writing-systems-and-scripts/arabic-script.md) in Pakistan, from right to left.<sup>11</sup>
+
+The dates in this table are what software shows by default, and people in one place do not all write dates the same way.
 
 | Code | Short date for December 26, 2026 | A word that changes |
 | --- | --- | --- |
-| `fr-CA`, French in Canada | 2026-12-26<sup>11</sup> | "fin de semaine", though "week-end" is used too<sup>12</sup> |
-| `fr-FR`, French in France | 26/12/2026<sup>13</sup> | "week-end"<sup>14</sup> |
-| `en-CA`, English in Canada | 2026-12-26<sup>15</sup> | "colour"<sup>16</sup> |
-| `en-GB`, English in the United Kingdom | 26/12/2026<sup>17</sup> | "colour"<sup>18</sup> |
-| `en-US`, English in the United States | 12/26/26<sup>19</sup> | "color" |
-
-These dates are what software shows by default, and people in one place do not all write the same way. A region changes the words inside components, and the dates, numbers and prices they show. When both regions use the same script, the fonts and the layout can usually stay. That is not always so: Punjabi is written in the Gurmukhi script in India, from left to right, and in a form of the [Arabic script](../writing-systems-and-scripts/arabic-script.md) in Pakistan, from right to left.<sup>20</sup>
+| `fr-CA`, French in Canada | 2026-12-26<sup>12</sup> | "fin de semaine", though "week-end" is used too<sup>13</sup> |
+| `fr-FR`, French in France | 26/12/2026<sup>14</sup> | "week-end"<sup>15</sup> |
+| `en-CA`, English in Canada | 2026-12-26<sup>16</sup> | "colour"<sup>17</sup> |
+| `en-GB`, English in the United Kingdom | 26/12/2026<sup>18</sup> | "colour"<sup>19</sup> |
+| `en-US`, English in the United States | 12/26/26<sup>20</sup> | "color" |
 
 ### Do and don't
 
@@ -97,8 +95,6 @@ These dates are what software shows by default, and people in one place do not a
 | Store the language, the script and the region separately, because each can change without the others. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), such as `sr-Cyrl` for Serbian in Cyrillic, can hold all three. Use codes from [ISO 639-3](iso-639-3.md) when a language has no two-letter code. | Use a language's name as its ID. The same name is sometimes used for different languages.<sup>21</sup> |
 | Let people choose their language and their region in two separate settings. | Choose a language for them from the country they are in, or use a flag for it. A flag represents a country.<sup>22</sup> |
 | Say in the code which language each page is in. The accessibility standard WCAG 2.2 requires this at Level A.<sup>23</sup> It also requires it for a passage in another language, at Level AA.<sup>24</sup> | Leave a screen reader, software that reads a page aloud, to guess the language. |
-
-The WCAG row is a requirement. The other rows are advice.
 
 ### Common mistake
 
@@ -367,16 +363,16 @@ Some languages are the example on another page:
 8. "The Arabic script is used for writing the Arabic language and has been extended to represent a number of other languages, such as Persian, Urdu, Pashto, Sindhi, and Uyghur" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
 9. "Collation varies according to language and culture: Germans, French and Swedes sort the same characters differently" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
 10. "Script names may thus be used to disambiguate the written forms of languages, such as when listing in a menu." - Script Names, Unicode CLDR [https://cldr.unicode.org/translation/displaynames/script-names](https://cldr.unicode.org/translation/displaynames/script-names)
-11. "y-MM-dd" - Short date pattern, Canadian French (`fr_CA.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/fr_CA.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/fr_CA.xml)
-12. "Terme privilégié : fin de semaine n. f. Québec/Canada" - fin de semaine, Office québécois de la langue française [https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine)
-13. "dd/MM/y" - Short date pattern, French (`fr.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml)
-14. "En français européen, l'emprunt intégral à l'anglais week-end est accepté, et son usage est généralisé depuis le début des années 1920" - fin de semaine, Office québécois de la langue française [https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine)
-15. "y-MM-dd" - Short date pattern, Canadian English (`en_CA.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/en_CA.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/en_CA.xml)
-16. "Canadian style is -our not -or" - Spelling, Editorial Style Guide, Saint Mary's University, Halifax [https://www.smu.ca/styleguide/spelling/](https://www.smu.ca/styleguide/spelling/)
-17. "dd/MM/y" - Short date pattern, world English, which `en_GB.xml` follows (`en_001.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/en_001.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/en_001.xml)
-18. "UK (US color)" - Cambridge Dictionary: colour [https://dictionary.cambridge.org/dictionary/english/colour](https://dictionary.cambridge.org/dictionary/english/colour)
-19. "M/d/yy" - Short date pattern, American English (`en.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/en.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/en.xml)
-20. "The Gurmukhi script ( ਗੁਰਮੁਖੀ ) is used in the Punjab in India, where it is the official script of the Punjabi language." ... "Muslim speakers of Punjabi in Pakistan use a Persian version of the Arabic script (called shahmukhi)." ... "Gurmukhi script runs left to right in horizontal lines." - Gurmukhi/Punjabi Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/guru/pa.html](https://r12a.github.io/scripts/guru/pa.html)
+11. "The Gurmukhi script ( ਗੁਰਮੁਖੀ ) is used in the Punjab in India, where it is the official script of the Punjabi language." ... "Muslim speakers of Punjabi in Pakistan use a Persian version of the Arabic script (called shahmukhi)." ... "Gurmukhi script runs left to right in horizontal lines." - Gurmukhi/Punjabi Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/guru/pa.html](https://r12a.github.io/scripts/guru/pa.html)
+12. "y-MM-dd" - Short date pattern, Canadian French (`fr_CA.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/fr_CA.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/fr_CA.xml)
+13. "Terme privilégié : fin de semaine n. f. Québec/Canada" - fin de semaine, Office québécois de la langue française [https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine)
+14. "dd/MM/y" - Short date pattern, French (`fr.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml)
+15. "En français européen, l'emprunt intégral à l'anglais week-end est accepté, et son usage est généralisé depuis le début des années 1920" - fin de semaine, Office québécois de la langue française [https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8361442/fin-de-semaine)
+16. "y-MM-dd" - Short date pattern, Canadian English (`en_CA.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/en_CA.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/en_CA.xml)
+17. "Canadian style is -our not -or" - Spelling, Editorial Style Guide, Saint Mary's University, Halifax [https://www.smu.ca/styleguide/spelling/](https://www.smu.ca/styleguide/spelling/)
+18. "dd/MM/y" - Short date pattern, world English, which `en_GB.xml` follows (`en_001.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/en_001.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/en_001.xml)
+19. "UK (US color)" - Cambridge Dictionary: colour [https://dictionary.cambridge.org/dictionary/english/colour](https://dictionary.cambridge.org/dictionary/english/colour)
+20. "M/d/yy" - Short date pattern, American English (`en.xml`), Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/en.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/en.xml)
 21. "There are many other cases where the same name is used for different languages" - Picking the Right Language Identifier, Unicode CLDR [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
 22. "Flags represent countries, not languages." - Indicating the language of a link destination, W3C [https://www.w3.org/International/questions/qa-link-lang](https://www.w3.org/International/questions/qa-link-lang)
 23. "The default human language of each web page can be programmatically determined." - Success Criterion 3.1.1 Language of Page (Level A), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#language-of-page](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#language-of-page)

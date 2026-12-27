@@ -58,8 +58,6 @@ Behind the name, software needs a code. A [language tag](../../programming-terms
 
 ### Do and don't
 
-This table is advice, not a requirement from a standard.
-
 | Do | Don't |
 | --- | --- |
 | Ask speakers of the pidgin which name to show in the picker. A survey in 2013 recorded two names that speakers of Nigerian Pidgin use, "Broken" and "Pidgin".<sup>14</sup> | Take the name from a data file or a textbook without asking. |
