@@ -22,7 +22,7 @@ related:
   - parent-component
 child_of: component-anatomy
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -79,24 +79,57 @@ Try it with one component of your own. Write down every element you can find, al
 
 ***
 
-### Also called
+## References
 
-Figma: layer. A design in Figma is usually a combination of shapes, text and other layers.<sup>5</sup> The container is most often a frame, and the drawn shape in an icon is a vector.
+**Parent:** [Component anatomy](component-anatomy.md)
 
-In HTML, the code that gives a web page its structure, the word is element, such as a paragraph or a button. The two don't match one to one. Something that takes three layers in a design tool can be one element in code.
+**Also called:**
+
+* Layer: the word in [Figma](https://help.figma.com/hc/en-us/articles/26584819173271-Layers-101-Get-started-with-layers), a design tool
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component property](component-property.md) · [Composed component](composed-component.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Line height](../typography/line-height.md) · [Parent component](parent-component.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Wrapper](wrapper.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To style an element: what can it take? (5)</summary>
+
+* [Component property](component-property.md): a choice people can make on a component, such as its size. A design property, such as a background colour, belongs to one element
+* [Design token](../design-token.md): a design decision written down with a name. A token for round corners works on a container and not on text
+* [Font](../../programming-terms/fonts/font.md): a file that holds the shapes of letters and other symbols. Text needs one, and a container or a shape does not
+* [Line height](../typography/line-height.md): how much space each line of text takes up. In a design file, you set it on the text. In code, the text can get it from its container
+* [Wrapper](wrapper.md): a container that is there only for spacing and alignment, so it usually has no background or border
+
+</details>
+
+<details>
+
+<summary>To find every element: what sits inside what? (3)</summary>
+
+* [Child component](child-component.md): a component made only to go inside one parent. An element inside a container is also called a child, even when it is just a word or a shape
+* [Component](../component.md): a reusable piece that is made of elements. Inside a bigger component, the whole piece can count as one element
+* [Parent component](parent-component.md): holds other things. An icon's shape often has a parent you cannot see. If you colour that one, you may get a coloured square
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Design element</summary>
+
+**Design systems (5):** [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component property](component-property.md) · [Parent component](parent-component.md) · [Wrapper](wrapper.md)
+
+**Writing systems & script terms (2):** [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Layers 101: Get started with layers (Figma Learn)](https://help.figma.com/hc/en-us/articles/26584819173271-Layers-101-Get-started-with-layers)
 
-### Sources
+## Cited sources
 
 1. "Subframe has four elements that form the foundation of all designs:" - Elements, Subframe documentation [https://docs.subframe.com/design/elements](https://docs.subframe.com/design/elements)
 2. "The first part of the token name references the general UI element the color is being applied to, like background, text, or border." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
 3. "These atoms include basic HTML elements like form labels, inputs, buttons, and others that can’t be broken down any further without ceasing to be functional." - Atomic Design, chapter 2, Brad Frost [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
 4. "we’ll introduce you to the elements of visual design: line, shape, negative/white space, volume, value, colour and texture." - Visual Design, Interaction Design Foundation [https://ixdf.org/literature/topics/visual-design](https://ixdf.org/literature/topics/visual-design)
-5. "You’ll usually create designs from a combination of shapes, text, and other layers." - Layers 101: Get started with layers, Figma Learn [https://help.figma.com/hc/en-us/articles/26584819173271-Layers-101-Get-started-with-layers](https://help.figma.com/hc/en-us/articles/26584819173271-Layers-101-Get-started-with-layers)

@@ -24,7 +24,7 @@ child_of: condition
 contrasts_with:
   - interaction-state
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -94,31 +94,51 @@ One word, such as `selected`, can work for all of these too. If that suits your 
 
 ***
 
-### Also called
+## References
 
-Many people say selected state. Developers may not use one word for all of these, because WAI-ARIA, the W3C specification for describing controls to assistive technologies such as screen readers, has a separate attribute, a setting written in the code, for each meaning:
+**Parent:** [Condition](condition.md)
 
-| Attribute | What it is for |
-| --- | --- |
-| `aria-checked` | Checkboxes, radio buttons and similar controls<sup>14</sup> |
-| `aria-pressed` | Toggle buttons<sup>15</sup> |
-| `aria-current` | The current item in a set, such as the page you are on<sup>16</sup> |
-| `aria-selected` | The tab that is showing, in a set of tabs, and the selected state of various other controls<sup>17</sup> |
-| `aria-expanded` | Whether a group is expanded or collapsed<sup>18</sup> |
+**Also called:**
 
-A tab can look like "the current item in a set", but the specification says that authors should not use `aria-current` in place of `aria-selected` where they mean the same thing.<sup>19</sup> So a tab uses `aria-selected`.
-
-Your design file can use other names, as long as you and your developers know which one matches which.
+* Selected state: the word in [an article by Nielsen Norman Group](https://www.nngroup.com/articles/button-states-communicate-interaction/) about buttons
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Child component](child-component.md) · [Component](../component.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Token name](../design-tokens/token-name.md) · [Validation state](validation-state.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To find every look you need: what stays on, and what can happen on top of it? (4)</summary>
+
+* [Accessibility](accessibility.md): whether people with disabilities can use what you make. WCAG 2.2 does not allow colour as the only sign (Level A), so add one such as a check mark
+* [Design system](../design-system.md): the current page in a menu and an open section are selection states too. They are easy to miss when a system has states only for hovering and pressing
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. A switch that is on still needs a look for hover, for being held down and for when it cannot be used
+* [Validation state](validation-state.md): the result of a check. A select menu can be open and have failed its check at the same time
+
+</details>
+
+<details>
+
+<summary>To name and build a selection state: what does "on" mean here? (4)</summary>
+
+* [Child component](child-component.md): a part made only for one parent. In a list of answers, the choice belongs to one answer and not to the whole list
+* [Component](../component.md): a part you reuse. A checkbox can be `checked` and a tab `current`, so the word can say what the choice means on that component
+* [CSS](../../programming-terms/css.md): the code that styles web pages. There `:active` means that something is being pressed, and not that it is the tab you are on
+* [Token name](../design-tokens/token-name.md): how design and code ask for a token. The choice can have a place in it, such as `checked` before `hover`
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Selection state</summary>
+
+**Design systems (7):** [Accessibility](accessibility.md) · [Child component](child-component.md) · [Component](../component.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Validation state](validation-state.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [States and properties (WAI-ARIA 1.2, W3C)](https://www.w3.org/TR/wai-aria-1.2/#state_prop_def)
 
-### Sources
+## Cited sources
 
 1. "Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element." - Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, Success Criterion 1.4.1 Use of Color (a requirement, Level A) [https://www.w3.org/TR/WCAG22/#use-of-color](https://www.w3.org/TR/WCAG22/#use-of-color)
 2. "non-text indicators such as the check in a checkbox, or an arrow graphic indicating a menu is selected or open must have sufficient contrast to the adjacent colors." and "does not apply to inactive user interface components" - Understanding Success Criterion 1.4.11: Non-text Contrast, W3C, explaining a Level AA requirement [https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
@@ -133,9 +153,3 @@ Your design file can use other names, as long as you and your developers know wh
 11. "The state showing the user’s selection, usually from a list of options, a checkbox, or a setting." - States, Visa Product Design System, on selected [https://design.visa.com/base-elements/states/usage/](https://design.visa.com/base-elements/states/usage/)
 12. "The state indicating the currently selected item out of a set, menu, or list." - States, Visa Product Design System, on active [https://design.visa.com/base-elements/states/usage/](https://design.visa.com/base-elements/states/usage/)
 13. "Note that this state is not a button state, but we include it here because sometimes it is confused with the button pressed state." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
-14. "Indicates the current "checked" state of checkboxes, radio buttons, and other widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-checked [https://www.w3.org/TR/wai-aria-1.2/#aria-checked](https://www.w3.org/TR/wai-aria-1.2/#aria-checked)
-15. "Indicates the current "pressed" state of toggle buttons." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-pressed [https://www.w3.org/TR/wai-aria-1.2/#aria-pressed](https://www.w3.org/TR/wai-aria-1.2/#aria-pressed)
-16. "Indicates the element that represents the current item within a container or set of related elements." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
-17. "Indicates the current "selected" state of various widgets." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-selected [https://www.w3.org/TR/wai-aria-1.2/#aria-selected](https://www.w3.org/TR/wai-aria-1.2/#aria-selected). On tabs: "in a tablist, aria-selected is used on a tab to indicate the currently-displayed tabpanel" - aria-current [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)
-18. "Indicates whether a grouping element owned or controlled by this element is expanded or collapsed." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-expanded [https://www.w3.org/TR/wai-aria-1.2/#aria-expanded](https://www.w3.org/TR/wai-aria-1.2/#aria-expanded)
-19. "Authors SHOULD NOT use the aria-current attribute as a substitute for aria-selected in widgets where aria-selected has the same meaning." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, aria-current (a strong recommendation in the standard, not an absolute rule) [https://www.w3.org/TR/wai-aria-1.2/#aria-current](https://www.w3.org/TR/wai-aria-1.2/#aria-current)

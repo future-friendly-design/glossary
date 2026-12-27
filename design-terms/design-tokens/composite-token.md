@@ -155,13 +155,13 @@ Try it with one heading from your own system. Write down every setting it has, a
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Composite token</summary>
+<summary>Backlinks: 16 pages that link to Composite token</summary>
 
 **Design tokens (6):** [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Token group](token-group.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
 **Typography (1):** [Line height](../typography/line-height.md)
 
-**Design systems (7):** [Component](../component.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Interaction state](../design-systems/interaction-state.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
+**Design systems (6):** [Component](../component.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
 
 **Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md)
 
