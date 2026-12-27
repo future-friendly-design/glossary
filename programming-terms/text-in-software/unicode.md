@@ -5,8 +5,8 @@ aliases: []
 level: foundational
 depth: core
 summary: >-
-  Unicode is the standard that gives every character in the world's writing
-  systems a unique number.
+  Unicode is the standard that aims to give every character in the world's
+  scripts a unique number.
 related:
   - code-point
   - character-encoding
@@ -31,7 +31,7 @@ tags:
 
 ## Definition
 
-Unicode is the standard that gives every [character](character.md) in the world's writing systems a unique number.<sup>1</sup>
+Unicode is the standard that aims to give every [character](character.md) in the world's scripts a unique number.<sup>1</sup>
 
 ### Why it matters in design systems
 
@@ -114,7 +114,7 @@ Unicode is developed and maintained by the Unicode Consortium.<sup>5</sup> The p
 
 ## Cited sources
 
-1. "The Unicode Standard provides a unique number for every character, no matter what platform, device, application or language" - What is Unicode?, Unicode Consortium [https://www.unicode.org/standard/WhatIsUnicode.html](https://www.unicode.org/standard/WhatIsUnicode.html)
+1. "The Unicode Consortium provides a large, single character set that aims to include all the characters needed for any writing system in the world" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/); "The Unicode Standard provides a unique number for every character, no matter what platform, device, application or language" - What is Unicode?, Unicode Consortium [https://www.unicode.org/standard/WhatIsUnicode.html](https://www.unicode.org/standard/WhatIsUnicode.html)
 2. "Unicode provides a uniform means for storing, searching, and interchanging text in any language" - Unicode Glossary: Unicode [https://www.unicode.org/glossary/#unicode](https://www.unicode.org/glossary/#unicode)
 3. "the codespace consists of the integers from 0 to 10FFFF16, comprising 1,114,112 code points available for assigning the repertoire of abstract characters" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 4. "The Unicode Standard provides three distinct encoding forms for Unicode characters, using 8-bit, 16-bit, and 32-bit units. These are named UTF-8, UTF-16, and UTF-32" - The Unicode Standard, Version 18.0, Core Specification, Chapter 2, section 2.5 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)

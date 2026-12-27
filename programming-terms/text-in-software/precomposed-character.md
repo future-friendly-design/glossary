@@ -9,7 +9,7 @@ keywords:
   - canonical composite
 level: intermediate
 depth: core
-summary: A precomposed character is a single character that already has its accent built in, rather than a plain letter followed by a separate accent character.
+summary: A precomposed character is a single character that can also be stored as several characters.
 related:
   - combining-mark
   - normalization
@@ -34,7 +34,7 @@ tags:
 
 ## Definition
 
-A precomposed character is a single [character](character.md) that already has its accent built in, rather than a plain letter followed by a separate accent character.<sup>1</sup>
+A precomposed character is a single [character](character.md) that can also be stored as several characters.<sup>1</sup> For example, `é` is one character, and it can also be stored as a plain letter followed by a separate accent character.
 
 ### Why it matters in design systems
 
