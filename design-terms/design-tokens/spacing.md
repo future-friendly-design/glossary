@@ -32,7 +32,7 @@ related:
   - design-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -117,21 +117,78 @@ To set up your own spacing, try this.
 
 ***
 
-### Also called
+## References
 
-Designers also say white space or whitespace. White space does not have to be white. It is any empty area. In token files, the [token type](token-type.md), the kind of value a token holds, is `dimension`, which is an amount of distance in one direction.<sup>17</sup>
+**Parent:** [Design token](../design-token.md)
+
+**Also called:**
+
+* White space, or negative space: both are in [Cloudscape](https://cloudscape.design/foundation/visual-foundation/spacing), a design system by Amazon Web Services. White space does not have to be white
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Parent component](../design-systems/parent-component.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Scale](scale.md) · [Slot](../design-systems/slot.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token group](token-group.md) · [Token type](token-type.md) · [Vertical trim](../typography/vertical-trim.md) · [Wrapper](../design-systems/wrapper.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To choose the amounts: which list do people pick from? (6)</summary>
+
+* [Decision token](decision-token.md): named for how a value is meant to be used. Two short lists, one for small things and one for large things, can help designers choose
+* [Density](density.md): how tight or roomy the spacing in an interface is. If a team wants only some spaces to change with density, it can keep those tokens apart from the ones that stay
+* [Design system](../design-system.md): its team can keep one set of amounts or several. GOV.UK has one that changes with the screen and one that stays the same
+* [Option token](option-token.md): a value you can choose from. It can say "step 2", and not where to use that amount
+* [Scale](scale.md): steps in an order, such as small to large. When designers share a scale, they do not pick 14 and 17 pixels for the same kind of card
+* [Token type](token-type.md): says what kind of value a token holds. In the shared format an amount of space is a `dimension`, a number saved with its unit. A Figma variable holds only the number
+
+</details>
+
+<details>
+
+<summary>To put space in a component: where does it go, and does it add up? (7)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): WCAG 2.2 requires a target, such as a button, to be at least 24 by 24 CSS pixels at Level AA, with some exceptions. A smaller one can pass if there is enough space around it
+* [Component](../component.md): a part you reuse, such as a card. Space built into it is added to the gap around it, so things can end up further apart than you planned
+* [Component anatomy](../design-systems/component-anatomy.md): the parts inside a component. An amount of space only makes sense on a part that can have it, such as a container
+* [CSS](../../programming-terms/css.md): the code that styles web pages. CSS has margin, the space outside something, and Figma's auto layout does not. If you draw a margin as padding, tell the developers
+* [Parent component](../design-systems/parent-component.md): sets the rules for the things inside it. The gap between them can be set there once, and not on each item
+* [Vertical trim](../typography/vertical-trim.md): removes the empty space above and below text. Without it, equal padding can still look uneven, because the text box includes space nobody can see
+* [Wrapper](../design-systems/wrapper.md): a container around other things. Some are there only to set the space between a label and its help text, and the name can tell a developer that
+
+</details>
+
+<details>
+
+<summary>To support other languages and screens: does the space follow? (3)</summary>
+
+* [Breakpoint](breakpoint.md): the width at which a design changes. Some teams change the space there too, so agree with your developers on which amounts change
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Translated text can be longer, shorter or taller, so test the space with it
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. Space made for the left of a word is on the wrong side in Arabic or Hebrew, and space named `start` or `inline` can follow the text
+
+</details>
+
+<details>
+
+<summary>Backlinks: 27 pages that link to Spacing</summary>
+
+**Design tokens (9):** [Alias token](alias-token.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme dimension](theme-dimension.md) · [Token group](token-group.md) · [Token type](token-type.md)
+
+**Writing systems & script terms (5):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)
+
+**Typography (1):** [Vertical trim](../typography/vertical-trim.md)
+
+**Design systems (9):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Parent component](../design-systems/parent-component.md) · [Slot](../design-systems/slot.md) · [Theme](../theme.md) · [Wrapper](../design-systems/wrapper.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+**Internationalization & localization terms (2):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [padding-inline (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline)
 * Design tools: [Guide to auto layout in Figma (Figma Learn)](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma)
 * Foundations: [Spacing (Atlassian Design System)](https://atlassian.design/foundations/spacing)
 
-### Sources
+## Cited sources
 
 1. "elements that are placed close to one another are assumed to be related." - Spacing, Atlassian Design System [https://atlassian.design/foundations/spacing](https://atlassian.design/foundations/spacing)
 2. "The gap CSS shorthand property sets the gaps (also called gutters) between rows and columns on multi-column, flex, and grid containers." - gap, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap)
@@ -149,4 +206,3 @@ Designers also say white space or whitespace. White space does not have to be wh
 14. "The start of a line is not always the left side of a line." - CSS logical properties and values, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)
 15. "The padding-inline CSS shorthand property defines the logical inline start and end padding of an element, which maps to physical padding properties depending on the element's writing mode, directionality, and text orientation." - padding-inline, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline)
 16. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when:" and "Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target;" - Web Content Accessibility Guidelines (WCAG) 2.2, 2.5.8 Target Size (Minimum), Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
-17. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, 8.2 Dimension [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)

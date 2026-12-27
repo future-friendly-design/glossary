@@ -140,9 +140,9 @@ To set your own rules, try this.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Syntax</summary>
+<summary>Backlinks: 8 pages that link to Syntax</summary>
 
-**Design tokens (6):** [Casing](casing.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md)
+**Design tokens (5):** [Casing](casing.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md)
 
 **Design systems (2):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md)
 

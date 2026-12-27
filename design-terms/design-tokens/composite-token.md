@@ -155,9 +155,9 @@ Try it with one heading from your own system. Write down every setting it has, a
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Composite token</summary>
+<summary>Backlinks: 17 pages that link to Composite token</summary>
 
-**Design tokens (10):** [Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Option token](option-token.md) · [Token group](token-group.md) · [Token type](token-type.md) · [Token value](token-value.md)
+**Design tokens (6):** [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Token group](token-group.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
 **Typography (1):** [Line height](../typography/line-height.md)
 

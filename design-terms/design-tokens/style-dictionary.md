@@ -20,7 +20,7 @@ related:
   - alias-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -94,22 +94,62 @@ To try this with your own tokens, start here.
 
 ***
 
-### Also called
+## References
 
-Style Dictionary is the name of one tool. The [Design Tokens Community Group](design-tokens-community-group.md), which writes a shared format for tokens, calls this kind of tool a translation tool.<sup>13</sup> Terrazzo is another one.<sup>14</sup>
-
-It is easy to mix up with Storybook. Style Dictionary turns tokens into code. Storybook is a place to build and look at the finished [components](../component.md), a website where designers and developers can also read about them.<sup>15</sup>
+**Parent:** [Design token](../design-token.md)
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Platform](../design-systems/platform.md) · [Source of truth](../source-of-truth.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To set it up with your developers: what goes in, and what comes out? (5)</summary>
+
+* [Brand](brand.md): one kind of theme. When a team changes the brand's blue in the tokens, it can run the tool once, and nobody types the new blue into the website and each app
+* [Design system](../design-system.md): its team can keep one set of tokens, and the tool writes the code for the website and for each app
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. The tool has supported the format since its version 4, and not yet all of the 2025.10 version in December 2026, so test a shadow and a colour
+* [Platform](../design-systems/platform.md): in the tool's settings, any set of files you ask it to make. CSS can count as one, so "four platforms" may not mean four kinds of device
+* [Source of truth](../source-of-truth.md): the place a team trusts for the current answer. Agree which one that is, the token files or the design file, because the tool cannot tell you which one is right
+
+</details>
+
+<details>
+
+<summary>To compare the code with your token file: what is different, and why? (5)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. By default the finished CSS has only the final values, and a setting can keep the references
+* [CSS](../../programming-terms/css.md): the code that styles web pages. The tool can write a CSS file, and somebody still has to run the tool and publish the site before readers see a new value
+* [Token flattening](token-flattening.md): joins the groups and the name into one long name for code. It is one of the changes to ask about, because a designer may not recognize the new name
+* [Token name](token-name.md): how people and code ask for a token. The tool can change capitals and punctuation, so the design file does not have to follow the rules of the code
+* [Token type](token-type.md): says what kind of value a token holds. A tool can use it to decide how to write the value, because a colour and a length of time are written differently
+
+</details>
+
+<details>
+
+<summary>To avoid a mix-up: is it Style Dictionary or Storybook? (1)</summary>
+
+* [Documentation](../design-systems/documentation.md): the part of a design system that shows people how to use it. It can be in Storybook, a tool with a similar name that shows coded components. Style Dictionary turns tokens into code
+
+</details>
+
+<details>
+
+<summary>Backlinks: 10 pages that link to Style Dictionary</summary>
+
+**Design tokens (5):** [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md)
+
+**Design systems (4):** [Component](../component.md) · [Design system](../design-system.md) · [Platform](../design-systems/platform.md) · [Source of truth](../source-of-truth.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Style Dictionary documentation](https://styledictionary.com/)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "they use a tool like Style Dictionary to transform design tokens from their platform-agnostic format into whatever programming needs are required to use design tokens in code." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 2. "Apache-2.0 license" - style-dictionary, GitHub [https://github.com/style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
@@ -123,6 +163,3 @@ It is easy to mix up with Storybook. Style Dictionary turns tokens into code. St
 10. "Style Dictionary takes all the files it found and performs a deep merge." - Architecture, Style Dictionary [https://styledictionary.com/info/architecture/](https://styledictionary.com/info/architecture/)
 11. "Whether or not to keep references (a -> b -> c) in the output. Defaults to false." - Built-in formats, css/variables, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables](https://styledictionary.com/reference/hooks/formats/predefined/#cssvariables)
 12. "As of version 4, Style Dictionary has first-class support for the DTCG format." and "the latest format 2025.10 does not have full support yet in Style Dictionary" and "This is a work in progress in v5" - Design Tokens Community Group, Style Dictionary (read 25 December 2026) [https://styledictionary.com/info/dtcg/](https://styledictionary.com/info/dtcg/)
-13. "Design token translation tools translate token data from one format to another." - Design Tokens Format Module 2025.10, 3.4 Translation tool [https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool](https://www.designtokens.org/tr/2025.10/format/#x3-4-translation-tool)
-14. "Terrazzo takes DTCG design token JSON and generates code for any platform" - Getting Started, Terrazzo [https://terrazzo.app/docs/](https://terrazzo.app/docs/)
-15. "Storybook is a frontend workshop for building UI components and pages in isolation." and "Thousands of teams use it for UI development, testing, and documentation." - Get started with Storybook, Storybook docs [https://storybook.js.org/docs/](https://storybook.js.org/docs/)

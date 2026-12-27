@@ -28,7 +28,7 @@ related:
   - design-token
 child_of: composite-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -112,23 +112,59 @@ Your levels can be different from these. To plan your own, try this.
 
 ***
 
-### Also called
+## References
 
-You may hear shadow or depth. In CSS, the code that styles web pages, the property is `box-shadow`. In Figma you save a shadow as an effect style, a kind of [style](../design-systems/style.md), and blurs can be saved that way too.<sup>15</sup> When you talk with developers, be literal. If it is a box shadow, call it a box shadow.
+**Parent:** [Composite token](composite-token.md)
 
-Some systems use elevation for more than the shadow. In Atlassian's design system it is a layered surface, and its two highest levels are a surface colour and a shadow together.<sup>16</sup>
+**Also called:**
+
+* Depth: also used in [Atlassian's design system](https://atlassian.design/foundations/elevation), where surfaces and shadows together give "the impression of lift or depth"
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To save a level: what goes in it, and what do developers call it? (6)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. The colour inside a shadow can do that, so the colour can switch in dark mode while the size stays
+* [CSS](../../programming-terms/css.md): the code that styles web pages. It draws a shadow with a property called `box-shadow`, so "box shadow" is the name a developer knows
+* [Decision token](decision-token.md): named for how a value is meant to be used. Level names such as `low` and `high` stay true after the shadow changes, and `shadow-4px` may not
+* [Design system](../design-system.md): with shared levels, two menus do not float at different heights for no reason
+* [Design token](../design-token.md): a design decision with a name. One token for each level saves people from choosing the blur, the spread and the colour every time
+* [Style](../design-systems/style.md): holds several values at once in Figma. A shadow is saved there as an effect style, and a developer may not know that name
+
+</details>
+
+<details>
+
+<summary>To choose a level: how do you show what is in front? (4)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): some people do not see a soft shadow. WCAG 2.2 requires a contrast of at least 3:1 for what people need to identify a control and its state, at Level AA, with some exceptions
+* [Colour ramp](colour-ramp.md): one colour in steps. In Carbon's dark themes, each layer is one step lighter, so a surface colour for each level can take its value from a ramp
+* [Emphasis](emphasis.md): how much something stands out. A subtle button may show no shape behind its label, and a shadow would make the text look as if it floats
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as dark mode. A shadow can be hard to see on a dark page, so decide if a higher surface is also lighter
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Elevation</summary>
+
+**Design tokens (3):** [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Emphasis](emphasis.md)
+
+**Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [box-shadow (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow)
 * Design tools: [Apply effects to layers (Figma Learn)](https://help.figma.com/hc/en-us/articles/360041488473-Apply-effects-to-layers)
 * Foundations: [Elevation (Atlassian Design System)](https://atlassian.design/foundations/elevation)
 
-### Sources
+## Cited sources
 
 1. "A box shadow is described by X and Y offsets relative to the element, blur and spread radius, and color." - box-shadow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow)
 2. "You can set multiple effects separated by commas." - box-shadow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow)
@@ -144,5 +180,3 @@ Some systems use elevation for more than the shadow. In Atlassian's design syste
 12. "$layer-01", "$layer-02", "$layer-03" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
 13. "The visual presentation of the following have a contrast ratio of at least 3:1 against adjacent color(s):" and "Visual information required to identify user interface components and states, except for inactive components or where the appearance of the component is determined by the user agent and not modified by the author;" - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.11 Non-text Contrast, Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#non-text-contrast](https://www.w3.org/TR/WCAG22/#non-text-contrast)
 14. "This success criterion does not require that controls have a visual boundary indicating the hit area." - Understanding Success Criterion 1.4.11: Non-text Contrast, W3C (explains the requirement) [https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
-15. "You can also create Styles for shadow and blur effects." and "Learn how to create effect styles." - Apply effects to layers, Figma Learn [https://help.figma.com/hc/en-us/articles/360041488473-Apply-effects-to-layers](https://help.figma.com/hc/en-us/articles/360041488473-Apply-effects-to-layers)
-16. "The highest two elevation surfaces, raised and overlay, are paired with shadows to create more depth." - Elevation, Atlassian Design System [https://atlassian.design/foundations/elevation](https://atlassian.design/foundations/elevation)

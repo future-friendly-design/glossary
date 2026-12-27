@@ -114,7 +114,7 @@ To try this in your own system, start here.
 
 <summary>To write down one decision: what can a token hold? (6)</summary>
 
-* [Composite token](design-tokens/composite-token.md): one token with several values that belong together, such as the font, size and line height of a heading
+* [Composite token](design-tokens/composite-token.md): one token with several values that belong together, such as the font, size and line height of a heading. People choose one name and get them all, so nobody forgets a part
 * [Design Tokens Community Group](design-tokens/design-tokens-community-group.md): the group that writes the shared format for token files. The format says how to write a token and refuses a few characters in names, and it leaves your tiers to you
 * [Token description](design-tokens/token-description.md): an optional note on how to use a token. A note that says "dark grey" is wrong as soon as a theme changes the colour
 * [Token name](design-tokens/token-name.md): the ID of the decision. Code asks for a token by its name, so a new name can break the code that uses it
