@@ -99,22 +99,70 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-In a token file the type is labelled `$type`. The format describes a type as a predefined categorization of the token's value,<sup>17</sup> so you can think of it as the token's category, picked from a set list.
+**Parent:** [Design token](../design-token.md)
 
-Watch the word category, though. The format also uses it for a [group](token-group.md), the folder-like set that tokens are sorted into.<sup>18</sup> A group is named by your team, and a type comes from the format.
+**Also called:**
+
+* `$type`: how the type is labelled in the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x5-2-2-type)
 
 ### Related terms and mentions
 
-[Composite token](composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To write a token down: what does the type say, and what does it leave to the other parts? (5)</summary>
+
+* [Option token](option-token.md): a value you can choose from. In some systems its name starts with the property, such as `colors`, even though the type says it too
+* [Token description](token-description.md): an optional note on how to use the token. The type `color` fits a background, some text or a border, and a note can say which one is meant
+* [Token group](token-group.md): holds related tokens together, like a folder. A type written on the group counts for the tokens inside that have none, but a group that is only called `color` gives them no type
+* [Token name](token-name.md): how people and code ask for the token. When the type is stored with the token, a name does not have to begin with `color` for tools to sort it
+* [Token value](token-value.md): the answer itself. The type says how to read it: `16` could be a size, or a plain number to multiply by
+
+</details>
+
+<details>
+
+<summary>To choose the right type: which kind of value is it? (7)</summary>
+
+* [Composite token](composite-token.md): one token with several values that belong together. Types such as `shadow` and `typography` are for these
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. It has a type of its own, `fontWeight`
+* [Line height](../typography/line-height.md): a multiplier such as `1.5` has no unit, so its type is `number` and not `dimension`
+* [Spacing](spacing.md): the empty space between things and inside them. An amount with a unit, such as `0.5rem`, has the type `dimension`
+* [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. The type `dimension` is something else, a size or a distance
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. Its name, such as Inter, has the type `fontFamily`
+* [Typography](../../terms/typography.md): also the name of a type in token files, for text settings that belong together: font, weight, size, line height and letter spacing
+
+</details>
+
+<details>
+
+<summary>To send tokens to a tool or to code: what happens when the type is wrong or missing? (3)</summary>
+
+* [Design system](../design-system.md): can hold hundreds of tokens. With types, people and tools can ask for all the colours at once, whatever the tokens are called
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files, with the list of types. In it, a token whose type cannot be worked out is not valid
+* [Style Dictionary](style-dictionary.md): a tool engineers use to turn tokens into code. Tools like this may convert a value differently for each type, so a wrong type can change what comes out
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Token type</summary>
+
+**Design tokens (11):** [Composite token](composite-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md)
+
+**Design systems (1):** [Design system](../design-system.md)
+
+**Font terms (2):** [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "every design token MUST use one of these types." - Design Tokens Format Module 2025.10, 8. Types (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-types](https://www.designtokens.org/tr/2025.10/format/#x8-types)
 2. "Foundation : The type of visual design attribute or foundational style, such as color, elevation, or space." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
@@ -132,5 +180,3 @@ Watch the word category, though. The format also uses it for a [group](token-gro
 14. "The value MUST be an object containing a numeric value (integer or floating-point) and unit of measurement ("px" or "rem")." - Design Tokens Format Module 2025.10, 8.2 Dimension (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
 15. "Example uses for number tokens are gradient stop positions or unitless line heights." - Design Tokens Format Module 2025.10, 8.7 Number [https://www.designtokens.org/tr/2025.10/format/#x8-7-number](https://www.designtokens.org/tr/2025.10/format/#x8-7-number)
 16. "Shadow styles are therefore combinations of values that follow a pre-defined structure. In other words, shadow styles are themselves a type. Types like this are called composite types." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
-17. "A token's type is a predefined categorization applied to the token's value." - Design Tokens Format Module 2025.10, 3.6 Type [https://www.designtokens.org/tr/2025.10/format/#x3-6-type](https://www.designtokens.org/tr/2025.10/format/#x3-6-type)
-18. "A group is a set of tokens belonging to a specific category." - Design Tokens Format Module 2025.10, 3.7 Group [https://www.designtokens.org/tr/2025.10/format/#x3-7-group](https://www.designtokens.org/tr/2025.10/format/#x3-7-group)

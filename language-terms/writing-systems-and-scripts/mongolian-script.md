@@ -189,15 +189,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Mongolian script (traditional)</summary>
+<summary>Backlinks: 22 pages that link to Mongolian script (traditional)</summary>
 
 **Writing systems & script terms (4):** [Alphabet](alphabet.md) · [Joining](joining.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
 **Typography (1):** [Tracking](../../design-terms/typography/tracking.md)
-
-**Design tokens (1):** [Design token](../../design-terms/design-token.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 

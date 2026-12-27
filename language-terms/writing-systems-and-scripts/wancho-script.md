@@ -181,13 +181,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Wancho script</summary>
+<summary>Backlinks: 23 pages that link to Wancho script</summary>
 
 **Writing systems & script terms (3):** [Alphabet](alphabet.md) · [Ol Chiki script](ol-chiki.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (2):** [Language](../linguistics/language.md) · [SILICON](../linguistics/silicon.md)
-
-**Design tokens (1):** [Design token](../../design-terms/design-token.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 

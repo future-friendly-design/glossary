@@ -24,7 +24,7 @@ related:
   - alias-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -96,27 +96,68 @@ Try it with one token from your own system. Look at its value and ask whether it
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| `$value` | How the value is labelled in a token file. |
-| Explicit value | The format's words for a value that is written out and is not a reference.<sup>10</sup> |
-| Raw value | The same everyday idea, the value itself in place of a name.<sup>11</sup> |
-| Hard-coded value | Another everyday way to say a value typed straight in. |
-| Resolved value | What you get after following the references to the end.<sup>12</sup> |
+**Parent:** [Design token](../design-token.md)
 
-Take care with the last one. For an alias token, what is written is a reference and what it comes to is the resolved value, so say which one you mean.
+**Also called:**
+
+* `$value`: how the value is labelled in the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
+* Raw value: also used in the [introduction to that format](https://www.designtokens.org/tr/2025.10/format/#x2-introduction), for the value itself in place of a name
+* Hard-coded value: the words in [Telerik](https://www.telerik.com/design-system/docs/foundation/guides/design-tokens/introduction/), a design system by Progress, for what a token holds. Here it means a value that is typed straight in. The shared format calls that an explicit value<sup>10</sup>
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To fill in the rest of the token: what else does a value need beside it? (4)</summary>
+
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. In it, a size is a number and a unit stored apart, such as `0.5` and `rem`
+* [Token description](token-description.md): an optional note on how to use the token. Two border tokens with the values `1px` and `4px` do not say when to use the thicker one, and a note can
+* [Token name](token-name.md): how people and code ask for the value. When only the value changes, the code can keep asking for the same name
+* [Token type](token-type.md): says what kind of value it is, such as a colour or a size. A tool that follows the shared format must not guess the type from the value
+
+</details>
+
+<details>
+
+<summary>To write the value: is it typed in, taken from another token, or made of parts? (4)</summary>
+
+* [Alias token](alias-token.md): a token whose value is the name of another token. "The value" can mean that name, or the colour or size it leads to, so say which one you mean
+* [Composite token](composite-token.md): one token whose value has several named parts, such as the colour, width and style of a border. Each part can be typed in or be a reference
+* [Option token](option-token.md): a value you can choose from, such as one grey. In a system with tiers, the values that are typed in are mostly here
+* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. You can follow the references from tier to tier, back to the value that is typed in
+
+</details>
+
+<details>
+
+<summary>To change a value: what follows, and what could break? (6)</summary>
+
+* [Brand](brand.md): one kind of theme. Its name for the main colour can stay the same while the value is a purple for one brand and a green for the next
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Some teams do not count a new value as one, and a team may decide that a big change to a value counts
+* [Decision token](decision-token.md): named for how a value is meant to be used. Its value is usually a reference, so a change to the colour behind it reaches it too
+* [Design system](../design-system.md): shares each value with many teams and tools, so one changed value can reach all of them
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as light and dark. A token can have a value for each, so a new value for light mode does not change the dark one
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. A theme can give the same token name another value
+
+</details>
+
+<details>
+
+<summary>Backlinks: 17 pages that link to Token value</summary>
+
+**Design tokens (13):** [Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md)
+
+**Design systems (4):** [Breaking change](../breaking-change.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 
-### Sources
+## Cited sources
 
 1. "It may also be a reference to another token through aliasing." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
 2. "They can be system tokens or concrete values." - Theming, Material Web (Google) [https://github.com/material-components/material-web/blob/main/docs/theming/README.md](https://github.com/material-components/material-web/blob/main/docs/theming/README.md)
@@ -128,5 +169,3 @@ Take care with the last one. For an alias token, what is written is a reference 
 8. "The value MUST be an object containing a numeric value (integer or floating-point) and unit of measurement ("px" or "rem")." - Design Tokens Format Module 2025.10, 8.2 Dimension (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension](https://www.designtokens.org/tr/2025.10/format/#x8-2-dimension)
 9. "rem: Represents a multiple of the system's default font size (which MAY be configurable by the user)." - Design Tokens Format Module 2025.10, 8.2.1 Validation [https://www.designtokens.org/tr/2025.10/format/#x8-2-1-validation](https://www.designtokens.org/tr/2025.10/format/#x8-2-1-validation)
 10. "tools MUST follow each reference until they find a token with an explicit value." - Design Tokens Format Module 2025.10, 7.2.2 Chained References [https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references](https://www.designtokens.org/tr/2025.10/format/#x7-2-2-chained-references)
-11. "Documentation tools can display design token names rather than the raw values in design specs and style guides." - Design Tokens Format Module 2025.10, 2. Introduction [https://www.designtokens.org/tr/2025.10/format/#x2-introduction](https://www.designtokens.org/tr/2025.10/format/#x2-introduction)
-12. "Return value: Extract and return the resolved value" - Design Tokens Format Module 2025.10, 7.2.1 Resolution Algorithms [https://www.designtokens.org/tr/2025.10/format/#x7-2-1-resolution-algorithms](https://www.designtokens.org/tr/2025.10/format/#x7-2-1-resolution-algorithms)

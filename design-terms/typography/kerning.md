@@ -130,13 +130,11 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Kerning</summary>
+<summary>Backlinks: 24 pages that link to Kerning</summary>
 
 **Typography (2):** [Letter spacing](letter-spacing.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (11):** [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
-
-**Design tokens (2):** [Brand](../design-tokens/brand.md) · [Design token](../design-token.md)
 
 **Design systems (1):** [Design system](../design-system.md)
 

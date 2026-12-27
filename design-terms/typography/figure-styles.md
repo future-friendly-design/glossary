@@ -175,11 +175,9 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Figure styles</summary>
+<summary>Backlinks: 15 pages that link to Figure styles</summary>
 
 **Typography (4):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Small caps](small-caps.md)
-
-**Design tokens (1):** [Design token](../design-token.md)
 
 **Design systems (2):** [Design system](../design-system.md) · [Style](../design-systems/style.md)
 

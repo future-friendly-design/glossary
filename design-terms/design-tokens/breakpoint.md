@@ -23,7 +23,7 @@ child_of: theme
 contrasts_with:
   - density
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -96,23 +96,61 @@ Your product may need more than two. To find out, try this.
 
 ***
 
-### Also called
+## References
 
-People sometimes say screen size when they mean a breakpoint. A screen size is how big the screen is, and a breakpoint is the width where the design changes. In Figma, a screen size can be set up as a mode in a [variable collection](../design-systems/variable-collection.md), a group of related [variables](../figma-variable.md).<sup>11</sup>
+**Parent:** [Theme](../theme.md)
 
-The short names can clash. In Radix Themes `sm` starts at 768 pixels,<sup>12</sup> and in Tailwind CSS `sm` starts at 640 pixels.<sup>13</sup> Say the number as well as the name.
+**Also called:**
+
+* Window size class: the name on [Android](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes) for each group of widths between two breakpoints
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Spacing](spacing.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To decide what changes at each width: what gets smaller, and what stays? (5)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): WCAG 2.2 requires content that scrolls up and down to work at a width of 320 CSS pixels with no sideways scrolling, at Level AA, with some exceptions. A page zoomed to 400% can reach that width on a laptop
+* [Decision token](decision-token.md): named for how a value is meant to be used. A heading can use the same name on a phone and a laptop, and get another size at the breakpoint
+* [Density](density.md): how tight or roomy the spacing is. It is about how much somebody wants to see, and not about the size of the screen
+* [Spacing](spacing.md): the empty space between things and inside them. It changes with the screen in some systems and not in others, so agree on it with your developers
+* [Text style](../design-systems/text-style.md): a saved set of choices for text. Large headings can shrink on a phone, while the text people read and the label on a button stay the same size
+
+</details>
+
+<details>
+
+<summary>To set it up and share it: how do the design file and the code switch at the same width? (7)</summary>
+
+* [CSS](../../programming-terms/css.md): the code that styles web pages. The design file and the CSS need the same width, so write the number down and give it to the developers
+* [Design system](../design-system.md): holds one list of breakpoints for everybody. If a design switches at 767 pixels and the code at 640, people on the screens in between see a layout nobody planned
+* [Figma variable](../figma-variable.md): a named value in Figma. It can hold one text size for mobile and another for desktop
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between. People can choose light or dark, and at a breakpoint the code switches by itself when the width changes
+* [Platform](../design-systems/platform.md): an environment that apps are built for, such as Android or iOS. Android measures widths in `dp` and not in pixels, so write the unit in your list of breakpoints
+* [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. Screen size can be a switch too, and then it can mix with every brand
+* [Variable collection](../design-systems/variable-collection.md): a group of related variables in Figma. Screen size can have a collection of its own, so the sizes can switch while the colours stay
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Breakpoint</summary>
+
+**Design tokens (4):** [Decision token](decision-token.md) · [Density](density.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md)
+
+**Design systems (8):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Responsive web design (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)
 * Design tools: [Modes for variables (Figma Learn)](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 * Foundations: [Reflow, Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/#reflow)
 
-### Sources
+## Cited sources
 
 1. "The points at which a media query is introduced, and the layout changes, are known as breakpoints." - Responsive web design, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)
 2. "There are five breakpoints by default," and "sm 40rem (640px)" and "2xl 96rem (1536px)" - Responsive design, Tailwind CSS [https://tailwindcss.com/docs/responsive-design](https://tailwindcss.com/docs/responsive-design)
@@ -124,6 +162,3 @@ The short names can clash. In Radix Themes `sm` starts at 768 pixels,<sup>12</su
 8. "It's best to choose your breakpoints based on your content rather than popular device sizes," - Media queries, web.dev (advice) [https://web.dev/learn/design/media-queries](https://web.dev/learn/design/media-queries)
 9. "Content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions for:" and "Vertical scrolling content at a width equivalent to 320 CSS pixels;" and "Except for parts of the content which require two-dimensional layout for usage or meaning." and "320 CSS pixels is equivalent to a starting viewport width of 1280 CSS pixels wide at 400% zoom." - Web Content Accessibility Guidelines (WCAG) 2.2, 1.4.10 Reflow, Level AA (a requirement) [https://www.w3.org/TR/WCAG22/#reflow](https://www.w3.org/TR/WCAG22/#reflow)
 10. "container size queries apply styles specifically based on the container's dimensions." - CSS container queries, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries)
-11. "The variable collection might have three modes: desktop, tablet, and mobile." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-12. "sm" and "Tablets (portrait)" and "768px" - Breakpoints, Radix Themes [https://www.radix-ui.com/themes/docs/theme/breakpoints](https://www.radix-ui.com/themes/docs/theme/breakpoints)
-13. "sm" and "40rem (640px)" - Responsive design, Tailwind CSS [https://tailwindcss.com/docs/responsive-design](https://tailwindcss.com/docs/responsive-design)
