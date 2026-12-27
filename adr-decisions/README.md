@@ -73,3 +73,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0036. Related terms are in groups, and a script writes the Backlinks](0036-groups-of-related-terms-and-a-backlinks-block.md) (groups replaced by 0037)
 - [0037. Everything below the line is one part of the page, called References](0037-the-references-part-of-a-page.md)
 - [0038. "Why it matters" shows how a change travels](0038-why-it-matters-shows-how-a-change-travels.md)
+- [0039. A page does not say that something is advice](0039-a-page-does-not-say-that-something-is-advice.md)

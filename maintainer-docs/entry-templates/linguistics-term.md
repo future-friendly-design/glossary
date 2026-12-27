@@ -29,7 +29,7 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 
 - **Definition:** the example is part of it, led in with "For example".
 - **Why it matters in design systems:** see [every-page.md](every-page.md#why-it-matters-in-design-systems).
-- **Do and don't:** a short table with two columns, Do and Don't; see [every-page.md](every-page.md#guidance). A line above or below it says whether the rows are advice or a requirement from a standard, and which row is which.
+- **Do and don't:** a short table with two columns, Do and Don't; see [every-page.md](every-page.md#guidance).
 - **Common mistake:** one, or two when each is real and different.
 - **Future friendly approach to ...:** follows the same rules as in [Sam's own subjects](own-subject.md) and [record 0028](../../adr-decisions/0028-our-own-approach-has-its-own-section.md). Here "Do and don't" and "Example" stay where they are.
 - A page can have one section of its own when readers need it, as Language does. Add a row for it above.
@@ -41,9 +41,9 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | | |
 | --- | --- |
 | State | Still changing |
-| Last changed | 2026-12-26: Autonym is the page to copy, and "Why it matters" follows every-page.md, because its bullets had become separate effects. Earlier the same day: the References layout; see [every-page.md](every-page.md#references). Earlier the same day: every page got groups of related terms, because a long A to Z list did not say how terms are connected. Earlier the same day: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. Example also became optional and the approach section was added on Dialect |
+| Last changed | 2026-12-26: no line says which rows are advice, because Sam found that it adds nothing. Earlier the same day: Autonym is the page to copy, and "Why it matters" follows every-page.md, because its bullets had become separate effects. Earlier the same day: the References layout; see [every-page.md](every-page.md#references). Earlier the same day: every page got groups of related terms, because a long A to Z list did not say how terms are connected. Earlier the same day: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. Example also became optional and the approach section was added on Dialect |
 | Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
 | References layout | All 21 pages have it |
-| "Why it matters" in this shape | All 21 pages. On Language it is a table, with a short text under it that joins the rows |
+| "Why it matters" in this shape | All 21 pages. On Language it is a table |
 | With an Example section | [Endangered language](../../language-terms/linguistics/endangered-language.md) |
 | Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. She approved the approach on Autonym (2026-12-26). The table and the order are Claude's proposals |
