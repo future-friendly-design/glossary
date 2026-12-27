@@ -95,7 +95,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 <summary>To name the parts of a letter: which word is right? (8)</summary>
 
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is often called "ascender" in a font file, so ask which one somebody means
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is often called "ascender" in a font file, so ask whether somebody means that number or the top of a letter
 * [Baseline](baseline.md): the invisible line that letters are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
 * [Cap height](cap-height.md): the height of the capital letters. The word ascender is mostly used for lowercase letters
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase b is a character, and its shape in a font has an ascender

@@ -68,7 +68,7 @@ For scripts with tall marks, start higher than you would for English. Google's [
 
 **Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup>
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is `overflow: hidden` in CSS,<sup>12</sup> or Clip content on a frame in Figma.<sup>13</sup> Check these, in this order:
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is often `overflow: hidden` in CSS,<sup>12</sup> or Clip content on a frame in Figma.<sup>13</sup> Check these, in this order:
 
 1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is marked as Thai.<sup>14</sup> For Vietnamese, write `:lang(vi)`. Another rule on the same text can override it, so check the result. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
 2. **The box.** Give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.

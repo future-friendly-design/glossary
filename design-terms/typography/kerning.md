@@ -44,19 +44,19 @@ Kerning is not [tracking](tracking.md), which changes the space between all the 
 
 | Who | What they do |
 | --- | --- |
-| The type designer | Finds the pairs that sit badly together, and stores how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>5</sup> In [OpenType](../../programming-terms/fonts/opentype.md), a font file format, they belong to a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, which is usually kept in [GPOS](../../programming-terms/fonts/gpos.md), the part of the font that says where glyphs go.<sup>6</sup> |
+| The type designer | Finds the pairs that sit badly together, and stores how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>5</sup> In [OpenType](../../programming-terms/fonts/opentype.md), a font file format, they belong to a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, which can be kept in [GPOS](../../programming-terms/fonts/gpos.md), the part of the font that says where glyphs go.<sup>6</sup> |
 | Software | Uses the pairs, or not. In CSS, the code that styles web pages, the property is `font-kerning`.<sup>7</sup> It changes nothing in a font that holds no kerning.<sup>8</sup> |
 | The designer | Chooses the font, and adjusts a pair by hand now and then in very large type. |
 
 ### Why it matters in design systems
 
-Kerning travels with the font, so it can change when no setting did. Pay attention to it when the [typeface](../../programming-terms/fonts/typeface.md) changes, when a second font shows part of the text, and when type is set large.
+Kerning travels with the font, so a new font can change it when nobody touched a setting. Pay attention to it when the [typeface](../../programming-terms/fonts/typeface.md) changes, when a second font shows part of the text, and when type is set large.
 
 Think of a headline on a home page. With good kerning, nobody notices the gaps between its letters. Then the [brand](../design-tokens/brand.md) changes its typeface. The new font has its own list of pairs, or none at all, so the same headline can now have a gap that catches the eye. The size, the tracking and the words are the same as before.
 
-It can also happen on one page. When the main font has no shape for a character, software shows it in a [fallback font](../../programming-terms/fonts/fallback-font.md), and that font brings its own kerning.
+The kerning can also change inside one page. When the main font has no shape for a character, software shows it in a [fallback font](../../programming-terms/fonts/fallback-font.md), and that font brings its own kerning.
 
-A new [language](../../language-terms/linguistics/language.md) goes one step further. A font can hold kerning for other [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that languages are written with, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>9</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md).<sup>10</sup> But good kerning in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters of a brand font tells you nothing about the font that shows your Arabic text. Not every script needs it either. Japanese characters are designed in a square box and normally placed with no extra space between them.<sup>11</sup> [Vertical text](../../terms/vertical-text.md) has a separate kerning feature of its own.<sup>12</sup>
+A new [language](../../language-terms/linguistics/language.md) brings the same question for another script. A font can hold kerning for many [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that languages are written with, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>9</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md).<sup>10</sup> But good kerning in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters of a brand font tells you nothing about the font that shows your Arabic text. Not every script starts from the same spacing. Japanese characters are designed in a square box and normally placed with no extra space between them.<sup>11</sup> [Vertical text](../../terms/vertical-text.md) has a separate kerning feature.<sup>12</sup>
 
 So a [design system](../design-system.md) decides its kerning when it chooses its fonts. There is no [design token](../design-token.md), a named design decision that tools and code share, that can add pairs to a font that has none. A team looks at real words in each script before it says yes to a font, and looks at its largest headlines again after every change of font.
 
@@ -66,11 +66,11 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 | --- | --- |
 | Look at the kerning before you choose a font. Set real words at the sizes you use, in every script the product supports, and ask somebody who reads that script. | Judge a font by its Latin letters alone. |
 | Keep kerning turned on. Butterick's Practical Typography, a style guide, says to always use it.<sup>13</sup> In CSS, `font-kerning: normal` applies the kerning in the font.<sup>14</sup> | Assume that it is on. With the `auto` setting the browser decides, and some browsers turn it off for small text.<sup>15</sup> |
-| Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>16</sup> To find an uneven gap, flip the text upside down,<sup>17</sup> so that you see shapes and not words. | Adjust running text by hand. The change is not in the font, so the next headline does not have it. |
+| Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>16</sup> To find an uneven gap, flip the text upside down,<sup>17</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that is built into the font is fine for most text,<sup>18</sup> and a change by hand is not saved in the font. |
 
 ### Common mistake
 
-**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>18</sup> so you fix the one pair and quietly wreck the rest of the word. In Figma one field, Letter spacing, does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two letters and then change the letter spacing.<sup>19</sup>
+**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>19</sup> so you fix the one pair and quietly wreck the rest of the word. In Figma one field, Letter spacing, does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two letters and then change the letter spacing.<sup>20</sup>
 
 ***
 
@@ -89,7 +89,7 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 * [Design token](../design-token.md): a named design decision that tools and code share. No token can add kerning to a font that has none
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. It brings its own kerning, so the gaps can look different
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. It also holds the kerning pairs, if somebody added them
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. The gaps between letters are part of how it looks, so compare them before you choose
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. The gaps between letters are part of how it looks, so compare the gaps before you choose a typeface
 
 </details>
 
@@ -97,7 +97,7 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 
 <summary>To add a language: is there kerning for its script? (7)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): fonts can hold kerning for Arabic. Look at real Arabic words, because the Latin letters in a font do not show it
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): fonts can hold kerning for Arabic. Look at real Arabic words, because good kerning in Latin letters says nothing about them
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): fonts can use kerning to set the distance between a base letter and the parts before or after it
 * [Language](../../language-terms/linguistics/language.md): a new language can be shown by another font, with other kerning
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters stand apart, so an uneven gap in a pair such as To is easy to see
@@ -113,7 +113,7 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Kerning moves the shapes on the screen, and the characters in the text stay the same
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Kerning is stored for pairs of glyphs
-* [GPOS](../../programming-terms/fonts/gpos.md): the part of a font that says where glyphs go. The kerning of an OpenType font is usually kept there
+* [GPOS](../../programming-terms/fonts/gpos.md): the part of a font that says where glyphs go. The kerning of an OpenType font can be kept there
 * [OpenType](../../programming-terms/fonts/opentype.md): a font file format. It names its kerning feature `kern`
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. Kerning is one of them, and it is usually turned on
 
@@ -175,5 +175,6 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 15. "The browser determines whether font kerning should be used or not. For example, some browsers will disable kerning on small fonts" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
 16. "you should always check and, if necessary, kern manually when you’re setting type at large sizes (such as for posters, wordmarks, headlines etc)" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
 17. "Flip the text horizontally or vertically. This is a classic trick" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
-18. "Unlike kerning, which affects only designated pairs of letters, letterspacing affects every pair" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
-19. "To replicate kerning, place the cursor between two letters and adjust the letter spacing" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+18. "for everyone else, the built-in kerning is just fine" - Kerning, Butterick's Practical Typography [https://practicaltypography.com/kerning.html](https://practicaltypography.com/kerning.html)
+19. "Unlike kerning, which affects only designated pairs of letters, letterspacing affects every pair" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
+20. "To replicate kerning, place the cursor between two letters and adjust the letter spacing" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)

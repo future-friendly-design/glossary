@@ -50,13 +50,13 @@ It is the name of the setting in Figma<sup>2</sup> and in CSS, the code that sty
 
 This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the scripts where space between letters can break the words. This page is about the numbers, because the two names often come with different units:
 
-| Where you meet it | How the same space is written |
+| Where you meet it | How the same value is written |
 | --- | --- |
-| Tracking, in a brand guideline or in Adobe InDesign, counted in thousandths of the font size<sup>5</sup> | `50` |
+| Tracking, for example in Adobe InDesign, counted in thousandths of the font size<sup>5</sup> | `50` |
 | `letter-spacing` in CSS, counted in em, which is equal to the font size<sup>6</sup> | `0.05em` |
 | Letter spacing in Figma, as a percentage<sup>7</sup> | `5%` |
 
-To convert a tracking value, divide it by 1000.<sup>8</sup> So 50 becomes `0.05em`, and that is 0.8 pixels on 16 pixel text and 1.6 pixels on 32 pixel text. A positive value moves the characters apart, a negative value moves them closer together,<sup>9</sup> and zero adds nothing.<sup>10</sup>
+A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>8</sup> So 50 becomes `0.05em`, and that is 0.8 pixels on 16 pixel text and 1.6 pixels on 32 pixel text. A positive value moves the characters apart, a negative value moves them closer together,<sup>9</sup> and zero adds nothing.<sup>10</sup>
 
 A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>11</sup> So check what a [design token](../design-token.md) for letter spacing turns into in each tool before you rely on it.
 
@@ -87,8 +87,8 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 <summary>To save the value: what does each tool do with the number? (3)</summary>
 
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
-* [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable on letter spacing is read as pixels, so it does not follow the font size
-* [Typography](../../terms/typography.md): the work of deciding how text looks. Letter spacing is a name for one of its settings
+* [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size
+* [Typography](../../terms/typography.md): the work of deciding how text looks. Letter spacing is one of its settings
 
 </details>
 
