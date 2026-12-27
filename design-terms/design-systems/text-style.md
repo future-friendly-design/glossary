@@ -60,7 +60,7 @@ It also helps to know what a text style leaves out, because that depends on the 
 | Space between paragraphs, and indents | How the text box resizes |
 | Underlines and other decoration | |
 | Letter case, such as all capitals, and lists | |
-| [OpenType features](../../programming-terms/fonts/opentype-features.md), extra options built into a font | |
+| [OpenType features](../../programming-terms/fonts/opentype-features.md), instructions built into a font, some of them optional | |
 
 In Figma, colour is a separate decision, so the same style can be dark on a page and white on a button. In Sketch, another design tool, you can choose whether to include the colour.<sup>2</sup>
 
