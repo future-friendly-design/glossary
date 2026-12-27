@@ -57,17 +57,15 @@ Readability comes from many decisions that work together, so a change to one of 
 | [Accessibility](../design-systems/accessibility.md) | Some people change the spacing of text themselves. WCAG 2.2, the standard for accessible web content, requires that nothing is lost when they do, up to set values (success criterion 1.4.12, Level AA).<sup>12</sup> At its strictest level, AAA, readers must also be able to get lines of no more than 80 characters, or 40 for CJK, with at least space-and-a-half between them (1.4.8).<sup>13</sup> The browser may be what provides this.<sup>14</sup> |
 | [Components](../component.md) and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. Cards and table rows then need room to grow with their text. |
 
-So no single setting makes text readable. When one of these changes, a team decides the others again, for each kind of text.
+When one of these changes, a team decides the others again, for each kind of text.
 
 ### Example
 
-Take one paragraph in which every character is clear, and make it hard to read three ways without changing the font. The reasons below come from the W3C's explanation of success criterion 1.4.8, which is advice.
+Take one paragraph in which every character is clear, and make it hard to read three ways without changing the font. The reasons below come from the W3C's explanation of success criterion 1.4.8.
 
 1. Let the lines run the full width of a wide screen. Long lines are a barrier for some readers, who have trouble keeping their place.<sup>15</sup>
 2. Pull the lines close together. Some readers find it difficult to track text where the lines are close together.<sup>16</sup>
 3. Justify the text, which stretches each line so both edges are straight. The uneven spaces between words can join up into "rivers of white" that run down the page.<sup>17</sup>
-
-In all three versions every character is as sharp as before. The paragraph is still harder to get through. That gap is what readability names.
 
 ### Do and don't
 

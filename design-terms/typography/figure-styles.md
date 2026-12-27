@@ -90,7 +90,7 @@ Two neighbours are easy to mix up with figure styles, and each is a separate fea
 2. **A date inside a sentence.** The default figures of the font are fine here. If you want the year to blend in, try oldstyle proportional figures, so that "in 2019" sits in the line like the words around it.
 3. **Numbers beside capitals.** Use lining figures. In a heading such as "GATE 42", lining figures come closest to the height of the capitals, which is the [cap height](cap-height.md).<sup>28</sup>
 
-None of these is a rule you must follow. Butterick's Practical Typography says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>29</sup> Change them when the text has a job the default does not do, and a column of numbers is the clearest case.
+Butterick's Practical Typography, a style guide, says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>29</sup> Change them when the text has a job the default does not do.
 
 ***
 

@@ -41,14 +41,14 @@ The [typeface](../../programming-terms/fonts/typeface.md) changes the measure to
 
 The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowels and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the letters,<sup>6</sup> so they add to the count and not to the length of the line.
 
-So a measure is a number plus the script it was counted in. These are the numbers people quote, and they are not all the same kind of statement:
+So a measure is a number plus the script it was counted in. These are the numbers people quote, and what each one was made for:
 
-| Where the number comes from | What it says | What kind of statement it is |
+| Where the number comes from | What it says | What it was made for |
 | --- | --- | --- |
-| Butterick's Practical Typography, a style guide | An average of 45 to 90 characters, counting spaces<sup>7</sup> | Advice, for the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) |
-| A print guideline, quoted in The Elements of Typographic Style Applied to the Web | 45 to 75 characters for one column of text, with 66 as the ideal<sup>8</sup> | Advice, from book typography |
-| Requirements for Japanese Text Layout, from the W3C | At most about 40 characters in horizontal text, and about 52 in vertical text<sup>9</sup> | Advice, for Japanese |
-| WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, success criterion 1.4.8 | Readers can get lines of "no more than 80 characters or glyphs (40 if CJK)"<sup>10</sup> | A requirement at Level AAA, the strictest. The browser may be what provides it<sup>11</sup> |
+| Butterick's Practical Typography, a style guide | An average of 45 to 90 characters, counting spaces<sup>7</sup> | Text in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) |
+| A print guideline, quoted in The Elements of Typographic Style Applied to the Web | 45 to 75 characters for one column of text, with 66 as the ideal<sup>8</sup> | Printed books |
+| Requirements for Japanese Text Layout, from the W3C | At most about 40 characters in horizontal text, and about 52 in vertical text<sup>9</sup> | Japanese text |
+| WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, success criterion 1.4.8 | Readers can get lines of "no more than 80 characters or glyphs (40 if CJK)"<sup>10</sup> | Web pages. It is a requirement at Level AAA, the strictest. The browser may be what provides it<sup>11</sup> |
 
 When the measure changes, a team looks at the [line height](line-height.md) next, because longer lines usually need more space between them.
 
@@ -67,7 +67,7 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 | Give paragraphs a maximum measure, as a width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Let a wide column decide how long the lines get. |
 | Set the width in a unit that grows with the text, such as `em`, which is equal to the font size.<sup>12</sup> The W3C recommends this kind of unit for column widths.<sup>13</sup> | Save it in pixels. When a reader makes the text larger, fewer characters fit. A line that held about 66 characters at 12px holds about 50 at 16px.<sup>14</sup> |
 | Give longer lines more space between them when they need it, as they usually do, so that the eye finds the next line.<sup>15</sup> | Make a column wider and keep the old line height without looking at the text again. |
-| Set a measure for each script, and check it with real text. The guidance published with WCAG advises no more than 80 characters, or 40 for Chinese, Japanese and Korean.<sup>16</sup> Treat that as the outer limit. | Count in English and use the number for every script. |
+| Set a measure for each script, and check it with real text. Stay within 80 characters, or 40 for Chinese, Japanese and Korean, the limit in the guidance published with WCAG.<sup>16</sup> | Count in English and use the number for every script. |
 
 ### Common mistake
 
@@ -118,7 +118,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a good line holds about half as many
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, and then the comfortable number of characters in a line may be a different one
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the advice of 45 to 90 characters is for Latin letters, so do not use that range for every script
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the range of 45 to 90 characters is for Latin letters, so do not use it for every script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Set a maximum measure for each script, and check it with real text
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowels sit above the letters, so a line can hold more characters than its length suggests
 * [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower letters, so the same column holds a different number of characters
