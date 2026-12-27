@@ -124,9 +124,9 @@ To try this in your own design file, start here.
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Wrapper</summary>
+<summary>Backlinks: 4 pages that link to Wrapper</summary>
 
-**Design systems (5):** [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Parent component](parent-component.md)
+**Design systems (3):** [Component anatomy](component-anatomy.md) · [Design element](design-element.md) · [Parent component](parent-component.md)
 
 **Design tokens (1):** [Spacing](../design-tokens/spacing.md)
 

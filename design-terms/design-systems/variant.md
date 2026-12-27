@@ -144,9 +144,9 @@ To try this in your own design file, start here.
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Variant</summary>
+<summary>Backlinks: 13 pages that link to Variant</summary>
 
-**Design systems (13):** [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Variation](variation.md) · [Versioning](versioning.md)
+**Design systems (12):** [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Figma variable](../figma-variable.md) · [Instance](instance.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Slot](slot.md) · [Variation](variation.md) · [Versioning](versioning.md)
 
 **Language & linguistic terms (1):** [Language](../../language-terms/linguistics/language.md)
 

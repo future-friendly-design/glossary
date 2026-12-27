@@ -105,13 +105,11 @@ Splitting on whitespace to count words, truncate text, or build a search index. 
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Segmentation</summary>
+<summary>Backlinks: 14 pages that link to Segmentation</summary>
 
 **Text encoding & character terms (2):** [Grapheme cluster](grapheme-cluster.md) · [Unicode Standard](unicode-standard.md)
 
 **Writing systems & script terms (7):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tsheg](../../language-terms/writing-systems-and-scripts/tsheg.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Internationalization & localization terms (3):** [ICU](../internationalization-and-localization/icu.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Truncation](../internationalization-and-localization/truncation.md)
 

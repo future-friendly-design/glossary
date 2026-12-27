@@ -123,13 +123,11 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Pseudolocalization</summary>
+<summary>Backlinks: 6 pages that link to Pseudolocalization</summary>
 
 **Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
 
 **Language & linguistic terms (2):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Language](../../language-terms/linguistics/language.md)
-
-**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 </details>
 

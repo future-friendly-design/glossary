@@ -106,13 +106,11 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Leading</summary>
+<summary>Backlinks: 10 pages that link to Leading</summary>
 
 **Typography (5):** [Baseline](baseline.md) · [Line height](line-height.md) · [Readability](readability.md) · [Tracking](tracking.md) · [Vertical trim](vertical-trim.md)
 
 **Writing systems & script terms (3):** [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Vertical text](../../terms/vertical-text.md)
-
-**Design systems (2):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md)
 
 **Font terms (1):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md)
 

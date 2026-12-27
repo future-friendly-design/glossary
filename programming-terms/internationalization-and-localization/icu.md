@@ -110,13 +110,11 @@ This is where ICU reaches into design. A message has to be written and translate
 
 <details>
 
-<summary>Backlinks: 9 pages that link to ICU</summary>
+<summary>Backlinks: 8 pages that link to ICU</summary>
 
 **Internationalization & localization terms (4):** [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
 
 **Writing systems & script terms (2):** [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
-
-**Design systems (1):** [Component](../../design-terms/component.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md)
 

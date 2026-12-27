@@ -106,9 +106,9 @@ When you compose one of your own, try giving the parent what belongs to the whol
 
 <details>
 
-<summary>Backlinks: 5 pages that link to Composed component</summary>
+<summary>Backlinks: 4 pages that link to Composed component</summary>
 
-**Design systems (5):** [Child component](child-component.md) · [Component](../component.md) · [Design system](../design-system.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md)
+**Design systems (4):** [Child component](child-component.md) · [Component](../component.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md)
 
 </details>
 

@@ -144,11 +144,11 @@ Try it with one value from your own system. Follow the references until you reac
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Alias token</summary>
+<summary>Backlinks: 15 pages that link to Alias token</summary>
 
 **Design tokens (14):** [Brand](brand.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Option token](option-token.md) · [Scale](scale.md) · [Style Dictionary](style-dictionary.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token structure](token-structure.md) · [Token value](token-value.md)
 
-**Design systems (4):** [Component](../component.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Theme](../theme.md)
+**Design systems (1):** [Figma variable](../figma-variable.md)
 
 </details>
 

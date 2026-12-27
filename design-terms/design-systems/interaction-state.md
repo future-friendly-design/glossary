@@ -162,9 +162,9 @@ If you want to try this with your own components, start here.
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Interaction state</summary>
+<summary>Backlinks: 15 pages that link to Interaction state</summary>
 
-**Design systems (12):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md)
+**Design systems (10):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Handoff](handoff.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md) · [Variant](variant.md)
 
 **Design tokens (4):** [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Controlled vocabulary](../design-tokens/controlled-vocabulary.md) · [Naming pattern](../design-tokens/naming-pattern.md)
 

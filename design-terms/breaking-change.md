@@ -107,25 +107,25 @@ When you have to make a breaking change, try this.
 
 <details>
 
-<summary>Before you rename or replace something: will it break somebody's work? (6)</summary>
+<summary>Before you rename or replace something: will it break somebody's work? (5)</summary>
 
 * [Component](component.md): a reusable piece of an interface. A new name for it can break the code, and new names for its layers can undo changes people made to their copies
 * [Component property](design-systems/component-property.md): a choice people can make on a component, such as its size. Renaming one can break the code that sets it
-* [Design token](design-token.md): a design decision written down with a name. Code asks for that name, so a new name can break it, while a new value can arrive on its own
 * [Relationship](systems-thinking/relationship.md): how a change to one part influences another. A rename can break things for everybody whose work is connected to the old name
 * [Token name](design-tokens/token-name.md): how design and code ask for a token. A name that stays true when the colour changes does not have to be replaced
-* [Typography](../terms/typography.md): every choice about how text looks. Nathan Curtis, who writes about design systems, proposes that some changes to it count as breaking, even when no name changes
+* [Typography](../terms/typography.md): every choice about how text looks. New type can make text wrap or be cut off, so Nathan Curtis, who writes about design systems, proposes to count some of those changes as breaking
 
 </details>
 
 <details>
 
-<summary>To change a decision and keep the name: what can take the change? (4)</summary>
+<summary>To change a value and keep the name: what stays safe? (5)</summary>
 
 * [Brand](design-tokens/brand.md): one kind of theme. A second brand can give the same names other values, so the code does not have to change
-* [Component-specific token](design-tokens/component-specific-token.md): a token made for one component. The developer keeps using its name while the decisions behind it change
-* [Decision token](design-tokens/decision-token.md): named for how a value is meant to be used. When a button's own token points to another decision token, the name that the code uses stays the same
-* [Theme](theme.md): the styling decisions for one context, such as dark mode. A theme can give a token another value, and that breaks nothing as long as every theme uses the same names
+* [Component-specific token](design-tokens/component-specific-token.md): a token usually made for one part of a component. The developer keeps using its name while the decisions behind it change
+* [Decision token](design-tokens/decision-token.md): named for how a value is meant to be used. When a component-specific token points to a different one, the name that the code uses stays the same
+* [Design token](design-token.md): a design decision written down with a name. The code asks for the name, so a darker blue can arrive with an update, and nobody has to change the code
+* [Theme](theme.md): the styling decisions for one context, such as dark mode. A theme can give a token another value, and code that asks for the token still finds it, as long as every theme uses the same names
 
 </details>
 
@@ -144,11 +144,11 @@ When you have to make a breaking change, try this.
 
 <summary>Backlinks: 16 pages that link to Breaking change</summary>
 
-**Design systems (10):** [Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Versioning](design-systems/versioning.md)
+**Design systems (9):** [Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md) · [Versioning](design-systems/versioning.md)
 
 **Design tokens (5):** [Brand](design-tokens/brand.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Design token](design-token.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md)
 
-**Systems thinking (1):** [Relationship](systems-thinking/relationship.md)
+**Systems thinking (2):** [Relationship](systems-thinking/relationship.md) · [Systems map](systems-thinking/systems-map.md)
 
 </details>
 

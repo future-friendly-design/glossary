@@ -149,15 +149,13 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Case mapping</summary>
+<summary>Backlinks: 8 pages that link to Case mapping</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
 
 **Writing systems & script terms (4):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
 
 **Design tokens (2):** [Casing](../../design-terms/design-tokens/casing.md) · [Token description](../../design-terms/design-tokens/token-description.md)
-
-**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 </details>
 

@@ -129,9 +129,9 @@ To try this with a component of your own, start here.
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Condition</summary>
+<summary>Backlinks: 7 pages that link to Condition</summary>
 
-**Design systems (7):** [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Variation](variation.md)
+**Design systems (6):** [Component](../component.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Variation](variation.md)
 
 **Design tokens (1):** [Naming pattern](../design-tokens/naming-pattern.md)
 

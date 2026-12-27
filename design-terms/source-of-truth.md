@@ -124,9 +124,9 @@ Whatever you choose, write down which place is the source for each kind of infor
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Source of truth</summary>
+<summary>Backlinks: 13 pages that link to Source of truth</summary>
 
-**Design systems (9):** [Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md)
+**Design systems (7):** [Architecture decision record](architecture-decision-record.md) · [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md)
 
 **Language & linguistic terms (3):** [Autonym](../language-terms/linguistics/autonym.md) · [UNESCO Atlas of the World's Languages in Danger](../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md)
 

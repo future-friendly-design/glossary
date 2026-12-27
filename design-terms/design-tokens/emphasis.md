@@ -139,11 +139,11 @@ When you choose your own levels, try this.
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Emphasis</summary>
+<summary>Backlinks: 13 pages that link to Emphasis</summary>
 
 **Design tokens (5):** [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Elevation](elevation.md) · [Hierarchy](hierarchy.md) · [Scale](scale.md)
 
-**Design systems (7):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variation](../design-systems/variation.md)
+**Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Component property](../design-systems/component-property.md) · [Text style](../design-systems/text-style.md) · [Variation](../design-systems/variation.md)
 
 **Font terms (3):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md)
 

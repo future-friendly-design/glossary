@@ -20,7 +20,7 @@ related:
   - scaling
   - design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -84,23 +84,55 @@ If another framework suits your team better, use it. The habit of asking what so
 
 ***
 
-### Also called
+## References
 
-Some people say system thinking, without the "s", as MIT xPRO does in the name of its course.<sup>5</sup> Thinking in systems means the same thing, and *Thinking in Systems* is the title of Donella Meadows' well-known book. Thinking systematically is different. It means working in an orderly way, step by step, and you can do that without looking at how things are connected.
+**Also called:**
+
+* System thinking: the name of [a course by MIT xPRO](https://learn-xpro.mit.edu/system-thinking)
 
 ### Related terms and mentions
 
-[Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Relationship](relationship.md) · [Scaling](scaling.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Systems thinking terms](./)
+<details>
 
-### Further reading
+<summary>To look at the whole before you change a part: what do you have to find? (4)</summary>
+
+* [Relationship](relationship.md): how a change to one part influences another. Ask what each part is connected to, and not only whether it is good
+* [System](system.md): a set of related parts that work together. In systems thinking, a button, a design system and a company can each be one
+* [System boundary](system-boundary.md): the line between what you are looking at and everything else. It can move when your question changes
+* [Systems map](systems-map.md): a picture of the parts and how they are related. It lets several people check one idea of the system together
+
+</details>
+
+<details>
+
+<summary>To use systems thinking on a design system: what is easy to miss? (5)</summary>
+
+* [Design system](../design-system.md): full of parts that depend on each other, so a fix to one part can change another
+* [Figma variable](../figma-variable.md): a value saved under a name in Figma. The variables are in rows and columns, and a system with brands, modes and screen sizes has more sides than that
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Light text on a dark background may need another weight, so dark mode is not only about colours
+* [Scaling](scaling.md): doing more without the same amount of extra work. Before you add a brand, look at which parts it will reach
+* [Theme dimension](../design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. Asking "is this a brand or a mode?" keeps two switches from being mixed up
+
+</details>
+
+<details>
+
+<summary>Backlinks: 6 pages that link to Systems thinking</summary>
+
+**Systems thinking (5):** [Relationship](relationship.md) · [Scaling](scaling.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md)
+
+**Design systems (1):** [Design system](../design-system.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Dancing With Systems (Donella Meadows)](https://donellameadows.org/archives/dancing-with-systems/)
 * Resource library: [Four building blocks of systems thinking (Derek Cabrera and Laura Cabrera)](https://i2insights.org/2022/04/12/dsrp-systems-thinking-building-blocks/)
 
-### Sources
+## Cited sources
 
 1. "It’s important to remember that the term “systems thinking” can mean different things to different people." - Michael Goodman, Systems Thinking: What, Why, When, Where, and How?, The Systems Thinker [https://thesystemsthinker.com/systems-thinking-what-why-when-where-and-how/](https://thesystemsthinker.com/systems-thinking-what-why-when-where-and-how/)
 2. "We briefly present DSRP theory which describes four universal patterns" - Derek Cabrera and Laura Cabrera, Four building blocks of systems thinking, i2Insights [https://i2insights.org/2022/04/12/dsrp-systems-thinking-building-blocks/](https://i2insights.org/2022/04/12/dsrp-systems-thinking-building-blocks/)
 3. "Have the group describe the problem from all three angles: events, patterns, and structure" - Michael Goodman, Systems Thinking: What, Why, When, Where, and How?, The Systems Thinker [https://thesystemsthinker.com/systems-thinking-what-why-when-where-and-how/](https://thesystemsthinker.com/systems-thinking-what-why-when-where-and-how/)
 4. "Systems thinking focuses on analyzing how individual parts of the system interact with other parts to produce significant impacts on the system as a whole." - Module 4: System Mapping, Policy Horizons Canada [https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml](https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml)
-5. "solid understanding of the foundation of system thinking" - System Thinking, MIT xPRO [https://learn-xpro.mit.edu/system-thinking](https://learn-xpro.mit.edu/system-thinking)
