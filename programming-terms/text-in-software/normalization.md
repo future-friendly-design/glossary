@@ -45,11 +45,11 @@ Normalization rewrites text into one consistent form, so that the same text, sto
 
 ### Why it matters in design systems
 
-The same visible text can be stored in more than one way. `é` can be a single [character](character.md) with the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) already built in, or the plain letter `e` followed by a separate accent character. A reader cannot tell the two apart. Software comparing them piece by piece can, and reports that they do not match.
+A customer is in the table, and the filter above it does not find them. When a team imports a list of customers, some names can arrive in another form than the one people type, although they look the same, so the filter can miss them. A developer then adds normalization to the filter [component](../../design-terms/component.md), so every screen that uses it matches both forms once it has the new version.
+
+The same visible text can be stored in more than one way. `é` can be a single [character](character.md) with the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) already built in, or the plain letter `e` followed by a separate accent character. A reader cannot tell the two apart. Software comparing them piece by piece can, and reports that they do not match. So the form that a name is stored in matters to every component that compares text, such as the filter above a table.
 
 Normalization is the repair: rewrite both into whichever form you have chosen, and only then compare. Unicode defines four such forms in one of its annexes, UAX #15.<sup>2</sup> NFC usually composes sequences into [precomposed characters](precomposed-character.md), while NFD takes them apart, usually into a base plus [combining marks](combining-mark.md). Two stronger forms, NFKC and NFKD, called the compatibility forms, also turn into ordinary characters some variants that NFC and NFD keep: a [full-width](full-width.md) letter into an ordinary one, or a [ligature](../fonts/ligature.md) that is stored as one character, `ﬁ`, into its separate letters. Normalization also puts combining marks into a fixed order when their order makes no visible difference, such as one [mark](../../language-terms/writing-systems-and-scripts/mark.md) above the base and one below, so the text matches whichever mark was typed first.<sup>3</sup>
-
-The form that a name is stored in matters to every [component](../../design-terms/component.md) that compares text, such as the filter above a table. When a team imports a list of customers, some names can arrive in another form than the one people type, so the filter can miss them. A developer then adds normalization to the filter component, so every screen that uses it matches both forms once it has the new version.
 
 ### Example
 
