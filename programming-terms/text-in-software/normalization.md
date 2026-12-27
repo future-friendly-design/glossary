@@ -12,8 +12,8 @@ keywords:
 level: advanced
 depth: deep
 summary: >-
-  Normalization rewrites text into one consistent form, so that two pieces of
-  text that look the same to a reader also match when software compares them.
+  Normalization rewrites text into one consistent form, so that the same text,
+  stored in two different ways, matches when software compares it.
 related:
   - precomposed-character
   - combining-mark
@@ -41,7 +41,7 @@ tags:
 
 ## Definition
 
-Normalization rewrites text into one consistent form, so that two pieces of text that look the same to a reader also match when software compares them.<sup>1</sup>
+Normalization rewrites text into one consistent form, so that the same text, stored in two different ways, matches when software compares it.<sup>1</sup>
 
 ### Why it matters in design systems
 
@@ -79,7 +79,7 @@ Comparing, searching, or deduplicating user text without normalizing first. Two 
 * [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. NFD, another of the four forms, keeps accents this way, so do not mix it with NFC in one list
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a search with an accent stored in both ways, because typing a name twice on one keyboard does not show the problem
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. People can type a mark above and a mark below in either order. Both look the same, and normalization puts the marks in one order
-* [Precomposed character](precomposed-character.md): one character with its accent built in. NFC, one of the four forms, usually chooses it, so ask for NFC in the sign-up page, the database and the search alike
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several, such as `é`. NFC, one of the four forms, usually chooses it, so ask for NFC in the sign-up page, the database and the search alike
 
 </details>
 
