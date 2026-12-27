@@ -36,15 +36,13 @@ tags:
 
 Font subsetting is the practice of making a smaller copy of a font file by keeping only the glyphs and instructions needed for the characters a product expects to use.<sup>1</sup>
 
-Font subsetting is something done to a [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup>
-
-A subset is a smaller part taken from a whole set. A font holds one or more shapes, called [glyphs](glyph.md), for each [character](../text-in-software/character.md) it covers, together with instructions for swapping and placing those glyphs. The smaller copy is called a subset font, or just a subset.
+A [font](font.md) is a file that holds one or more shapes, called [glyphs](glyph.md), for each [character](../text-in-software/character.md) it covers, together with instructions for swapping and placing those glyphs. A subset is a smaller part taken from a whole set, so the smaller copy made from a font is called a subset font, or just a subset.<sup>2</sup>
 
 ### Why it matters in design systems
 
-A font is a file, and a file has to be downloaded before a page can use it. A font that covers many [scripts](../../language-terms/writing-systems-and-scripts/script.md) can be a large file, and a page written in one [language](../../language-terms/linguistics/language.md) uses only a small part of it. Subsetting removes the rest so the page appears sooner. It is a sensible thing to do. It is also done out of the designer's sight, in the step that prepares a product for release, or by the service that hosts the fonts. Google Fonts, one such service, uses the slicing described below extensively.<sup>3</sup>
+A font that is not already on a reader's device has to be downloaded before a page can use it. A font that covers many [scripts](../../language-terms/writing-systems-and-scripts/script.md) can be a large file, and a page written in one [language](../../language-terms/linguistics/language.md) uses only a small part of it. Subsetting removes the rest so the page can appear sooner. It is a sensible thing to do. It is also done out of the designer's sight, in the step that prepares a product for release, or by the service that hosts the fonts. Google Fonts, one such service, uses the slicing described below extensively.<sup>3</sup>
 
-Subsetting changes a font's [coverage](font-coverage.md), the set of characters it has glyphs for, so the font you chose and tested is no longer the font your readers receive.
+Subsetting can change a font's [coverage](font-coverage.md), the set of characters it has glyphs for, and the font you chose and tested is no longer the file your readers receive.
 
 There are two common ways to do it.
 
@@ -53,17 +51,17 @@ There are two common ways to do it.
 | Cut it once        | One smaller file is made in advance from a list of characters. Everything not on the list is removed.                                                                    | Whoever wrote the list.          |
 | Cut it into slices | The font is split into several files, each labelled with the characters it holds. The browser downloads a slice only when the page uses a character from it.<sup>4</sup> | The text on the page, each time. |
 
-On the web, the label on a slice is written in CSS, the language that sets how web pages look, with a setting called `unicode-range`. A browser is not allowed to use a slice for any character outside its label.<sup>5</sup>
+On the web, the label on a slice is written in [CSS](../css.md), the language that sets how web pages look, with a setting called `unicode-range`. A browser is not allowed to use a slice for any character outside its label.<sup>5</sup>
 
-Both ways carry the same two risks, and neither risk produces an error message.
+There are two risks, and neither one produces an error message. Cutting a font once carries both. Slicing carries the second, and the first only when some characters are left out of every slice.
 
 **The first risk is text nobody listed.** A list of characters is a prediction about what people will write, and people write their names. Suppose a subset kept only the letters English uses. Vietnamese is also written in [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and in the phrase Tiếng Việt ("Vietnamese") the letters ế and ệ are not on that list. The software takes those two letters from some other font, called a [fallback font](fallback-font.md), and the rest from yours, so one word is shown in two fonts.<sup>6</sup> For a script that was left out entirely, such as the [Ethiopic](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) in ሰላም ("selam", "peace"), the whole word goes to a fallback font, or to empty boxes, called [tofu](tofu.md), when the device has no font for it. The full font may have held every one of those glyphs. The file that was shipped does not.
 
 **The second risk is losing the instructions.** Many scripts need more than one glyph per character. In [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the letters kāf ك, tāʾ ت and bāʾ ب connect when they form the word كتب, and the font holds the instructions that make them connect. A subsetting tool has settings for which of these instructions are kept and which are dropped.<sup>7</sup> Slicing has its own version of the problem, because instructions that link a character in one slice to a character in another can be lost.<sup>8</sup> A working group at W3C, the body that sets web standards, studied slicing and gives an example from the scripts of India. When one font covers two of those scripts and is sliced by script, the characters the two scripts share are taken from only one slice, and the text becomes unreadable.<sup>9</sup> Every character still appears. The word is wrong.
 
-Both failures are invisible to the team that caused them, because the team's own text was on the list. So the questions are worth asking before the font is shipped:
+Both failures are easy for the team to miss. Its own text was on the list, and when instructions are lost, every character still appears. So the questions are worth asking before the font is shipped:
 
-* **What was the subset built from?** It should be built from the scripts and languages the product supports, including text people type in. It should never be built from the words that happen to be in the product today.
+* **What was the subset built from?** It should be built from the scripts and languages the product supports, including text people type in. A list made only from the words in the product today misses what people type in tomorrow.
 * **Were the instructions for each script kept?** Ask for a real word in each supported script to be checked after subsetting, by someone who reads it.
 * **What happens to a character outside the subset?** There should be a named fallback font for each script, chosen on purpose.
 * **Is it tested again when the release process changes?** A subset is made by a setting, and a setting can change without anyone looking at the text.
@@ -86,7 +84,7 @@ Both failures are invisible to the team that caused them, because the team's own
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Keep the ones people can type, such as in names, and not only the ones on the page today
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. The cut can remove them, so digits may stop lining up in a table
-* [Language](../../language-terms/linguistics/language.md): build the subset from the languages you support. A list made for English leaves out symbols that other languages need
+* [Language](../../language-terms/linguistics/language.md): build the subset from the languages you support. A list made for English leaves out characters that other languages need
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. A subset with only English letters can leave one Vietnamese word shown in two fonts
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters with shapes of their own. The cut can remove them, so ask for `smcp` and `c2sc` by name
 
@@ -98,7 +96,7 @@ Both failures are invisible to the team that caused them, because the team's own
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): the letters can stop connecting when the cut removes the font's instructions, although every letter still appears
 * [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): it has hundreds of characters, one for each syllable, so a partial subset drops real syllables
-* [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. One odd symbol in a word can mean that the subset does not have it
+* [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. When one character in a word looks different, the subset may not have a shape for it
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the file you ship, because the subset covers less than the full font
 * [Glyph](glyph.md): one of the shapes in a font. The subset can lack a glyph that the full font has, so compare the two before you look for another font
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Two scripts in one font can share characters, and slicing the font by script can break one of them

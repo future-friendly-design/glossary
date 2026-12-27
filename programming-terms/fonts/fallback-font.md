@@ -39,30 +39,30 @@ A fallback font is a font that software uses when your main font has no glyph fo
 
 A fallback font is a kind of [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup> You can choose fallback fonts yourself, or the device chooses one for you.
 
-A font only has [glyphs](glyph.md) for the [characters](../text-in-software/character.md) its makers drew, and that set of characters is its [font coverage](font-coverage.md). So a product does not name one font. It names a list of fonts in order of preference, often called a font stack, and every font after the first one is a fallback.
+A font only has [glyphs](glyph.md) for the [characters](../text-in-software/character.md) its makers chose to cover, and that set of characters is its [font coverage](font-coverage.md). So a product can name more than one font. It gives a list of fonts in order of preference, often called a font stack, and every font after the first one is a fallback.
 
 ### Why it matters in design systems
 
-Look closely at a line of text that mixes two [scripts](../../language-terms/writing-systems-and-scripts/script.md), such as an English sentence with a name from another script in the middle of it. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is being shown in a different font.
+Look closely at a line of text that mixes two [scripts](../../language-terms/writing-systems-and-scripts/script.md), such as an English sentence with a name written in another script in the middle of it. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is being shown in a different font.
 
-This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, your device has no font for Ethiopic at all.
+This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, the browser found no font with Ethiopic glyphs on your device.
 
-The software goes through the text one character at a time, and for each character it works down these steps until one of them succeeds.<sup>3</sup>
+The software goes through the text one character at a time, and for each character it works down these steps until one of them succeeds.<sup>3</sup> A letter and the marks stored after it are kept together when one font has them all.<sup>4</sup>
 
 | Step | What the software tries                                                | Who chose the result                                                                        |
 | ---- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | 1    | The first font in your list.                                           | You.                                                                                        |
-| 2    | Each later font in your list, in order.<sup>4</sup>                    | You.                                                                                        |
-| 3    | Any font on the device that has a glyph for the character.<sup>5</sup> | The browser and the device. The result can differ from one browser to the next.<sup>6</sup> |
-| 4    | Nothing has it, so a placeholder is shown.<sup>7</sup>                 | Nobody.                                                                                     |
+| 2    | Each later font in your list, in order.<sup>5</sup>                    | You.                                                                                        |
+| 3    | A font on the device that has a glyph for the character.<sup>6</sup> A browser may leave out fonts that the person installed.<sup>7</sup> | The browser and the device. The result can differ from one browser to the next.<sup>8</sup> |
+| 4    | Nothing has it, so a placeholder is shown.<sup>9</sup>                 | Nobody.                                                                                     |
 
-These are the steps a web browser follows. They come from CSS, the language that sets how web pages look, where the list is written with a property called `font-family`. The placeholder in step 4 is usually an empty box, nicknamed [tofu](tofu.md).
+These are the steps a web browser follows. They come from [CSS](../css.md), the language that sets how web pages look, where the list is written with a property called `font-family`. The placeholder in step 4 is usually an empty box, nicknamed [tofu](tofu.md).
 
-Because the search runs for each character, a single line can be shown in two or three fonts, and so can a single word.
+Because the search runs for each character, a single line can be shown in two or three fonts, and so can a single word. When the font changes inside a word, software [shapes](../text-shaping-and-layout/text-shaping.md) each part by itself, so letters that should connect may stand apart.<sup>10</sup>
 
-Two fonts set to the same size do not look the same size.<sup>8</sup> The fallback can look bigger or smaller than its neighbours even though every setting is identical. Fonts made for different scripts also need different amounts of room above and below the line,<sup>9</sup> which each font stores as its [ascent and descent](ascent-and-descent.md). And CSS only promises that lines will sit exactly one [line height](../../design-terms/typography/line-height.md) apart when all of their text is in the same font.<sup>10</sup> So mixed-script text can shift. Lines may sit further apart where the fallback appears, and a button that fitted its label in one [language](../../language-terms/linguistics/language.md) may no longer fit it in another.
+Two fonts set to the same size may not look the same size.<sup>11</sup> The fallback can look bigger or smaller than its neighbours even though every setting is identical. Fonts made for different scripts also need different amounts of room above and below the line,<sup>12</sup> which each font stores as its [ascent and descent](ascent-and-descent.md). And CSS only promises that lines will sit exactly one [line height](../../design-terms/typography/line-height.md) apart when all of their text is in the same font.<sup>13</sup> So mixed-script text can shift. When the line height is left to the font (`normal` in CSS), lines may sit further apart where the fallback appears.<sup>14</sup> A button that fitted its label in one [language](../../language-terms/linguistics/language.md) may no longer fit it in another.
 
-A fallback can also appear while a page loads. A font that has to be downloaded is not there in the first moment, so the page may be shown in a fallback first and then shown again when your font arrives. If the two fonts have different proportions, the whole layout moves in front of the reader. The closer the fallback's proportions are to your font's, the smaller that movement is.<sup>11</sup>
+A fallback can also appear while a page loads. A font that has to be downloaded is not there in the first moment, so the page may be shown in a fallback first and then shown again when your font arrives. If the two fonts have different proportions, the whole layout moves in front of the reader. The closer the fallback's proportions are to your font's, the smaller that movement is.<sup>15</sup>
 
 ### Common mistake
 
@@ -71,8 +71,8 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 ### In practice
 
 * **Name a font for every script you support.** Put it in the list on purpose, so that step 3 is rarely reached. In a [design system](../../design-terms/design-system.md) this means the [font family](typeface.md) value is a list, not one name. For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif`. The [Noto fonts](noto-fonts.md) are a free collection with a family for many scripts.
-* **End the list with a generic name.** Names such as `sans-serif` mean "any font of this general kind", and adding one as the last item is the recommended safety net.<sup>12</sup> It is not a design choice, though. What a generic name gives you can change with the character, the language of the text and the person's own settings.<sup>13</sup>
-* **Choose fallbacks that sit well beside the main font.** Compare them in a real mixed-script line, at the sizes you use. Look at [weight](font-weight.md), apparent size and the height of the line, and adjust the fallback, not the main font.
+* **End the list with a generic name.** Names such as `sans-serif` mean "any font of this general kind". With one as the last item, the browser still has a font to try when the others are not available.<sup>16</sup> It is not a design choice, though. What a generic name gives you can change with the character, the language of the text and the person's own settings.<sup>17</sup>
+* **Choose fallbacks that sit well beside the main font.** Compare them in a real mixed-script line, at the sizes you use. Look at [weight](font-weight.md), apparent size and the height of the line, and if they do not match, choose another fallback before you change the main font.
 * **Check that the fallback is correct, not only present.** A font can hold every character of a script and still lack the instructions it needs for connecting or stacking its shapes. [Font coverage](font-coverage.md) explains how to test for that.
 
 ***
@@ -104,14 +104,15 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 <details>
 
-<summary>To find out why one word looks different: did a fallback step in? (7)</summary>
+<summary>To find out why one word looks different: did a fallback step in? (8)</summary>
 
 * [Character](../text-in-software/character.md): software chooses a font for each character, so one word can be shown in two fonts
 * [Faux bold](faux-bold.md): bold that software imitates. The fallback may have no bold, so the same style can be real bold in one script and imitated in another
 * [Font coverage](font-coverage.md): the characters a font has shapes for. A fallback steps in where the coverage of your main font stops
-* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A symbol that was left out of the copy is shown in a fallback, although the full font has it
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A character whose glyph was left out of the copy is shown in a fallback, although the full font has the glyph
 * [Glyph](glyph.md): the shape a font holds for a character. When the main font has none for a character, software looks in the next font
 * [OpenType features](opentype-features.md): named instructions in a font file. The fallback may not have the feature you switched on, such as digits that line up, and nothing warns you
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. A change of font inside a word splits this step, so joined letters can come apart
 * [Tofu](tofu.md): the empty box people see when no fallback has a shape for the character
 
 </details>
@@ -120,11 +121,11 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 <summary>To keep the layout steady: what can change when a fallback steps in? (6)</summary>
 
-* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The fallback has two numbers of its own, so the text can jump
+* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The fallback has numbers of its own, so the text can jump
 * [Font weight](font-weight.md): how thick the strokes are. The fallback can look heavier or lighter than the main font, so compare them in one line
-* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two letters. Most kerning is stored in the font, so the gaps can look different in the fallback
+* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. Most kerning is stored in the font, so the gaps can look different in the fallback
 * [Language](../../language-terms/linguistics/language.md): a button that fits its label in one language may not fit it in another, when that label is shown in the fallback
-* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Lines can sit further apart where part of the text is in a fallback
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. When it is left to the font (`normal` in CSS), lines can sit further apart where part of the text is in a fallback
 * [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. If it is different in the fallback, that text looks like another size
 
 </details>
@@ -155,13 +156,17 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 1. "If no matching face exists or the matched face does not contain a glyph for the character to be rendered, the next family name is selected and the previous three steps repeated" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 2. "A font provides a resource containing the visual representation of characters" "At the simplest level it contains information that maps character codes to shapes (called glyphs) that represent these characters" - CSS Fonts Module Level 3, W3C Recommendation, section 1 [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
 3. "For each character in the run a font family is chosen and a particular font face is selected containing a glyph for that character" - CSS Fonts Module Level 3, W3C Recommendation, section 5 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-4. "font selection is done one character at a time, so that if an available font does not have a glyph for a needed character, the latter fonts are tried" - font-family, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family)
-5. "If there are no more font families to be evaluated and no matching face has been found, then the user agent performs a system font fallback procedure to find the best match for the character to be rendered" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-6. "The result of this procedure may vary across user agents" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-7. "If a particular character cannot be displayed using any font, the user agent should indicate by some means that a character is not being displayed" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-8. "For any given font size, the apparent size and legibility of text varies across fonts" - CSS Fonts Module Level 3, W3C Recommendation, section 3.6 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-9. "different scripts prefer different line metrics. Noto tries to provide suitable line metrics for each script rather than forcing all scripts to fit one" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
-10. "When there is only one value of 'line-height' for all inline boxes in a block container box and they are all in the same font (and there are no replaced elements, inline-block elements, etc.), the above will ensure that baselines of successive lines are exactly 'line-height' apart" - CSS 2, W3C Recommendation, section 10.8.1 [https://www.w3.org/TR/CSS2/visudet.html#leading](https://www.w3.org/TR/CSS2/visudet.html#leading)
-11. "Authors are advised to use fallback fonts in their font lists that closely match the metrics of the downloadable fonts to avoid large page reflows where possible" - CSS Fonts Module Level 3, W3C Recommendation, section 4.8 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-12. "Authors are encouraged to append a generic font family as a last alternative for improved robustness" - CSS Fonts Module Level 3, W3C Recommendation, section 3.1 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-13. "the generics may be composite faces (with different typefaces based on such things as the Unicode range of the character, the language of the containing element, user preferences and system settings, among others)" - CSS Fonts Module Level 3, W3C Recommendation, section 3.1.1 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+4. "For a given cluster containing a base character, b and a sequence of combining characters c1, c2… , the entire cluster is matched using these steps" - CSS Fonts Module Level 4, W3C, section 5.3 [https://www.w3.org/TR/css-fonts-4/#cluster-matching](https://www.w3.org/TR/css-fonts-4/#cluster-matching)
+5. "font selection is done one character at a time, so that if an available font does not have a glyph for a needed character, the latter fonts are tried" - font-family, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family)
+6. "If there are no more font families to be evaluated and no matching face has been found, then the user agent performs a system font fallback procedure to find the best match for the character to be rendered" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+7. "UAs may alternatively choose to not initially expose any user-installed fonts to aid privacy on the web" - CSS Fonts Module Level 4, W3C [https://www.w3.org/TR/css-fonts-4/](https://www.w3.org/TR/css-fonts-4/)
+8. "The result of this procedure may vary across user agents" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+9. "If a particular character cannot be displayed using any font, the user agent should indicate by some means that a character is not being displayed" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+10. "if you change the font, font size, script, language, or direction within your string, then you will need to shape each run independently and output them independently" - What HarfBuzz doesn't do, HarfBuzz Manual [https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html](https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html)
+11. "For any given font size, the apparent size and legibility of text varies across fonts" - CSS Fonts Module Level 3, W3C Recommendation, section 3.6 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+12. "different scripts prefer different line metrics. Noto tries to provide suitable line metrics for each script rather than forcing all scripts to fit one" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
+13. "When there is only one value of 'line-height' for all inline boxes in a block container box and they are all in the same font (and there are no replaced elements, inline-block elements, etc.), the above will ensure that baselines of successive lines are exactly 'line-height' apart" - CSS 2, W3C Recommendation, section 10.8.1 [https://www.w3.org/TR/CSS2/visudet.html#leading](https://www.w3.org/TR/CSS2/visudet.html#leading)
+14. "Metrics from fonts other than the first available font only impact the layout bounds of an inline box with line-height: normal" - CSS Inline Layout Module Level 3, W3C [https://www.w3.org/TR/css-inline-3/](https://www.w3.org/TR/css-inline-3/)
+15. "Authors are advised to use fallback fonts in their font lists that closely match the metrics of the downloadable fonts to avoid large page reflows where possible" - CSS Fonts Module Level 3, W3C Recommendation, section 4.8 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+16. "Authors are encouraged to append a generic font family as a last alternative for improved robustness" - CSS Fonts Module Level 3, W3C Recommendation, section 3.1 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+17. "the generics may be composite faces (with different typefaces based on such things as the Unicode range of the character, the language of the containing element, user preferences and system settings, among others)" - CSS Fonts Module Level 3, W3C Recommendation, section 3.1.1 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)

@@ -95,7 +95,7 @@ To describe a system you work on, try writing down four things, one idea per sti
 * [Component anatomy](../design-systems/component-anatomy.md): the parts inside a component and how they are related. It is what you see when you zoom in on one component
 * [Design system](../design-system.md): made of several systems, such as naming, theming and components. Each one can be good, and they still have to work together
 * [Design token](../design-token.md): a design decision written down with a name. When two parts of the system use the same one, a new value changes both
-* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a text. It is one part of typography, and it can depend on the typeface and the size
+* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between the characters in a text. It is one part of typography, and it can depend on the typeface and the size
 * [Line height](../typography/line-height.md): how much space each line takes up. It is one part of typography, and a taller line can mean that a button has to grow
 
 </details>
