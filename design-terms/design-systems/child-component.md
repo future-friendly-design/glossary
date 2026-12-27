@@ -27,7 +27,7 @@ child_of: component
 contrasts_with:
   - nested-component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -95,24 +95,63 @@ Here are some things to try with your own.
 
 ***
 
-### Also called
+## References
 
-Some people say **subcomponent**. For Nathan Curtis, that is a component intended for use only within a specific parent or context.<sup>8</sup> Subframe describes its subcomponents as child components that belong to a parent.<sup>9</sup>
+**Parent:** [Component](../component.md)
 
-In everyday use, **child** is wider than this. In Figma, children are any objects contained within a parent,<sup>10</sup> so a text layer is a child too. In HTML, the code that gives a web page its structure, a child is anything directly inside something else.<sup>11</sup> People say child element when they mean a part, such as the label of a button, and child component when that part is a component of its own.
+**Also called:**
 
-React, a common way of building interfaces, uses parent and child for any components that are nested.<sup>12</sup> It doesn't matter there whether it was made only for that parent.
+* Subcomponent: the word [Nathan Curtis](https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a), who writes about design systems, and [Subframe](https://docs.subframe.com/design/components/subcomponents), a design tool, use
+* Child: a wider word. In [Figma](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships), it is anything inside a parent, so a text layer is a child too
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Relationship](../systems-thinking/relationship.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Wrapper](wrapper.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To decide whether a component is a child: would anybody use it alone? (3)</summary>
+
+* [Composed component](composed-component.md): built by combining other parts, such as a menu. A menu row is a child because it is made only for the menu
+* [Nested component](nested-component.md): works on its own as well. When people need your child component somewhere else, you can turn it into one of these
+* [Sibling component](sibling-component.md): a separate component of the same family. It can be used on its own, and a child cannot
+
+</details>
+
+<details>
+
+<summary>To set up the choices: what belongs to the child, and what to the parent? (2)</summary>
+
+* [Parent component](parent-component.md): sets the rules around the child, such as how far apart the rows of a menu are
+* [Selection state](selection-state.md): shows a choice that stays. In a list of answers, being selected belongs to one answer, so that choice goes on the child
+
+</details>
+
+<details>
+
+<summary>To publish a child component: who has to find it? (2)</summary>
+
+* [Component library](component-library.md): the collection of components a team publishes. The finished component depends on the child, so leaving the child out can cause trouble. It can be there and still be harder to find
+* [Design system](../design-system.md): serves product designers, who look for the finished menu, and the people who maintain the parts it is made of
+
+</details>
+
+<details>
+
+<summary>Backlinks: 12 pages that link to Child component</summary>
+
+**Design systems (10):** [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Wrapper](wrapper.md)
+
+**Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
+
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Parent, child, and sibling relationships (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 * Code & specs: [Understanding Your UI as a Tree (React)](https://react.dev/learn/understanding-your-ui-as-a-tree)
 
-### Sources
+## Cited sources
 
 1. "with names (ListItem or CardText) that prepend the parent name (List or Card) to establish scope and intent." - Subcomponents, Nathan Curtis [https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a](https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a)
 2. "The CardHeader component is used for a title, description, and optional action." - Card, shadcn/ui documentation [https://ui.shadcn.com/docs/components/base/card](https://ui.shadcn.com/docs/components/base/card)
@@ -121,8 +160,3 @@ React, a common way of building interfaces, uses parent and child for any compon
 5. "By excluding these from the publishing process, you can improve the experience for the users of the libraries" - Components, styles, and shared libraries, Figma [https://www.figma.com/best-practices/components-styles-and-shared-libraries/](https://www.figma.com/best-practices/components-styles-and-shared-libraries/)
 6. "Add a period . to the beginning of the component's name." - Hide styles, components, and variables when publishing, Figma Learn [https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing](https://help.figma.com/hc/en-us/articles/360039238193-Hide-styles-components-and-variables-when-publishing)
 7. "It's not possible to move hidden components between files." - Move published components, Figma Learn [https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components](https://help.figma.com/hc/en-us/articles/4404848314647-Move-published-components)
-8. "an independently composible UI component with a well-defined API intended for use only within a specific parent component or context." - Subcomponents, Nathan Curtis [https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a](https://nathanacurtis.substack.com/p/subcomponents-753ce9f6600a)
-9. "Subcomponents are child components scoped to a parent" - Subcomponents, Subframe documentation [https://docs.subframe.com/design/components/subcomponents](https://docs.subframe.com/design/components/subcomponents)
-10. "Children are objects that are contained within a parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
-11. "Child node: A node directly inside another node." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)
-12. "As we nest components, we have the concept of parent and child components, where each parent component may itself be a child of another component." - Understanding Your UI as a Tree, React [https://react.dev/learn/understanding-your-ui-as-a-tree](https://react.dev/learn/understanding-your-ui-as-a-tree)

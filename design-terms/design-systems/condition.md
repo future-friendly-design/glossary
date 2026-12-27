@@ -25,7 +25,7 @@ child_of: component
 contrasts_with:
   - variation
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -96,21 +96,52 @@ To try this with a component of your own, start here.
 
 ***
 
-### Also called
+## References
 
-Most people say **state**, or component state. Many use the two words for the same thing. If you want to keep them apart, the condition is what is true, such as "a pointer is over it", and the state is how the component looks because of it. You may also hear conditional state, which joins the two.
+**Parent:** [Component](../component.md)
 
-Tailwind CSS, a set of small ready-made styles for web pages, writes a condition in front of a style and calls that a variant. [Variant](variant.md) shows how.
+**Also called:**
+
+* State: the word in [Spectrum](https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md), by Adobe, for a condition that has a name
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Selection state](selection-state.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Variation](variation.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To plan every look: what can be true at the same time? (4)</summary>
+
+* [Design system](../design-system.md): if its team draws only one condition at a time, a developer has to guess what two together look like
+* [Interaction state](interaction-state.md): how a component looks while somebody points at it or presses it. It is the condition teams think of first, and others can be true with it
+* [Selection state](selection-state.md): a choice that stays. A checkbox is still checked while a pointer is over it, so that pair needs a look
+* [Validation state](validation-state.md): the result of a check. A field that failed its check can still be pointed at and typed in
+
+</details>
+
+<details>
+
+<summary>To name a condition: is it one, or something else? (3)</summary>
+
+* [Naming pattern](../design-tokens/naming-pattern.md): the order of the parts in a name. A condition can come after the variation, as `hover` does in `danger.strong.hover`
+* [Variant](variant.md): one version of a component in a design tool. Tailwind CSS, a set of ready-made styles, uses the same word for a condition written in front of a style
+* [Variation](variation.md): a way of setting up a component that somebody picks when they make the page. A condition changes while the component is used
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Condition</summary>
+
+**Design systems (7):** [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Variation](variation.md)
+
+**Design tokens (1):** [Naming pattern](../design-tokens/naming-pattern.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [State model, Spectrum Design Data (Adobe)](https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md)
 
-### Sources
+## Cited sources
 
 1. "A component state is a named condition under which a component's visual presentation differs from its baseline." - State model, Spectrum Design Data (Adobe), a draft specification [https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md](https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md)
 2. "Define conditional values such as media queries, UI states (e.g. hover, press), and style variants as objects." - Styling, React Spectrum (Adobe) [https://react-spectrum.adobe.com/styling](https://react-spectrum.adobe.com/styling)

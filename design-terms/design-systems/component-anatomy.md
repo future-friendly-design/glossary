@@ -23,7 +23,7 @@ related:
   - child-component
 child_of: component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -102,24 +102,64 @@ If your code library already has names for the parts, you can start from those.
 
 ***
 
-### Also called
+## References
 
-People also say component parts, or component architecture. Libraries of ready-made components for developers use the word anatomy as well. The documentation for Base UI has an "Anatomy" section that shows the parts to assemble,<sup>7</sup> and Radix Primitives does the same.<sup>8</sup>
-
-[Angular](https://angular.dev/guide/components), a set of tools for building web applications, uses "anatomy of a component" for something else. It means the pieces of code a component is written with, such as its class and its template.<sup>9</sup>
-
-Some of the names differ from a design file. The outermost part is often called `root` in code. In a design file it is the component itself, so people know it by the component's name.
+**Parent:** [Component](../component.md)
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Font](../../programming-terms/fonts/font.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [System](../systems-thinking/system.md) · [Validation state](validation-state.md) · [Wrapper](wrapper.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To list the parts: what is easy to miss? (6)</summary>
+
+* [Child component](child-component.md): a part that is a component of its own, made only for this parent. A label that is only text is a part too, and not a child component
+* [Design element](design-element.md): a basic part, such as a container, text or an icon. An icon usually has two inside it, the shape and a container you cannot see
+* [Parent component](parent-component.md): holds other things. In a design file, the outer container is the parent of the other parts, and it is there even when you cannot see it
+* [System](../systems-thinking/system.md): a set of related parts that work together. A list of parts leaves out how they affect each other, and the anatomy is about that too
+* [Validation state](validation-state.md): the result of a check. The error message is part of the anatomy of a text field, although it shows only when the answer is not valid
+* [Wrapper](wrapper.md): a container for spacing and alignment. Some wrappers exist only in the design tool, so a developer's list of parts may not have them
+
+</details>
+
+<details>
+
+<summary>To decide how a part looks: what can it take? (2)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): in a design file, the text in a component can have one, and the container cannot. In code, the text can get its font from the container
+* [Spacing](../design-tokens/spacing.md): the empty space between things and inside them. In Figma's auto layout, you set it on the container and not on the text
+
+</details>
+
+<details>
+
+<summary>To name the parts: where will the names be used? (3)</summary>
+
+* [Design system](../design-system.md): when the design file, the code and the tokens use the same names for the parts, nobody has to translate
+* [Design token](../design-token.md): a design decision written down with a name. In `button.label.color`, `label` is the part that gets the colour
+* [Naming pattern](../design-tokens/naming-pattern.md): the order of the parts in a name. The part of the component can have a set place in it, so people know where to look
+
+</details>
+
+<details>
+
+<summary>Backlinks: 10 pages that link to Component anatomy</summary>
+
+**Design systems (6):** [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md)
+
+**Design tokens (2):** [Naming pattern](../design-tokens/naming-pattern.md) · [Spacing](../design-tokens/spacing.md)
+
+**Systems thinking (1):** [System](../systems-thinking/system.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Accordion, with its anatomy (Base UI)](https://base-ui.com/react/components/accordion)
 * Design tools: [Layers 101: Get started with layers (Figma Learn)](https://help.figma.com/hc/en-us/articles/26584819173271-Layers-101-Get-started-with-layers)
 
-### Sources
+## Cited sources
 
 1. "`<Field.Label />`", "`<Field.Description />`", "`<Field.Error />`" - Field, Base UI documentation [https://base-ui.com/react/components/field](https://base-ui.com/react/components/field)
 2. "`<FormControl.Label>`", "`<FormControl.Caption>`", "`<FormControl.Validation`" - FormControl, Primer (GitHub) [https://primer.style/product/components/form-control/](https://primer.style/product/components/form-control/)
@@ -127,6 +167,3 @@ Some of the names differ from a design file. The outermost part is often called 
 4. "Shows a text field component with labels pointing to its parts, including the input, and label elements." - TextField, React Aria documentation (Adobe) [https://react-aria.adobe.com/TextField](https://react-aria.adobe.com/TextField)
 5. "Anatomy of buttons 1. Button A. Label B. Container C. Icon (optional)" - Button, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
 6. "Groups all parts of the dialog. Doesn’t render its own HTML element." - Dialog, Base UI documentation [https://base-ui.com/react/components/dialog](https://base-ui.com/react/components/dialog)
-7. "Import the component and assemble its parts:" - Accordion, Base UI documentation [https://base-ui.com/react/components/accordion](https://base-ui.com/react/components/accordion)
-8. "Import all parts and piece them together." - Dialog, Radix Primitives documentation [https://www.radix-ui.com/primitives/docs/components/dialog](https://www.radix-ui.com/primitives/docs/components/dialog)
-9. "Every component must have: A TypeScript class with behaviors such as handling user input and fetching data from a server" - Anatomy of a component, Angular documentation [https://angular.dev/guide/components](https://angular.dev/guide/components)

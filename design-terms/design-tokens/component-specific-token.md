@@ -135,11 +135,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Component-specific token</summary>
+<summary>Backlinks: 16 pages that link to Component-specific token</summary>
 
 **Design tokens (10):** [Alias token](alias-token.md) · [Brand](brand.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [White-label](white-label.md)
 
-**Design systems (7):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Variation](../design-systems/variation.md)
+**Design systems (6):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md)
 
 </details>
 

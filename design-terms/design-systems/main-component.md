@@ -28,7 +28,7 @@ child_of: component
 contrasts_with:
   - parent-component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -76,23 +76,61 @@ A designer who needs an avatar can leave the main component alone. They add an i
 
 ***
 
-### Also called
+## References
 
-Figma: main component · Penpot: main component, described as the original [source of truth](../source-of-truth.md)<sup>9</sup> · Sketch: component source.<sup>10</sup>
+**Parent:** [Component](../component.md)
 
-**Master component** is an older name. Figma renamed it in the tools it offers to developers in 2020.<sup>11</sup> You may still find it in older files and tutorials. This glossary uses main component.
+**Also called:**
 
-In code, the original is the component as a developer wrote it, and every place that uses it follows it.
+* Component source: the name in [Sketch](https://www.sketch.com/docs/components-and-styles/components/), a design tool
+* Master component: an older name. [Figma changed it in its tools for developers](https://developers.figma.com/docs/plugins/updates/2020/07/07/version-1-update-16/) in 2020
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Instance](instance.md) · [Parent component](parent-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Variant](variant.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To set up a main component: what can people change on their copies? (3)</summary>
+
+* [Component property](component-property.md): one thing people are allowed to change, such as the size. You set it up on the main component, and they choose a value on their copy
+* [Slot](slot.md): an area left open for other content. In Figma, people can add and move things there, and their copy stays linked
+* [Variant](variant.md): one version of the component in a set. If the set has no small button, somebody may shrink the medium one by hand
+
+</details>
+
+<details>
+
+<summary>Before you change a main component: who gets the change, and what can they lose? (3)</summary>
+
+* [Breaking change](../breaking-change.md): an update that other people have to fix, in code or in their designs. A new layer name can be one, so try it in a copy of the file first
+* [Component library](component-library.md): the collection a team publishes. When the main component is in one, people in other files often get your change only after you publish it and they accept it
+* [Instance](instance.md): a linked copy. After a layer in the original gets a new name, people can lose their changes when they switch to another variant
+
+</details>
+
+<details>
+
+<summary>To talk about the original: do people mean the same thing? (2)</summary>
+
+* [Parent component](parent-component.md): a component that holds other things inside it. Some people say "the parent" when they mean the main component
+* [Source of truth](../source-of-truth.md): the place a team trusts for the current version of a decision. For your team that can be the code, and not the main component in the design file
+
+</details>
+
+<details>
+
+<summary>Backlinks: 10 pages that link to Main component</summary>
+
+**Design systems (9):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Instance](instance.md) · [Parent component](parent-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Variant](variant.md)
+
+**Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Guide to components in Figma (Figma Learn)](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)
 
-### Sources
+## Cited sources
 
 1. "The layer names of the current instance and the variant or instance you’re selecting must match." - Apply changes to instances, Figma Learn [https://help.figma.com/hc/en-us/articles/360039150733-Apply-overrides-to-instances](https://help.figma.com/hc/en-us/articles/360039150733-Apply-overrides-to-instances)
 2. "Changing any of these (e.g., renaming or grouping a layer) breaks the connection, but reverting the change will restore it." - Variants, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/variants/](https://help.penpot.app/user-guide/design-systems/variants/)
@@ -102,6 +140,3 @@ In code, the original is the component as a developer wrote it, and every place 
 6. "Before Ghent (2026.4), components were called Symbols." - Components, Sketch documentation [https://www.sketch.com/docs/components-and-styles/components/](https://www.sketch.com/docs/components-and-styles/components/)
 7. "React components are regular JavaScript functions" - Your First Component, React [https://react.dev/learn/your-first-component](https://react.dev/learn/your-first-component)
 8. "Right-click any instance and select Go to main component" - Create and insert component instances, Figma Learn [https://help.figma.com/hc/en-us/articles/360039150173-Create-and-insert-component-instances](https://help.figma.com/hc/en-us/articles/360039150173-Create-and-insert-component-instances)
-9. "Main component: The original source of truth. It defines the core properties of the component." - Components, Penpot Help Center [https://help.penpot.app/user-guide/design-systems/components/](https://help.penpot.app/user-guide/design-systems/components/)
-10. "You can create as many instances of the same component as you like, but you’ll only ever have one source." - Components, Sketch documentation [https://www.sketch.com/docs/components-and-styles/components/](https://www.sketch.com/docs/components-and-styles/components/)
-11. "The masterComponent property has been renamed to mainComponent" - Version 1, Update 16 (July 7, 2020), Figma developer documentation [https://developers.figma.com/docs/plugins/updates/2020/07/07/version-1-update-16/](https://developers.figma.com/docs/plugins/updates/2020/07/07/version-1-update-16/)
