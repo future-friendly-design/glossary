@@ -9,7 +9,7 @@ keywords:
 tags: [i18n-engineering]
 level: advanced
 depth: core
-summary: CLDR is a shared public collection of data that records how each language writes things such as dates, numbers and sorted lists in each place it is used, so that software can look those conventions up instead of every product working them out.
+summary: CLDR is a shared public collection of data that records how different languages and places write things such as dates, numbers and sorted lists, so that software can look those conventions up instead of every product working them out.
 related: [icu, locale, collation, internationalization]
 child_of: internationalization
 status: voice-passed
@@ -26,17 +26,17 @@ license: CC-BY-4.0
 
 ## Definition
 
-CLDR is a shared public collection of data that records how each language writes things such as dates, numbers and sorted lists in each place it is used, so that software can look those conventions up instead of every product working them out.<sup>1</sup>
+CLDR is a shared public collection of data that records how different languages and places write things such as dates, numbers and sorted lists, so that software can look those conventions up instead of every product working them out.<sup>1</sup>
 
 CLDR is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.<sup>2</sup>
 
-The letters stand for Common Locale Data Repository in the project's specification,<sup>3</sup> and for Common Locale Data & Rules on the project's own site.<sup>4</sup> A [locale](locale.md) is a short code, such as `en-US` for English as used in the United States, that names a language and a specific location.
+The letters stand for Common Locale Data Repository in the project's specification,<sup>3</sup> and for Common Locale Data & Rules on the project's own site.<sup>4</sup> A [locale](locale.md) is a short code, such as `en-US` for English as used in the United States, that names a language, and often a specific location.
 
 CLDR sits beside [Unicode](../text-in-software/unicode.md), the standard that gives every [character](../text-in-software/character.md) a number. Unicode covers the characters themselves, and CLDR covers the languages that use them and how each language differs from one place to another.<sup>5</sup>
 
 ### Why it matters in design systems
 
-Look at a list of files on a phone. Each file has a date beside it, a size, and a place in alphabetical order.<sup>6</sup> Change the phone's language and all three change. The people who built the file list probably worked out none of it themselves, because all three are usually supplied by CLDR.<sup>7</sup>
+Look at a list of files on a phone. Each file has a date beside it, a size, and a place in the sorted order.<sup>6</sup> Change the phone's language and all three can change. The people who built the file list probably worked out none of it themselves, because all three are usually supplied by CLDR.<sup>7</sup>
 
 There are far too many of these conventions for one product team to collect, and they are easy to get wrong for a language nobody on the team reads. So the collecting is done once, in public, and every product shares the result.
 
@@ -48,15 +48,15 @@ Counting shows how much there is to get wrong. English has two forms for a count
 | English  | Two forms: one for 1, and one for everything else<sup>9</sup> |
 | Arabic   | Six forms, which CLDR labels zero, one, two, few, many and other<sup>10</sup> |
 
-A label such as "3 items" is therefore not a number with a fixed word after it. In Arabic the word after the number can take six forms, and software that only knows about two will pick the wrong one.
+A label such as "3 items" is therefore not a number with a fixed word after it. In Arabic that label can need six versions, one for each of the six forms in the table, and software that only knows about two will often show the wrong one.
 
-Plural forms are one kind of entry among many. CLDR also holds how each language writes dates, numbers, money and units of measurement,<sup>11</sup> and the order in which it sorts a list.<sup>12</sup> This glossary covers sorting under [collation](collation.md).
+Plural forms are one kind of entry among many. CLDR also holds the way many languages write dates, numbers, money and units of measurement,<sup>11</sup> and the order in which they sort a list.<sup>12</sup> This glossary covers sorting under [collation](collation.md).
 
 CLDR is data, and data does nothing by itself. Software has to read it and apply it. One widely used piece of software that does so is [ICU](icu.md), a collection of ready-made code that developers build into their products. The pair is easy to confuse. CLDR is the record of the conventions, and ICU is software that uses the record. The usual path is a chain. An app asks the operating system to format a date, the operating system calls ICU, and ICU reads CLDR.<sup>13</sup> That is why most developers use CLDR without ever opening it.<sup>14</sup>
 
-The data is written by people. Speakers of each language enter and check it<sup>15</sup> through a website called the Survey Tool.<sup>16</sup> The tool is usually open once a year.<sup>17</sup> Members of the public are invited to take part, and that includes proposing data for a language that is not in CLDR yet.<sup>18</sup> Anyone can look at the data for a language without an account, and an account is needed only to propose a change.<sup>19</sup> A native speaker of a language other than American English who does not belong to a member organization can get a guest account.<sup>20</sup>
+The data is written by people. Speakers of each language enter and check it<sup>15</sup> through a website called the Survey Tool.<sup>16</sup> The tool is usually open once a year.<sup>17</sup> Members of the public are invited to take part, and that includes proposing data for a language that is not in CLDR yet.<sup>18</sup> Anyone can look at the data for a language without an account, and an account is needed only to propose a change.<sup>19</sup> If you are a native speaker of a language other than American English, you can get a guest account, even if you do not belong to an organization that is a member of Unicode.<sup>20</sup>
 
-For a language community this is one of the most direct routes into everyday software. A convention entered once in CLDR can reach every product that reads it. A language that is not there yet gets none of this for free, and each product has to supply the formats itself or go without.
+A convention entered once in CLDR can reach every product that reads it. When a language is not there yet, each product has to supply the formats itself or go without.
 
 For design work, two habits follow. When a date, a number or a plural looks wrong in one language, the fault may not be in your product at all. Check which locale the software was given, then check the data, because an error in CLDR can be reported and fixed for everyone.<sup>21</sup> And do not treat a formatted date or number as fixed text in a design or a test. The data is revised on a regular schedule, with two rounds a year,<sup>22</sup> so the exact output can change underneath a product that has not changed at all.
 
