@@ -79,7 +79,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 
 * [Collation](collation.md): the rules for putting text in order. CLDR can hold more than one set for a language, as it does for Spanish, so check which set your product asks for
 * [ICU](icu.md): ready-made code that reads CLDR. A wrong month name is a question about the data in CLDR. A product that ignores the reader's language is a question about the code
-* [Locale](locale.md): a code for a language and a place, such as `en-US`. Check which one the product asked for, because the right format for the wrong place looks like a mistake in the data
+* [Locale](locale.md): a code for a language, and often a place, such as `en-US`. Check which one the product asked for, because the right format for the wrong place looks like a mistake in the data
 
 </details>
 

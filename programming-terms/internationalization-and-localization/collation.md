@@ -84,7 +84,7 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 * [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and two languages with the same alphabet can order it differently
 * [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give `ch` a place of its own
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts `ä` after `z` and German can put it with `a`, so the same names can come in another order
-* [Locale](locale.md): a code for a language and a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's
+* [Locale](locale.md): a code for a language, and often a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's
 * [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
 
 </details>

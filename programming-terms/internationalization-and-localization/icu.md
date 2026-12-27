@@ -83,7 +83,7 @@ This is where ICU reaches into design. A message has to be written and translate
 <summary>To use it in a product: which jobs can it do for you? (3)</summary>
 
 * [Collation](collation.md): the rules for putting text in order. ICU can sort a list of names the way its readers usually expect, when it knows their locale
-* [Locale](locale.md): a code for a language and a place. ICU needs one with every date, number or list. With the wrong one, a reader can take 3 April for March 4
+* [Locale](locale.md): a code for a language, and often a place. ICU needs one with every date, number or list. With the wrong one, a reader can take 3 April for March 4
 * [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. ICU can find where a Thai word ends, which a search for spaces cannot do
 
 </details>

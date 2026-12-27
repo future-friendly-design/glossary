@@ -110,7 +110,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. What a reader sees as one can be several, so "the first 20 characters" can end in the middle of one
 * [Code point](../text-in-software/code-point.md): the number Unicode gives a character. An accent can have a number of its own, so a cut between two numbers can take the accent off its letter
 * [Code unit](../text-in-software/code-unit.md): the smallest piece of storage an encoding uses. The length of a text in JavaScript counts these, and a cut by that length can split an emoji
-* [Grapheme cluster](../text-in-software/grapheme-cluster.md): what a reader counts as one character. When a limit has to be counted, count these, and cut only between them
+* [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader counts as one character. When a limit has to be counted, count these, and cut only between them
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also has rules for where one visible character ends, so developers do not have to invent their own
 
 </details>
