@@ -15,8 +15,10 @@ related:
   - utf-8
   - utf-16
   - surrogate-pair
+  - character-encoding
+child_of: character-encoding
 status: voice-passed
-updated: 2026-08-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,16 +54,60 @@ So when you write a character limit into a spec, say which unit you mean. Code u
 
 ***
 
+## References
+
+**Parent:** [Character encoding](character-encoding.md)
+
+**Also called:**
+
+* Code value: an older name, which the [Unicode glossary](https://www.unicode.org/glossary/#code_value) calls obsolete
+
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](../text-in-software/code-point.md) · [Design system](../../design-terms/design-system.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Language](../../language-terms/linguistics/language.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Unicode](../text-in-software/unicode.md) · [UTF-16](../text-in-software/utf-16.md) · [UTF-8](../text-in-software/utf-8.md) · [Text encoding & character terms](../text-in-software/)
+<details>
 
-### Further reading
+<summary>To set a character limit: what does "length" count? (5)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. One can take from one to four code units, depending on the encoding, so a length of 20 does not always mean 20 characters
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit a limit counts, because a designer and a developer can each read "8 characters" in their own way
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit that people see, and keep code units for storage
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In JavaScript, a limit of 8 gives somebody who writes Fulani in the Adlam script four letters, and an English writer eight
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A limit can look right with Latin letters and be too short in another script, so test it in each one you support
+
+</details>
+
+<details>
+
+<summary>To read a number from the code: which encoding is it about? (5)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. That number is the same in every encoding, and only the count of code units changes
+* [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character. Code that cuts after a fixed number of units can split the two, and then the reader can see `�`
+* [Unicode](unicode.md): the standard that gives every character a number. It has three encodings, so "it is Unicode" does not tell you how many code units a name takes
+* [UTF-16](utf-16.md): an encoding with code units of 16 bits. The `length` of a text in JavaScript counts these, so most emoji count as two or more
+* [UTF-8](utf-8.md): an encoding with code units of 8 bits. An English letter takes one and a Devanagari character takes three, so a limit in these is reached sooner in Hindi
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Code unit</summary>
+
+**Text encoding & character terms (5):** [Character encoding](character-encoding.md) · [Grapheme cluster](grapheme-cluster.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Surrogate pair](surrogate-pair.md) · [UTF-16](utf-16.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Internationalization & localization terms (1):** [Truncation](../internationalization-and-localization/truncation.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [String: length (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
 * Foundations: [Code Unit (Unicode Glossary)](https://www.unicode.org/glossary/#code_unit)
 
-### Sources
+## Cited sources
 
 1. "The minimal bit combination that can represent a unit of encoded text for processing or interchange" - Unicode Glossary: Code Unit [https://www.unicode.org/glossary/#code\_unit](https://www.unicode.org/glossary/#code_unit)
 2. "The Unicode Standard uses 8-bit code units in the UTF-8 encoding form, 16-bit code units in the UTF-16 encoding form, and 32-bit code units in the UTF-32 encoding form" - Unicode Glossary: Code Unit [https://www.unicode.org/glossary/#code\_unit](https://www.unicode.org/glossary/#code_unit)

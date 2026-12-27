@@ -70,7 +70,7 @@ So pay attention to glyphs when a [design system](../../design-terms/design-syst
 * [Fallback font](fallback-font.md): the font software uses when the main one has no glyph for a character, so one character can look different from the rest
 * [Font coverage](font-coverage.md): the characters a font has glyphs for. Check it before you choose a font, because every font lacks some
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that picks the glyphs. When the font has the glyph you expect and another one appears, look at this software and at the instructions in the font
-* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks the glyphs and places them. A tool that skips it can show a glyph for every character and still break the word
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks the glyphs and places them. A tool that skips it can leave out no character and still break the word
 * [Tofu](tofu.md): the empty box people see when no available font has a glyph for a character
 
 </details>

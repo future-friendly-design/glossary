@@ -13,8 +13,10 @@ related:
   - code-point
   - grapheme-cluster
   - unicode
+  - characters-encoding
+child_of: characters-encoding
 status: voice-passed
-updated: 2026-08-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,15 +56,99 @@ This matters in search indexing and when your design system has form inputs with
 
 ***
 
+## References
+
+**Parent:** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+**Also called:**
+
+* Abstract character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#abstract_character)
+
 ### Related terms and mentions
 
-[Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Ascender](../../design-terms/typography/ascender.md) · [Ascent and descent](../fonts/ascent-and-descent.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Case mapping](../internationalization-and-localization/case-mapping.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [CLDR](../internationalization-and-localization/cldr.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Collation](../internationalization-and-localization/collation.md) · [Combining mark](combining-mark.md) · [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](../../design-terms/typography/descender.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Enclosing mark](enclosing-mark.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](../fonts/fallback-font.md) · [Faux bold](../fonts/faux-bold.md) · [Faux italic](../fonts/faux-italic.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Font subsetting](../fonts/font-subsetting.md) · [Font weight](../fonts/font-weight.md) · [Full-width](full-width.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [GSUB](../fonts/gsub.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [ICU](../internationalization-and-localization/icu.md) · [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md) · [Input method editor (IME)](../internationalization-and-localization/input-method-editor.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Kerning](../../design-terms/typography/kerning.md) · [Keyboard layout](../internationalization-and-localization/keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Language tag](../internationalization-and-localization/language-tag.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Ligature](../fonts/ligature.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](../../design-terms/typography/measure.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Normalization](normalization.md) · [Noto fonts](../fonts/noto-fonts.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Pseudolocalization](../internationalization-and-localization/pseudolocalization.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Readability](../../design-terms/typography/readability.md) · [Reference sources](../../terms/reference-sources.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Reph](../../language-terms/writing-systems-and-scripts/reph.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Segmentation](segmentation.md) · [Separator](../../design-terms/design-tokens/separator.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [SIL fonts](../fonts/sil.md) · [SILICON](../../language-terms/linguistics/silicon.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Syntax](../../design-terms/design-tokens/syntax.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](../internationalization-and-localization/text-expansion.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tofu](../fonts/tofu.md) · [Tracking](../../design-terms/typography/tracking.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Typography](../../terms/typography.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md) · [Variable font](../fonts/variable-font.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [x-height](../../design-terms/typography/x-height.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To set a limit or a counter: what does the software count? (6)</summary>
+
+* [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. Software may count it separately, so a name can use up a limit sooner than its owner expects
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that a counter in a form counts what a reader counts, so that every form gives the same answer
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Names can be longer in one than in another, so try a limit with real names in each
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. In a script that uses many, such as Devanagari, a word can have twice as many characters as a reader counts
+* [Precomposed character](precomposed-character.md): one character with its accent built in. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two
+
+</details>
+
+<details>
+
+<summary>To search for a name: why is it not found? (2)</summary>
+
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Software can store `é` in two ways, so test the search with the accent stored in each way, and not only with plain English names
+* [Normalization](normalization.md): rewriting text into one consistent form. Without it, a search for José can miss a José whose `é` was stored in the other way
+
+</details>
+
+<details>
+
+<summary>To find out why it looks wrong: is it the character or its shape? (3)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. Copy the text from the product and give a developer every number in it, because `é` can be `U+00E9`, or `U+0065` with `U+0301`
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Another font changes how a character looks and not which one is stored, so it cannot repair a wrong character
+* [Glyph](../fonts/glyph.md): the shape a font holds for a character. When no available font has one, a reader may see an empty box, although the character is still stored
+
+</details>
+
+<details>
+
+<summary>To support more languages: does a reader count the way software does? (2)</summary>
+
+* [Unicode](unicode.md): the standard that gives every character a number. It allows `é` as one character or as two, so two products can show the same name and count it differently
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. In some of them a symbol and its marks are several characters, although a reader sees one unit
+
+</details>
+
+<details>
+
+<summary>To talk about it without a mix-up: what do people mean by "character"? (4)</summary>
+
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. Its symbols are called characters too, so ask if somebody means those or the unit in software
+* [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md): a word for a symbol that stands for an idea. Unicode uses it for Chinese characters, and this glossary does not, because most of them stand for words
+* [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md): a type of script whose symbols stand for words or parts of words. Say "Han characters" for the symbols themselves, and "logographic" for the type of script
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual element of a script. What this glossary calls a symbol, Unicode calls a character, so ask which field somebody speaks from
+
+</details>
+
+<details>
+
+<summary>Backlinks: 105 pages that link to Character</summary>
+
+**Text encoding & character terms (18):** [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
+
+**Writing systems & script terms (36):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Reph](../../language-terms/writing-systems-and-scripts/reph.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (2):** [Endangered language](../../language-terms/linguistics/endangered-language.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+
+**Typography (12):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
+
+**Design tokens (2):** [Separator](../../design-terms/design-tokens/separator.md) · [Syntax](../../design-terms/design-tokens/syntax.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (16):** [Ascent and descent](../fonts/ascent-and-descent.md) · [Fallback font](../fonts/fallback-font.md) · [Faux bold](../fonts/faux-bold.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Font subsetting](../fonts/font-subsetting.md) · [Font weight](../fonts/font-weight.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [Noto fonts](../fonts/noto-fonts.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [SIL fonts](../fonts/sil.md) · [Tofu](../fonts/tofu.md)
+
+**Internationalization & localization terms (11):** [Case mapping](../internationalization-and-localization/case-mapping.md) · [CLDR](../internationalization-and-localization/cldr.md) · [Collation](../internationalization-and-localization/collation.md) · [ICU](../internationalization-and-localization/icu.md) · [Input method editor (IME)](../internationalization-and-localization/input-method-editor.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Keyboard layout](../internationalization-and-localization/keyboard-layout.md) · [Language tag](../internationalization-and-localization/language-tag.md) · [Pseudolocalization](../internationalization-and-localization/pseudolocalization.md) · [Text expansion](../internationalization-and-localization/text-expansion.md) · [Truncation](../internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Browse by topic (3):** [Characters, encoding & text model](../../terms/characters-encoding.md) · [Reference sources](../../terms/reference-sources.md) · [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Character (Unicode Glossary)](https://www.unicode.org/glossary/#character)
 
-### Sources
+## Cited sources
 
 1. "The basic unit of encoding for the Unicode character encoding" - Unicode Glossary: Character, sense 3 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)
 2. "The English name for the ideographic written elements of Chinese origin" - Unicode Glossary: Character, sense 4 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)

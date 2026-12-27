@@ -103,7 +103,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 
 <details>
 
-<summary>Backlinks: 45 pages that link to CLDR</summary>
+<summary>Backlinks: 43 pages that link to CLDR</summary>
 
 **Internationalization & localization terms (6):** [Collation](collation.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
 
@@ -113,7 +113,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 
 **Font terms (1):** [Font coverage](../fonts/font-coverage.md)
 
-**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Segmentation](../text-in-software/segmentation.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Unicode](../text-in-software/unicode.md)
 
 </details>
 

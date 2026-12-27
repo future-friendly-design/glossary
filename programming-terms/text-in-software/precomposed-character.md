@@ -15,8 +15,10 @@ related:
   - normalization
   - diacritic
   - code-point
+  - character
+child_of: character
 status: voice-passed
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,15 +50,54 @@ Both come out looking the same on screen, and neither is wrong. The trouble is t
 
 ***
 
+## References
+
+**Parent:** [Character](character.md)
+
+**Also called:**
+
+* Composite character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#composite_character), which sends you to "decomposable character"
+
 ### Related terms and mentions
 
-[Character](character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Combining mark](combining-mark.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Grapheme cluster](grapheme-cluster.md) · [Harakat](../../language-terms/writing-systems-and-scripts/harakat.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Normalization](normalization.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To find a name that is stored in two ways: how do you make both match? (3)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. It shows a developer what you cannot see: `é` is `U+00E9` in one piece, and `U+0065` with `U+0301` in two
+* [Combining mark](combining-mark.md): the other way to store an accent, as a character after its letter. Both look the same on the screen, so a list can hold one name twice
+* [Normalization](normalization.md): rewriting text into one consistent form. Do it before software compares two names, because a plain comparison does not match the two kinds of `é`
+
+</details>
+
+<details>
+
+<summary>To test a form with real names: what changes when the accent is separate? (4)</summary>
+
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a name with the accent stored in each way, because both can reach your product
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. `é` is one in both cases, so a counter that uses clusters gives both names the same length
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. The form NFD stores marks separately, so the number of characters goes up and the word looks the same
+* [Unicode](unicode.md): the standard that gives every character a number. It allows both ways, so choose one form, such as NFC. Some accented letters still stay two characters in NFC, so do not refuse those
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Precomposed character</summary>
+
+**Text encoding & character terms (3):** [Character](character.md) · [Combining mark](combining-mark.md) · [Normalization](normalization.md)
+
+**Writing systems & script terms (4):** [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Harakat](../../language-terms/writing-systems-and-scripts/harakat.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Decomposable Character (Unicode Glossary)](https://www.unicode.org/glossary/#decomposable_character)
 
-### Sources
+## Cited sources
 
 1. "A character that is equivalent to a sequence of one or more other characters, according to the decomposition mappings found in the Unicode Character Database... It may also be known as a precomposed character or a composite character" - Unicode Glossary: Decomposable Character [https://www.unicode.org/glossary/#decomposable\_character](https://www.unicode.org/glossary/#decomposable_character)
 2. "Mapping to an inherently equivalent sequence ... mapping ä to a + combining umlaut" - Unicode Glossary: Canonical Decomposition [https://www.unicode.org/glossary/#canonical\_decomposition](https://www.unicode.org/glossary/#canonical_decomposition)

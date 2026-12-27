@@ -173,7 +173,7 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Joining</summary>
+<summary>Backlinks: 22 pages that link to Joining</summary>
 
 **Writing systems & script terms (11):** [Arabic script](arabic-script.md) · [Han characters script](han-characters.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Mongolian script (traditional)](mongolian-script.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -184,8 +184,6 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 **Font terms (5):** [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 
 **Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 </details>
 

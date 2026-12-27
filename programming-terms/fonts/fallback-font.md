@@ -104,7 +104,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 <details>
 
-<summary>To find out why one word looks different: did a fallback step in? (7)</summary>
+<summary>To find out why one word looks different: did a fallback step in? (8)</summary>
 
 * [Character](../text-in-software/character.md): software chooses a font for each character, so one word can be shown in two fonts
 * [Faux bold](faux-bold.md): bold that software imitates. The fallback may have no bold, so the same style can be real bold in one script and imitated in another
@@ -112,6 +112,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A character whose glyph was left out of the copy is shown in a fallback, although the full font has the glyph
 * [Glyph](glyph.md): the shape a font holds for a character. When the main font has none for a character, software looks in the next font
 * [OpenType features](opentype-features.md): named instructions in a font file. The fallback may not have the feature you switched on, such as digits that line up, and nothing warns you
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. A change of font inside a word splits this step, so joined letters can come apart
 * [Tofu](tofu.md): the empty box people see when no fallback has a shape for the character
 
 </details>
@@ -131,7 +132,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 <details>
 
-<summary>Backlinks: 44 pages that link to Fallback font</summary>
+<summary>Backlinks: 43 pages that link to Fallback font</summary>
 
 **Font terms (11):** [Ascent and descent](ascent-and-descent.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
@@ -144,8 +145,6 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Programming Terms (1):** [CSS](../css.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 </details>
 

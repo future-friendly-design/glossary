@@ -13,8 +13,9 @@ related:
   - unicode
   - character-encoding
   - plane-bmp
+child_of: unicode
 status: voice-passed
-updated: 2026-08-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,15 +47,63 @@ Two things surprise people. Not every code point is assigned to a character,<sup
 
 ***
 
+## References
+
+**Parent:** [Unicode](unicode.md)
+
 ### Related terms and mentions
 
-[Character](character.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Code unit](code-unit.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Font](../fonts/font.md) · [Full-width](full-width.md) · [Glyph](../fonts/glyph.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](surrogate-pair.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To report a character that looks wrong: what does the number tell you? (4)</summary>
+
+* [Character](character.md): the unit of text that the number stands for. Give a developer the numbers of the stored text as well as a picture, because two characters can look the same
+* [Character encoding](character-encoding.md): the way the number is written into a file. If software reads the file with another encoding, it gets other numbers, and a reader sees odd characters
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The number can be right and a box can still appear, because the font has no shape for the character
+* [Glyph](../fonts/glyph.md): the shape a font holds for a character. The number does not say how the character looks, so the same number can look different in two fonts
+
+</details>
+
+<details>
+
+<summary>To limit, cut or count text: does one number stand for what a reader counts as one? (3)</summary>
+
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. An emoji can have several numbers, so count these instead when people see the limit
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. An accented letter such as `á` can have one number, or be built from two, so counting numbers does not count what a reader sees
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut between two numbers can take the accent off its letter, or break an emoji into parts
+
+</details>
+
+<details>
+
+<summary>To support a new script: does it have numbers yet? (2)</summary>
+
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Not every script has numbers in Unicode, and without them other people's software cannot read the text
+* [Unicode Standard](unicode-standard.md): the published specification with all the numbers. Look up which version added a character, because an older phone or font may not know it yet
+
+</details>
+
+<details>
+
+<summary>Backlinks: 21 pages that link to Code point</summary>
+
+**Text encoding & character terms (11):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-8](utf-8.md)
+
+**Writing systems & script terms (7):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md)
+
+**Font terms (1):** [Glyph](../fonts/glyph.md)
+
+**Internationalization & localization terms (1):** [Truncation](../internationalization-and-localization/truncation.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Code Point (Unicode Glossary)](https://www.unicode.org/glossary/#code_point)
 
-### Sources
+## Cited sources
 
 1. "For example, the code point for the letter á in the Unicode coded character set is 225 in decimal, or 0xE1 in hexadecimal notation" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
 2. "the codespace consists of the integers from 0 to 10FFFF16, comprising 1,114,112 code points available for assigning the repertoire of abstract characters" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)

@@ -145,13 +145,13 @@ SIL fonts matter most when your [brand](../../design-terms/design-tokens/brand.m
 
 <details>
 
-<summary>Backlinks: 12 pages that link to SIL fonts</summary>
+<summary>Backlinks: 10 pages that link to SIL fonts</summary>
 
 **Font terms (5):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Noto fonts](noto-fonts.md)
 
 **Language & linguistic terms (3):** [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [SILICON](../../language-terms/linguistics/silicon.md)
 
-**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+**Text encoding & character terms (1):** [Unicode Standard](../text-in-software/unicode-standard.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

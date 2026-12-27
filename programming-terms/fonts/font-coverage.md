@@ -98,7 +98,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): Unicode keeps the Latin characters that Vietnamese needs in at least four groups, and a font made for English may cover only the first
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. List every script your product has to show, and then choose a font for each one
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It lists more characters than one font file can hold shapes for, so a product for every script needs several fonts
-* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Coverage is only the first of two checks: the language can also need other quotation marks and a larger line height
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A font that covers the script is not enough: the language can also need other quotation marks and a larger line height
 
 </details>
 
@@ -143,7 +143,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 <details>
 
-<summary>Backlinks: 60 pages that link to Font coverage</summary>
+<summary>Backlinks: 57 pages that link to Font coverage</summary>
 
 **Font terms (10):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
@@ -155,7 +155,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 **Text shaping & layout terms (3):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (4):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Full-width](../text-in-software/full-width.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Character encoding](../text-in-software/character-encoding.md)
 
 </details>
 

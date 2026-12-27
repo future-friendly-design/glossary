@@ -94,7 +94,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Letter spacing</summary>
+<summary>Backlinks: 22 pages that link to Letter spacing</summary>
 
 **Typography (3):** [Kerning](kerning.md) · [Readability](readability.md) · [Tracking](tracking.md)
 
@@ -111,8 +111,6 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 **Font terms (1):** [Ligature](../../programming-terms/fonts/ligature.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

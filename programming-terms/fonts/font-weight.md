@@ -136,13 +136,13 @@ For a design system, this means doing three things:
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Two or three scripts can share a line there, so their weights have to look even
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Medium and regular can look the same in a font that has no medium, so the difference is lost
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. If it looks too heavy or too light beside the main font, try another fallback
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Each script is usually shown in a font of its own, so list the weights for each one
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Another script is often shown in another font, so list the weights for each script
 
 </details>
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Font weight</summary>
+<summary>Backlinks: 20 pages that link to Font weight</summary>
 
 **Font terms (8):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -155,8 +155,6 @@ For a design system, this means doing three things:
 **Systems thinking (1):** [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../internationalization-and-localization/case-mapping.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 
