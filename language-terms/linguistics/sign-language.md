@@ -116,7 +116,7 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Sign language</summary>
+<summary>Backlinks: 10 pages that link to Sign language</summary>
 
 **Language & linguistic terms (5):** [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md)
 
@@ -125,8 +125,6 @@ Treating captions as sign language access. Some deaf people who sign do not read
 **Font terms (1):** [Font](../../programming-terms/fonts/font.md)
 
 **Internationalization & localization terms (1):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
-
-**Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 </details>
 

@@ -84,11 +84,9 @@ A nukta (the word means "dot") is a small [combining mark](../../programming-ter
 
 <details>
 
-<summary>Backlinks: 5 pages that link to Nukta</summary>
+<summary>Backlinks: 2 pages that link to Nukta</summary>
 
 **Writing systems & script terms (2):** [Devanagari script](devanagari.md) · [Mark](mark.md)
-
-**Text encoding & character terms (3):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md)
 
 </details>
 

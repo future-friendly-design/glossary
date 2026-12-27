@@ -12,8 +12,9 @@ related:
   - character-encoding
   - unicode
   - code-point
+child_of: character-encoding
 status: voice-passed
-updated: 2026-08-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,16 +47,52 @@ That has consequences that surface in unglamorous places. A database column defi
 
 ***
 
+## References
+
+**Parent:** [Character encoding](character-encoding.md)
+
 ### Related terms and mentions
 
-[Character](character.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](surrogate-pair.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To set a limit in a database: how much room does a name need? (7)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. One takes from one to four bytes, so a field of 20 bytes does not hold 20 letters of every name
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. A vowel mark is a character too and takes three bytes, so a short name can need more room than it seems
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. Each letter takes two bytes, so a field of 20 bytes holds about 10 letters
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The same limit in bytes gives people more or less room, depending on theirs, so test it with names in several
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. Each character takes three bytes, so a field of 20 bytes holds six
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short. A database can cut a name that takes too many bytes and tell nobody, so ask what yours does
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A translated page can take more storage than the original and still have the same number of characters
+
+</details>
+
+<details>
+
+<summary>To ask a developer for it: which words are exact? (3)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. The stored bytes look different from it: `é` is `U+00E9`, and UTF-8 stores it as `C3 A9`
+* [Unicode](unicode.md): the standard that gives every character a number. It has other encodings too, so write "UTF-8" and not "Unicode" in a specification
+* [UTF-16](utf-16.md): another way to store Unicode text. Code can use it inside while the files are in UTF-8, so a limit in the code and a limit in the database can count one name differently
+
+</details>
+
+<details>
+
+<summary>Backlinks: 6 pages that link to UTF-8</summary>
+
+**Text encoding & character terms (5):** [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Encoding Standard (WHATWG)](https://encoding.spec.whatwg.org/)
 * Foundations: [UTF-8 Encoding Form (Unicode Glossary)](https://www.unicode.org/glossary/#utf_8_encoding_form)
 
-### Sources
+## Cited sources
 
 1. "A multibyte encoding for text that represents each Unicode character with 1 to 4 bytes, and which is backward-compatible with ASCII. UTF-8 is the predominant form of Unicode in web pages" - Unicode Glossary: UTF-8 [https://www.unicode.org/glossary/#UTF\_8](https://www.unicode.org/glossary/#UTF_8)
 2. "The UTF-8 encoding form maintains transparency for all of the ASCII code points (0x00..0x7F). That means Unicode code points U+0000..U+007F are converted to single bytes 0x00..0x7F in UTF-8 and are thus indistinguishable from ASCII itself" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)

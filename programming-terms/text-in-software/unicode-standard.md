@@ -14,8 +14,9 @@ related:
   - unicode
   - code-point
   - noto-fonts
+child_of: unicode
 status: voice-passed
-updated: 2026-08-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -47,15 +48,58 @@ The Unicode Consortium was founded in 1988 and incorporated in 1991.<sup>5</sup>
 
 ***
 
+## References
+
+**Parent:** [Unicode](unicode.md)
+
 ### Related terms and mentions
 
-[Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Character](character.md) · [Code point](code-point.md) · [Collation](../internationalization-and-localization/collation.md) · [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Font](../fonts/font.md) · [Glyph](../fonts/glyph.md) · [Grapheme cluster](grapheme-cluster.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Normalization](normalization.md) · [Noto fonts](../fonts/noto-fonts.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Segmentation](segmentation.md) · [SIL fonts](../fonts/sil.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To settle a question about text: which document has the answer? (7)</summary>
+
+* [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): left-to-right and right-to-left text in one line. When a price or a name lands in the wrong place in an Arabic sentence, the rules for the order are in an annex
+* [Character](character.md): the basic unit of text that software stores. The Unicode Character Database lists facts about each one, for software to read
+* [Collation](../internationalization-and-localization/collation.md): the rules for putting text in order. They are not in this standard. Look for Unicode Technical Standard #10, a separate document
+* [Glyph](../fonts/glyph.md): the shape a font holds for a character. The code charts show one example shape for each character, and your font may draw it in another way
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Annex #29 says where one ends, so a team can name it as the rule for its limits
+* [Normalization](normalization.md): rewriting text into one consistent form. Annex #15 defines four forms, so say which one you mean, such as NFC
+* [Segmentation](segmentation.md): dividing text into characters, words or sentences. Annex #29 has rules for this too, and says that Thai needs a dictionary as well
+
+</details>
+
+<details>
+
+<summary>To use a script that was just added: what is still missing? (4)</summary>
+
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. A new version of the standard adds no shapes to the fonts you already have
+* [Noto fonts](../fonts/noto-fonts.md): a collection of free fonts that aims to cover every script in Unicode. Look here for a font, and check that the script is in it, because the newest ones may not be
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It can be in the standard for years before people have the fonts and keyboards to use it
+* [SIL fonts](../fonts/sil.md): a collection of free fonts for languages that most fonts do not support well. Look here too when your own font has no shapes for a script
+
+</details>
+
+<details>
+
+<summary>Backlinks: 12 pages that link to Unicode Standard</summary>
+
+**Text encoding & character terms (3):** [Code point](code-point.md) · [Grapheme cluster](grapheme-cluster.md) · [Unicode](unicode.md)
+
+**Writing systems & script terms (3):** [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md)
+
+**Font terms (4):** [Font](../fonts/font.md) · [Glyph](../fonts/glyph.md) · [Noto fonts](../fonts/noto-fonts.md) · [SIL fonts](../fonts/sil.md)
+
+**Internationalization & localization terms (1):** [Collation](../internationalization-and-localization/collation.md)
+
+**Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [The Unicode Standard, current version (unicode.org)](https://www.unicode.org/versions/latest/)
 
-### Sources
+## Cited sources
 
 1. "Version 18.0 of the Unicode Standard consists of: The core specification / The code charts for this version / The Unicode Standard Annexes / The Unicode Character Database (UCD)" - Unicode 18.0.0, Technical Overview [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
 2. "The core specification gives the general principles, requirements for conformance, and guidelines for implementers. The code charts show representative glyphs for all the Unicode characters. The Unicode Standard Annexes supply detailed normative information about particular aspects of the standard. The Unicode Character Database supplies normative and informative data for implementers to allow them to implement the Unicode Standard" - Unicode 18.0.0, Technical Overview [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)

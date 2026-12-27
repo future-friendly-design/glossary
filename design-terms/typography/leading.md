@@ -106,7 +106,7 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Leading</summary>
+<summary>Backlinks: 14 pages that link to Leading</summary>
 
 **Typography (5):** [Baseline](baseline.md) · [Line height](line-height.md) · [Readability](readability.md) · [Tracking](tracking.md) · [Vertical trim](vertical-trim.md)
 
@@ -115,8 +115,6 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px of
 **Design systems (2):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md)
 
 **Font terms (3):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

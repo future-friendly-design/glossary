@@ -86,7 +86,7 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Punctuation mark</summary>
+<summary>Backlinks: 8 pages that link to Punctuation mark</summary>
 
 **Writing systems & script terms (3):** [Armenian script](armenian-script.md) · [Mark](mark.md) · [Tsheg](tsheg.md)
 
@@ -94,7 +94,7 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 **Font terms (2):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md)
 
-**Text encoding & character terms (5):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
+**Text encoding & character terms (2):** [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Full-width](../../programming-terms/text-in-software/full-width.md)
 
 </details>
 

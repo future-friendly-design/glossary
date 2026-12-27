@@ -177,7 +177,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Hiragana script</summary>
+<summary>Backlinks: 21 pages that link to Hiragana script</summary>
 
 **Writing systems & script terms (5):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Katakana script](katakana.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -192,8 +192,6 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 **Internationalization & localization terms (1):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
-
-**Text encoding & character terms (3):** [Character](../../programming-terms/text-in-software/character.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 </details>
 

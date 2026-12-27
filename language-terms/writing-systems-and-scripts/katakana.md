@@ -181,7 +181,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Katakana script</summary>
+<summary>Backlinks: 20 pages that link to Katakana script</summary>
 
 **Writing systems & script terms (5):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -194,8 +194,6 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 **Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
-
-**Text encoding & character terms (6):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 </details>
 

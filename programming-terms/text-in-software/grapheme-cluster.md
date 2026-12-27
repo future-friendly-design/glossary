@@ -15,8 +15,9 @@ related:
   - code-point
   - combining-mark
   - normalization
+child_of: character
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -64,16 +65,77 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 ***
 
+## References
+
+**Parent:** [Character](character.md)
+
+**Also called:**
+
+* User-perceived character: the name in [Unicode's rules for dividing text](https://unicode.org/reports/tr29/), for the unit that a grapheme cluster comes close to
+
 ### Related terms and mentions
 
-[Character](character.md) · [Character encoding](character-encoding.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme](grapheme.md) · [Language](../../language-terms/linguistics/language.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Normalization](normalization.md) · [Precomposed character](precomposed-character.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To set a limit or cut text: which unit does the code use? (7)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. A flag emoji has more than one, so a counter that counts numbers goes up by two for one flag
+* [Code unit](code-unit.md): the smallest piece of storage an encoding uses. The length that code reports is usually a count of these, so ask a developer which unit your limit uses
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A limit in any other unit can give the writers of one language twice as much text as another
+* [Normalization](normalization.md): rewriting text into one consistent form. It can change how many characters `é` has, and a reader still counts one, so count clusters in both cases
+* [Segmentation](segmentation.md): dividing text into characters, words or sentences. This is the step in which software finds the clusters, so a developer can use a tool that exists
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. Cut only between clusters, so that a name does not lose its accent and an emoji does not fall apart
+* [UTF-16](utf-16.md): an encoding that JavaScript uses inside. One emoji can have a length of two or more there, and is still one cluster
+
+</details>
+
+<details>
+
+<summary>To test it with real writing: which text is hard to count? (7)</summary>
+
+* [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): consonants that join into one shape. In Devanagari, क्ष is counted as one cluster, and in some other scripts the same sound is counted as two
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. It can be a character of its own, and it still belongs to the same cluster as its letter
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. A letter can carry several, and all of them stay in one cluster
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The rules do not treat every script in the same way, so test a limit in each one you support
+* [Spacing combining mark](spacing-combining-mark.md): a mark with a width of its own. The older version of the rules splits it from its letter, so ask for "extended" clusters
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test with symbols that carry marks, because a plain English letter is one cluster in any case
+* [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): used to write Tamil and Badaga. The shape க்ஷ is counted as two clusters, so a limit can still cut it in half
+
+</details>
+
+<details>
+
+<summary>To write it in a specification: which word is exact? (4)</summary>
+
+* [Grapheme](grapheme.md): the unit that a writing system treats as different from any other. A cluster is what software can find, so write "grapheme cluster" for a limit in code
+* [Unicode](unicode.md): the standard that gives every character a number. It uses the word "cluster" because "character" can mean several things, so use it in your specification too
+* [Unicode Standard](unicode-standard.md): the published specification. The rules are in Annex #29, in two versions, so say that you mean the extended one
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. It decides what counts as one unit for its readers, and the clusters only come close to that
+
+</details>
+
+<details>
+
+<summary>Backlinks: 17 pages that link to Grapheme cluster</summary>
+
+**Text encoding & character terms (13):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme](grapheme.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md)
+
+**Writing systems & script terms (1):** [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md)
+
+**Internationalization & localization terms (1):** [Truncation](../internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (1):** [Reordering](../text-shaping-and-layout/reordering.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter)
 * Foundations: [UAX #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 
-### Sources
+## Cited sources
 
 1. "A single Unicode code point is often, but not always the same as a basic unit of a writing system for a language ... There are many cases where such a basic unit is made up of multiple Unicode code points. To avoid ambiguity with the term character as defined for encoding purposes, it can be useful to speak of a user-perceived character" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
 2. "In implementations, the notion of user-perceived characters corresponds to the concept of grapheme clusters. They are a best-effort approximation that can be determined programmatically and unambiguously" - Unicode Standard Annex #29 [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)

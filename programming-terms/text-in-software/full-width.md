@@ -16,8 +16,10 @@ summary: >-
 related:
   - tategaki
   - font-coverage
+  - character
+child_of: character
 status: voice-passed
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -60,16 +62,68 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 
 ***
 
+## References
+
+**Parent:** [Character](character.md)
+
+**Also called:**
+
+* Fullwidth: the spelling in the [Unicode glossary](https://www.unicode.org/glossary/#fullwidth)
+* Zenkaku: the Japanese word, in the same [glossary](https://www.unicode.org/glossary/#fullwidth)
+
 ### Related terms and mentions
 
-[Character](character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Code point](code-point.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font coverage](../fonts/font-coverage.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Normalization](normalization.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md) · [Text expansion](../internationalization-and-localization/text-expansion.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To search or compare text: why does `Ａ` not match `A`? (3)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. `Ａ` is `U+FF21` and `A` is `U+0041`, so software sees two different letters
+* [Normalization](normalization.md): rewriting text into one consistent form. The form NFKC turns wide letters into ordinary ones, so use it before a search compares them
+* [Unicode](unicode.md): the standard that gives every character a number. It has these wide letters mainly so that older text can be converted, so do not type them only for their look
+
+</details>
+
+<details>
+
+<summary>To make letters wide in a design: which part has to do it? (3)</summary>
+
+* [CSS](../css.md): the code that styles web pages. Its setting `font-variant-east-asian: full-width` changes the look, and the text stays ordinary, so people can still search for it
+* [OpenType](../fonts/opentype.md): a font file format. A font in this format can hold a wide and a narrow shape for one character, and without the wide one the setting has nothing to show
+* [OpenType features](../fonts/opentype-features.md): named groups of instructions in a font. `fwid` asks for wide shapes and `hwid` for narrow ones, so check that your font has them
+
+</details>
+
+<details>
+
+<summary>To set Chinese, Japanese or Korean text: what has to line up? (4)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their characters usually fill a square, so choose a width for each Latin word or number that sits beside them
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Ask its readers where they expect wide or narrow digits, because the habits are not the same everywhere
+* [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma. The Chinese comma `，` fills a whole square, so an ordinary `,` in its place breaks the line of squares
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The width does not follow from it: Unicode has wide Latin letters and narrow Hangul
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Full-width</summary>
+
+**Text encoding & character terms (1):** [Normalization](normalization.md)
+
+**Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md)
+
+**Typography (1):** [Figure styles](../../design-terms/typography/figure-styles.md)
+
+**Font terms (3):** [Font coverage](../fonts/font-coverage.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-variant-east-asian (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-east-asian)
 * Foundations: [Halfwidth and Fullwidth Forms, U+FF00-FFEF (Unicode chart)](https://www.unicode.org/charts/PDF/UFF00.pdf)
 
-### Sources
+## Cited sources
 
 1. "Characters of East Asian character sets whose glyph image extends across the entire character display cell... The Japanese term for fullwidth characters is zenkaku" and, under Halfwidth, "Characters of East Asian character sets whose glyph image occupies half of the character display cell" - Unicode Glossary: Fullwidth and Halfwidth [https://www.unicode.org/glossary/#fullwidth](https://www.unicode.org/glossary/#fullwidth)
 2. "In principle, the characters, including Han characters (Hanzi) and punctuation, used in Chinese composition are squares with the ratio of 1:1, and are seamlessly arranged with one another" - Requirements for Chinese Text Layout, W3C [https://www.w3.org/TR/clreq/](https://www.w3.org/TR/clreq/)

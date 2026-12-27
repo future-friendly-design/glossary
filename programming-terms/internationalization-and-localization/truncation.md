@@ -152,7 +152,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Truncation</summary>
+<summary>Backlinks: 19 pages that link to Truncation</summary>
 
 **Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md)
 
@@ -162,7 +162,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 **Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
-**Text encoding & character terms (9):** [Character](../text-in-software/character.md) · [Code point](../text-in-software/code-point.md) · [Code unit](../text-in-software/code-unit.md) · [Grapheme](../text-in-software/grapheme.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Segmentation](../text-in-software/segmentation.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md) · [UTF-8](../text-in-software/utf-8.md)
+**Text encoding & character terms (6):** [Code point](../text-in-software/code-point.md) · [Grapheme](../text-in-software/grapheme.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Segmentation](../text-in-software/segmentation.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [UTF-8](../text-in-software/utf-8.md)
 
 </details>
 

@@ -108,7 +108,7 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>Backlinks: 20 pages that link to Descender</summary>
+<summary>Backlinks: 19 pages that link to Descender</summary>
 
 **Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Figure styles](figure-styles.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
@@ -117,8 +117,6 @@ In a font file, "descender" is also the name of a number, and it is written as a
 **Design systems (2):** [Design system](../design-system.md) · [Text style](../design-systems/text-style.md)
 
 **Font terms (4):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

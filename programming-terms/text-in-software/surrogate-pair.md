@@ -14,8 +14,9 @@ related:
   - utf-16
   - plane-bmp
   - code-point
+child_of: utf-16
 status: voice-passed
-updated: 2026-08-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -51,16 +52,65 @@ This is not an emoji edge case, though emoji are where teams usually meet it. Th
 
 ***
 
+## References
+
+**Parent:** [UTF-16](utf-16.md)
+
 ### Related terms and mentions
 
-[Character](character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Design system](../../design-terms/design-system.md) · [Grapheme cluster](grapheme-cluster.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Tofu](../fonts/tofu.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To find out why `�` appears: what cut the text? (4)</summary>
+
+* [Code unit](code-unit.md): one of the two slots. Code that cuts after a fixed number of these can stop between the two halves of an emoji
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Look for each component in it that shortens text by a count, because each of those can break an emoji
+* [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. Half a pair can show as a box too, and then another font does not help
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. Let the layout do it, because a cut "after 20 characters" in the code can fall inside a pair
+
+</details>
+
+<details>
+
+<summary>To cut or count safely: which unit keeps a pair whole? (4)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. A pair holds one, and half of a pair is not a character at all
+* [Code point](code-point.md): the number Unicode gives a character. Code that goes through a text one number at a time never splits a pair
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Cut only between these, and both a pair and an accent stay whole
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Keeping pairs whole does not protect it, because it can be a character of its own after its letter
+
+</details>
+
+<details>
+
+<summary>To test it: which text has pairs, and where? (4)</summary>
+
+* [Plane / Basic Multilingual Plane](plane-bmp.md): one part of the range of Unicode's numbers. Every character outside the first part needs a pair in UTF-16, and that includes most emoji
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Some that are new in Unicode, such as Adlam, need a pair for each letter, so test with a word and not only with an emoji
+* [Unicode](unicode.md): the standard that gives every character a number. It keeps two ranges of numbers for the halves, so software can tell that half a pair is a mistake
+* [UTF-8](utf-8.md): another encoding, with no pairs in it. A file in UTF-8 can be right, and the code that reads it can still split the text in UTF-16
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Surrogate pair</summary>
+
+**Text encoding & character terms (4):** [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [UTF-16](utf-16.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (1):** [Tofu](../fonts/tofu.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [String: length (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
 * Foundations: [Surrogate Pair (Unicode Glossary)](https://www.unicode.org/glossary/#surrogate_pair)
 
-### Sources
+## Cited sources
 
 1. "A representation for a single abstract character that consists of a sequence of two 16-bit code units, where the first value of the pair is a high-surrogate code unit, and the second is a low-surrogate code unit" - Unicode Glossary: Surrogate Pair [https://www.unicode.org/glossary/#surrogate\_pair](https://www.unicode.org/glossary/#surrogate_pair)
 2. "A Unicode code point in the range U+D800 to U+DBFF" - Unicode Glossary: High-Surrogate Code Point [https://www.unicode.org/glossary/#high\_surrogate\_code\_point](https://www.unicode.org/glossary/#high_surrogate_code_point)

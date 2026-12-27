@@ -64,13 +64,11 @@ Logosyllabary is a more precise name for a [logographic](logographic.md) system 
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Logosyllabary</summary>
+<summary>Backlinks: 5 pages that link to Logosyllabary</summary>
 
 **Writing systems & script terms (4):** [Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Logographic](logographic.md) · [Script](script.md)
 
 **Font terms (1):** [Font](../../programming-terms/fonts/font.md)
-
-**Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 </details>
 

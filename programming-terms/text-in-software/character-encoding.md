@@ -146,9 +146,9 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Character encoding</summary>
+<summary>Backlinks: 12 pages that link to Character encoding</summary>
 
-**Text encoding & character terms (8):** [Character](character.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
+**Text encoding & character terms (5):** [Code point](code-point.md) · [Code unit](code-unit.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 

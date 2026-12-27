@@ -128,7 +128,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Measure</summary>
+<summary>Backlinks: 9 pages that link to Measure</summary>
 
 **Typography (3):** [Legibility](legibility.md) · [Line height](line-height.md) · [Readability](readability.md)
 
@@ -137,8 +137,6 @@ Chinese, Japanese and Korean text is different, because its characters are about
 **Design systems (1):** [Accessibility](../design-systems/accessibility.md)
 
 **Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

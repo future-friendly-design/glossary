@@ -12,8 +12,9 @@ related:
   - spacing-combining-mark
   - grapheme-cluster
   - unicode
+child_of: combining-mark
 status: voice-passed
-updated: 2026-06-25T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,15 +42,46 @@ That makes it the third and last member of [Unicode](unicode.md)'s [Mark](../../
 
 ***
 
+## References
+
+**Parent:** [Combining mark](combining-mark.md)
+
 ### Related terms and mentions
 
-[Character](character.md) · [Combining mark](combining-mark.md) · [Grapheme cluster](grapheme-cluster.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Spacing combining mark](spacing-combining-mark.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To count, cut or select it: what belongs together? (2)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. The keycap 1️⃣ is three of them, so it can use up three places of a limit
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It holds the mark and what is inside it, so one press of an arrow key has to pass the whole keycap
+
+</details>
+
+<details>
+
+<summary>To tell it from other marks: where does it go? (3)</summary>
+
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Most sit above, below or beside a letter, and this one goes around it
+* [Spacing combining mark](spacing-combining-mark.md): sits beside its letter and takes a width of its own. An enclosing mark does not, so code that handles one can be wrong for the other
+* [Unicode](unicode.md): the standard that gives every character a number. It puts enclosing marks in a class of their own, `Me`, which a developer can look for in the code
+
+</details>
+
+<details>
+
+<summary>Backlinks: 2 pages that link to Enclosing mark</summary>
+
+**Text encoding & character terms (1):** [Combining mark](combining-mark.md)
+
+**Writing systems & script terms (1):** [Mark](../../language-terms/writing-systems-and-scripts/mark.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Enclosing Mark (Unicode Glossary)](https://www.unicode.org/glossary/#enclosing_mark)
 
-### Sources
+## Cited sources
 
 1. An emoji keycap sequence is a digit (or `#` or `*`) followed by U+FE0F and U+20E3; U+FE0F is the emoji presentation selector, "used to request an emoji presentation for an emoji character" - Unicode Technical Standard #51: Unicode Emoji, definitions ED-9 and ED-14c [https://www.unicode.org/reports/tr51/#def\_emoji\_keycap\_sequence](https://www.unicode.org/reports/tr51/#def_emoji_keycap_sequence)
 2. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)

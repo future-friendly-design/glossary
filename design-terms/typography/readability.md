@@ -135,7 +135,7 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Readability</summary>
+<summary>Backlinks: 12 pages that link to Readability</summary>
 
 **Typography (4):** [Legibility](legibility.md) · [Line height](line-height.md) · [Measure](measure.md) · [Tracking](tracking.md)
 
@@ -146,8 +146,6 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 **Design systems (3):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md)
 
 **Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 
