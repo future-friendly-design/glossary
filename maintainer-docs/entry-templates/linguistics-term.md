@@ -41,7 +41,7 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | | |
 | --- | --- |
 | State | Still changing |
-| Last changed | 2026-12-26: no line says which rows are advice, because Sam found that it adds nothing. Earlier the same day: Autonym is the page to copy, and "Why it matters" follows every-page.md, because its bullets had become separate effects. Earlier the same day: the References layout; see [every-page.md](every-page.md#references). Earlier the same day: every page got groups of related terms, because a long A to Z list did not say how terms are connected. Earlier the same day: "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid. Example also became optional and the approach section was added on Dialect |
+| Last changed | 2026-12-26: all pages follow this template. The reasons are in records 0037 to 0039, and "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid |
 | Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
 | References layout | All 21 pages have it |
 | "Why it matters" in this shape | All 21 pages. On Language it is a table |
