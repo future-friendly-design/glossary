@@ -58,9 +58,9 @@ Each script expects something different. This glossary does not cover every scri
 
 | Script | What it expects of the space between characters | Example |
 | --- | --- | --- |
-| [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) | Letters stand apart, so space can go between any two of them. Words in capitals are the usual place to add some.<sup>12</sup> | SETTINGS |
+| [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) | Letters usually stand apart, so space can go between any two of them. Words in capitals are the usual place to add some.<sup>12</sup> | SETTINGS |
 | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) | Most letters in a word connect, so space can break the word. The same is true of a few more scripts, such as [Mongolian](../../language-terms/writing-systems-and-scripts/mongolian-script.md) and N'Ko.<sup>13</sup> | كتب |
-| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) | Space goes after each syllable and not after each symbol.<sup>14</sup> The bar along the top of the word, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md), breaks at each space,<sup>15</sup> so do not space out ordinary words. | स्वा ग त म् |
+| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) | Space goes after each written syllable, a group of symbols that belong together, and not after each symbol.<sup>14</sup> The bar along the top of the word, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md), breaks at each space,<sup>15</sup> so do not space out ordinary words. | स्वा ग त म् |
 | [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) and [katakana](../../language-terms/writing-systems-and-scripts/katakana.md), as used for Japanese | Characters are normally placed with no extra space.<sup>16</sup> Equal space between them is added for particular jobs, such as a heading with only a few characters.<sup>17</sup> | ひらがな ("hiragana") |
 
 A reader can change the tracking too. WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, requires that no content is lost when somebody sets it to 0.12 times the font size, together with other text spacing (Level AA).<sup>18</sup><sup>19</sup> Text in a script that does not use letter spacing is an exception.<sup>20</sup> More space makes a label longer, so its button needs room to grow. The [Readability](readability.md) page has the whole rule.
@@ -71,7 +71,7 @@ A team can choose zero for one language and keep some tracking for another. When
 
 | Do | Don't |
 | --- | --- |
-| Decide the tracking for each script. Look for advice that was written for that writing system,<sup>21</sup> and ask somebody who reads it. | Copy the tracking of an English label into every language. |
+| Decide the tracking for each language. Look for advice that was written for its writing system,<sup>21</sup> and ask somebody who reads it. | Copy the tracking of an English label into every language. |
 | Add a little tracking to words in capitals, in a script that has them. Butterick's Practical Typography, a style guide, suggests `0.05em` to `0.12em`, which is 5 to 12 percent of the font size.<sup>22</sup> | Spread the letters so far that another letter would fit in the gap.<sup>23</sup> |
 | Start with no tracking for lowercase text at reading sizes, because it does not usually need any.<sup>24</sup> Typographers often add some below 9 point,<sup>25</sup> and take some away from headlines.<sup>26</sup> | Give every text style the same tracking. |
 
@@ -100,7 +100,7 @@ A team can choose zero for one language and keep some tracking for another. When
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols hang from a line that breaks wherever space is added, so do not space out ordinary words
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): in Japanese text, the characters are normally placed with no extra space between them
 * [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): used beside Han characters in Japanese text. Extra space is kept for particular jobs, such as a short heading
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that connects letters. Keep tracking at zero in a script with this rule, because space can break the joins
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that connects symbols. Keep tracking at zero in a script with this rule, because space can break the joins
 * [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md): used for some of the words in Japanese text. Like the other Japanese characters, it is normally set with no extra space
 * [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md): its letters connect, so CSS gives it the same rule for tracking as Arabic
 * [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. It breaks wherever space is added
@@ -111,8 +111,8 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <summary>To plan for several languages: why can one value not serve them all? (5)</summary>
 
-* [Language](../../language-terms/linguistics/language.md): a new language can bring a script with connected letters, so decide the tracking again
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters stand apart, so tracking works. Advice about capitals and small text may hold only for Latin letters
+* [Language](../../language-terms/linguistics/language.md): a new language can bring a script with connected symbols, so decide the tracking again
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters usually stand apart, so tracking works. Advice about capitals and small text may hold only for Latin letters
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check what a script allows between its symbols before you choose a style
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts, the symbols of a word are meant to touch
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): marks sit above and below the consonants, so test any tracking with real Thai words

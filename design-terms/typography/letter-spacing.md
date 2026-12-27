@@ -48,7 +48,7 @@ In [typography](../../terms/typography.md), letter spacing is another name for [
 
 It is the name of the setting in Figma<sup>2</sup> and in CSS, the code that styles web pages.<sup>3</sup> Some typographers use it as well. Butterick's Practical Typography, a style guide, writes it as one word, "letterspacing", and gives tracking as another name for it.<sup>4</sup>
 
-This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the scripts where space between letters can break the words. This page is about the numbers, because the two names often come with different units:
+This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the scripts where space between symbols can break the words. This page is about the numbers, because the two names often come with different units:
 
 | Where you meet it | How the same value is written |
 | --- | --- |
@@ -78,7 +78,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 <summary>To choose a value: how much space, and in which script? (2)</summary>
 
 * [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. In Figma, the Letter spacing field changes only that pair when the cursor is between two characters
-* [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have letters that must not be pulled apart
+* [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have symbols that must not be pulled apart
 
 </details>
 

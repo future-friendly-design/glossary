@@ -39,7 +39,7 @@ Open an article on a wide screen with the window at full size. If the text runs 
 
 The [typeface](../../programming-terms/fonts/typeface.md) changes the measure too. Its symbols can be wider or narrower at the same font size, so the same column holds a different number of characters. When the typeface changes, the width has to be worked out again.
 
-The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowels and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the consonants,<sup>6</sup> so they add to the count and not to the length of the line.
+The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowel marks and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the consonants,<sup>6</sup> so they add to the count and not to the length of the line.
 
 So a measure is a number plus the script it was counted in. These are the numbers people quote, and the text that each one is about:
 
@@ -120,7 +120,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, and then the comfortable number of characters in a line may be a different one
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the range of 45 to 90 characters is for Latin letters, so do not use it for every script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Set a maximum measure for each script, and check it with real text
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowels sit above the consonants, so a line can hold more characters than its length suggests
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowel marks sit above the consonants, so a line can hold more characters than its length suggests
 * [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower symbols, so the same column holds a different number of characters
 * [Vertical text](../../terms/vertical-text.md): each line runs from top to bottom, so the measure is the height of a column and not its width
 

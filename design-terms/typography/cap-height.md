@@ -91,7 +91,7 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 * [Ascender](ascender.md): the tall part of a letter such as h. It can be taller than the capitals, so its height is measured separately from the cap height
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): how much room a font asks for above and below the baseline. The ascent is a different number from the cap height
-* [Baseline](baseline.md): the invisible line that the letters of a word are lined up on. The cap height is measured up from it
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. The cap height is measured up from it
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a p. The cap height does not include it
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Lining digits are usually as tall as the capitals, so they suit a heading in capitals
 * [x-height](x-height.md): the matching measurement for short lowercase letters, such as x

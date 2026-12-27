@@ -52,19 +52,19 @@ Kerning is not [tracking](tracking.md), which changes the space between all the 
 
 Kerning travels with the font, so a new font can change it when nobody touched a setting. Pay attention to it when the [typeface](../../programming-terms/fonts/typeface.md) changes, when a second font shows part of the text, and when type is set large.
 
-Think of a headline on a home page. With good kerning, nobody notices the gaps between its letters. Then the [brand](../design-tokens/brand.md) changes its typeface. The new font has its own list of pairs, or none at all, so the same headline can now have a gap that catches the eye. The size, the tracking and the words are the same as before.
+Think of an English headline on a home page. With good kerning, nobody notices the gaps between its letters. Then the [brand](../design-tokens/brand.md) changes its typeface. The new font has its own list of pairs, or none at all, so the same headline can now have a gap that catches the eye. The size, the tracking and the words are the same as before.
 
 The kerning can also change inside one page. When the main font has no shape for a character, software shows it in a [fallback font](../../programming-terms/fonts/fallback-font.md), and that font brings its own kerning.
 
 When a new [language](../../language-terms/linguistics/language.md) uses another script, check the kerning again. A font can hold kerning for many [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that languages are written with, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>10</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md).<sup>11</sup> But good kerning in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters of a brand font tells you nothing about the font that shows your Arabic text. Not every script starts from the same spacing. Japanese characters are designed in a square box and normally placed with no extra space between them.<sup>12</sup> [Vertical text](../../terms/vertical-text.md) has a separate kerning feature.<sup>13</sup>
 
-So a team chooses the kerning of its [design system](../design-system.md) when it chooses the fonts. There is no [design token](../design-token.md), a named design decision that tools and code share, that can add pairs to a font that has none. A team looks at real words in each script before it says yes to a font, and looks at its largest headlines again after every change of font.
+So a team chooses the kerning of its [design system](../design-system.md) when it chooses the fonts. There is no [design token](../design-token.md), a named design decision that tools and code share, that can add pairs to a font that has none. A team looks at real words in each language before it says yes to a font, and looks at its largest headlines again after every change of font.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Look at the kerning before you choose a font. Set real words at the sizes you use, in every script the product supports, and ask somebody who reads that script. | Judge a font by its Latin letters alone. |
+| Look at the kerning before you choose a font. Set real words at the sizes you use, in every language the product supports, and ask somebody who reads that language. | Judge a font by its Latin letters alone. |
 | Keep kerning turned on. Butterick's Practical Typography, a style guide, says to always use it.<sup>14</sup> In CSS, `font-kerning: normal` applies the kerning in the font.<sup>15</sup> | Assume that it is on. With the `auto` setting the browser decides, and some browsers turn it off for small text.<sup>16</sup> |
 | Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>17</sup> To find an uneven gap, flip the text upside down,<sup>18</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that comes with most well-designed fonts is fine for smaller text,<sup>19</sup> and a change by hand is not saved in the font. |
 
@@ -100,9 +100,9 @@ So a team chooses the kerning of its [design system](../design-system.md) when i
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): fonts can hold kerning for Arabic. Look at real Arabic words, because good kerning in Latin letters says nothing about them
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): fonts can use kerning to set the distance between a base symbol and the parts before or after it
 * [Language](../../language-terms/linguistics/language.md): text in a new language may be shown in another font, with other kerning
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters stand apart, so an uneven gap in a pair such as To is easy to see
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check the kerning in each script that the product supports
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Kerning is there for the pairs of symbols that sit badly together
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters usually stand apart, so an uneven gap in a pair such as To is easy to see
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check the kerning with words from each language that the product supports
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Kerning is there for the pairs of glyphs that sit badly together
 * [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. It has a separate feature for kerning in the font
 
 </details>

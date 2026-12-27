@@ -111,7 +111,7 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <summary>To explain what it is: which words come up? (2)</summary>
 
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A script typeface draws the marks in the same handwriting style as the letters
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A script typeface draws the marks in the same handwriting style as the other symbols
 * [Typography](../../terms/typography.md): the work of deciding how text looks. Choosing a handwriting style is one of those decisions
 
 </details>
