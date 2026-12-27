@@ -111,5 +111,5 @@ If `main` has moved, merge it into your branch and run step 9's second command a
 | | |
 | --- | --- |
 | State | In use. To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
-| Tried on | 2026-12-26: two pages by two fresh agents, then Writing systems & scripts (60 pages), Language & linguistics (21) and Typography (17). The steps include what their writers learned. The test in step 16 is a rule from Sam |
+| Tried on | 2026-12-26: two pages by two fresh agents, then Writing systems & scripts (60 pages), Language & linguistics (21), Typography (17) and Design tokens (32). The steps include what their writers learned. The test in step 16 is a rule from Sam |
 | Decided by | The steps are Claude's. The layout is Sam's; see [record 0037](../adr-decisions/0037-the-references-part-of-a-page.md) |

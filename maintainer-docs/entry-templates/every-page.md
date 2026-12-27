@@ -115,7 +115,7 @@ On design token, design system and systems thinking pages the same model applies
 
 ### Write it
 
-- **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. Read the openings of several pages side by side, so that they do not all say "X connects A to B". In small tests, "it matters most when" was clearer to readers than "the relationships are strongest when"; Phoneme keeps Sam's sentence. An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
+- **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. Read the openings of several pages side by side, so that they do not all say "X connects A to B". An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
 - **Be specific:** Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
   - Does a page or a source say that the first leads to the second? A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
