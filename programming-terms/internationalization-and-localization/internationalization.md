@@ -187,7 +187,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Internationalization (i18n)</summary>
+<summary>Backlinks: 20 pages that link to Internationalization (i18n)</summary>
 
 **Internationalization & localization terms (12):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Input method editor (IME)](input-method-editor.md) · [Keyboard layout](keyboard-layout.md) · [Language tag](language-tag.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
 
@@ -195,7 +195,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 **Language & linguistic terms (1):** [Language](../../language-terms/linguistics/language.md)
 
-**Design systems (6):** [Child component](../../design-terms/design-systems/child-component.md) · [Component](../../design-terms/component.md) · [Component library](../../design-terms/design-systems/component-library.md) · [Component property](../../design-terms/design-systems/component-property.md) · [Design system](../../design-terms/design-system.md) · [Slot](../../design-terms/design-systems/slot.md)
+**Design systems (3):** [Component](../../design-terms/component.md) · [Component library](../../design-terms/design-systems/component-library.md) · [Design system](../../design-terms/design-system.md)
 
 **Text encoding & character terms (2):** [Character encoding](../text-in-software/character-encoding.md) · [Segmentation](../text-in-software/segmentation.md)
 

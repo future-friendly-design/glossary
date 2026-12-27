@@ -79,9 +79,9 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 <summary>To set a limit or cut text: which unit does the code use? (7)</summary>
 
-* [Code point](code-point.md): the number Unicode gives a character. A flag emoji has more than one, so a counter that counts numbers goes up by two for one flag
+* [Code point](code-point.md): the number Unicode gives a character. A flag emoji has more than one, so a counter that counts numbers goes up by two or more for one flag
 * [Code unit](code-unit.md): the smallest piece of storage an encoding uses. The length that code reports is usually a count of these, so ask a developer which unit your limit uses
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A limit in any other unit can give the writers of one language twice as much text as another
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A limit that counts code units can give the writers of one language twice as much text as the writers of another
 * [Normalization](normalization.md): rewriting text into one consistent form. It can change how many characters `é` has, and a reader still counts one, so count clusters in both cases
 * [Segmentation](segmentation.md): dividing text into characters, words or sentences. This is the step in which software finds the clusters, so a developer can use a tool that exists
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. Cut only between clusters, so that a name does not lose its accent and an emoji does not fall apart
@@ -93,12 +93,12 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 <summary>To test it with real writing: which text is hard to count? (7)</summary>
 
-* [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): consonants that join into one shape. In Devanagari, क्ष is counted as one cluster, and in some other scripts the same sound is counted as two
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. It can be a character of its own, and it still belongs to the same cluster as its letter
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. A letter can carry several, and all of them stay in one cluster
+* [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): consonants that join into one shape. In Devanagari, क्ष is one cluster under the current rules. The rules do not treat every script this way, so test a limit with conjuncts
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. It can be a character of its own, and it still belongs to the same cluster as its symbol
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. A symbol can carry several, and nearly all of them stay in its cluster, so count the cluster and not each mark
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The rules do not treat every script in the same way, so test a limit in each one you support
-* [Spacing combining mark](spacing-combining-mark.md): a mark with a width of its own. The older version of the rules splits it from its letter, so ask for "extended" clusters
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test with symbols that carry marks, because a plain English letter is one cluster in any case
+* [Spacing combining mark](spacing-combining-mark.md): a mark with a width of its own. The version of the rules called "legacy" can split it from its consonant, so ask for "extended" clusters
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Test with symbols that carry marks, because a plain English letter is one cluster in any case
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): used to write Tamil and Badaga. The shape க்ஷ is counted as two clusters, so a limit can still cut it in half
 
 </details>
@@ -108,7 +108,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 <summary>To write it in a specification: which word is exact? (4)</summary>
 
 * [Grapheme](grapheme.md): the unit that a writing system treats as different from any other. A cluster is what software can find, so write "grapheme cluster" for a limit in code
-* [Unicode](unicode.md): the standard that gives every character a number. It uses the word "cluster" because "character" can mean several things, so use it in your specification too
+* [Unicode](unicode.md): the standard that gives every character a number. It says "cluster" because "grapheme" means something else in linguistics, so write both words in your specification
 * [Unicode Standard](unicode-standard.md): the published specification. The rules are in Annex #29, in two versions, so say that you mean the extended one
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. It decides what counts as one unit for its readers, and the clusters only come close to that
 

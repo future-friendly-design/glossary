@@ -60,12 +60,13 @@ This is not an emoji edge case, though emoji are where teams usually meet it. Th
 
 <details>
 
-<summary>To find out why `�` appears: what cut the text? (4)</summary>
+<summary>To find out why `�` appears: was the text cut? (5)</summary>
 
 * [Code unit](code-unit.md): one of the two slots. Code that cuts after a fixed number of these can stop between the two halves of an emoji
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Look for each component in it that shortens text by a count, because each of those can break an emoji
 * [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. Half a pair can show as a box too, and then another font does not help
-* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. Let the layout do it, because a cut "after 20 characters" in the code can fall inside a pair
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut "after 20 characters" in the code can fall inside a pair, so let the layout cut the text. If nothing cuts it, check the encoding
+* [Unicode](unicode.md): the standard that gives every character a number. It keeps two ranges of numbers for the halves of a pair, so software can see that half a pair is a mistake and show `�` in its place
 
 </details>
 
@@ -76,17 +77,16 @@ This is not an emoji edge case, though emoji are where teams usually meet it. Th
 * [Character](character.md): the basic unit of text that software stores. A pair holds one, and half of a pair is not a character at all
 * [Code point](code-point.md): the number Unicode gives a character. Code that goes through a text one number at a time never splits a pair
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Cut only between these, and both a pair and an accent stay whole
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Keeping pairs whole does not protect it, because it can be a character of its own after its letter
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Keeping pairs whole does not protect it, because it can be a character of its own after its symbol
 
 </details>
 
 <details>
 
-<summary>To test it: which text has pairs, and where? (4)</summary>
+<summary>To test it: which text has pairs, and where? (3)</summary>
 
 * [Plane / Basic Multilingual Plane](plane-bmp.md): one part of the range of Unicode's numbers. Every character outside the first part needs a pair in UTF-16, and that includes most emoji
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Some that are new in Unicode, such as Adlam, need a pair for each letter, so test with a word and not only with an emoji
-* [Unicode](unicode.md): the standard that gives every character a number. It keeps two ranges of numbers for the halves, so software can tell that half a pair is a mistake
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Some, such as Adlam, need a pair for each letter, so test with a word and not only with an emoji
 * [UTF-8](utf-8.md): another encoding, with no pairs in it. A file in UTF-8 can be right, and the code that reads it can still split the text in UTF-16
 
 </details>

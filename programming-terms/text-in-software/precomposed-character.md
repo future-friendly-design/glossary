@@ -65,8 +65,8 @@ Both come out looking the same on screen, and neither is wrong. The trouble is t
 <summary>To find a name that is stored in two ways: how do you make both match? (3)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. It shows a developer what you cannot see: `é` is `U+00E9` in one piece, and `U+0065` with `U+0301` in two
-* [Combining mark](combining-mark.md): the other way to store an accent, as a character after its letter. Both look the same on the screen, so a list can hold one name twice
-* [Normalization](normalization.md): rewriting text into one consistent form. Do it before software compares two names, because it cannot match the two kinds of `é` by itself
+* [Combining mark](combining-mark.md): the other way to store an accent, as a character after its symbol. Both look the same on the screen, so a list can hold one name twice
+* [Normalization](normalization.md): rewriting text into one consistent form. Do it before software compares two names, because a plain comparison does not match the two kinds of `é`
 
 </details>
 
@@ -74,10 +74,10 @@ Both come out looking the same on screen, and neither is wrong. The trouble is t
 
 <summary>To test a form with real names: what changes when the accent is separate? (4)</summary>
 
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Test a name with the accent stored in each way, because both can reach your product
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. `é` is one in both cases, so a counter that uses clusters gives everybody the same limit
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a name with the accent stored in each way, because both can reach your product
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. `é` is one in both cases, so a counter that uses clusters gives both names the same length
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. The form NFD stores marks separately, so the number of characters goes up and the word looks the same
-* [Unicode](unicode.md): the standard that gives every character a number. It allows both ways, and neither is a mistake, so choose one for your product
+* [Unicode](unicode.md): the standard that gives every character a number. It allows both ways, so choose one form, such as NFC. Some accented letters still stay two characters in NFC, so do not refuse those
 
 </details>
 

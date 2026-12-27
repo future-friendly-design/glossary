@@ -62,19 +62,20 @@ This matters in search indexing and when your design system has form inputs with
 
 **Also called:**
 
-* Abstract character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#abstract_character), used when it matters that the unit has no fixed shape
+* Abstract character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#abstract_character)
 
 ### Related terms and mentions
 
 <details>
 
-<summary>To set a limit or a counter: what does the software count? (5)</summary>
+<summary>To set a limit or a counter: what does the software count? (6)</summary>
 
 * [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. Software may count it separately, so a name can use up a limit sooner than its owner expects
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that a counter in a form counts what a reader counts, so that every form gives the same answer
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Names can be longer in one than in another, so try a limit with real names in each
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. In a script that uses many, such as Devanagari, a word can have twice as many characters as a reader counts
-* [Precomposed character](precomposed-character.md): one character with its accent built in. `é` stored this way counts as one, and the same `é` stored as a letter and an accent counts as two
+* [Precomposed character](precomposed-character.md): one character with its accent built in. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two
 
 </details>
 
@@ -82,7 +83,7 @@ This matters in search indexing and when your design system has form inputs with
 
 <summary>To search for a name: why is it not found? (2)</summary>
 
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Software can store it in two ways, so test the search with accented names and not only with plain English ones
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Software can store an accented symbol in two ways, so test the search with accented names and not only with plain English ones
 * [Normalization](normalization.md): rewriting text into one consistent form. Without it, a search for José can miss a José whose `é` was stored in the other way
 
 </details>
@@ -91,19 +92,18 @@ This matters in search indexing and when your design system has form inputs with
 
 <summary>To find out why it looks wrong: is it the character or its shape? (3)</summary>
 
-* [Code point](code-point.md): the number Unicode gives a character. Send it to a developer when a letter looks wrong, because `U+00E9` says exactly which character you mean
-* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Another font changes how a letter looks and not which letter is stored, so it cannot repair a wrong character
+* [Code point](code-point.md): the number Unicode gives a character. Copy the text from the product and give a developer every number in it, because `é` can be `U+00E9`, or `U+0065` with `U+0301`
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Another font changes how a character looks and not which one is stored, so it cannot repair a wrong character
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. When no available font has one, a reader may see an empty box, although the character is still stored
 
 </details>
 
 <details>
 
-<summary>To support more languages: is one letter always one character? (3)</summary>
+<summary>To support more languages: is one symbol always one character? (2)</summary>
 
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A limit that suits English names can be too short for names in another language, so test it with real ones
-* [Unicode](unicode.md): the standard that gives every character a number. The number is the same in all software that follows it, so a name can move from one product to another and keep its characters
-* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. In some of them a letter and its marks are several characters, although a reader sees one unit
+* [Unicode](unicode.md): the standard that gives every character a number. The number is the same in all software that follows it, so an accent stored as a character of its own stays one in the next product
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. In some of them a symbol and its marks are several characters, although a reader sees one unit
 
 </details>
 
@@ -113,8 +113,8 @@ This matters in search indexing and when your design system has form inputs with
 
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. Its symbols are called characters in English too, so ask which meaning somebody has in mind
 * [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md): a word for a symbol that stands for an idea. Unicode uses it for Chinese characters, and this glossary does not, because most of them stand for words
-* [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md): a type of script whose symbols stand for words or parts of words. It is the more exact word for Chinese characters, so use it when you do not mean the unit in software
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. This glossary says "symbol" for what a reader sees and "character" for what software stores
+* [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md): a type of script whose symbols stand for words or parts of words. Say "Han characters" for the symbols themselves, and "logographic" for the type of script
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. This glossary says "symbol" for what a reader sees and "character" for what software stores
 
 </details>
 

@@ -57,11 +57,11 @@ That has consequences that surface in unglamorous places. A database column defi
 
 <summary>To set a limit in a database: how much room does a name need? (7)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. One takes from one to four bytes, so a field of 20 bytes does not hold 20 letters of every name
+* [Character](character.md): the basic unit of text that software stores. One takes from one to four bytes, so a field of 20 bytes does not have room for 20 characters of every name
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. A vowel mark is a character too and takes three bytes, so a short name can need more room than it seems
-* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. Each letter takes two bytes, so a field of 20 bytes holds about 10 letters
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. Each letter of modern Greek takes two bytes, so a field of 20 bytes holds about 10 letters
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The same limit in bytes gives people more or less room, depending on theirs, so test it with names in several
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. Each character takes three bytes, so a field of 20 bytes holds six
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. Each character takes three bytes, marks included, so a field of 20 bytes holds six characters
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short. A database can cut a name that takes too many bytes and tell nobody, so ask what yours does
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A translated page can take more storage than the original and still have the same number of characters
 
@@ -71,7 +71,7 @@ That has consequences that surface in unglamorous places. A database column defi
 
 <summary>To ask a developer for it: which words are exact? (3)</summary>
 
-* [Code point](code-point.md): the number Unicode gives a character. The stored bytes look different from it: `é` is `U+00E9`, and UTF-8 stores it as `C3 A9`
+* [Code point](code-point.md): the number Unicode gives a character. `é` is number `U+00E9`, and UTF-8 stores it in two bytes. When you see `Ã©`, software probably read each byte as a character of its own
 * [Unicode](unicode.md): the standard that gives every character a number. It has other encodings too, so write "UTF-8" and not "Unicode" in a specification
 * [UTF-16](utf-16.md): another way to store Unicode text. Code can use it inside while the files are in UTF-8, so a limit in the code and a limit in the database can count one name differently
 

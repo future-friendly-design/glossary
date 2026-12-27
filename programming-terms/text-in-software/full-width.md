@@ -78,7 +78,7 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 <summary>To search or compare text: why does `Ａ` not match `A`? (3)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. `Ａ` is `U+FF21` and `A` is `U+0041`, so software sees two different letters
-* [Normalization](normalization.md): rewriting text into one consistent form. The form NFKC turns wide letters into ordinary ones, so use it before a search compares them
+* [Normalization](normalization.md): rewriting text into one consistent form. NFKC, one of the forms, turns wide letters into ordinary ones, so use it to compare text in a search, and keep what the person typed
 * [Unicode](unicode.md): the standard that gives every character a number. It has these wide letters mainly so that older text can be converted, so do not type them only for their look
 
 </details>
@@ -88,8 +88,8 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 <summary>To make letters wide in a design: which part has to do it? (3)</summary>
 
 * [CSS](../css.md): the code that styles web pages. Its setting `font-variant-east-asian: full-width` changes the look, and the text stays ordinary, so people can still search for it
-* [OpenType](../fonts/opentype.md): a font file format. A font in this format can hold a wide and a narrow shape for one character, and without the wide one the setting has nothing to show
-* [OpenType features](../fonts/opentype-features.md): named groups of instructions in a font. `fwid` asks for wide shapes and `hwid` for narrow ones, so check that your font has them
+* [OpenType](../fonts/opentype.md): a font file format. A font in this format can hold a wide and a narrow shape for one character. Without the wide one, the text keeps its normal width and no error appears
+* [OpenType features](../fonts/opentype-features.md): named groups of instructions in a font. `fwid` asks for wide shapes and `hwid` for narrow ones, so give a developer these names
 
 </details>
 
@@ -97,10 +97,10 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 
 <summary>To set Chinese, Japanese or Korean text: what has to line up? (4)</summary>
 
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their characters usually fill a square, so choose a width for each Latin word or number that sits beside them
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their characters usually fill a square, so decide once which width Latin letters and numbers have beside them
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Ask its readers where they expect wide or narrow digits, because the habits are not the same everywhere
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma. The Chinese comma `，` fills a whole square, so an ordinary `,` in its place breaks the line of squares
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The width does not follow from it: Unicode has wide Latin letters and narrow Hangul
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Latin letters can be wide and Hangul letters can be narrow, so look at the width and not only at the script
 
 </details>
 

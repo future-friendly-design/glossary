@@ -76,10 +76,10 @@ Comparing, searching, or deduplicating user text without normalizing first. Two 
 <summary>To find a name in a list: why do two that look the same not match? (5)</summary>
 
 * [Character](character.md): the basic unit of text that software compares. `é` can be one or two of them, so software finds a difference that nobody can see
-* [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. The form NFD keeps accents this way, so do not mix it with NFC in one list
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Test a search with accented names, because plain English names never show this problem
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. People can type two marks on one letter in either order, and normalization puts them in one order when they look the same
-* [Precomposed character](precomposed-character.md): one character with its accent built in. The form NFC usually chooses it, so ask for NFC in the form, the database and the search alike
+* [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. NFD, another of the four forms, keeps accents this way, so do not mix it with NFC in one list
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a search with an accent stored in both ways, because typing a name twice on one keyboard does not show the problem
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. People can type a mark above and a mark below in either order. Both look the same, and normalization puts the marks in one order
+* [Precomposed character](precomposed-character.md): one character with its accent built in. NFC, one of the four forms, usually chooses it, so ask for NFC in the sign-up page, the database and the search alike
 
 </details>
 
@@ -87,8 +87,8 @@ Comparing, searching, or deduplicating user text without normalizing first. Two 
 
 <summary>To let a search ignore small differences: which ones can it leave out? (2)</summary>
 
-* [Full-width](full-width.md): the wide letters and digits used beside Chinese or Japanese text. The form NFKC turns `Ａ` into `A`, so use it to compare text, and keep what the person typed
-* [Ligature](../fonts/ligature.md): one shape for two or more letters. Some are stored as one character, and the form NFKC turns that into separate letters, so that a search can find the word
+* [Full-width](full-width.md): the wide letters and digits used beside Chinese or Japanese text. NFKC, a stronger form, turns `Ａ` into `A`, so use it to compare text, and keep what the person typed
+* [Ligature](../fonts/ligature.md): one shape for two or more characters. Some are stored as one character, such as `ﬁ`. NFKC turns it into `fi`, so that a search for "file" finds the word
 
 </details>
 

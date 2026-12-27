@@ -68,11 +68,11 @@ So when you write a character limit into a spec, say which unit you mean. Code u
 
 <summary>To set a character limit: what does "length" count? (5)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. One can take from one to four code units, so a length of 20 does not mean 20 letters
+* [Character](character.md): the basic unit of text that software stores. One can take from one to four code units, depending on the encoding, so a length of 20 does not always mean 20 characters
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit a limit counts, because a designer and a developer can each read "8 characters" in their own way
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit that people see, and keep code units for storage
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The same limit in code units can give a Fulani writer half as many letters as an English one
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. In JavaScript, each letter of the Adlam script counts as two, so test a limit with more than Latin letters
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In JavaScript, a limit of 8 gives somebody who writes Fulani in the Adlam script four letters, and an English writer eight
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A limit can look right with Latin letters and be too short in another script, so test it in each one you support
 
 </details>
 
@@ -81,10 +81,10 @@ So when you write a character limit into a spec, say which unit you mean. Code u
 <summary>To read a number from the code: which encoding is it about? (5)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. That number is the same in every encoding, and only the count of code units changes
-* [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character. Code that cuts after a fixed number of units can split the two, and then the reader sees `�`
+* [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character. Code that cuts after a fixed number of units can split the two, and then the reader can see `�`
 * [Unicode](unicode.md): the standard that gives every character a number. It has three encodings, so "it is Unicode" does not tell you how many code units a name takes
 * [UTF-16](utf-16.md): an encoding with code units of 16 bits. The `length` of a text in JavaScript counts these, so most emoji count as two or more
-* [UTF-8](utf-8.md): an encoding with code units of 8 bits. An English letter takes one and a Devanagari letter takes three, so a limit in these is reached sooner in Hindi
+* [UTF-8](utf-8.md): an encoding with code units of 8 bits. An English letter takes one and a Devanagari character takes three, so a limit in these is reached sooner in Hindi
 
 </details>
 

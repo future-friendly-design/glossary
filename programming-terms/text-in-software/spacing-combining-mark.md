@@ -62,11 +62,11 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 
 <summary>To make room for it: how much wider does the text get? (5)</summary>
 
-* [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md): a family of scripts used across South and Southeast Asia. These marks are common in them, so test the width of a label with real words in each one
+* [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md): a family of scripts used across South and Southeast Asia. These marks are common in them, so test the width of a label with real words in each one you support
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. `का` takes more room than `क`, although both are one unit for a reader
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. An accent usually adds no width and this kind of mark does, so a test with `é` does not show the difference
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. An accent usually adds no width and this kind of mark does, so a test with `é` does not show the difference
 * [Matra](../../language-terms/writing-systems-and-scripts/matra.md): the mark for a vowel in a Brahmic script. Many sit beside the consonant and need room there, and others sit above or below it
-* [Unicode](unicode.md): the standard that gives every character a number. It puts these marks in a class of their own, `Mc`, so code can tell them from marks without a width
+* [Unicode](unicode.md): the standard that gives every character a number. It puts these marks in a class of their own, `Mc`, so ask a developer to measure text that has them, or a label can be too narrow
 
 </details>
 
@@ -76,7 +76,7 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 
 * [Character](character.md): the basic unit of text that software stores. The mark is one of its own, so `का` counts as two in the code
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds the consonant and its mark, so a cursor has to pass both in one step
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. When a cut leaves it out, the vowel changes, and the reader sees another syllable
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. When a cut leaves out a vowel mark, the reader sees another syllable
 
 </details>
 

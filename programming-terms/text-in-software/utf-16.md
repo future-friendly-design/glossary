@@ -71,8 +71,8 @@ For a [design system](../../design-terms/design-system.md), the takeaway is not 
 
 <summary>To test with real text: whose words need two slots? (2)</summary>
 
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Fulani can be written in a script that needs two slots for each letter, so its writers can reach a limit twice as fast
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Some that were added to Unicode recently, such as Adlam, need two slots for each letter
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Fulani can be written in Adlam, so somebody who writes it that way can reach a limit twice as fast as an English writer
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Many historic ones and some in use today, such as Adlam, need two slots for each character, so look up the ones you support
 
 </details>
 

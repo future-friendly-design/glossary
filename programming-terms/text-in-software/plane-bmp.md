@@ -81,7 +81,7 @@ The letter `A` lives in the BMP, while most emoji live in supplementary planes.
 
 * [Code point](code-point.md): the number Unicode gives a character. When it has five or six digits after `U+`, the character is outside the first plane
 * [Code unit](code-unit.md): the smallest piece of storage an encoding uses. In UTF-16, a character in the first plane takes one, and any other takes two
-* [Surrogate pair](surrogate-pair.md): the two slots that UTF-16 uses for a character outside the first plane. Code that cuts text can split them
+* [Surrogate pair](surrogate-pair.md): the two slots that UTF-16 uses for a character outside the first plane. Code that cuts text can split them, and then a reader can see `�`
 * [UTF-16](utf-16.md): an encoding that JavaScript uses inside. This is where an emoji gets a length of two, so do not use that number as a limit
 
 </details>

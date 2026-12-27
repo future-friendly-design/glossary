@@ -69,10 +69,10 @@ The point that matters for software: the same accented letter can be stored eith
 <summary>To count, cut or search text: what can go wrong with an accent? (5)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. The mark is one too, so `ñ` can use up two places of a limit
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds a letter and its marks, so cut text only between clusters, or a letter can lose its accent
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its symbol, and you cannot see that on the screen
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds a symbol and its marks, so cut text only between clusters, or a symbol can lose its accent
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
-* [Precomposed character](precomposed-character.md): one character with its accent built in. It looks the same as a letter with a combining mark, so one name can be in a list twice
+* [Precomposed character](precomposed-character.md): one character with its accent built in. It looks the same as a symbol with a combining mark, so one name can be in a list twice
 
 </details>
 
@@ -80,9 +80,9 @@ The point that matters for software: the same accented letter can be stored eith
 
 <summary>To make room for a mark: does it make the text wider? (3)</summary>
 
-* [Enclosing mark](enclosing-mark.md): draws a shape around the character before it, such as the box of the keycap 1️⃣. Keep both together when text is cut or selected
-* [Spacing combining mark](spacing-combining-mark.md): sits beside its letter and has a width of its own, as many vowel marks in Hindi do. Test with real words, because it makes a label longer
-* [Unicode](unicode.md): the standard that gives every character a number. It sorts these marks into three kinds, and only one kind adds width, so code cannot treat them all alike
+* [Enclosing mark](enclosing-mark.md): draws a shape around the character before it, such as the box of the keycap 1️⃣. The box can be wider than the digit alone, so test a label that has one
+* [Spacing combining mark](spacing-combining-mark.md): sits beside its consonant and has a width of its own, as many vowel marks in Hindi do. Test with real words, because it makes a label longer
+* [Unicode](unicode.md): the standard that gives every character a number. It sorts these marks into three kinds. Most accents add no width, and the other two kinds can make text wider
 
 </details>
 

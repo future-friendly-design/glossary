@@ -52,8 +52,8 @@ That makes it the third and last member of [Unicode](unicode.md)'s [Mark](../../
 
 <summary>To count, cut or select it: what belongs together? (2)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. The keycap 1️⃣ is three of them, so it can use up three places of a limit
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It holds the mark and what is inside it, so one press of an arrow key has to pass the whole keycap
+* [Character](character.md): the basic unit of text that software stores. The keycap 1️⃣ is three of them, so a cut after the first leaves a plain `1`
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It holds the mark and what is inside it, so cut and count by clusters, and the keycap stays whole
 
 </details>
 
@@ -61,9 +61,9 @@ That makes it the third and last member of [Unicode](unicode.md)'s [Mark](../../
 
 <summary>To tell it from other marks: where does it go? (3)</summary>
 
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Most sit above, below or beside a letter, and this one goes around it
-* [Spacing combining mark](spacing-combining-mark.md): sits beside its letter and takes a width of its own. An enclosing mark does not, so code that handles one can be wrong for the other
-* [Unicode](unicode.md): the standard that gives every character a number. It puts enclosing marks in a class of their own, `Me`, which a developer can look for in the code
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Most sit above, below or beside a symbol, and this one goes around it, so check that the line height does not cut the shape off
+* [Spacing combining mark](spacing-combining-mark.md): sits beside its consonant and makes the text wider. An enclosing mark goes around, and its shape can be wider than the character inside it, so leave room for both kinds
+* [Unicode](unicode.md): the standard that gives every character a number. It puts enclosing marks in a class of their own, `Me`, which a developer can use to find them in text
 
 </details>
 

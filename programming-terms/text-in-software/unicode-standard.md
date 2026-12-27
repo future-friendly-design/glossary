@@ -58,13 +58,13 @@ The Unicode Consortium was founded in 1988 and incorporated in 1991.<sup>5</sup>
 
 <summary>To settle a question about text: which document has the answer? (7)</summary>
 
-* [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): left-to-right and right-to-left text in one line. When a price or a name lands in the wrong place in an Arabic sentence, the rules for the order are in an annex
+* [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): left-to-right and right-to-left text in one line. When a price or a name lands in the wrong place in an Arabic sentence, look at the rules for the order, in Annex #9
 * [Character](character.md): the basic unit of text that software stores. The Unicode Character Database lists facts about each one, for software to read
 * [Collation](../internationalization-and-localization/collation.md): the rules for putting text in order. They are not in this standard. Look for Unicode Technical Standard #10, a separate document
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. The code charts show one example shape for each character, and your font may draw it in another way
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Annex #29 says where one ends, so a team can name it as the rule for its limits
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Annex #29 says where one ends, so a team can name its "extended grapheme clusters" as the unit for a limit
 * [Normalization](normalization.md): rewriting text into one consistent form. Annex #15 defines four forms, so say which one you mean, such as NFC
-* [Segmentation](segmentation.md): dividing text into characters, words or sentences. Annex #29 has rules for this too, and says that Thai needs a dictionary as well
+* [Segmentation](segmentation.md): dividing text into characters, words or sentences. Annex #29 has rules for this too, and says that finding words in Thai needs a dictionary or something like it
 
 </details>
 
