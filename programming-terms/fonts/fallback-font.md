@@ -43,7 +43,7 @@ A font only has [glyphs](glyph.md) for the [characters](../text-in-software/char
 
 ### Why it matters in design systems
 
-The main font of a [design system](../../design-terms/design-system.md) should be only the first in a list that the team picks. The fallbacks after it are for text that it cannot show, for example in a [language](../../language-terms/linguistics/language.md) that it does not cover.
+The main font of a [design system](../../design-terms/design-system.md) should be only the first in a list that the team picks. The fallbacks after it are for text that the main font cannot show, for example in a [language](../../language-terms/linguistics/language.md) that it does not cover. Without them, the browser or the device chooses a font for that text, if it has one.
 
 You may have seen a fallback at work. Look closely at an English sentence that has a name in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is probably being shown in a fallback.
 
