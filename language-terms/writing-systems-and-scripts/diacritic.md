@@ -50,7 +50,7 @@ Like all marks, when a diacritic is added to a symbol, the individual piece of t
 
 For software, there are known issues with the way accented text is stored. [Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every [character](../../programming-terms/text-in-software/character.md) (their term for a symbol) a unique number, describes accented text as being stored as a [precomposed character](../../programming-terms/text-in-software/precomposed-character.md), or as the plain letter plus a separate [combining mark](../../programming-terms/text-in-software/combining-mark.md).
 
-So `café` can be stored two different ways that look identical on screen. Getting accented text to match and count correctly comes back to [normalization](../../programming-terms/text-in-software/normalization.md), where the computer rewrites the text into one standard form.<sup>2</sup>
+So `café` can be stored two different ways that look identical on screen. Getting accented text to match comes back to [normalization](../../programming-terms/text-in-software/normalization.md), where the computer rewrites the text into one standard form.<sup>2</sup>
 
 ***
 
