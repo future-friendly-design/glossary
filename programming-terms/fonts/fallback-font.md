@@ -39,13 +39,13 @@ A fallback font is a font that software uses when your main font has no glyph fo
 
 A fallback font is a kind of [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup> You can choose fallback fonts yourself, or the device chooses one for you.
 
-A font only has [glyphs](glyph.md) for the [characters](../text-in-software/character.md) its makers drew, and that set of characters is its [font coverage](font-coverage.md). So a product does not name one font. It names a list of fonts in order of preference, often called a font stack, and every font after the first one is a fallback.
+A font only has [glyphs](glyph.md) for the [characters](../text-in-software/character.md) its makers chose to cover, and that set of characters is its [font coverage](font-coverage.md). So a product can name more than one font. It gives a list of fonts in order of preference, often called a font stack, and every font after the first one is a fallback.
 
 ### Why it matters in design systems
 
-Look closely at a line of text that mixes two [scripts](../../language-terms/writing-systems-and-scripts/script.md), such as an English sentence with a name from another script in the middle of it. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is being shown in a different font.
+Look closely at a line of text that mixes two [scripts](../../language-terms/writing-systems-and-scripts/script.md), such as an English sentence with a name written in another script in the middle of it. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is being shown in a different font.
 
-This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, your device has no font for Ethiopic at all.
+This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, the browser found no font with Ethiopic glyphs on your device.
 
 The software goes through the text one character at a time, and for each character it works down these steps until one of them succeeds.<sup>3</sup>
 
@@ -56,11 +56,11 @@ The software goes through the text one character at a time, and for each charact
 | 3    | Any font on the device that has a glyph for the character.<sup>5</sup> | The browser and the device. The result can differ from one browser to the next.<sup>6</sup> |
 | 4    | Nothing has it, so a placeholder is shown.<sup>7</sup>                 | Nobody.                                                                                     |
 
-These are the steps a web browser follows. They come from CSS, the language that sets how web pages look, where the list is written with a property called `font-family`. The placeholder in step 4 is usually an empty box, nicknamed [tofu](tofu.md).
+These are the steps a web browser follows. They come from [CSS](../css.md), the language that sets how web pages look, where the list is written with a property called `font-family`. The placeholder in step 4 is usually an empty box, nicknamed [tofu](tofu.md).
 
 Because the search runs for each character, a single line can be shown in two or three fonts, and so can a single word.
 
-Two fonts set to the same size do not look the same size.<sup>8</sup> The fallback can look bigger or smaller than its neighbours even though every setting is identical. Fonts made for different scripts also need different amounts of room above and below the line,<sup>9</sup> which each font stores as its [ascent and descent](ascent-and-descent.md). And CSS only promises that lines will sit exactly one [line height](../../design-terms/typography/line-height.md) apart when all of their text is in the same font.<sup>10</sup> So mixed-script text can shift. Lines may sit further apart where the fallback appears, and a button that fitted its label in one [language](../../language-terms/linguistics/language.md) may no longer fit it in another.
+Two fonts set to the same size may not look the same size.<sup>8</sup> The fallback can look bigger or smaller than its neighbours even though every setting is identical. Fonts made for different scripts also need different amounts of room above and below the line,<sup>9</sup> which each font stores as its [ascent and descent](ascent-and-descent.md). And CSS only promises that lines will sit exactly one [line height](../../design-terms/typography/line-height.md) apart when all of their text is in the same font.<sup>10</sup> So mixed-script text can shift. Lines may sit further apart where the fallback appears, and a button that fitted its label in one [language](../../language-terms/linguistics/language.md) may no longer fit it in another.
 
 A fallback can also appear while a page loads. A font that has to be downloaded is not there in the first moment, so the page may be shown in a fallback first and then shown again when your font arrives. If the two fonts have different proportions, the whole layout moves in front of the reader. The closer the fallback's proportions are to your font's, the smaller that movement is.<sup>11</sup>
 
@@ -71,8 +71,8 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 ### In practice
 
 * **Name a font for every script you support.** Put it in the list on purpose, so that step 3 is rarely reached. In a [design system](../../design-terms/design-system.md) this means the [font family](typeface.md) value is a list, not one name. For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", sans-serif`. The [Noto fonts](noto-fonts.md) are a free collection with a family for many scripts.
-* **End the list with a generic name.** Names such as `sans-serif` mean "any font of this general kind", and adding one as the last item is the recommended safety net.<sup>12</sup> It is not a design choice, though. What a generic name gives you can change with the character, the language of the text and the person's own settings.<sup>13</sup>
-* **Choose fallbacks that sit well beside the main font.** Compare them in a real mixed-script line, at the sizes you use. Look at [weight](font-weight.md), apparent size and the height of the line, and adjust the fallback, not the main font.
+* **End the list with a generic name.** Names such as `sans-serif` mean "any font of this general kind". With one as the last item, the browser still has a font to try when the others are not available.<sup>12</sup> It is not a design choice, though. What a generic name gives you can change with the character, the language of the text and the person's own settings.<sup>13</sup>
+* **Choose fallbacks that sit well beside the main font.** Compare them in a real mixed-script line, at the sizes you use. Look at [weight](font-weight.md), apparent size and the height of the line, and if they do not match, choose another fallback before you change the main font.
 * **Check that the fallback is correct, not only present.** A font can hold every character of a script and still lack the instructions it needs for connecting or stacking its shapes. [Font coverage](font-coverage.md) explains how to test for that.
 
 ***
@@ -109,7 +109,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 * [Character](../text-in-software/character.md): software chooses a font for each character, so one word can be shown in two fonts
 * [Faux bold](faux-bold.md): bold that software imitates. The fallback may have no bold, so the same style can be real bold in one script and imitated in another
 * [Font coverage](font-coverage.md): the characters a font has shapes for. A fallback steps in where the coverage of your main font stops
-* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A symbol that was left out of the copy is shown in a fallback, although the full font has it
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A character whose glyph was left out of the copy is shown in a fallback, although the full font has the glyph
 * [Glyph](glyph.md): the shape a font holds for a character. When the main font has none for a character, software looks in the next font
 * [OpenType features](opentype-features.md): named instructions in a font file. The fallback may not have the feature you switched on, such as digits that line up, and nothing warns you
 * [Tofu](tofu.md): the empty box people see when no fallback has a shape for the character
@@ -122,7 +122,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 * [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The fallback has two numbers of its own, so the text can jump
 * [Font weight](font-weight.md): how thick the strokes are. The fallback can look heavier or lighter than the main font, so compare them in one line
-* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two letters. Most kerning is stored in the font, so the gaps can look different in the fallback
+* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. Most kerning is stored in the font, so the gaps can look different in the fallback
 * [Language](../../language-terms/linguistics/language.md): a button that fits its label in one language may not fit it in another, when that label is shown in the fallback
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Lines can sit further apart where part of the text is in a fallback
 * [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. If it is different in the fallback, that text looks like another size

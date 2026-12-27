@@ -41,9 +41,9 @@ tags:
 
 ## Definition
 
-Faux italic is an imitation of italic text that software makes by slanting the shapes of a regular font, because it has no italic font to use.<sup>1</sup>
+Faux italic is an imitation of italic text that software makes by slanting the shapes of a regular font, because it has no italic font to use.<sup>1</sup><sup>2</sup>
 
-Faux italic is what you see when a family of [fonts](font.md), the files that hold the shapes software uses to show text, falls short and has no italic font.<sup>2</sup>
+Faux italic is made from the regular shapes in a [font](font.md), the file that holds the shapes software uses to show text.
 
 "Faux" is French for false, and the same thing is called fake italic or synthetic oblique. The software leans each upright shape to one side, and no type designer is involved.<sup>3</sup> Its partner, [faux bold](faux-bold.md), is made by thickening the shapes instead of leaning them.
 
@@ -51,28 +51,28 @@ Faux italic is what you see when a family of [fonts](font.md), the files that ho
 
 In an English sentence, a slanted word carries a message. It can mean stress, the title of a book, or a phrase borrowed from another [language](../../language-terms/linguistics/language.md).<sup>4</sup> Readers of English learn this so early that italic feels like a basic part of text, something every font and every language must have.
 
-It is neither. Start with the font. In Latin type, a real italic is usually not the regular letters leaning over. It is a second set of shapes, closer to handwriting, that the type designer drew.<sup>5</sup> When the font with those shapes is missing, software can lean the regular shapes over and present the result as italic.<sup>6</sup> The slant is there. The different shapes are not, and the result is of lower quality than a font designed for the purpose.<sup>7</sup>
+That is not true. Start with the font. In Latin type, a real italic is usually not the regular letters leaning over. It is a second set of shapes, closer to handwriting, that the type designer drew.<sup>5</sup> When the font with those shapes is missing, software can lean the regular shapes over and present the result as italic.<sup>6</sup> The slant is there. The different shapes are not, and the result is of lower quality than a font designed for the purpose.<sup>7</sup>
 
-Then the language. Italic belongs to particular [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that languages are written with. Many scripts have no tradition of mixing a handwriting-like form into upright text at all.<sup>8</sup> Here is what the web's font standard says, case by case:
+Then the script. Italic belongs to particular [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and rules that languages are written with. Many scripts have no tradition of mixing a handwriting-like form into upright text at all.<sup>8</sup> Here is what the web's font standard says, case by case:
 
 | Script or languages          | What happens when italic is asked for                                                                                                                                           |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Latin                        | If the font family has a real italic, it is used. If it does not, the regular letters are slanted, and the standard says a real italic is always the better choice.<sup>9</sup> |
-| Cyrillic                     | The italic forms are very different in shape from the upright ones, so slanting the upright letters produces shapes that italic Cyrillic does not use.<sup>10</sup>              |
-| Chinese, Japanese and Korean | Fonts almost always have no italic. Anything slanted on screen was made by the software.<sup>11</sup>                                                                           |
-| [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)                       | A font that holds several scripts sometimes leaves Arabic out of its italic. The standard's own example switches the faked slant off for Arabic.<sup>12</sup>                   |
+| Latin                        | If the font family has a real italic, it is used. If it does not, the regular letters may be slanted, and the standard says a real italic is always the better choice.<sup>9</sup> |
+| Cyrillic                     | The italic forms are very different in shape from the upright ones, so slanting the upright letters can give shapes that italic Cyrillic does not use.<sup>10</sup>              |
+| Chinese, Japanese and Korean | Fonts almost always have no italic, so slanted text on screen was almost always made by the software.<sup>11</sup>                                                                           |
+| [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)                       | A font that covers several scripts sometimes leaves Arabic out of its italic. The standard's own example switches the faked slant off for Arabic.<sup>12</sup>                   |
 
 For a script with no italic tradition, a slant is not a weaker version of something the reader expects. It is something software did to the text, and for Chinese, Japanese and Korean it can make the text harder to read or even change what it says.<sup>13</sup>
 
-A [design system](../../design-terms/design-system.md) usually writes the English habit down as a rule. A [token](../../design-terms/design-token.md) named "emphasis" with the value "italic" assumes a script that has italics and a font that has an italic file. A token is a named design decision that tools and code share. Keep the name, because emphasis is a real need in every language, and let the value change with the script. Japanese text, for example, may mark emphasis with small dots beside each character,<sup>14</sup> and set a title inside corner brackets.<sup>15</sup> Which treatment suits a language is a question for people who read it, and the token is the place to record their answer.
+A [design system](../../design-terms/design-system.md) can write the English habit down as a rule. A [token](../../design-terms/design-token.md) named "emphasis" with the value "italic" assumes a script that has italics and a font that has an italic file. A token is a named design decision that tools and code share. Keep the name, because it says what the text is for, and let the value change with the script. Japanese text, for example, may mark emphasis with small dots beside each character,<sup>14</sup> and set a title inside corner brackets.<sup>15</sup> Which treatment suits a language is a question for people who read it, and the token is the place to record their answer.
 
 ### Common mistake
 
-Thinking italic and slanted are the same thing. Type has two words for leaning text. Italic is the redrawn, handwriting-like style, and oblique is the regular shapes sloped.<sup>16</sup> A faux italic is always an oblique, whatever the menu calls it. This matters when choosing a [typeface](typeface.md). Some families have a real italic, some have a drawn oblique, and some have neither. A browser will still show an "italic" for a family with neither, made by the software, and nothing on screen says so. Check the list of font files, not the preview.
+Thinking italic and slanted are the same thing. Type has two words for leaning text. Italic is usually the redrawn, handwriting-like style, and oblique is usually the regular shapes sloped.<sup>16</sup> A faux italic is always an oblique, whatever the menu calls it. This matters when choosing a [typeface](typeface.md). Some families have a real italic, some have a drawn oblique, and some have neither. A browser can still show an "italic" for a family with neither, made by the software, and nothing on screen says so. Check the list of font files, not the preview.
 
 ### In practice
 
-* **Decide what should happen when the italic is missing.** On the web, this is set in CSS, the code that styles web pages, with a setting called `font-synthesis-style`. The value `none` forbids the faked slant, so the text stays upright.<sup>17</sup> The value `oblique-only` allows it when a style asks for oblique but not when it asks for italic.<sup>18</sup> Either one makes a missing font visible instead of hiding it.
+* **Decide what should happen when the italic is missing.** On the web, this is set in [CSS](../css.md), the code that styles web pages, with a setting called `font-synthesis-style`. The value `none` forbids the faked slant, so the text stays upright.<sup>17</sup> The value `oblique-only` allows it when a style asks for oblique but not when it asks for italic.<sup>18</sup> With either one, text that asks for italic stays upright, so a missing italic is easier to notice.
 * **Switch the slant off by language, not for the whole product.** The setting can be applied to one language, so Latin text can still fall back on the faked slant while Arabic or Japanese text never leans. Then give those languages their own emphasis style, or the emphasis disappears.
 * **Mark the meaning, not the look.** Ask writers and developers to mark a phrase as emphasis, a title or a foreign term, and not simply as italic. A translator or a style for another script can then give each of the three its own treatment. If all three were marked only as italic, they can no longer be told apart.<sup>19</sup>
 
@@ -110,7 +110,7 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 * [Language](../../language-terms/linguistics/language.md): italic can mark a title or stress in English. Ask people who read the other language how they mark those
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a real italic for it usually has shapes of its own, so it is a better choice than letters that software slants
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have no tradition of italic
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In Chinese, Japanese and Korean, slanting the symbols can make text harder to read
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In Chinese, Japanese and Korean, slanted characters can be harder to read
 
 </details>
 
