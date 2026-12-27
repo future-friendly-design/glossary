@@ -111,15 +111,13 @@ When you plan support for a language, treat the day its script enters Unicode as
 
 <details>
 
-<summary>Backlinks: 9 pages that link to SILICON</summary>
+<summary>Backlinks: 7 pages that link to SILICON</summary>
 
 **Language & linguistic terms (2):** [Endangered language](endangered-language.md) · [Language](language.md)
 
 **Writing systems & script terms (3):** [Orthography](../writing-systems-and-scripts/orthography.md) · [Script](../writing-systems-and-scripts/script.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md)
 
 **Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
-
-**Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

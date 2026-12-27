@@ -126,8 +126,8 @@ To try this in your own system, start here.
 
 <summary>To name it: will people understand the name, and will it stay true? (3)</summary>
 
-* [Design system](../design-system.md): its team can share these tokens with people in other jobs, such as product and marketing, and a short list is easier to choose from
-* [Design token](../design-token.md): a design decision with a name. A name for the intended use can stay true when the value changes, and `purple-button` cannot
+* [Design system](../design-system.md): its team can share these tokens with people in other jobs, such as product and marketing, so the names have to fit the way those people work
+* [Design token](../design-token.md): a design decision with a name. A name for the intended use can stay true when the button turns green, and `purple-button` cannot
 * [Token name](token-name.md): how people and code ask for a token. A name that only its writer understands sends other people to a different token, so ask the people who will use it, such as marketing
 
 </details>

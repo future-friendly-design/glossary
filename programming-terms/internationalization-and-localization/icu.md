@@ -110,7 +110,7 @@ This is where ICU reaches into design. A message has to be written and translate
 
 <details>
 
-<summary>Backlinks: 10 pages that link to ICU</summary>
+<summary>Backlinks: 8 pages that link to ICU</summary>
 
 **Internationalization & localization terms (4):** [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
 
@@ -118,7 +118,7 @@ This is where ICU reaches into design. A message has to be written and translate
 
 **Text shaping & layout terms (1):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md)
 
-**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Segmentation](../text-in-software/segmentation.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Segmentation](../text-in-software/segmentation.md)
 
 </details>
 

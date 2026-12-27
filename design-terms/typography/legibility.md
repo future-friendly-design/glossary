@@ -126,13 +126,11 @@ A test string for another script has to be written with somebody who reads that 
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Legibility</summary>
+<summary>Backlinks: 9 pages that link to Legibility</summary>
 
 **Typography (4):** [Figure styles](figure-styles.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [x-height](x-height.md)
 
 **Font terms (4):** [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

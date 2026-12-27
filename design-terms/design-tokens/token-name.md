@@ -131,7 +131,7 @@ To try this in your own system, start here.
 * [Token description](token-description.md): an optional note on how to use a token. Some tools search it, so it can hold a word that is not in the name
 * [Token group](token-group.md): holds related tokens together, like a folder. Inside the group `spacing`, a token can be called just `2`, and its full name is `spacing.2`
 * [Token type](token-type.md): says what kind of value a token holds. Tools can sort by the type, so the name does not have to start with it
-* [Token value](token-value.md): the answer itself, such as the exact colour. An option such as `blue-500` can have the colour in its name. If the name of a button background has a colour in it, that name is wrong as soon as the colour changes
+* [Token value](token-value.md): the answer itself, such as the exact colour. An option such as `blue-500` can have the colour in its name. If the name of a button background has a colour in it, that name is wrong as soon as the button changes to another colour
 
 </details>
 

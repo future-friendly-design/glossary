@@ -72,11 +72,11 @@ Getting this right is both an accuracy and a respect issue when you write docume
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Ideographic</summary>
+<summary>Backlinks: 6 pages that link to Ideographic</summary>
 
 **Writing systems & script terms (5):** [Han characters script](han-characters.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Pictographic](pictographic.md) · [Script](script.md)
 
-**Text encoding & character terms (3):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 </details>
 

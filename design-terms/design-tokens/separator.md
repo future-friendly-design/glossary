@@ -120,11 +120,9 @@ Try it with one name from your own system. Mark every separator in it, and ask w
 
 <details>
 
-<summary>Backlinks: 5 pages that link to Separator</summary>
+<summary>Backlinks: 4 pages that link to Separator</summary>
 
 **Design tokens (4):** [Casing](casing.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 </details>
 

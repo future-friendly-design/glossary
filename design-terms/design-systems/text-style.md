@@ -60,7 +60,7 @@ It also helps to know what a text style leaves out, because that depends on the 
 | Space between paragraphs, and indents | How the text box resizes |
 | Underlines and other decoration | |
 | Letter case, such as all capitals, and lists | |
-| [OpenType features](../../programming-terms/fonts/opentype-features.md), extra options built into a font | |
+| [OpenType features](../../programming-terms/fonts/opentype-features.md), instructions built into a font, some of them optional | |
 
 In Figma, colour is a separate decision, so the same style can be dark on a page and white on a button. In Sketch, another design tool, you can choose whether to include the colour.<sup>2</sup>
 
@@ -131,7 +131,7 @@ To try this with your own text styles, start here.
 
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a text. In Figma, a percentage goes into the style itself, because a number variable is read as pixels
 * [Line height](../typography/line-height.md): how much space each line takes up. It is saved with the size, because the two only look right together
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): extra options built into a font. In Figma, a text style can save them, and a font that does not have them cannot show them
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): instructions built into a font, some of them optional. In Figma, a text style can save which of the optional ones are on, and a font that does not have one cannot show it
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. It is one of the settings, and it can come from a variable
 
 </details>

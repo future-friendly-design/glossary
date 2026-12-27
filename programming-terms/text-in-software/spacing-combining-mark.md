@@ -18,8 +18,9 @@ related:
   - brahmic-scripts
   - devanagari
   - unicode
+child_of: combining-mark
 status: voice-passed
-updated: 2026-06-25T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -47,15 +48,53 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 
 ***
 
+## References
+
+**Parent:** [Combining mark](combining-mark.md)
+
+**Also called:**
+
+* Spacing mark: the name in the [Unicode glossary](https://www.unicode.org/glossary/#spacing_mark)
+
 ### Related terms and mentions
 
-[Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Character](character.md) · [Combining mark](combining-mark.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme cluster](grapheme-cluster.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Matra](../../language-terms/writing-systems-and-scripts/matra.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To make room for it: how much wider does the text get? (5)</summary>
+
+* [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md): a family of scripts used across South and Southeast Asia. These marks are common in them, so test the width of a label with real words in each one you support
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. `का` takes more room than `क`, although both are one unit for a reader
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. An accent usually adds no width and this kind of mark does, so a test with `é` does not show the difference
+* [Matra](../../language-terms/writing-systems-and-scripts/matra.md): the mark for a vowel in a Brahmic script. Many sit beside the consonant and need room there, and others sit above or below it
+* [Unicode](unicode.md): the standard that gives every character a number. It puts these marks in a class of their own, `Mc`, so ask a developer to measure text that has them, or a label can be too narrow
+
+</details>
+
+<details>
+
+<summary>To count, cut or select text: what belongs together? (3)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. The mark is one of its own, so `का` counts as two in the code
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds the consonant and its mark, so a cursor has to pass both in one step
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. When a cut leaves out a vowel mark, the reader sees another syllable
+
+</details>
+
+<details>
+
+<summary>Backlinks: 4 pages that link to Spacing combining mark</summary>
+
+**Text encoding & character terms (3):** [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme cluster](grapheme-cluster.md)
+
+**Writing systems & script terms (1):** [Mark](../../language-terms/writing-systems-and-scripts/mark.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Spacing Mark (Unicode Glossary)](https://www.unicode.org/glossary/#spacing_mark)
 
-### Sources
+## Cited sources
 
 1. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
 2. A spacing combining mark (Mc) has "positive advance width", where a nonspacing mark (Mn) has "zero advance width" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)

@@ -141,7 +141,7 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Text expansion</summary>
+<summary>Backlinks: 9 pages that link to Text expansion</summary>
 
 **Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Truncation](truncation.md)
 
@@ -150,8 +150,6 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 **Typography (1):** [Line height](../../design-terms/typography/line-height.md)
 
 **Design systems (1):** [Component](../../design-terms/component.md)
-
-**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Full-width](../text-in-software/full-width.md)
 
 </details>
 

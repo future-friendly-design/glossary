@@ -105,7 +105,7 @@ To try this with your own tokens, start here.
 <summary>To set it up with your developers: what goes in, and what comes out? (5)</summary>
 
 * [Brand](brand.md): one kind of theme. When a team changes the brand's blue in the tokens, it can run the tool once, and nobody types the new blue into the website and each app
-* [Design system](../design-system.md): its team can keep one set of tokens, and the tool writes the code for the website and for each app
+* [Design system](../design-system.md): its team can keep one set of tokens, and the tool writes files with their values for the website and for each app
 * [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. The tool has supported the format since its version 4, and not yet all of the 2025.10 version in December 2026, so test a shadow and a colour
 * [Platform](../design-systems/platform.md): in the tool's settings, any set of files you ask it to make. CSS can count as one, so "four platforms" may not mean four kinds of device
 * [Source of truth](../source-of-truth.md): the place a team trusts for the current answer. Agree which one that is, the token files or the design file, because the tool cannot tell you which one is right
@@ -117,7 +117,7 @@ To try this with your own tokens, start here.
 <summary>To compare the code with your token file: what is different, and why? (5)</summary>
 
 * [Alias token](alias-token.md): takes its value from another token. By default the finished CSS has only the final values, and a setting can keep the references
-* [CSS](../../programming-terms/css.md): the code that styles web pages. The tool can write a CSS file, and somebody still has to run the tool and publish the site before readers see a new value
+* [CSS](../../programming-terms/css.md): the code that styles web pages. The tool can write a CSS file. After a value changes, the tool has to run again and the site has to be published again before readers see it
 * [Token flattening](token-flattening.md): joins the groups and the name into one long name for code. It is one of the changes to ask about, because a designer may not recognize the new name
 * [Token name](token-name.md): how people and code ask for a token. The tool can change capitals and punctuation, so the design file does not have to follow the rules of the code
 * [Token type](token-type.md): says what kind of value a token holds. A tool can use it to decide how to write the value, because a colour and a length of time are written differently

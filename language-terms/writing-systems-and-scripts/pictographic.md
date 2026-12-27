@@ -86,11 +86,9 @@ Assuming a picture is universally understood. Pictographic legibility is cultura
 
 <details>
 
-<summary>Backlinks: 4 pages that link to Pictographic</summary>
+<summary>Backlinks: 3 pages that link to Pictographic</summary>
 
 **Writing systems & script terms (3):** [Han characters script](han-characters.md) · [Ideographic](ideographic.md) · [Script](script.md)
-
-**Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 </details>
 

@@ -106,13 +106,11 @@ Many font files also store a top and a bottom limit for Windows, and some Window
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Ascent and descent</summary>
+<summary>Backlinks: 9 pages that link to Ascent and descent</summary>
 
 **Font terms (3):** [Fallback font](fallback-font.md) · [Font](font.md) · [Typeface](typeface.md)
 
 **Typography (6):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Leading](../../design-terms/typography/leading.md) · [Line height](../../design-terms/typography/line-height.md)
-
-**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 
 </details>
 
