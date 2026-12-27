@@ -94,7 +94,7 @@ Take `button-neutral` in Future Friendly UI, Sam Gordashko's design system. On a
 <summary>To change something on an instance: what can you do without breaking the link? (4)</summary>
 
 * [Component property](component-property.md): a choice the team has set up for you, such as the words on a button
-* [Nested component](nested-component.md): a component used inside another one. It can keep its own settings, apart from those of the instance around it
+* [Nested component](nested-component.md): a component used inside another one. You can change its settings too, such as the state of one button inside a number field
 * [Slot](slot.md): an area left open for your own content. In Figma you can add and arrange things there, which you cannot do in the rest of an instance
 * [Variant](variant.md): one version of the component, such as the small one. When you switch to another version, Figma needs matching layer names to keep the changes you made
 
@@ -111,9 +111,9 @@ Take `button-neutral` in Future Friendly UI, Sam Gordashko's design system. On a
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Instance</summary>
+<summary>Backlinks: 7 pages that link to Instance</summary>
 
-**Design systems (7):** [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Slot](slot.md) · [Variant](variant.md)
+**Design systems (6):** [Component](../component.md) · [Component property](component-property.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Slot](slot.md) · [Variant](variant.md)
 
 **Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
 

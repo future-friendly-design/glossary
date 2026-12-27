@@ -120,7 +120,7 @@ One word, such as `selected`, can work for all of these too. If that suits your 
 <summary>To name and build a selection state: what does "on" mean here? (4)</summary>
 
 * [Child component](child-component.md): a part made only for one parent. In a list of answers, the choice belongs to one answer and not to the whole list
-* [Component](../component.md): a part you reuse. A checkbox can be `checked` and a tab `current`, so the word can say what the choice means on that component
+* [Component](../component.md): a part you reuse. A checkbox can be `checked` and a toggle button `pressed`, so the word can say what the choice means on that component
 * [CSS](../../programming-terms/css.md): the code that styles web pages. There `:active` means that something is being pressed, and not that it is the tab you are on
 * [Token name](../design-tokens/token-name.md): how design and code ask for a token. The choice can have a place in it, such as `checked` before `hover`
 
