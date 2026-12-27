@@ -263,7 +263,7 @@ Some languages are the example on another page:
 
 <details>
 
-<summary>To add a language whose symbols stand for syllables or words: does the font have every one? (6)</summary>
+<summary>To add a language whose symbols or blocks stand for syllables or words: does the font have every one? (6)</summary>
 
 * [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md): used to write Cree, Inuktitut, Ojibwe and other languages. A font can have the common Cree set and miss symbols that another language needs
 * [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md): used to write Amharic, Tigrinya and other languages. A font needs hundreds of shapes, so one with only part of the set leaves out real syllables
@@ -281,7 +281,7 @@ Some languages are the example on another page:
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the main one has no shape for a character. Choose one for each script you support, or the device chooses for you
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. One made for Arabic may not have every letter that Urdu needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, because "supports Latin" does not mean that the Vietnamese letters are there
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When no available font has one, people see an empty box, so check that there is one for every symbol and mark
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When no available font has one, people see an empty box, so check that your font has a shape for every symbol and mark
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When every symbol and mark appears and the text still looks wrong, look here
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has no shapes for Thai or Arabic, so choose another typeface for each of those scripts that looks good beside it
 
