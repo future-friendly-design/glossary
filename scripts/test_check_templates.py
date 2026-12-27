@@ -9,7 +9,6 @@ os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NAMES = ("standard-term", "one-script", "family-of-scripts", "own-subject", "typography-term", "linguistics-term")
 TEMPLATES = {n: c.read_template(c.read(f"{c.FOLDER}/{n}.md")) for n in NAMES}
 END = ["## References", "### Related terms and mentions", "### Further learning", "## Cited sources"]
-OLD = ["### Related terms and mentions", "### Further reading", "### Sources"]
 WHY = "### Why it matters in design systems"
 SCRIPT = ["## Definition", "### Thai script profile", "### Thai script rules and digital use considerations", "### In practice", *END]
 FOLDERS = {"standard-term": "programming-terms/fonts", "own-subject": "design-terms/design-tokens", "typography-term": "design-terms/typography",
@@ -50,20 +49,12 @@ class Templates(unittest.TestCase):
         self.assertIn("Future friendly approach", found("own-subject", ["## Definition", WHY, *END]))
         self.assertIn("{Script} profile", found("one-script", [h for h in SCRIPT if "profile" not in h]))
 
-    def test_also_called_too_high(self):
-        page = ["## Definition", WHY, "### Also called", "***", *OLD]
-        self.assertIn("too high", found("standard-term", page))
-        self.assertEqual(found("standard-term", ["## Definition", WHY, "***", "### Also called", *OLD]), "")
-
-    def test_older_references(self):
-        """A page that is not converted is compared only above the ***. One that is converted has no older heading."""
-        for name in NAMES:
-            above = [h for h in GOOD[name] if h not in END]
-            self.assertEqual(found(name, [*above, *OLD]), "", name)
-            self.assertIn('no "## Cited sources"', found(name, [*above, *OLD[:-1]]), name)
-            self.assertNotIn("Also called", found(name, [*above, "### Also called", *OLD]), name)
-        for old in ("### Also called", "### Further reading", "### Sources"):
-            self.assertIn(f'has the section "{old}"', found("typography-term", ["## Definition", WHY, *END, old]))
+    def test_older_headings(self):
+        """No page has the headings from before the References layout any more, so each one gets a reminder."""
+        for name, headings in GOOD.items():
+            for old in ("### Also called", "### Further reading", "### Sources"):
+                self.assertIn(f'has the section "{old}"', found(name, [*headings, old]), name)
+        self.assertIn('has no "## References"', found("standard-term", ["## Definition", WHY, "### Further reading", "### Sources"]))
 
     def test_left_alone(self):
         self.assertEqual(found("standard-term", ["## Key terms"], "entry_type: overview"), "")
@@ -75,7 +66,7 @@ class Templates(unittest.TestCase):
     def test_wording(self):
         words = c.read_words(c.read(c.WORDS))
         def said(text):
-            return "\n".join(c.wording({"x.md": f"---\nterm: X\n---\n\n{text}\n\n### Sources\n\n1. \"where it bites\", \"this is advice\"\n"}, words))
+            return "\n".join(c.wording({"x.md": f"---\nterm: X\n---\n\n{text}\n\n## Cited sources\n\n1. \"where it bites\", \"this is advice\"\n"}, words))
         self.assertIn('says "Where it bites"', said("Where it\nbites is here."))
         self.assertIn("gotchas", said("Two gotchas."))
         self.assertIn("is advice", said("This table is advice, not a requirement."))

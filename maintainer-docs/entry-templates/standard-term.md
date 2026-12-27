@@ -34,6 +34,6 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: "Why it matters" and guidance follow every-page.md. Earlier the same day: Example became optional when the Definition already shows the case, because most pages show it there |
-| Older shape | Only [Vertical text](../../terms/vertical-text.md), below its `***`; see [every-page.md](every-page.md#state-of-the-shared-parts) |
+| Older shape | None |
 | Differs | [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) has In practice without a Common mistake. Sam wrote it, so it stays as it is |
 | Open | Whether "In practice" becomes "Do and don't" here too; see [typography-term.md](typography-term.md) |

@@ -270,5 +270,5 @@ It is closed, and last in Related terms and mentions.
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: "Every sentence" is new, because fact checks had passed sentences that were not literally true. Every "so" is checked by itself, because reviewers found more wrong links than wrong facts. Older changes are in records 0036 to 0039 |
-| Older shape | Only [Vertical text](../../terms/vertical-text.md): one A to Z line of terms with no reasons, and the headings `### Further reading` and `### Sources`. It passes the checks as it is. Never mix the two shapes on one page, and never convert it in passing: [How to convert a cluster](../convert-a-cluster.md) has the steps |
+| Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
