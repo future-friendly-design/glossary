@@ -41,12 +41,12 @@ The [typeface](../../programming-terms/fonts/typeface.md) changes the measure to
 
 The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowels and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the letters,<sup>6</sup> so they add to the count and not to the length of the line.
 
-So a measure is a number plus the script it was counted in. These are the numbers people quote, and what each one was made for:
+So a measure is a number plus the script it was counted in. These are the numbers people quote, and the text that each one is about:
 
-| Where the number comes from | What it says | What it was made for |
+| Where the number comes from | What it says | What it is about |
 | --- | --- | --- |
 | Butterick's Practical Typography, a style guide | An average of 45 to 90 characters, counting spaces<sup>7</sup> | Text in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) |
-| A print guideline, quoted in The Elements of Typographic Style Applied to the Web | 45 to 75 characters for one column of text, with 66 as the ideal<sup>8</sup> | Printed books |
+| A print guideline, quoted in The Elements of Typographic Style Applied to the Web | 45 to 75 characters for one column of text, with 66 as the ideal<sup>8</sup> | One column of text in a serif typeface |
 | Requirements for Japanese Text Layout, from the W3C | At most about 40 characters in horizontal text, and about 52 in vertical text<sup>9</sup> | Japanese text |
 | WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, success criterion 1.4.8 | Readers can get lines of "no more than 80 characters or glyphs (40 if CJK)"<sup>10</sup> | Web pages. It is a requirement at Level AAA, the strictest. The browser may be what provides it<sup>11</sup> |
 
