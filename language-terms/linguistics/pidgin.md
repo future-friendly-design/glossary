@@ -118,13 +118,9 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Pidgin</summary>
+<summary>Backlinks: 5 pages that link to Pidgin</summary>
 
 **Language & linguistic terms (5):** [Creole](creole.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Sign language](sign-language.md)
-
-**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
-
-**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 </details>
 

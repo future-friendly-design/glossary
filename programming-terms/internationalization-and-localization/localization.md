@@ -14,7 +14,7 @@ related:
   - text-expansion
   - collation
 status: voice-passed
-updated: 2026-10-13
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -62,16 +62,77 @@ That gives designers two jobs here, even though they are not the ones translatin
 
 ***
 
+## References
+
+**Also called:**
+
+* l10n: the short form, also used by the [W3C](https://www.w3.org/International/questions/qa-i18n), which writes standards for the web
+
 ### Related terms and mentions
 
-[Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Locale](locale.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Pseudolocalization](pseudolocalization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [Spacing](../../design-terms/design-tokens/spacing.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To get ready for translators: what has to be done before they start? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Decide there how each component handles longer, shorter and taller text, because a translator cannot change the design of a component
+* [Internationalization (i18n)](internationalization.md): the design and development work that comes first. A translator cannot repair a sentence that was built from separate pieces of text, so write whole sentences from the start
+* [Pseudolocalization](pseudolocalization.md): a test that swaps your text for a fake translation. It shows labels with too little room before anybody has translated a word
+
+</details>
+
+<details>
+
+<summary>To fit the translated text: what can change in length or direction? (4)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let it grow with its text, because the translation may be longer than the label it was drawn for
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Arabic and Hebrew start on the right, so in those versions labels and icons change places, and the arrow for "next" points the other way
+* [Text expansion](text-expansion.md): the growth in space that translated text often needs. A translation can also be shorter or taller, so test for all three
+* [Truncation](truncation.md): cutting text short to fit. It can hide the very words that somebody translated, so make it the last choice
+
+</details>
+
+<details>
+
+<summary>To adapt more than the words: what else do readers expect to change? (5)</summary>
+
+* [CLDR](cldr.md): a shared collection of data about languages. It has the date and number formats of many languages, so nobody has to translate those by hand
+* [Collation](collation.md): the rules for putting text in order. Sort a list again after it is translated, because the words have changed and the rules may be different too
+* [ICU](icu.md): ready-made code that many products use to write dates, numbers and messages. A message with a number in it may need more versions in the translation than in English
+* [Keyboard layout](keyboard-layout.md): the setting that decides which character each key gives. A shortcut that is one key on one layout can need two on another, so check shortcuts on the layouts your readers use
+* [Locale](locale.md): a code for a language and a place. English for the United States (`en-US`) and for the United Kingdom (`en-GB`) are two locales, and their dates are written differently
+
+</details>
+
+<details>
+
+<summary>To choose the language: what does a new one bring with it? (3)</summary>
+
+* [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. Show it in the language menu, so that readers can find the version you made for them
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A new one can also bring another script, another direction and other fonts
+* [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md): the rules one language has for using a script, such as its spelling. "Color" and "colour" are both right in English, so decide which one each version uses
+
+</details>
+
+<details>
+
+<summary>Backlinks: 12 pages that link to Localization (l10n)</summary>
+
+**Internationalization & localization terms (4):** [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Pseudolocalization](pseudolocalization.md)
+
+**Writing systems & script terms (1):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
+
+**Language & linguistic terms (6):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
+
+**Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Localization (MDN)](https://developer.mozilla.org/en-US/docs/Glossary/Localization)
 * Foundations: [Localization vs. Internationalization (W3C)](https://www.w3.org/International/questions/qa-i18n)
 
-### Sources
+## Cited sources
 
 1. "Localization refers to the adaptation of a product, application or document content to meet the language, cultural and other requirements of a specific target market (a locale)" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
 2. "Localization is sometimes abbreviated as l10n because there are ten letters between the "L" and the "N" in the English word" - Internationalization Glossary, W3C Group Note: Localization [https://www.w3.org/TR/i18n-glossary/#dfn-localisation](https://www.w3.org/TR/i18n-glossary/#dfn-localisation)

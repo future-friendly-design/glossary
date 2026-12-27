@@ -124,7 +124,7 @@ To try this in your own system, start here. If another way suits your team, use 
 
 * [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Removing the old part is one, and marking it is not
 * [Governance](governance.md): how a team decides who can change the design system. It can say who checks that nobody uses the old part, and who removes it
-* [Versioning](versioning.md): giving each release a number. In Semantic Versioning, from 1.0.0 on, the middle number goes up when you add the mark, and the first number goes up when you remove the part
+* [Versioning](versioning.md): giving each release a number. In Semantic Versioning, from 1.0.0 on, the middle number goes up when you mark a part as deprecated, and the first number goes up when you remove it
 
 </details>
 

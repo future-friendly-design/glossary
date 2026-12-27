@@ -22,8 +22,9 @@ related:
   - internationalization
   - pseudolocalization
   - grapheme-cluster
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -79,22 +80,96 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 ***
 
-### Also called
+## References
 
-Figma: Truncate text<sup>17</sup> · CSS: `text-overflow`
+**Parent:** [Internationalization (i18n)](internationalization.md)
 
-Both can also cut text after a set number of lines instead of one: Figma calls it Max lines,<sup>18</sup> and CSS has `line-clamp`.<sup>19</sup>
+**Also called:**
+
+* Truncate text: the setting in [Figma](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)<sup>17</sup>. Beside it, Max lines sets how many lines are shown before the cut<sup>18</sup>
+* `text-overflow`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow) that adds the ellipsis to one line. To cut after several lines, CSS has `line-clamp`<sup>19</sup>, which does not work in every browser yet
 
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Character](../text-in-software/character.md) · [Code point](../text-in-software/code-point.md) · [Code unit](../text-in-software/code-unit.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Grapheme](../text-in-software/grapheme.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Localization (l10n)](localization.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Pseudolocalization](pseudolocalization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Segmentation](../text-in-software/segmentation.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Unicode](../text-in-software/unicode.md) · [UTF-8](../text-in-software/utf-8.md) · [Vertical text](../../terms/vertical-text.md) · [Virama](../../language-terms/writing-systems-and-scripts/virama.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To decide if text may be cut: what else can the component do? (5)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. If a text is cut, give readers a way to all of it, such as showing it when they select it or reach it with the keyboard
+* [Component](../../design-terms/component.md): a reusable piece of an interface. It can also let the text wrap, or let the box grow. Say in its specification which one it does, and take care with button labels and error messages, because the hidden part is often the meaning
+* [CSS](../css.md): the code that styles web pages. It can hide the end of the text and keep the words, and `text-overflow` adds the ellipsis. Other code can cut the text itself, and then the rest is gone
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Name there the text that may never be cut, so that each team does not have to decide this again
+* [Text expansion](text-expansion.md): the growth in space that translated text often needs. A label that fits in the first language can be cut in the second, so test with longer text
+
+</details>
+
+<details>
+
+<summary>To avoid cutting a character in half: what does the software count? (5)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. What a reader sees as one can be several, so "the first 20 characters" can end in the middle of one
+* [Code point](../text-in-software/code-point.md): the number Unicode gives a character. An accent can have a number of its own, so a cut between two numbers can take the accent off its letter
+* [Code unit](../text-in-software/code-unit.md): the smallest piece of storage an encoding uses. The length of a text in JavaScript counts these, and a cut by that length can split an emoji
+* [Grapheme cluster](../text-in-software/grapheme-cluster.md): what a reader counts as one character. When a limit has to be counted, count these, and cut only between them
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also has rules for where one visible character ends, so developers do not have to invent their own
+
+</details>
+
+<details>
+
+<summary>To cut text in a script with marks: what has to stay together? (4)</summary>
+
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Cut नमस्ते after four code points and the reader sees नमस्, which stops in the middle of a written unit
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. It can be stored as a character of its own, so a cut can keep a symbol and lose its mark
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Test the cut in each script you support, because several symbols can belong to one written unit
+* [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that cancels the vowel built into a consonant. A cut right after it can separate two consonants that belong together
+
+</details>
+
+<details>
+
+<summary>To put the ellipsis in the right place: where does the line end? (5)</summary>
+
+* [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): left-to-right and right-to-left text in one line. The hidden part is what sits at the end of the line on the screen, so check that a name or a price is not the part that goes
+* [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. The end of the line is at the bottom, so the ellipsis goes there
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The line ends on the left, so an ellipsis drawn on the right is at the wrong end
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Set the direction in the code, because without it the ellipsis of an Arabic text can end up on the right
+* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom, as Japanese can be set. The height of the column decides where the text is cut, and not its width
+
+</details>
+
+<details>
+
+<summary>To test it in several languages: which problems does English hide? (5)</summary>
+
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A cut that looks fine in one language can break a character or a word in the next, so test in each one
+* [Pseudolocalization](pseudolocalization.md): a test that swaps your text for a fake translation with a bracket at each end. When the closing bracket is missing, the text was cut
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It decides which way the line runs and which symbols belong together, so one rule for cutting text may not fit them all
+* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. To cut after a whole word, software first has to find where that word ends
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. It has no spaces between words, so code that cuts at the last space may find none
+
+</details>
+
+<details>
+
+<summary>Backlinks: 19 pages that link to Truncation</summary>
+
+**Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md)
+
+**Writing systems & script terms (4):** [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
+
+**Language & linguistic terms (2):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Language](../../language-terms/linguistics/language.md)
+
+**Text encoding & character terms (9):** [Character](../text-in-software/character.md) · [Code point](../text-in-software/code-point.md) · [Code unit](../text-in-software/code-unit.md) · [Grapheme](../text-in-software/grapheme.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Segmentation](../text-in-software/segmentation.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md) · [UTF-8](../text-in-software/utf-8.md)
+
+</details>
+
+### Further learning
 
 * Code: [text-overflow (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow)
 * Foundations: [Understanding SC 1.4.4: Resize Text (W3C WAI)](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html)
 
-### Sources
+## Cited sources
 
 1. "A common convention if text exceeds its space is to replace truncated text with an ellipsis" - Understanding SC 1.4.12: Text Spacing, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)
 2. "Expand the string to simulate the longer strings that can result from translation. Expanded strings reveal layout and truncation issues" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)

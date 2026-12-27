@@ -134,7 +134,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Vertical trim</summary>
+<summary>Backlinks: 14 pages that link to Vertical trim</summary>
 
 **Typography (6):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Line height](line-height.md)
 
@@ -143,8 +143,6 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 **Design tokens (1):** [Spacing](../design-tokens/spacing.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
-
-**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
 
 **Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 

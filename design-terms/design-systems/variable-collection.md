@@ -123,13 +123,11 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Variable collection</summary>
+<summary>Backlinks: 10 pages that link to Variable collection</summary>
 
 **Design systems (5):** [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md)
 
 **Design tokens (5):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Option token](../design-tokens/option-token.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token group](../design-tokens/token-group.md)
-
-**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 
 </details>
 

@@ -144,7 +144,7 @@ To try this with your own components, start here.
 
 <summary>To plan every look of a component: what can happen while somebody uses it? (5)</summary>
 
-* [Accessibility](design-systems/accessibility.md): whether people with disabilities can use what you make. A component that people reach with the keyboard needs an outline that shows where they are (WCAG 2.2, Level AA)
+* [Accessibility](design-systems/accessibility.md): whether people with disabilities can use what you make. A component that people reach with the keyboard needs a visible focus indicator, the sign that shows where the keyboard is (WCAG 2.2, Level AA)
 * [Condition](design-systems/condition.md): what is true about a component right now, such as a pointer over it. It changes while somebody uses the component, and a variation does not
 * [Interaction state](design-systems/interaction-state.md): how a component looks while somebody points at it, presses it or waits for it. Ask the developer which of these the component can really have
 * [Selection state](design-systems/selection-state.md): a choice that stays, such as a checked box. It needs a look of its own together with hover

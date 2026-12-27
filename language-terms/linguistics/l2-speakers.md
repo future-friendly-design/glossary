@@ -116,13 +116,11 @@ Trusting a readability score. These tools measure things like the length of word
 
 <details>
 
-<summary>Backlinks: 8 pages that link to L2 speakers</summary>
+<summary>Backlinks: 6 pages that link to L2 speakers</summary>
 
 **Language & linguistic terms (5):** [Ethnologue](ethnologue.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md)
 
 **Typography (1):** [Readability](../../design-terms/typography/readability.md)
-
-**Internationalization & localization terms (2):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
 
 </details>
 

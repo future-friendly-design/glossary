@@ -123,7 +123,7 @@ To try this in your own system, start here.
 <summary>To choose colours: can everybody see the difference? (6)</summary>
 
 * [Brand](../design-tokens/brand.md): one kind of theme. White text can be easy to read on one brand's purple and hard to read on another's yellow, so check each brand
-* [Colour ramp](../design-tokens/colour-ramp.md): one colour in steps. The number of a step does not prove its contrast, so measure every pair. Most text needs 4.5 to 1 with its background, and controls 3 to 1 with the colours beside them (WCAG 2.2, Level AA)
+* [Colour ramp](../design-tokens/colour-ramp.md): one colour in steps. The number of a step does not prove its contrast, so measure every pair. Most text needs 4.5 to 1 with its background. The parts you need to see to recognize a control need 3 to 1 with the colours beside them (WCAG 2.2, Level AA, with exceptions)
 * [Decision token](../design-tokens/decision-token.md): named for how a value is meant to be used. The colour of a button and the colour of the text on it can be chosen as a pair
 * [Elevation](../design-tokens/elevation.md): how far something looks lifted off the page. If only a shadow shows where a control is, it needs a contrast of 3 to 1 (WCAG 2.2, Level AA, with exceptions)
 * [Emphasis](../design-tokens/emphasis.md): how much something stands out. Subtle text still needs enough contrast to be read
@@ -135,7 +135,7 @@ To try this in your own system, start here.
 
 <summary>To plan the states of a component: what does somebody see, hear or reach with a keyboard? (3)</summary>
 
-* [Interaction state](interaction-state.md): how a component looks while somebody uses it. The outline that shows where the keyboard is has to be visible, also when a pointer is over the same button (WCAG 2.2, Level AA)
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. The focus indicator, which shows where the keyboard is, has to be visible, also when a pointer is over the same button (WCAG 2.2, Level AA)
 * [Selection state](selection-state.md): a choice that stays. Colour cannot be the only sign of it, and software has to be able to tell when it changes (WCAG 2.2, both Level A)
 * [Validation state](validation-state.md): the result of a check. The error has to be described in text (WCAG 2.2, Level A), and a red border does not do that
 
@@ -146,7 +146,7 @@ To try this in your own system, start here.
 <summary>To set text that people can read: what may they change themselves? (4)</summary>
 
 * [Line height](../typography/line-height.md): how much space each line takes up. Some readers raise it to 1.5 times the font size, and then no text may be cut off or lost (WCAG 2.2, Level AA)
-* [Measure](../typography/measure.md): how long a line of text is. WCAG 2.2 has a limit only at its strictest level, AAA: 80 characters, or 40 in Chinese, Japanese and Korean
+* [Measure](../typography/measure.md): how long a line of text is. At WCAG 2.2's strictest level, AAA, readers must be able to get lines of 80 characters or fewer, or 40 in Chinese, Japanese and Korean. The browser may already let them
 * [Readability](../typography/readability.md): how comfortably somebody can read a longer text. Setting the line height to 1.5 yourself is not enough, because a box that cannot grow can still cut off a reader's text
 * [Spacing](../design-tokens/spacing.md): the empty space around things and between them. More of it does not help when a box has a fixed height, because larger text can still be cut off
 

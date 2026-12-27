@@ -124,7 +124,7 @@ When you have to make a breaking change, try this.
 * [Brand](design-tokens/brand.md): one kind of theme. A second brand can give the same names other values, so the code does not have to change
 * [Component-specific token](design-tokens/component-specific-token.md): a token usually made for one part of a component. The developer keeps using its name while the decisions behind it change
 * [Decision token](design-tokens/decision-token.md): named for how a value is meant to be used. When a component-specific token points to a different one, the name that the code uses stays the same
-* [Design token](design-token.md): a design decision written down with a name. The code asks for the name, so a darker blue can arrive on its own when the name stays the same
+* [Design token](design-token.md): a design decision written down with a name. The code asks for the name, so a darker blue can arrive with an update, and nobody has to change the code
 * [Theme](theme.md): the styling decisions for one context, such as dark mode. A theme can give a token another value, and code that asks for the token still finds it, as long as every theme uses the same names
 
 </details>

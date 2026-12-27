@@ -113,13 +113,11 @@ Try it with one component of your own. Write down every element you can find, al
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Design element</summary>
+<summary>Backlinks: 6 pages that link to Design element</summary>
 
 **Design systems (4):** [Component anatomy](component-anatomy.md) · [Component property](component-property.md) · [Parent component](parent-component.md) · [Wrapper](wrapper.md)
 
 **Writing systems & script terms (2):** [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)
-
-**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
 
 </details>
 

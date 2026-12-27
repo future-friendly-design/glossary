@@ -106,11 +106,9 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 <details>
 
-<summary>Backlinks: 5 pages that link to Exonym</summary>
+<summary>Backlinks: 2 pages that link to Exonym</summary>
 
 **Language & linguistic terms (2):** [Autonym](autonym.md) · [Language](language.md)
-
-**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
 
 </details>
 

@@ -117,15 +117,11 @@ First ask which language the content is in, and whether it is written or spoken.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Macrolanguage</summary>
+<summary>Backlinks: 7 pages that link to Macrolanguage</summary>
 
 **Language & linguistic terms (5):** [Dialect](dialect.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md)
 
 **Writing systems & script terms (2):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
-
-**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
-
-**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 </details>
 

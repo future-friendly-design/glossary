@@ -152,7 +152,7 @@ To try this with your own team, start here.
 
 <summary>To support another language: what changes besides the words? (4)</summary>
 
-* [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md): making a product ready for other languages. When a component lets its text grow, every page that uses the component can get that
+* [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md): making a product ready for other languages. When a component can grow with its text, longer translations can fit on every page that uses it
 * [Language](../language-terms/linguistics/language.md): can change the length of the text, the formats and the layout, so it reaches more than the translation
 * [Script](../language-terms/writing-systems-and-scripts/script.md): the symbols, marks and rules used to write one or more languages. Text in a new script can need another typeface and taller lines
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): text in some scripts, such as Arabic, runs from right to left, and then the layout and some icons have to change sides

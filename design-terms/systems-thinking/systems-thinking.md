@@ -117,13 +117,11 @@ If another framework suits your team better, use it. The habit of asking what so
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Systems thinking</summary>
+<summary>Backlinks: 6 pages that link to Systems thinking</summary>
 
 **Systems thinking (5):** [Relationship](relationship.md) · [Scaling](scaling.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md)
 
 **Design systems (1):** [Design system](../design-system.md)
-
-**Font terms (1):** [Font weight](../../programming-terms/fonts/font-weight.md)
 
 </details>
 

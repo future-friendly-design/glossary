@@ -147,11 +147,9 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Token type</summary>
+<summary>Backlinks: 10 pages that link to Token type</summary>
 
 **Design tokens (10):** [Composite token](composite-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md)
-
-**Font terms (2):** [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 </details>
 

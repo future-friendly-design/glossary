@@ -109,13 +109,9 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Creole</summary>
+<summary>Backlinks: 4 pages that link to Creole</summary>
 
 **Language & linguistic terms (4):** [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Pidgin](pidgin.md)
-
-**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
-
-**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 </details>
 
