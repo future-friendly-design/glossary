@@ -54,7 +54,7 @@ These terms sit close to language:
 
 ### Why it matters in design systems
 
-Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add it, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has every letter. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
+Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has every letter. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
@@ -203,7 +203,7 @@ Some languages are the example on another page:
 <summary>To plan for a kind of language: what does it change in your product? (4)</summary>
 
 * [Agglutinative language](agglutinative-language.md): a language that builds words by adding small parts, such as Turkish or Finnish. One long word may not wrap onto a second line, so test buttons and tabs with real text
-* [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. A product needs separate text for Haitian Creole, with the code `ht`, because French text does not replace it
+* [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. A product that supports Haitian Creole needs separate text for it, with the code `ht`, because French text does not replace that text
 * [Pidgin](pidgin.md): a new language that forms between groups who share no language. Nigerian Pidgin has its own code, `pcm`, so do not label its text as English
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Captions do not replace it, because written text is often in a second language for people who sign
 
@@ -226,7 +226,7 @@ Some languages are the example on another page:
 
 * [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. Urdu and Persian use letters that Arabic does not, so check them even when you support Arabic already
 * [Bidirectional text](../writing-systems-and-scripts/bidirectional-text.md): right-to-left and left-to-right text in one line, such as a Latin brand name in an Arabic sentence. Test components with both, because names, prices and web addresses bring the two together
-* [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but marks still have to be placed, so check that your font does it correctly
+* [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but marks still have to be placed, so test them in every tool you use
 * [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. A layout made for horizontal lines cannot simply be reused
 * [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The whole layout is mirrored, and developers have to set the direction, because naming the language in the code does not do it
 * [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Adding a language is a much bigger job when it has a new direction or a new script

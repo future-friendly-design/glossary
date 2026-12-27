@@ -65,7 +65,7 @@ German needs the same care with long words. It is grouped with the fusional lang
 
 Writing a sentence with a gap in it, and dropping the same word into the gap in every language. In English, "Your trip to [CITY] is starting" works with any city. In Finnish, `Helsinki` becomes `Helsinkiin` when the sentence says that somebody travels there,<sup>15</sup> so a message that inserts `Helsinki` is wrong.
 
-Give translators the whole sentence, say what goes in the gap, and let them choose the wording. In Finnish they might write a sentence that means "Your trip to the destination Helsinki", where the name stays as it is.<sup>16</sup> That can sound less natural, so let the translator decide. This is part of [localization](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place.
+Give translators the whole sentence, say what goes in the gap, and let them choose the wording. In Finnish they might write a sentence that means "Your trip to the destination Helsinki is starting", where the name stays as it is.<sup>16</sup> That can sound less natural, so let the translator decide. This is part of [localization](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place.
 
 ***
 
