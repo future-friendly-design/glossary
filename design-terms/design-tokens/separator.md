@@ -23,7 +23,7 @@ related:
   - token-flattening
 child_of: syntax
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -84,21 +84,57 @@ Try it with one name from your own system. Mark every separator in it, and ask w
 
 ***
 
-### Also called
+## References
 
-Delimiter is the word you will hear in programming and data science. [Primer](https://primer.style/product/primitives/token-names/) uses it for the [character](../../programming-terms/text-in-software/character.md) between the parts of a token name.<sup>8</sup> Some people say divider.
+**Parent:** [Syntax](syntax.md)
 
-A separator is also something you can see on a screen. On the web, it is the name for a divider between sections of content or groups of menu items.<sup>9</sup> If someone asks for a separator, check whether they mean the line or the character.
+**Also called:**
+
+* Delimiter: the word in [Primer](https://primer.style/product/primitives/token-names/#token-name-block-delimiters), GitHub's design system
 
 ### Related terms and mentions
 
-[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To choose a separator: what does it do besides dividing words? (5)</summary>
+
+* [Casing](casing.md): how capital and small letters are used. In `iconStart` a capital letter shows where the next word begins, so there is no separator
+* [Character](../../programming-terms/text-in-software/character.md): the basic unit of text in software. A separator is one of them, and code uses some for other jobs, such as slashes and colons
+* [Naming pattern](naming-pattern.md): the order of the parts in a name. The separator shows where one part ends, and one part can be two words, such as `background-color`
+* [Token group](token-group.md): holds related tokens together, like a folder. In a token file, a period in the full name marks a group and a hyphen does not, so changing one to the other can remove the groups
+* [Token name](token-name.md): how people and code ask for a token. In the shared format a single name cannot contain a period, so `spacing.1.5` is not one and a half
+
+</details>
+
+<details>
+
+<summary>To use the name in another tool: will it look the same there? (5)</summary>
+
+* [Component](../component.md): a part you reuse. In Figma, a component with slashes in its name often shows only the last part, so `button/neutral` can look like `neutral`
+* [CSS](../../programming-terms/css.md): the code that styles web pages. A token's name in CSS often has a hyphen between all the parts, so `background-color` at the end can look like two parts
+* [Design system](../design-system.md): names are shared by many people. If each one picks a separator, the same name can end up in two different groups
+* [Design token](../design-token.md): a design decision with a name. One token can have periods in its file, slashes in Figma and hyphens in the code
+* [Token flattening](token-flattening.md): joins the groups and the name into one long name for code. With hyphens everywhere, you cannot always tell where one part stops
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Separator</summary>
+
+**Design tokens (4):** [Casing](casing.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md)
+
+**Design systems (2):** [Component](../component.md) · [Design system](../design-system.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 
-### Sources
+## Cited sources
 
 1. "color.background.selected" - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
 2. "Use camelCase for multi-word properties." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
@@ -107,5 +143,3 @@ A separator is also something you can see on a screen. On the web, it is the nam
 5. "colorBrandBackgroundHover" - Fluent UI tokens 1.0.0-alpha.25, published package (Microsoft) [https://unpkg.com/@fluentui/tokens@1.0.0-alpha.25/lib/alias/lightColor.js](https://unpkg.com/@fluentui/tokens@1.0.0-alpha.25/lib/alias/lightColor.js)
 6. "Token paths are constructed by concatenating group names and token names with periods (.)." - Design Tokens Format Module 2025.10, 6.7.2 Path Construction [https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction)
 7. "When importing tokens, Figma will normalize the names of tokens in nested groups using forward slashes." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
-8. "Token name block delimiters Individual name blocks for each token should be separated with a single character that is relevant to each Primer framework." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
-9. "A divider that separates and distinguishes sections of content or groups of menuitems." - Accessible Rich Internet Applications (WAI-ARIA) 1.2, separator role, W3C [https://www.w3.org/TR/wai-aria-1.2/#separator](https://www.w3.org/TR/wai-aria-1.2/#separator)

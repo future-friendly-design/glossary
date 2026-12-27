@@ -26,7 +26,7 @@ contrasts_with:
   - controlled-vocabulary
   - naming-pattern
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -95,21 +95,66 @@ To set your own rules, try this.
 
 ***
 
-### Also called
+## References
 
-People also say syntax rules, formatting rules or naming syntax.
+**Parent:** [Naming convention](naming-convention.md)
 
-In programming, syntax is a wider idea. It is the set of rules for writing the code itself,<sup>7</sup> and breaking them causes a syntax error.<sup>8</sup> In Figma, code syntax is a setting on a [variable](../figma-variable.md), where you type the name a developer will use.<sup>9</sup>
+**Also called:**
+
+* Formatting rules: the words in [a draft specification for Spectrum's design data](https://raw.githubusercontent.com/adobe/spectrum-design-data/main/packages/design-data-spec/spec/taxonomy.md), by Adobe. There, they include the order of the parts too
 
 ### Related terms and mentions
 
-[Casing](casing.md) · [Character](../../programming-terms/text-in-software/character.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To decide how names are written: which rules are yours to set? (4)</summary>
+
+* [Casing](casing.md): how capital and small letters are used. Published design systems choose different styles, so pick one for each kind of thing
+* [Controlled vocabulary](controlled-vocabulary.md): which words to use and what each one means. `hovered` and `hover` are a question about words, and `Hover` and `hover` are a question about syntax
+* [Naming pattern](naming-pattern.md): which part of a name goes where. A name can follow every formatting rule and still have a word in the wrong place
+* [Separator](separator.md): the character between words and parts, such as a hyphen or a period. If one character has two jobs, people or tools may read a name the wrong way
+
+</details>
+
+<details>
+
+<summary>To avoid names that break: which rules are set for you? (4)</summary>
+
+* [Character](../../programming-terms/text-in-software/character.md): the basic unit of text in software. Some are not allowed in names, and emojis often break code, so ask which ones are restricted before you name hundreds of tokens
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. A full name in curly brackets means "use the value of this token", so a name cannot contain a curly bracket
+* [Token group](token-group.md): holds related tokens together, like a folder. In the shared format a period marks a group, so a single name cannot contain a period
+* [Token name](token-name.md): how people and code ask for a token. In a token file it is case-sensitive, so `font-size` and `FONT-SIZE` are two names
+
+</details>
+
+<details>
+
+<summary>To send names to code: what changes on the way? (4)</summary>
+
+* [Design system](../design-system.md): can be used in several codebases. Agree on one format for the design file, and let developers change it into what each codebase needs
+* [Design token](../design-token.md): a design decision with a name. Code can need another way of writing it, and a tool can change that on the way
+* [Figma variable](../figma-variable.md): Figma's own stored value. It has a setting called code syntax, which shows developers a name and does not create that name in the code
+* [Token flattening](token-flattening.md): joins the groups and the name into one long name. Two names that differ only in a hyphen or a capital letter can come out the same
+
+</details>
+
+<details>
+
+<summary>Backlinks: 9 pages that link to Syntax</summary>
+
+**Design tokens (6):** [Casing](casing.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md)
+
+**Design systems (2):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md)
+
+**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 
-### Sources
+## Cited sources
 
 1. "use the - dash character for CSS variables and . dot character for JavaScript" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 2. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
@@ -117,6 +162,3 @@ In programming, syntax is a wider idea. It is the set of rules for writing the c
 4. "colorBrandBackgroundHover" - Fluent UI tokens 1.0.0-alpha.25, published package (Microsoft) [https://unpkg.com/@fluentui/tokens@1.0.0-alpha.25/lib/alias/lightColor.js](https://unpkg.com/@fluentui/tokens@1.0.0-alpha.25/lib/alias/lightColor.js)
 5. "Design tokens support two distinct syntaxes for referencing content within token files" - Design Tokens Format Module 2025.10, 7.1 Reference Syntax [https://www.designtokens.org/tr/2025.10/format/#x7-1-reference-syntax](https://www.designtokens.org/tr/2025.10/format/#x7-1-reference-syntax)
 6. "The curly brace syntax is specifically designed for referencing complete token values and always resolves to the $value property of the target token." - Design Tokens Format Module 2025.10, 7.1.1 Curly Brace Syntax [https://www.designtokens.org/tr/2025.10/format/#x7-1-1-curly-brace-syntax-token-references](https://www.designtokens.org/tr/2025.10/format/#x7-1-1-curly-brace-syntax-token-references)
-7. "Syntax specifies the required combination and sequence of characters making up correctly structured code." - Syntax, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Syntax](https://developer.mozilla.org/en-US/docs/Glossary/Syntax)
-8. "An exception caused by the incorrect use of a pre-defined syntax." - Syntax error, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Syntax_error](https://developer.mozilla.org/en-US/docs/Glossary/Syntax_error)
-9. "Code syntax allows you to represent variables in code using valid variable names to support a seamless handoff experience." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)

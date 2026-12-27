@@ -21,7 +21,7 @@ related:
   - breaking-change
 child_of: design-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -100,20 +100,74 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-Token path, or just path, is what the format calls the group names and the token's name joined by periods.<sup>17</sup> The two uses of "name" collide here. When most people say "token name", they mean the whole thing, like `color.icon.success`. In the format, the name is only the label on the token itself,<sup>18</sup> which there is `success`. The same name can be used in different groups.<sup>19</sup>
+**Parent:** [Design token](../design-token.md)
+
+**Also called:**
+
+* Token path: the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction) uses this for the whole name, such as `color.icon.success`. There, "token name" is only the last part, `success`<sup>17</sup>
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Casing](casing.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Relationship](../systems-thinking/relationship.md) · [Scale](scale.md) · [Selection state](../design-systems/selection-state.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Validation state](../design-systems/validation-state.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To write a new name: what does everybody have to agree on first? (6)</summary>
+
+* [Component](../component.md): a part you reuse, such as a button. In some systems a token's name starts with the component, or with its group
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. Its name is written for developers and tools, so it can say exactly which component, state and part
+* [Controlled vocabulary](controlled-vocabulary.md): the words a team has agreed on, with what each one means. If `primary` can mean three things, people have to guess what a name that uses it means
+* [Decision token](decision-token.md): named for how a value is meant to be used. A name taken from the value, such as `purple-button`, stops being true when the button turns green
+* [Naming convention](naming-convention.md): a team's full set of rules for names. With rules, people can guess a token's name before they look it up
+* [Naming pattern](naming-pattern.md): the order of the parts in a name. Design tools can show only some of a long name, so check which parts people still see
+
+</details>
+
+<details>
+
+<summary>To keep the name and the other parts apart: what does not have to be in the name? (4)</summary>
+
+* [Token description](token-description.md): an optional note on how to use a token. Some tools search it, so it can hold a word that is not in the name
+* [Token group](token-group.md): holds related tokens together, like a folder. Inside the group `spacing`, a token can be called just `2`, and its full name is `spacing.2`
+* [Token type](token-type.md): says what kind of value a token holds. Tools can sort by the type, so the name does not have to start with it
+* [Token value](token-value.md): the answer itself, such as the exact colour. A name that spells out the value is wrong when the value changes
+
+</details>
+
+<details>
+
+<summary>To rename a token or send it to code: what happens to the name? (7)</summary>
+
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Renaming a token in use can break a live website, so it is more than tidying up
+* [CSS](../../programming-terms/css.md): the code that styles web pages. A token's name can look different in CSS, with two hyphens at the start and a hyphen in place of each period
+* [Design system](../design-system.md): many teams can use one design system, so renaming one token can make work for all of them
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. It gives no order for the parts, but a single name must not start with `$`, or contain a period or a curly brace
+* [Style Dictionary](style-dictionary.md): a tool engineers use to turn tokens into code. It can change capitals and punctuation, or add a word to the front, so a name in code can look different
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. A theme switches the value behind a name. If each brand's token has another name, the button has to ask for a different one each time
+* [Token flattening](token-flattening.md): joins the groups and the token's name into one. If a tool also takes out hyphens, `1-5` and `15` both become `15`
+
+</details>
+
+<details>
+
+<summary>Backlinks: 29 pages that link to Token name</summary>
+
+**Design tokens (21):** [Alias token](alias-token.md) · [Brand](brand.md) · [Casing](casing.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md)
+
+**Writing systems & script terms (1):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
+
+**Design systems (6):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Selection state](../design-systems/selection-state.md) · [Theme](../theme.md) · [Validation state](../design-systems/validation-state.md)
+
+**Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "Foundation : The type of visual design attribute or foundational style, such as color, elevation, or space." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
 2. "color.icon.success" - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
@@ -131,6 +185,4 @@ Token path, or just path, is what the format calls the group names and the token
 14. "Token names are long, and we have a real estate problem." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 15. "In our design tools, when names are long, they get truncated." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 16. "Even if these names are truncated, I can tell by the first part of the token name where, in my system, each decision is intended to be applied." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-17. "Token paths are constructed by concatenating group names and token names with periods (.)." - Design Tokens Format Module 2025.10, 6.7.2 Path Construction [https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction](https://www.designtokens.org/tr/2025.10/format/#x6-7-2-path-construction)
-18. "The parent object's key is the token name." - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)
-19. "The same name can be used in different groups." - Design Tokens Format Module 2025.10, 6.10.3 Translation tools [https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools](https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools)
+17. "The parent object's key is the token name." - Design Tokens Format Module 2025.10, 5.1 Name and value [https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value](https://www.designtokens.org/tr/2025.10/format/#x5-1-name-and-value)

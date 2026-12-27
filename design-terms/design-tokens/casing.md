@@ -33,7 +33,7 @@ related:
   - case-mapping
 child_of: syntax
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -100,19 +100,67 @@ If another casing suits your team better, use it. These help with any of them.
 
 ***
 
-### Also called
+## References
 
-Case, case style and capitalization are all used. You may hear hyphen-case or dash-case for kebab case, and underscore case for snake case. Pascal case is also known as upper camel case.<sup>12</sup> When someone says only "camel case", ask whether the first letter is a capital.
+**Parent:** [Syntax](syntax.md)
+
+**Also called:**
+
+* Case style: the name in [Wikipedia's article about letter case](https://en.wikipedia.org/wiki/Letter_case), which is about all kinds of writing
+* Hyphen case: another name for kebab case in [Eufemia](https://unpkg.com/@dnb/eufemia@11.8.2/docs/contribute/style-guides/naming.md), the design system of the bank DNB
+* Upper camel case: another name for Pascal case in [MDN](https://developer.mozilla.org/en-US/docs/Glossary/Camel_case), a reference for web developers
 
 ### Related terms and mentions
 
-[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To choose a casing: what has to match? (6)</summary>
+
+* [Component](../component.md): a part you reuse. In React, a component's name in code has to start with a capital, so it can differ from the name in the design file
+* [Component property](../design-systems/component-property.md): a setting on a component, such as its size. Look at the names in the code library first, because the same casing there saves translating
+* [CSS](../../programming-terms/css.md): the code that styles web pages. CSS writes the names of its properties in kebab case, such as `background-color`, so a token name in kebab case can use them as they are
+* [Design token](../design-token.md): a design decision with a name. Published design systems use different casings for their tokens, so there is no single right one
+* [Naming convention](naming-convention.md): a team's rules for words, order and formatting. Casing is one part of the formatting, so agreeing on it leaves the words and the order open
+* [Separator](separator.md): the character that divides words, such as a hyphen. In many programming languages a hyphen means subtraction, so a name there needs another way to join its words
+
+</details>
+
+<details>
+
+<summary>To move names between design and code: what can go wrong? (3)</summary>
+
+* [Design system](../design-system.md): its names are shared by design files, code and AI agents. One casing for each kind of thing saves people from asking if `Label` and `label` are different
+* [Token flattening](token-flattening.md): joins the groups and the name into one long name for code. Two names that differ only in capital letters can come out the same
+* [Token name](token-name.md): how people and code ask for a token. A tool that looks for `background-color` does not find `backgroundColor`
+
+</details>
+
+<details>
+
+<summary>To work with other languages: does the text have capitals at all? (2)</summary>
+
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): how software changes the case of text that people read. Casing is about names in files and code, and not about that text
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters that English uses. It has capital and small letters, and many scripts do not
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Casing</summary>
+
+**Design tokens (4):** [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md)
+
+**Design systems (3):** [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Kebab case (MDN)](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
 
-### Sources
+## Cited sources
 
 1. "CSS properties such as background-color and font-family are in kebab case, and so are HTML attributes such as aria-label and data-*." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
 2. "Camel case is the most popular convention in JavaScript, Java, and various other languages." - Camel case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Camel_case](https://developer.mozilla.org/en-US/docs/Glossary/Camel_case)
@@ -125,4 +173,3 @@ Case, case style and capitalization are all used. You may hear hyphen-case or da
 9. "Use camelCase for multi-word properties." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 10. "control-danger-borderColor-rest" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 11. "However, in many languages, hyphens represent subtraction, so kebab casing is not an option." - Kebab case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case](https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case)
-12. "When the first letter of the entire phrase is upper case, it is called upper camel case or Pascal case." - Camel case, MDN [https://developer.mozilla.org/en-US/docs/Glossary/Camel_case](https://developer.mozilla.org/en-US/docs/Glossary/Camel_case)

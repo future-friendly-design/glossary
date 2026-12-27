@@ -109,22 +109,72 @@ To make your own, try this.
 
 ***
 
-### Also called
+## References
 
-Naming template, or token naming template,<sup>10</sup> means the same thing. So do name pattern and name template. Nathan Curtis describes naming patterns made of levels,<sup>11</sup> so you may hear "level" for what this page calls a part.
+**Parent:** [Naming convention](naming-convention.md)
 
-The word "pattern" alone usually means something else in a design system. It is a way of putting components together to solve a problem.
+**Also called:**
+
+* Token naming template: the name in [an article by Sam Gordashko](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
+* Naming structure: the name in the [Singapore Government Design System](https://designsystem.tech.gov.sg/foundations/token-naming#full-naming-structure)
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Component-specific token](component-specific-token.md) · [Condition](../design-systems/condition.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To choose the order: what should people see first? (6)</summary>
+
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. When its name starts with the component or its group, everything for the button is together in a list
+* [Design system](../design-system.md): has names for components, tokens and settings. There is no single order that every system uses, so write yours down
+* [Design token](../design-token.md): a design decision with a name. Try the pattern on a simple token and on a complicated one before you use it for hundreds
+* [Option token](option-token.md): a value you can choose from. Its name can start with the property, such as `colors`, because it has no place in a component yet
+* [Token name](token-name.md): how people and code ask for a token. When the parts are always in the same order, people can read a name they have never seen
+* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. One order for every tier can work while a system is small, and add to the confusion as it grows
+
+</details>
+
+<details>
+
+<summary>To fill in the parts: which question does each part answer? (6)</summary>
+
+* [Component](../component.md): which part of the interface is the name for? A group of components can come before it, as in `action.button`
+* [Component anatomy](../design-systems/component-anatomy.md): which piece of the component is it, such as the label or the icon? The pieces need names before a pattern can use them
+* [Condition](../design-systems/condition.md): what is happening to it at the moment? A person using the product can change this, and a variation is picked when the page is made
+* [CSS](../../programming-terms/css.md): the code that styles web pages. Which property is the token for? A name can end with the CSS word for the property, such as `background-color`
+* [Interaction state](../design-systems/interaction-state.md): is somebody hovering over it or pressing it? If this part comes first, every `hover` from every component is mixed together
+* [Variation](../design-systems/variation.md): which version of the component is it? One version can need two words, as in `neutral.strong`
+
+</details>
+
+<details>
+
+<summary>To write the name down: what does the order not decide? (4)</summary>
+
+* [Controlled vocabulary](controlled-vocabulary.md): which words to use and what each one means. The pattern gives a word its place, and says nothing about whether it is the right word
+* [Separator](separator.md): the character between the parts, such as a period or a hyphen. If the same character is also used inside a part, people cannot always see where the part ends
+* [Syntax](syntax.md): how a name is written. In a pattern, curly brackets mark a place to fill in, and in a token file they refer to another token
+* [Token flattening](token-flattening.md): joins the parts into one long name for code. Two names that follow the pattern can still come out the same
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Naming pattern</summary>
+
+**Design tokens (9):** [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md)
+
+**Design systems (6):** [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Condition](../design-systems/condition.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md) · [Variation](../design-systems/variation.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Naming Tokens in Design Systems (Nathan Curtis)](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "As evidenced in reviewing tokens across my projects and other public collections, there’s no prevailing token level order." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
 2. "The full naming pattern includes: [group].[component].[variant/category].[element].[position].[relationship].[property].[type].[scale].[state]" - Authoring design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-authoring](https://design.gitlab.com/product-foundations/design-tokens-authoring)
@@ -135,5 +185,3 @@ The word "pattern" alone usually means something else in a design system. It is 
 7. "having the same token name format for every part of our token structure adds to our confusion." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 8. "Primitive options can start with the property." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 9. "Components can have names that start with the name of the component or group of components." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-10. "come up with their own token naming template" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-11. "Even simple design tokens exhibit naming patterns via levels." - Nathan Curtis, Naming Tokens in Design Systems [https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676](https://nathanacurtis.substack.com/p/naming-tokens-in-design-systems-9e86c7444676)
