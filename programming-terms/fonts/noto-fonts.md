@@ -40,7 +40,7 @@ tags:
 
 ## Definition
 
-The Noto fonts are a collection of free [fonts](font.md), directed by Google, that aims to provide a font for every script in Unicode.<sup>1</sup><sup>2</sup>
+The Noto fonts are a collection of free [fonts](font.md), directed by Google, that aims to provide a font for every script in Unicode.<sup>1</sup> <sup>2</sup>
 
 A font is the file that holds the shapes software uses to show text.
 

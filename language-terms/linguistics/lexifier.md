@@ -36,7 +36,7 @@ tags:
 
 ## Definition
 
-A lexifier is the language that most of the words in a pidgin or creole come from.<sup>1</sup><sup>2</sup>
+A lexifier is the language that most of the words in a pidgin or creole come from.<sup>1</sup> <sup>2</sup>
 
 For example, French is the lexifier of Haitian Creole,<sup>3</sup> and English is the lexifier of Nigerian Pidgin.<sup>4</sup> A [pidgin](pidgin.md) and a [creole](creole.md) are both [languages](language.md) that formed when groups who spoke different languages came into contact. The word "lexifier" is used for both.
 

@@ -36,7 +36,7 @@ tags:
 
 ## Definition
 
-An exonym is a name that outsiders use for a group of people, a language, a script or a place, instead of the name used by the people themselves.<sup>1</sup><sup>2</sup>
+An exonym is a name that outsiders use for a group of people, a language, a script or a place, instead of the name used by the people themselves.<sup>1</sup> <sup>2</sup>
 
 One [language](language.md) can have many exonyms, because other languages each have their own word for it. For example, the language that its speakers call `Deutsch` is "German" in English, `allemand` in French<sup>3</sup> and `saksa` in Finnish.<sup>4</sup> Places have exonyms too. `Warsaw` is the English exonym for `Warszawa`.<sup>5</sup>
 

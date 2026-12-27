@@ -38,7 +38,7 @@ tags:
 
 ## Definition
 
-Faux bold is an imitation of bold text that software makes by thickening the shapes of a regular font, because it has no bold font to use.<sup>1</sup><sup>2</sup>
+Faux bold is an imitation of bold text that software makes by thickening the shapes of a regular font, because it has no bold font to use.<sup>1</sup> <sup>2</sup>
 
 Faux bold imitates a [font weight](font-weight.md), which is how thick the strokes of a [font](font.md) are. A font is the file that holds the shapes software uses to show text.
 

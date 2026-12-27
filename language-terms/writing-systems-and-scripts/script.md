@@ -78,11 +78,11 @@ You may discover that a language has more than one writing system, and instead o
 
 #### Examples
 
-English, French, Vietnamese, and Turkish are all written with the same script (Latin)<sup>1</sup><sup>2</sup> but are different languages. While you could use a typeface that has [font coverage](../../programming-terms/fonts/font-coverage.md) for all four, looking at each language's writing system would tell you that the quotation marks used for English are different from French.<sup>3</sup>\
+English, French, Vietnamese, and Turkish are all written with the same script (Latin)<sup>1</sup> <sup>2</sup> but are different languages. While you could use a typeface that has [font coverage](../../programming-terms/fonts/font-coverage.md) for all four, looking at each language's writing system would tell you that the quotation marks used for English are different from French.<sup>3</sup>\
 \
 Serbian can be written in both Cyrillic and Latin scripts.<sup>4</sup> They both share a script rule of left to right text direction, meaning the layout of the design system does not have to change when a user changes between the two script options.
 
-Punjabi is one language written in two scripts: Gurmukhi in India, which runs left to right, and Shahmukhi, an Arabic-based script used in Pakistan, which runs right to left.<sup>5</sup><sup>6</sup> This would require a layout change based on which script was selected. While you could infer which script to load based on the location of the person using a website, providing a setting to choose between the two would be an ideal user experience.
+Punjabi is one language written in two scripts: Gurmukhi in India, which runs left to right, and Shahmukhi, an Arabic-based script used in Pakistan, which runs right to left.<sup>5</sup> <sup>6</sup> This would require a layout change based on which script was selected. While you could infer which script to load based on the location of the person using a website, providing a setting to choose between the two would be an ideal user experience.
 
 ### Common mistake
 
