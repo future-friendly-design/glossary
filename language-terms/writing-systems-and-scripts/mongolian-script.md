@@ -189,7 +189,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Mongolian script (traditional)</summary>
+<summary>Backlinks: 15 pages that link to Mongolian script (traditional)</summary>
 
 **Writing systems & script terms (4):** [Alphabet](alphabet.md) · [Joining](joining.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -199,7 +199,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (7):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (2):** [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 
 **Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 

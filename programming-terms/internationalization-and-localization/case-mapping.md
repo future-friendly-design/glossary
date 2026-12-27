@@ -159,7 +159,7 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 **Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
-**Font terms (2):** [Font](../fonts/font.md) · [Font weight](../fonts/font-weight.md)
+**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md)
 
 </details>
 

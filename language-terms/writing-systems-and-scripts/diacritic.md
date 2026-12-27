@@ -105,7 +105,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 **Typography (4):** [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Line height](../../design-terms/typography/line-height.md) · [x-height](../../design-terms/typography/x-height.md)
 
-**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
+**Font terms (2):** [GPOS](../../programming-terms/fonts/gpos.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Internationalization & localization terms (4):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md)
 

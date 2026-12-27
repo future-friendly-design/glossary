@@ -125,7 +125,7 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 **Writing systems & script terms (1):** [Vertical text](../../terms/vertical-text.md)
 
-**Font terms (4):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (3):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

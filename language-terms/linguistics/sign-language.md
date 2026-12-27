@@ -122,8 +122,6 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 **Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
-**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
-
 **Internationalization & localization terms (1):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
 
 </details>

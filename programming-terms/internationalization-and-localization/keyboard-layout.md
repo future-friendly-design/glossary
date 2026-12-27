@@ -95,7 +95,7 @@ The larger problem is whether a layout exists at all. For most of the world's la
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Keyboard layout</summary>
+<summary>Backlinks: 13 pages that link to Keyboard layout</summary>
 
 **Internationalization & localization terms (3):** [Input method editor (IME)](input-method-editor.md) · [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md)
 
@@ -105,7 +105,7 @@ The larger problem is whether a layout exists at all. For most of the world's la
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (1):** [Font](../fonts/font.md)
+**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md)
 
 </details>
 

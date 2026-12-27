@@ -111,7 +111,7 @@ When you plan support for a language, treat the day its script enters Unicode as
 
 <details>
 
-<summary>Backlinks: 11 pages that link to SILICON</summary>
+<summary>Backlinks: 10 pages that link to SILICON</summary>
 
 **Language & linguistic terms (2):** [Endangered language](endangered-language.md) · [Language](language.md)
 
@@ -119,7 +119,7 @@ When you plan support for a language, treat the day its script enters Unicode as
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (4):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

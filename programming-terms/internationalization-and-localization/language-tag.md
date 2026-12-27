@@ -160,8 +160,6 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 **Design systems (2):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md)
 
-**Font terms (1):** [Font](../fonts/font.md)
-
 **Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
 </details>

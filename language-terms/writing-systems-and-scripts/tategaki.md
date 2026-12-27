@@ -97,7 +97,7 @@ Setting it is more than turning a horizontal block ninety degrees. Digits and sh
 
 **Design systems (1):** [Component](../../design-terms/component.md)
 
-**Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
+**Text encoding & character terms (1):** [Full-width](../../programming-terms/text-in-software/full-width.md)
 
 </details>
 

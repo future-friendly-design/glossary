@@ -18,8 +18,10 @@ related:
   - faux-bold
   - variable-font
   - typeface
+  - font
+child_of: font
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -92,20 +94,80 @@ For a design system this means three habits:
 
 ***
 
-### Also called
+## References
 
-Figma: the style menu in the Typography section, which has no label of its own on screen. [Figma's help centre](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties) calls it "Font weight or style". · CSS: `font-weight`
+**Parent:** [Font](font.md)
+
+**Also called:**
+
+* `font-weight`: the name in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-weight), the code that styles web pages
+* Font weight or style: the name of the menu in [Figma's help centre](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 
 ### Related terms and mentions
 
-[Case mapping](../internationalization-and-localization/case-mapping.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Composite token](../../design-terms/design-tokens/composite-token.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Scale](../../design-terms/design-tokens/scale.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](../../design-terms/design-systems/style.md) · [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Token type](../../design-terms/design-tokens/token-type.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Variable font](variable-font.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To save a weight: will it mean the same in every font? (6)</summary>
+
+* [Composite token](../../design-terms/design-tokens/composite-token.md): a token with several values. One for typography holds a weight beside the font family, so check that this family has that weight
+* [CSS](../css.md): the code that styles web pages. When a family does not have the weight that the code asks for, the browser uses a nearby one
+* [Design system](../../design-terms/design-system.md): keep a list of the weights that each of its fonts really has, so nobody designs with one that is missing
+* [Design token](../../design-terms/design-token.md): a design decision with a name. Save a number in it, because the names of weights change from family to family
+* [Scale](../../design-terms/design-tokens/scale.md): steps in an order. Four steps of weight can shrink to two in a font that has only regular and bold
+* [Text style](../../design-terms/design-systems/text-style.md): saves the weight with the font, the size and the line height. When the font changes, check that the new one has that weight
+
+</details>
+
+<details>
+
+<summary>To check a font before you use a weight: does the font have it? (3)</summary>
+
+* [Faux bold](faux-bold.md): bold that software imitates when a family has no bold font. To spot it, compare one large word with the same word in a real bold
+* [Typeface](typeface.md): the design that a font carries. One may come in nine weights and another in one, so look at the family before you plan with it
+* [Variable font](variable-font.md): one file that holds a range of weights. You can use any number inside its range, and not only the hundreds
+
+</details>
+
+<details>
+
+<summary>To add a script: do the weights still work? (5)</summary>
+
+* [Character](../text-in-software/character.md): software chooses a font for each character, so a name in another script may be shown in a font with fewer weights
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Two or three scripts can share a line there, so their weights have to look even
+* [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Medium and regular can look the same in a font that has no medium, so the difference is lost
+* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. If it looks too heavy or too light beside the main font, try another fallback
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Each script is usually shown in a font of its own, so list the weights for each one
+
+</details>
+
+<details>
+
+<summary>Backlinks: 21 pages that link to Font weight</summary>
+
+**Font terms (8):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
+
+**Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md)
+
+**Design tokens (3):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token type](../../design-terms/design-tokens/token-type.md)
+
+**Design systems (3):** [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
+
+**Systems thinking (1):** [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../internationalization-and-localization/case-mapping.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-weight (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-weight)
 * Design tools: [Explore text properties (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 
-### Sources
+## Cited sources
 
 1. "specifies the weight of glyphs in the font, their degree of blackness or stroke thickness" - CSS Fonts Module Level 3, W3C Recommendation: 3.2. Font weight: the font-weight property [https://www.w3.org/TR/css-fonts-3/#font-weight-prop](https://www.w3.org/TR/css-fonts-3/#font-weight-prop)
 2. "A font family defines a set of faces that vary in weight, width or slope" - CSS Fonts Module Level 3, W3C Recommendation: 3.1. Font family: the font-family property [https://www.w3.org/TR/css-fonts-3/#font-family-prop](https://www.w3.org/TR/css-fonts-3/#font-family-prop)

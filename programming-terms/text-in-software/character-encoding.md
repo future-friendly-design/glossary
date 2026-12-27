@@ -152,7 +152,7 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (4):** [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [Tofu](../fonts/tofu.md)
+**Font terms (1):** [Tofu](../fonts/tofu.md)
 
 **Internationalization & localization terms (1):** [Internationalization (i18n)](../internationalization-and-localization/internationalization.md)
 

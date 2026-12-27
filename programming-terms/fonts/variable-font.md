@@ -15,8 +15,9 @@ related:
   - typeface
   - font
   - font-subsetting
+child_of: font
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -56,17 +57,56 @@ A variable font is not automatically a smaller file than a standard font. The fi
 
 ***
 
+## References
+
+**Parent:** [Font](font.md)
+
+**Also called:**
+
+* OpenType Font Variations: the name of the technology in the [OpenType specification](https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview)
+
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [Design token](../../design-terms/design-token.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Language](../../language-terms/linguistics/language.md) · [OpenType](opentype.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Variation](../../design-terms/design-systems/variation.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To decide on a variable font: what does it give that ordinary fonts do not? (4)</summary>
+
+* [Faux bold](faux-bold.md): bold that software imitates by thickening the regular shapes. The bold in a variable font comes from the type designer's own drawings
+* [Font](font.md): an ordinary one holds one weight or style. A variable font is a larger file, so it saves something only when it takes the place of several
+* [Font weight](font-weight.md): how thick the strokes are. In a variable font it can be any number inside the range, such as 550
+* [Typography](../../terms/typography.md): a variable font gives finer control over the look of text, which helps most when typography is part of what people recognize
+
+</details>
+
+<details>
+
+<summary>To set it up: what do you check in the design and in the code? (3)</summary>
+
+* [Design token](../../design-terms/design-token.md): a design decision with a name. It can hold a weight such as `550`. When the font does not have that weight, software uses a nearby one
+* [OpenType](opentype.md): the most widely used format for font files. Variable fonts were added to it later, so check that each tool you use supports them
+* [Typeface](typeface.md): the design that a font carries. The type designer decides which styles can be changed and how far, so look at the ranges before you plan with them
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Variable font</summary>
+
+**Font terms (6):** [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font weight](font-weight.md) · [OpenType](opentype.md) · [Typeface](typeface.md)
+
+**Design systems (1):** [Variation](../../design-terms/design-systems/variation.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Variable fonts (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts)
 * Design tools: [Explore text properties (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 * Foundations: [OpenType Font Variations Overview (Microsoft)](https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview)
 
-### Sources
+## Cited sources
 
 1. "OpenType Font Variations allow a font designer to incorporate multiple font faces within a font family into a single font resource" - OpenType Font Variations Overview, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview](https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview)
 2. "each font would represent one specific width/weight/style combination" - Variable fonts, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable\_fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts)
