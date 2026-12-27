@@ -118,9 +118,9 @@ A designer who needs an avatar can leave the main component alone. They add an i
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Main component</summary>
+<summary>Backlinks: 9 pages that link to Main component</summary>
 
-**Design systems (9):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Instance](instance.md) · [Parent component](parent-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Variant](variant.md)
+**Design systems (8):** [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Instance](instance.md) · [Parent component](parent-component.md) · [Slot](slot.md) · [Source of truth](../source-of-truth.md) · [Variant](variant.md)
 
 **Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
 

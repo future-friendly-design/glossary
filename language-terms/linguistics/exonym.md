@@ -106,11 +106,11 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 <details>
 
-<summary>Backlinks: 4 pages that link to Exonym</summary>
+<summary>Backlinks: 6 pages that link to Exonym</summary>
 
 **Language & linguistic terms (2):** [Autonym](autonym.md) · [Language](language.md)
 
-**Design systems (2):** [Component](../../design-terms/component.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+**Design systems (1):** [Component](../../design-terms/component.md)
 
 </details>
 

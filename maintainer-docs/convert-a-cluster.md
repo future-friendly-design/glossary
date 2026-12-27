@@ -53,11 +53,11 @@ Then run `python3 scripts/references.py --terms PAGE` on every page of the clust
 
      Then read it beside its source, its label and its neighbours:
      - **Is the limit still there?** Copy the "some", "many", "usually" or "except" of the sentence it comes from.
-     - **Does it answer its group's question?** If not, change the question or move the term.
+     - **Does it answer its group's question?** A reason that is true and answers another one was the most common finding on Typography. If it does not, change the question or move the term.
      - **Does it make a point of its own?** When two terms on a page give the same reason or advice, keep it beside the one it fits best, and say something else beside the other.
 
      Read every reason you changed once more, alone, because new words bring new mistakes.
-   - **Test two pages before you write the rest.** Build them, and do steps 6 to 9 for those two first. From step 9, run only the first command, with those two pages; you still write the Backlinks for the whole cluster at the end. Then give a fresh agent the two tasks in step 16. When it needs a term that the page does not link, add that term to a group, with a reason.
+   - **Test two pages before you write the rest.** Build them, and do steps 6 to 9 for those two first. From step 9, run only the first command, with those two pages. Before you push them, run the second one too. Run both again for the whole cluster at the end. Then give a fresh agent the two tasks in step 16. When it needs a term that the page does not link, add that term to a group, with a reason.
    - **About tokens:** one token keeps its name, and a [theme](../design-terms/theme.md) for the language gives it another value. Never write that a script needs "its own token".
 6. **Write "Also called"** from `aliases`, `tool_names`, and the old section when there is one. Each name needs a link to somebody who uses it, and you have to open that page and see the name there. A page that the entry already cites will do. A name with no such page stays in `aliases` only. A name that the Definition explains still gets its line. When two groups use one name in different ways, say so in that line and link both.
 7. **Rename and move,** although CONTRIBUTING.md tells other people to leave the older headings. `### Further reading` becomes `### Further learning`, `### Sources` becomes `## Cited sources`, and the heading `### Also called` becomes the line. The order is `***`, then `## References`, Parent, Also called, `### Related terms and mentions`, `### Further learning`, `## Cited sources`. Take out the line that links the section's landing page.
@@ -66,6 +66,7 @@ Then run `python3 scripts/references.py --terms PAGE` on every page of the clust
 ## Then the whole cluster again
 
 9. **Write the Backlinks after every page is converted,** because an old list counts as links until it is gone. Run `python3 scripts/backlinks.py PAGE PAGE ...` with every page of the cluster, then `python3 scripts/backlinks.py --all`, which writes the block again on every page that already has one, because those pages may have gained or lost a link. It writes only Backlinks blocks. Counts often go down.
+   **Do this before your first push,** because GitHub's check fails a converted page without them, and once more before the last review if `main` has moved.
 10. **Update `keywords`** if you changed `aliases`: `python3 scripts/keywords.py PAGE ...`. Set `updated` to today on each page.
 11. **Run the checks,** and do what each line says until there are 0 problems:
 
@@ -85,10 +86,10 @@ Then run `python3 scripts/references.py --terms PAGE` on every page of the clust
     When a page outside the cluster fails because yours no longer links to it, add it to a group on your page, with a reason. Do not edit the other page.
     `check_glossary.py` may say how many links have no link back yet. Leave those, because converting the other page adds them.
 12. **Prove that nothing else changed.** `python3 scripts/references.py --above origin/main PAGE PAGE ...` compares the text above the `***` with `main`, and has to say 0 problems. If you rewrote that text in an earlier step, compare with the commit that finished it. Then read the diff. On entries outside the cluster, only Backlinks blocks have changed. Inside it, only the part below the `***` and the fields named here have changed.
-13. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, and does the term's page support it? Then it asks the six questions in step 5 again, because a writer reads what they meant to say. Do this for every page: on Thai script and Diacritic, six of 53 reasons had to be corrected.
+13. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, and does the term's page support it? Then it asks the six questions in step 5 again, and reads each reason [literally](entry-templates/every-page.md#every-sentence). Do this for every page: on Thai script and Diacritic, six of 53 reasons had to be corrected.
     **Every reason that is reworded after this,** in any step, is read once by somebody new, beside the term's page. In the first cluster, the two most serious mistakes were late rewordings. The reviewer of the pull request can be that somebody for the last ones.
 14. **Update the state tables** in the [templates](entry-templates/README.md) for your kind of page.
-15. **Open the pull request.** Say in it: terms that were dropped, terms left out of a group, pages with no parent, and gaps, which are reasons that matter for a decision and that the term's own page does not say. AGENTS.md has the lines a description ends with.
+15. **Open the pull request.** Say in it: terms that were dropped, terms left out of a group, pages with no parent, and gaps, which are reasons that matter for a decision and that the term's own page does not say. End the description with the lines in [AGENTS.md](../AGENTS.md#decisions-follow-ups-and-reading-list-maintainers-and-their-agents) from the start: GitHub's check fails without "Decisions:" and "Follow-ups:", and the checks in step 11 do not read the description.
 16. **Test the finished pages, last.** Nothing is called ready for Sam before this is done and written down.
     Give a fresh agent only the glossary's files on your branch, and two tasks:
     - the section's test question in [how-the-glossary-works.md](how-the-glossary-works.md#a-test-question-for-each-section), starting from one of your pages. It names every page it opens, and the group or reason that sent it there;

@@ -145,11 +145,11 @@ Try it with one token from your own system. Look at its value and ask whether it
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Token value</summary>
+<summary>Backlinks: 15 pages that link to Token value</summary>
 
 **Design tokens (13):** [Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md)
 
-**Design systems (4):** [Breaking change](../breaking-change.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md)
+**Design systems (2):** [Design system](../design-system.md) · [Theme](../theme.md)
 
 </details>
 

@@ -24,7 +24,7 @@ child_of: variable-collection
 contrasts_with:
   - theme
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -81,22 +81,52 @@ If you think extended collections could suit your team, try this.
 
 ***
 
-### Also called
+## References
 
-Figma's help pages say extended collection, and its developer documentation says extended variable collection. You may hear people say overrides, which are the changed values inside it. Code can work in a similar way. [Primer](https://github.com/primer/primitives/blob/main/README.md), GitHub's design system, can make a new mode in its token files by listing only what changes from the main one, and it calls that overrides too.<sup>8</sup>
+**Parent:** [Variable collection](variable-collection.md)
 
-An extended collection is not a [theme](../theme.md), which is the styling decisions for a context such as a brand. It is one place in Figma to keep a theme's values.
+**Also called:**
+
+* Extended variable collection: the name in [Figma's documentation for developers](https://developers.figma.com/docs/plugins/api/VariableCollection/)
 
 ### Related terms and mentions
 
-[Brand](../design-tokens/brand.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To set up several brands: is this the right tool? (4)</summary>
+
+* [Brand](../design-tokens/brand.md): one kind of theme. Each brand can have an extended collection, so the people who work on one brand do not have to scroll past the others
+* [Design system](../design-system.md): with one shared parent, its team changes a grey once, and every brand without its own grey follows. If nearly every value is different, a separate collection may be easier to understand
+* [Mode](mode.md): one of the sets of values you can switch between. Brands can be modes in one collection too. More Figma plans have them, with a limit on how many, and everybody sees every brand
+* [Theme](../theme.md): the styling decisions for one context. An extended collection is one place in Figma to keep them, and it is not the theme
+
+</details>
+
+<details>
+
+<summary>To change values for a brand: what does an extended collection not allow? (2)</summary>
+
+* [Figma variable](../figma-variable.md): a value saved under a name. You can change its value for a brand, and you cannot add a new variable, so it has to go in the parent
+* [Scoping](scoping.md): limits where a variable shows up. You can change it only in the parent, and then it changes for every brand
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Extended collection</summary>
+
+**Design systems (6):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md)
+
+**Design tokens (1):** [Brand](../design-tokens/brand.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [ExtendedVariableCollection (Figma developer docs)](https://developers.figma.com/docs/plugins/api/ExtendedVariableCollection/)
 * Design tools: [Extend a variable collection (Figma Learn)](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
 
-### Sources
+## Cited sources
 
 1. "An extended collection is tied to its parent collection and will inherit updates made to any variables that have not been explicitly overridden." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
 2. "Education (K-12), Government, and Enterprise plans" - Extend a variable collection, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
@@ -105,4 +135,3 @@ An extended collection is not a [theme](../theme.md), which is the styling decis
 5. "Up to 10 modes per collection" and "Up to 20 modes per collection" - Figma plans and features, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/360040328273-Figma-plans-and-features](https://help.figma.com/hc/en-us/articles/360040328273-Figma-plans-and-features)
 6. "For color variables, the color value and opacity are considered a single entity when it comes to overrides in extended collections." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
 7. "Accepting the library updates will remove any previously set variable modes from your designs." - Extend a variable collection, Figma Learn [https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection](https://help.figma.com/hc/en-us/articles/36346281624471-Extend-a-variable-collection)
-8. "We added a way to create a mode by only including the changes from the main mode. We call this overrides" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)

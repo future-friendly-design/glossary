@@ -166,7 +166,7 @@ If another way suits your team, use it. What helps with any of them is that the 
 
 **Writing systems & script terms (2):** [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
 
-**Design systems (4):** [Architecture decision record](../../design-terms/architecture-decision-record.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Documentation](../../design-terms/design-systems/documentation.md)
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 </details>
 

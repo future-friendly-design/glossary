@@ -7,7 +7,7 @@ where it bites
 when it bites
 how it bites
 
-# Sam, 2026-12-26: "We should never be stating something is advice." Leave the sentence out; see "Guidance" in every-page.md.
+# Sam, 2026-12-26: "We should never be stating something is advice." Leave the sentence out; see "Every sentence" in every-page.md.
 is advice
 are advice
 is only advice

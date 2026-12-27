@@ -19,7 +19,7 @@ related:
   - component-library
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -82,22 +82,54 @@ If you have more than one platform to think about, start here.
 
 ***
 
-### Also called
+## References
 
-* **Operating system** is narrower. It is the software that runs a phone or a computer, such as iOS, Android or Windows. The web is not one.
-* **Device** is the thing in your hand. One platform can run on many devices, and a small screen is not a platform. [Breakpoint](../design-tokens/breakpoint.md) covers screen sizes.
-* **A company's platform** can mean everything it offers for other people to build on. Shopify, for example, writes about apps in "the Shopify platform".<sup>11</sup>
-* **Platform agnostic** means that something does not belong to any one platform. Design tokens are often described this way.
+**Parent:** [Design system](../design-system.md)
 
 ### Related terms and mentions
 
-[Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Style Dictionary](../design-tokens/style-dictionary.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token flattening](../design-tokens/token-flattening.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To design for more than one platform: what can change, and what stays the same? (5)</summary>
+
+* [Brand](../design-tokens/brand.md): one kind of theme. The brand's blue can be the same everywhere while the green for "it worked" is different on iOS and Android
+* [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. A phone and a tablet can run the same platform, so plan for sizes separately
+* [Theme](../theme.md): the styling decisions for one context. The platform can be that context, so the names stay the same and your team sets the values for each platform
+* [Theme dimension](../design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. The platform can be a switch of its own, so iOS can be combined with dark mode
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. The usual one is Roboto on Android and San Francisco on iOS, so decide whether your brand's typeface replaces them
+
+</details>
+
+<details>
+
+<summary>To hand a design to the people who build it: what does each platform need? (4)</summary>
+
+* [Component library](component-library.md): the collection of components a team publishes. When the web, iOS and Android each have their own code, a library for each can help a developer open only one
+* [Design token](../design-token.md): a design decision written down with a name. It belongs to no platform, so tools can turn it into the code that each one needs
+* [Figma variable](../figma-variable.md): a value saved under a name in Figma. It can show a different name for the code of the web, Android and iOS
+* [Style Dictionary](../design-tokens/style-dictionary.md): a tool that turns tokens into code. It uses the word "platform" for any set of files you ask it to make, so four platforms there may not be four kinds of device
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Platform</summary>
+
+**Design systems (3):** [Component library](component-library.md) · [Design system](../design-system.md) · [Theme](../theme.md)
+
+**Design tokens (6):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Design token](../design-token.md) · [Style Dictionary](../design-tokens/style-dictionary.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token flattening](../design-tokens/token-flattening.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Automatic platform adaptations (Flutter)](https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations)
 
-### Sources
+## Cited sources
 
 1. "On iOS, scrolling past the edge of a scrollable overscrolls with increasing resistance and snaps back." - Automatic platform adaptations, Flutter [https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations](https://docs.flutter.dev/ui/adaptive-responsive/platform-adaptations)
 2. "On Android 11 and earlier, the visual elements display a glow effect." - Animate a scroll gesture, Android Developers [https://developer.android.com/develop/ui/views/touch-and-input/gestures/scroll](https://developer.android.com/develop/ui/views/touch-and-input/gestures/scroll)
@@ -109,4 +141,3 @@ If you have more than one platform to think about, start here.
 8. "You can create one name per platform, including Web, Android, and iOS." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
 9. "A platform is a build target that tells Style Dictionary how to properly transform and format your design tokens for output to a specific platform." - Configuration, Style Dictionary [https://styledictionary.com/reference/config/](https://styledictionary.com/reference/config/)
 10. "You can have as many platforms as you need and you can name them anything, there are no restrictions." - Configuration, Style Dictionary [https://styledictionary.com/reference/config/](https://styledictionary.com/reference/config/)
-11. "Shopify apps can appear across multiple surfaces in the Shopify platform." - Polaris, Shopify developer documentation [https://shopify.dev/docs/api/polaris](https://shopify.dev/docs/api/polaris)

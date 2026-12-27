@@ -97,25 +97,91 @@ To try this in your own file, start here.
 
 ***
 
-### Also called
+## References
 
-Figma's own word is "variable". The full name here keeps it apart from three other terms.
+**Parent:** [Design system](design-system.md)
 
-| Name | How it differs |
-| --- | --- |
-| Design token | The design decision itself, which can be used in any tool. Figma says that aliasing variables lets you implement design tokens.<sup>17</sup> |
-| CSS variable | A value set in CSS, the code that styles web pages, and used in the finished product. Its formal name is custom property.<sup>18</sup> |
-| [Variant](design-systems/variant.md) | One version of a Figma [component](component.md), a part you reuse such as a button. Variants of a component are grouped together.<sup>19</sup> The two words look alike and mean different things. |
+**Also called:**
+
+* Variable: Figma's own word, as in [its guide to variables](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma). This page says "Figma variable" to keep it apart from a variable in code
 
 ### Related terms and mentions
 
-[Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Extended collection](design-systems/extended-collection.md) · [Language](../language-terms/linguistics/language.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Platform](design-systems/platform.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Syntax](design-tokens/syntax.md) · [Systems thinking](systems-thinking/systems-thinking.md) · [Text style](design-systems/text-style.md) · [Theme](theme.md) · [Token group](design-tokens/token-group.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md) · [Design systems](design-systems/)
+<details>
 
-### Further reading
+<summary>To choose where to save a value: a variable, a style or a token? (4)</summary>
+
+* [Composite token](design-tokens/composite-token.md): one token with several values that belong together. One variable cannot hold them all, so a set of text settings or a shadow can become a style, and the style can use variables
+* [Design token](design-token.md): a design decision that can be used in any tool. A Figma variable is one way to use it in Figma, and somebody, or a tool, has to keep the two the same
+* [Style](design-systems/style.md): holds several values at once, such as all the settings of a heading. A variable holds one value in each mode
+* [Variant](design-systems/variant.md): one version of a component, such as the small button. The words look alike, and a variable is a stored value
+
+</details>
+
+<details>
+
+<summary>To set up a file: how are variables organized and hidden? (5)</summary>
+
+* [Alias token](design-tokens/alias-token.md): takes its value from another token. In Figma, a variable can point to another variable of the same type, and Figma calls that aliasing
+* [Extended collection](design-systems/extended-collection.md): a collection that follows a parent and changes only some values. A brand can have one of its own, on the Figma plans that include it
+* [Mode](design-systems/mode.md): one of the sets of values you can switch between. A variable holds one value for each mode, and modes are only on some Figma plans
+* [Scoping](design-systems/scoping.md): limits where a variable shows up. Designers can then see the few they are meant to pick, and not every blue in the file
+* [Variable collection](design-systems/variable-collection.md): a group of related variables. Every variable is in one, and all the variables in it switch together
+
+</details>
+
+<details>
+
+<summary>To switch a design: what can change with one click? (5)</summary>
+
+* [Brand](design-tokens/brand.md): one kind of theme. The same variable can hold a purple for one brand and a green for the next
+* [Component](component.md): a reusable piece of an interface. When its colours are variables with a value for each mode, you can switch the mode of the frame around it and leave the component alone
+* [Language](../language-terms/linguistics/language.md): a variable can hold text, so one design can switch from English labels to French ones
+* [Theme](theme.md): the styling decisions for one context, such as dark mode. If you want to switch between themes in Figma, you need variables
+* [Typeface](../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. A variable can hold its name, so the typeface can change with the brand or the language
+
+</details>
+
+<details>
+
+<summary>To type in a number: what will Figma do with it? (2)</summary>
+
+* [Letter spacing](typography/letter-spacing.md): the space between the characters in a text. Figma reads a number variable there as pixels and not as a percentage, so a value meant as a percentage comes out wrong
+* [Text style](design-systems/text-style.md): a saved set of text settings. A number you type there stays the same in every mode, and a variable can change
+
+</details>
+
+<details>
+
+<summary>To hand the file to a developer: will the names match the code? (1)</summary>
+
+* [CSS](../programming-terms/css.md): the code that styles web pages. A CSS variable can have the same name and value, and a change in Figma does not reach it by itself
+
+</details>
+
+<details>
+
+<summary>Backlinks: 25 pages that link to Figma variable</summary>
+
+**Design systems (12):** [Component](component.md) · [Component library](design-systems/component-library.md) · [Extended collection](design-systems/extended-collection.md) · [Mode](design-systems/mode.md) · [Platform](design-systems/platform.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Theme](theme.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md)
+
+**Typography (1):** [Letter spacing](typography/letter-spacing.md)
+
+**Design tokens (9):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Option token](design-tokens/option-token.md) · [Syntax](design-tokens/syntax.md) · [Token group](design-tokens/token-group.md)
+
+**Systems thinking (1):** [Systems thinking](systems-thinking/systems-thinking.md)
+
+**Programming Terms (1):** [CSS](../programming-terms/css.md)
+
+**Font terms (1):** [Typeface](../programming-terms/fonts/typeface.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Overview of variables, collections, and modes (Figma Learn)](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
 
-### Sources
+## Cited sources
 
 1. "There are six types of variables." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
 2. "Solid fills, with optional opacity" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
@@ -133,6 +199,3 @@ Figma's own word is "variable". The full name here keeps it apart from three oth
 14. "If you want to create different contexts for your design elements (such as light and dark modes) you will need to use variables and variable modes." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
 15. "Professional, Education, Organization, Government, and Enterprise plans" - Modes for variables, Figma Learn (read 25 December 2026) [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 16. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-17. "Also called, "aliasing," this gives you the ability to implement design tokens." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-18. "Custom properties (sometimes referred to as CSS variables or cascading variables) are entities defined by CSS authors that represent specific values to be reused throughout a document." - Using CSS custom properties (variables), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)
-19. "Variants allow you to group and organize similar components into a single container." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
