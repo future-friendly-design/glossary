@@ -7,11 +7,11 @@ depth: deep
 summary: A macrolanguage is a group of closely related languages that also counts as one language for some uses, so the group is given a language code of its own.
 related:
   - language
-  - iso-639-3
+  - iso-639
   - language-family
   - dialect
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -35,7 +35,7 @@ tags:
 
 A macrolanguage is a group of closely related languages that also counts as one language for some uses, so the group is given a language code of its own.<sup>1</sup>
 
-For example, Arabic is a macrolanguage with the code `ara`. Egyptian Arabic (`arz`), Moroccan Arabic (`ary`) and Standard Arabic (`arb`) are three of the languages in it, and each one has its own code too.<sup>2</sup> The term and these codes come from [ISO 639-3](iso-639-3.md), a standard list of codes for the world's [languages](language.md).
+For example, Arabic is a macrolanguage with the code `ara`. Egyptian Arabic (`arz`), Moroccan Arabic (`ary`) and Standard Arabic (`arb`) are three of the languages in it, and each one has its own code too.<sup>2</sup> The term and these codes come from [ISO 639-3](iso-639.md), a standard list of codes for the world's [languages](language.md).
 
 A macrolanguage sits between a single language and a [language family](language-family.md). A family is based only on shared history. In a macrolanguage, the languages must also be very close, and there must be some situation where they are treated as one.<sup>3</sup> A [dialect](dialect.md) is different again, because it is a variety of one language.
 
@@ -97,7 +97,7 @@ First ask which language the content is in, and whether it is written or spoken.
 <summary>To label it in code: the code of the group or the code of one language? (4)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It replaces some codes for one language with the code of the group. For Eastern Canadian Inuktitut, `ike` becomes `iu`, so check what your software does
-* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. Its "Scope" column says whether a code stands for one language or for a macrolanguage
+* [ISO 639](iso-639.md): the standard for language codes. In the list of its three-letter set, ISO 639-3, the "Scope" column says whether a code stands for one language or for a macrolanguage
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a text. The code for one language is often better, but keep the code of the group for some, such as `zh` for Mandarin text and `ar` for Standard Arabic text
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place. It can start with a broad code, so check which language its data describes
 
@@ -119,7 +119,7 @@ First ask which language the content is in, and whether it is written or spoken.
 
 <summary>Backlinks: 7 pages that link to Macrolanguage</summary>
 
-**Language & linguistic terms (5):** [Dialect](dialect.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md)
+**Language & linguistic terms (5):** [Dialect](dialect.md) · [ISO 639](iso-639.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md)
 
 **Writing systems & script terms (2):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
 

@@ -15,7 +15,7 @@ related:
   - autonym
   - orthography
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -60,7 +60,7 @@ When a product offers a second dialect, the first thing to change is the text. S
 
 People also search in the words of their own dialect, so search has to know the words of each dialect the product serves.
 
-Not every dialect has a code to label it with. [ISO 639-3](iso-639-3.md), a standard list of language codes, gives none to a dialect, because the code for a language covers its dialects.<sup>12</sup> Cantonese, which many people call a dialect, counts as a language in that list, so it has the code `yue`.<sup>13</sup> A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code that labels a text with its language, can add a region, as in `en-GB`. It can also name some dialects, as in `en-scouse` for the English of Liverpool.<sup>14</sup>
+Not every dialect has a code to label it with. [ISO 639-3](iso-639.md), a standard list of language codes, gives none to a dialect, because the code for a language covers its dialects.<sup>12</sup> Cantonese, which many people call a dialect, counts as a language in that list, so it has the code `yue`.<sup>13</sup> A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the code that labels a text with its language, can add a region, as in `en-GB`. It can also name some dialects, as in `en-scouse` for the English of Liverpool.<sup>14</sup>
 
 Speech changes with the dialect as well, so speech-to-text, software that turns speech into writing, can work well for one dialect and badly for another. A 2020 study tested five such systems on recorded interviews in the United States. They made about 35 errors in every 100 words for the 73 Black speakers, and about 19 for the 42 white speakers.<sup>15</sup> The Black speakers used African American Vernacular English to varying degrees, and the researchers suggest that the systems had trouble with its sounds more than its words or grammar.<sup>16</sup> Sounds that tell words apart are called [phonemes](phoneme.md).
 
@@ -131,7 +131,7 @@ If another way suits your team, use it. What helps with any of them is that the 
 <summary>To label a dialect in code: is there a code for it? (4)</summary>
 
 * [Glottolog](glottolog.md): a free catalogue that gives many dialects an ID of their own. Store that ID in a separate field, because it cannot be used as a language tag
-* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. It has none for a dialect, because the code of a language covers its dialects
+* [ISO 639](iso-639.md): the standard for language codes. Its three-letter set, ISO 639-3, has none for a dialect, because the code of a language covers its dialects
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. It can add a region, as in `en-GB`, and it can name a few dialects, as in `en-scouse` for Liverpool
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, such as `en-CA`. Add one when readers there expect their own spelling, dates and prices
 
@@ -162,7 +162,7 @@ If another way suits your team, use it. What helps with any of them is that the 
 
 <summary>Backlinks: 9 pages that link to Dialect</summary>
 
-**Language & linguistic terms (7):** [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md)
+**Language & linguistic terms (7):** [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md)
 
 **Writing systems & script terms (2):** [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
 
