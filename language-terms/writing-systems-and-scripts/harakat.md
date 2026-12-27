@@ -80,11 +80,9 @@ For the Arabic language, the Arabic script is an [abjad](abjad.md): it writes co
 
 <details>
 
-<summary>Backlinks: 3 pages that link to Harakat</summary>
+<summary>Backlinks: 2 pages that link to Harakat</summary>
 
 **Writing systems & script terms (2):** [Arabic script](arabic-script.md) · [Mark](mark.md)
-
-**Font terms (1):** [GPOS](../../programming-terms/fonts/gpos.md)
 
 </details>
 

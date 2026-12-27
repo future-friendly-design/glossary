@@ -116,7 +116,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Grapheme cluster</summary>
+<summary>Backlinks: 18 pages that link to Grapheme cluster</summary>
 
 **Text encoding & character terms (13):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme](grapheme.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md)
 
@@ -124,7 +124,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 **Internationalization & localization terms (1):** [Truncation](../internationalization-and-localization/truncation.md)
 
-**Text shaping & layout terms (1):** [Reordering](../text-shaping-and-layout/reordering.md)
+**Text shaping & layout terms (2):** [Reordering](../text-shaping-and-layout/reordering.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 

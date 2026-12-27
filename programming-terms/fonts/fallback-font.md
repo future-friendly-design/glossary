@@ -47,7 +47,7 @@ Look closely at a line of text that mixes two [scripts](../../language-terms/wri
 
 This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, the browser found no font with Ethiopic glyphs on your device.
 
-The software goes through the text one character at a time, and for each character it works down these steps until one of them succeeds.<sup>3</sup> A letter and the marks stored after it are kept together when one font has them all.<sup>4</sup>
+The software goes through the text one character at a time, and for each character it works down these steps until one of them succeeds.<sup>3</sup> A character and the marks stored after it are kept together when one font has them all.<sup>4</sup>
 
 | Step | What the software tries                                                | Who chose the result                                                                        |
 | ---- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -132,7 +132,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 <details>
 
-<summary>Backlinks: 42 pages that link to Fallback font</summary>
+<summary>Backlinks: 43 pages that link to Fallback font</summary>
 
 **Font terms (11):** [Ascent and descent](ascent-and-descent.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
@@ -143,6 +143,8 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 **Typography (3):** [Kerning](../../design-terms/typography/kerning.md) · [Line height](../../design-terms/typography/line-height.md) · [x-height](../../design-terms/typography/x-height.md)
 
 **Programming Terms (1):** [CSS](../css.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
 </details>
 
