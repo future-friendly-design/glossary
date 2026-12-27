@@ -30,17 +30,17 @@ tags:
 
 A glyph is the specific visual shape a [font](font.md) holds for a [character](../text-in-software/character.md).<sup>1</sup>
 
-A glyph is one of the parts of a font, the file that holds the shapes software uses to show text.<sup>2</sup>
+A font is a file that holds these shapes, with a list that matches characters to them.<sup>2</sup>
 
 For example, the character `a` is one unit of text, but its glyph looks quite different in a serif [typeface](typeface.md), one with small finishing strokes, than in a sans-serif, one without them.
 
 ### Why it matters in design systems
 
-This is the line between what text is and what text looks like. The character is the abstract unit a system stores; the glyph is the shape one font holds for it. Swap the font and every glyph on the page changes while the text itself stays identical, which is why a font change can never fix a spelling and a spelling change can never fix a rendering problem.
+This is the line between what text is and what text looks like. The character is the abstract unit a system stores; the glyph is the shape one font holds for it. Swap the font and every glyph from that font changes while the text itself stays identical, which is why changing the font does not correct a spelling, and correcting a spelling does not give the font a glyph it is missing.
 
-The mapping between the two is not one to one in either direction. [Unicode](../text-in-software/unicode.md), the standard that aims to give every character a number, says that a single glyph may correspond to one character or to several, and that a single character may produce multiple glyphs.<sup>3</sup> The software picks them while it lays out the text.<sup>4</sup> The part that does the picking is called a [shaping engine](../text-shaping-and-layout/shaping-engine.md). Several characters collapsing into one glyph is what a [ligature](ligature.md) is. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) a single letter is shown with a different glyph depending on which letters sit beside it, the behaviour covered under [joining](../../language-terms/writing-systems-and-scripts/joining.md), so one character may correspond to four glyphs in the same font.<sup>5</sup>
+The mapping between the two is not one to one in either direction. [Unicode](../text-in-software/unicode.md), the standard that aims to give every character a number, says that a single glyph may correspond to one character or to several, and that a single character may produce multiple glyphs.<sup>3</sup> The software picks them while it lays out the text.<sup>4</sup> The part that does the picking is called a [shaping engine](../text-shaping-and-layout/shaping-engine.md). Several characters collapsing into one glyph is what a [ligature](ligature.md) is. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) a single letter is shown with a different glyph depending on which letters sit beside it, the behaviour covered under [joining](../../language-terms/writing-systems-and-scripts/joining.md), so one character may correspond to four glyphs in the same font,<sup>5</sup> or more in some styles.<sup>6</sup>
 
-That has a practical consequence for a [design system](../../design-terms/design-system.md). Counting characters tells you nothing about what will be shown. Whether text shows correctly depends on whether the font has the glyphs it needs, which is its [font coverage](font-coverage.md), and on whether the software picks and places them properly, which is [text shaping](../text-shaping-and-layout/text-shaping.md). When no available font has a glyph for a character, software shows an empty box called [tofu](tofu.md). Both conditions have to hold, and neither is visible in the text itself, so both have to be tested by rendering real content in the real tools rather than inspected in a string.
+So pay attention to glyphs when a [design system](../../design-terms/design-system.md) changes its font or adds a language. The stored text can be right, and the font may still not have the glyphs for it. Counting characters does not tell you what will be shown. Whether text shows correctly depends on whether the font has the glyphs it needs, which is its [font coverage](font-coverage.md), and on whether the software picks and places them properly, which is [text shaping](../text-shaping-and-layout/text-shaping.md). When no available font has a glyph for a character, software shows an empty box called [tofu](tofu.md). Coverage and shaping both have to be right, and neither is visible in the text itself, so both have to be tested by rendering real content in the real tools rather than inspected in a string.
 
 ***
 
@@ -67,10 +67,10 @@ That has a practical consequence for a [design system](../../design-terms/design
 <summary>To find out why text looks wrong: is a glyph missing, or is it the wrong one? (6)</summary>
 
 * [Design system](../../design-terms/design-system.md): has to be tested with real text in the tools the team uses, because the stored text does not show whether a glyph is missing
-* [Fallback font](fallback-font.md): the font software uses when the main one has no glyph for a character, so one symbol can look different from the rest
+* [Fallback font](fallback-font.md): the font software uses when the main one has no glyph for a character, so one character can look different from the rest
 * [Font coverage](font-coverage.md): the characters a font has glyphs for. Check it before you choose a font, because every font lacks some
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that picks the glyphs. When the font has the glyph you expect and another one appears, look at this software and at the instructions in the font
-* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks the glyphs and places them. A tool that skips it can show every symbol and still break the word
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks the glyphs and places them. A tool that skips it can leave out no character and still break the word
 * [Tofu](tofu.md): the empty box people see when no available font has a glyph for a character
 
 </details>
@@ -79,7 +79,7 @@ That has a practical consequence for a [design system](../../design-terms/design
 
 <summary>To count glyphs: why is it not one for each character? (6)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): one letter can have up to four glyphs, so a font with one shape for each letter is not enough
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): one letter can have up to four basic forms, and more in some styles, so a font with one shape for each letter is not enough
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that merge, as in Devanagari. The merged shape can be one glyph for all of them
 * [GSUB](gsub.md): the part of a font that lists which glyphs to swap, for example two glyphs for one merged glyph
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. Some connect only to the letter before them and need two glyphs, and others need four
@@ -90,7 +90,7 @@ That has a practical consequence for a [design system](../../design-terms/design
 
 <details>
 
-<summary>To use another design of a symbol, such as a digit: does the font have the glyphs? (4)</summary>
+<summary>To use another design of a letter or digit: does the font have the glyphs? (4)</summary>
 
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. Each one is a set of glyphs for the same ten digits
 * [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. If the glyphs for 0 and O look alike, look for a zero with a line through it
@@ -130,3 +130,4 @@ That has a practical consequence for a [design system](../../design-terms/design
 3. "Various relationships may exist between character and glyph: a single glyph may correspond to a single character or to a number of characters, or multiple glyphs may result from a single character" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 4. "In displaying Unicode character data, one or more glyphs may be selected to depict a particular character. These glyphs are selected by a rendering engine during composition and layout processing" - Unicode Glossary: Glyph [https://www.unicode.org/glossary/#glyph](https://www.unicode.org/glossary/#glyph)
 5. "Arabic letters are displayed with different glyphs, depending on their position in a word; the glyphs in Figure 2-2 show independent, final, initial, and medial forms" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
+6. "The letter پ (“P” sound) in initial position (circled and in red) taking different shapes based on the next letter" - Why are there so few digital Nasta’liq Urdu fonts?, Google Fonts Blog [https://fonts.googleblog.com/2023/03/why-are-there-so-few-digital-nastaliq.html](https://fonts.googleblog.com/2023/03/why-are-there-so-few-digital-nastaliq.html)
