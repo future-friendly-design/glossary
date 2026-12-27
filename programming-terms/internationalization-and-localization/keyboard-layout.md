@@ -11,8 +11,9 @@ related:
   - input-method-editor
   - internationalization
   - locale
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -63,16 +64,59 @@ The larger problem is whether a layout exists at all. For most of the world's la
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [CLDR](cldr.md) · [Design system](../../design-terms/design-system.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Font](../fonts/font.md) · [Input method editor (IME)](input-method-editor.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SILICON](../../language-terms/linguistics/silicon.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Unicode](../text-in-software/unicode.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To choose a shortcut or test a field: what does each key do? (3)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. The key marked `2` in the United States gives `é` on a French layout, so a shortcut on `2` needs Shift there
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Some layouts have a key that types no finished character until the next key, so a field should not show an error at that key
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Several layouts can be in use for one language, so its name does not tell you where the keys are
+
+</details>
+
+<details>
+
+<summary>To support a language fully: can people type it, and not only read it? (6)</summary>
+
+* [CLDR](cldr.md): a shared collection of data about languages. Its format for describing layouts does not cover input method editors, so look for those separately for Chinese or Japanese
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. When you add a language to it, ask people who write that language how they type today, and test every text field that way
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. With the right one people can read their language in your product, and may still have no way to type it
+* [Input method editor (IME)](input-method-editor.md): software that offers a list of characters to choose from. Some languages need one, because the keys do not offer every character that people want to write
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. The keyboard on a phone can also hide some of them behind a long press, so test how people reach each one
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. A script can be in it for many years before people have a keyboard for that script
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Keyboard layout</summary>
+
+**Internationalization & localization terms (3):** [Input method editor (IME)](input-method-editor.md) · [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md)
+
+**Writing systems & script terms (4):** [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (3):** [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Language](../../language-terms/linguistics/language.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Font terms (1):** [Font](../fonts/font.md)
+
+**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [KeyboardEvent: code property (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code)
 * Foundations: [CLDR Keyboard Working Group (Unicode)](https://cldr.unicode.org/index/keyboard-workgroup)
 
-### Sources
+## Cited sources
 
 1. Key map: "The basic mapping between hardware or on-screen positions and the output characters for each set of modifier combinations associated with a particular layout" - Unicode Technical Standard #35, version 48.2, Unicode Locale Data Markup Language (LDML) Part 7: Keyboards, Definitions [https://www.unicode.org/reports/tr35/tr35-78/tr35-keyboards.html](https://www.unicode.org/reports/tr35/tr35-78/tr35-keyboards.html)
 2. "nor that keyboards are the same all over the world" - Internationalization Best Practices for Spec Developers, W3C Group Note, Text input [https://www.w3.org/TR/international-specs/#char\_keystroke](https://www.w3.org/TR/international-specs/#char_keystroke)
