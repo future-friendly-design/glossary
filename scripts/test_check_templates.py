@@ -75,10 +75,12 @@ class Templates(unittest.TestCase):
     def test_wording(self):
         words = c.read_words(c.read(c.WORDS))
         def said(text):
-            return "\n".join(c.wording({"x.md": f"---\nterm: X\n---\n\n{text}\n\n### Sources\n\n1. \"where it bites\"\n"}, words))
+            return "\n".join(c.wording({"x.md": f"---\nterm: X\n---\n\n{text}\n\n### Sources\n\n1. \"where it bites\", \"this is advice\"\n"}, words))
         self.assertIn('says "Where it bites"', said("Where it\nbites is here."))
         self.assertIn("gotchas", said("Two gotchas."))
-        for fine in ("A dog bites.", "`where it bites`", "The trapdoor is quiet.", "[a page](the trap.md)"):
+        self.assertIn("is advice", said("This table is advice, not a requirement."))
+        self.assertIn("are advice", said("The WCAG row is a requirement. The other rows are advice."))
+        for fine in ("WCAG 2.2 requires this at Level A.", "Her advice is short.", "A dog bites.", "`where it bites`", "The trapdoor is quiet.", "[a page](the trap.md)"):
             self.assertEqual(said(fine), "", fine)
 
 

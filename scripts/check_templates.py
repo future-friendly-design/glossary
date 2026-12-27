@@ -114,7 +114,7 @@ def wording(texts, words):
         body = without_code(re.split(r"^(?:### Sources|## Cited sources)\b", body, maxsplit=1, flags=re.M)[0])
         body = re.sub(r"\]\([^)]*\)", "]", body)
         for m in sorted((m for w in words for m in w.finditer(body)), key=lambda m: m.start()):
-            yield f"{path} says \"{' '.join(m[0].split())}\", which {WORDS} asks us to avoid. Say what happens in plain words"
+            yield f"{path} says \"{' '.join(m[0].split())}\", which {WORDS} asks us to avoid. Leave it out, or say what happens in plain words"
 
 
 def read(path):

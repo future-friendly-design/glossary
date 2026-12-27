@@ -7,7 +7,11 @@ where it bites
 when it bites
 how it bites
 
-# Close to it, and added by Claude. One of these can be right in a sentence.
+# Sam, 2026-12-26: "We should never be stating something is advice." Leave the sentence out; see "Guidance" in every-page.md.
+is advice
+are advice
+
+# Close to "where it bites", and added by Claude. One of these can be right in a sentence.
 the trap
 quietly
 tempting shortcut

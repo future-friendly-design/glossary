@@ -47,6 +47,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 - In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
 - Try the first row's advice literally on an odd case. A draft for Autonym gave `English (English)`.
 - "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
+- **No sentence says that something is advice,** here or anywhere else on a page. Sam: "We should never be stating something is advice." A real requirement is named in its own row or sentence, with the standard and the level, as on [Language](../../language-terms/linguistics/language.md): "The accessibility standard WCAG 2.2 requires this at Level A." See [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md).
 - To test it, cover the page's title. Can a reader say which term it is about, and which row matters most?
 
 ## Definition
@@ -97,7 +98,7 @@ Two kinds of page do this in their own way. A term that is mostly about words ha
 ### Choose the form
 
 - **Running text** when one part leads to the next, usually with one step in each paragraph.
-- **A table** when many parts sit side by side, or when the section gets long. A sentence above it says when to pay attention, and each row says what changes what.
+- **A table** when many parts sit side by side, or when the section gets long. A sentence above it says when to pay attention, and each row says what changes what. The table is enough: do not add a paragraph after it to make a chain. If a step is missing, put it in its row. See [Tables](#tables).
 - **Not bullets with one effect in each,** because they lose the links between the parts.
 - **`#### Examples`** at the end of the section, usually only when a second case changes the answer. On Script, Serbian keeps the layout and Punjabi changes it.
 
@@ -136,6 +137,7 @@ It is worth keeping where there is a real one, because agents in earlier tests r
 - A table of scripts or languages "that do X" opens with a line that says the glossary does not cover every one, and to select a linked term to read more. That line has no source number.
 - Check each row against a source of its own, never by family.
 - Add rows and links as pages are written.
+- What a reader needs goes before the table. Text after it is only for something new, as on Line height, and never goes over the same ground again. Sam said this about two tables on Language, and using it on every page is Claude's proposal ([record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)).
 
 ## Length
 
@@ -264,7 +266,7 @@ The text on the pages in Writing systems & scripts is Sam's own writing. Agents 
 | | |
 | --- | --- |
 | State | Settled. Pages are being converted to the References layout one cluster at a time |
-| Last changed | 2026-12-26: "Why it matters" shows how a change travels, and guidance names its term, because separate bullets had lost the connections. Earlier the same day: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks. Those groups were always visible, and no page has them any more |
+| Last changed | 2026-12-26: no sentence says that something is advice, and text after a table does not repeat it, because both got in Sam's way on Language. Earlier the same day: "Why it matters" shows how a change travels, and guidance names its term, because separate bullets had lost the connections. Earlier the same day: the References layout, because a list of terms did not say how they are connected. Earlier the same day: groups with a goal and a question, and closed Backlinks. Those groups were always visible, and no page has them any more |
 | Converted | To list the converted pages: `git grep -l "^## References" -- '*-terms/*.md' 'terms/*.md'` |
 | "Why it matters" in this shape | The pages to copy have it. Each other page changes when its cluster is reviewed. Writing systems & scripts is Sam's own text, so those pages stay as they are |
 | Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
