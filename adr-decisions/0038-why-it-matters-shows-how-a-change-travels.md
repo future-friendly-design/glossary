@@ -39,5 +39,8 @@ Sam has said "its just the mental model that we need to apply across all the clu
 
 **Added 2026-12-26, tables:** when the section is a table, the table is enough, and no paragraph is added after it to make a chain (Claude's proposal, after Sam's note on Language; see [0039](0039-a-page-does-not-say-that-something-is-advice.md)).
 
+**Added 2026-12-26, after 20 more pages were written this way (Claude's proposals):** a fourth kind of term, one made of requirements, where the section follows what fails when one part is missing.
+Every "so" is checked by itself, because reviewers found more wrong links between facts than wrong facts.
+
 ### Documented in:
 `maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems" and "Guidance"); `CONTRIBUTING.md` ("Entry format"); `language-terms/linguistics/autonym.md`.
