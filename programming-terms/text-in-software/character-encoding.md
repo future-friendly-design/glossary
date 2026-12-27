@@ -44,9 +44,11 @@ A character encoding is the agreed way of turning [characters](character.md) int
 
 ### Why it matters in design systems
 
+Every label in a [design system](../../design-terms/design-system.md), and every name saved from its forms, is stored with a character encoding. An older one, in any tool or database, can limit whose names the product can save.
+
 Somebody types their name, नमन, into a form, and the next page shows `???`. Some of the software behind the form was using a character encoding that cannot store these characters, so it saved a plain `?` for each one.<sup>2</sup> The name is then gone from what was saved, and correcting the encoding afterwards does not bring it back.
 
-The form field is not broken, and a name such as Anna usually goes through it without a problem, so the team may not notice. In its [design system](../../design-terms/design-system.md), a team can say that every tool and every database uses a character encoding that can store the names of all its users, and test each form with नमन as well as Anna.
+The form field is not broken, and a name such as Anna usually goes through, so the team may not notice. In its design system, a team can say that every tool and database uses a character encoding that can store the names of all its users, and test each form with नमन as well as Anna.
 
 The reason is in how a computer stores text. A computer can only store numbers. Not letters, not shapes, only numbers. So to save the word "cat", something has to turn `c`, `a`, and `t` into numbers, and turn those numbers back into letters when the file is opened again.
 
