@@ -106,15 +106,13 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Full-width</summary>
+<summary>Backlinks: 5 pages that link to Full-width</summary>
 
 **Text encoding & character terms (1):** [Normalization](normalization.md)
 
 **Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md)
 
 **Typography (1):** [Figure styles](../../design-terms/typography/figure-styles.md)
-
-**Font terms (2):** [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md)
 
 </details>
 

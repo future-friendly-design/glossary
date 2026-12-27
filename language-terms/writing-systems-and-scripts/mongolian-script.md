@@ -189,7 +189,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Mongolian script (traditional)</summary>
+<summary>Backlinks: 7 pages that link to Mongolian script (traditional)</summary>
 
 **Writing systems & script terms (4):** [Alphabet](alphabet.md) · [Joining](joining.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -197,11 +197,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (1):** [Tracking](../../design-terms/typography/tracking.md)
 
-**Font terms (2):** [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
-
 **Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
-
-**Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
 </details>
 

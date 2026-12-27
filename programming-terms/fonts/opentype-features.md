@@ -15,8 +15,9 @@ related:
   - gsub
   - gpos
   - ligature
+child_of: opentype
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,9 +43,9 @@ tags:
 
 OpenType features are named groups of instructions inside a font file, each one telling software how to swap or place the font's glyphs for one purpose.<sup>1</sup>
 
-OpenType features are one of the parts of a [font](font.md), the file that holds the shapes software uses to show text.<sup>2</sup>
+OpenType features are one of the parts of a [font](font.md)<sup>2</sup> in the [OpenType](opentype.md) format, the most widely used one.<sup>3</sup> A font is the file that holds the shapes software uses to show text.
 
-A [glyph](glyph.md) is the shape a font holds for a [character](../text-in-software/character.md). [OpenType](opentype.md) is the most widely used font format.<sup>3</sup> Each feature has a short name of four characters, called a tag, such as `liga` or `smcp`.<sup>4</sup> Some features are needed for a [script](../../language-terms/writing-systems-and-scripts/script.md) to be written correctly, and others are style choices left to the designer.<sup>5</sup>
+A [glyph](glyph.md) is the shape a font holds for a [character](../text-in-software/character.md). Each feature has a short name of four characters, called a tag, such as `liga` or `smcp`.<sup>4</sup> Some features are needed for text in a [script](../../language-terms/writing-systems-and-scripts/script.md) to be shown correctly, and others are style choices left to the designer.<sup>5</sup>
 
 ### Why it matters in design systems
 
@@ -54,25 +55,25 @@ Some of them are extras. Others are the reason a word in [Arabic](../../language
 
 | Kind of feature      | Example                                                                                                                                    | Tag                    | Who switches it on                                                             |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------- | ------------------------------------------------------------------------------ |
-| Required by a script | The Arabic letters kāf ك, tāʾ ت and bāʾ ب take their connected forms in the word كتب                                                       | `init`, `medi`, `fina` | The software, every time. Tools are advised not to offer a switch.<sup>6</sup> |
-| Required by a script | The Devanagari letters for "ka" and "ssa", with the vowel-removing [mark](../../language-terms/writing-systems-and-scripts/mark.md) between them, merge into क्ष                                       | `akhn`                 | The software, every time. Tools are advised not to offer a switch.<sup>7</sup> |
+| Required by a script | The Arabic letters kāf ك, tāʾ ت and bāʾ ب take their connected forms in the word كتب                                                       | `init`, `medi`, `fina` | The software. Tools are advised not to offer a switch.<sup>6</sup> |
+| Required by a script | The Devanagari letters for "ka" and "ssa", with the vowel-removing [mark](../../language-terms/writing-systems-and-scripts/mark.md) between them, merge into क्ष                                       | `akhn`                 | The software. Tools are advised not to offer a switch.<sup>7</sup> |
 | On to begin with     | `f` and `i` are shown as one "fi" glyph, a standard [ligature](ligature.md)                                                                | `liga`                 | The software, but you can switch it off.<sup>8</sup>                           |
-| On to begin with     | [Kerning](../../design-terms/typography/kerning.md), where the gap between two particular letters is adjusted, so "T" and "o" sit closer in "To" | `kern`                 | The software, in most horizontal text, and you can switch it off.<sup>9</sup>  |
+| On to begin with     | [Kerning](../../design-terms/typography/kerning.md), where the gap between two particular glyphs is adjusted, so "T" and "o" sit closer in "To" | `kern`                 | The software, in most horizontal text, and you can switch it off.<sup>9</sup>  |
 | Optional             | [Small caps](../../design-terms/typography/small-caps.md), where lowercase letters are shown as small capital letters                            | `smcp`                 | You. It starts off.<sup>10</sup>                                                |
 | Optional             | [Tabular figures](../../design-terms/typography/figure-styles.md), where every digit takes the same width, so numbers line up in a column                                                          | `tnum`                 | You. It starts off.<sup>11</sup>                                                |
-| Optional             | Stylistic sets, which are groups of alternative letter designs the font maker has drawn                                                              | `ss01` to `ss20`       | You. They start off.<sup>12</sup>                                              |
+| Optional             | Stylistic sets, which are groups of alternative glyphs the type designer has drawn                                                              | `ss01` to `ss20`       | You. They start off.<sup>12</sup>                                              |
 
 A feature is only an instruction. The font holds it, and the software that picks and places the glyphs decides when to follow it.<sup>13</sup> For the required kind, that decision takes knowledge the font does not have. Nothing in the Arabic `init` feature says where a word begins, so the software has to work that out and then apply the feature to the right letter.<sup>14</sup> This software is called a [shaping engine](../text-shaping-and-layout/shaping-engine.md), and it is built into browsers, operating systems and design tools.
 
-Inside the font, a feature points to instructions kept in two places. [GSUB](gsub.md) lists the glyphs to swap, and [GPOS](gpos.md) lists where to place them.<sup>15</sup> Those two entries explain how the swapping and placing work.
+Inside the font, a feature points to instructions kept in one or both of two places. [GSUB](gsub.md) lists the glyphs to swap, and [GPOS](gpos.md) lists where to place them.<sup>15</sup> Those two entries explain how the swapping and placing work.
 
-Designers meet features in two places. In a design tool they are the switches described above. In Figma, they are on the Details tab of the Type menu, and a feature the font does not have is greyed out.<sup>16</sup> On the web they are set in CSS, the code that styles web pages, and CSS offers two routes. One is a set of settings with plain names, such as `font-variant-numeric: tabular-nums` for tabular figures.<sup>17</sup> The other is `font-feature-settings`, which takes raw tags like `"tnum"` and is meant for the rare feature that has no plain-named setting.<sup>18</sup>
+Designers meet features in two places. In a design tool they are the switches described above. In Figma, they are on the Details tab of the Type menu, and a feature the font does not have is greyed out.<sup>16</sup> On the web they are set in [CSS](../css.md), the code that styles web pages, and CSS offers two routes. One is a set of settings with plain names, such as `font-variant-numeric: tabular-nums` for tabular figures.<sup>17</sup> The other is `font-feature-settings`, which takes raw tags like `"tnum"` and is meant for the rare feature that has no plain-named setting.<sup>18</sup>
 
-Whichever route you use, a feature can only do something if the font has it. Ask for tabular figures from a font without them and the web shows the text as if you had not asked. No error appears.<sup>19</sup> Small caps are one exception. When the font has none, a browser makes its own by shrinking capital letters.<sup>20</sup> That matters most in a product with several [languages](../../language-terms/linguistics/language.md), where each script is usually shown in a different font and each font has its own list of features.
+Whichever route you use, a feature can only do something if the font has it. Ask for tabular figures from a font without them and the web shows the text as if you had not asked. No error appears.<sup>19</sup> Small caps are one exception. When the font has none, a browser makes its own by shrinking capital letters.<sup>20</sup> A missing feature matters most in a product with several [languages](../../language-terms/linguistics/language.md), where each script is usually shown in a different font and each font has its own list of features. So prices that line up in one language may not line up in the next, and a team has to check the feature in every font it chooses.
 
 ### Common mistake
 
-Treating every feature as a style choice. A guideline that says "OpenType features: off", or a piece of software that skips features to save time, is thinking of the optional kind. Applied to everything, the same rule takes away the connected forms of Arabic and the merged consonants of Devanagari, and the text is no longer written correctly. The web guards against this. Browsers must keep the required and on-to-begin-with features running, even when a page sets nothing.<sup>21</sup> That rule is written for browsers. Software that shows text some other way, such as a chart, a game or an export to an image, may not follow it, so test it with real words. Write the guideline by kind. Optional features are yours to choose, and required features are not on the table.
+Treating every feature as a style choice. A guideline that says "OpenType features: off", or a piece of software that skips features to save time, is thinking of the optional kind. Applied to everything, the same rule takes away the connected forms of Arabic and the merged consonants of Devanagari, and the text is no longer shown correctly. The web guards against this. Browsers must keep the required and on-to-begin-with features running, even when a page sets nothing.<sup>21</sup> That rule is written for browsers. Software that shows text some other way, such as a chart, a game or an export to an image, may not follow it, so test it with real words. Write the guideline by kind. Optional features are yours to choose, and required features are not yours to switch off.
 
 ### In practice
 
@@ -82,17 +83,92 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 
 ***
 
+## References
+
+**Parent:** [OpenType](opentype.md)
+
+**Also called:**
+
+* Font features: the name in [MDN's guide](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/OpenType_fonts) for people who build websites
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brand](../../design-terms/design-tokens/brand.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../text-in-software/character.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](font.md) · [Full-width](../text-in-software/full-width.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [GSUB](gsub.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](../../design-terms/typography/legibility.md) · [Ligature](ligature.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [OpenType](opentype.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Virama](../../language-terms/writing-systems-and-scripts/virama.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To use a feature in a design: which does what? (4)</summary>
+
+* [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. `tnum` makes every digit the same width, so prices line up in a column
+* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. The feature `kern` is usually on, but some browsers turn it off for small text
+* [Ligature](ligature.md): one glyph that stands for two or more characters. `liga` is for the standard ones, such as "fi", and you can switch it off
+* [Small caps](../../design-terms/typography/small-caps.md): small capital letters. `smcp` changes the lowercase letters, and capitals stay as they are
+
+</details>
+
+<details>
+
+<summary>To add a language: which features must stay on, and which do nothing there? (8)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters connect through features such as `init`, `medi` and `fina`. Leave those to the software, because the text is wrong without them
+* [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): it has capital and lowercase letters, so small caps can work, when the font has them
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): it has capital and lowercase letters. Check that the font has small caps for Cyrillic too, and not only for Latin
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): it needs features that merge consonants. It has no capital letters, so a small caps style does nothing
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): it has capital and lowercase letters. When the font has no small caps for Greek, a browser can imitate them
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a rule made for it, such as "features: off", breaks words in Arabic and Devanagari, so do not write one rule for every script
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Features that place marks, or that merge consonants because of a mark, have to stay on
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Some scripts need certain features to be written correctly
+
+</details>
+
+<details>
+
+<summary>To find out why a feature does nothing: where do you look? (7)</summary>
+
+* [Brand](../../design-terms/design-tokens/brand.md): a feature can work in the brand's font and be missing from the font for another script, so test both
+* [CSS](../css.md): the code that styles web pages. A new list of raw tags, such as `"tnum"`, replaces the old list, so a feature in the old one can be lost
+* [Design token](../../design-terms/design-token.md): a design decision with a name. A token can ask for a feature, and nothing warns you when the font does not have it
+* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It has features of its own, so digits may not line up there
+* [Font](font.md): the file that holds the shapes and the features. When the font does not have a feature, Figma shows its switch in grey
+* [Language](../../language-terms/linguistics/language.md): each language may be shown in another font, with another list of features. So test the tables and prices in each language
+* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that decides when to follow a feature. A tool that skips features can break Arabic text, even with a good font
+
+</details>
+
+<details>
+
+<summary>To talk to a developer: what does a feature change? (4)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. A feature changes the shape that is shown, and the stored character stays the same
+* [Glyph](glyph.md): the shape a font holds for a character. A feature swaps glyphs or moves them, and does not draw new ones
+* [GPOS](gpos.md): the part of a font that says where glyphs go. A feature such as `kern` points to instructions there
+* [GSUB](gsub.md): the part of a font that lists which glyphs to swap. A feature such as `liga` points to instructions there
+
+</details>
+
+<details>
+
+<summary>Backlinks: 39 pages that link to OpenType features</summary>
+
+**Font terms (7):** [Fallback font](fallback-font.md) · [Font](font.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [OpenType](opentype.md)
+
+**Writing systems & script terms (24):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Typography (4):** [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Small caps](../../design-terms/typography/small-caps.md)
+
+**Design systems (1):** [Text style](../../design-terms/design-systems/text-style.md)
+
+**Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (1):** [Full-width](../text-in-software/full-width.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [OpenType fonts guide (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/OpenType_fonts)
 * Design tools: [Use OpenType features (Figma Learn)](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
 * Foundations: [Feature Tags (Microsoft OpenType specification)](https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags)
 
-### Sources
+## Cited sources
 
 1. "Features provide information about how to use the glyphs in a font to layout text for a script or language" - Feature Tags, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags](https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags)
 2. "For example, an Arabic font might have a feature for substituting initial glyph forms, and a Kanji font might have a feature for positioning glyphs vertically" - Feature Tags, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags](https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags)
