@@ -82,7 +82,7 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 <summary>To find out what went wrong: is it the font or the text? (6)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Each box stands for one that was stored correctly, so nobody has to type it again
-* [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong letters, such as `Ã©` for `é`, point to this, and empty boxes point to a font
+* [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong symbols, such as `Ã©` for `é`, point to this, and empty boxes point to a font
 * [Fallback font](fallback-font.md): the next font that software tries. A box means that every font in your list failed, and the fonts on the device too
 * [Font](font.md): the file that holds the shapes. The same page can show boxes on one device and text on another, because devices have different fonts
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the font you want to add, before you ship it

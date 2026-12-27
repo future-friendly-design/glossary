@@ -86,7 +86,7 @@ Both failures are invisible to the team that caused them, because the team's own
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Keep the ones people can type, such as in names, and not only the ones on the page today
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. The cut can remove them, so digits may stop lining up in a table
-* [Language](../../language-terms/linguistics/language.md): build the subset from the languages you support. A list made for English leaves out letters that other languages need
+* [Language](../../language-terms/linguistics/language.md): build the subset from the languages you support. A list made for English leaves out symbols that other languages need
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. A subset with only English letters can leave one Vietnamese word shown in two fonts
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters with shapes of their own. The cut can remove them, so ask for `smcp` and `c2sc` by name
 
@@ -98,7 +98,7 @@ Both failures are invisible to the team that caused them, because the team's own
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): the letters can stop connecting when the cut removes the font's instructions, although every letter still appears
 * [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): it has hundreds of characters, one for each syllable, so a partial subset drops real syllables
-* [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. One odd letter in a word can mean that the subset does not have it
+* [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. One odd symbol in a word can mean that the subset does not have it
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the file you ship, because the subset covers less than the full font
 * [Glyph](glyph.md): one of the shapes in a font. The subset can lack a glyph that the full font has, so compare the two before you look for another font
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Two scripts in one font can share characters, and slicing the font by script can break one of them

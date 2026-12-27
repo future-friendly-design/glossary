@@ -322,7 +322,7 @@ Some languages are the example on another page:
 
 <details>
 
-<summary>Backlinks: 133 pages that link to Language</summary>
+<summary>Backlinks: 132 pages that link to Language</summary>
 
 **Language & linguistic terms (19):** [Agglutinative language](agglutinative-language.md) · [Autonym](autonym.md) · [Creole](creole.md) · [Dialect](dialect.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Exonym](exonym.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
@@ -332,7 +332,7 @@ Some languages are the example on another page:
 
 **Design tokens (2):** [Design token](../../design-terms/design-token.md) · [Theme dimension](../../design-terms/design-tokens/theme-dimension.md)
 
-**Design systems (10):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Figma variable](../../design-terms/figma-variable.md) · [Mode](../../design-terms/design-systems/mode.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md) · [Variant](../../design-terms/design-systems/variant.md)
+**Design systems (9):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Figma variable](../../design-terms/figma-variable.md) · [Mode](../../design-terms/design-systems/mode.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
 
 **Font terms (14):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

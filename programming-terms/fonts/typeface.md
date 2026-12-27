@@ -101,7 +101,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 <summary>To add a language: which typeface goes beside the one you have? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters connect, so ask somebody who reads it to judge a typeface by whole words
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. One character can need another shape in each language, so choose a typeface for each of the three. Most have no italic
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. One character can need another shape in each language, so choose a typeface for each of the three
 * [Language](../../language-terms/linguistics/language.md): list the scripts that your languages are written in, and choose a typeface for each script
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a typeface drawn only for Latin has no shapes for Thai or Arabic text
 * [Noto fonts](noto-fonts.md): a free collection of fonts that are designed to look consistent across many scripts. Readers may still prefer another typeface for their script
@@ -115,7 +115,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 <summary>To check what a family has: is every weight and style you want in it? (6)</summary>
 
 * [Faux bold](faux-bold.md): bold that software imitates when the family has no bold. Nobody drew it, so it is not part of the typeface
-* [Faux italic](faux-italic.md): italic that software imitates by slanting the letters. Some families have a real italic, and some have none
+* [Faux italic](faux-italic.md): italic that software imitates by slanting the regular shapes. Some families have a real italic, and some have none
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits, such as the ones that line up in a column of prices. Not every typeface has them
 * [Font weight](font-weight.md): how thick the strokes are. One typeface may come in nine weights, and another in only one
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters, drawn to sit beside lowercase ones. Not every typeface has them
@@ -128,7 +128,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 <summary>To change the typeface: what do you look at again? (5)</summary>
 
 * [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has its own two numbers, so a label that looked centred may not
-* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell letters apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
+* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell symbols apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for the new typeface
 * [Measure](../../design-terms/typography/measure.md): the length of a line. Letters can be wider or narrower in the new typeface, so the same column holds a different number of characters
 * [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. A typeface with a large one looks bigger at the same font size

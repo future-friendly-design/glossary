@@ -93,7 +93,7 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 <summary>To find out whether an italic is real: where do you look? (4)</summary>
 
-* [Faux bold](faux-bold.md): the same kind of imitation for bold, made by thickening the letters. Check both, because bold and italic are usually separate font files
+* [Faux bold](faux-bold.md): the same kind of imitation for bold, made by thickening the regular shapes. Check both, because bold and italic are usually separate font files
 * [Font](font.md): the file that holds the shapes. A real italic is usually a file of its own, so look at the list of files and not at the preview
 * [Typeface](typeface.md): the design that a font carries. Some families have a real italic, some have a drawn slant, and some have neither
 * [Variable font](variable-font.md): one file that holds a range of styles. It can have an axis for italic or for slant, so check for one before you call its italic faux
@@ -106,7 +106,7 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font for several scripts sometimes leaves Arabic out of its italic, so Arabic text may be slanted by the software
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their fonts almost never have an italic, so slanted text there was almost always made by the software
-* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): its italic letters have other shapes than the upright ones, so slanting the upright letters gives the wrong shapes
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): many of its italic letters have other shapes than the upright ones, so slanting the upright letters gives the wrong shapes
 * [Language](../../language-terms/linguistics/language.md): italic can mark a title or stress in English. Ask people who read the other language how they mark those
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a real italic for it usually has shapes of its own, so it is a better choice than letters that software slants
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have no tradition of italic

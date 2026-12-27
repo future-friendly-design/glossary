@@ -93,22 +93,63 @@ To try this with a component of your own, start here.
 
 ***
 
-### Also called
+## References
 
-* **Variant** is the word you will probably see most. In a design tool such as Figma, it has a narrower meaning, one item in a component set. [Variant](variant.md) compares the two.
-* **Appearance** is the name of the setting in Atlassian's button, such as `appearance="primary"`.<sup>8</sup> It chooses the look.
-* **Version** can be confusing, because it usually means a release, such as version 2.0. See [Versioning](versioning.md).
-* **Variation in fonts** is something else. CSS, the code that styles web pages, has `font-variation-settings` for [variable fonts](../../programming-terms/fonts/variable-font.md), single font files that hold many styles.<sup>9</sup>
+**Parent:** [Component](../component.md)
+
+**Also called:**
+
+* Variant: the word in many design tools and design systems, such as [Carbon](https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines), by IBM. In a design tool it has a narrower meaning, so it has [its own page](variant.md)
+* Appearance: the name of the setting on the button in [Atlassian's design system](https://atlassian.design/components/button/examples)
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Condition](condition.md) · [Density](../design-tokens/density.md) · [Design system](../design-system.md) · [Emphasis](../design-tokens/emphasis.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Sibling component](sibling-component.md) · [Token structure](../design-tokens/token-structure.md) · [Validation state](validation-state.md) · [Variable font](../../programming-terms/fonts/variable-font.md) · [Variant](variant.md) · [Versioning](versioning.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To describe a difference: is it a variation, and of what kind? (4)</summary>
+
+* [Condition](condition.md): something that is true right now, such as a pointer over the button. It changes while the component is used, and a person picks a variation when they make the page
+* [Density](../design-tokens/density.md): how tight or roomy something is. A compact table can be a variation, and a theme can make many components tighter
+* [Emphasis](../design-tokens/emphasis.md): how much something stands out. It is one kind of variation, and a page can have a `strong` and a `subtle` button side by side
+* [Validation state](validation-state.md): the result of a check. `success` on a form field is one, because it arrives after a check. A green "success" label that somebody placed is a variation
+
+</details>
+
+<details>
+
+<summary>To build a variation: one component, or several? (2)</summary>
+
+* [Sibling component](sibling-component.md): a separate component of the same family. A component with many variations can be split into a few of these
+* [Variant](variant.md): one item in a set of versions in a design tool. In Figma, one variation, such as the delete button, can be several variants, one for each state
+
+</details>
+
+<details>
+
+<summary>To name a variation: will everybody know which one you mean? (4)</summary>
+
+* [Design system](../design-system.md): can collect versions that nobody can explain. A name and a use for each variation help a designer find the right blue button, and not make a third
+* [Naming pattern](../design-tokens/naming-pattern.md): the order of the parts in a name. The variation can have a place of its own, such as `danger.strong` in `action.button.danger.strong.hover`
+* [Variable font](../../programming-terms/fonts/variable-font.md): one font file that holds many styles. In code, "font variation" is about those styles and not about components
+* [Versioning](versioning.md): giving each release a number. If you call a variation "the new version of the button", people can think of a release
+
+</details>
+
+<details>
+
+<summary>Backlinks: 10 pages that link to Variation</summary>
+
+**Design systems (7):** [Component](../component.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Versioning](versioning.md)
+
+**Design tokens (3):** [Component-specific token](../design-tokens/component-specific-token.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Token structure](../design-tokens/token-structure.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Glossary (Semantic UI)](https://semantic-ui.com/introduction/glossary.html)
 
-### Sources
+## Cited sources
 
 1. "Variations modify qualities of an element like size, or color." - Glossary, Semantic UI [https://semantic-ui.com/introduction/glossary.html](https://semantic-ui.com/introduction/glossary.html)
 2. "States are modifications to an element that help indicate a change in affordances. Common states include loading, disabled, and active." - Glossary, Semantic UI [https://semantic-ui.com/introduction/glossary.html](https://semantic-ui.com/introduction/glossary.html)
@@ -117,5 +158,3 @@ To try this with a component of your own, start here.
 5. "Each button variant has a particular function and its design signals that function to the user." - Button, Carbon Design System (IBM) [https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines](https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines)
 6. "Use categories to bring varying action hierarchy and emphasis that guide the user when performing tasks." - Button, GitLab Pajamas [https://design.gitlab.com/components/button](https://design.gitlab.com/components/button)
 7. "Use the visual style (variant) in combination with an icon or label to identify the type of action performed" - Button, GitLab Pajamas [https://design.gitlab.com/components/button](https://design.gitlab.com/components/button)
-8. `appearance="primary"` - Button, Atlassian Design System [https://atlassian.design/components/button/examples](https://atlassian.design/components/button/examples)
-9. "The font-variation-settings CSS property provides low-level control over variable font characteristics" - font-variation-settings, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-variation-settings](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variation-settings)

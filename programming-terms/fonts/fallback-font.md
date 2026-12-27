@@ -109,7 +109,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 * [Character](../text-in-software/character.md): software chooses a font for each character, so one word can be shown in two fonts
 * [Faux bold](faux-bold.md): bold that software imitates. The fallback may have no bold, so the same style can be real bold in one script and imitated in another
 * [Font coverage](font-coverage.md): the characters a font has shapes for. A fallback steps in where the coverage of your main font stops
-* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A letter that was left out of the copy is shown in a fallback, although the full font has it
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A symbol that was left out of the copy is shown in a fallback, although the full font has it
 * [Glyph](glyph.md): the shape a font holds for a character. When the main font has none for a character, software looks in the next font
 * [OpenType features](opentype-features.md): named instructions in a font file. The fallback may not have the feature you switched on, such as digits that line up, and nothing warns you
 * [Tofu](tofu.md): the empty box people see when no fallback has a shape for the character

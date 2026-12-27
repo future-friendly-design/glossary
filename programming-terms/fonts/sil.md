@@ -114,7 +114,7 @@ This matters most when you choose a font for a language that your [brand](../../
 * [Font coverage](font-coverage.md): the characters a font has shapes for. When your font stops short of a language, compare what Noto and SIL cover
 * [Glyph](glyph.md): the shape a font holds for a character. An SIL font can hold several for one symbol, so find out which form your readers use
 * [Language](../../language-terms/linguistics/language.md): ask people who read it to check real text, because a font can have every character, and some in a form they do not use
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Test the marks in real words, and not only the letters
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Test the marks in real words, and not only the symbols without marks
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the less common ones your language uses, such as letters with an added hook
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Languages that share the Myanmar script use different forms, and SIL's font Padauk has several of them
 
@@ -127,7 +127,7 @@ This matters most when you choose a font for a language that your [brand](../../
 * [Brand](../../design-terms/design-tokens/brand.md): when a brand's font lacks characters for a language, an SIL font may have them. Compare the two fonts in one line of text
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the SIL font as the fallback for its script
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. The licence counts this as a change, so the smaller file may need a new name
-* [Noto fonts](noto-fonts.md): another free collection, under the same licence. It aims for every script, and SIL's fonts are made around particular communities, so compare both
+* [Noto fonts](noto-fonts.md): another free collection, under the same licence. If a product uses fonts from both, the same rules apply to all of the files
 
 </details>
 

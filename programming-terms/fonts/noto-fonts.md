@@ -101,7 +101,7 @@ Because the collection is large, load only the families you need. If a family is
 <summary>To add Noto to a product: what do you set up? (4)</summary>
 
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the Noto families as fallbacks, after your main font
-* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Load only the families you need before you cut one down, and check that the copy keeps the letters people type
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Load only the families you need before you cut one down, and check that the copy keeps the symbols people type
 * [Font weight](font-weight.md): how thick the strokes are. Some Noto families may have only one weight, so check each family for the weights your styles use
 * [Tofu](tofu.md): the empty box people see when no available font has a shape for a character. Add the Noto family for the script that the boxes belong to
 

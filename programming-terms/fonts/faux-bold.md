@@ -90,7 +90,7 @@ Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) fon
 <summary>To find out why bold looks rough: is it a real one? (6)</summary>
 
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It may have no bold, although your main font does
-* [Faux italic](faux-italic.md): the same kind of imitation for italic, made by slanting the letters. A family with no bold file may have no italic file, so check both
+* [Faux italic](faux-italic.md): the same kind of imitation for italic, made by slanting the regular shapes. A family with no bold file may have no italic file, so check both
 * [Font](font.md): the file that holds the shapes. A real bold is usually a file of its own, so check that the product loads it
 * [Style](../../design-terms/design-systems/style.md): a set of design settings that is saved and used again. One bold text style can show real bold in one script and faux bold in another
 * [Typeface](typeface.md): the design that a font carries. A family may have a real bold for one script and not cover another at all, so check its scripts as well as its weights

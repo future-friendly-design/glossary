@@ -67,10 +67,10 @@ That has a practical consequence for a [design system](../../design-terms/design
 <summary>To find out why text looks wrong: is a glyph missing, or is it the wrong one? (6)</summary>
 
 * [Design system](../../design-terms/design-system.md): has to be tested with real text in the tools the team uses, because the stored text does not show whether a glyph is missing
-* [Fallback font](fallback-font.md): the font software uses when the main one has no glyph for a character, so one letter can look different from the rest
+* [Fallback font](fallback-font.md): the font software uses when the main one has no glyph for a character, so one symbol can look different from the rest
 * [Font coverage](font-coverage.md): the characters a font has glyphs for. Check it before you choose a font, because every font lacks some
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that picks the glyphs. When the font has the glyph you expect and another one appears, look at this software and at the instructions in the font
-* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks the glyphs and places them. A tool that skips it can show every letter and still break the word
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks the glyphs and places them. A tool that skips it can show every symbol and still break the word
 * [Tofu](tofu.md): the empty box people see when no available font has a glyph for a character
 
 </details>
@@ -90,7 +90,7 @@ That has a practical consequence for a [design system](../../design-terms/design
 
 <details>
 
-<summary>To use another design of a letter or digit: does the font have the glyphs? (4)</summary>
+<summary>To use another design of a symbol, such as a digit: does the font have the glyphs? (4)</summary>
 
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. Each one is a set of glyphs for the same ten digits
 * [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. If the glyphs for 0 and O look alike, look for a zero with a line through it

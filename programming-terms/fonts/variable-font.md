@@ -71,7 +71,7 @@ A variable font is not automatically a smaller file than a standard font. The fi
 
 <summary>To decide on a variable font: what does it give that ordinary fonts do not? (4)</summary>
 
-* [Faux bold](faux-bold.md): bold that software imitates by thickening the letters. The bold in a variable font comes from the type designer's own drawings
+* [Faux bold](faux-bold.md): bold that software imitates by thickening the regular shapes. The bold in a variable font comes from the type designer's own drawings
 * [Font](font.md): an ordinary one holds one weight or style. A variable font is a larger file, so it saves something only when it takes the place of several
 * [Font weight](font-weight.md): how thick the strokes are. In a variable font it can be any number inside the range, such as 550
 * [Typography](../../terms/typography.md): a variable font gives finer control over the look of text, which helps most when typography is part of what people recognize

@@ -91,7 +91,7 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 <summary>To choose fonts for all of your languages: what does each language need? (8)</summary>
 
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it for each language, and with the text that people type in, such as names
-* [Language](../../language-terms/linguistics/language.md): two languages can share a script and need different letters. A font made for Arabic may not have every letter that Urdu needs
+* [Language](../../language-terms/linguistics/language.md): two languages can share a script and need different symbols. A font made for Arabic may not have every letter that Urdu needs
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. A font made for English may not have the marks that Vietnamese needs
 * [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Look here when your main font has no shapes for a script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. A font may hold one script or several, so list the scripts you need before you choose fonts
@@ -107,10 +107,10 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 
 * [Fallback font](fallback-font.md): the font software uses when the main one is not available or has no shape for a character. If one word looks heavier or larger, it may be in this font
 * [Faux bold](faux-bold.md): bold that software imitates when it has no bold font. Check whether the bold file was loaded
-* [Faux italic](faux-italic.md): italic that software imitates by slanting the letters, when it has no italic font. Fonts for Japanese almost never have one
+* [Faux italic](faux-italic.md): italic that software imitates by slanting the regular shapes, when it has no italic font. Fonts for Japanese almost never have one
 * [Reordering](../text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. With most fonts, the software does this, so a new font does not fix a wrong order
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that follows the instructions in a font. Different tools can use different ones, so the same font can look right in one tool and wrong in another
-* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. When every letter is there and the word still looks wrong, look here
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. When every symbol is there and the word still looks wrong, look here
 * [Tofu](tofu.md): the empty box people see when no available font has a shape for a character. Find out which script it belongs to, and add a font for that script
 
 </details>
@@ -121,7 +121,7 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. The font has a list that says which shape to start with for each character it covers
 * [Glyph](glyph.md): one of the shapes in the file. A letter can need several of them, as in Arabic, where its shape depends on the letters beside it
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A font can have every letter a language needs and still miss its marks
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A font can have every other symbol a language needs and still miss its marks
 * [OpenType](opentype.md): the most widely used format for font files. The format does not tell you which scripts the font has shapes for
 * [OpenType features](opentype-features.md): named instructions in a font file, such as the one for digits that line up in a column. Not every font has every feature, so check before you design with one
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Together, your fonts need a shape for every symbol that your languages use
@@ -136,7 +136,7 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 
 * [Design system](../../design-terms/design-system.md): names the typeface, and also has to say which weights, styles and files the product needs
 * [Design token](../../design-terms/design-token.md): a design decision with a name. It can hold the name of a font family, and software then has to find a font file that matches the name
-* [Font subsetting](font-subsetting.md): making a smaller copy of a font file, so that a page can appear sooner. The copy can lack letters that the full font has, so test it with real text
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file, so that a page can appear sooner. The copy can lack symbols that the full font has, so test it with real text
 * [Font weight](font-weight.md): how thick the strokes are. Each weight is usually a file of its own, so every weight in the design can be one more file to load
 * [Theme](../../design-terms/theme.md): can give one token another typeface for each language. The product then needs the font files of each typeface
 * [Variable font](variable-font.md): one file that holds a range of weights or other styles. It can take the place of several files, but it is larger than one ordinary font file
