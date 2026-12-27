@@ -74,7 +74,7 @@ Each of these uses the same font, one that holds real small caps.
 | Do | Don't |
 | --- | --- |
 | Check that the font holds small caps before you design with them. In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>21</sup> so a font without small caps shows ordinary letters and the gap is easy to see. | Use the small caps button of a word processor. A style guide for typography, Butterick's Practical Typography, says never to, because it makes imitations, even when the font has real small caps.<sup>22</sup> |
-| Give small caps a text [style](../design-systems/style.md) of their own, with extra [letter spacing](letter-spacing.md). The same guide treats them like text in all capitals<sup>23</sup> and suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>24</sup> | Reuse the spacing of the text around them. |
+| Give small caps a text [style](../design-systems/style.md) of their own, with extra [tracking](tracking.md), which is space added evenly between letters. The same guide treats them like text in all capitals<sup>23</sup> and suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>24</sup> | Reuse the spacing of the text around them. |
 | Ask for `smcp` and `c2sc` by name when somebody makes a smaller copy of a font file, which is called [font subsetting](../../programming-terms/fonts/font-subsetting.md). | Expect the tool to keep them. One widely used tool keeps a short list of features unless told otherwise, and these two are not on it.<sup>25</sup> |
 
 ### Common mistake
@@ -129,8 +129,8 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 * [Design system](../design-system.md): when it changes to a font with no small caps, a browser usually imitates them, and that is easy to miss
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
-* [Letter spacing](letter-spacing.md): extra space between letters. Give small caps more of it than the text around them
 * [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Give small caps a text style of their own
+* [Tracking](tracking.md): space added evenly between letters. Give small caps more of it than the text around them
 
 </details>
 
@@ -151,7 +151,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <summary>Backlinks: 13 pages that link to Small caps</summary>
 
-**Typography (3):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [x-height](x-height.md)
+**Typography (3):** [Figure styles](figure-styles.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Design systems (1):** [Style](../design-systems/style.md)
 

@@ -207,7 +207,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Phoneme](../linguistics/phoneme.md)
 
-**Typography (2):** [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md)
+**Typography (2):** [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

@@ -96,11 +96,9 @@ So for a [design system](../../design-terms/design-system.md), a font that conta
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Conjunct</summary>
+<summary>Backlinks: 25 pages that link to Conjunct</summary>
 
 **Writing systems & script terms (13):** [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Devanagari script](devanagari.md) · [Matra](matra.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Virama](virama.md) · [Warang Citi script](warang-citi.md)
-
-**Typography (1):** [Letter spacing](../../design-terms/typography/letter-spacing.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 

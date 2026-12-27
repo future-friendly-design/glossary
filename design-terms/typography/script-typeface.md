@@ -102,7 +102,7 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 <summary>To carry the feeling into another script: does handwriting mean the same there? (3)</summary>
 
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): the script used to write Chinese. Kai, a style with clear handwriting features, is common in official documents and textbooks
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. The rule holds in every typeface, so joined letters are no sign of a handwriting style
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. It holds in every typeface, so joined Arabic letters are no sign of a handwriting style
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): printed Latin letters usually stand apart, so connected letters look like handwriting
 
 </details>

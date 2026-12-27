@@ -203,7 +203,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
-**Typography (8):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
+**Typography (8):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

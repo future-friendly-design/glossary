@@ -42,13 +42,13 @@ tags:
 
 In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that letters are lined up on.
 
-It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, stores it as a number.<sup>3</sup> Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
+It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, can store it as a number.<sup>3</sup> Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
 
 A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for a character. An [ascender](ascender.md) is the part of a glyph, such as the top of an h, that rises above the x-height. A [descender](descender.md) is the part of a glyph, such as the tail of a p, that drops below the baseline. The [cap height](cap-height.md) is the matching measurement for capital letters.
 
 ### Why it matters in design systems
 
-The x-height connects the typeface a team chooses to how big its text looks, and how easily people can read a small label. Check it when the typeface changes, and when you choose one for captions, labels and other small text.
+The x-height changes how big a typeface looks, and how easily people can read a small label. Check it when the typeface changes, and when you choose one for captions, labels and other small text.
 
 Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. A font size measures an imaginary box around each letter, not the letter you see.<sup>5</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>6</sup>
 

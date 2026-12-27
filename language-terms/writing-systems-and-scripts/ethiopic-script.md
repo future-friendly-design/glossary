@@ -201,13 +201,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Ethiopic script</summary>
+<summary>Backlinks: 25 pages that link to Ethiopic script</summary>
 
 **Writing systems & script terms (1):** [Abugida](abugida.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
-
-**Typography (1):** [Kerning](../../design-terms/typography/kerning.md)
 
 **Design tokens (1):** [Design token](../../design-terms/design-token.md)
 

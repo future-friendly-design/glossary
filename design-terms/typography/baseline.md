@@ -58,7 +58,7 @@ In horizontal text, whether [left-to-right](../../language-terms/writing-systems
 
 That is why a new script changes more than the letters. [Line height](line-height.md), which has the older name [leading](leading.md), is usually measured from one baseline to the next.<sup>7</sup> When symbols reach further from the baseline, the line height may have to go up, and the buttons and rows that hold the text may need to grow.
 
-Some scripts line up on something else. Devanagari symbols hang from a top line, so a label that is centred or trimmed by its bottom baseline may not look right to a reader. Trimming means cutting off the empty space around the text, which is called [vertical trim](vertical-trim.md) in Figma and `text-box-trim` in CSS.<sup>8</sup> In vertical Japanese text, [tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md), symbols line up along the middle of a column,<sup>9</sup> and the step from line to line is usually measured between the centres of the [characters](../../programming-terms/text-in-software/character.md), not between baselines.<sup>10</sup>
+Some scripts line up on something else. Devanagari symbols hang from a top line, so a label that is centred or trimmed by its bottom baseline may not look right to a reader. Trimming means cutting off the empty space around the text, which is called [vertical trim](vertical-trim.md) in Figma and `text-box-trim` in CSS.<sup>8</sup> In vertical Japanese text, [tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md), symbols line up along the middle of a column.<sup>9</sup> In Japanese text, the step from line to line is usually measured between the centres of the [characters](../../programming-terms/text-in-software/character.md), not between baselines.<sup>10</sup>
 
 Thinking about a multi-language design system, it's important to remember that the alphabetic baseline is one way of aligning text, it is not universal. Calculating typography design decisions using the baseline of one script (most commonly Latin for English language support) will not scale across all languages. Line height, vertical trim and any text alignment pinned to a bottom baseline may need to be rebuilt when adding support for new languages in your design system.
 
@@ -77,7 +77,7 @@ Thinking about a multi-language design system, it's important to remember that t
 * [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md): a type of script in which marks change the vowel of a consonant. The type does not tell you the baseline: Devanagari hangs from a top line, and Tamil sits on a bottom one
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols fill a square and line up by its edges, not on a letter baseline
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. The symbols hang from a top line, not from the bottom baseline that Latin letters sit on
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. The symbols hang from a top line, so line up by that line as well as by the bottom baseline
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): rests on a baseline like Latin. It has one case, so there is no cap height or x-height to measure from the baseline
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters sit on the alphabetic baseline, and descenders drop below it. Other scripts can work differently
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): the symbols sit on a bottom baseline, so a line that mixes Tamil and Latin shares one
@@ -123,7 +123,7 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <summary>To plan for several languages: what decides where symbols line up? (7)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): one unit of text. In vertical Japanese text, the step between lines is usually measured from the centre of the characters, not from a baseline
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese text, the step between lines is usually measured from the centre of the characters, not from a baseline
 * [Design system](../design-system.md): alignment worked out from the baseline of one script does not work for every language that the system supports
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The baseline is the line that glyphs are placed along
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so check everything that lines up with the bottom baseline

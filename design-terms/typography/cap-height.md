@@ -43,7 +43,7 @@ The [baseline](baseline.md) is the invisible line that letters are lined up on. 
 
 ### Why it matters in design systems
 
-Whether a label looks centred, beside an icon or inside a button, depends on the cap height of its [typeface](../../programming-terms/fonts/typeface.md). It matters most when the typeface changes, and when a label is shown in a script that has no capital letters.
+Whether a label looks centred, beside an icon or inside a button, depends partly on the cap height of its [typeface](../../programming-terms/fonts/typeface.md). It matters most when the typeface changes, and when a label is shown in a script that has no capital letters.
 
 Type a capital H in two typefaces at the same font size. One can be taller than the other.<sup>4</sup> An icon that looked level with the capitals can now look too high or too low, so its place or its size has to be checked again. Measure with a letter that has a flat top. Round letters such as O reach a little higher, so that they do not look smaller, and the extra amount is called overshoot.<sup>5</sup>
 

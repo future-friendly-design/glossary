@@ -116,7 +116,7 @@ For example, the Arabic script writes Arabic as an abjad, with short vowels omit
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Abjad</summary>
+<summary>Backlinks: 12 pages that link to Abjad</summary>
 
 **Writing systems & script terms (7):** [Abugida](abugida.md) · [Alphabet](alphabet.md) · [Arabic script](arabic-script.md) · [Harakat](harakat.md) · [Hebrew script](hebrew-script.md) · [Script](script.md) · [Symbol](symbol.md)
 
@@ -125,8 +125,6 @@ For example, the Arabic script writes Arabic as an abjad, with short vowels omit
 **Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
-
-**Browse by topic (1):** [Typography](../../terms/typography.md)
 
 </details>
 
