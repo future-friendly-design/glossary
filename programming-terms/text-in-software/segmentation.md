@@ -76,7 +76,7 @@ Splitting on whitespace to count words, truncate text, or build a search index. 
 <summary>To find where a word ends: what if there are no spaces? (5)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Chinese and Japanese have no spaces between words, so a word count made for English is wrong there
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Software often needs a dictionary to find its words, and does not have one for every language, so test with real text in yours
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In some, words are written without spaces, and software needs a dictionary to find them. It does not have one for every language, so test with real text in yours
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. One rule for finding words does not work in all of them, so test a search and a line break in each one
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. It has no spaces between words, so code that looks for spaces can take a whole phrase for one word
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. It decides what shows the end of a word or a sentence, and that is not always a space or a period
@@ -87,7 +87,7 @@ Splitting on whitespace to count words, truncate text, or build a search index. 
 
 <summary>To count or cut text: which unit fits the task? (4)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. Several can make up one symbol for a reader, so do not use them as the unit for a limit
+* [Character](character.md): the basic unit of text that software stores. Several can make up what a reader counts as one, so do not use them as the unit for a limit
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component counts, such as words for a reading time and grapheme clusters for a limit
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use this unit to limit or cut text, and use words for a search
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. To cut after a whole word, software has to find the end of that word first

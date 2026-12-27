@@ -187,7 +187,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Internationalization (i18n)</summary>
+<summary>Backlinks: 19 pages that link to Internationalization (i18n)</summary>
 
 **Internationalization & localization terms (12):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Input method editor (IME)](input-method-editor.md) · [Keyboard layout](keyboard-layout.md) · [Language tag](language-tag.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
 

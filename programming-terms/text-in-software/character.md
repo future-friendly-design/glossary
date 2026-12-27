@@ -83,7 +83,7 @@ This matters in search indexing and when your design system has form inputs with
 
 <summary>To search for a name: why is it not found? (2)</summary>
 
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Software can store an accented symbol in two ways, so test the search with accented names and not only with plain English ones
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Software can store `é` in two ways, so test the search with the accent stored in each way, and not only with plain English names
 * [Normalization](normalization.md): rewriting text into one consistent form. Without it, a search for José can miss a José whose `é` was stored in the other way
 
 </details>
@@ -100,9 +100,9 @@ This matters in search indexing and when your design system has form inputs with
 
 <details>
 
-<summary>To support more languages: is one symbol always one character? (2)</summary>
+<summary>To support more languages: does a reader count the way software does? (2)</summary>
 
-* [Unicode](unicode.md): the standard that gives every character a number. The number is the same in all software that follows it, so an accent stored as a character of its own stays one in the next product
+* [Unicode](unicode.md): the standard that gives every character a number. It allows `é` as one character or as two, so two products can show the same name and count it differently
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. In some of them a symbol and its marks are several characters, although a reader sees one unit
 
 </details>
@@ -111,10 +111,10 @@ This matters in search indexing and when your design system has form inputs with
 
 <summary>To talk about it without a mix-up: what do people mean by "character"? (4)</summary>
 
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. Its symbols are called characters in English too, so ask which meaning somebody has in mind
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. Its symbols are called characters too, so ask if somebody means those or the unit in software
 * [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md): a word for a symbol that stands for an idea. Unicode uses it for Chinese characters, and this glossary does not, because most of them stand for words
 * [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md): a type of script whose symbols stand for words or parts of words. Say "Han characters" for the symbols themselves, and "logographic" for the type of script
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. This glossary says "symbol" for what a reader sees and "character" for what software stores
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual element of a script. What this glossary calls a symbol, Unicode calls a character, so ask which field somebody speaks from
 
 </details>
 

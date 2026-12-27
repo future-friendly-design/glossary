@@ -65,7 +65,7 @@ Both come out looking the same on screen, and neither is wrong. The trouble is t
 <summary>To find a name that is stored in two ways: how do you make both match? (3)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. It shows a developer what you cannot see: `é` is `U+00E9` in one piece, and `U+0065` with `U+0301` in two
-* [Combining mark](combining-mark.md): the other way to store an accent, as a character after its symbol. Both look the same on the screen, so a list can hold one name twice
+* [Combining mark](combining-mark.md): the other way to store an accent, as a character after its letter. Both look the same on the screen, so a list can hold one name twice
 * [Normalization](normalization.md): rewriting text into one consistent form. Do it before software compares two names, because a plain comparison does not match the two kinds of `é`
 
 </details>

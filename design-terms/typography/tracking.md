@@ -152,7 +152,7 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Tracking</summary>
+<summary>Backlinks: 9 pages that link to Tracking</summary>
 
 **Typography (5):** [Kerning](kerning.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Small caps](small-caps.md)
 

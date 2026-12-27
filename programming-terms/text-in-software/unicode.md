@@ -53,8 +53,9 @@ Unicode is developed and maintained by the Unicode Consortium.<sup>5</sup> The p
 
 <details>
 
-<summary>To show a name: Unicode has the characters, so why is it not on the screen? (4)</summary>
+<summary>To show a name: Unicode has the characters, so why is it not on the screen? (5)</summary>
 
+* [Character](character.md): the basic unit of text that Unicode numbers. Software saves the character and not its shape, so a name can be saved correctly and still not appear
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. It covers only some of the characters in Unicode, so check it for each script you support
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. Unicode gives each character a number and does not draw it, so the shape always comes from a font
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step that picks shapes from a font and places them. When it goes wrong, every Arabic letter can be there and still not connect to the next
@@ -64,9 +65,8 @@ Unicode is developed and maintained by the Unicode Consortium.<sup>5</sup> The p
 
 <details>
 
-<summary>To store a name: what do you still have to choose, so that it does not come back as odd symbols? (4)</summary>
+<summary>To store a name: what do you still have to choose, so that it does not come back as odd characters? (3)</summary>
 
-* [Character](character.md): the basic unit of text that Unicode numbers. A reader can count one symbol where there are two characters, so decide what a limit counts
 * [Character encoding](character-encoding.md): the way the numbers are written into a file. A tool that reads a UTF-8 file with an older encoding turns `é` into `Ã©`, so ask every tool which encoding it uses
 * [Code point](code-point.md): the number itself, written like `U+00E9`. When a character is wrong, ask a developer for the numbers of the stored text, because the screen does not show them
 * [UTF-8](utf-8.md): the encoding to ask for in files and on the web. "We use Unicode" does not say that a tool uses it, so name UTF-8 in your specification

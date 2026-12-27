@@ -69,10 +69,10 @@ The point that matters for software: the same accented letter can be stored eith
 <summary>To count, cut or search text: what can go wrong with an accent? (5)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. The mark is one too, so `ñ` can use up two places of a limit
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its symbol, and you cannot see that on the screen
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds a symbol and its marks, so cut text only between clusters, or a symbol can lose its accent
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
-* [Precomposed character](precomposed-character.md): one character with its accent built in. It looks the same as a symbol with a combining mark, so one name can be in a list twice
+* [Precomposed character](precomposed-character.md): one character with its accent built in. It looks the same as a letter with a combining mark, so one name can be in a list twice
 
 </details>
 

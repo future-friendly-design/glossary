@@ -108,7 +108,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Ascender</summary>
+<summary>Backlinks: 17 pages that link to Ascender</summary>
 
 **Typography (6):** [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Figure styles](figure-styles.md) · [Line height](line-height.md) · [x-height](x-height.md)
 

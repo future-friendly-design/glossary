@@ -149,7 +149,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Small caps</summary>
+<summary>Backlinks: 11 pages that link to Small caps</summary>
 
 **Typography (3):** [Figure styles](figure-styles.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 

@@ -108,7 +108,7 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Descender</summary>
+<summary>Backlinks: 18 pages that link to Descender</summary>
 
 **Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Figure styles](figure-styles.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 

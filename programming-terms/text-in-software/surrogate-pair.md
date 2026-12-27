@@ -77,7 +77,7 @@ This is not an emoji edge case, though emoji are where teams usually meet it. Th
 * [Character](character.md): the basic unit of text that software stores. A pair holds one, and half of a pair is not a character at all
 * [Code point](code-point.md): the number Unicode gives a character. Code that goes through a text one number at a time never splits a pair
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Cut only between these, and both a pair and an accent stay whole
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Keeping pairs whole does not protect it, because it can be a character of its own after its symbol
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Keeping pairs whole does not protect it, because it can be stored as a character of its own, after the one it changes
 
 </details>
 

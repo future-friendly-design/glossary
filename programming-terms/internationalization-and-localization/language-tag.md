@@ -150,7 +150,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Language tag</summary>
+<summary>Backlinks: 20 pages that link to Language tag</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
 

@@ -149,7 +149,7 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Case mapping</summary>
+<summary>Backlinks: 12 pages that link to Case mapping</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
 

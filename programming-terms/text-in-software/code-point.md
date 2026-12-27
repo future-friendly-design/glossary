@@ -58,19 +58,19 @@ Two things surprise people. Not every code point is assigned to a character,<sup
 <summary>To report a character that looks wrong: what does the number tell you? (4)</summary>
 
 * [Character](character.md): the unit of text that the number stands for. Give a developer the numbers of the stored text as well as a picture, because two characters can look the same
-* [Character encoding](character-encoding.md): the way the number is written into a file. If software reads the file with another encoding, it gets other numbers, and a reader sees odd symbols
-* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The number can be right and the symbol still missing, because the font has no shape for it
+* [Character encoding](character-encoding.md): the way the number is written into a file. If software reads the file with another encoding, it gets other numbers, and a reader sees odd characters
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The number can be right and a box can still appear, because the font has no shape for the character
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. The number does not say how the character looks, so the same number can look different in two fonts
 
 </details>
 
 <details>
 
-<summary>To limit, cut or count text: is one number always one symbol? (3)</summary>
+<summary>To limit, cut or count text: does one number stand for what a reader counts as one? (3)</summary>
 
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. An emoji can have several numbers, so count these instead when people see the limit
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. An accented letter such as `á` can have one number, or be built from two, so counting numbers does not count what a reader sees
-* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut between two numbers can take the accent off a symbol, or break an emoji into parts
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut between two numbers can take the accent off its letter, or break an emoji into parts
 
 </details>
 
