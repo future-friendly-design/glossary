@@ -81,15 +81,13 @@ Keep grapheme, [glyph](../fonts/glyph.md), and [code point](code-point.md) disti
 
 <details>
 
-<summary>Backlinks: 5 pages that link to Grapheme</summary>
+<summary>Backlinks: 4 pages that link to Grapheme</summary>
 
 **Text encoding & character terms (1):** [Grapheme cluster](grapheme-cluster.md)
 
 **Writing systems & script terms (2):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md)
 
 **Language & linguistic terms (1):** [Phoneme](../../language-terms/linguistics/phoneme.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 </details>
 

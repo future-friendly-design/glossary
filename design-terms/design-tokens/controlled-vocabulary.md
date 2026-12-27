@@ -133,11 +133,11 @@ Your words can be different from these. To find yours, try this.
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Controlled vocabulary</summary>
+<summary>Backlinks: 8 pages that link to Controlled vocabulary</summary>
 
 **Design tokens (6):** [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Syntax](syntax.md) · [Token name](token-name.md)
 
-**Design systems (4):** [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md)
+**Design systems (2):** [Architecture decision record](../architecture-decision-record.md) · [Interaction state](../design-systems/interaction-state.md)
 
 </details>
 

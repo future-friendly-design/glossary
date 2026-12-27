@@ -160,13 +160,11 @@ If another way suits your team, use it. What helps with any of them is that the 
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Dialect</summary>
+<summary>Backlinks: 9 pages that link to Dialect</summary>
 
 **Language & linguistic terms (7):** [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md)
 
 **Writing systems & script terms (2):** [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
-
-**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 </details>
 

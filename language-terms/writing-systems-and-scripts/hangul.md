@@ -182,13 +182,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Hangul script</summary>
+<summary>Backlinks: 11 pages that link to Hangul script</summary>
 
 **Writing systems & script terms (5):** [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Featural script](featural-alphabet.md) · [Han characters script](han-characters.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (2):** [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 

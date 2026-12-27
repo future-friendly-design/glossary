@@ -135,9 +135,9 @@ When you plan your own, try this.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Validation state</summary>
+<summary>Backlinks: 7 pages that link to Validation state</summary>
 
-**Design systems (9):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Theme](../theme.md) · [Variation](variation.md)
+**Design systems (7):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Condition](condition.md) · [Interaction state](interaction-state.md) · [Selection state](selection-state.md) · [Variation](variation.md)
 
 </details>
 

@@ -59,9 +59,9 @@ The family can also help to group a long list. [Glottolog](glottolog.md), a free
 
 ### Common mistake
 
-Thinking that two languages are related because they share a script. Japanese and Mandarin Chinese are both written with [Han characters](../writing-systems-and-scripts/han-characters.md), but they belong to different families.<sup>15</sup>
+Thinking that two languages are related because they share a script. Japanese and Mandarin Chinese both use [Han characters](../writing-systems-and-scripts/han-characters.md), but they belong to different families.<sup>15</sup>
 
-Look up the family and the script separately. The family tells you about the history of a language, and the script tells you what the screen has to show.
+Look up the family and the script separately. The family tells you about the history of a language, and the script and the rules for writing the language tell you what the screen has to show.
 
 ***
 
@@ -111,20 +111,18 @@ Look up the family and the script separately. The family tells you about the his
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Choose it by script and language, and not by language family
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, even when two of them are closely related
 * [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Text can run in different directions in two languages of one family
-* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Hindi and Urdu need much more of it than English, so test with real words
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Text in Hindi and Urdu needs much more of it than text in English, so test with real words
 * [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Give it a column of its own in your list of supported languages
 
 </details>
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Language family</summary>
+<summary>Backlinks: 13 pages that link to Language family</summary>
 
 **Language & linguistic terms (7):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
 
 **Writing systems & script terms (5):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 

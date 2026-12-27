@@ -113,9 +113,9 @@ If you think extended collections could suit your team, try this.
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Extended collection</summary>
+<summary>Backlinks: 6 pages that link to Extended collection</summary>
 
-**Design systems (6):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md)
+**Design systems (5):** [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md)
 
 **Design tokens (1):** [Brand](../design-tokens/brand.md)
 

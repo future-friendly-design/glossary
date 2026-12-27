@@ -112,13 +112,11 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Collation</summary>
+<summary>Backlinks: 10 pages that link to Collation</summary>
 
 **Internationalization & localization terms (5):** [CLDR](cldr.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
 
 **Language & linguistic terms (3):** [Autonym](../../language-terms/linguistics/autonym.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md)
-
-**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 **Text encoding & character terms (2):** [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
 

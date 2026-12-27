@@ -115,7 +115,7 @@ That gives designers two jobs here, even though they are not the ones translatin
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Localization (l10n)</summary>
+<summary>Backlinks: 12 pages that link to Localization (l10n)</summary>
 
 **Internationalization & localization terms (4):** [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Pseudolocalization](pseudolocalization.md)
 
@@ -124,8 +124,6 @@ That gives designers two jobs here, even though they are not the ones translatin
 **Language & linguistic terms (6):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
-
-**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 </details>
 

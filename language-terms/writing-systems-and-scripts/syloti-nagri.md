@@ -182,13 +182,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Syloti Nagri script</summary>
+<summary>Backlinks: 8 pages that link to Syloti Nagri script</summary>
 
 **Writing systems & script terms (2):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (2):** [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 

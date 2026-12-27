@@ -127,9 +127,9 @@ Here are some things to try.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Parent component</summary>
+<summary>Backlinks: 11 pages that link to Parent component</summary>
 
-**Design systems (10):** [Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Wrapper](wrapper.md)
+**Design systems (9):** [Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Wrapper](wrapper.md)
 
 **Design tokens (1):** [Spacing](../design-tokens/spacing.md)
 

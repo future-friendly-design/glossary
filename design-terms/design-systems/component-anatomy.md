@@ -142,9 +142,9 @@ If your code library already has names for the parts, you can start from those.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Component anatomy</summary>
+<summary>Backlinks: 8 pages that link to Component anatomy</summary>
 
-**Design systems (6):** [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md)
+**Design systems (5):** [Component](../component.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md)
 
 **Design tokens (2):** [Naming pattern](../design-tokens/naming-pattern.md) · [Spacing](../design-tokens/spacing.md)
 

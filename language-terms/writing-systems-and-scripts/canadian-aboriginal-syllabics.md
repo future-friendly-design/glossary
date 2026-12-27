@@ -192,13 +192,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Canadian Aboriginal Syllabics script</summary>
+<summary>Backlinks: 12 pages that link to Canadian Aboriginal Syllabics script</summary>
 
 **Writing systems & script terms (2):** [Featural script](featural-alphabet.md) · [Syllabary](syllabary.md)
 
 **Language & linguistic terms (2):** [Language](../linguistics/language.md) · [Macrolanguage](../linguistics/macrolanguage.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (4):** [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
