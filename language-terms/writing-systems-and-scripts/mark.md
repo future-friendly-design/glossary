@@ -76,7 +76,7 @@ This one is about software, not type. A computer can store the same accented let
 
 * **Check the font covers the marks, not just the base letters:** a [typeface](../../programming-terms/fonts/typeface.md) can include every letter a language needs and still be missing the marks or the logic to place them, which leaves accented text rendering broken. Set a string with real marks, not just A to Z, before you commit to a font. See [font coverage](../../programming-terms/fonts/font-coverage.md).
 * **Budget line height for stacked marks:** languages such as Vietnamese put a vowel mark and a tone mark on one letter, and that stack rises higher than a single accent. Give those scripts room in your line-height [tokens](../../design-terms/design-token.md) so marks are not clipped by the line above.
-* **Normalize text before you store or compare it:** have the system rewrite incoming text into one standard form, so two spellings that look the same actually match and counts stay correct.
+* **Normalize text before you store or compare it:** have the system rewrite incoming text into one standard form, so two spellings that look the same actually match.
 
 ***
 
