@@ -112,7 +112,7 @@ To try this in your own system, start here.
 * [Brand](brand.md): one kind of theme. With several brands, this tier can have a second step for each brand's choices. Those can change with the brand, and the full set of colours behind them stays the same
 * [Colour ramp](colour-ramp.md): one colour in steps. The code library your developers use may bring its own, so ask before you build another
 * [Design system](../design-system.md): its team can keep a full set of options as an index, and give each project a short list
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the text. Most products use a few fonts, and the option tokens can say which ones are available
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Most products use a few fonts, and the option tokens can say which ones are available
 * [Scale](scale.md): steps in an order, such as small to large. A short scale is easier to choose from and to look after than every possible value
 * [Spacing](spacing.md): the empty space between things and inside them. Each amount can be an option, and its name can say its place on the scale and not its size
 * [Token value](token-value.md): the answer a token holds. Option tokens are where most of the typed-in values are, so this is the place to change one
