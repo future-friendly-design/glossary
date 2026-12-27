@@ -119,7 +119,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits, such as the ones that line up in a column of prices. Not every typeface has them
 * [Font weight](font-weight.md): how thick the strokes are. One typeface may come in nine weights, and another in only one
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters, drawn to sit beside lowercase ones. Not every typeface has them
-* [Variable font](variable-font.md): one file that holds a range of weights or other styles of a typeface, so you may be able to use a weight between two named ones
+* [Variable font](variable-font.md): one file that holds a range of styles of a typeface. When weight is one of them, you may be able to use a weight between two named ones
 
 </details>
 
@@ -127,7 +127,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 <summary>To change the typeface: what do you look at again? (5)</summary>
 
-* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has its own two numbers, so a label that looked centred may not
+* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has numbers of its own, so a label that looked centred may not
 * [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for the new typeface
 * [Measure](../../design-terms/typography/measure.md): the length of a line. The shapes can be wider or narrower in the new typeface, so the same column holds a different number of characters

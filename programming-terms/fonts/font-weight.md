@@ -84,7 +84,7 @@ Here are four weight [tokens](../../design-terms/design-token.md) meeting two fo
 
 Four levels of [emphasis](../../design-terms/design-tokens/emphasis.md) in one script have become two in the other, and nobody chose that.
 
-A [variable font](variable-font.md) works differently, because one file holds a range of weights and any number inside the range can be used, not only the hundreds.<sup>16</sup>
+A [variable font](variable-font.md) works differently, because one file can hold a range of weights, and then any number inside the range can be used, not only the hundreds.<sup>16</sup>
 
 For a design system, this means doing three things:
 
@@ -124,7 +124,7 @@ For a design system, this means doing three things:
 
 * [Faux bold](faux-bold.md): bold that software imitates when a family has no bold font. To spot it, compare one large word with the same word in a real bold
 * [Typeface](typeface.md): the design that a font carries. One may come in nine weights and another in one, so look at the family before you plan with it
-* [Variable font](variable-font.md): one file that holds a range of weights. You can use any number inside its range, and not only the hundreds
+* [Variable font](variable-font.md): one file that can hold a range of weights. You can use any number inside its range, and not only the hundreds
 
 </details>
 

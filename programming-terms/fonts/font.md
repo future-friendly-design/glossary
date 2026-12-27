@@ -54,19 +54,19 @@ A font is not the same thing as a typeface. The typeface is the design of the sy
 
 It's important to remember that each [language](../../language-terms/linguistics/language.md) has different requirements for the [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) needs, even when two languages share the same [script](../../language-terms/writing-systems-and-scripts/script.md)! Vietnamese and English both use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese also needs [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) placed on top of other marks.<sup>6</sup>
 
-Fun fact: a single font file can hold at most 65,535 shapes,<sup>7</sup> and Unicode, the standard list of the world's characters, lists 172,808 characters as of version 18.0.<sup>8</sup>
+Fun fact: a single font can hold at most 65,535 shapes,<sup>7</sup> and Unicode, the standard list of the world's characters, lists 172,808 characters as of version 18.0.<sup>8</sup>
 
 So it's important to check that the font you are using supports all the languages required by your system, and you define fallback fonts as needed.
 
 Fonts are usually organized into families of files, where each file holds one [font weight](font-weight.md) in one style (like regular, bold or bold italic).<sup>9</sup> This is important to remember in design systems because each font file has to be loaded by the product and they are often licensed and priced independently.
 
-A [variable font](variable-font.md) is the exception, a single file that holds a range of styles.
+A [variable font](variable-font.md) is one exception, a single file that holds a range of styles.
 
 
 
 ### Common mistake
 
-**Leaving out the bold or italic file.** When a design asks for a bold or an italic that the product never loaded, the browser often fakes it. It thickens the regular shapes, which is called [faux bold](faux-bold.md),<sup>10</sup> or slants them, which is called [faux italic](faux-italic.md).<sup>11</sup> The fake looks rougher than the real font,<sup>12</sup> and in some scripts it can make the text harder to read.<sup>13</sup> Load a file for every weight and style the design uses.
+**Leaving out the bold or italic file.** When a design asks for a bold or an italic that the product never loaded, the browser often fakes it. It thickens the regular shapes, which is called [faux bold](faux-bold.md),<sup>10</sup> or slants them, which is called [faux italic](faux-italic.md).<sup>11</sup> The fake looks rougher than the real font,<sup>12</sup> and in some scripts it can make the text harder to read.<sup>13</sup> Load a font that has every weight and style the design uses.
 
 ### In practice
 
@@ -126,7 +126,7 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 * [OpenType features](opentype-features.md): named instructions in a font file, such as the one for digits that line up in a column. Not every font has every feature, so check before you design with one
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Together, your fonts need a shape for every symbol that your languages use
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): a mark that shows the tone of a syllable. In Vietnamese it can sit on top of another mark, so check that the two do not overlap
-* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It has more characters than one font file can hold shapes for, so you may need several fonts
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It has more characters than one font can hold shapes for, so you may need several fonts
 
 </details>
 
@@ -139,7 +139,7 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file, so that a page can appear sooner. The copy can lack shapes that the full font has, so test it with real text
 * [Font weight](font-weight.md): how thick the strokes are. Each weight is usually a file of its own, so every weight in the design can be one more file to load
 * [Theme](../../design-terms/theme.md): can give one token another typeface for each language. The product then needs the font files of each typeface
-* [Variable font](variable-font.md): one file that holds a range of weights or other styles. It can take the place of several files, but it is larger than one ordinary font file
+* [Variable font](variable-font.md): one file that holds a range of styles, such as weights. It can take the place of several files, but it is larger than one ordinary font file
 
 </details>
 
@@ -147,7 +147,7 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 
 <summary>To replace a font: what else in the design can change? (4)</summary>
 
-* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. Each font file has its own two numbers, so a centred label may move
+* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. Each font has numbers of its own, so a centred label may move
 * [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. Most kerning is stored in the font, so the gaps can change although nobody touched a setting
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for a font with taller shapes, or with marks that reach further
 * [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. The new font can look bigger or smaller at the same font size

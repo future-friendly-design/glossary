@@ -97,7 +97,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 * [Language](../../language-terms/linguistics/language.md): make the list for each language. "Supports Latin" does not tell you whether the font covers Vietnamese
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): Unicode keeps the Latin characters that Vietnamese needs in at least four groups, and a font made for English may cover only the first
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. List every script your product has to show, and then choose a font for each one
-* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It lists more characters than one font file can hold shapes for, so a product for every script needs several fonts
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It lists more characters than one font can hold shapes for, so a product for every script needs several fonts
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A font that covers the script is not enough: the language can also need other quotation marks and a larger line height
 
 </details>

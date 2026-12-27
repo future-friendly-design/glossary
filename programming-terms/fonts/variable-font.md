@@ -43,7 +43,7 @@ tags:
 
 A variable font is a kind of font file that holds a range of styles of a typeface, such as its weights, in a single file.<sup>1</sup>
 
-This is different from a standard [font](font.md), which has only one style or weight per file. This means to support a normal font weight and a bold font weight, a product loads one file with a variable font, and two files with standard fonts.
+This is different from a standard [font](font.md), which has only one style or weight per file. This means to support a normal font weight and a bold font weight, a product loads one file with a variable font that has a weight axis, and two files with standard fonts.
 
 ### Why it matters in design systems
 
