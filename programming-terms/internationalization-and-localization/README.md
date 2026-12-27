@@ -46,7 +46,7 @@ A product needs a way to say which language and which regional conventions it is
 
 [**CLDR**](cldr.md)
 
-CLDR is a shared public collection of data that records how each language writes things such as dates, numbers and sorted lists in each place it is used, so that software can look those conventions up instead of every product working them out.
+CLDR is a shared public collection of data that records how different languages and places write things such as dates, numbers and sorted lists, so that software can look those conventions up instead of every product working them out.
 
 [**ICU**](icu.md)
 
@@ -58,7 +58,7 @@ A language tag is a short code that labels a piece of text or other content with
 
 [**Locale**](locale.md)
 
-A locale is a short code that names a language and a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.
+A locale is a short code that names a language, and often a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.
 
 #### What changes when the language changes
 

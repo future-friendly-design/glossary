@@ -49,7 +49,7 @@ The name ICU stands for International Components for Unicode.<sup>3</sup> [Unico
 
 Your phone shows today's date the way you expect it, in most apps, including apps made by people who have never seen your language. Those people did not study how your language writes a date. Their code asked for "this date, for this reader", and something else handed back the finished text. Often that something is ICU.
 
-The reader is described by a [locale](locale.md), a short code that names the preferences of one language as it is used in one place. Give ICU a value and a locale, and it does jobs like these:
+The reader is described by a [locale](locale.md), a short code for a language, and often a place. Give ICU a value and a locale, and it does jobs like these:
 
 | Job | What ICU does |
 | --- | ------------- |
@@ -62,9 +62,9 @@ ICU is the code. The conventions it follows when it sorts and formats come from 
 
 Most products reach ICU indirectly. An app asks the operating system to format a date, the operating system calls ICU, and ICU reads CLDR.<sup>11</sup> ICU is also not the only code that reads CLDR, since other programming languages have libraries of their own that do the same job.<sup>12</sup> Web pages get a similar set of services from the browser, covering comparing text, formatting numbers, and formatting dates and times.<sup>13</sup>
 
-The place a designer or a writer is most likely to meet ICU by name is in the text sent to translators. ICU has a way of writing one message that holds several versions of a sentence, and the software picks a version by a number, following the plural rules of the language.<sup>14</sup> One message can hold both `{host} invites {guest} to her party.` and `{host} invites {guest} and # other people to her party.`<sup>15</sup> The words in curly brackets and the `#` are slots, filled in when the message is shown.
+The place a designer or a writer is most likely to meet ICU by name is in the text sent to translators. ICU has a way of writing one message that holds several versions of a sentence, and the software picks a version by a number, following the plural rules of the language.<sup>14</sup> One message can hold both `{host} invites {guest} to her party.` and `{host} invites {guest} and # other people to her party.`<sup>15</sup> The words in curly brackets and the `#` are gaps, called placeholders, which software fills in when the message is shown. Another language can need more versions than English: Arabic can need six.<sup>16</sup>
 
-This is where ICU reaches into design. A message has to be written and translated as one whole unit, because translators move the slots around to suit the grammar of their language.<sup>16</sup> A [component](../../design-terms/component.md) that builds a sentence out of separate pieces, a number here and a fixed word there, takes that freedom away, and the result reads wrongly in languages whose word order or plural forms differ from the one it was designed in. So design text components to hold whole sentences with slots in them, and write each version of the sentence out in full.<sup>17</sup>
+This is where ICU reaches into design. A message has to be written and translated as one whole unit, because translators move the placeholders around to suit the grammar of their language.<sup>17</sup> A [component](../../design-terms/component.md) that builds a sentence out of separate pieces, a number here and a fixed word there, takes that freedom away, and the result can read wrongly in languages whose word order or plural forms differ from the one it was designed in. So design text components to show one whole message, not pieces of one, and write each version of the sentence out in full.<sup>18</sup>
 
 ***
 
@@ -93,7 +93,7 @@ This is where ICU reaches into design. A message has to be written and translate
 <summary>To write a message that people can translate: what goes into it? (3)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface. Let it hold one whole message with its gaps, because a sentence built from separate pieces cannot be put in another order
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In Arabic, the word after a number can take six forms, so one message can need more versions than in English
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Arabic can need six versions of a message with a number in it, so do not plan for only two
 * [Localization (l10n)](localization.md): adapting a product to one language and place. A translator has to be able to move a gap such as `{guest}` to another place in the sentence
 
 </details>
@@ -146,5 +146,6 @@ This is where ICU reaches into design. A message has to be written and translate
 13. "the ECMAScript Internationalization API, which provides language sensitive string comparison, number formatting, date and time formatting, and more" - Intl (MDN) [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl)
 14. "Use a "plural" argument to select sub-messages based on a numeric value, together with the plural rules for the specified language" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
 15. "=1 {{host} invites {guest} to her party.}" and "other {{host} invites {guest} and # other people to her party.}" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
-16. "a message has to be written and translated as a single unit, typically a string with placeholder syntax for the variable elements" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
-17. "use complex arguments as the outermost structure of a message, and write full sentences in their sub-messages" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
+16. The Arabic row lists six cardinal categories: "zero", "one", "two", "few", "many" and "other" - Language Plural Rules, CLDR 48 charts [https://www.unicode.org/cldr/charts/48/supplemental/language_plural_rules.html](https://www.unicode.org/cldr/charts/48/supplemental/language_plural_rules.html)
+17. "a message has to be written and translated as a single unit, typically a string with placeholder syntax for the variable elements" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
+18. "use complex arguments as the outermost structure of a message, and write full sentences in their sub-messages" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
