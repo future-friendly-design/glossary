@@ -26,7 +26,7 @@ A typeface is the design of [symbols](../../language-terms/writing-systems-and-s
 
 #### The lines and heights type is measured from
 
-Every other measurement here starts from the baseline. Cap height and x-height belong to scripts with uppercase and lowercase letters, such as Latin, so not every script has them.
+Most other measurements here start from the baseline. Cap height and x-height belong to scripts with uppercase and lowercase letters, such as Latin, so not every script has them.
 
 [**Baseline**](baseline.md)
 
@@ -70,7 +70,7 @@ In typography, letter spacing is another name for tracking, the adjustment of th
 
 #### Space between lines, and how long a line runs
 
-Line height is how much space each line takes up, including the text. Leading is an older word, and it can mean only the extra space between the lines. Vertical trim removes the space that line height leaves above and below the letters. Measure is the length of the line.
+Line height is how much space each line takes up, including the text. Leading is an older word, and it can mean only the extra space between the lines. Vertical trim removes the extra space above and below the text in a text box. Measure is the length of the line.
 
 [**Leading**](leading.md)
 
@@ -124,7 +124,7 @@ In typography, a script typeface is a typeface drawn to look like handwriting.
 
 #### Terms from other sections
 
-These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface, font weight is one of the things that describes a font, and the last two describe how a script sits on its lines.
+These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface, font weight is one of the things that describes a font, and the last two describe how a script sits on its lines and which way the lines run.
 
 [**Font**](../../programming-terms/fonts/font.md)
 

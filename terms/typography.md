@@ -69,7 +69,7 @@ Two languages that share a script can need different values too. A line height t
 * [Font](../programming-terms/fonts/font.md): the file that holds the shapes. A new font can change how tall the letters are, how they are spaced and how the digits look
 * [Font weight](../programming-terms/fonts/font-weight.md): how thick the strokes are. Not every font has every weight, so check before you use one in a text style
 * [Script (typeface)](../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. It suits some brands, and it is less legible in labels and passwords
-* [Typeface](../programming-terms/fonts/typeface.md): the design that a set of letters shares. It is the choice that people notice most, and one part of typography
+* [Typeface](../programming-terms/fonts/typeface.md): the design that a set of letters shares. Choosing one is a part of typography, and it is the part that people notice most
 
 </details>
 
