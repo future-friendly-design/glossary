@@ -75,7 +75,7 @@ The larger problem is whether a layout exists at all. For most of the world's la
 <summary>To choose a shortcut or test a field: what does each key do? (3)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. The key marked `2` in the United States gives `é` on a French layout, so a shortcut on `2` needs Shift there
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Some layouts have a key that types no finished character until the next letter, so a field should not show an error at that key
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Some layouts have a key that types no finished character until the next key, so a field should not show an error at that key
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Several layouts can be in use for one language, so its name does not tell you where the keys are
 
 </details>

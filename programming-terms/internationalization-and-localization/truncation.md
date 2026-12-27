@@ -95,9 +95,9 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 <summary>To decide if text may be cut: what else can the component do? (5)</summary>
 
-* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. If a text is cut, give readers a way to all of it, such as showing it when they tab to the button or select it
-* [Component](../../design-terms/component.md): a reusable piece of an interface. It can also let the text wrap, or let the box grow. Say in its specification which one it does, and never cut a button label or an error message
-* [CSS](../css.md): the code that styles web pages. Its setting hides the end of the text and keeps the words. Other code can cut the text itself, and then the rest is gone
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. If a text is cut, give readers a way to all of it, such as showing it when they select it or reach it with the keyboard
+* [Component](../../design-terms/component.md): a reusable piece of an interface. It can also let the text wrap, or let the box grow. Say in its specification which one it does, and take care with button labels and error messages, because the hidden part is often the meaning
+* [CSS](../css.md): the code that styles web pages. Its setting `text-overflow` hides the end of the text and keeps the words. Other code can cut the text itself, and then the rest is gone
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Name there the text that may never be cut, so that each team does not have to decide this again
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. A label that fits in the first language can be cut in the second, so test with longer text
 
@@ -108,7 +108,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 <summary>To avoid cutting a character in half: what does the software count? (5)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. What a reader sees as one can be several, so "the first 20 characters" can end in the middle of one
-* [Code point](../text-in-software/code-point.md): the number Unicode gives a character. An accent can have its own number, so a cut between two numbers can take the accent off a letter
+* [Code point](../text-in-software/code-point.md): the number Unicode gives a character. An accent can have its own number, so a cut between two numbers can take the accent off a symbol
 * [Code unit](../text-in-software/code-unit.md): the smallest piece of storage an encoding uses. The length of a text in JavaScript counts these, and a cut by that length can split an emoji
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): what a reader counts as one character. When a limit has to be counted, count these, and cut only between them
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also has rules for where one visible character ends, so developers do not have to invent their own
@@ -120,8 +120,8 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 <summary>To cut text in a script with marks: what has to stay together? (4)</summary>
 
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Cut नमस्ते after four code points and the reader sees नमस्, which stops in the middle of a written unit
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. It can be stored as a character of its own, so a cut can leave the letter and lose its mark
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the cut in each script you support, because several symbols can belong to one written unit
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. It can be stored as a character of its own, so a cut can keep a symbol and lose its mark
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Test the cut in each script you support, because several symbols can belong to one written unit
 * [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that cancels the vowel built into a consonant. A cut right after it can separate two consonants that belong together
 
 </details>
@@ -133,7 +133,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 * [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): left-to-right and right-to-left text in one line. The hidden part is what sits at the end of the line on the screen, so check that a name or a price is not the part that goes
 * [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. The end of the line is at the bottom, so the ellipsis goes there
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The line ends on the left, so an ellipsis drawn on the right is at the wrong end
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Set the direction in the code and let the software add the ellipsis, because three dots that somebody typed do not move to the other end
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Set the direction in the code, because without it the ellipsis of an Arabic text can end up on the right
 * [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom, as Japanese can be set. The height of the column decides where the text is cut, and not its width
 
 </details>
@@ -144,8 +144,8 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A cut that looks fine in one language can break a character or a word in the next, so test in each one
 * [Pseudolocalization](pseudolocalization.md): a test that swaps your text for a fake translation with a bracket at each end. When the closing bracket is missing, the text was cut
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It decides which way the line runs and whether there are spaces between words, so one rule for cutting text may not fit them all
-* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. To cut after a whole word, software has to find where the word ends, and a space does not always show that
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It decides which way the line runs and which symbols belong together, so one rule for cutting text may not fit them all
+* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. To cut after a whole word, software first has to find where that word ends
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. It has no spaces between words, so code that cuts at the last space may find none
 
 </details>

@@ -107,7 +107,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 <summary>To add a language: what do you find out first? (5)</summary>
 
 * [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. Show it in the language picker, because somebody who cannot read the rest of the page still has to find it
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A second country can bring a new language, or the same one with other habits. Look up what a new one changes, from its script to your components
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A second country can bring a new language, or the same one with other habits. A new language can change the script, the fonts and the layout of your components
 * [Language tag](language-tag.md): a short code that says which language a piece of text is in. Without it, a screen reader can read French aloud as if it were English
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A language in a script you already support is usually a smaller job than one that brings a new script
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): a script together with the rules of one language. Check both, because two languages in one script can still have different spelling and punctuation
@@ -119,7 +119,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 <summary>To design components that hold any language: what happens when the words change? (5)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let its text wrap and its box grow, because a button drawn to fit "Search" may cut off a translation
-* [Component library](../../design-terms/design-systems/component-library.md): the components a team publishes for others to use. When you change what a component does with a long label, publish the library again, or products keep the old one
+* [Component library](../../design-terms/design-systems/component-library.md): the components a team publishes for others to use. When you change what a component does with a long label, publish the library again, or products keep the version they have
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Settle there whether text wraps, grows its box or is cut, because the same question comes up again on every screen
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. The shortest labels tend to grow the most, so test buttons and tabs first
 * [Truncation](truncation.md): cutting text short to fit. It hides words from the reader, so make it the last choice
@@ -156,7 +156,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 <summary>To follow the rules of each language and place: what should software look up, so that nobody types it in? (5)</summary>
 
-* [Case mapping](case-mapping.md): changing small letters to capitals, or back. The capital of `i` is `İ` in Turkish, so software needs to know the language of the text, and not only the language of the reader
+* [Case mapping](case-mapping.md): changing small letters to capitals, or back. The capital of `i` is `İ` in Turkish, so software needs to know the language of the text, and not the language of the reader
 * [CLDR](cldr.md): a shared collection of data about languages. It holds how dates, numbers and plurals are written in many of them, so check that yours is there before you collect it yourself
 * [Collation](collation.md): the rules for putting text in order. Swedish puts `ä` after `z` and German puts it with `a`, so software needs to know whose rules to use
 * [ICU](icu.md): ready-made code that many products use to write dates and sort lists. It can also choose the right version of a message for the number in it, when somebody has written all the versions that the language needs
@@ -168,10 +168,10 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 
 <summary>To store, show and find every name: what can go wrong with the text itself? (5)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. A reader can see one letter where software counts two characters, so a limit of 20 may stop a name too early
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. A reader can see one symbol where software counts two characters, so a limit of 20 may stop a name too early
 * [Character encoding](../text-in-software/character-encoding.md): the agreed way to store characters as numbers. When two tools use different ones, `é` can turn into `Ã©`
 * [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. A name can be stored correctly and still appear as empty boxes, so check the font for every language you add
-* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. Thai has no spaces between words, so a search that splits text at the spaces treats a whole sentence as one word
+* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. Thai has no spaces between words, so a search that splits text at the spaces can treat a whole phrase as one word
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Storing text with it makes room for many scripts, and you still need fonts to show them
 
 </details>
