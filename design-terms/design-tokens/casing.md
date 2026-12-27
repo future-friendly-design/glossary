@@ -117,7 +117,7 @@ If another casing suits your team better, use it. These help with any of them.
 <summary>To choose a casing: what has to match? (6)</summary>
 
 * [Component](../component.md): a part you reuse. In React, a component's name in code has to start with a capital, so it can differ from the name in the design file
-* [Component property](../design-systems/component-property.md): a setting on a component, such as its size. Look at the names in the code library first, because the same casing there saves translating
+* [Component property](../design-systems/component-property.md): a setting on a component, such as its size. Look at the names in the code library first, because the same casing there saves translating. For tokens, a tool can change the casing
 * [CSS](../../programming-terms/css.md): the code that styles web pages. CSS writes the names of its properties in kebab case, such as `background-color`, so a token name in kebab case can use them as they are
 * [Design token](../design-token.md): a design decision with a name. Published design systems use different casings for their tokens, so there is no single right one
 * [Naming convention](naming-convention.md): a team's rules for words, order and formatting. Casing is one part of the formatting, so agreeing on it leaves the words and the order open

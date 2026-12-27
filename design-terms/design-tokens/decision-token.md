@@ -14,7 +14,7 @@ child_of: token-structure
 contrasts_with:
   - alias-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors: [sam-gordashko]
 further_reading:
   - title: Design Tokens Format Module 2025.10 (Design Tokens Community Group)
@@ -98,24 +98,68 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-Other teams call these semantic tokens or system tokens.<sup>9</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), calls this tier semantic tokens.<sup>10</sup>
+**Parent:** [Token structure](token-structure.md)
 
-Take care with the word semantic. It means that a name has meaning, but the option names and the component-specific names are meaningful too, so this glossary uses decision token for this tier. Some people also call everything in the middle an alias. In this glossary [alias token](alias-token.md) is its own term, for any token that references another, in any tier.
+**Also called:**
 
-Design decision is another phrase to watch. Every design token records a design decision, but a decision token is only the middle tier.
+* Semantic token: the name in [Spectrum](https://spectrum.adobe.com/page/design-tokens/), Adobe's design system. Names in the other tiers have meaning too, so this glossary uses "decision token"
+* System token: listed in [an article on martinfowler.com](https://martinfowler.com/articles/design-token-based-ui-architecture.html#DecisionTokensDefiningHowStylesAreApplied), and used by [Material Design](https://github.com/material-components/material-web/blob/main/docs/theming/README.md), by Google
+* Functional token: the name in [Primer](https://primer.style/product/primitives/token-names/), GitHub's design system
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To make a decision: which option does it take, and what is it for? (5)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. Most decision tokens do, and so do tokens in other tiers, so the two names do not mean the same
+* [Colour ramp](colour-ramp.md): one colour in steps. When light and dark each have a ramp, a decision token can reference the same step in both
+* [Option token](option-token.md): a value you can choose from. It says which grey this is, and the decision token says what the grey is for
+* [Scale](scale.md): steps in an order. A decision token can reference step 500 in light mode and step 300 in dark mode, and keep its name
+* [Token value](token-value.md): the answer a token holds. In a decision token it is usually the name of another token, and not a colour code
+
+</details>
+
+<details>
+
+<summary>To name it: will people understand the name, and will it stay true? (3)</summary>
+
+* [Design system](../design-system.md): its team can share these tokens with people in other jobs, such as product and marketing, and a short list is easier to choose from
+* [Design token](../design-token.md): a design decision with a name. A name for the intended use can stay true when the value changes, and `purple-button` cannot
+* [Token name](token-name.md): how people and code ask for a token. A name that only its writer understands sends other people to a different token, so ask the people who will use it, such as marketing
+
+</details>
+
+<details>
+
+<summary>To switch the look: what changes, and what keeps its name? (5)</summary>
+
+* [Brand](brand.md): one kind of theme. When a team changes the brand's colour, the decision token can take the new colour and keep its name
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. When a decision token takes another value, the button's own token can follow and keep its name
+* [Elevation](elevation.md): how far something looks lifted off the page. A level called `low` or `high` is a decision, and it still fits after the shadow is drawn again
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as light and dark. If text is easy to read in one and not in the other, the decision token can take another step of the scale there
+* [Theme](../theme.md): the styling decisions for one context, such as a brand or dark mode. The theme gives the decision token another value, and a button that uses the token still asks for the same name
+
+</details>
+
+<details>
+
+<summary>Backlinks: 24 pages that link to Decision token</summary>
+
+**Design tokens (18):** [Alias token](alias-token.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
+
+**Design systems (6):** [Accessibility](../design-systems/accessibility.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10 (Design Tokens Community Group)](https://www.designtokens.org/tr/2025.10/format/)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "Functional tokens represent global UI patterns. Example functional tokens bgColor-inset borderColor-default" - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 2. "Core tokens are global colors that are used across components. They are named and grouped by the common UI element that they are applied to." - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
@@ -125,5 +169,3 @@ Design decision is another phrase to watch. Every design token records a design 
 6. "Semantic tokens are the primary way consumers interact with Spectrum design tokens." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
 7. "Once I start to narrow down my options and make some decisions about how I intend things to work in my system." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 8. "These tokens provide meaningful context about my intentions." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-9. "Decision tokens (also called semantic tokens or system tokens) specify how those style options should be applied contextually across the UI." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#DecisionTokensDefiningHowStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#DecisionTokensDefiningHowStylesAreApplied)
-10. "Semantic tokens define how design decisions are used throughout the system." - Design tokens, Spectrum, Adobe [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)

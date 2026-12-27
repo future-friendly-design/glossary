@@ -137,9 +137,9 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Token description</summary>
+<summary>Backlinks: 11 pages that link to Token description</summary>
 
-**Design tokens (8):** [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md)
+**Design tokens (5):** [Design token](../design-token.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
 **Design systems (5):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](../design-systems/documentation.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md)
 

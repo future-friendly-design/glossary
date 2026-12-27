@@ -102,8 +102,6 @@ So for a [design system](../../design-terms/design-system.md), supporting RTL is
 
 **Typography (2):** [Baseline](../../design-terms/typography/baseline.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md)
 
-**Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
-
 **Design systems (2):** [Component property](../../design-terms/design-systems/component-property.md) · [Design system](../../design-terms/design-system.md)
 
 **Font terms (1):** [OpenType](../../programming-terms/fonts/opentype.md)
