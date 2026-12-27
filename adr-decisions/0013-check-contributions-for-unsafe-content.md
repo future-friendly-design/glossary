@@ -30,7 +30,8 @@ To allow a new tag or GitBook block, add it to the list at the top of the script
 **Added 2026-12-27, reusable content (Claude's proposal):** GitBook's `include` block shows text from another file on a page.
 It was refused like every block that is not on the list, and no reason of its own was written down.
 The risk is text that nobody checked, so it is allowed only when it names a markdown file in `.gitbook/includes/` that is in the repo, by a path relative to the page, as [GitBook's docs](https://gitbook.com/docs/creating-content/reusable-content) describe (read 2026-12-27).
-The script reads that file by the same rules as a page, and a change to it shows in the pull request like any other.
+The block stands alone on its line, with only letters, digits and `.`, `_`, `-`, `/` in the path, and the script reads it from the source as it is written. In the finished page a piece of code in the path is gone, so another file could have come in unread; an independent review found that.
+The script reads the included file by the same rules as a page, and a change to it shows in the pull request like any other.
 An included file cannot include another one, so that a reviewer finds all the text in one step.
 
 ### Documented in:

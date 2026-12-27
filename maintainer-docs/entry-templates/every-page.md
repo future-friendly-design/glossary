@@ -65,7 +65,7 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 ## Definition
 
 - The first sentence names the term, stands on its own and can be quoted. `summary` in the frontmatter is the same sentence, word for word.
-- Settle first what kind of term it is, from sources in its own field: a typography term, a CSS property, a tool's setting? Line height opened as a property in CSS and design tools, and it is a typography term.
+- Settle first what kind of term it is, from sources in its own field: a typography term, a CSS property, a tool's setting?
 - It says what kind of thing the term is, not only what it looks like or does. A nukta is "a dot-shaped mark", not "a dot".
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
@@ -111,7 +111,7 @@ On design token, design system and systems thinking pages the same model applies
 ### Choose the form
 
 - **Running text** when one part leads to the next, usually with one step in each paragraph.
-- **A table** when many parts sit side by side, or when the section gets long. A sentence above it says when to pay attention, and each row says what changes what. The table is enough: do not add a paragraph after it to make a chain. If a step is missing, put it in its row. See [Tables](#tables).
+- **A table** when many parts sit side by side, or when the section gets long. A sentence above it says when to pay attention, and each row says what changes what. The table is enough: do not add a paragraph after it to make a chain. If a step is missing, put it in its row.
 - **Not bullets with one effect in each,** because they lose the links between the parts.
 - **`#### Examples`** at the end of the section, usually only when a second case changes the answer. On Script, Serbian keeps the layout and Punjabi changes it.
 
@@ -123,17 +123,18 @@ Sam approved this opening for Baseline on 2026-12-27. The first sentence is hers
 
 What to learn from it (Claude's proposal):
 
-1. **Zoom out.** Say early which part of the design system the term belongs to.
+1. **Zoom out.** Say which part of the design system the term belongs to, such as typography, a component, a token or the content. You can start from something a person knows or can see, if the first two sentences get there.
 2. **Say what it helps a team decide,** on something they know, such as a button.
-3. **Follow one real case, and only then zoom in to the technology.** The reason comes first, and a term is explained before it is used.
+3. **Say when to pay attention to the term,** in those two sentences or right after.
+4. **Follow one real case, and only then zoom in to the technology.** The reason comes first, and a term is explained before it is used.
 
-Not like this, from an older version of Baseline: "At the script level of the design system, the position of symbols along its baseline is defined by the script rules". The reader meets a part before the whole.
+Not like this, from Baseline before this opening, which that page does not have yet: "At the script level of the design system, the position of symbols along its baseline is defined by the script rules". The reader meets a part before the whole.
 
 Use the move, and not the words.
 
 ### Write it
 
-- **Open in the page's own words.** Start from something that a person who is not a specialist knows or can see, or from the whole system. Say when to pay attention to the term, and usually what it is, in a few words. Read the openings of several pages side by side. If they all say "If we zoom out", or "X connects A to B", they read as copies. An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
+- **Open in the page's own words.** Usually say what the term is, in a few words. Read the openings of several pages side by side. If they all say "If we zoom out", or "X connects A to B", they read as copies. An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
 - **Be specific:** Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
   - Does a page or a source say that the first leads to the second? A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.

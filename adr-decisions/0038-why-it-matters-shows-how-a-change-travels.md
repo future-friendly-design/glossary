@@ -47,8 +47,8 @@ Sam said about several of them: "its lost the systems thinking approach to writi
 About Baseline she said: "WE also don't mention a design system until the end of the section."
 She then proposed a new first sentence for Baseline, "If we zoom out to look at the entire design system, the baseline is a part of the typography text rendering part of the system for horizontal languages that run ....".
 Claude tidied it and wrote the second sentence, and she said to the two together: "yes this is good."
-She asked for it to be passed on to everybody who writes this section. The rest of that section is not approved yet.
-What the opening teaches is Claude's reading: zoom out to the part of the design system the term belongs to, say what it helps a team decide on something they know, then follow one real case, and only then zoom in to the technology.
+She asked for it to be passed on to the agents "who are struggling to understand how to write this section from a systems thinking perspective". The rest of that section is not approved yet.
+What the opening teaches is Claude's reading: zoom out to the part of the design system the term belongs to, say what it helps a team decide on something they know, say when to pay attention to it, then follow one real case, and only then zoom in to the technology.
 A page takes the move and not the words, because the same first words on every page would read as copies.
 To make room in the template, the small trial behind "An AI reader has to be Opus" moved here: Opus caught the sentence that Sam had found 2 of 2 times, and Sonnet 0 of 4.
 

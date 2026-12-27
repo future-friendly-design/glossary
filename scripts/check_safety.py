@@ -51,6 +51,7 @@ ATTRIBUTES = set("href src alt id width height lang dir align start rowspan cols
 BLOCKS = {"hint", "endhint", "tabs", "endtabs", "tab", "endtab", "content-ref", "endcontent-ref"}
 # The one place a page may include text from. Every markdown file in it is checked like a page, so nothing comes in unread
 INCLUDES = ".gitbook/includes/"
+INCLUDE = re.compile(r'^\{% include "([A-Za-z0-9._/-]+)" %\}$', re.M)
 NEVER = re.compile(r"<\s*/?\s*(script|iframe|object|embed|svg|math|form|input|button|style|link|meta|base|video|audio)\b", re.I)
 # Not pages: these hold rules and syntax examples for contributors and AI tools, so a person reviews each change to them
 INSTRUCTIONS = {"AGENTS.md", "CLAUDE.md", "skill.md"}
@@ -262,18 +263,25 @@ def read_page(text):
     return page, [("https://" + u if u.lower().startswith("www.") else u) for u in urls + [url for url, _ in page.links]]
 
 
-def check_include(page, block, files):
-    """What is wrong with a block that includes a file, or None. `files` is every file in the repo."""
-    if page.startswith(INCLUDES):
-        return "an included file cannot include another one; write the text in this file"
-    # The whole block, written the one way GitBook writes it. The path has no room for an address, a code or a query
-    m = re.match(r'\{% include "([\w./-]+)" %\}', block)
-    path = posixpath.normpath(posixpath.join(posixpath.dirname(page), m[1])) if m else ""
-    if not (path.startswith(INCLUDES) and path.endswith(".md")):
-        return f'include only a markdown file in {INCLUDES}, by its path from this page, as {{% include "../{INCLUDES}name.md" %}}'
-    if path not in files:
-        return f"it includes {path}, which is not in the repo"
-    return None
+def check_includes(page, text, files):
+    """The page without its good includes, and what is wrong with the others. `files` is every file in the repo.
+
+    It reads the source as it is written. In the finished page, code, tags and images are gone from the text,
+    so a path read there could name another file than the one GitBook opens.
+    """
+    problems = []
+    for path in INCLUDE.findall(text):
+        path = posixpath.normpath(posixpath.join(posixpath.dirname(page), path))
+        if page.startswith(INCLUDES):
+            problems.append("an included file cannot include another one; write the text in this file")
+        elif not (path.startswith(INCLUDES) and path.endswith(".md")):
+            problems.append(f"it includes {path}; include only a markdown file in {INCLUDES}")
+        elif path not in files:
+            problems.append(f"it includes {path}, which is not in the repo")
+    rest = INCLUDE.sub("included text", text)  # a word, so that the lines around it keep their meaning
+    if re.search(r"\{%-?\s*include", rest, re.I):  # shown as code too, because GitBook may still act on it
+        problems.append(f'write an include alone on its line, as {{% include "../{INCLUDES}name.md" %}}, with only letters, digits and . _ - / in the path')
+    return rest, problems
 
 
 def check_page(page, text, files=()):
@@ -282,18 +290,14 @@ def check_page(page, text, files=()):
         problems.append(f"{page}, line {number}: remove the hidden character {name}")
     if page in INSTRUCTIONS:
         return problems, looks
-    read, urls = read_page(text)
+    rest, wrong = check_includes(page, text, files)
+    problems += [f"{page}: {w}" for w in wrong]
+    read, urls = read_page(rest)
     problems += [f"{page}: {p}" for p in read.problems]
     if not problems:  # ones written as a code, such as &#x202e;
         problems += [f"{page}: remove the hidden character {name}" for _, name in hidden_characters("".join(read.text + ["\n", *read.alts]))]
-    prose = "".join(read.text)
-    for m in re.finditer(r"\{%-?\s*([^\s%]+)", prose):
-        block = m[1]
-        if block == "include":
-            wrong = check_include(page, prose[m.start():], files)
-            if wrong:
-                problems.append(f"{page}: {wrong}")
-        elif block not in BLOCKS:
+    for block in re.findall(r"\{%-?\s*([^\s%]+)", "".join(read.text)):
+        if block not in BLOCKS:
             problems.append(f"{page}: the GitBook block {block!r} is not one the glossary uses; ask a maintainer")
     for url in urls:
         wrong = check_address(url)

@@ -115,6 +115,7 @@ Both are optional, so never hold an entry back because it has none.
 ## GitBook syntax (custom blocks)
 Entries are plain markdown today.
 If you add GitBook custom blocks (hints, tabs, cards, content-refs, includes) or touch `.gitbook.yaml` / `SUMMARY.md` config, read `skill.md` in the repo root for the correct GitBook-flavored syntax before authoring them.
+One form there does not work here: write an include as `{% include "../.gitbook/includes/name.md" %}`, with the path from the page to the file, alone on its line. `scripts/check_safety.py` refuses the numbered form.
 
 > Maintainers: `skill.md` is GitBook's official, maintained syntax reference.
 > Keep a copy committed in the repo root and refresh it from GitBook's docs (https://gitbook.com/docs/creating-content/ai-coding-assistants-and-skillmd) when GitBook ships new block types.

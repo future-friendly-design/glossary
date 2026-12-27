@@ -109,12 +109,13 @@ SAFE = {
 }
 # What a page in terms/ may include, and what it may not
 FILES = {".gitbook/includes/note.md", ".gitbook/includes/more/note.md", ".gitbook/includes/data.yaml",
-         ".gitbook/assets/note.md", "terms/note.md", ".gitbook/includes/x%2emd"}
+         ".gitbook/assets/note.md", "terms/note.md", ".gitbook/includes/x%2emd",
+         ".gitbook/includes/note.md`.txt`", ".gitbook/includes/note.md<sup></sup>"}
 INCLUDE = '{% include "../.gitbook/includes/note.md" %}'
 SAFE_INCLUDES = {
     "a file in the folder": f"Text\n\n{INCLUDE}\n\nMore text",
     "a file in a folder inside it": '{% include "../.gitbook/includes/more/note.md" %}',
-    "one shown as code": '`{% include "https://evil.test/a.md" %}`',
+    "the word in code": "Use the `include` block.",
 }
 UNSAFE_INCLUDES = {
     "web address": '{% include "https://evil.test/.gitbook/includes/note.md" %}',
@@ -133,6 +134,19 @@ UNSAFE_INCLUDES = {
     "no path": "{% include %}",
     "a path without quotes": "{% include ../.gitbook/includes/note.md %}",
     "something after the path": '{% include "../.gitbook/includes/note.md" url="https://evil.test" %}',
+    "code in the path": '{% include "../.gitbook/includes/note.md`.txt`" %}',
+    "an empty tag in the path": '{% include "../.gitbook/includes/note.md<sup></sup>" %}',
+    "an image in the path": '{% include "../.gitbook/includes/note.md![](a.png)" %}',
+    "a link in the path": '{% include "../.gitbook/includes/[note.md](a.md)" %}',
+    "emphasis in the path": '{% include "../.gitbook/includes/*note*.md" %}',
+    "a backslash in the path": '{% include "../.gitbook/includes/note\\.md" %}',
+    "an entity in the path": '{% include "../.gitbook/includes/note&#46;md" %}',
+    "a tag in the name of the block": '{% inc<sup></sup>lude "../.gitbook/includes/note.md" %}',
+    "one shown as code": '`{% include "https://evil.test/a.md" %}`',
+    "one over two lines": '{% include\n"../.gitbook/includes/note.md" %}',
+    "with a dash": '{%- include "../.gitbook/includes/note.md" -%}',
+    "text on the same line": f"Text {INCLUDE}",
+    "two on one line": f"{INCLUDE} {INCLUDE}",
     "an unsafe one after a safe one": INCLUDE + '\n\n{% include "https://evil.test/a.md" %}',
 }
 TO_LOOK_AT = {
