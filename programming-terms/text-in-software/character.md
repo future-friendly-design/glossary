@@ -48,7 +48,7 @@ When a Unicode specification or this glossary says "character" without qualifica
 
 Unicode also uses character to mean an abstract character,<sup>3</sup> which is a unit of information used for organizing, controlling, or representing text.<sup>4</sup> In software, when you change the [font](../fonts/font.md) used to visualize text in a particular [language](../../language-terms/linguistics/language.md), the [glyphs](../fonts/glyph.md) will change but the characters they represent remain the same.
 
-For languages with a writing system that combines [marks](../../language-terms/writing-systems-and-scripts/mark.md) and symbols to change the meaning of a single character, a [grapheme cluster](grapheme-cluster.md) is what a reader counts as one character on screen, which is often several characters combined.
+A [grapheme cluster](grapheme-cluster.md) is roughly what a reader counts as one character on screen. For languages with a writing system that combines [marks](../../language-terms/writing-systems-and-scripts/mark.md) and symbols, it is often several characters combined.
 
 For example, `é` can be one character or two. A reader sees one either way, but stored as a single [precomposed character](precomposed-character.md) it is one, and stored as the letter `e` followed by a [combining acute accent mark](combining-mark.md) it is technically two.
 
@@ -70,9 +70,9 @@ This matters in search indexing and when your design system has form inputs with
 
 <summary>To set a limit or a counter: what does the software count? (6)</summary>
 
-* [Combining mark](combining-mark.md): a character that attaches to the one before it, such as an accent. Software may count it separately, so a name can use up a limit sooner than its owner expects
+* [Combining mark](combining-mark.md): a character that attaches to a character before it, such as an accent. Software may count it separately, so a name can use up a limit sooner than its owner expects
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that a counter in a form counts what a reader counts, so that every form gives the same answer
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Names can be longer in one than in another, so try a limit with real names in each
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. In a script that uses many, such as Devanagari, a word can have twice as many characters as a reader counts
 * [Precomposed character](precomposed-character.md): one character that can also be stored as several. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two

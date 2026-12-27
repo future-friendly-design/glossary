@@ -4,7 +4,7 @@ slug: enclosing-mark
 aliases: []
 level: advanced
 depth: core
-summary: An enclosing mark is a character that draws a shape around the character before it, such as a circle or a box.
+summary: An enclosing mark is a character that is shown as a shape around the character it is attached to, such as a circle or a box.
 related:
   - combining-mark
   - mark
@@ -30,15 +30,15 @@ tags:
 
 ## Definition
 
-An enclosing mark is a [character](character.md) that draws a shape around the character before it, such as a circle or a box.
+An enclosing mark is a [character](character.md) that is shown as a shape around the character it is attached to, such as a circle or a box.
 
-For example, the keycap `1️⃣` is three characters: the digit `1`, an invisible character that asks for the emoji style (U+FE0F), and an enclosing mark (U+20E3) that draws the box around it.<sup>1</sup>
+For example, the keycap `1️⃣` is three characters: the digit `1`, an invisible character that asks for the emoji style (U+FE0F), and an enclosing mark (U+20E3) that adds the box around it.<sup>1</sup>
 
 ### Why it matters in design systems
 
-Some text puts a ring or a box around something and expects the two to travel together: a digit inside a circle, a key on a keyboard drawn as a labelled square. One way the computer can store that is as separate characters: the thing being enclosed, and a second character whose only job is to wrap around whatever came before it. The enclosing mark is that second character, and like any [combining mark](combining-mark.md) it cannot stand on its own.
+Sometimes a ring or a box belongs to the character inside it: a digit inside a circle, a key on a keyboard drawn as a labelled square. One way the computer can store that is as separate characters: the thing being enclosed, and a second character whose only job is to wrap around the character it is attached to. The enclosing mark is that second character, and like any [combining mark](combining-mark.md) it is not meant to stand on its own. The other way is one ready-made character, such as `①`. Software sees `①` and a `1` with an enclosing circle as different text.
 
-That makes it the third and last member of [Unicode](unicode.md)'s [Mark](../../language-terms/writing-systems-and-scripts/mark.md) category, alongside the nonspacing combining mark, which adds no width, and the [spacing combining mark](spacing-combining-mark.md), which does.<sup>2</sup> General Category Me, it is a kind of nonspacing mark that wraps around its base rather than sitting above or beside it.<sup>3</sup> For software the same rule applies as for other combining marks: the base and the enclosing mark together are a single [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, so cursor movement, selection, and counting should treat them as one, not two.<sup>4</sup>
+The enclosing mark is the third and last member of [Unicode](unicode.md)'s [Mark](../../language-terms/writing-systems-and-scripts/mark.md) category, alongside the nonspacing combining mark, which adds no width, and the [spacing combining mark](spacing-combining-mark.md), which does.<sup>2</sup> Its short name in Unicode is `Me`. Unicode also counts it as a kind of nonspacing mark, one that goes around its base rather than over, under, or through it.<sup>3</sup> It has no width of its own, and it can still make the text wider, because the shape has to fit around the base.<sup>4</sup> For software the same rule applies as for other combining marks: the base and the enclosing mark together are a single [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, so cursor movement, selection, and counting should treat them as one.<sup>5</sup>
 
 ***
 
@@ -53,7 +53,7 @@ That makes it the third and last member of [Unicode](unicode.md)'s [Mark](../../
 <summary>To count, cut or select it: what belongs together? (2)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. The keycap 1️⃣ is three of them, so a cut after the first leaves a plain `1`
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It holds the mark and what is inside it, so cut and count by clusters, and the keycap stays whole
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It holds the mark and what is inside it, so cut and count by clusters, and the keycap stays whole
 
 </details>
 
@@ -85,5 +85,6 @@ That makes it the third and last member of [Unicode](unicode.md)'s [Mark](../../
 
 1. An emoji keycap sequence is a digit (or `#` or `*`) followed by U+FE0F and U+20E3; U+FE0F is the emoji presentation selector, "used to request an emoji presentation for an emoji character" - Unicode Technical Standard #51: Unicode Emoji, definitions ED-9 and ED-14c [https://www.unicode.org/reports/tr51/#def\_emoji\_keycap\_sequence](https://www.unicode.org/reports/tr51/#def_emoji_keycap_sequence)
 2. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
-3. "A nonspacing mark with the General Category of Enclosing Mark (Me) ... Enclosing marks are a subclass of nonspacing marks that surround a base character, rather than merely being placed over, under, or through it" - Unicode Glossary: Enclosing Mark [https://www.unicode.org/glossary/#enclosing\_mark](https://www.unicode.org/glossary/#enclosing_mark)
-4. Enclosing marks have the Grapheme\_Cluster\_Break value Extend, and the rule for that value begins "Do not break before extending characters", so an enclosing mark stays in the same grapheme cluster as its base - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)
+3. "Enclosing marks are a subclass of nonspacing marks that surround a base character, rather than merely being placed over, under, or through it" - Unicode Glossary: Enclosing Mark [https://www.unicode.org/glossary/#enclosing\_mark](https://www.unicode.org/glossary/#enclosing_mark)
+4. "Such characters may be large enough to affect the placement of their base character relative to preceding and succeeding base characters" - The Unicode Standard, Version 18.0, Core Specification, Chapter 3, definition D53, which names the enclosing circle as an example [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/)
+5. Enclosing marks have the Grapheme\_Cluster\_Break value Extend, and the rule for that value begins "Do not break before extending characters", so an enclosing mark stays in the same grapheme cluster as its base - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)

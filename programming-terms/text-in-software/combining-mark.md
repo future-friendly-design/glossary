@@ -8,8 +8,8 @@ keywords:
 level: intermediate
 depth: core
 summary: >-
-  A combining mark is a character that attaches to the one before it, such as an
-  accent.
+  A combining mark is a character that attaches to a character before it, such
+  as an accent.
 related:
   - mark
   - diacritic
@@ -38,19 +38,19 @@ tags:
 
 ## Definition
 
-A combining mark is a [character](character.md) that attaches to the one before it, such as an accent.
+A combining mark is a [character](character.md) that attaches to a character before it, such as an accent.
 
 For example, the letter `n` followed by a combining tilde displays as `ñ`.
 
 ### Why it matters in design systems
 
-Writing all over the world builds one written unit out of a base plus something added to it: the tilde over `ñ`, the accent over `é`, a vowel mark placed beside a consonant. A computer has two ways to store a unit like that. It can treat the whole thing as a single character. Or it can store two characters, the base and the added piece, and rely on them being read together.
+Writing all over the world builds one written unit out of a base plus something added to it: the tilde over `ñ`, the accent over `é`, a vowel mark placed beside a consonant. A computer often has two ways to store a unit like that. It can treat the whole thing as a single character. Or it can store two characters, the base and the added piece, and rely on them being read together.
 
-A combining mark is that second, added piece. It is a character that cannot stand on its own: it exists only to attach to the character before it, which is called the base. What a reader sees as a [diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md), a [mark](../../language-terms/writing-systems-and-scripts/mark.md) added to a letter, the computer may be holding as a base character followed by a combining mark.
+A combining mark is that second, added piece. It is a character that is not meant to stand on its own: it exists to attach to a character before it, called the base, and one base can carry several. What a reader sees as a [diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md), a [mark](../../language-terms/writing-systems-and-scripts/mark.md) added to a symbol, the computer may be holding as a base character followed by a combining mark.
 
-[Unicode](unicode.md) sorts these attaching characters into three kinds: nonspacing marks, which sit on the base without taking any width of their own (most accents); [spacing combining marks](spacing-combining-mark.md), which do take width (some Indic vowel marks); and [enclosing marks](enclosing-mark.md), which wrap around the base.<sup>1</sup>
+[Unicode](unicode.md) sorts these attaching characters into three kinds: nonspacing marks, which sit above, below, or on the base without a width of their own (most accents); [spacing combining marks](spacing-combining-mark.md), which do have one (many vowel marks in scripts such as Devanagari); and [enclosing marks](enclosing-mark.md), which wrap around the base.<sup>1</sup>
 
-The point that matters for software: the same accented letter can be stored either way, as one [precomposed character](precomposed-character.md) or as a base letter plus a combining mark, so `ñ` can exist in two forms that look identical on screen and are not identical underneath.<sup>2</sup> A base plus its combining marks usually counts as one [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, even though it is several characters underneath.<sup>3</sup> [Normalization](normalization.md), rewriting text so that both storage forms come out the same way, is what makes them compare as equal.<sup>4</sup>
+The point that matters for software: many accented letters can be stored either way, as one [precomposed character](precomposed-character.md) or as a base letter plus a combining mark, so `ñ` can exist in two forms that look identical on screen and are not identical underneath.<sup>2</sup> A base plus its combining marks usually counts as one [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, even though it is several characters underneath.<sup>3</sup> [Normalization](normalization.md), rewriting text so that both storage forms come out the same way, is what makes them compare as equal.<sup>4</sup>
 
 ***
 
@@ -70,9 +70,9 @@ The point that matters for software: the same accented letter can be stored eith
 
 * [Character](character.md): the basic unit of text that software stores. The mark is one too, so `ñ` can use up two places of a limit
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
-* [Precomposed character](precomposed-character.md): one character that can also be stored as several, such as `é`. It looks the same as a letter with a combining mark, so one name can be in a list twice
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several. An `é` stored this way looks the same as an `e` with a combining mark, so one name can be in a list twice
 
 </details>
 
@@ -80,7 +80,7 @@ The point that matters for software: the same accented letter can be stored eith
 
 <summary>To make room for a mark: does it make the text wider? (3)</summary>
 
-* [Enclosing mark](enclosing-mark.md): draws a shape around the character before it, such as the box of the keycap 1️⃣. The box can be wider than the digit alone, so test a label that has one
+* [Enclosing mark](enclosing-mark.md): is shown as a shape around the character it is attached to, such as the box of the keycap 1️⃣. The box can be wider than the digit alone, so test a label that has one
 * [Spacing combining mark](spacing-combining-mark.md): sits beside its consonant and has a width of its own, as many vowel marks in Hindi do. Test with real words, because it makes a label longer
 * [Unicode](unicode.md): the standard that gives every character a number. It sorts these marks into three kinds. Most accents add no width, and the other two kinds can make text wider
 
@@ -106,5 +106,5 @@ The point that matters for software: the same accented letter can be stored eith
 
 1. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
 2. "Canonical equivalence is a fundamental equivalency between characters or sequences of characters which represent the same abstract character, and which when correctly displayed should always have the same visual appearance and behavior" - Unicode Standard Annex #15: Unicode Normalization Forms, section 1.1 [https://www.unicode.org/reports/tr15/#Canon\_Compat\_Equivalence](https://www.unicode.org/reports/tr15/#Canon_Compat_Equivalence)
-3. "A legacy grapheme cluster is defined as a base (such as A or カ) followed by zero or more continuing characters ... The continuing characters include nonspacing marks" ... "Extended grapheme clusters add prepending and spacing marks" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)
+3. "A legacy grapheme cluster is defined as a base (such as A or カ) followed by zero or more continuing characters" ... "The continuing characters include nonspacing marks" ... "Extended grapheme clusters add prepending and spacing marks" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)
 4. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
