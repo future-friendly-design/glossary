@@ -117,7 +117,7 @@ Working out how much room text needs by counting its characters. A character lim
 
 <summary>To add a language: how much shaping does its script need? (8)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a lot. A letter has up to four forms, and software chooses one by looking at the letters beside it
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a lot. A letter has up to four basic forms, and more in some styles, and software chooses one by looking at the letters beside it
 * [Complex text layout](complex-text-layout.md): a name for text shaping in the scripts that need the most of it. It is not an extra step, but LibreOffice has a setting with this name
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): little. Some letters have another form in Bulgarian than in Russian, so mark the language of the text
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): a lot. Consonants can merge, and one vowel mark moves to the left of its consonant, so test a word with a merge and a word with that mark

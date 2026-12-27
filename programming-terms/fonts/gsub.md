@@ -63,7 +63,7 @@ Some swaps are required and some are optional. The font sorts its swaps into nam
 GSUB only swaps glyphs. Two jobs that sit close to it belong somewhere else:
 
 * **Moving a glyph**, such as setting a mark above a symbol, is the job of a second list in the font, called [GPOS](gpos.md).<sup>13</sup>
-* **Changing the order of glyphs**, as Devanagari does when a [vowel mark](../../language-terms/writing-systems-and-scripts/matra.md) appears before the consonant it follows, is done by the shaping engine and is not stored in the font.<sup>14</sup>
+* **Changing the order of glyphs**, as Devanagari does when a [vowel mark](../../language-terms/writing-systems-and-scripts/matra.md) appears before the consonant it follows, is done by the shaping engine and is not meant to be stored in an OpenType font.<sup>14</sup>
 
 Swapping also leaves the stored text alone. The text is still saved as the same characters, and only the glyphs shown for them change.<sup>15</sup>
 

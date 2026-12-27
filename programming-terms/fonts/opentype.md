@@ -54,7 +54,7 @@ Download a font and look at the file name. It usually ends in `.otf` or `.ttf`, 
 | A list that matches characters to glyphs | Text is stored as [characters](../text-in-software/character.md), each saved as a number. The list says which glyph to start with for each one.<sup>6</sup> |
 | Instructions for swapping glyphs         | Two or more characters shown as one combined glyph, or an [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letter changing form inside a word. This part of the file is called [GSUB](gsub.md).<sup>7</sup>      |
 | Instructions for placing glyphs          | Setting a [mark](../../language-terms/writing-systems-and-scripts/mark.md) above a [symbol](../../language-terms/writing-systems-and-scripts/symbol.md), or closing the gap between two glyphs. This part is called [GPOS](gpos.md).<sup>8</sup>                                     |
-| Several [weights](font-weight.md) or widths in one file    | A font built this way is called a [variable font](variable-font.md).<sup>9</sup>                                                                            |
+| A range of [weights](font-weight.md) or widths in one font | A font built this way is called a [variable font](variable-font.md).<sup>9</sup>                                                                            |
 
 The heading says "can hold". That is the part people miss. The format can support any character in [Unicode](../text-in-software/unicode.md), the standard list of the world's characters.<sup>10</sup> A font holds only the glyphs somebody drew for it, which may come from one [script](../../language-terms/writing-systems-and-scripts/script.md) or from many.<sup>11</sup> A script is a set of symbols and rules used to write one or more [languages](../../language-terms/linguistics/language.md), such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), Arabic or [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md). So "it is an OpenType font" tells you how the file is arranged. It does not tell you which scripts the font has glyphs for.
 
@@ -103,7 +103,7 @@ For your work, this changes the question to ask about a font. The answer to "Is 
 * [OpenType features](opentype-features.md): named groups of instructions in the file, such as `liga` for standard ligatures. Design tools show some of them as switches
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The file can hold several shapes for one symbol
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. The format can support any character in it, and each font covers only some
-* [Variable font](variable-font.md): a kind of OpenType font that holds a range of weights or widths in one file
+* [Variable font](variable-font.md): a kind of OpenType font that holds a range of styles, such as weights or widths
 
 </details>
 
