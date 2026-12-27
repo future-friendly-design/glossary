@@ -75,7 +75,7 @@ This matters in search indexing and when your design system has form inputs with
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Names can be longer in one than in another, so try a limit with real names in each
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. In a script that uses many, such as Devanagari, a word can have twice as many characters as a reader counts
-* [Precomposed character](precomposed-character.md): one character with its accent built in. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two
 
 </details>
 
