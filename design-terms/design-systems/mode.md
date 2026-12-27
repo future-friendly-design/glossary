@@ -138,11 +138,12 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To use modes for more than light and dark: what else can switch? (4)</summary>
+<summary>To use modes for more than light and dark: what else can switch? (5)</summary>
 
 * [Accessibility](accessibility.md): whether people with disabilities can use what you make. High contrast colours can be a mode
 * [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. If sizes and colours are in one collection, every screen size needs a mode for light and a mode for dark
 * [Language](../../language-terms/linguistics/language.md): the words on a screen can be values too, so one design can be checked in English and in French
+* [Line height](../typography/line-height.md): how much space each line of text takes up. A percentage typed into a Figma text style stays the same in every mode, so if Thai text needs a higher one than English text, make another text style for it
 * [Spacing](../design-tokens/spacing.md): the empty space around things and between them. It can have one value for a phone and another for a desktop
 
 </details>

@@ -19,7 +19,7 @@ related:
   - conjunct
 child_of: abugida
 status: voice-passed
-updated: 2026-07-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -152,8 +152,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
+<summary>To store and show the text: how is it saved, and what happens before it appears? (8)</summary>
 
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. Devanagari has neither, so an uppercase setting does nothing to it. If an English label stands out only because of its capitals, choose weight, size or colour to do that job in Hindi and other languages written in Devanagari
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. The Devanagari syllable कि is two characters, a consonant and a vowel mark
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Devanagari is one of them, although it runs left to right like English
 * [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md): a unit of writing that a reader sees as one, such as क्ष, which is stored as several characters. Count these units in a field with a length limit

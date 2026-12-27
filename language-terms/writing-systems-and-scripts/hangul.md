@@ -18,7 +18,7 @@ related:
   - normalization
 child_of: featural-alphabet
 status: voice-passed
-updated: 2026-07-04T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -145,8 +145,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To store and show the text: how is it saved, and what happens before it appears? (6)</summary>
+<summary>To store and show the text: how is it saved, and what happens before it appears? (7)</summary>
 
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. Hangul has neither, so an uppercase setting does nothing to it. If an English label stands out only because of its capitals, choose weight, size or colour to do that job in Korean
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Hangul block can be stored as one character, or as a separate character for each letter
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Modern Hangul stored as whole blocks does not need it, but Old Hangul does
 * [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form. Without it, a search can miss a Hangul word, because a block can be stored whole or as separate letters
