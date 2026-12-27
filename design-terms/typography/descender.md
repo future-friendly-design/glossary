@@ -94,11 +94,11 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>To name the parts of a letter: which word is right? (7)</summary>
+<summary>To name the parts of a glyph: which word is right? (7)</summary>
 
-* [Ascender](ascender.md): the opposite, the part of a letter that rises above the short lowercase letters
+* [Ascender](ascender.md): the opposite, the part of a glyph that rises above the short lowercase letters
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The descent is often called "descender" in a font file, so ask whether somebody means that number or the tail of a letter
-* [Baseline](baseline.md): the invisible line that letters are lined up on. The part of a letter below it is the descender
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. The part of a glyph below it is the descender
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase p is a character, and its shape in a font has a descender
 * [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 3, 4, 5, 7 and 9 usually have descenders
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A descender is a part of that shape

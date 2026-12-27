@@ -37,7 +37,7 @@ The width of a layout helps decide the measure, and the measure affects how easi
 
 Open an article on a wide screen with the window at full size. If the text runs from edge to edge, you reach the end of a line and have trouble finding the start of the next one.<sup>4</sup> Nobody changed the text. The layout got wider, so the lines got longer, and reading got harder.
 
-The [typeface](../../programming-terms/fonts/typeface.md) changes the measure too. Its characters can be wider or narrower at the same font size, so the same column holds a different number of characters. When the typeface changes, the width has to be worked out again.
+The [typeface](../../programming-terms/fonts/typeface.md) changes the measure too. Its symbols can be wider or narrower at the same font size, so the same column holds a different number of characters. When the typeface changes, the width has to be worked out again.
 
 The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>5</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowels and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the consonants,<sup>6</sup> so they add to the count and not to the length of the line.
 
@@ -73,7 +73,7 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 
 **Letting the container decide.** Text that fills its container looks fine on a phone. On a wide screen the same paragraph runs far past every number in the table above, and nothing looks broken, so nobody fixes it. Overly long lines are a common problem and an easy one to correct.<sup>17</sup> Give the text a maximum width of its own.
 
-**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> Most letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>19</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026).
+**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> Most Latin letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>19</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026).
 
 Chinese, Japanese and Korean text is different, because its characters are about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
 
@@ -121,7 +121,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the range of 45 to 90 characters is for Latin letters, so do not use it for every script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Set a maximum measure for each script, and check it with real text
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowels sit above the consonants, so a line can hold more characters than its length suggests
-* [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower characters, so the same column holds a different number of characters
+* [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower symbols, so the same column holds a different number of characters
 * [Vertical text](../../terms/vertical-text.md): each line runs from top to bottom, so the measure is the height of a column and not its width
 
 </details>

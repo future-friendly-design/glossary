@@ -44,7 +44,7 @@ A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set
 
 ### Why it matters in design systems
 
-A script typeface connects the feeling a [brand](../design-tokens/brand.md) wants to the letters people see. Pay the most attention to it when a brand picks a handwriting style, and when a product with such a brand adds a [language](../../language-terms/linguistics/language.md).
+A script typeface connects the feeling a [brand](../design-tokens/brand.md) wants to the symbols people see. Pay the most attention to it when a brand picks a handwriting style, and when a product with such a brand adds a [language](../../language-terms/linguistics/language.md).
 
 The word itself is the first trap. "Does the brand have a script?" and "Which scripts does the brand [font](../../programming-terms/fonts/font.md) support?" sound like the same subject. They are not:
 

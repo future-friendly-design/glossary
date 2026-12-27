@@ -40,7 +40,7 @@ In [typography](../../terms/typography.md), tracking is the adjustment of the sp
 
 For example, take the word SETTINGS on a button. With a little tracking, every gap between its letters opens by the same amount. With negative tracking, every gap gets smaller. Figma<sup>2</sup> and CSS, the code that styles web pages,<sup>3</sup> call this setting [letter spacing](letter-spacing.md).
 
-Tracking is not [kerning](kerning.md), which adjusts one pair of characters and leaves the others alone.<sup>4</sup> The two add up, because tracking comes on top of the kerning in the font.<sup>5</sup>
+Tracking is not [kerning](kerning.md), which adjusts one pair of glyphs and leaves the others alone.<sup>4</sup> The two add up, because tracking comes on top of the kerning in the font.<sup>5</sup>
 
 Tracking is usually counted in thousandths of an em,<sup>6</sup> and an em is a length equal to the font size.<sup>7</sup> So a tracking of 50 is 5 percent of the font size, and the space grows and shrinks with the text. The Letter spacing page shows how to type that number into CSS and Figma.
 
@@ -134,8 +134,8 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <summary>To make text easy to read: when does more space help? (4)</summary>
 
-* [Accessibility](../design-systems/accessibility.md): some people add space between letters themselves. Nothing may be lost when they do, up to 0.12 times the font size
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Some fonts look crowded at small sizes, and a little tracking can keep the letters apart
+* [Accessibility](../design-systems/accessibility.md): some people add space between characters themselves. Nothing may be lost when they do, up to 0.12 times the font size
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Some fonts look crowded at small sizes, and a little tracking can keep Latin letters apart
 * [Readability](readability.md): how comfortably a reader moves through a block of text. Lowercase text at reading sizes does not usually need tracking
 * [Small caps](small-caps.md): capitals in a smaller design. They need extra tracking, like words in capitals
 
@@ -145,7 +145,7 @@ A team can choose zero for one language and keep some tracking for another. When
 
 <summary>To talk about space in text: which other words sound close? (2)</summary>
 
-* [Kerning](kerning.md): a change to the space between one pair of characters. Tracking is added on top of it, to every pair
+* [Kerning](kerning.md): a change to the space between one pair of glyphs. Tracking is added on top of it, to every pair
 * [Leading](leading.md): space between lines, and not between characters
 
 </details>

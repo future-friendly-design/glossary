@@ -40,7 +40,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that letters are lined up on.
+In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that symbols are lined up on.
 
 It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, can store it as a number.<sup>3</sup> Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
 
@@ -108,10 +108,10 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <summary>To compare the heights of a typeface: which measurement is which? (6)</summary>
 
-* [Ascender](ascender.md): the part of a letter that rises above the x-height, such as the top of an h
-* [Baseline](baseline.md): the invisible line that letters are lined up on. The x-height is measured up from it
+* [Ascender](ascender.md): the part of a glyph that rises above the x-height, such as the top of an h
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. The x-height is measured up from it
 * [Cap height](cap-height.md): the matching measurement for capital letters, such as H
-* [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. The x-height does not include it
+* [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a p. The x-height does not include it
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A flat one, such as x, is easier to measure than a round one, such as o
 * [Small caps](small-caps.md): capitals in a smaller design. They are usually a little taller than the x-height
 

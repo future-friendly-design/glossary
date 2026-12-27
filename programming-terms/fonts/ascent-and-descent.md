@@ -94,12 +94,12 @@ Many font files also store a top and a bottom limit for Windows, and some Window
 
 <details>
 
-<summary>To name what you measure: is it the whole font or one letter? (5)</summary>
+<summary>To name what you measure: is it the whole font or one glyph? (5)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of one letter that rises above the short ones, such as the top of an h. The ascent is about the whole font
-* [Baseline](../../design-terms/typography/baseline.md): the invisible line that letters are lined up on. The ascent is measured up from it, and the descent down
+* [Ascender](../../design-terms/typography/ascender.md): the part of one glyph that rises above the short letters, such as the top of an h. The ascent is about the whole font
+* [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. The ascent is measured up from it, and the descent down
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. The ascent and the descent belong to the whole font, so they do not have to match the shape of any one character
-* [Descender](../../design-terms/typography/descender.md): the part of one letter that drops below the baseline, such as the tail of a p. The descent is about the whole font
+* [Descender](../../design-terms/typography/descender.md): the part of one glyph that drops below the baseline, such as the tail of a p. The descent is about the whole font
 * [Glyph](glyph.md): the shape a font holds for a character. It can be shorter than the ascent, or reach past it
 
 </details>

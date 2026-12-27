@@ -70,7 +70,7 @@ Take one paragraph in which every character is clear, and make it hard to read t
 | Do | Don't |
 | --- | --- |
 | For good readability, choose the size, the line height and the line length together, for each kind of text, and store them so that they are used together. | Give body paragraphs, dense tables and large headings the same settings. |
-| Test with the reader's spacing as well as yours. Apply the four values of success criterion 1.4.12 to a real page: at least 1.5 times the font size for line height, 2 times for the space after a paragraph, 0.12 times between letters and 0.16 times between words.<sup>20</sup> Then look for text that is cut off or overlaps. | Test only the spacing that you designed. |
+| Test with the reader's spacing as well as yours. Apply the four values of success criterion 1.4.12 to a real page: at least 1.5 times the font size for line height, 2 times for the space after a paragraph, 0.12 times between characters and 0.16 times between words.<sup>20</sup> Then look for text that is cut off or overlaps. | Test only the spacing that you designed. |
 | Set a real paragraph at its real width, in every script you ship, and ask somebody who reads that script whether it is comfortable. | Judge by a single line. It cannot show a line that is too long, or lines that are too close. |
 
 ### Common mistake

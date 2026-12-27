@@ -39,7 +39,7 @@ Typography works with type, which is a set of ready-made shapes that can be used
 The other terms in this section are the pieces of typography, and what it aims for:
 
 * **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line that heights are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. A [glyph](../programming-terms/fonts/glyph.md) is the shape a font holds for a character. An [ascender](../design-terms/typography/ascender.md) is the part of a glyph that rises above the x-height, and a [descender](../design-terms/typography/descender.md) is the part that drops below the baseline.
-* **The space between letters.** [Kerning](../design-terms/typography/kerning.md) adjusts the space between one pair of characters. [Tracking](../design-terms/typography/tracking.md) adjusts the space between all the characters of a piece of text by the same amount. [Letter spacing](../design-terms/typography/letter-spacing.md) is another name for it, used in Figma and in CSS, the code that styles web pages.
+* **The space between characters.** [Kerning](../design-terms/typography/kerning.md) adjusts the space between one pair of glyphs, the shapes in a font. [Tracking](../design-terms/typography/tracking.md) adjusts the space between all the characters of a piece of text by the same amount. [Letter spacing](../design-terms/typography/letter-spacing.md) is another name for it, used in Figma and in CSS, the code that styles web pages.
 * **The space between lines, and how long a line runs.** [Line height](../design-terms/typography/line-height.md) is how much space each line takes up, including the text. [Leading](../design-terms/typography/leading.md) is an older word for it. [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below the text in a text box. [Measure](../design-terms/typography/measure.md) is the length of a line.
 * **What all of it is for.** [Legibility](../design-terms/typography/legibility.md) is whether a reader can see and recognise [characters](../programming-terms/text-in-software/character.md), and tell one from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
 * **Styles a typeface can include.** [Small caps](../design-terms/typography/small-caps.md) and [figure styles](../design-terms/typography/figure-styles.md) are extra designs inside a typeface. A [script typeface](../design-terms/typography/script-typeface.md) is a whole typeface that looks like handwriting.
@@ -77,7 +77,7 @@ Two languages that share a script can need different values too. A line height t
 
 <summary>To set the space around text: which setting do you need? (7)</summary>
 
-* [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of characters. Most kerning is already in the font
+* [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of glyphs. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
 * [Letter spacing](../design-terms/typography/letter-spacing.md): the name for tracking in Figma and CSS
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It often has to change when you add a language
@@ -129,10 +129,10 @@ Two languages that share a script can need different values too. A line height t
 
 <summary>To measure type: which line or height does somebody mean? (6)</summary>
 
-* [Ascender](../design-terms/typography/ascender.md): the part of a letter that rises above the short letters, such as the top of a b
+* [Ascender](../design-terms/typography/ascender.md): the part of a glyph that rises above the short letters, such as the top of a b
 * [Baseline](../design-terms/typography/baseline.md): the line that the other heights are measured from
 * [Cap height](../design-terms/typography/cap-height.md): the height of the capital letters. An icon beside a label is often lined up with it
-* [Descender](../design-terms/typography/descender.md): the part of a letter that drops below the baseline, such as the tail of a p
+* [Descender](../design-terms/typography/descender.md): the part of a glyph that drops below the baseline, such as the tail of a p
 * [Glyph](../programming-terms/fonts/glyph.md): the shape a font holds for a character. The heights of type are measured on these shapes
 * [x-height](../design-terms/typography/x-height.md): the height of the short lowercase letters. It changes how big a typeface looks
 

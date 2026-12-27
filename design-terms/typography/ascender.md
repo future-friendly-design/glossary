@@ -43,7 +43,7 @@ In [typography](../../terms/typography.md), an ascender is the part of a [glyph]
 
 Look at the word `bold`. The `b`, the `l` and the `d` each have a tall stroke that rises above the `o`. The part of each stroke above the `o` is an ascender.
 
-The `o` in `bold` reaches about the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that letters are lined up on.
+The `o` in `bold` reaches about the [x-height](x-height.md). The opposite of an ascender is a [descender](descender.md), the part of a glyph that drops below the [baseline](baseline.md), which is the invisible line that symbols are lined up on.
 
 The word is mostly used for lowercase letters.<sup>2</sup> Capital letters have a measurement of their own, the [cap height](cap-height.md). Digits can have ascenders too. Some fonts hold digits that are designed to look like lowercase letters, a [figure style](figure-styles.md) called oldstyle, and in most typefaces the oldstyle 6 and 8 have ascenders.<sup>3</sup>
 
@@ -93,13 +93,13 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 <details>
 
-<summary>To name the parts of a letter: which word is right? (8)</summary>
+<summary>To name the parts of a glyph: which word is right? (8)</summary>
 
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is often called "ascender" in a font file, so ask whether somebody means that number or the top of a letter
-* [Baseline](baseline.md): the invisible line that letters are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
 * [Cap height](cap-height.md): the height of the capital letters. The word ascender is mostly used for lowercase letters
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase b is a character, and its shape in a font has an ascender
-* [Descender](descender.md): the opposite, the part of a letter that drops below the baseline
+* [Descender](descender.md): the opposite, the part of a glyph that drops below the baseline
 * [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 6 and the 8 usually have ascenders
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. An ascender is a part of that shape
 * [x-height](x-height.md): the height of short lowercase letters. The part of a lowercase letter above it is the ascender

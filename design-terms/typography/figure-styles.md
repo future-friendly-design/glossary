@@ -76,7 +76,7 @@ Look at a bank statement. The amounts are easy to compare, because every digit s
 
 The font decides how wide its digits are. Tabular widths are usually the default, but not always,<sup>19</sup> and a font may hold only one set of figures.<sup>20</sup> When a [design system](../design-system.md) changes its font, the prices in a table can stop lining up.
 
-So, for tables, prices and timers, a team saves the figure style in the text [style](../design-systems/style.md), or in its own [design token](../design-token.md), a named design decision that tools and code share. Then the digits do not depend on what one font does by default. Each time the font changes, the team checks that the new one holds that style.
+So, for tables, prices and timers, a team saves the figure style in the text [style](../design-systems/style.md), or in a separate [design token](../design-token.md), a named design decision that tools and code share. Then the digits do not depend on what one font does by default. Each time the font changes, the team checks that the new one holds that style.
 
 A smaller copy of the same font can lose its figure styles. [Font subsetting](../../programming-terms/fonts/font-subsetting.md) removes what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and the four figure features are not on it.<sup>21</sup>
 
@@ -110,7 +110,7 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 <summary>To line numbers up in a table: where do you set the style? (3)</summary>
 
 * [Design system](../design-system.md): when it changes its font, the prices in a table can stop lining up, so check the figure styles of the new font
-* [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in a token of its own, so that the digits do not depend on what one font does by default
+* [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in a separate token, so that the digits do not depend on what one font does by default
 * [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Save the figure style in the text style for tables, prices and timers
 
 </details>
@@ -145,9 +145,9 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 
 <summary>To match digits with the text around them: which heights and shapes fit? (4)</summary>
 
-* [Ascender](ascender.md): the part of a letter that rises above the short ones. Some oldstyle digits have one, so they blend in with lowercase text
+* [Ascender](ascender.md): the part of a glyph that rises above the short letters. Some oldstyle digits have one, so they blend in with lowercase text
 * [Cap height](cap-height.md): the height of the capital letters. Lining digits usually come closest to it, so use them beside words in capitals
-* [Descender](descender.md): the part of a letter that drops below the baseline. Some oldstyle digits have one
+* [Descender](descender.md): the part of a glyph that drops below the baseline. Some oldstyle digits have one
 * [Small caps](small-caps.md): capitals in a smaller design. Some fonts have digits that are made to sit beside them
 
 </details>
