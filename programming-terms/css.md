@@ -141,7 +141,7 @@ A decision in a design file often becomes a CSS property. These are some that ar
 
 ## Cited sources
 
-1. "CSS is used to describe the presentation of a source document" - CSS Snapshot 2026, W3C [https://www.w3.org/TR/CSS/](https://www.w3.org/TR/CSS/)
+1. "CSS is used to describe the presentation of a source document" - CSS Snapshot 2026, W3C [https://www.w3.org/TR/2026/NOTE-css-2026-20260622/](https://www.w3.org/TR/2026/NOTE-css-2026-20260622/)
 2. "An HTML document contains a web page's content and specifies its structure" - What is CSS?, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS)
 3. "We specify the property (for example, color in the above example) before the colon, and we specify the value of the property after the colon" - What is CSS?, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS)
 4. "Creates a CSS file with variable definitions based on the style dictionary" - Built-in formats, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/](https://styledictionary.com/reference/hooks/formats/predefined/)
