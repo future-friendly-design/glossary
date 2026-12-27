@@ -50,7 +50,7 @@ A lexifier, the language that gave a pidgin or a creole most of its words, matte
 
 When a product does not have a person's language, software can show another one, called a fallback. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> So one missing translation into Haitian Creole can put a page in French in front of the reader. Only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains, so many readers may not understand the French text. These two matches do not work in the other direction: a reader of French is not sent to Haitian Creole.<sup>10</sup> A team can choose another fallback when it sets up a [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place.
 
-The shared words also hide what is different. A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. French writes créole, and Haitian Creole writes kreyòl,<sup>11</sup> so a spelling checker set to French can mark the correct word as a mistake. A different spelling can also need different symbols or marks. Haitian Creole uses `ò`,<sup>12</sup> which French spelling does not normally use,<sup>13</sup> so a [font](../../programming-terms/fonts/font.md) that was tested only with French text has not been tested for Haitian Creole.
+The shared words also hide what is different. A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. The word "creole" is créole in French and kreyòl in Haitian Creole,<sup>11</sup> so a spelling checker set to French can mark the correct word as a mistake. A different spelling can also need different symbols or marks. Haitian Creole uses `ò`,<sup>12</sup> which French spelling does not normally use,<sup>13</sup> so a [font](../../programming-terms/fonts/font.md) that was tested only with French text has not been tested for Haitian Creole.
 
 ### Do and don't
 
@@ -101,7 +101,7 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 <summary>To check the text itself: do the spelling and the font fit the new language? (2)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A test with French does not cover Haitian Creole, which uses `ò`, a letter French does not normally use
-* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. French writes "créole" and Haitian Creole writes "kreyòl", so a French spelling checker can mark correct words as mistakes
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. The word "creole" is "créole" in French and "kreyòl" in Haitian Creole, so a French spelling checker can mark correct words as mistakes
 
 </details>
 
