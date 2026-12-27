@@ -186,7 +186,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Armenian script</summary>
+<summary>Backlinks: 6 pages that link to Armenian script</summary>
 
 **Writing systems & script terms (2):** [Alphabet](alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md)
 
@@ -194,11 +194,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (1):** [Small caps](../../design-terms/typography/small-caps.md)
 
-**Font terms (3):** [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
+**Font terms (1):** [OpenType features](../../programming-terms/fonts/opentype-features.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
-
-**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
 </details>
 

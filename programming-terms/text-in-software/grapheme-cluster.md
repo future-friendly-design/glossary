@@ -59,7 +59,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 ### In practice
 
-* **Segment by grapheme cluster, not by code unit:** in JavaScript, `Intl.Segmenter` with `granularity: "grapheme"` iterates user-perceived characters, and it is the default granularity.<sup>11</sup> In another programming language, look for a [segmentation](segmentation.md) library that follows UAX #29. See [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter).
+* **Segment by grapheme cluster, not by code unit:** in JavaScript, `Intl.Segmenter` with `granularity: "grapheme"` goes through the text one grapheme cluster at a time, and it is the default granularity.<sup>11</sup> In another programming language, look for a [segmentation](segmentation.md) library that follows Annex #29. See [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter).
 * **Truncation and limits:** when you cap a field at "N characters" or append an ellipsis, cut on grapheme cluster boundaries so you never take the accent off a letter or break an emoji into parts. Test the limit with a script that stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md), not only with English.
 * **Agree on the unit across the stack:** decide what "one character" means in your spec, then make the design, the front end, and the back end count the same way. A limit enforced in three places with three different units is three different limits. Give the database a separate and larger limit, in bytes, because a grapheme cluster has no greatest size.<sup>12</sup>
 
@@ -98,7 +98,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. A symbol can carry several, and nearly all of them stay in its cluster, so count the cluster and not each mark
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Plain English text hides a wrong count, so test a limit in each script you support
 * [Spacing combining mark](spacing-combining-mark.md): a mark with a width of its own. The version of the rules called "legacy" can split it from its consonant, so ask for "extended" clusters
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. One with a mark, such as `का`, is one cluster and two characters, so it shows at once which of the two your counter uses
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. One with a mark, such as `का`, is one cluster and two characters, so a counter that shows two is not counting clusters
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): used to write Tamil and Badaga. The shape க்ஷ is counted as two clusters, so a limit can still cut it in half
 
 </details>
@@ -116,7 +116,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Grapheme cluster</summary>
+<summary>Backlinks: 18 pages that link to Grapheme cluster</summary>
 
 **Text encoding & character terms (13):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme](grapheme.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md)
 
@@ -124,7 +124,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 **Internationalization & localization terms (1):** [Truncation](../internationalization-and-localization/truncation.md)
 
-**Text shaping & layout terms (1):** [Reordering](../text-shaping-and-layout/reordering.md)
+**Text shaping & layout terms (2):** [Reordering](../text-shaping-and-layout/reordering.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 
@@ -138,7 +138,7 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 ## Cited sources
 
 1. "There are many cases where such a basic unit is made up of multiple Unicode code points. To avoid ambiguity with the term character as defined for encoding purposes, it can be useful to speak of a user-perceived character" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
-2. "In implementations, the notion of user-perceived characters corresponds to the concept of grapheme clusters. They are a best-effort approximation that can be determined programmatically and unambiguously" - Unicode Standard Annex #29 [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
+2. "They are a best-effort approximation that can be determined programmatically and unambiguously" ... "it may not cover all potential types of user-perceived characters" - Unicode Standard Annex #29 [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
 3. "The term cluster is used to emphasize that the term grapheme is used differently in linguistics" - Unicode Standard Annex #29 [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
 4. "When citing the Unicode definition of grapheme clusters, it must be clear which of the two alternatives are being specified: extended versus legacy" - Unicode Standard Annex #29 [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
 5. "The extended grapheme clusters should be used in implementations in preference to legacy grapheme clusters, because they provide better results for Indic scripts such as Tamil or Devanagari in which editing by orthographic syllable is typically preferred" - Unicode Standard Annex #29 [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)

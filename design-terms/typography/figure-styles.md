@@ -175,11 +175,11 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Figure styles</summary>
+<summary>Backlinks: 9 pages that link to Figure styles</summary>
 
 **Typography (4):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Small caps](small-caps.md)
 
-**Font terms (5):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (4):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

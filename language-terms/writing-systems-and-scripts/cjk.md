@@ -164,7 +164,7 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <details>
 
-<summary>Backlinks: 25 pages that link to CJK</summary>
+<summary>Backlinks: 23 pages that link to CJK</summary>
 
 **Writing systems & script terms (8):** [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Script](script.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -173,8 +173,6 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 **Font terms (5):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
-
-**Text shaping & layout terms (2):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md)
 
 **Text encoding & character terms (2):** [Full-width](../../programming-terms/text-in-software/full-width.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md)
 

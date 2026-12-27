@@ -33,7 +33,7 @@ tags:
 
 A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. The code point is how the character (unit of text) is identified in computer programming.
 
-For example, the code point for the character `á` is 225 in decimal, or E1 in hexadecimal,<sup>1</sup> a base-16 way of counting that developers use. It is written `U+00E1`.
+For example, the code point for the character `á` is 225 in decimal, or E1 in hexadecimal,<sup>1</sup> a way of counting with sixteen digits, 0 to 9 and A to F, that developers use. The code point is written `U+00E1`.
 
 ### Why it matters in design systems
 
@@ -43,7 +43,7 @@ The code point is what makes text portable: the same number identifies the same 
 
 Storing a code point requires a [character encoding](character-encoding.md) to turn it into bytes, the data actually written to a file or a database. Visualizing the character in software requires a [font](../fonts/font.md) that contains the correct [glyph](../fonts/glyph.md) to represent it.
 
-Two things surprise people. Not every code point is assigned to a character,<sup>3</sup> so a valid-looking number may be reserved, which means Unicode is keeping it for a character it has not added yet.<sup>4</sup> And one code point is not reliably one character on screen: an accented letter may be built from two, and an emoji from several, which is the difference between a code point and a [grapheme cluster](grapheme-cluster.md). If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or a cursor step, do not rely on the code point. It often matches what your reader counts, and then fails on an accent, a vowel mark, or an emoji.
+Two things surprise people. Not every code point is assigned to a character,<sup>3</sup> so a valid-looking number may be reserved, which means Unicode is keeping it for a character it has not added yet.<sup>4</sup> And one code point is not reliably one character on screen: an accented letter may be built from two, and an emoji from several, which is the difference between a code point and a [grapheme cluster](grapheme-cluster.md). If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or a cursor step, do not rely on the code point. It can match what your reader counts in one name, and be wrong in the next, because of an accent, a vowel mark, or an emoji.
 
 ***
 

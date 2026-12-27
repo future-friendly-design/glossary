@@ -7,7 +7,7 @@ keywords:
   - spacing mark
 level: advanced
 depth: core
-summary: A spacing combining mark is a character that attaches to a character before it and takes up its own width on the line, rather than sitting above or below that character.
+summary: A spacing combining mark is a character that attaches to a character before it and takes up its own width on the line, rather than sitting only above or below that character.
 related:
   - combining-mark
   - mark
@@ -36,7 +36,7 @@ tags:
 
 ## Definition
 
-A spacing combining mark is a [character](character.md) that attaches to a character before it and takes up its own width on the line, rather than sitting above or below that character.
+A spacing combining mark is a [character](character.md) that attaches to a character before it and takes up its own width on the line, rather than sitting only above or below that character.
 
 For example, in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) the consonant `क` (ka) plus the aa-mark `ा` becomes `का` (kaa); this [mark](../../language-terms/writing-systems-and-scripts/mark.md) sits to the right and takes its own width. Others sit to the left: in `कि` (ki), the mark `ि` is shown before the consonant and stored after it.<sup>1</sup>
 

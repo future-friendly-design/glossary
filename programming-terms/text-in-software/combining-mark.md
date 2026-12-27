@@ -80,7 +80,7 @@ The point that matters for software: many accented letters can be stored either 
 
 <summary>To make room for a mark: does it make the text wider? (3)</summary>
 
-* [Enclosing mark](enclosing-mark.md): draws a shape around the character before it, such as the box of the keycap 1️⃣. The box can be wider than the digit alone, so test a label that has one
+* [Enclosing mark](enclosing-mark.md): is shown as a shape around the character it is attached to, such as the box of the keycap 1️⃣. The box can be wider than the digit alone, so test a label that has one
 * [Spacing combining mark](spacing-combining-mark.md): sits beside its consonant and has a width of its own, as many vowel marks in Hindi do. Test with real words, because it makes a label longer
 * [Unicode](unicode.md): the standard that gives every character a number. It sorts these marks into three kinds. Most accents add no width, and the other two kinds can make text wider
 
