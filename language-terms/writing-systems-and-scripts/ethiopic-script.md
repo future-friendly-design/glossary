@@ -201,11 +201,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Ethiopic script</summary>
+<summary>Backlinks: 8 pages that link to Ethiopic script</summary>
 
 **Writing systems & script terms (1):** [Abugida](abugida.md)
 
-**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+**Language & linguistic terms (2):** [ISO 639](../linguistics/iso-639.md) · [Language](../linguistics/language.md)
 
 **Font terms (5):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Tofu](../../programming-terms/fonts/tofu.md)
 

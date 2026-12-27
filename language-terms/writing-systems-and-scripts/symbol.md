@@ -149,11 +149,11 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 <details>
 
-<summary>Backlinks: 71 pages that link to Symbol</summary>
+<summary>Backlinks: 72 pages that link to Symbol</summary>
 
 **Writing systems & script terms (41):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Diacritic](diacritic.md) · [Ethiopic script](ethiopic-script.md) · [Featural script](featural-alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hanging baseline](hanging-baseline.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Logographic](logographic.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Pictographic](pictographic.md) · [Punctuation mark](punctuation-mark.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
 
-**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+**Language & linguistic terms (2):** [ISO 639](../linguistics/iso-639.md) · [Language](../linguistics/language.md)
 
 **Typography (8):** [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Measure](../../design-terms/typography/measure.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md)
 

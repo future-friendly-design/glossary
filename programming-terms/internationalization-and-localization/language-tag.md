@@ -14,7 +14,7 @@ summary: >-
   with the language it is in.
 related:
   - locale
-  - iso-639-3
+  - iso-639
   - script
   - internationalization
 child_of: internationalization
@@ -80,7 +80,7 @@ The order is fixed: language first, then script, then region.<sup>19</sup> The c
 
 A longer tag is not a better one. The rule is to keep the tag as short as possible and to add a piece only when it separates this text from something else.<sup>21</sup> Japanese is `ja`, not `ja-JP`, unless it matters that this is the Japanese of Japan.
 
-The pieces are not made up by each product. They are all listed in one public file, the IANA Language Subtag Registry.<sup>22</sup> A language gets its two-letter code if it has one, and a three-letter code if it does not.<sup>23</sup> Thousands of those three-letter codes come from a standard list of language codes called [ISO 639-3](../../language-terms/linguistics/iso-639-3.md).<sup>24</sup> So a language with no two-letter code can still have a tag.
+The pieces are not made up by each product. They are all listed in one public file, the IANA Language Subtag Registry.<sup>22</sup> A language gets its two-letter code if it has one, and a three-letter code if it does not.<sup>23</sup> Thousands of those three-letter codes come from a standard list of language codes called [ISO 639-3](../../language-terms/linguistics/iso-639.md).<sup>24</sup> So a language with no two-letter code can still have a tag.
 
 ### Common mistake
 
@@ -143,7 +143,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 <summary>To tell it apart from other codes: which one do you need? (2)</summary>
 
-* [ISO 639-3](../../language-terms/linguistics/iso-639-3.md): a standard set of three-letter codes for languages. A tag uses the two-letter code when there is one, so French is `fr` in a tag and not `fra`
+* [ISO 639](../../language-terms/linguistics/iso-639.md): the standard for language codes. A tag uses the two-letter code when there is one, so French is `fr` in a tag and not `fra`
 * [Locale](locale.md): a code that says which habits a reader expects, such as how to write a date. It can look the same as a tag, and a page in French can still have a reader who uses Canadian dates
 
 </details>
@@ -156,7 +156,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 **Writing systems & script terms (2):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
 
-**Language & linguistic terms (12):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
+**Language & linguistic terms (12):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639](../../language-terms/linguistics/iso-639.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Design systems (1):** [Accessibility](../../design-terms/design-systems/accessibility.md)
 

@@ -10,7 +10,7 @@ depth: deep
 summary: A sign language is a natural language that uses the hands, arms, face and body instead of the voice.
 related:
   - language
-  - iso-639-3
+  - iso-639
   - endangered-language
   - localization
   - locale
@@ -49,7 +49,7 @@ A sign language is a language of its own, and not a version of the spoken langua
 
 In a new country, the sign language can change even when the written language stays the same. English captions can serve both the United States and the United Kingdom, but American Sign Language (ASL) and British Sign Language (BSL) are two different languages. [Localization](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place, then needs a film for each one. Most sign languages are not usually written,<sup>11</sup> so there may be no written form to translate the text into. There are ways to write signs, such as the SignWriting symbols in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared standard for text on computers.<sup>12</sup>
 
-A film in a sign language changes what the video player has to offer. W3C guidance asks for a control to turn the signing on and off, and when the same video is signed in more than one sign language, people also need a way to choose theirs.<sup>13</sup> Each film also needs a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code that tells software which language it is in: `ase` for ASL and `bfi` for BSL.<sup>14</sup> The two codes come from the standard [ISO 639-3](iso-639-3.md).
+A film in a sign language changes what the video player has to offer. W3C guidance asks for a control to turn the signing on and off, and when the same video is signed in more than one sign language, people also need a way to choose theirs.<sup>13</sup> Each film also needs a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code that tells software which language it is in: `ase` for ASL and `bfi` for BSL.<sup>14</sup> The two codes come from the standard [ISO 639-3](iso-639.md).
 
 The player [component](../../design-terms/component.md) also needs room for the signer in its layout. Some people want signing and captions together,<sup>15</sup> so neither can cover the other. The captions cannot replace the signer, because captions are in a written language, which is often a [second language](l2-speakers.md) for people who sign.<sup>16</sup> In a video call, a deaf person may need to see the interpreter and the speaker at the same time, and to make the signer's window larger.<sup>17</sup>
 
@@ -90,7 +90,7 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 <summary>To label and list a sign language: which code and which name does it have? (2)</summary>
 
-* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. It has codes for sign languages too, such as `ase` for American Sign Language
+* [ISO 639](iso-639.md): the standard for language codes. Its three-letter set, ISO 639-3, has codes for sign languages too, such as `ase` for American Sign Language
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language some content is in. It works for signed video as well as text, so label a film in British Sign Language with `bfi`
 
 </details>

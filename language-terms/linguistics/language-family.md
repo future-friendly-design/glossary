@@ -8,7 +8,7 @@ summary: A language family is a group of languages that all developed from the s
 related:
   - language
   - macrolanguage
-  - iso-639-3
+  - iso-639
   - dialect
   - glottolog
 status: voice-passed
@@ -86,7 +86,7 @@ Look up the family and the script separately. The family tells you about the his
 <summary>To look up a family: where do the names and the codes come from? (2)</summary>
 
 * [Glottolog](glottolog.md): a free catalogue that places each language in a family tree. When you let people filter by family, take the names from it, and say which version you used
-* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes. It has none for a family, so do not look for one there
+* [ISO 639](iso-639.md): the standard for language codes. Its largest set, ISO 639-3, has none for a family, so do not look for one there. Another set, ISO 639-5, has codes for families
 
 </details>
 
@@ -120,7 +120,7 @@ Look up the family and the script separately. The family tells you about the his
 
 <summary>Backlinks: 12 pages that link to Language family</summary>
 
-**Language & linguistic terms (7):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
+**Language & linguistic terms (7):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
 
 **Writing systems & script terms (5):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
 

@@ -39,7 +39,7 @@ tags:
 
 The UNESCO Atlas of the World's Languages in Danger is a reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk.<sup>1</sup>
 
-You open it to look up one [language](language.md) or one region. The third edition, from 2010, covers about 2,500 languages. Its online version added other names, countries, numbers of speakers, sources and the [ISO 639-3](iso-639-3.md) code, a standard three-letter code for each language.<sup>2</sup>
+You open it to look up one [language](language.md) or one region. The third edition, from 2010, covers about 2,500 languages. Its online version added other names, countries, numbers of speakers, sources and the [ISO 639-3](iso-639.md) code, a standard three-letter code for each language.<sup>2</sup>
 
 The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level.<sup>3</sup>
 
@@ -93,7 +93,7 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 <summary>To match a language with your own data: which code and which name should you use? (2)</summary>
 
 * [Autonym](autonym.md): the name people use for their own language. Show this one to people, because the Atlas may use another name
-* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. Match by code and not by name, because the name of one language can be spelled in different ways
+* [ISO 639](iso-639.md): the standard for language codes. The online Atlas gave codes from its three-letter set, ISO 639-3. Match by code and not by name, because the name of one language can be spelled in different ways
 
 </details>
 

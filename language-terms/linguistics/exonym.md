@@ -11,7 +11,7 @@ related:
   - language
   - localization
   - cldr
-  - iso-639-3
+  - iso-639
   - component
 status: voice-passed
 updated: 2026-12-26
@@ -50,7 +50,7 @@ When the language of the page changes, many exonyms on it change too. In a trans
 
 Search depends on the same names. People may type "German", `allemand` or `Deutsch`, the [autonym](autonym.md) that its own speakers use, and all three have to lead to one language.
 
-An exonym can also go out of date, when the people it names want another name. Tłı̨chǫ is a language of the Northwest Territories in Canada, and the territorial government calls "Dogrib" its historic English exonym, a name that some speakers use too.<sup>9</sup> The [ISO 639-3](iso-639-3.md) list of language codes used "Dogrib" as the main name until 2024. The main name is now "Tlicho", without the marks in Tłı̨chǫ.<sup>10</sup> But [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that many products use, still had "Dogrib" for English in version 49.1.<sup>11</sup> So a product that takes its names from CLDR can go on showing the older name until a [localization](../../programming-terms/internationalization-and-localization/localization.md) team corrects it.
+An exonym can also go out of date, when the people it names want another name. Tłı̨chǫ is a language of the Northwest Territories in Canada, and the territorial government calls "Dogrib" its historic English exonym, a name that some speakers use too.<sup>9</sup> The [ISO 639-3](iso-639.md) list of language codes used "Dogrib" as the main name until 2024. The main name is now "Tlicho", without the marks in Tłı̨chǫ.<sup>10</sup> But [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that many products use, still had "Dogrib" for English in version 49.1.<sup>11</sup> So a product that takes its names from CLDR can go on showing the older name until a [localization](../../programming-terms/internationalization-and-localization/localization.md) team corrects it.
 
 ### Do and don't
 
@@ -91,7 +91,7 @@ Ask what the person is choosing. If they are choosing the language they want to 
 <summary>To find the names and store them: which name does the data give, and is it the right one? (2)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It is a good place to start, but it can still have an older name: version 49.1 used "Dogrib" as the English name of the Tłı̨chǫ language
-* [ISO 639-3](iso-639-3.md): a standard set of three-letter codes for languages. Use the code as the ID in your data, because a name can change
+* [ISO 639](iso-639.md): the standard for language codes. Use the code as the ID in your data, because a name can change
 
 </details>
 

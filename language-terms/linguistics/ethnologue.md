@@ -12,7 +12,7 @@ summary: >-
 related:
   - language
   - glottolog
-  - iso-639-3
+  - iso-639
   - l1-speakers
   - l2-speakers
   - unesco-atlas-of-the-worlds-languages-in-danger
@@ -45,7 +45,7 @@ Ethnologue is a reference work, published by [SIL Global](../../programming-term
 
 People open it to find out where a [language](language.md) is spoken and how many people speak it. It is a website and a set of books. The first edition came out in 1951, and a new one is now published every year.<sup>2</sup>
 
-Ethnologue is closely tied to [ISO 639-3](iso-639-3.md), the standard set of three-letter language codes, which SIL also looks after. When that set began, most of the living languages it added to the older code lists came from Ethnologue.<sup>3</sup>
+Ethnologue is closely tied to [ISO 639-3](iso-639.md), the standard set of three-letter language codes, which SIL also looks after. When that set began, most of the living languages it added to the older code lists came from Ethnologue.<sup>3</sup>
 
 It is often compared with [Glottolog](glottolog.md). Ethnologue is where you look for speakers and places. Glottolog is free, and is where you look for dialects, language families and books about a language.
 
@@ -106,7 +106,7 @@ Ethnologue focuses on the languages people speak as their first language, and an
 <summary>To go from a name to a product: which code, script, font and formats go with the language? (6)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Its team tells people to check a code in Ethnologue and in other sources before they use it, because two languages can share a name
-* [ISO 639-3](iso-639-3.md): the standard set of three-letter language codes. Two languages can share a name, so check that the code is for the language you mean
+* [ISO 639](iso-639.md): the standard for language codes. Ethnologue uses the codes of its three-letter set, ISO 639-3. Two languages can share a name, so check that the code is for the language you mean
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a web page. It can be shorter than the three-letter code in Ethnologue, so look the tag up and do not copy the Ethnologue code into it
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, which sets how dates and numbers are written. A speaker number does not tell you which one to choose
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Ask speakers which one they want to read on a screen, because a speaker number does not say
@@ -118,7 +118,7 @@ Ethnologue focuses on the languages people speak as their first language, and an
 
 <summary>Backlinks: 8 pages that link to Ethnologue</summary>
 
-**Language & linguistic terms (6):** [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+**Language & linguistic terms (6):** [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 **Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
 

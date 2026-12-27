@@ -14,7 +14,7 @@ related:
   - font
   - noto-fonts
   - font-coverage
-  - iso-639-3
+  - iso-639
   - ethnologue
   - unicode-standard
 child_of: font
@@ -78,7 +78,7 @@ SIL fonts are released under the SIL Open Font License (OFL),<sup>25</sup> a lic
 
 The OFL is not only for SIL's fonts. The [Noto fonts](noto-fonts.md), a collection designed to cover all of Unicode, use it too,<sup>34</sup> and so do most of the [font families](typeface.md) (sets of fonts that share one design) on Google Fonts, a free font service from Google.<sup>35</sup> So a font under the OFL is not necessarily an SIL font. Because Noto and SIL fonts are free to use in the same ways, the choice between them comes down to the script and its readers. Noto aims for every script, and SIL's fonts were made around the needs of particular language communities, as the first table shows.
 
-The fonts and the organization that makes them are two different things. SIL Global, previously called SIL International, is a faith-based nonprofit organization that works with language communities around the world.<sup>36</sup> Its staff propose new characters to [Unicode](../text-in-software/unicode.md), the standard that aims to give every [character](../text-in-software/character.md) its own number, when a local language needs them.<sup>37</sup> SIL Global is the Language Coding Agency for [ISO 639-3](../../language-terms/linguistics/iso-639-3.md). It receives and registers requests for new and changed codes.<sup>38</sup> ISO 639-3 is the set of three-letter codes for all known human [languages](../../language-terms/linguistics/language.md).<sup>39</sup> Its first list of codes went beyond an older, shorter ISO list, and the living languages it added came mainly from [Ethnologue](../../language-terms/linguistics/ethnologue.md), SIL's catalogue of the world's languages.<sup>40</sup>
+The fonts and the organization that makes them are two different things. SIL Global, previously called SIL International, is a faith-based nonprofit organization that works with language communities around the world.<sup>36</sup> Its staff propose new characters to [Unicode](../text-in-software/unicode.md), the standard that aims to give every [character](../text-in-software/character.md) its own number, when a local language needs them.<sup>37</sup> SIL Global is the Language Coding Agency for [ISO 639-3](../../language-terms/linguistics/iso-639.md). It receives and registers requests for new and changed codes.<sup>38</sup> ISO 639-3 is the set of three-letter codes for all known human [languages](../../language-terms/linguistics/language.md).<sup>39</sup> Its first list of codes went beyond an older, shorter ISO list, and the living languages it added came mainly from [Ethnologue](../../language-terms/linguistics/ethnologue.md), SIL's catalogue of the world's languages.<sup>40</sup>
 
 SIL fonts matter most when your [brand](../../design-terms/design-tokens/brand.md) font has no glyphs for a language, because its [font coverage](font-coverage.md) stops short, and Noto does not cover that language either, or shows it in a form its readers do not use. SIL's web page of fonts groups them by the region where they are most used,<sup>41</sup> so look there for the script you need. Add the font you choose to the product's list of [fallback fonts](fallback-font.md) for that script, and keep its licence file with the font files you ship. If you cut it down with [font subsetting](font-subsetting.md), check whether the smaller file needs a new name. Then ask people who read the language to check real text in it, because a font can have every character, and some of them in a form that its readers do not use.
 
@@ -136,7 +136,7 @@ SIL fonts matter most when your [brand](../../design-terms/design-tokens/brand.m
 <summary>To tell SIL's work apart: is it a font, a code or a catalogue? (5)</summary>
 
 * [Ethnologue](../../language-terms/linguistics/ethnologue.md): SIL's catalogue of the world's languages. It tells you about a language, and has no fonts
-* [ISO 639-3](../../language-terms/linguistics/iso-639-3.md): the set of three-letter codes for languages. SIL looks after it, so ask SIL when a language has no code
+* [ISO 639](../../language-terms/linguistics/iso-639.md): the standard for language codes. SIL looks after its three-letter set, ISO 639-3, so ask SIL when a language has no code
 * [SILICON](../../language-terms/linguistics/silicon.md): a different organization with a name that looks alike. It does not make the SIL fonts
 * [Typeface](typeface.md): the design that a font carries. Not every one from SIL has "SIL" in its name: Padauk does not
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. SIL's staff propose new characters to it, when a language needs them
@@ -149,7 +149,7 @@ SIL fonts matter most when your [brand](../../design-terms/design-tokens/brand.m
 
 **Font terms (5):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Noto fonts](noto-fonts.md)
 
-**Language & linguistic terms (3):** [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+**Language & linguistic terms (3):** [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [ISO 639](../../language-terms/linguistics/iso-639.md) · [SILICON](../../language-terms/linguistics/silicon.md)
 
 **Text encoding & character terms (1):** [Unicode Standard](../text-in-software/unicode-standard.md)
 

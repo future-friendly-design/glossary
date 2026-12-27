@@ -77,7 +77,7 @@
   * [Ethnologue](language-terms/linguistics/ethnologue.md)
   * [Exonym](language-terms/linguistics/exonym.md)
   * [Glottolog](language-terms/linguistics/glottolog.md)
-  * [ISO 639-3](language-terms/linguistics/iso-639-3.md)
+  * [ISO 639](language-terms/linguistics/iso-639.md)
   * [L1 speakers](language-terms/linguistics/l1-speakers.md)
   * [L2 speakers](language-terms/linguistics/l2-speakers.md)
   * [Language](language-terms/linguistics/language.md)

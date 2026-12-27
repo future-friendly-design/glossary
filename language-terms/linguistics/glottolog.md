@@ -9,7 +9,7 @@ summary: >-
 related:
   - language
   - ethnologue
-  - iso-639-3
+  - iso-639
   - dialect
   - language-family
   - unesco-atlas-of-the-worlds-languages-in-danger
@@ -39,7 +39,7 @@ tags:
 
 Glottolog is a free online catalogue of the world's languages, dialects and language families.<sup>1</sup>
 
-Every entry has its own ID, called a glottocode. For example, English is `stan1293`,<sup>2</sup> and Canadian English has a code of its own, `cana1268`.<sup>3</sup> A glottocode always has eight characters. The first four are lower-case letters or digits, and the last four are digits.<sup>4</sup> [ISO 639-3](iso-639-3.md), the standard set of three-letter language codes, has one code for English, `eng`, and no separate code for a [dialect](dialect.md).
+Every entry has its own ID, called a glottocode. For example, English is `stan1293`,<sup>2</sup> and Canadian English has a code of its own, `cana1268`.<sup>3</sup> A glottocode always has eight characters. The first four are lower-case letters or digits, and the last four are digits.<sup>4</sup> [ISO 639-3](iso-639.md), the standard set of three-letter language codes, has one code for English, `eng`, and no separate code for a [dialect](dialect.md).
 
 Glottolog arranges its entries as a family tree, based on research into how languages are related.<sup>5</sup> Each [language family](language-family.md) has a glottocode too. Glottolog also lists works that describe a [language](language.md), such as grammars, dictionaries and word lists.<sup>6</sup> The Max Planck Institute for Evolutionary Anthropology, a research institute in Germany, runs it.<sup>7</sup>
 
@@ -96,7 +96,7 @@ A mistake in a catalogue can also end up in a product. Ethnologue once listed a 
 <summary>To label and record the language: which code or note goes where? (4)</summary>
 
 * [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. You can reuse Glottolog's data there if you give credit. Write down the version too
-* [ISO 639-3](iso-639-3.md): the standard set of three-letter language codes. It has one code for English, and Glottolog also has IDs for many dialects of English
+* [ISO 639](iso-639.md): the standard for language codes. Its three-letter set, ISO 639-3, has one code for English, and Glottolog also has IDs for many dialects of English
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code that goes in the `lang` attribute of a web page. A Glottolog ID never goes there, so keep it in a field of its own
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place. It sets how dates and numbers look, and a Glottolog ID does not
 
@@ -116,7 +116,7 @@ A mistake in a catalogue can also end up in a product. Ethnologue once listed a 
 
 <summary>Backlinks: 8 pages that link to Glottolog</summary>
 
-**Language & linguistic terms (7):** [Dialect](dialect.md) · [Ethnologue](ethnologue.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (7):** [Dialect](dialect.md) · [Ethnologue](ethnologue.md) · [ISO 639](iso-639.md) · [Language](language.md) · [Language family](language-family.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 
