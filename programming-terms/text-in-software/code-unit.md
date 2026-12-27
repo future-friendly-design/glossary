@@ -40,15 +40,15 @@ tags:
 
 A code unit is the smallest unit of storage an encoding uses to represent text.<sup>1</sup>
 
-Its size depends on the encoding: [UTF-8](../text-in-software/utf-8.md) uses 8-bit code units, [UTF-16](../text-in-software/utf-16.md) uses 16-bit ones.<sup>2</sup>
+Its size depends on the encoding: [UTF-8](../text-in-software/utf-8.md) uses units of 8 bits, which is one byte, and [UTF-16](../text-in-software/utf-16.md) uses units of 16 bits, which is two bytes.<sup>2</sup>
 
 ### Why it matters in design systems
 
-A [code point](../text-in-software/code-point.md) and a code unit answer different questions. The code point is the [character](character.md)'s identity, the number [Unicode](unicode.md) assigned it. The code unit is a chunk of computer storage,<sup>3</sup> and how many of them a character needs depends entirely on which encoding is doing the storing. The same character is one code point always, but one, two, three, or four code units depending on the encoding.
+A [code point](../text-in-software/code-point.md) and a code unit answer different questions. The code point is the [character](character.md)'s identity, the number [Unicode](unicode.md) assigned it. The code unit is a chunk of computer storage,<sup>3</sup> and how many of them a character needs depends on the character and on which encoding is doing the storing. The Devanagari `न` is one code point always, but it takes three code units in UTF-8 and one in UTF-16.
 
-This is worth a [design systems](../../design-terms/design-system.md) reader's attention for one reason: the number your code reports as a string's "length" is usually a count of code units, and it is not the number your reader sees. In JavaScript, the length property returns the length of the string in UTF-16 code units,<sup>4</sup> and MDN is direct that this may not match the number of characters in the string.<sup>5</sup>
+In a [design system](../../design-terms/design-system.md), this shows up in character limits. The number your code reports as the "length" of a piece of text is often a count of code units, and it may not be the number your reader sees. In JavaScript, `length` counts UTF-16 code units,<sup>4</sup> so it may not match the number of characters in the text.<sup>5</sup>
 
-MDN's own example makes the gap visible. The Adlam text `𞤲𞥋𞤣𞤫`, in a [script](../../language-terms/writing-systems-and-scripts/script.md) used to write Fulani,<sup>6</sup> reports a length of 8 while containing 4 code points.<sup>7</sup> A "maximum 8 characters" rule built on that number would accept four written units from a Fulani speaker and eight from an English one. The same rule, same code, wildly different experience depending on whose [language](../../language-terms/linguistics/language.md) it is.
+An example from MDN, a reference site for web developers, makes the gap visible. The Adlam text `𞤲𞥋𞤣𞤫`, in a [script](../../language-terms/writing-systems-and-scripts/script.md) used to write Fulani,<sup>6</sup> reports a length of 8 while containing 4 code points.<sup>7</sup> A "maximum 8 characters" rule built on that number would accept four characters from someone writing Fulani in Adlam and eight from someone writing English. The same rule and the same code give people half as much room, depending on the script they write in.
 
 So when you write a character limit into a spec, say which unit you mean. Code units are a storage detail that should almost never surface to a person. What a reader counts is closer to a [grapheme cluster](../text-in-software/grapheme-cluster.md), and that is the unit a user-facing limit should use.
 
@@ -70,7 +70,7 @@ So when you write a character limit into a spec, say which unit you mean. Code u
 
 * [Character](character.md): the basic unit of text that software stores. One can take from one to four code units, depending on the encoding, so a length of 20 does not always mean 20 characters
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit a limit counts, because a designer and a developer can each read "8 characters" in their own way
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit that people see, and keep code units for storage
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use it for a limit that people see, and keep code units for storage
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In JavaScript, a limit of 8 gives somebody who writes Fulani in the Adlam script four letters, and an English writer eight
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A limit can look right with Latin letters and be too short in another script, so test it in each one you support
 
