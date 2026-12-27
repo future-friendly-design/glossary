@@ -18,8 +18,8 @@ Most other names do not need a page. Put them in `aliases`, and under "Also call
 When two names mean the same and people look up both, the term of the field itself has the main page, and the other name gets a pointer (proposed).
 It comes from what Sam said about [Tracking](../../design-terms/typography/tracking.md) and [Letter spacing](../../design-terms/typography/letter-spacing.md) on 2026-12-26: "letter spacing is only what its called in Figma, if its not an actual typography term and tracking is, then tracking should be the main page with letter spacing being the other name for it, or a new entry entirely because they aren't quite the same."
 So Tracking is the main page, because it is the typography term.
-The rest is Claude's reading, from Google Fonts Knowledge and Adobe: the two words mean the same, so no third entry is needed, and Letter spacing keeps a short page.
-Both are full entries until their writer changes them. Do not write that letter spacing is only a tool's word, because some typography books use it too.
+The rest is Claude's reading, from [Google Fonts Knowledge](https://fonts.google.com/knowledge/glossary/tracking_letter_spacing) and [Adobe](https://helpx.adobe.com/indesign/desktop/format-and-style-text/tabs-indents-and-spacing/about-kerning-and-tracking.html): the two words mean the same, so no third entry is needed, and Letter spacing keeps a short page.
+Letter spacing is a pointer that also shows how to type the value into CSS and Figma. Do not write that letter spacing is only a tool's word, because some typography books use it too.
 
 ## A word with several meanings
 
@@ -43,5 +43,5 @@ Add its path to `UNFINISHED` in `scripts/check_glossary.py`, and take it out whe
 | --- | --- |
 | State | Settled |
 | Last changed | 2026-12-26: two names for one term no longer get two full entries. 2026-12-25: records 0009 and 0021 were checked against the pages |
-| Pages | Two pointers, one placeholder, and no page for a word with several meanings |
+| Pages | Three pointers, one placeholder, and no page for a word with several meanings |
 | Open | Whether to keep the kind for a word with several meanings. No page has used it since Mark was rewritten on 2026-06-24 |
