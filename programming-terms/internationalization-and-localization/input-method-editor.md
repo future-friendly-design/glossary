@@ -86,9 +86,9 @@ The fix is the same in every case: let the composition finish before the product
 <summary>To design a text field: when is the text finished? (4)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a counter should wait until they confirm
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. On some keyboards people press `^` and then `e` to write `ê`, so text that is not finished yet can happen in French too
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press `^` and then `e` to write `ê`, so text that is not finished yet can happen in French too
 * [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. Its symbols can appear in the field first and then be replaced, so wait to search or to show an error until the person confirms
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
 
 </details>
 

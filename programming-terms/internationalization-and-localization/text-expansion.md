@@ -124,7 +124,7 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. A translation in another script often needs another font, and that font can need more height at the same size
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value chosen for Latin letters can cut off the top or bottom of a translation
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Arabic, Chinese and Korean text needs more height than Latin text, even when the translation is not longer
-* [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): a type of script that puts consonants above and below each other. A row with a fixed height can cut off a word that is only a few letters wide
+* [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): a type of script that puts consonants above and below each other. A row with a fixed height can cut off a word that is short but tall
 * [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): used to write Tibetan and Dzongkha. Its tallest stacks need the most room, so test a row with a real word such as རྒྱུད
 
 </details>
@@ -134,7 +134,7 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 <summary>To plan for other changes: what if the text is wider, shorter or runs the other way? (3)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. A translation into Arabic changes height and direction at the same time, so test both together
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. デスクトップ has one fewer than "desktop" and is much wider, so do not size a box by counting them
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. デスクトップ has six, one fewer than "desktop", and is much wider, so do not size a box by counting them
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. Space that you left to the right of a label for a longer translation has to be on its left
 
 </details>

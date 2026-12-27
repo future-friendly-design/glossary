@@ -108,12 +108,12 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 <summary>To write a tag: which pieces do you need? (6)</summary>
 
-* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): a script used to write Russian, Serbian and many other languages. Serbian is written in Latin letters too, so `sr-Cyrl` says that this text is in Cyrillic
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): a script used to write Russian, Serbian and many other languages. Serbian is written in the Latin script too, so `sr-Cyrl` says that this text is in Cyrillic
 * [Language](../../language-terms/linguistics/language.md): the first piece of every tag names it. A language with no two-letter code can still have a tag, such as `ast` for Asturian
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a script used to write languages all over the world. English needs no piece for it, and Azerbaijani does, as in `az-Latn`, because people also write it in other scripts
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Add a piece for it when a language can be written in one script or another, as Serbian can. Japanese is only `ja`, although it mixes several scripts
 * [Sign language](../../language-terms/linguistics/sign-language.md): a language that uses the hands, arms, face and body. A film can have a tag too: `ase` says that it is in American Sign Language
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. To say which form of the Chinese characters a text uses, write `zh-Hans` or `zh-Hant`, because a region such as `CN` does not say it
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. To say which form of the Chinese characters a text uses, write `zh-Hans` or `zh-Hant`, because a region such as `CN` does not say it
 
 </details>
 

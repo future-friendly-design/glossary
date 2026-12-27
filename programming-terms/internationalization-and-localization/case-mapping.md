@@ -102,10 +102,10 @@ Changing the case of the text that is stored, on the assumption that it can be c
 <summary>To set text in capitals: what can go wrong with the words? (5)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. A capital is a different character and not another look of the same one, and German `ß` becomes two, so a label can get longer
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Greek vowels usually lose it in capitals, and software cannot put it back later, so keep the original text
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Turkish `i` becomes `İ`, so software needs to know the language of each name, not only of the page
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Greek vowels usually lose it in capitals, and software cannot put it back later, so keep the original text
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The capital of `i` is `İ` in Turkish and `I` in English, so one rule for capitals cannot serve both
 * [Locale](locale.md): a code for a language and a place. A reader's locale can be English while a name on the page is Turkish, so choose the capitals by the language of the name
-* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also lists the capital for each letter that has one, but some languages need rules of their own
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also lists the capital of each character that has one, but some languages need rules of their own
 
 </details>
 
@@ -126,7 +126,7 @@ Changing the case of the text that is stored, on the assumption that it can be c
 <summary>To support a script with capitals: which habits are its own? (4)</summary>
 
 * [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): used to write Armenian. It has capital and small letters, so check that the font has both
-* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. When capitals look like another font or turn into boxes, the font may have only the small letters
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. When capitals look like another font or turn into boxes, the font may have no glyphs for them
 * [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. Sentences do not start with a capital. With an uppercase setting, some browsers change the letters to capitals and others leave them as they were
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. `Σ` becomes `ς` at the end of a word and `σ` in other places, so going back to small letters needs the whole word
 
@@ -136,11 +136,11 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 <summary>To save capitals in a design: where does the setting live, and who needs to know? (7)</summary>
 
-* [Component](../../design-terms/component.md): a reusable piece of an interface. If it shows people's names in capitals, say in its specification how the language of a name reaches it
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If it shows people's names in capitals, say in its specification that the code needs a language for each name, and not only for the page
 * [CSS](../css.md): the code that styles web pages. Its uppercase setting follows the rules of a language only when the page says which language the text is in
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Before you release its styles for capitals, try them with `istanbul` marked as Turkish in the code, which should give `İSTANBUL`
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Before you release its styles for capitals, ask a developer to try `istanbul`, marked as Turkish in the code. The result should be `İSTANBUL`
 * [Design token](../../design-terms/design-token.md): a design decision saved under a name. If yours includes capitals, decide what it does in a script that has none
-* [Style](../../design-terms/design-systems/style.md): a set of properties saved under one name in Figma. The setting for capitals sits beside the size and the weight, so it is easy to miss that it changes the letters too
+* [Style](../../design-terms/design-systems/style.md): a set of properties saved under one name in Figma. The setting for capitals sits beside the size and the weight, so it is easy to miss that it changes the characters too
 * [Text style](../../design-terms/design-systems/text-style.md): saves the settings for a kind of text together. When capitals are one of them, everybody who uses the style gets that setting in every language, even where it changes nothing
 * [Token description](../../design-terms/design-tokens/token-description.md): a short note stored with a token. Use it to say what replaces the capitals in Arabic, Hindi, Chinese and Korean
 
