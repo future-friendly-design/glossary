@@ -47,8 +47,10 @@ Sam said about several of them: "its lost the systems thinking approach to writi
 About Baseline she said: "WE also don't mention a design system until the end of the section."
 She then proposed a new first sentence for Baseline, "If we zoom out to look at the entire design system, the baseline is a part of the typography text rendering part of the system for horizontal languages that run ....".
 Claude tidied it and wrote the second sentence, and she said to the two together: "yes this is good."
+Later that day she changed "part" to "parts" in the first sentence: "text rendering part should be parts because typography and text rendering ad two parts of a system map".
+So a term can belong to more than one part of the map. The examples of parts in the template are Claude's.
 She asked for it to be passed on to the agents "who are struggling to understand how to write this section from a systems thinking perspective". The rest of that section is not approved yet.
-What the opening teaches is Claude's reading: zoom out to the part of the design system the term belongs to, say what it helps a team decide on something they know, say when to pay attention to it, then follow one real case, and only then zoom in to the technology.
+What the opening teaches is Claude's reading: zoom out and name the part or parts of the system map that the term belongs to, say what it helps a team decide on something they know, say when to pay attention to it, then follow one real case, and only then zoom in to the technology.
 A page takes the move and not the words, because the same first words on every page would read as copies.
 To make room in the template, the small trial behind "An AI reader has to be Opus" moved here: Opus caught the sentence that Sam had found 2 of 2 times, and Sonnet 0 of 4.
 

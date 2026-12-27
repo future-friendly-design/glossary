@@ -119,11 +119,11 @@ On design token, design system and systems thinking pages the same model applies
 
 Sam approved this opening for Baseline on 2026-12-27. The first sentence is hers, tidied, and the second is Claude's:
 
-> If we zoom out to look at the entire design system, the baseline is a part of the typography and text rendering part of the system for horizontal text that runs left-to-right (LTR) or right-to-left (RTL). It helps decide whether a label looks right in a button, and whether it still does in another language.
+> If we zoom out to look at the entire design system, the baseline is a part of the typography and text rendering parts of the system for horizontal text that runs left-to-right (LTR) or right-to-left (RTL). It helps decide whether a label looks right in a button, and whether it still does in another language.
 
 What to learn from it (Claude's proposal):
 
-1. **Zoom out.** Say which part of the design system the term belongs to, such as typography, a component, a token or the content. You can start from something a person knows or can see, if the first two sentences get there.
+1. **Zoom out.** Name the part or parts of the system map that the term belongs to, such as typography, text rendering, components, tokens or content. You can start from something a person knows or can see, if the first two sentences get there.
 2. **Say what it helps a team decide,** on something they know, such as a button.
 3. **Say when to pay attention to the term,** in those two sentences or right after.
 4. **Follow one real case, and only then zoom in to the technology.** The reason comes first, and a term is explained before it is used.
