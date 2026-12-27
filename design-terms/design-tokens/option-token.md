@@ -18,7 +18,7 @@ summary: "When it comes to describing token structure (also known as token archi
 related: [token-structure, decision-token, component-specific-token, alias-token, design-token]
 child_of: token-structure
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors: [sam-gordashko]
 further_reading:
   - title: Design Tokens Format Module 2025.10 (Design Tokens Community Group)
@@ -93,22 +93,73 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-People use many names for this tier. You may see primitive token, base token, core token, foundation token or reference token.<sup>10</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), says primitive or global token.<sup>11</sup> Designers often call a single value like `blue-500` a primitive option.<sup>12</sup> Primitive on its own is the short form. A martinfowler.com article uses option token, a name it credits to Sam Gordashko.<sup>13</sup>
+**Parent:** [Token structure](token-structure.md)
 
-Watch out for reference token. Some people use it for this first tier, and so does [Material Design](https://github.com/material-components/material-web/blob/main/docs/theming/README.md), by Google.<sup>14</sup> The [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group that writes a shared file format for tokens, uses "reference" and "alias" to mean the same thing.<sup>15</sup> So another team may hear "reference token" as a token that references another token, which is an [alias token](alias-token.md). When you hear the name, ask which one is meant.
+**Also called:**
+
+* Primitive token, base token, core token, foundation token: names listed in [an article on martinfowler.com](https://martinfowler.com/articles/design-token-based-ui-architecture.html#OptionTokensDefiningWhatDesignOptionsAreProvided), which uses "option token" and credits the name to Sam Gordashko
+* Global token: the other name in [Spectrum](https://spectrum.adobe.com/page/design-tokens/), Adobe's design system, which calls these tokens primitive too
+* Reference token: the name in [Material Design](https://github.com/material-components/material-web/blob/main/docs/theming/README.md#reference), by Google. Other people use it for a token that references another one, which is an [alias token](alias-token.md), so ask which meaning they have in mind
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Figma variable](../figma-variable.md) · [Font](../../programming-terms/fonts/font.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Scoping](../design-systems/scoping.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To choose what goes in: how many options do you need? (7)</summary>
+
+* [Brand](brand.md): one kind of theme. With several brands, this tier can have a second step for each brand's choices. Those can change with the brand, and the full set of colours behind them stays the same
+* [Colour ramp](colour-ramp.md): one colour in steps. The code library your developers use may bring its own, so ask before you build another
+* [Design system](../design-system.md): its team can keep a full set of options as an index, and give each project a short list
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the text. Most products use a few fonts, and the option tokens can say which ones are available
+* [Scale](scale.md): steps in an order, such as small to large. A short scale is easier to choose from and to look after than every possible value
+* [Spacing](spacing.md): the empty space between things and inside them. Each amount can be an option, and its name can say its place on the scale and not its size
+* [Token value](token-value.md): the answer a token holds. Option tokens are where most of the typed-in values are, so this is the place to change one
+
+</details>
+
+<details>
+
+<summary>To use an option in a design: which token comes in between? (6)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. Through it, a new value for one option can reach every token that depends on that option
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. It usually takes its value from a decision token, so the reason for the choice is not lost
+* [Decision token](decision-token.md): named for how a value is meant to be used. It adds what the option leaves out: whether this grey is for text or for a border
+* [Design token](../design-token.md): a design decision with a name. An option token is one too, and what it records is only that the value is available
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. The format has no tiers, so it does not mark a token as an option, and the names in your files can
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A colour from the full set, such as `blue-500`, has one value in every theme, so a button that uses it directly stays that blue in light and dark
+
+</details>
+
+<details>
+
+<summary>To set options up in Figma: who should see them? (3)</summary>
+
+* [Figma variable](../figma-variable.md): Figma's own stored value. Every option that is saved as one shows up in the list designers choose from, until you hide or limit it
+* [Scoping](../design-systems/scoping.md): limits which properties a variable shows up for. It can keep a blue out of the list when somebody sets a corner, but it is not a lock
+* [Variable collection](../design-systems/variable-collection.md): a group of related variables. Options can have one of their own, apart from the variables people apply in designs
+
+</details>
+
+<details>
+
+<summary>Backlinks: 20 pages that link to Option token</summary>
+
+**Design tokens (14):** [Alias token](alias-token.md) · [Brand](brand.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md)
+
+**Design systems (5):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+
+**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10 (Design Tokens Community Group)](https://www.designtokens.org/tr/2025.10/format/)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "blue-800 gray-100 corner-radius-75" - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
 2. "Because they communicate values with no intent, they are typically used indirectly through semantic tokens as an alias." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
@@ -119,9 +170,3 @@ Watch out for reference token. Some people use it for this first tier, and so do
 7. "we can change the theme color by changing colorPrimary, and the algorithm inside antd will automatically calculate and apply a series of corresponding colors according to the Seed Token" - Customize theme, Ant Design [https://ant.design/docs/react/customize-theme](https://ant.design/docs/react/customize-theme)
 8. "When working on a project, these are the options I have to choose from." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 9. "if you scope a number variable to corner radius, the variable can only be applied to corner radius and won't appear as an option for any other supported properties." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
-10. "Option tokens (also called primitive tokens, base tokens, core tokens, foundation tokens or reference tokens) define what styles can be used in the application." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#OptionTokensDefiningWhatDesignOptionsAreProvided](https://martinfowler.com/articles/design-token-based-ui-architecture.html#OptionTokensDefiningWhatDesignOptionsAreProvided)
-11. "Primitive (aka Global) tokens" - Design tokens, Spectrum, Adobe [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
-12. "they match what designers typically call a \"primitive option\" in their design system, like a color named blue-500." - I spent a year loving to hate Tailwind, Sam Gordashko [https://samiamdesigns.substack.com/p/i-spent-a-year-loving-to-hate-tailwind](https://samiamdesigns.substack.com/p/i-spent-a-year-loving-to-hate-tailwind)
-13. "we'll use the terms proposed by Samantha Gordashko: option tokens, decision tokens and component tokens." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html](https://martinfowler.com/articles/design-token-based-ui-architecture.html)
-14. "Reference tokens hold concrete values, such as a hex color, pixel size, or font family name." - Theming, Material Web (Google) [https://github.com/material-components/material-web/blob/main/docs/theming/README.md](https://github.com/material-components/material-web/blob/main/docs/theming/README.md)
-15. "This spec considers the terms \"alias\" and \"reference\" to be synonyms and uses them interchangeably." - Design Tokens Format Module 2025.10, Design Tokens Community Group, Aliases / references [https://www.designtokens.org/tr/2025.10/format/#x7-aliases-references](https://www.designtokens.org/tr/2025.10/format/#x7-aliases-references)

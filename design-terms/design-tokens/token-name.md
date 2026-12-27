@@ -112,12 +112,13 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>To write a new name: what does everybody have to agree on first? (6)</summary>
+<summary>To write a new name: what does everybody have to agree on first? (7)</summary>
 
 * [Component](../component.md): a part you reuse, such as a button. In some systems a token's name starts with the component, or with its group
 * [Component-specific token](component-specific-token.md): says where in a component a decision goes. Its name is written for developers and tools, so it can say exactly which component, state and part
 * [Controlled vocabulary](controlled-vocabulary.md): the words a team has agreed on, with what each one means. If `primary` can mean three things, people have to guess what a name that uses it means
 * [Decision token](decision-token.md): named for how a value is meant to be used. A name taken from the value, such as `purple-button`, stops being true when the button turns green
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. A single name must not start with `$`, or contain a period or a curly brace, so a half step cannot be called `1.5`
 * [Naming convention](naming-convention.md): a team's full set of rules for names. With rules, people can guess a token's name before they look it up
 * [Naming pattern](naming-pattern.md): the order of the parts in a name. Design tools can show only some of a long name, so check which parts people still see
 
@@ -130,7 +131,7 @@ To try this in your own system, start here.
 * [Token description](token-description.md): an optional note on how to use a token. Some tools search it, so it can hold a word that is not in the name
 * [Token group](token-group.md): holds related tokens together, like a folder. Inside the group `spacing`, a token can be called just `2`, and its full name is `spacing.2`
 * [Token type](token-type.md): says what kind of value a token holds. Tools can sort by the type, so the name does not have to start with it
-* [Token value](token-value.md): the answer itself, such as the exact colour. A name that spells out the value is wrong when the value changes
+* [Token value](token-value.md): the answer itself, such as the exact colour. An option such as `blue-500` can say which colour it is. In the name of a button's background, the colour can become wrong
 
 </details>
 
@@ -140,8 +141,8 @@ To try this in your own system, start here.
 
 * [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Renaming a token in use can break a live website, so it is more than tidying up
 * [CSS](../../programming-terms/css.md): the code that styles web pages. A token's name can look different in CSS, with two hyphens at the start and a hyphen in place of each period
+* [Deprecation](../design-systems/deprecation.md): marks an old name as no longer recommended while it still works, so people have time to move to the new one
 * [Design system](../design-system.md): many teams can use one design system, so renaming one token can make work for all of them
-* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. It gives no order for the parts, but a single name must not start with `$`, or contain a period or a curly brace
 * [Style Dictionary](style-dictionary.md): a tool engineers use to turn tokens into code. It can change capitals and punctuation, or add a word to the front, so a name in code can look different
 * [Theme](../theme.md): the styling decisions for one context, such as a brand. A theme switches the value behind a name. If each brand's token has another name, the button has to ask for a different one each time
 * [Token flattening](token-flattening.md): joins the groups and the token's name into one. If a tool also takes out hyphens, `1-5` and `15` both become `15`

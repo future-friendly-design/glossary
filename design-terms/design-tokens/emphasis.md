@@ -26,7 +26,7 @@ child_of: design-system
 contrasts_with:
   - hierarchy
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -91,23 +91,71 @@ When you choose your own levels, try this.
 
 ***
 
-### Also called
+## References
 
-You may hear visual emphasis or visual prominence. [Carbon](https://carbondesignsystem.com/components/button/usage/) uses "visual prominence" when it compares its buttons.<sup>6</sup> Some people say visual hierarchy, which can also mean the order of a whole page. [Hierarchy](hierarchy.md) covers that.
+**Parent:** [Design system](../design-system.md)
 
-When `emphasis` is itself a word in a name, as it is in Primer, it can be hard to read on its own. Someone may guess that it means italics, or that it is the name of a [brand](brand.md).
+**Also called:**
 
-In HTML, the language that structures web pages, the `em` element is also about emphasis. It means stress emphasis,<sup>7</sup> the way you say one word more strongly in a sentence. Moving it changes the meaning of the sentence,<sup>8</sup> not only how it looks.
+* Visual prominence: used in [Carbon](https://carbondesignsystem.com/components/button/usage/), IBM's design system, to compare its buttons<sup>6</sup>
+* Visual emphasis: the words in the [design system of Volvo Cars](https://designsystem.volvocars.com/web/components/button/usage/)
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Colour ramp](colour-ramp.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Elevation](elevation.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Hierarchy](hierarchy.md) · [Naming convention](naming-convention.md) · [Scale](scale.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To name the levels: will the words stay true? (5)</summary>
+
+* [Brand](brand.md): one kind of theme. The strong button can be a solid colour in one brand and a soft tint in another, so `solid` is not true in both
+* [Controlled vocabulary](controlled-vocabulary.md): the words a team has agreed on, with what each one means. Teams use different words for the same level, such as `strong` and `boldest`
+* [Hierarchy](hierarchy.md): the order of importance on a page. A button called `secondary` can be the main action there. A name such as `standard` says only how much the button stands out, so it stays true
+* [Scale](scale.md): steps in an order. Levels of emphasis are one, so people need to know which word is the strongest
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. If no theme will ever change the look, a name such as `solid` can work too
+
+</details>
+
+<details>
+
+<summary>To make something stand out: what works together? (5)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): "subtle" means that text stands out less, and it still needs enough contrast to be read
+* [Colour ramp](colour-ramp.md): one colour in steps. In some ramps, one step is made for quieter text and another for the strongest text
+* [Component](../component.md): a part you reuse, such as a button. Emphasis is decided for the component, and the designer of the page decides which one is the most important
+* [Decision token](decision-token.md): named for how a value is meant to be used. One word, such as `strong`, can bring a background, a border, a text colour and a shadow
+* [Elevation](elevation.md): how far something looks lifted off the page. A strong button can have a shadow, and a subtle one with no visible shape can stay flat
+
+</details>
+
+<details>
+
+<summary>To show emphasis in text: does it work in every language? (4)</summary>
+
+* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation that software makes when there is no italic font. If emphasis means italics, check that every font has them
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. If the product has no semibold font, semibold and bold text can look the same
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols and marks used to write a language. Not every script has italics, so ask people who read it how they show emphasis
+* [Text style](../design-systems/text-style.md): a saved set of choices for text. Two styles of the same size can differ only in emphasis, and use the same words as your buttons
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Emphasis</summary>
+
+**Design tokens (5):** [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Elevation](elevation.md) · [Hierarchy](hierarchy.md) · [Scale](scale.md)
+
+**Design systems (7):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variation](../design-systems/variation.md)
+
+**Font terms (3):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Visual Hierarchy in UX: Definition (Nielsen Norman Group)](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/)
 
-### Sources
+## Cited sources
 
 1. "Emphasis can range from subtlest to boldest." - Color, Atlassian Design System [https://atlassian.design/foundations/color](https://atlassian.design/foundations/color)
 2. "Example ordinal scale are default, subtle, strong and sm, md, lg." - Reading design tokens, GitLab Pajamas [https://design.gitlab.com/product-foundations/design-tokens-reading](https://design.gitlab.com/product-foundations/design-tokens-reading)
@@ -115,5 +163,3 @@ In HTML, the language that structures web pages, the `em` element is also about 
 4. "A high-emphasis button can be accompanied by medium- and low-emphasis buttons that perform less important actions." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
 5. "$border-subtle-01", "$border-strong-01" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)
 6. "Although secondary buttons have less visual prominence because they are less saturated than their primary counterparts, they are still tonally heavy." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
-7. "The em element represents stress emphasis of its contents." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)
-8. "The placement of stress emphasis changes the meaning of the sentence." - HTML Standard, 4.5.2 The em element, WHATWG [https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element)

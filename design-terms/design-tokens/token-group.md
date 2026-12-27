@@ -109,11 +109,10 @@ Try it with one of your longest names. Read it one part at a time, and ask wheth
 
 <details>
 
-<summary>To decide what goes in a group: will people want to open it? (7)</summary>
+<summary>To decide what goes in a group: will people want to open it? (6)</summary>
 
 * [Design system](../design-system.md): can hold hundreds of tokens. Without groups, people scroll past every colour to find a shadow
 * [Spacing](spacing.md): the empty space between things and inside them. With all the amounts in one group, people see the ones that exist and do not have to add another
-* [Theme](../theme.md): the styling decisions for one context, such as a brand. It gives tokens other values, and a group does not
 * [Token description](token-description.md): an optional note on how to use a token. A group can have one too, for something that is true for every token in it
 * [Token name](token-name.md): how people and code ask for a token. Every group it sits in becomes part of the full name, so each extra group makes the name longer
 * [Token structure](token-structure.md): how tokens are organized and named, often in tiers. A group keeps tokens together in a file, and a tier says what kind of decision they hold
@@ -144,9 +143,9 @@ Try it with one of your longest names. Read it one part at a time, and ask wheth
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Token group</summary>
+<summary>Backlinks: 17 pages that link to Token group</summary>
 
-**Design tokens (13):** [Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Hierarchy](hierarchy.md) · [Separator](separator.md) · [Spacing](spacing.md) · [Syntax](syntax.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md)
+**Design tokens (12):** [Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Hierarchy](hierarchy.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md)
 
 **Design systems (4):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 

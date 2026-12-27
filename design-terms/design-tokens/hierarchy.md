@@ -24,7 +24,7 @@ child_of: design-system
 contrasts_with:
   - emphasis
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -92,27 +92,61 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-Visual hierarchy is a common name in design. Nielsen Norman Group uses it for organizing the elements on a page so that the eye takes in each one in the order of intended importance.<sup>4</sup> People also use it for how much a single thing draws the eye. In this glossary, that is emphasis.
+**Parent:** [Design system](../design-system.md)
 
-Headings have ranks. On a web page, the most important heading has rank 1 and the least important has rank 6.<sup>5</sup>
+**Also called:**
 
-Hierarchy can also mean things that sit inside other things, like folders. The [Design Tokens Community Group](design-tokens-community-group.md), which publishes a format for token files, says that groups give a file a hierarchical structure.<sup>6</sup> That kind is covered in [token group](token-group.md).
+* Visual hierarchy: the name used by the [Nielsen Norman Group](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/), who research how people use products. Some people also say it for how much one thing stands out, which this glossary calls [emphasis](emphasis.md)
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Brand](brand.md) · [Component](../component.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design system](../design-system.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Naming convention](naming-convention.md) · [Text style](../design-systems/text-style.md) · [Token group](token-group.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To set the order on a page: how do you show what comes first? (3)</summary>
+
+* [Component](../component.md): a part you reuse, such as a button. It does not know which page it is on, so the designer of the page decides if it is the main action
+* [Emphasis](emphasis.md): how much something stands out. Choose a stronger button for the main action, because the button cannot know what it is beside
+* [Text style](../design-systems/text-style.md): a saved set of choices for text. A small heading can still be the first one on the page, so tell the developer the level as well as the style
+
+</details>
+
+<details>
+
+<summary>To choose names: is the word about order, or about something else? (3)</summary>
+
+* [Architecture decision record](../architecture-decision-record.md): a note of a decision and its reasons. "No hierarchy words in names" is the kind of rule people undo when they cannot find out why it was made
+* [Brand](brand.md): one kind of theme. If your team calls a brand colour `primary`, the word is a name there and not a rank
+* [Controlled vocabulary](controlled-vocabulary.md): the words a team has agreed on, with what each one means. `primary` can mean a colour, an order or how much something stands out, so the list can say which
+
+</details>
+
+<details>
+
+<summary>To avoid a mix-up: what if somebody means levels inside levels? (2)</summary>
+
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. It uses "hierarchical" for groups inside a file
+* [Token group](token-group.md): holds related tokens together, like a folder. Groups inside groups are also called a hierarchy, and that one is not about importance
+
+</details>
+
+<details>
+
+<summary>Backlinks: 6 pages that link to Hierarchy</summary>
+
+**Design tokens (2):** [Controlled vocabulary](controlled-vocabulary.md) · [Emphasis](emphasis.md)
+
+**Design systems (4):** [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Design system](../design-system.md) · [Text style](../design-systems/text-style.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Visual Hierarchy in UX: Definition (Nielsen Norman Group)](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/)
 
-### Sources
+## Cited sources
 
 1. "Secondary buttons can only be used in conjunction with a primary button." - Button usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
 2. "Primary buttons indicate the most important action in a group or area." - Button usage, Atlassian Design System [https://atlassian.design/components/button/usage](https://atlassian.design/components/button/usage)
 3. "Use a default button for the main call to action on a page." - Button, GOV.UK Design System [https://design-system.service.gov.uk/components/button/](https://design-system.service.gov.uk/components/button/)
-4. "Refers to the organization of the design elements on the page so that the eye is guided to consume each design element in the order of intended importance." - Visual Hierarchy in UX: Definition, Nielsen Norman Group [https://www.nngroup.com/articles/visual-hierarchy-ux-definition/](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/)
-5. "The most important heading has the rank 1 (<h1>), the least important heading rank 6 (<h6>)." - Headings, Web Accessibility Tutorials (advice), W3C WAI [https://www.w3.org/WAI/tutorials/page-structure/headings/](https://www.w3.org/WAI/tutorials/page-structure/headings/)
-6. "Groups organize design tokens into logical collections and provide a hierarchical structure for token files." - Design Tokens Format Module 2025.10, 6. Groups [https://www.designtokens.org/tr/2025.10/format/#x6-groups](https://www.designtokens.org/tr/2025.10/format/#x6-groups)

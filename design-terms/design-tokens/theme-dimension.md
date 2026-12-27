@@ -107,7 +107,7 @@ When you plan your own switches, try this.
 
 * [Brand](brand.md): one kind of theme. As a switch of its own, it lets a new brand mix with the light and dark modes you already have
 * [Breakpoint](breakpoint.md): the width at which a design changes. The person using the product does not choose it, because the code switches when the width changes
-* [Density](density.md): how tight or roomy the spacing is. Teams mean different things by it, so write down whether text and icons change too
+* [Density](density.md): how tight or roomy the spacing in an interface is. Teams disagree on what it covers, so write down whether text and icons change too
 * [Language](../../language-terms/linguistics/language.md): when somebody chooses Ukrainian, the typeface can change too. The same person may want dark mode, so language and colour mode need separate switches
 * [Mode](../design-systems/mode.md): one of the sets of values you can switch between. Light and dark are the options, and colour mode is the switch
 * [Platform](../design-systems/platform.md): an environment that apps are built for, such as Android or iOS. It is usually set by the team or the code, and not by the person using the product
@@ -140,9 +140,9 @@ When you plan your own switches, try this.
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Theme dimension</summary>
+<summary>Backlinks: 15 pages that link to Theme dimension</summary>
 
-**Design tokens (8):** [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Spacing](spacing.md) · [Token type](token-type.md) · [White-label](white-label.md)
+**Design tokens (7):** [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Token type](token-type.md) · [White-label](white-label.md)
 
 **Design systems (5):** [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 

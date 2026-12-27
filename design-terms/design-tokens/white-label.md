@@ -124,9 +124,9 @@ When you build your own, try this.
 
 <details>
 
-<summary>Backlinks: 7 pages that link to White-label</summary>
+<summary>Backlinks: 5 pages that link to White-label</summary>
 
-**Design tokens (4):** [Brand](brand.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Theme dimension](theme-dimension.md)
+**Design tokens (2):** [Brand](brand.md) · [Theme dimension](theme-dimension.md)
 
 **Design systems (3):** [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md)
 
