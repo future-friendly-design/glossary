@@ -45,9 +45,9 @@ Normalization rewrites text into one consistent form, so that the same text, sto
 
 ### Why it matters in design systems
 
-A customer is in the table, and the filter above it does not find them. When a team imports a list of customers, some names can arrive in another form than the one people type, although they look the same, so the filter can miss them. A developer then adds normalization to the filter [component](../../design-terms/component.md), so every screen that uses it matches both forms once it has the new version.
+A customer is in the table, and the filter above it does not find them. When a team imports a list of customers, some names can arrive stored in another way than the one people type, although they look the same, so the filter can miss them. If the filter [component](../../design-terms/component.md) in the [design system](../../design-terms/design-system.md) compares the names itself, a developer adds normalization to it. Every screen that uses the filter then finds names stored in either way, once it has the new version.
 
-The same visible text can be stored in more than one way. `é` can be a single [character](character.md) with the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) already built in, or the plain letter `e` followed by a separate accent character. A reader cannot tell the two apart. Software comparing them piece by piece can, and reports that they do not match. So the form that a name is stored in matters to every component that compares text, such as the filter above a table.
+The same visible text can be stored in more than one way. `é` can be a single [character](character.md) with the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) already built in, or the plain letter `e` followed by a separate accent character. A reader cannot tell the two apart. Software comparing them piece by piece can, and reports that they do not match. So the way a name is stored matters to every component that compares text, not only to this filter.
 
 Normalization is the repair: rewrite both into whichever form you have chosen, and only then compare. Unicode defines four such forms in one of its annexes, UAX #15.<sup>2</sup> NFC usually composes sequences into [precomposed characters](precomposed-character.md), while NFD takes them apart, usually into a base plus [combining marks](combining-mark.md). Two stronger forms, NFKC and NFKD, called the compatibility forms, also turn into ordinary characters some variants that NFC and NFD keep: a [full-width](full-width.md) letter into an ordinary one, or a [ligature](../fonts/ligature.md) that is stored as one character, `ﬁ`, into its separate letters. Normalization also puts combining marks into a fixed order when their order makes no visible difference, such as one [mark](../../language-terms/writing-systems-and-scripts/mark.md) above the base and one below, so the text matches whichever mark was typed first.<sup>3</sup>
 
@@ -67,7 +67,7 @@ Comparing or searching the text that people enter without normalizing first. A s
 * **Compatibility forms (NFKC/NFKD) are stronger and lossy:** they can help a search find more, but they erase differences that can matter, so never save the result in place of the text.<sup>11</sup> They suit a search better than a check for whether two names are the same, because they treat `①` and `1` as equal.
 * **Consistency across the stack:** the front end, back end, and database all have to compare two names as if both were normalized. If one of them does not, it can say that two names are different when the others say that they match.
 
-You may think that normalized text also has the right length for a character limit. We tested this in Chrome 159 (December 2026) with `कि`, which is used to write Hindi<sup>12</sup> and which a reader counts as one character, and JavaScript counted more than one [code unit](code-unit.md) in both NFC and NFD. To try it, run one line at a time in a browser's console, where you can type code:
+You may think that normalized text also has the right length for a character limit. We tested this in Chrome 159 (December 2026) with `कि`, which is used to write Hindi<sup>12</sup> and which a reader sees as one unit, the letter क with a vowel mark, and JavaScript counted more than one [code unit](code-unit.md) in both NFC and NFD. To try it, run one line at a time in a browser's console, where you can type code:
 
 ```js
 "कि".normalize("NFC").length // 2
@@ -86,11 +86,12 @@ For a limit that people see, count [grapheme clusters](grapheme-cluster.md) inst
 
 <details>
 
-<summary>To find a name in a list: why do two that look the same not match? (6)</summary>
+<summary>To find a name in a list: why do two that look the same not match? (7)</summary>
 
 * [Character](character.md): the basic unit of text that software compares. `é` can be one or two of them, so software finds a difference that nobody can see
 * [Combining mark](combining-mark.md): a character that attaches to a character before it, such as an accent. NFD, another of the four forms, keeps accents this way, so a list of names can hold both kinds, and software has to normalize them before it compares
 * [Component](../../design-terms/component.md): a reusable piece of an interface. If it filters or searches a list, say in its specification that it compares normalized text, because a list that looks complete can hide a name
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which components compare normalized text, so that a search and a filter find the same names
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a search with an accent stored in both ways, because typing a name twice on one keyboard does not show the problem
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. People can type a mark above and a mark below in either order. Both look the same, and normalization puts the marks in one order
 * [Precomposed character](precomposed-character.md): one character that can also be stored as several, such as `é`. NFC, one of the four forms, usually chooses it, so ask that the sign-up page, the database and the search all compare names in NFC

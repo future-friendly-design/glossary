@@ -46,19 +46,17 @@ A character encoding is the agreed way of turning [characters](character.md) int
 
 Somebody types their name, नमन, into a form, and the next page shows `???`. Some of the software behind the form was using a character encoding that cannot store these characters, so it saved a plain `?` for each one.<sup>2</sup> The name is then gone from what was saved, and correcting the encoding afterwards does not bring it back.
 
-The form field is not broken, and a name such as Anna usually goes through it without a problem, so the team may not notice. In its [design system](../../design-terms/design-system.md), a team can say that every tool and every database stores text in the same encoding, one that can store the names of all its users. It can also test each form with नमन as well as Anna.
+The form field is not broken, and a name such as Anna usually goes through it without a problem, so the team may not notice. In its [design system](../../design-terms/design-system.md), a team can say that every tool and every database uses a character encoding that can store the names of all its users. It can also test each form with नमन as well as Anna.
 
-A computer can only store numbers. Not letters, not shapes, only numbers. So to save the word "cat", something has to turn `c`, `a`, and `t` into numbers, and turn those numbers back into letters when the file is opened again.
+The reason is in how a computer stores text. A computer can only store numbers. Not letters, not shapes, only numbers. So to save the word "cat", something has to turn `c`, `a`, and `t` into numbers, and turn those numbers back into letters when the file is opened again.
 
-For that to work, both ends have to agree on which number means which character. If the software that saves the text uses one character encoding and the software that opens it uses a different one, the text being shown as [glyphs](../fonts/glyph.md) on the page can be different from the characters being stored in the file to represent the text. Nothing in the file changed. The numbers are still there, they were just turned back into characters using the wrong list, which is why the original text can often be recovered.
+For that to work, both ends have to agree on which number means which character. If the software that saves the text uses one character encoding and the software that opens it uses a different one, the text being shown as [glyphs](../fonts/glyph.md) on the page can be different from the characters being stored in the file to represent the text. This time, unlike the `???`, nothing in the file changed. The numbers are still there, they were just turned back into characters using the wrong list, which is why the original text can often be recovered.
 
 Early character encodings did both jobs at once: they listed the characters and set the numbers. Many had room for about 256 characters. Some of those encodings covered English and some European [languages](../../language-terms/linguistics/language.md), and left no room for Hindi, Chinese, or Amharic, because the people who built them were not designing for those languages. It is usually not possible to mix character encoding sources in one page or one database, which made supporting more than a few languages difficult.<sup>3</sup>
 
 [Unicode](unicode.md) split that job in two. Unicode now owns the list, aiming to give every character in every [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) its own number, called a [code point](code-point.md).<sup>4</sup> The character encoding owns the second half: the rule for writing those numbers into a file.<sup>5</sup>
 
 That is why [UTF-8](utf-8.md) is not an alternative to Unicode. UTF-8 is one of Unicode's own encodings, and it can store every character Unicode has ever assigned, using between one and four bytes per character.<sup>6</sup> Latin-1 is one of the older lists for character encoding, still sitting in older files and databases.
-
-Unicode has more than one encoding. UTF-8 is the one to use for files and the web. [UTF-16](utf-16.md) is another, used inside some programming languages and operating systems, which is where surprising character counts in code often come from.
 
 Here is the same text stored under two different character encodings. The stored values are written in hexadecimal, a base-16 way of counting that developers use, so the number 65 appears as `41`:
 
