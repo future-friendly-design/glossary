@@ -100,7 +100,7 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 * [Autonym](autonym.md): the name people use for their own language. List Haitian Creole as `Kreyòl ayisyen`, and not as a kind of French
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It lists the letters of Haitian Creole, so you can use it to check a font
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan for a creole as for any other language, with its own name, code, spelling and tested fonts
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the symbols of the creole, such as `è` and `ò` in Haitian Creole
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the symbols and marks of the creole, such as `è` and `ò` in Haitian Creole
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Haitian Creole is `ht`, and `fr-HT` means French as used in Haiti
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code that names a language and often a place. A creole needs one of its own, so that its text is stored apart from the text of its lexifier
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Haitian Creole has had an official one since 1979, so do not make up spellings from French

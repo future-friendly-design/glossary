@@ -54,7 +54,7 @@ These terms sit close to language:
 
 ### Why it matters in design systems
 
-Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has a glyph, a shape, for every symbol and mark the new language uses, and test it with real text. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
+Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has a shape, called a [glyph](../../programming-terms/fonts/glyph.md), for every symbol and mark the new language uses, and test it with real text. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
@@ -226,7 +226,7 @@ Some languages are the example on another page:
 
 * [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. Urdu and Persian use letters that Arabic does not, so check them even when you support Arabic already
 * [Bidirectional text](../writing-systems-and-scripts/bidirectional-text.md): right-to-left and left-to-right text in one line, such as a Latin brand name in an Arabic sentence. Test components with both, because names, prices and web addresses bring the two together
-* [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but the software still has to place the marks, so test them in every tool you use
+* [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but software still has to place the marks, so test them in every tool you use
 * [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. A layout made for horizontal lines cannot simply be reused
 * [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The whole layout is mirrored, and developers have to set the direction, because naming the language in the code does not do it
 * [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Adding a language is a much bigger job when it has a new direction or a new script
@@ -276,11 +276,12 @@ Some languages are the example on another page:
 
 <details>
 
-<summary>To choose a font: does it have everything the language needs? (5)</summary>
+<summary>To choose a font: does it have everything the language needs? (6)</summary>
 
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the main one has no shape for a character. Choose one for each script you support, or the device chooses for you
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. One made for Arabic may not have every letter that Urdu needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, because "supports Latin" does not mean that the Vietnamese letters are there
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When no available font has one, people see an empty box, so check that there is one for every symbol and mark
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When every symbol and mark appears and the text still looks wrong, look here
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has no shapes for Thai or Arabic, so choose another typeface for each of those scripts that looks good beside it
 
