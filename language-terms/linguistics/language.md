@@ -14,7 +14,7 @@ related:
   - script
   - locale
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
