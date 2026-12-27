@@ -120,7 +120,7 @@ This matters in search indexing and when your design system has form inputs with
 
 <details>
 
-<summary>Backlinks: 103 pages that link to Character</summary>
+<summary>Backlinks: 104 pages that link to Character</summary>
 
 **Text encoding & character terms (18):** [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
 
@@ -132,7 +132,7 @@ This matters in search indexing and when your design system has form inputs with
 
 **Design tokens (2):** [Separator](../../design-terms/design-tokens/separator.md) · [Syntax](../../design-terms/design-tokens/syntax.md)
 
-**Font terms (15):** [Ascent and descent](../fonts/ascent-and-descent.md) · [Fallback font](../fonts/fallback-font.md) · [Faux bold](../fonts/faux-bold.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Font subsetting](../fonts/font-subsetting.md) · [Font weight](../fonts/font-weight.md) · [Glyph](../fonts/glyph.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [Noto fonts](../fonts/noto-fonts.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [SIL fonts](../fonts/sil.md) · [Tofu](../fonts/tofu.md)
+**Font terms (16):** [Ascent and descent](../fonts/ascent-and-descent.md) · [Fallback font](../fonts/fallback-font.md) · [Faux bold](../fonts/faux-bold.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Font subsetting](../fonts/font-subsetting.md) · [Font weight](../fonts/font-weight.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [Noto fonts](../fonts/noto-fonts.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [SIL fonts](../fonts/sil.md) · [Tofu](../fonts/tofu.md)
 
 **Internationalization & localization terms (11):** [Case mapping](../internationalization-and-localization/case-mapping.md) · [CLDR](../internationalization-and-localization/cldr.md) · [Collation](../internationalization-and-localization/collation.md) · [ICU](../internationalization-and-localization/icu.md) · [Input method editor (IME)](../internationalization-and-localization/input-method-editor.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Keyboard layout](../internationalization-and-localization/keyboard-layout.md) · [Language tag](../internationalization-and-localization/language-tag.md) · [Pseudolocalization](../internationalization-and-localization/pseudolocalization.md) · [Text expansion](../internationalization-and-localization/text-expansion.md) · [Truncation](../internationalization-and-localization/truncation.md)
 
