@@ -58,15 +58,15 @@ Fun fact: a single font can hold at most 65,535 shapes,<sup>7</sup> and Unicode,
 
 So it's important to check that the font you are using supports all the languages required by your system, and you define fallback fonts as needed.
 
-Fonts are usually organized into families of files, where each file holds one [font weight](font-weight.md) in one style (like regular, bold or bold italic).<sup>9</sup> This is important to remember in design systems because each font file has to be loaded by the product and they are often licensed and priced independently.
+Fonts are usually organized into families of files, where each file holds one [font weight](font-weight.md) (like regular or bold) in one style (like upright or italic).<sup>9</sup> This is important to remember in design systems because each font file has to be loaded by the product and they are often licensed and priced independently.
 
-A [variable font](variable-font.md) is one exception, a single file that holds a range of styles.
+A [variable font](variable-font.md) is an exception, a single file that holds a range of styles.
 
 
 
 ### Common mistake
 
-**Leaving out the bold or italic file.** When a design asks for a bold or an italic that the product never loaded, the browser often fakes it. It thickens the regular shapes, which is called [faux bold](faux-bold.md),<sup>10</sup> or slants them, which is called [faux italic](faux-italic.md).<sup>11</sup> The fake looks rougher than the real font,<sup>12</sup> and in some scripts it can make the text harder to read.<sup>13</sup> Load a font that has every weight and style the design uses.
+**Leaving out the bold or italic file.** When a design asks for a bold or an italic that the product never loaded, the browser often fakes it. It thickens the regular shapes, which is called [faux bold](faux-bold.md),<sup>10</sup> or slants them, which is called [faux italic](faux-italic.md).<sup>11</sup> The fake looks rougher than the real font,<sup>12</sup> and in some scripts it can make the text harder to read.<sup>13</sup> Load a font for every weight and style the design uses.
 
 ### In practice
 

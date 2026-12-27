@@ -47,11 +47,11 @@ This is different from a standard [font](font.md), which has only one style or w
 
 ### Why it matters in design systems
 
-A design tool's style menu usually offers a range of weights: Light, Regular, Semibold, Bold. Behind each name on that list there is normally a separate font file.<sup>2</sup> With a variable font the list can become a slider, because the weight changes along a line called an axis.
+A font's style menu usually offers a range of weights: Light, Regular, Semibold, Bold. Behind each name on that list there is normally a separate font file.<sup>2</sup> With a variable font the list can become a slider, because the weight changes along a line called an axis.
 
 Weight is one of five axes with agreed names (weight, width, slant, italic and optical size),<sup>3</sup> and a type designer can add axes of their own.<sup>4</sup> The type designer can also give familiar names to points along an axis, so a style menu can still show Light and Semibold the way an ordinary [typeface](typeface.md) family does.<sup>5</sup> Variable fonts are a later addition to [OpenType](opentype.md), the most widely used font format.<sup>6</sup>
 
-A variable font can suit a system where [typography](../../terms/typography.md) is part of the visual identity, because it gives finer control. A font weight taken from a variable font is worked out from the type designer's own drawings, and it is not counted as a fake, unlike [faux bold](faux-bold.md), where a browser thickens the regular shapes because no bold was available.<sup>7</sup> [Font weight](font-weight.md) also becomes a number you can set exactly: a [design token](../../design-terms/design-token.md) can ask for `550`, or even `425.5`.<sup>8</sup>
+A variable font can suit a system where [typography](../../terms/typography.md) is part of the visual identity, because it gives finer control, and better quality than a faked weight. A font weight taken from a variable font is worked out from the type designer's own drawings, and it is not counted as a fake, unlike [faux bold](faux-bold.md), where a browser thickens the regular shapes because no bold was available.<sup>7</sup> [Font weight](font-weight.md) also becomes a number you can set exactly: a [design token](../../design-terms/design-token.md) can ask for `550`, or even `425.5`.<sup>8</sup>
 
 A variable font is not automatically a smaller file than a standard font. The file is larger than a single ordinary font,<sup>9</sup> so it saves anything only when a product would otherwise load several styles. In most cases it is smaller than, or about the same size as, the four files a page might load for its body text.<sup>10</sup> So count the styles your product uses before you choose.
 

@@ -53,7 +53,7 @@ The software goes through the text one character at a time, and for each charact
 | ---- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | 1    | The first font in your list.                                           | You.                                                                                        |
 | 2    | Each later font in your list, in order.<sup>5</sup>                    | You.                                                                                        |
-| 3    | A font on the device that has a glyph for the character.<sup>6</sup> Some browsers leave out fonts that the person installed.<sup>7</sup> | The browser and the device. The result can differ from one browser to the next.<sup>8</sup> |
+| 3    | A font on the device that has a glyph for the character.<sup>6</sup> A browser may leave out fonts that the person installed.<sup>7</sup> | The browser and the device. The result can differ from one browser to the next.<sup>8</sup> |
 | 4    | Nothing has it, so a placeholder is shown.<sup>9</sup>                 | Nobody.                                                                                     |
 
 These are the steps a web browser follows. They come from [CSS](../css.md), the language that sets how web pages look, where the list is written with a property called `font-family`. The placeholder in step 4 is usually an empty box, nicknamed [tofu](tofu.md).
