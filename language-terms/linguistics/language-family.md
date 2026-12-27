@@ -112,7 +112,7 @@ Look up the family and the script separately. The family tells you about the his
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, even when two of them are closely related
 * [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Text can run in different directions in two languages of one family
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Text in Hindi and Urdu needs much more of it than text in English, so test with real words
-* [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Give each one its own row in your list of supported languages, because a language can have more than one
+* [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Give each writing system its own row in your list of supported languages, because a language can have more than one
 
 </details>
 
