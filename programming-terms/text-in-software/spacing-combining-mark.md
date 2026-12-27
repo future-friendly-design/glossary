@@ -7,7 +7,7 @@ keywords:
   - spacing mark
 level: advanced
 depth: core
-summary: A spacing combining mark is a character that attaches to the character before it and takes up its own width on the line rather than sitting on top of it.
+summary: A spacing combining mark is a character that attaches to a character before it and takes up its own width on the line, rather than sitting above or below that character.
 related:
   - combining-mark
   - mark
@@ -36,15 +36,15 @@ tags:
 
 ## Definition
 
-A spacing combining mark is a [character](character.md) that attaches to the character before it and takes up its own width on the line rather than sitting on top of it.
+A spacing combining mark is a [character](character.md) that attaches to a character before it and takes up its own width on the line, rather than sitting above or below that character.
 
-For example, in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) the consonant `क` (ka) plus the aa-mark `ा` becomes `का` (kaa); this [mark](../../language-terms/writing-systems-and-scripts/mark.md) sits to the right and takes its own width.
+For example, in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) the consonant `क` (ka) plus the aa-mark `ा` becomes `का` (kaa); this [mark](../../language-terms/writing-systems-and-scripts/mark.md) sits to the right and takes its own width. Others sit to the left: in `कि` (ki), the mark `ि` is shown before the consonant and stored after it.<sup>1</sup>
 
 ### Why it matters in design systems
 
-Not every attaching mark hovers over the letter it belongs to. In much of the world's writing, a vowel mark is written beside the consonant, sitting on the line, as a letter does. It is still one part of a single written unit, and the computer still stores it as a separate character attached to the one before it, but it takes up room of its own, which an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) does not.
+Not every attaching mark sits above or below the symbol it belongs to. In many scripts of South and Southeast Asia, some vowel marks are written beside the consonant, sitting on the line. In Devanagari and many others, such a mark is still one part of a single written unit, and the computer stores it as a separate character attached to the one before it. But it takes up room of its own, which an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) usually does not.
 
-That is the spacing combining mark. A [combining mark](combining-mark.md) is any character that attaches to the one before it. [Unicode](unicode.md) sorts combining marks into three kinds. The nonspacing kind adds no width and sits on its base; this is the second kind, General Category Mc.<sup>1</sup> Unlike a nonspacing mark, it advances the text by its own width,<sup>2</sup> yet it usually still forms a single unit with its base.<sup>3</sup> These are common in [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md), where many vowel marks ([matra](../../language-terms/writing-systems-and-scripts/matra.md)s) sit beside the consonant and occupy real horizontal space. Knowing the distinction matters because code that assumes "combining means zero width" will mishandle them, and because the base plus its spacing mark usually count as one [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, not two.<sup>4</sup>
+That is the spacing combining mark. A [combining mark](combining-mark.md) is any character that attaches to one before it. [Unicode](unicode.md) sorts combining marks into three kinds, and this is the kind with a width of its own. Its short name there is `Mc`.<sup>2</sup> These are common in [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md), where many vowel marks ([matra](../../language-terms/writing-systems-and-scripts/matra.md)s) sit beside the consonant and occupy real horizontal space. Code that counts every combining mark as having no width leaves too little room for them, so the end of a label can be cut off. The consonant and its mark still usually count as one [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, not two.<sup>3</sup>
 
 ***
 
@@ -75,7 +75,7 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 <summary>To count, cut or select text: what belongs together? (3)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. The mark is one of its own, so `का` counts as two in the code
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds the consonant and its mark, so a cursor has to pass both in one step
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It usually holds the consonant and its mark, so a cursor has to pass both in one step
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. When a cut leaves out a vowel mark, the reader sees another syllable
 
 </details>
@@ -96,7 +96,6 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 
 ## Cited sources
 
-1. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
-2. A spacing combining mark (Mc) has "positive advance width", where a nonspacing mark (Mn) has "zero advance width" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
-3. "Extended grapheme clusters add prepending and spacing marks" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)
-4. The rule "Do not break before SpacingMarks" applies to extended grapheme clusters, the default kind, and the definition of SpacingMark names some spacing marks that "are specifically excluded", such as U+102B MYANMAR VOWEL SIGN TALL AA - Unicode Standard Annex #29: Grapheme Cluster Boundary Rules [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundary\_Rules](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundary_Rules)
+1. "Some Indic vowel signs are rendered to the left of a consonant letter or consonant cluster, even though their logical order in the Unicode encoding follows the consonant letter" - The Unicode Standard, Version 18.0, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
+2. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
+3. The rule "Do not break before SpacingMarks" applies to extended grapheme clusters, the default kind, and the definition of SpacingMark names some spacing marks that "are specifically excluded", such as U+102B MYANMAR VOWEL SIGN TALL AA - Unicode Standard Annex #29: Grapheme Cluster Boundary Rules [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundary\_Rules](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundary_Rules)

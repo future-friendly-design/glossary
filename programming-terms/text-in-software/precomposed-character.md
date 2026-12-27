@@ -40,13 +40,9 @@ A precomposed character is a single [character](character.md) that can also be s
 
 There are two ways to store `é`. The first is as one character of its own, with its own number in [Unicode](unicode.md)'s list (the [code point](code-point.md) U+00E9), meaning "e with an acute accent". The second is as the plain letter `e` followed by a second character, a [combining mark](combining-mark.md), whose only job is to add an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) to whatever came before it.<sup>2</sup> A precomposed character is the first way.
 
-Both come out looking the same on screen, and neither is wrong. The trouble is that software comparing two pieces of text normally compares them piece by piece, so the one-character `é` (U+00E9) and the two-character `é` (U+0065 U+0301) do not match, even though a reader would say they are the same word. That is what quietly breaks comparison, search, deduplication, and "have I seen this name before" checks.
+Both come out looking the same on screen, and neither is wrong. The trouble is that software comparing two pieces of text normally compares them piece by piece, so the one-character `é` (U+00E9) and the two-character `é` (U+0065 U+0301) do not match, even though a reader would say they are the same letter. When a product holds both, a search can miss a name, and a sign-up form can accept the same name twice, with no error.
 
-[Normalization](normalization.md) is what resolves it: rewrite both into the same chosen form before comparing anything.<sup>3</sup> Of Unicode's named forms, NFC (Normalization Form C) tends to prefer precomposed characters,<sup>4</sup> while NFD (Normalization Form D) takes them apart into a base letter plus separate [marks](../../language-terms/writing-systems-and-scripts/mark.md).<sup>5</sup>
-
-### Example
-
-`é` can be one precomposed character (U+00E9) or `e` plus a combining acute accent (U+0065 U+0301).
+[Normalization](normalization.md) is what resolves it: rewrite both into the same chosen form before comparing anything.<sup>3</sup> Of Unicode's named forms, NFC (Normalization Form C) tends to prefer precomposed characters,<sup>4</sup> with some exceptions, such as the Hindi letter `क़`, which it stores as two characters.<sup>5</sup> NFD (Normalization Form D) takes them apart: `é` into a base letter and a separate [mark](../../language-terms/writing-systems-and-scripts/mark.md), and the Korean syllable `한` into its three letters.<sup>6</sup>
 
 ***
 
@@ -75,9 +71,9 @@ Both come out looking the same on screen, and neither is wrong. The trouble is t
 <summary>To test a form with real names: what changes when the accent is separate? (4)</summary>
 
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a name with the accent stored in each way, because both can reach your product
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. `é` is one in both cases, so a counter that uses clusters gives both names the same length
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. `é` is one in both cases, so a counter that uses clusters gives both names the same length
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. The form NFD stores marks separately, so the number of characters goes up and the word looks the same
-* [Unicode](unicode.md): the standard that gives every character a number. It allows both ways, so choose one form, such as NFC. Some accented letters still stay two characters in NFC, so do not refuse those
+* [Unicode](unicode.md): the standard that gives every character a number. It allows both ways, so choose one form, such as NFC, for comparing text. Some accented letters still stay two characters in NFC, so do not refuse those
 
 </details>
 
@@ -99,8 +95,9 @@ Both come out looking the same on screen, and neither is wrong. The trouble is t
 
 ## Cited sources
 
-1. "A character that is equivalent to a sequence of one or more other characters, according to the decomposition mappings found in the Unicode Character Database... It may also be known as a precomposed character or a composite character" - Unicode Glossary: Decomposable Character [https://www.unicode.org/glossary/#decomposable\_character](https://www.unicode.org/glossary/#decomposable_character)
-2. "Mapping to an inherently equivalent sequence ... mapping ä to a + combining umlaut" - Unicode Glossary: Canonical Decomposition [https://www.unicode.org/glossary/#canonical\_decomposition](https://www.unicode.org/glossary/#canonical_decomposition)
+1. "A character that is equivalent to a sequence of one or more other characters, according to the decomposition mappings found in the Unicode Character Database" ... "It may also be known as a precomposed character or a composite character" - Unicode Glossary: Decomposable Character [https://www.unicode.org/glossary/#decomposable\_character](https://www.unicode.org/glossary/#decomposable_character)
+2. "mapping ä to a + combining umlaut" - Unicode Glossary: Canonical Decomposition [https://www.unicode.org/glossary/#canonical\_decomposition](https://www.unicode.org/glossary/#canonical_decomposition)
 3. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
 4. "A normalization form that erases any canonical differences, and generally produces a composed result" - Unicode Glossary: Normalization Form C [https://www.unicode.org/glossary/#normalization\_form\_c](https://www.unicode.org/glossary/#normalization_form_c)
-5. "A normalization form that erases any canonical differences, and produces a decomposed result" - Unicode Glossary: Normalization Form D [https://www.unicode.org/glossary/#normalization\_form\_d](https://www.unicode.org/glossary/#normalization_form_d)
+5. "in the C forms, they are usually precomposed. (For exceptions, see Section 5, Composition Exclusion Table.)" - Unicode Standard Annex #15: Unicode Normalization Forms, section 1.2 [https://www.unicode.org/reports/tr15/#Norm\_Forms](https://www.unicode.org/reports/tr15/#Norm_Forms)
+6. "A normalization form that erases any canonical differences, and produces a decomposed result" - Unicode Glossary: Normalization Form D [https://www.unicode.org/glossary/#normalization\_form\_d](https://www.unicode.org/glossary/#normalization_form_d)

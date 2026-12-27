@@ -33,17 +33,17 @@ tags:
 
 A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. The code point is how the character (unit of text) is identified in computer programming.
 
-For example, the code point for the [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) `á` is 225 in decimal, or E1 in hexadecimal,<sup>1</sup> which is written `U+00E1`.
+For example, the code point for the character `á` is 225 in decimal, or E1 in hexadecimal,<sup>1</sup> a base-16 way of counting that developers use. It is written `U+00E1`.
 
 ### Why it matters in design systems
 
-Code points are written as `U+` followed by hexadecimal digits, and they live in a fixed range. Unicode's codespace runs from 0 to 10FFFF, which is 1,114,112 possible code points, or roughly 1.1 million.<sup>2</sup> That range is the whole budget for every [script](../../language-terms/writing-systems-and-scripts/script.md) Unicode has encoded and every one it has yet to encode.
+Code points are written as `U+` followed by hexadecimal digits, and they live in a fixed range. Unicode's codespace runs from 0 to 10FFFF, which is 1,114,112 possible code points, or roughly 1.1 million.<sup>2</sup> Every [script](../../language-terms/writing-systems-and-scripts/script.md) that Unicode has encoded, or will encode, has to fit in that range.
 
 The code point is what makes text portable: the same number identifies the same character in every system that follows the [Unicode Standard](unicode-standard.md).
 
 Storing a code point requires a [character encoding](character-encoding.md) to turn it into bytes, the data actually written to a file or a database. Visualizing the character in software requires a [font](../fonts/font.md) that contains the correct [glyph](../fonts/glyph.md) to represent it.
 
-Two things surprise people. Not every code point is assigned to a character,<sup>3</sup> so a valid-looking number may be reserved, which means Unicode is keeping it for a character it has not added yet.<sup>4</sup> And one code point is not reliably one character on screen: an accented symbol may be built from two, and an emoji from several, which is the difference between a code point and a [grapheme cluster](grapheme-cluster.md). If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or a cursor step, the code point is almost never the unit your reader is using.
+Two things surprise people. Not every code point is assigned to a character,<sup>3</sup> so a valid-looking number may be reserved, which means Unicode is keeping it for a character it has not added yet.<sup>4</sup> And one code point is not reliably one character on screen: an accented letter may be built from two, and an emoji from several, which is the difference between a code point and a [grapheme cluster](grapheme-cluster.md). If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or a cursor step, do not rely on the code point. It often matches what your reader counts, and then fails on an accent, a vowel mark, or an emoji.
 
 ***
 
@@ -68,7 +68,7 @@ Two things surprise people. Not every code point is assigned to a character,<sup
 
 <summary>To limit, cut or count text: does one number stand for what a reader counts as one? (3)</summary>
 
-* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. An emoji can have several numbers, so count these instead when people see the limit
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. An emoji can have several numbers, so count these instead when people see the limit
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. An accented letter such as `á` can have one number, or be built from two, so counting numbers does not count what a reader sees
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut between two numbers can take the accent off its letter, or break an emoji into parts
 
