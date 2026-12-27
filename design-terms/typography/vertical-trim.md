@@ -72,7 +72,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 | --- | --- |
 | Choose the trim edges for each script, and test with real words. The capitals and the baseline suit text in a script with capital letters, when no accents rise above them. Where no edge fits, leave the text untrimmed. | Use the capitals and the baseline for every script. |
 | Look at the height of the whole component after you trim, because a button or a row around the text can get shorter.<sup>17</sup> | Trim the label and keep the old padding. |
-| Say in the component's notes that its text is trimmed. A padding [token](../design-token.md), a named design decision that tools and code share, leaves a different space above and below the letters around a trimmed layer. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
+| Say in the component's notes that its text is trimmed. A padding [token](../design-token.md), a named design decision that tools and code share, leaves a different space above and below the letters when the layer is trimmed. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
 | Check that the layout still works without the trim. MDN says that `text-box-trim` has worked in the latest browsers since August 2026, and may not work in older ones (read on 26 December 2026).<sup>18</sup> | Rely on it for text that would not fit without it. |
 
 ### Common mistake
@@ -97,7 +97,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 <summary>To keep the spacing right in a button or a row: what else changes when you trim? (4)</summary>
 
 * [Component](../component.md): a button or a row can get shorter when its label is trimmed, so choose its padding again
-* [Design token](../design-token.md): a named design decision that tools and code share. The same padding token leaves a different space above and below the letters around a trimmed label than around an untrimmed one
+* [Design token](../design-token.md): a named design decision that tools and code share. The same padding token leaves a different space above and below the letters of a trimmed label than of an untrimmed one
 * [Handoff](../design-systems/handoff.md): when a design goes to the people who build it. Say which text layers are trimmed, because the code that Figma shows for them uses old names
 * [Spacing](../design-tokens/spacing.md): the empty space around the things in a container. After a trim, the padding is measured from the letters and not from the taller text box
 
