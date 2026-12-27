@@ -37,5 +37,7 @@ The pages to copy win over the rules, because Sam wrote or approved them.
 **Open:** the form on design token, design system and systems thinking pages, where the section says what goes wrong without the term and what a team can do with it.
 Sam has said "its just the mental model that we need to apply across all the clusters of docs we have in the system so far", and Claude reads that as true for those pages too. Whether they keep that form is still a question for her, so their template stays as it is.
 
+**Added 2026-12-26, tables:** when the section is a table, the table is enough, and no paragraph is added after it to make a chain (Claude's proposal, after Sam's note on Language; see [0039](0039-a-page-does-not-say-that-something-is-advice.md)).
+
 ### Documented in:
 `maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems" and "Guidance"); `CONTRIBUTING.md` ("Entry format"); `language-terms/linguistics/autonym.md`.
