@@ -50,7 +50,7 @@ Linguists do not agree on where a pidgin ends and a [creole](creole.md) begins. 
 
 A pidgin, a new language for groups who do not share one, matters most to a [design system](../../design-terms/design-system.md) when a product serves a place where people use a pidgin every day, such as Nigeria or Papua New Guinea. A news site or a payment app there has to decide whether to offer the language, how to spell it and what to call it.
 
-The spelling also affects the font. In 2013, a survey of Nigerian Pidgin reported no widely accepted [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language.<sup>9</sup> Without one that everybody uses, a team has to choose which spelling to follow, and that spelling decides which letters the text needs. The letters then decide what to look for in a [font](../../programming-terms/fonts/font.md). [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, lists `ẹ́` and `ọ́` among the letters of Nigerian Pidgin, with a dot below and an accent above.<sup>10</sup> If your spelling uses these letters, the font needs both marks and has to place them well. Checking this is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md).
+The spelling also affects which font you can use. In 2013, a survey of Nigerian Pidgin reported no widely accepted [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language.<sup>9</sup> Without one that everybody uses, a team has to choose which spelling to follow, and that spelling decides which letters the text needs. The letters then decide what to look for in a [font](../../programming-terms/fonts/font.md). [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, lists `ẹ́` and `ọ́` among the letters of Nigerian Pidgin, with a dot below and an accent above.<sup>10</sup> If your spelling uses these letters, choose a font that has both marks, and test that they are placed well. Checking that it has them is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md).
 
 The name is a choice too. A language picker is the [component](../../design-terms/component.md) where people choose their language, and each language is easiest to find under its [autonym](autonym.md), the name its own speakers use. Nigerian Pidgin has more than one name. CLDR gives `Naijíriá Píjin`,<sup>11</sup> and a language academy adopted Naijá in 2009, when it also proposed a shared spelling.<sup>12</sup>
 
@@ -61,7 +61,7 @@ Behind the name, software needs a code. A [language tag](../../programming-terms
 | Do | Don't |
 | --- | --- |
 | Ask speakers of the pidgin which name to show in the picker. A survey in 2013 recorded two names that speakers of Nigerian Pidgin use, "Broken" and "Pidgin".<sup>14</sup> | Take the name from a data file or a textbook without asking. |
-| Keep a list of the spellings you chose for the pidgin, and use it in every button, label and help page. | Let each writer spell by ear. |
+| Keep a list of the spellings you chose for the pidgin, and use those spellings in every button, label and help page. | Let each writer spell by ear. |
 
 ### Common mistake
 

@@ -55,7 +55,7 @@ Ethnologue, a catalogue of the living languages of the world, matters most at th
 
 A number of speakers can put a language on the team's list. The language then leads to a code, a translation and a [script](../writing-systems-and-scripts/script.md), and the script leads to a font. If the number did not mean what the team thought, all of that work may be for the wrong language. Some numbers count only [L1 speakers](l1-speakers.md), who learned the language first, as children. Others include [L2 speakers](l2-speakers.md), who learned it later.
 
-The code can go wrong too, because two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> The code for a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter than the code in Ethnologue.
+The code can go wrong too, because two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> The code for the language of a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter than the code in Ethnologue.
 
 A number from Ethnologue can also change, because a new edition comes out every year. So a number in your [documentation](../../design-terms/design-systems/documentation.md) needs its edition and year beside it, or it will be hard to check later. Some of the information may need a paid subscription. In October 2019, SIL, which publishes Ethnologue, announced that people without one would see only limited information on each page.<sup>5</sup> Check what is free today.
 
@@ -110,7 +110,7 @@ Ethnologue focuses on the languages people speak as their first language, and an
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a web page. It can be shorter than the three-letter code in Ethnologue, so look the tag up and do not copy the Ethnologue code into it
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, which sets how dates and numbers are written. A speaker number does not tell you which one to choose
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Ask speakers which one they want to read on a screen, because a speaker number does not say
-* [SIL fonts](../../programming-terms/fonts/sil.md): fonts from SIL Global, the organization that also publishes Ethnologue. It has free fonts for many scripts, so look there when your font is missing symbols that a language needs
+* [SIL fonts](../../programming-terms/fonts/sil.md): fonts from SIL Global, the organization that also publishes Ethnologue. SIL has free fonts for many scripts, so look there when your font is missing symbols that a language needs
 
 </details>
 

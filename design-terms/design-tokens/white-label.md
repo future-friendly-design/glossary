@@ -90,24 +90,54 @@ When you build your own, try this.
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| White label, white labelling | The same term without the hyphen, and the word for doing it. |
-| Skinning | An informal word for giving the same components a new look. |
-| Multi-brand | Close, but not always the same. A multi-brand system serves a set of brands you may already know, such as five brands owned by one company. A white-label system also has to be ready for a client you have not met yet. |
+**Parent:** [Design system](../design-system.md)
+
+**Also called:**
+
+* White label: the same term with no hyphen, as in [an article by Clearleft](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system), a design agency
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To add a new client: what changes, and what stays? (6)</summary>
+
+* [Brand](brand.md): one kind of theme. Look at your last few clients before you build, because something that was the same every time may not need a switch yet
+* [Component](../component.md): a part you reuse, such as a button. With one shared button you fix a problem once, and with a copy for each client you fix it in every copy
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. Not every system needs these, and they start to help when developers theme one set of components for every new client
+* [Theme](../theme.md): the styling decisions for one context. Each client's look is a theme you turn on, and the components stay the same
+* [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. When brand has a switch of its own, a new client can work with the light and dark modes you already have
+* [Typography](../../terms/typography.md): every choice about how text looks. Design system author Brad Frost says that colour and typography are almost always what changes when a team starts from a finished brand
+
+</details>
+
+<details>
+
+<summary>To make the shared parts fit the next client: where can a client's name or colour hide? (2)</summary>
+
+* [Decision token](decision-token.md): named for how a value is meant to be used. When a client's name is in it, the token does not fit the next client
+* [Design token](../design-token.md): a design decision with a name. A colour code typed straight into a component is a place the next brand cannot reach, and a token there can change
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to White-label</summary>
+
+**Design tokens (4):** [Brand](brand.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Theme dimension](theme-dimension.md)
+
+**Design systems (3):** [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Resource library: [Designing with tokens for a flexible multi-brand design system (Clearleft)](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system)
 * Foundations: [The Many Faces of Themeable Design Systems (Brad Frost)](https://bradfrost.com/blog/post/the-many-faces-of-themeable-design-systems/)
 
-### Sources
+## Cited sources
 
 1. "relating to products and services made or developed by a company that are sold to the public under another company's name" - white-label, Cambridge Dictionary [https://dictionary.cambridge.org/dictionary/english/white-label](https://dictionary.cambridge.org/dictionary/english/white-label)
 2. "Despite being third-party software, the banks understandably want the user experience to embody the bank's brand and design language standards" - The Many Faces of Themeable Design Systems, Brad Frost [https://bradfrost.com/blog/post/the-many-faces-of-themeable-design-systems/](https://bradfrost.com/blog/post/the-many-faces-of-themeable-design-systems/)

@@ -77,7 +77,7 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 **Also called:**
 
-* Mother tongue: at [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023), which counts only people who still understand the language
+* Mother tongue: at [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023), which uses it for the language and not for its speakers, and counts only people who still understand the language
 * Native speakers: in a [glossary of pidgin and creole terms](https://linguistics.osu.edu/jpcl/resources/glossary/terms-pr) from Ohio State University
 
 ### Related terms and mentions

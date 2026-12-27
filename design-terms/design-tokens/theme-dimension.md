@@ -20,7 +20,7 @@ related:
   - variable-collection
 child_of: theme
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -90,27 +90,74 @@ When you plan your own switches, try this.
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| Theme switch | The plainest name, because it says what you do with it. |
-| Layer of theming | Used when you add one switch on top of another, such as high contrast on top of light and dark. |
-| Modifier | The word in the Design Tokens Community Group's document for theming. Each option is called a context.<sup>7</sup> |
-| Variable collection with modes | How it is often set up in Figma. The [collection](../design-systems/variable-collection.md), a group of related variables, is the switch, and each [mode](../design-systems/mode.md) is one option. |
+**Parent:** [Theme](../theme.md)
 
-Watch out for the word dimension by itself. In a token file, where design tokens are written down, `dimension` is a [token type](token-type.md) for a distance, such as a width or a height.<sup>8</sup> A dimension token holds a measurement. A theme dimension holds a set of themes.
+**Also called:**
+
+* Modifier: the word in the [Design Tokens Community Group's document about theming](https://www.designtokens.org/tr/2025.10/resolver/#contexts). It calls each option a context
+* Theming tier: the name in [Dialtone](https://dialtone.dialpad.com/guides/theme-and-mode/), a design system by Dialpad
 
 ### Related terms and mentions
 
-[Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Spacing](spacing.md) · [Systems map](../systems-thinking/systems-map.md) · [Systems thinking](../systems-thinking/systems-thinking.md) · [Theme](../theme.md) · [Token type](token-type.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To list your switches: what can change on its own? (6)</summary>
+
+* [Brand](brand.md): one kind of theme. As a switch of its own, it lets a new brand mix with the light and dark modes you already have
+* [Breakpoint](breakpoint.md): the width at which a design changes. The person using the product does not choose it, because the code switches when the width changes
+* [Density](density.md): how tight or roomy the spacing is. Teams mean different things by it, so write down whether text and icons change too
+* [Language](../../language-terms/linguistics/language.md): when somebody chooses Ukrainian, the typeface can change too. The same person may want dark mode, so language and colour mode need separate switches
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between. Light and dark are the options, and colour mode is the switch
+* [Platform](../design-systems/platform.md): an environment that apps are built for, such as Android or iOS. It is usually set by the team or the code, and not by the person using the product
+
+</details>
+
+<details>
+
+<summary>To give each decision to one switch: what does each one change? (4)</summary>
+
+* [Line height](../typography/line-height.md): how much space each line of text takes up. Before you build a density switch, ask if it changes with density, because people on one team can disagree
+* [Spacing](spacing.md): the empty space between things and inside them. Density and screen size can both change it, so decide which switch controls which spaces
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. A brand and a language can both ask for one, so decide which switch has the last word
+* [White-label](white-label.md): a design system that could work for any brand. The word can also be the name of one brand theme, as in Future Friendly UI, so check which one people mean
+
+</details>
+
+<details>
+
+<summary>To build the switches: how are they stored? (6)</summary>
+
+* [Design system](../design-system.md): separate switches help its team when the choices have to mix. With only a few themes, one list can be simpler
+* [Design token](../design-token.md): a design decision with a name. The name stays the same, and the option that is on supplies the value
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. Its example has switches with 4, 3 and 2 options: 24 results, from only 9 sets of decisions
+* [Systems map](../systems-thinking/systems-map.md): a drawing of the parts and how they are connected. Draw the switches and the decisions they change before you put them in the rows and columns of a tool
+* [Token type](token-type.md): says what kind of value a token holds. One type is called `dimension`, and it is a size or a distance, and not a switch
+* [Variable collection](../design-systems/variable-collection.md): a group of related variables in Figma. One collection can be the switch, and its modes are the options
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Theme dimension</summary>
+
+**Design tokens (8):** [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Spacing](spacing.md) · [Token type](token-type.md) · [White-label](white-label.md)
+
+**Design systems (5):** [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+
+**Systems thinking (2):** [Systems map](../systems-thinking/systems-map.md) · [Systems thinking](../systems-thinking/systems-thinking.md)
+
+**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Resolver Module 2025.10](https://www.designtokens.org/tr/2025.10/resolver/)
 * Design tools: [Modes for variables (Figma Learn)](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 
-### Sources
+## Cited sources
 
 1. "If a document had 3 modifiers with 4, 3, and 2 contexts respectively, that resolver may produce 24 resolutions, or 4 × 3 × 2." - Design Tokens Resolver Module 2025.10, Resolution count [https://www.designtokens.org/tr/2025.10/resolver/#resolution-count](https://www.designtokens.org/tr/2025.10/resolver/#resolution-count)
 2. "Dialtone has four theming tiers (mode, brand, material, and contrast) overlaid on a core token bundle that loads once." and "Retints the neutral" - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
@@ -118,5 +165,3 @@ Watch out for the word dimension by itself. In a token file, where design tokens
 4. "determines the look and feel used by the lib (colors, font weight, etc)." and "used to enable/disable the dark mode support." and "The compact density uses smaller spacing, text presets and border radii." - Theme config, Mística (Telefónica) [https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md)
 5. "There are two default light themes and two default dark themes. The light themes are based on White and Gray 10 backgrounds, and the dark themes use Gray 100 and Gray 90 backgrounds." - Color, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/overview/](https://carbondesignsystem.com/elements/color/overview/)
 6. "Making modifiers orthogonal as much as possible reduces cognitive load and reduces user error." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)
-7. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10, Contexts [https://www.designtokens.org/tr/2025.10/resolver/#contexts](https://www.designtokens.org/tr/2025.10/resolver/#contexts)
-8. "Represents an amount of distance in a single dimension in the UI, such as a position, width, height, radius, or thickness." - Design Tokens Format Module 2025.10, Dimension [https://www.designtokens.org/tr/2025.10/format/#dimension](https://www.designtokens.org/tr/2025.10/format/#dimension)

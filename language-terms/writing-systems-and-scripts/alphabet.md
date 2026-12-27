@@ -99,7 +99,7 @@ Check the whole [writing system](writing-system.md), not just the fact that it i
 
 <summary>To support more languages and scripts: what changes when you add one? (4)</summary>
 
-* [Language](../linguistics/language.md): a new language that uses the same alphabet may need little work on the fonts, but its longer words can still break a layout with fixed widths
+* [Language](../linguistics/language.md): when a new language uses the same alphabet, you can often keep the same font, but check that it has every letter. Longer words can still break a layout with fixed widths
 * [Orthography](orthography.md): the rules one language has for using a script. German gives every noun a capital and English does not, with the same alphabet
 * [Script rules](script-rules.md): say how the symbols of a script behave. Look here for what the word "alphabet" does not tell you, such as direction and capitals
 * [Writing system](writing-system.md): a script together with the orthography of one language. Check all of it before you choose a layout, because "alphabet" describes only one part

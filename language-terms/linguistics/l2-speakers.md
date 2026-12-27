@@ -54,7 +54,7 @@ Labels, buttons, help text and error messages are short, so little around an unc
 
 Some people then translate the text themselves. The same team saw people copy questions from a form into a translation tool,<sup>4</sup> which is far easier when the words are real text and not part of a picture. The choice of word matters again here: "money" is simpler than "maintenance", and it translates more accurately.<sup>5</sup>
 
-Long sentences and paragraphs can be even more confusing for people who read in a second language.<sup>6</sup> The length of the lines and the space between them matter too, as [Readability](../../design-terms/typography/readability.md) explains. Captions are text as well, and often a second language for people who use a [sign language](sign-language.md).<sup>7</sup>
+Long sentences and paragraphs can be even more confusing for people who read in a second language.<sup>6</sup> The length of the lines and the space between them matter too, as [Readability](../../design-terms/typography/readability.md) explains. Captions are text as well, and often in a second language for people who use a [sign language](sign-language.md).<sup>7</sup>
 
 L2 speakers can also change which languages a team supports. Swahili has more L2 speakers than [L1 speakers](l1-speakers.md), the people who learned it first.<sup>8</sup> A team that counts only L1 speakers can miss most of the people who could use a product in Swahili.
 

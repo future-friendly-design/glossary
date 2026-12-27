@@ -18,7 +18,7 @@ related:
   - design-token
 child_of: token-name
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -92,24 +92,64 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-People also say flattening names, or call the result flat names.
-
-The same word means other things, so ask which one is meant. The format uses it when talking about lists of values placed inside other lists,<sup>14</sup> and its Resolver module, which covers combining token files, uses it for merging them into one structure.<sup>15</sup>
-
-Flattening changes names. Replacing a [reference](alias-token.md) with the [value](token-value.md) it comes to is a different step, called resolving.
+**Parent:** [Token name](token-name.md)
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Casing](casing.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Platform](../design-systems/platform.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To check names before they go to code: which ones can end up the same? (6)</summary>
+
+* [Casing](casing.md): how capital and small letters are used. A difference that is only a capital letter can disappear on the way
+* [CSS](../../programming-terms/css.md): the code that styles web pages. A colour and a space must not have the same flat name in CSS, because one can overwrite the other
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. A tool may warn you about names that differ only in capital letters, and the format does not require it to
+* [Naming pattern](naming-pattern.md): the order of the parts in a name. A pattern can prevent two tokens from ending up with one name, so test it on the names that come out
+* [Scale](scale.md): steps in an order. A half step needs a name that stays different from every other step after flattening
+* [Separator](separator.md): the character between the parts. If a tool takes hyphens out, `1-5` and `15` both become `15`
+
+</details>
+
+<details>
+
+<summary>To find a token in the code: why does the name look different there? (5)</summary>
+
+* [Design system](../design-system.md): its team can write down how names change, so that people can match a name in the design to a name in the code
+* [Design token](../design-token.md): a design decision with a name. The flat name in the code and the name in the design file are the same token
+* [Platform](../design-systems/platform.md): an environment that apps are built for, such as Android or iOS. Each one can write the same token's name in its own way
+* [Style Dictionary](style-dictionary.md): a tool engineers use to turn tokens into code. Developers can set it to keep the groups or to write a flat name, so ask which one yours does
+* [Token group](token-group.md): holds related tokens together, like a folder. Many kinds of code have no folders for names, so the groups are joined into the name
+
+</details>
+
+<details>
+
+<summary>To talk about it with developers: what is flattening not? (2)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. A tool can swap that reference for the real value, and that does not change the name
+* [Token value](token-value.md): the answer a token holds. Flattening changes the name and leaves the value alone
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Token flattening</summary>
+
+**Design tokens (11):** [Alias token](alias-token.md) · [Casing](casing.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token group](token-group.md) · [Token name](token-name.md)
+
+**Design systems (2):** [Design system](../design-system.md) · [Platform](../design-systems/platform.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Translation tools, Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/#x6-10-3-translation-tools)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "Flatten them to remove groups" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 2. "'color.background.brand.bold.hovered': '--ds-background-brand-bold-hovered'" - Atlassian Design System tokens 20.17.0, published package [https://unpkg.com/@atlaskit/tokens@20.17.0/dist/esm/artifacts/token-names.js](https://unpkg.com/@atlaskit/tokens@20.17.0/dist/esm/artifacts/token-names.js)
@@ -124,5 +164,3 @@ Flattening changes names. Replacing a [reference](alias-token.md) with the [valu
 11. "All token names are modified during the transformation stage according to the engineering preferences." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 12. "Change casing and punctuation Flatten them to remove groups" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 13. "A custom property is any property whose name starts with two dashes (U+002D HYPHEN-MINUS), like --foo." - CSS Custom Properties for Cascading Variables Module Level 1, W3C [https://www.w3.org/TR/css-variables-1/#defining-variables](https://www.w3.org/TR/css-variables-1/#defining-variables)
-14. "No flattening: When referencing an array, the entire referenced array is treated as a single element in the referencing array." - Design Tokens Format Module 2025.10, 9.1 Array aliasing in composite types [https://www.designtokens.org/tr/2025.10/format/#x9-1-array-aliasing-in-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-1-array-aliasing-in-composite-types)
-15. "After the ordering has been flattened into a single tokens structure, the only remaining step is resolving aliases." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/#x6-3-aliases](https://www.designtokens.org/tr/2025.10/resolver/#x6-3-aliases)
