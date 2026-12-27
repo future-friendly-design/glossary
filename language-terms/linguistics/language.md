@@ -54,7 +54,7 @@ These terms sit close to language:
 
 ### Why it matters in design systems
 
-Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A [design system](../../design-terms/design-system.md) is affected most when you add another language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has every letter. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
+Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add it, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has every letter. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
@@ -270,7 +270,7 @@ Some languages are the example on another page:
 * [Han characters script](../writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. Readers of each language expect some shapes to be drawn differently, so choose the font for the language, not only for the script
 * [Hangul script](../writing-systems-and-scripts/hangul.md): used to write Korean. Its letters are grouped into square blocks, one for each syllable, so check that the font has whole blocks and not only single letters
 * [Hiragana script](../writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. It shares a line with katakana and Han characters, so choose a font that has all three
-* [Katakana script](../writing-systems-and-scripts/katakana.md): one of the scripts used to write Japanese, often for words from other languages. Ainu is written with an extended set of its symbols, so check the font for those too
+* [Katakana script](../writing-systems-and-scripts/katakana.md): one of the scripts used to write Japanese, often for words from other languages. Ainu can be written with an extended set of katakana symbols, so check the font for those too
 
 </details>
 
@@ -314,7 +314,7 @@ Some languages are the example on another page:
 
 <summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write down what each language needs there, so that every product team does not have to find it out again
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write down what each language needs there, so that no product team has to find it out again
 * [Design token](../../design-terms/design-token.md): saves one design decision, such as a line height, under one name. Keep the same name for every language, and let a theme change the value
 * [Theme](../../design-terms/theme.md): a set of styling decisions for one context, such as a language. A theme can give the same token another typeface or line height
 

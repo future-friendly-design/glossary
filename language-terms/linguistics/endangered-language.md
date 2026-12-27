@@ -113,7 +113,7 @@ So when people cannot see or type a letter, check Unicode first, then the font, 
 
 <summary>To show the language on screen: does the font have every letter, and is the spelling right? (6)</summary>
 
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If its name field rejects a letter, or its font has no shape for it, every product that uses it has the same fault, so test both with the characters the community needs
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If its name field rejects a letter, or its font has no shape for it, every product that uses the system has the same fault, so test both with the characters the community needs
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. When people cannot see or type a letter, check Unicode first, then the font, then the keyboard
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Get the list of characters from the community, and check every one
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Never simplify the spelling so that it fits the font you have
