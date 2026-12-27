@@ -187,15 +187,13 @@ The Brahmic family is large and this glossary doesn't cover every member; here a
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Brahmic scripts</summary>
+<summary>Backlinks: 25 pages that link to Brahmic scripts</summary>
 
 **Writing systems & script terms (15):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script](script.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (1):** [OpenType](../../programming-terms/fonts/opentype.md)
-
-**Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 

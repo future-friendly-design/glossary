@@ -17,8 +17,10 @@ related:
   - collation
   - segmentation
   - locale
+  - internationalization
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,16 +68,68 @@ This is where ICU reaches into design. A message has to be written and translate
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
+**Also called:**
+
+* International Components for Unicode: the full name, on the [project's own site](https://icu.unicode.org/)
+
 ### Related terms and mentions
 
-[Character](../text-in-software/character.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Component](../../design-terms/component.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Segmentation](../text-in-software/segmentation.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Unicode](../text-in-software/unicode.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To use it in a product: which jobs can it do for you? (3)</summary>
+
+* [Collation](collation.md): the rules for putting text in order. ICU can sort a list of names the way its readers usually expect, when it knows their locale
+* [Locale](locale.md): a code for a language and a place. ICU needs one with every date, number or list. With the wrong one, a reader can take 3 April for March 4
+* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. ICU can find where a Thai word ends, which a search for spaces cannot do
+
+</details>
+
+<details>
+
+<summary>To write a message that people can translate: what goes into it? (3)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. Let it hold one whole message with its gaps, because a sentence built from separate pieces cannot be put in another order
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In Arabic, the word after a number can take six forms, so one message can need more versions than in English
+* [Localization (l10n)](localization.md): adapting a product to one language and place. A translator has to be able to move a gap such as `{guest}` to another place in the sentence
+
+</details>
+
+<details>
+
+<summary>To find the cause of a mistake: is it the code or something else? (3)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. If the characters themselves come out wrong, look at the encoding and the font, and not at the formats in ICU
+* [CLDR](cldr.md): the shared data that ICU reads. Check first that the product asked for the right locale. If it did, and only the name of a month is wrong, look at the data in CLDR
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Storing text with it does not write a date the way a reader expects. That is a job for code such as ICU
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to ICU</summary>
+
+**Internationalization & localization terms (4):** [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
+
+**Writing systems & script terms (2):** [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
+
+**Design systems (1):** [Component](../../design-terms/component.md)
+
+**Text shaping & layout terms (1):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md)
+
+**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Segmentation](../text-in-software/segmentation.md) · [Unicode](../text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Formatting Messages (ICU User Guide)](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
 * Foundations: [ICU: International Components for Unicode](https://icu.unicode.org/)
 
-### Sources
+## Cited sources
 
 1. "ICU is a mature, widely used set of C/C++ and Java libraries providing Unicode and Globalization support for software applications" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
 2. "The software internationalization development process uses libraries (such as the International Components for Unicode (ICU) libraries)" - Introduction to ICU, ICU User Guide [https://unicode-org.github.io/icu/userguide/icu/](https://unicode-org.github.io/icu/userguide/icu/)

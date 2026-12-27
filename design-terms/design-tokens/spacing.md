@@ -166,7 +166,7 @@ To set up your own spacing, try this.
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Spacing</summary>
+<summary>Backlinks: 26 pages that link to Spacing</summary>
 
 **Design tokens (9):** [Alias token](alias-token.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme dimension](theme-dimension.md) · [Token group](token-group.md) · [Token type](token-type.md)
 
@@ -178,7 +178,7 @@ To set up your own spacing, try this.
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 
-**Internationalization & localization terms (2):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md)
 
 </details>
 

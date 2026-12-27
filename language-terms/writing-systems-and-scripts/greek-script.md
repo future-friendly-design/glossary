@@ -183,7 +183,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Greek script</summary>
+<summary>Backlinks: 24 pages that link to Greek script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Latin script](latin-script.md) · [Text direction](text-direction.md)
 
@@ -195,7 +195,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Font terms (5):** [GPOS](../../programming-terms/fonts/gpos.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
-**Internationalization & localization terms (4):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [ICU](../../programming-terms/internationalization-and-localization/icu.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+**Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 

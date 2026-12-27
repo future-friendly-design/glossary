@@ -107,15 +107,13 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Lexifier</summary>
+<summary>Backlinks: 4 pages that link to Lexifier</summary>
 
 **Language & linguistic terms (2):** [Creole](creole.md) · [Pidgin](pidgin.md)
 
 **Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
-
-**Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 </details>
 

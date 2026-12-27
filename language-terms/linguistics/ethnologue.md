@@ -116,13 +116,11 @@ Ethnologue focuses on the languages people speak as their first language, and an
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Ethnologue</summary>
+<summary>Backlinks: 8 pages that link to Ethnologue</summary>
 
 **Language & linguistic terms (6):** [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 **Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
-
-**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

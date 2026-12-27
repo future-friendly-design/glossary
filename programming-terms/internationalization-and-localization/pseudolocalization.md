@@ -16,8 +16,9 @@ related:
   - internationalization
   - localization
   - text-expansion
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -79,16 +80,67 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
 ### Related terms and mentions
 
-[Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To use the test: when do you run it, and what does the screen tell you? (5)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If one sentence in it has two pairs of brackets, it was built from pieces, and a translator cannot change their order
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Make this test part of how a component is reviewed there, because one component is quicker to repair than forty screens
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. The test adds them to every text it can reach, so a label without any was probably typed into the code
+* [Text expansion](text-expansion.md): the growth in space that translated text often needs. The test makes every label longer. A real translation of a very short label can grow more than the test does
+* [Truncation](truncation.md): cutting text short to fit. When a label has an opening bracket and no closing one, its end was cut off
+
+</details>
+
+<details>
+
+<summary>To test a mirrored layout: is a fake translation enough? (3)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. Its letters connect, and a fake translation in Latin letters cannot show whether they do
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. The mirrored test shows whether a layout turns round, and only real Hebrew shows whether the text is right
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The ordinary test keeps the text running from left to right, so look for a mirrored version of it
+
+</details>
+
+<details>
+
+<summary>To know what is still untested: what do you check with real text? (6)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. Some tools mix in a few from other scripts. They can help to show a font problem, and they are not words that anybody can read
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The accented letters may all look right in a font that has nothing for Thai or Arabic
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The test uses no real one, so only somebody who knows the language can say whether the words are right
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters most fake translations are made of. A design that passes with them can still cut off the marks of another script
+* [Localization (l10n)](localization.md): adapting a product to one language and place. The test can start before that work, and it does not replace a test of the translated product
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. In some, symbols join, stack or change places, and only real text shows whether that works
+
+</details>
+
+<details>
+
+<summary>Backlinks: 9 pages that link to Pseudolocalization</summary>
+
+**Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
+
+**Language & linguistic terms (2):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Language](../../language-terms/linguistics/language.md)
+
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Test your app with pseudolocales (Android Developers)](https://developer.android.com/guide/topics/resources/pseudolocales)
 * Foundations: [Pseudolocalization (Microsoft Learn)](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 
-### Sources
+## Cited sources
 
 1. "With pseudolocalization, you can verify that your product is localizable without actually localizing into a real language" and "Pseudotranslation is an automated transformation of source text" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 2. "Many potential issues in localization can be discovered independently from actual translation" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
