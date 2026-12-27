@@ -73,9 +73,9 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 
 **Letting the container decide.** Text that fills its container looks fine on a phone. On a wide screen the same paragraph runs far past every number in the table above, and nothing looks broken, so nobody fixes it. Overly long lines are a common problem and an easy one to correct.<sup>17</sup> Give the text a maximum width of its own.
 
-**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> Most Latin letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>19</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026).
+**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> In most fonts, most Latin letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>19</sup> In a monospaced font, where every character has the same width, it holds 66.<sup>20</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026).
 
-Chinese, Japanese and Korean text is different, because its characters are about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
+Chinese, Japanese and Korean text is different, because its characters are about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>21</sup>
 
 ***
 
@@ -105,7 +105,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 <summary>To count the characters in a line: what counts, and what can mislead you? (5)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit that measure is usually counted in. A letter, a digit and a space each count as one
-* [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not mean 66 characters
+* [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not always mean 66 characters
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Each one counts as a character in the measure
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts `é` as one character, and it can also count as two
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it adds a character to the count, and adds nothing to the length of the line
@@ -170,4 +170,5 @@ Chinese, Japanese and Korean text is different, because its characters are about
 17. "Overly long lines are a common problem, but they're easy to correct" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
 18. The ch unit is "measured as the used advance measure of the “0” (ZERO, U+0030) glyph in the font used to render it" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
 19. "despite what the letters ch might imply, ch units are not “character” units" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
-20. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
+20. "In monospace (fixed-width) fonts, where all characters are the same width, 1ch equals one character" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
+21. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
