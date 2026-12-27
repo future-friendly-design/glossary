@@ -66,7 +66,7 @@ For scripts with tall marks, start higher than you would for English. Google's [
 
 ### Common mistake
 
-**Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup> When a tool sends that token to Figma, look at the value that arrives. In our test with one such tool, `1.125` became 1.125 pixels (October 2026).
+**Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup> When a tool sends that token to Figma, look at the value that arrives. In our test with one such tool, `1.125` became 1.125 pixels in the text style (October 2026).
 
 **Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is often `overflow: hidden` in CSS,<sup>12</sup> or Clip content on a frame in Figma.<sup>13</sup> Check these, in this order:
 
