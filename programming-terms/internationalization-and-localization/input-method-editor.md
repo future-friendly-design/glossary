@@ -61,7 +61,7 @@ Chinese and Japanese are the well-known cases, but composition is not limited to
 
 An input method editor is not a [keyboard layout](keyboard-layout.md). A layout is a set of fixed rules, so the same keys always give the same character. An IME is a second way in, built for characters that the keys do not offer,<sup>11</sup> and it usually works by asking the person to choose. A product has to work with both.
 
-Adding Japanese or Chinese to a product therefore reaches its text field [component](../../design-terms/component.md). People can now type in it with an input method editor, so the component has to allow for text that is not confirmed yet, and so does everything the team has built with it, such as a search or a chat.
+Adding Chinese, Japanese or Korean to a product therefore reaches its text field [component](../../design-terms/component.md). More people will now type in it with an input method editor, so the component has to allow for text that is not confirmed yet, and so does everything the team has built with it, such as a search or a chat.
 
 ### Common mistake
 
