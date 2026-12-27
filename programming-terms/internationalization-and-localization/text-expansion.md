@@ -141,15 +141,13 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Text expansion</summary>
+<summary>Backlinks: 12 pages that link to Text expansion</summary>
 
 **Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Truncation](truncation.md)
 
 **Language & linguistic terms (3):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Language](../../language-terms/linguistics/language.md)
 
 **Typography (1):** [Line height](../../design-terms/typography/line-height.md)
-
-**Design tokens (1):** [Design token](../../design-terms/design-token.md)
 
 **Design systems (1):** [Component](../../design-terms/component.md)
 

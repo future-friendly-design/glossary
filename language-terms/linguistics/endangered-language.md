@@ -133,7 +133,7 @@ So when people cannot see or type a letter, check Unicode first, then the font, 
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Endangered language</summary>
+<summary>Backlinks: 17 pages that link to Endangered language</summary>
 
 **Language & linguistic terms (5):** [L1 speakers](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
@@ -142,8 +142,6 @@ So when people cannot see or type a letter, check Unicode first, then the font, 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Tofu](../../programming-terms/fonts/tofu.md)
-
-**Internationalization & localization terms (2):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md)
 
 **Text encoding & character terms (2):** [Character](../../programming-terms/text-in-software/character.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 

@@ -177,7 +177,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Hiragana script</summary>
+<summary>Backlinks: 24 pages that link to Hiragana script</summary>
 
 **Writing systems & script terms (5):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Katakana script](katakana.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -189,7 +189,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
-**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
+**Internationalization & localization terms (1):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 

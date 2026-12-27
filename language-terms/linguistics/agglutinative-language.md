@@ -108,13 +108,13 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Agglutinative language</summary>
+<summary>Backlinks: 6 pages that link to Agglutinative language</summary>
 
 **Language & linguistic terms (2):** [Language](language.md) · [Language family](language-family.md)
 
 **Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
-**Internationalization & localization terms (5):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+**Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
 
 </details>
 

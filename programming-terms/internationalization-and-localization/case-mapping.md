@@ -148,13 +148,13 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Case mapping</summary>
+<summary>Backlinks: 17 pages that link to Case mapping</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
 
 **Writing systems & script terms (4):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
 
-**Design tokens (4):** [Casing](../../design-terms/design-tokens/casing.md) · [Design token](../../design-terms/design-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token description](../../design-terms/design-tokens/token-description.md)
+**Design tokens (3):** [Casing](../../design-terms/design-tokens/casing.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token description](../../design-terms/design-tokens/token-description.md)
 
 **Design systems (4):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
 

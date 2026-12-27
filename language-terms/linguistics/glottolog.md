@@ -114,15 +114,13 @@ A mistake in a catalogue can also end up in a product. Ethnologue once listed a 
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Glottolog</summary>
+<summary>Backlinks: 10 pages that link to Glottolog</summary>
 
 **Language & linguistic terms (7):** [Dialect](dialect.md) · [Ethnologue](ethnologue.md) · [ISO 639-3](iso-639-3.md) · [Language](language.md) · [Language family](language-family.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Design systems (1):** [Documentation](../../design-terms/design-systems/documentation.md)
 
 **Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
-
-**Internationalization & localization terms (3):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 
