@@ -54,7 +54,7 @@ Holding the shapes is also only the first of three levels of coverage, and a fon
 
 | Level           | The question to ask                                                                              | What you see when the answer is no                                                                                                    |
 | --------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. Shapes       | Does the font hold a shape for every character in the text?                                      | Empty boxes, or some characters shown in a different font.<sup>7</sup><sup>8</sup>                                                                |
+| 1. Shapes       | Does the font hold a shape for every character in the text?                                      | Empty boxes, or some characters shown in a different font.<sup>7</sup> <sup>8</sup>                                                                |
 | 2. Instructions | Does the font also hold the instructions this script needs for combining and placing its shapes? | Every character may appear, but the word is wrong. [Symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that should connect stand apart, or [marks](../../language-terms/writing-systems-and-scripts/mark.md) sit in the wrong place.<sup>9</sup> |
 | 3. Software     | Does the software that picks and places the shapes read those instructions and follow them?      | The same wrong word. The font cannot fix this, because applying the instructions is the software's job.<sup>10</sup>                   |
 

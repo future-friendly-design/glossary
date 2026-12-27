@@ -52,7 +52,7 @@ If you have ever edited a shared document and seen it change for everyone, you a
 
 It is also where the design systems team makes its promises. Making a main component is like telling every designer who will use it "these are the things you're allowed to change". You decide which [variants](variant.md) (versions) exist, which text can be edited, and which icons can be swapped in. A good set of choices makes the component quick to customize. A missing choice sends people looking for a way around it. If a button has no small size, someone will shrink it by hand, and the next person will do it a little differently.
 
-Because so many designs are linked to it, a change can reach further than you expect. Renaming the layers inside it, which are the pieces it is built from, can undo the changes people have already made to their copies. Figma and Penpot, two design tools, both look at layer names when they decide which of those changes to keep as someone switches from one variant to another.<sup>1</sup><sup>2</sup> That can make a new name a [breaking change](../breaking-change.md), an update that someone else has to fix in the code or in their designs.
+Because so many designs are linked to it, a change can reach further than you expect. Renaming the layers inside it, which are the pieces it is built from, can undo the changes people have already made to their copies. Figma and Penpot, two design tools, both look at layer names when they decide which of those changes to keep as someone switches from one variant to another.<sup>1</sup> <sup>2</sup> That can make a new name a [breaking change](../breaking-change.md), an update that someone else has to fix in the code or in their designs.
 
 ### How teams do it
 

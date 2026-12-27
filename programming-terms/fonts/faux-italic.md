@@ -41,7 +41,7 @@ tags:
 
 ## Definition
 
-Faux italic is an imitation of italic text that software makes by slanting the shapes of a regular font, because it has no italic font to use.<sup>1</sup><sup>2</sup>
+Faux italic is an imitation of italic text that software makes by slanting the shapes of a regular font, because it has no italic font to use.<sup>1</sup> <sup>2</sup>
 
 Faux italic is made from the regular shapes in a [font](font.md), the file that holds the shapes software uses to show text.
 

@@ -40,7 +40,7 @@ tags:
 
 ## Definition
 
-A creole is a language that formed when groups who spoke different languages came into contact, and that became the native language of a community.<sup>1</sup><sup>2</sup> It took much of its vocabulary from one of those languages,<sup>3</sup> or sometimes from two.<sup>4</sup>
+A creole is a language that formed when groups who spoke different languages came into contact, and that became the native language of a community.<sup>1</sup> <sup>2</sup> It took much of its vocabulary from one of those languages,<sup>3</sup> or sometimes from two.<sup>4</sup>
 
 Haitian Creole is one example. Its speakers call it kreyòl, and most of its words come from French.<sup>5</sup> It is still a different [language](language.md) from French, with its own grammar and spelling. The language that gave a creole most of its words is called its [lexifier](lexifier.md).
 
