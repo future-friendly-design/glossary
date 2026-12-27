@@ -36,7 +36,7 @@ CSS, short for Cascading Style Sheets, is the code that styles web pages, such a
 
 It works together with HTML, the language web pages are written in. HTML holds the content of a page and its structure,<sup>2</sup> and CSS says how to show them.
 
-For example, this piece of CSS gives every button on a page a blue background, and some space around its label:
+For example, this piece of CSS gives the buttons on a page a blue background, and some space around their labels:
 
 ```css
 button {
@@ -53,25 +53,25 @@ CSS belongs to the web. Other [platforms](../design-terms/design-systems/platfor
 
 A design file shows what a button should look like. On a website, it is the CSS that tells the browser how to draw that button. Pay attention to CSS when a design is [handed off](../design-terms/design-systems/handoff.md) to a developer, when a shared colour or size changes, and when a web page does not look like its design.
 
-Follow one colour through a [design system](../design-terms/design-system.md). A [brand](../design-terms/design-tokens/brand.md) gets a new blue, and somebody changes it in one [design token](../design-terms/design-token.md), a design decision saved under a name. A tool such as [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) can write that token into the CSS as a named value,<sup>4</sup> for example `--brand-blue`. (This name is made up.) The rule for the button asks for `--brand-blue`, so the button turns the new blue. So does every other part of the site whose rule asks for that name, because the value is stored in one place.<sup>5</sup> A [theme](../design-terms/theme.md), such as dark [mode](../design-terms/design-systems/mode.md), can give the same name a different value.
+Follow one colour through a [design system](../design-terms/design-system.md). A [brand](../design-terms/design-tokens/brand.md) gets a new blue, and somebody changes the value of one [design token](../design-terms/design-token.md), a design decision saved under a name. A tool such as [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) can write the name and the value of that token into a CSS file,<sup>4</sup> where the name could be `--brand-signature`. (This name is made up. The signature colour is the one people know a brand by.) Somebody has to run the tool again and publish the site before readers see the change. The rule for the button uses the name `--brand-signature`, so the button turns the new blue. So do the other parts of the site that get their colour from that name, because the value is stored in one place.<sup>5</sup> A [theme](../design-terms/theme.md), such as dark [mode](../design-terms/design-systems/mode.md), can give the same name a different value.
 
-The change can also stop on the way. If a developer typed the old blue straight into a rule, that rule never asks for the name, so that part of the page stays the old blue. And two rules can give the same button different colours. The browser then has to choose one of them. The steps it follows are called the cascade, the first word in the name CSS,<sup>6</sup> and the rule it chooses may not be the one you expect.<sup>7</sup> So a button can stay the old blue although the token is right.
+The change can also stop on the way. If a developer typed the old blue straight into a rule, that rule does not use the name, so the part of the page it styles stays the old blue. And two rules can give the same button different colours. The browser then has to choose one of the two colours. The steps it follows are called the cascade, which is where the word "Cascading" in the name comes from,<sup>6</sup> and the colour it chooses may not be the one you expect.<sup>7</sup> So a button can stay the old blue although the token is right.
 
-When a page and its design do not match, a designer can ask a developer two questions: which rule is the browser using, and does that rule use the token? Then the team knows what to fix, which is the token, the rule, or another rule that wins over it.
+When a button does not match its design, a designer can ask a developer three questions. Has the new value reached the CSS on the site? Which rule gives the button its colour? Does that rule use the token? The answers show the team where the change stopped, and what to fix.
 
 ### Examples
 
-A decision in a design file often becomes a CSS property. These are some that are easy to mix up when a designer and a developer talk. Select a linked term to read more.
+A decision in a design file often becomes a CSS property, or a rule for one state, such as hover. These are some that are easy to mix up when a designer and a developer talk. Select a linked term to read more.
 
 | What you decide | In CSS | Easy to miss |
 | --- | --- | --- |
 | The colour of the words | `color` | It is the colour of the text,<sup>8</sup> and not of the box behind it |
-| The colour behind the words | `background-color`<sup>9</sup> | "The button colour" can mean this one or `color`, so say which |
+| The colour behind the words | `background-color`<sup>9</sup> | "The button colour" can mean the background or the text, so say which |
 | [Line height](../design-terms/typography/line-height.md) | `line-height` | `150%` in Figma is `1.5` in CSS, with no unit |
 | [Letter spacing](../design-terms/typography/letter-spacing.md) | `letter-spacing` | `5%` in Figma is `0.05em` in CSS |
-| The shadow of a box, often used for [elevation](../design-terms/design-tokens/elevation.md) | `box-shadow` | In Figma, a shadow is saved as an effect style |
-| [Spacing](../design-terms/design-tokens/spacing.md) before the label | `padding-inline-start` | "Start" follows the [text direction](../language-terms/writing-systems-and-scripts/text-direction.md),<sup>10</sup> so it is on the left in English and on the right in Arabic |
-| How a button looks when somebody points at it, an [interaction state](../design-terms/design-systems/interaction-state.md) | `:hover` | It is not reliable on a touchscreen,<sup>11</sup> so nothing important should appear only there |
+| The shadow of a box, often used for [elevation](../design-terms/design-tokens/elevation.md) | `box-shadow` | In Figma, a shadow can be saved as an effect style, and a developer may not know that name. Say "box shadow" |
+| [Spacing](../design-terms/design-tokens/spacing.md) before the label | `padding-inline-start` | "Start" follows the [text direction](../language-terms/writing-systems-and-scripts/text-direction.md),<sup>10</sup> so it is on the left in English, and on the right in Arabic when the page is set to run right to left |
+| How a button looks when somebody points at it, an [interaction state](../design-terms/design-systems/interaction-state.md) | `:hover`, added to the first part of a rule, as in `button:hover` | `:hover` is not reliable on a touchscreen,<sup>11</sup> so nothing important should appear only there |
 
 ***
 
@@ -89,9 +89,9 @@ A decision in a design file often becomes a CSS property. These are some that ar
 <summary>To take a design decision to a web page: how does it get into the CSS? (7)</summary>
 
 * [Design system](../design-terms/design-system.md): holds the decisions that many pages share, and on a website CSS is where they become visible
-* [Design token](../design-terms/design-token.md): one decision with a name. When a CSS rule uses the name, a change to the token reaches the page
+* [Design token](../design-terms/design-token.md): one decision with a name. When a CSS rule uses the name, a new value reaches the page after the CSS is made again and published
 * [Figma variable](../design-terms/figma-variable.md): can share a name and a value with a CSS variable, but changing it in Figma does not change the CSS by itself
-* [Handoff](../design-terms/design-systems/handoff.md): when a design goes to the people who write the CSS, and a value that is copied by hand can go wrong
+* [Handoff](../design-terms/design-systems/handoff.md): when a design goes to the people who write the CSS. Somebody who copies a value by hand can copy it wrongly
 * [Platform](../design-terms/design-systems/platform.md): CSS is for the web, so an iOS or Android app may need the same decision in other code
 * [Style Dictionary](../design-terms/design-tokens/style-dictionary.md): a tool that can turn token files into CSS, so nobody has to copy the values by hand
 * [Token flattening](../design-terms/design-tokens/token-flattening.md): why the name of a token in the CSS may not look like the name in the design file
@@ -102,34 +102,34 @@ A decision in a design file often becomes a CSS property. These are some that ar
 
 <summary>To change the look and keep the same CSS rules: where do the new values come from? (3)</summary>
 
-* [Brand](../design-terms/design-tokens/brand.md): two brands can share one button, when the rule asks for a name and each brand gives that name its own colour
-* [Mode](../design-terms/design-systems/mode.md): CSS can detect whether a reader prefers light or dark, and then use the other set of values
+* [Brand](../design-terms/design-tokens/brand.md): two brands can share one button, when the rule uses a name and each brand gives that name its own colour
+* [Mode](../design-terms/design-systems/mode.md): CSS can hold one set of values for light and one for dark, and the browser uses the set that matches the reader's setting
 * [Theme](../design-terms/theme.md): decides which value a name has in one context, such as dark mode, so the CSS rules can stay the same
 
 </details>
 
 <details>
 
-<summary>To talk about one property with a developer: does the word mean the same in design and in code? (6)</summary>
+<summary>To talk about one property with a developer: does the word mean the same in design and in code? (7)</summary>
 
 * [Component property](../design-terms/design-systems/component-property.md): a setting on a component, such as its size. It is not a CSS property, which controls one part of how something looks
 * [Elevation](../design-terms/design-tokens/elevation.md): how high something seems to sit. If you mean the shadow, call it a box shadow, as CSS does
-* [Letter spacing](../design-terms/typography/letter-spacing.md): the same name in Figma and CSS, with different units
-* [Line height](../design-terms/typography/line-height.md): in CSS, a number with no unit grows with the text, and pixels do not
+* [Letter spacing](../design-terms/typography/letter-spacing.md): Figma reads a number variable on it as pixels, and not as a percentage, so check the value that reaches the CSS
+* [Line height](../design-terms/typography/line-height.md): in CSS, a line height with no unit grows with the text, and one in pixels does not
 * [Naming pattern](../design-terms/design-tokens/naming-pattern.md): a token name can end with the CSS property it is for, such as `background-color`
-* [Vertical trim](../design-terms/typography/vertical-trim.md): the CSS that Figma shows for it uses names from an earlier draft, so do not copy those lines
+* [Spacing](../design-terms/design-tokens/spacing.md): CSS has margin, the space outside something, and Figma's auto layout does not
+* [Vertical trim](../design-terms/typography/vertical-trim.md): the CSS that Figma shows for it uses names from an earlier draft of the CSS specification, so do not copy those lines
 
 </details>
 
 <details>
 
-<summary>To plan for every reader and screen: what else can change how a page looks? (5)</summary>
+<summary>To plan for every reader and screen: what else can change how a page looks? (4)</summary>
 
 * [Breakpoint](../design-terms/design-tokens/breakpoint.md): the width where the layout changes. The design and the code need the same number
-* [Fallback font](fonts/fallback-font.md): CSS lists the fonts in order, and the browser uses the next one when a symbol is missing from the first
+* [Fallback font](fonts/fallback-font.md): a developer lists the fonts in order in the CSS, and the browser tries the next one when a symbol is missing from the first
 * [Interaction state](../design-terms/design-systems/interaction-state.md): if nobody designs a state, the page may show whatever the browser does by itself
-* [Spacing](../design-terms/design-tokens/spacing.md): name the sides start and end, so the space moves to the other side in Arabic or Hebrew
-* [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): decides which side "start" is on. It is set in the HTML and not in the CSS
+* [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): decides which side "start" is on. Set it in the HTML, although CSS has a property for it too
 
 </details>
 
@@ -141,7 +141,7 @@ A decision in a design file often becomes a CSS property. These are some that ar
 
 ## Cited sources
 
-1. "CSS is used to describe the presentation of a source document" - CSS Snapshot 2026, W3C [https://www.w3.org/TR/2026/NOTE-css-2026-20260622/](https://www.w3.org/TR/2026/NOTE-css-2026-20260622/)
+1. "Using CSS, you can control exactly how HTML elements look in the browser" - What is CSS?, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS)
 2. "An HTML document contains a web page's content and specifies its structure" - What is CSS?, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS)
 3. "We specify the property (for example, color in the above example) before the colon, and we specify the value of the property after the colon" - What is CSS?, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS)
 4. "Creates a CSS file with variable definitions based on the style dictionary" - Built-in formats, Style Dictionary [https://styledictionary.com/reference/hooks/formats/predefined/](https://styledictionary.com/reference/hooks/formats/predefined/)
