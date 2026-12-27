@@ -52,7 +52,7 @@ The added parts affect search as well. The word somebody types may not be the fo
 
 A test with extra short words may not show the wrapping problem, because short words can still wrap. [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md), which tests a design with fake translated text, needs one long word with no spaces.
 
-German needs the same care with long words. It is grouped with the fusional languages,<sup>10</sup> and it joins whole nouns into one long word.<sup>11</sup> Other writing systems can break a line in other places: Japanese can break inside a word,<sup>12</sup> and Korean can break between any two syllables or mainly at spaces.<sup>13</sup>
+German needs the same care with long words. It is grouped with the fusional languages,<sup>10</sup> and it joins whole nouns into one long word.<sup>11</sup> In other writing systems, a line can break in other places: inside a word in Japanese,<sup>12</sup> and between any two syllables or mainly at spaces in Korean.<sup>13</sup>
 
 ### Do and don't
 
@@ -63,9 +63,9 @@ German needs the same care with long words. It is grouped with the fusional lang
 
 ### Common mistake
 
-Writing a sentence with a gap in it, and dropping the same word into the gap in every language. In English, "Your trip to [CITY] is starting" works with any city. In Finnish, `Helsinki` becomes `Helsinkiin` when somebody travels there,<sup>15</sup> so a message that inserts `Helsinki` is wrong.
+Writing a sentence with a gap in it, and dropping the same word into the gap in every language. In English, "Your trip to [CITY] is starting" works with any city. In Finnish, `Helsinki` becomes `Helsinkiin` when the sentence says that somebody travels there,<sup>15</sup> so a message that inserts `Helsinki` is wrong.
 
-Give translators the whole sentence, say what goes in the gap, and let them choose the wording. In Finnish they might write "Your trip to the destination Helsinki", where the name stays as it is.<sup>16</sup> That can sound less natural, so let the translator decide. This is part of [localization](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place.
+Give translators the whole sentence, say what goes in the gap, and let them choose the wording. In Finnish they might write a sentence that means "Your trip to the destination Helsinki", where the name stays as it is.<sup>16</sup> That can sound less natural, so let the translator decide. This is part of [localization](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place.
 
 ***
 
@@ -92,7 +92,7 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 
 <summary>To test and translate the text: what goes wrong when the words change their form? (2)</summary>
 
-* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Give translators the whole sentence, say what goes in any gap, and let them reword it. In Finnish the name of a city changes with its job in the sentence, such as when somebody travels to it
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Give translators the whole sentence, say what goes in any gap, and let them reword it. In Finnish the name of a city changes with its job in the sentence, such as when it says that somebody travels there
 * [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md): a test that swaps your text for a fake translation. Add one very long word with no spaces, because several short words can still wrap
 
 </details>

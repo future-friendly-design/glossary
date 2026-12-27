@@ -50,11 +50,11 @@ These terms sit close to language:
 | Languages that developed from the same earlier language | [Language family](language-family.md) | Indo-European, which includes Hindi and Spanish |
 | A code for a language and a location, which tells software how to write dates and numbers | [Locale](../../programming-terms/internationalization-and-localization/locale.md) | `en-CA`, English in Canada |
 
-"Design language" (a shared visual style) and "programming language" (code that instructs a computer) are other uses of the word.
+"Design language" (a shared visual style) and "programming language" (a language for writing the code that instructs a computer) are other uses of the word.
 
 ### Why it matters in design systems
 
-Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). The relationships between a language and a [design system](../../design-terms/design-system.md) are strongest when you add another one, because each new language can change the layout, the length of the text, the formats and the words. Another language in the same script often needs little work on the fonts, but its longer words and different formats can still break a layout. A language with a different direction or script is a much bigger job.
+Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A [design system](../../design-terms/design-system.md) is affected most when you add another language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same font, but check that it has every letter. Longer words and different formats can still break a layout. Adding a language with a different direction or script is a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
@@ -65,15 +65,15 @@ Supporting several languages is not as simple as choosing a new [typeface](../..
 | Fonts | Arabic to Urdu: the Arabic script was extended for Urdu,<sup>8</sup> so a font made for Arabic may not have every letter. | [Font](../../programming-terms/fonts/font.md), [Font coverage](../../programming-terms/fonts/font-coverage.md), [Fallback font](../../programming-terms/fonts/fallback-font.md), [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md) |
 | Tokens and themes | The typeface and the line height can differ for each language or script. Keep them in tokens, so that a theme can change them. | [Theme](../../design-terms/theme.md), [Design token](../../design-terms/design-token.md) |
 | Words and formats | French in Canada and in France: the same language, with different words and dates. | [Locale](../../programming-terms/internationalization-and-localization/locale.md), [Localization](../../programming-terms/internationalization-and-localization/localization.md) |
-| Sorting and typing | Languages can sort the same list in different orders,<sup>9</sup> and people may type with a different keyboard. | [Collation](../../programming-terms/internationalization-and-localization/collation.md), [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) |
+| Sorting and typing | The same list can be sorted in a different order in another language,<sup>9</sup> and people may type with a different keyboard. | [Collation](../../programming-terms/internationalization-and-localization/collation.md), [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) |
 | The language picker | Serbian can appear twice, once for Cyrillic and once for Latin.<sup>10</sup> | [Autonym](autonym.md), [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) |
-| Sound and video | A [sign language](sign-language.md), or a language that is not usually written, may need video or audio in place of text. | [Accessibility](../../design-terms/design-systems/accessibility.md) |
+| Sound and video | In place of text, a [sign language](sign-language.md) may need video, and a spoken language that is not usually written may need audio or video. | [Accessibility](../../design-terms/design-systems/accessibility.md) |
 
 The work that prepares a product for all of this is called [internationalization](../../programming-terms/internationalization-and-localization/internationalization.md), and that page explains how to do it. To see what one language needs, follow the steps in [Trace a language's requirements](#trace-a-languages-requirements).
 
 #### One language, several regions
 
-The same language can change from one place to another: the words, the dates, the numbers and the prices. A code such as `fr-CA` names the language first and the region second. Sometimes the script changes too. Punjabi is written in the Gurmukhi script in India, from left to right, and in a form of the [Arabic script](../writing-systems-and-scripts/arabic-script.md) in Pakistan, from right to left.<sup>11</sup>
+In the same language, the words can change from one place to another, and so can the way people write dates, numbers and prices. A code such as `fr-CA` names the language first and the region second. Sometimes the script changes too. Punjabi is written in the Gurmukhi script in India, from left to right, and in a form of the [Arabic script](../writing-systems-and-scripts/arabic-script.md) in Pakistan, from right to left.<sup>11</sup>
 
 The dates in this table are what software shows by default, and people in one place do not all write dates the same way.
 
@@ -92,8 +92,8 @@ The dates in this table are what software shows by default, and people in one pl
 | Let a component grow, and let its text wrap onto another line. | Set a fixed width or height that only fits the first language. |
 | Name spacing and sides by the start and end of the text, so one component can work in both directions. | Name them left and right. |
 | Test each component with real text in every language you support. | Change the font and call the language supported. |
-| Store the language, the script and the region separately, because each can change without the others. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), such as `sr-Cyrl` for Serbian in Cyrillic, can hold all three. Use codes from [ISO 639-3](iso-639-3.md) when a language has no two-letter code. | Use a language's name as its ID. The same name is sometimes used for different languages.<sup>21</sup> |
-| Let people choose their language and their region in two separate settings. | Choose a language for them from the country they are in, or use a flag for it. A flag represents a country.<sup>22</sup> |
+| Store the language, the script and the region separately, because each can change without the others. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), such as `zh-Hant-HK` for Chinese in Traditional characters as used in Hong Kong, can hold all three. Use codes from [ISO 639-3](iso-639-3.md) when a language has no two-letter code. | Use a language's name as its ID. The same name is sometimes used for different languages.<sup>21</sup> |
+| Let people choose their language and their region in two separate settings. | Choose a language for them from the country they are in, or use a flag for a language. A flag represents a country.<sup>22</sup> |
 | Say in the code which language each page is in. The accessibility standard WCAG 2.2 requires this at Level A.<sup>23</sup> It also requires it for a passage in another language, at Level AA.<sup>24</sup> | Leave a screen reader, software that reads a page aloud, to guess the language. |
 
 ### Common mistake
@@ -111,14 +111,14 @@ Start with one language and follow it through the glossary. Each step adds requi
 | 1. Find the script. | The table of languages below | [Thai](../writing-systems-and-scripts/thai-script.md), written left to right |
 | 2. Read what the script needs. | On the script page, the table of rules and digital use considerations. Its last column says what each rule means for a design system. | Marks above and below the consonants need a larger line height. Words have no spaces between them, so software needs a dictionary to break a line. |
 | 3. Ask what the language needs. | [Orthography](../writing-systems-and-scripts/orthography.md) lists what to ask about: spelling, capital letters, punctuation and numbers. The glossary does not hold these rules for every language. | Several languages use the Thai script. Ask people who read Thai, and look the language up in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data. |
-| 4. Ask what the region needs. | [Locale](../../programming-terms/internationalization-and-localization/locale.md) explains the code for a language and a place, and what it changes: dates, numbers and prices. CLDR has these details for many of them, so check that yours is there. | The code is `th-TH`, for Thai in Thailand. |
+| 4. Ask what the region needs. | [Locale](../../programming-terms/internationalization-and-localization/locale.md) explains the code for a language and a place, and what it changes: how dates, numbers and prices are written. CLDR has these details for many locales, so check that yours is there. | The code is `th-TH`, for Thai in Thailand. |
 | 5. Take the list to your design system. | The table under "Why it matters in design systems" above | A line height for Thai in your tokens, a font with every mark, design tools that place those marks correctly, and components that can grow taller. |
 
-Two languages can share a script and still need different things. Urdu uses the Arabic script, with extra letters and with digits that differ from the Arabic ones, so look for your language by name on the script page. When a language has more than one script, ask which one your readers use, and do step 2 for each script you support. Finish by testing real text in real components with people who read the language.
+Two languages can share a script and still need different things. Urdu uses the Arabic script, with extra letters and with digits that differ from those used in Arabic, so look for your language by name on the script page. When a language has more than one script, ask which one your readers use, and do step 2 for each script you support. Finish by testing real text in real components with people who read the language.
 
 #### Languages to start from
 
-The languages that the glossary's [script](../writing-systems-and-scripts/script.md) pages name are listed below; the list grows as new scripts are added. Many more languages use these scripts, and some languages here can also be written in other scripts. Select a linked term to navigate to its glossary page.
+The languages that the glossary's [script](../writing-systems-and-scripts/script.md) pages name are listed below; the list grows as new script pages are added. Many more languages use these scripts, and some languages here can also be written in other scripts. Select a linked term to navigate to its glossary page.
 
 | Language | Script | Text direction |
 | --- | --- | --- |
@@ -203,9 +203,9 @@ Some languages are the example on another page:
 <summary>To plan for a kind of language: what does it change in your product? (4)</summary>
 
 * [Agglutinative language](agglutinative-language.md): a language that builds words by adding small parts, such as Turkish or Finnish. One long word may not wrap onto a second line, so test buttons and tabs with real text
-* [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. Haitian Creole needs its own text and its own code, `ht`, because French does not cover it
+* [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. A product needs separate text for Haitian Creole, with the code `ht`, because French text does not replace it
 * [Pidgin](pidgin.md): a new language that forms between groups who share no language. Nigerian Pidgin has its own code, `pcm`, so do not label its text as English
-* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Captions do not replace it, because written text is often a second language for people who sign
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Captions do not replace it, because written text is often in a second language for people who sign
 
 </details>
 
@@ -226,10 +226,10 @@ Some languages are the example on another page:
 
 * [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. Urdu and Persian use letters that Arabic does not, so check them even when you support Arabic already
 * [Bidirectional text](../writing-systems-and-scripts/bidirectional-text.md): right-to-left and left-to-right text in one line, such as a Latin brand name in an Arabic sentence. Test components with both, because names, prices and web addresses bring the two together
-* [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but the font still needs instructions for placing the marks
+* [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but marks still have to be placed, so check that your font does it correctly
 * [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. A layout made for horizontal lines cannot simply be reused
 * [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The whole layout is mirrored, and developers have to set the direction, because naming the language in the code does not do it
-* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. A new language is a much bigger job when it brings a new direction or a new script
+* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Adding a language is a much bigger job when it has a new direction or a new script
 
 </details>
 
@@ -239,7 +239,7 @@ Some languages are the example on another page:
 
 * [Armenian script](../writing-systems-and-scripts/armenian-script.md): used to write Armenian. Its question mark sits above a vowel and can be cut off, so test the line height with real questions
 * [Cyrillic script](../writing-systems-and-scripts/cyrillic.md): used to write Russian, Ukrainian, Serbian and many other languages. "Supports Cyrillic" does not say that a font has the shapes Serbian or Bulgarian readers expect
-* [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. A Georgian sentence does not start with a capital, so do not copy the capital letters of English
+* [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. A Georgian sentence does not start with a capital, so do not add capitals the way English does
 * [Greek script](../writing-systems-and-scripts/greek-script.md): used to write Greek. Most accents disappear in capitals, so keep the original text and do not store only the capitals
 * [Latin script](../writing-systems-and-scripts/latin-script.md): used to write English, French, Vietnamese and many other languages. A font or a line height that works for English can fail for Vietnamese, which can put two marks on one letter
 * [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md): used to write Santali. People may be able to read the script in your product and still not type it, so ask which keyboard they use
@@ -267,10 +267,10 @@ Some languages are the example on another page:
 
 * [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md): used to write Cree, Inuktitut, Ojibwe and other languages. A font can have the common Cree set and miss symbols that another language needs
 * [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md): used to write Amharic, Tigrinya and other languages. A font needs hundreds of shapes, so one with only part of the set leaves out real syllables
-* [Han characters script](../writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. Each expects some shapes to be drawn differently, so choose the font for the language, not only for the script
+* [Han characters script](../writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. Readers of each language expect some shapes to be drawn differently, so choose the font for the language, not only for the script
 * [Hangul script](../writing-systems-and-scripts/hangul.md): used to write Korean. Its letters are grouped into square blocks, one for each syllable, so check that the font has whole blocks and not only single letters
 * [Hiragana script](../writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. It shares a line with katakana and Han characters, so choose a font that has all three
-* [Katakana script](../writing-systems-and-scripts/katakana.md): one of the scripts used to write Japanese, often for words from other languages. An extended set of its symbols writes Ainu, so check the font for those too
+* [Katakana script](../writing-systems-and-scripts/katakana.md): one of the scripts used to write Japanese, often for words from other languages. Ainu is written with an extended set of its symbols, so check the font for those too
 
 </details>
 
@@ -282,7 +282,7 @@ Some languages are the example on another page:
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. One made for Arabic may not have every letter that Urdu needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, because "supports Latin" does not mean that the Vietnamese letters are there
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. When every letter appears and the word still looks wrong, look here
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn for Latin has nothing to offer Thai or Arabic, so choose another typeface for each of those scripts that looks good beside it
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has no letters for Thai or Arabic, so choose another typeface for each of those scripts that looks good beside it
 
 </details>
 
@@ -294,7 +294,7 @@ Some languages are the example on another page:
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value chosen for English can cut off text in Arabic, Thai or Vietnamese
 * [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): the growth in space that translated text needs. The shortest labels tend to grow the most, so check buttons and tabs first
 * [Truncation](../../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit. Make it the last choice, because it hides words from the reader
-* [Variant](../../design-terms/design-systems/variant.md): one version of a component. Give Arabic a variant of its own only when the layout has to be truly different
+* [Variant](../../design-terms/design-systems/variant.md): one version of a component. Give a component a separate variant for Arabic only when its layout has to be truly different
 
 </details>
 
@@ -314,7 +314,7 @@ Some languages are the example on another page:
 
 <summary>To save your decisions: where do they go, so that others can use them? (3)</summary>
 
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write down what each language needs there, so that every product does not have to find it out again
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write down what each language needs there, so that every product team does not have to find it out again
 * [Design token](../../design-terms/design-token.md): saves one design decision, such as a line height, under one name. Keep the same name for every language, and let a theme change the value
 * [Theme](../../design-terms/theme.md): a set of styling decisions for one context, such as a language. A theme can give the same token another typeface or line height
 
