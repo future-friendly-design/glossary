@@ -77,7 +77,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <summary>To choose a value: how much space, and in which script? (2)</summary>
 
-* [Kerning](kerning.md): a change to the space between one pair of letters. In Figma, the Letter spacing field changes only that pair when the cursor is between the two letters
+* [Kerning](kerning.md): a change to the space between one pair of characters. In Figma, the Letter spacing field changes only that pair when the cursor is between the two characters
 * [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have letters that must not be pulled apart
 
 </details>

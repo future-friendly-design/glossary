@@ -39,7 +39,7 @@ Typography works with type, which is a set of ready-made shapes that can be used
 The other terms in this section are the pieces of typography, and what it aims for:
 
 * **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line that heights are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. A [glyph](../programming-terms/fonts/glyph.md) is the shape a font holds for a character. An [ascender](../design-terms/typography/ascender.md) is the part of a glyph that rises above the x-height, and a [descender](../design-terms/typography/descender.md) is the part that drops below the baseline.
-* **The space between letters.** [Kerning](../design-terms/typography/kerning.md) adjusts the space between one pair. [Tracking](../design-terms/typography/tracking.md) adjusts the space between all the letters of a piece of text by the same amount. [Letter spacing](../design-terms/typography/letter-spacing.md) is another name for it, used in Figma and in CSS, the code that styles web pages.
+* **The space between letters.** [Kerning](../design-terms/typography/kerning.md) adjusts the space between one pair of characters. [Tracking](../design-terms/typography/tracking.md) adjusts the space between all the characters of a piece of text by the same amount. [Letter spacing](../design-terms/typography/letter-spacing.md) is another name for it, used in Figma and in CSS, the code that styles web pages.
 * **The space between lines, and how long a line runs.** [Line height](../design-terms/typography/line-height.md) is how much space each line takes up, including the text. [Leading](../design-terms/typography/leading.md) is an older word for it. [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below the text in a text box. [Measure](../design-terms/typography/measure.md) is the length of a line.
 * **What all of it is for.** [Legibility](../design-terms/typography/legibility.md) is whether a reader can see and recognise [characters](../programming-terms/text-in-software/character.md), and tell one from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
 * **Styles a typeface can include.** [Small caps](../design-terms/typography/small-caps.md) and [figure styles](../design-terms/typography/figure-styles.md) are extra designs inside a typeface. A [script typeface](../design-terms/typography/script-typeface.md) is a whole typeface that looks like handwriting.
@@ -66,10 +66,10 @@ Two languages that share a script can need different values too. A line height t
 
 <summary>To choose the look of text: what are you choosing? (4)</summary>
 
-* [Font](../programming-terms/fonts/font.md): the file that holds the shapes. A new font can change how tall the letters are, how they are spaced and how the digits look
+* [Font](../programming-terms/fonts/font.md): the file that holds the shapes. A new font can change how tall the symbols are, how they are spaced and how the digits look
 * [Font weight](../programming-terms/fonts/font-weight.md): how thick the strokes are. Not every font has every weight, so check before you use one in a text style
 * [Script (typeface)](../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. It suits some brands, and it is less legible in labels and passwords
-* [Typeface](../programming-terms/fonts/typeface.md): the design that a set of letters shares. Choosing one is a part of typography, and it is the part that people notice most
+* [Typeface](../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Choosing one is a part of typography, and it is the part that people notice most
 
 </details>
 
@@ -77,12 +77,12 @@ Two languages that share a script can need different values too. A line height t
 
 <summary>To set the space around text: which setting do you need? (7)</summary>
 
-* [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of letters. Most kerning is already in the font
+* [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of characters. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
 * [Letter spacing](../design-terms/typography/letter-spacing.md): the name for tracking in Figma and CSS
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It often has to change when you add a language
 * [Measure](../design-terms/typography/measure.md): the length of a line. Lines that are too long make the next one hard to find
-* [Tracking](../design-terms/typography/tracking.md): a change to the space between all the letters of a text, by the same amount. In a script with connected letters, it can break the connections
+* [Tracking](../design-terms/typography/tracking.md): a change to the space between all the characters of a text, by the same amount. In a script with connected letters, it can break the connections
 * [Vertical trim](../design-terms/typography/vertical-trim.md): removes the extra space above and below the text, so that a label can look centred in a button
 
 </details>

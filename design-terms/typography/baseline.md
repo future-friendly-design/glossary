@@ -56,7 +56,7 @@ At the script level of the [design system](../design-system.md), the position of
 
 In horizontal text, whether [left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) or [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md), the baseline is where a [font](../../programming-terms/fonts/font.md)'s heights are measured from. Which heights a script has depends on the script. Latin has uppercase and lowercase letters, so it has a [cap height](cap-height.md) and an [x-height](x-height.md). [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) rest on a baseline too, but they have one case, so they have neither.<sup>5</sup> Arabic's [ascenders](ascender.md) and descenders also reach much further from the baseline than Latin's.<sup>6</sup> A shared baseline does not mean shared heights.
 
-That is why a new script changes more than the letters. [Line height](line-height.md), which has the older name [leading](leading.md), is usually measured from one baseline to the next.<sup>7</sup> When symbols reach further from the baseline, the line height may have to go up, and the buttons and rows that hold the text may need to grow.
+That is why a new script changes more than the symbols. [Line height](line-height.md), which has the older name [leading](leading.md), is usually measured from one baseline to the next.<sup>7</sup> When symbols reach further from the baseline, the line height may have to go up, and the buttons and rows that hold the text may need to grow.
 
 Some scripts line up on something else. Devanagari symbols hang from a top line, so a label that is centred or trimmed by its bottom baseline may not look right to a reader. Trimming means cutting off the empty space around the text, which is called [vertical trim](vertical-trim.md) in Figma and `text-box-trim` in CSS.<sup>8</sup> In vertical Japanese text, [tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md), symbols line up along the middle of a column.<sup>9</sup> In Japanese text, the step from line to line is usually measured between the centres of the [characters](../../programming-terms/text-in-software/character.md), not between baselines.<sup>10</sup>
 
@@ -89,7 +89,7 @@ Thinking about a multi-language design system, it's important to remember that t
 <summary>To line text up without a bottom baseline: what do you use instead? (3)</summary>
 
 * [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Text in these scripts may look wrong to a reader when it is centred or trimmed by the bottom baseline
-* [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. Most letters hang from it, so check that line as well as the bottom baseline
+* [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. Most symbols hang from it, so check that line as well as the bottom baseline
 * [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md): vertical Japanese text. The symbols line up along the middle of a column, not on a bottom baseline
 
 </details>
@@ -102,7 +102,7 @@ Thinking about a multi-language design system, it's important to remember that t
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers in a font file. They say how much room to leave above and below the baseline
 * [Cap height](cap-height.md): the distance from the baseline to the top of flat capital letters, such as H
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a g
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Its heights are measured from the baseline
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Its heights are measured from the baseline
 * [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English text. Turning the direction around does not move the line that heights are measured from
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew text. The heights are still measured from the baseline, and that does not mean that they are the same as in Latin
 * [x-height](x-height.md): the distance from the baseline to the top of short lowercase letters, such as x

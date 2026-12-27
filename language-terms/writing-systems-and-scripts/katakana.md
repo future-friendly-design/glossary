@@ -114,7 +114,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For katakana, it is カタカナ
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Japanese is missing there, people who use the language can propose it
-* [Language](../linguistics/language.md): katakana is used to write Japanese, and Ainu can be written with an extended set of its symbols
+* [Language](../linguistics/language.md): katakana is used to write Japanese, and Ainu can be written with an extended set of katakana symbols
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Japanese with Japanese text in katakana
 * [Orthography](orthography.md): the rules one language has for using a script. In Japanese, katakana can show that a word is a loanword, so do not change the script to fit a layout
 * [Writing system](writing-system.md): the symbols and rules for writing one language. The Japanese one mixes katakana with hiragana, Han characters and Latin

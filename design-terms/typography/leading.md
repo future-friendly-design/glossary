@@ -34,7 +34,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), leading is an older word for line height, which is the distance from one line of text to the next, usually measured from one baseline to the next.<sup>1</sup> A [baseline](baseline.md) is the invisible line that the letters of a line of text are lined up on.
+In [typography](../../terms/typography.md), leading is an older word for line height, which is the distance from one line of text to the next, usually measured from one baseline to the next.<sup>1</sup> A [baseline](baseline.md) is the invisible line that the symbols in a line of text are lined up on.
 
 The word is said like "bedding". It comes from metal type, when print shops put strips of lead between lines of type to add space.<sup>2</sup> Today, Figma and CSS, the code that styles web pages, say [line height](line-height.md). Adobe InDesign still says leading. So ask which of two measurements somebody means:
 
@@ -78,10 +78,10 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px fo
 
 <summary>To hand over a number: is it the whole step between lines, or only the extra space? (5)</summary>
 
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the height that a font sets aside for its letters. In the CSS meaning, leading is what is left of the line height after that height is taken away
-* [Baseline](baseline.md): the invisible line that letters are lined up on. In print, leading is usually the distance from one baseline to the next
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the height that a font sets aside for its symbols. In the CSS meaning, leading is what is left of the line height after that height is taken away
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. In print, leading is usually the distance from one baseline to the next
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese typesetting, the step between lines is usually measured from the centre of the frames around the characters, not from a baseline
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. If the number is leading in the CSS meaning, add the height that the font sets aside to get the line height
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. If the number is leading in the CSS meaning, add the height that the font sets aside to get the line height
 * [Line height](line-height.md): the name that Figma and CSS use for the whole step. Save the whole step under this name, so that nobody has to ask what you meant
 
 </details>
@@ -99,7 +99,7 @@ Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px fo
 
 <summary>To talk about space in text: which other words sound close? (2)</summary>
 
-* [Tracking](tracking.md): a change to the space between letters. Leading is about the space between lines
+* [Tracking](tracking.md): a change to the space between characters. Leading is about the space between lines
 * [Vertical trim](vertical-trim.md): removes the extra space above the first line and below the last one, and part of that is what CSS calls leading
 
 </details>

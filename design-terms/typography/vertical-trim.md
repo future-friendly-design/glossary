@@ -42,15 +42,15 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.<sup>1</sup> The [cap height](cap-height.md) is the height of the capital letters, and the [baseline](baseline.md) is the invisible line that letters are lined up on.
+In [typography](../../terms/typography.md), vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.<sup>1</sup> The [cap height](cap-height.md) is the height of the capital letters, and the [baseline](baseline.md) is the invisible line that symbols are lined up on.
 
-A text box is normally taller than the letters inside it, for two reasons. The [font](../../programming-terms/fonts/font.md), the file that holds the letter shapes, often sets aside more height than most [characters](../../programming-terms/text-in-software/character.md) need, to leave room for the few that reach higher or lower.<sup>2</sup> And [line height](line-height.md), the setting for how much room each line gets, adds space above and below the letters, which CSS calls [leading](leading.md). Both kinds of space can be trimmed.<sup>3</sup> The trim is taken from above the first line and below the last line of the text,<sup>4</sup> so the lines in between stay the same distance apart.
+A text box is normally taller than the symbols inside it, for two reasons. The [font](../../programming-terms/fonts/font.md), the file that holds the shapes of the symbols, often sets aside more height than most [characters](../../programming-terms/text-in-software/character.md) need, to leave room for the few that reach higher or lower.<sup>2</sup> And [line height](line-height.md), the setting for how much room each line gets, adds space above and below the symbols, which CSS calls [leading](leading.md). Both kinds of space can be trimmed.<sup>3</sup> The trim is taken from above the first line and below the last line of the text,<sup>4</sup> so the lines in between stay the same distance apart.
 
 ### Why it matters in design systems
 
-Vertical trim connects the letters in a [font](../../programming-terms/fonts/font.md) to the height of everything a team builds around text, such as a button or a table row. Pay the most attention to it when the font changes, and when a button shows its label to people in more than one [language](../../language-terms/linguistics/language.md).
+Vertical trim connects the symbols in a [font](../../programming-terms/fonts/font.md) to the height of everything a team builds around text, such as a button or a table row. Pay the most attention to it when the font changes, and when a button shows its label to people in more than one [language](../../language-terms/linguistics/language.md).
 
-Put a short label in a button with the same padding on every side, and it can still look a little too low or too high. Padding is measured from the edge of the text box, and that box includes space nobody can see. Vertical trim takes the space away,<sup>5</sup> so the [spacing](../design-tokens/spacing.md) is measured from the letters. But the button around the text can get shorter too,<sup>6</sup> so its padding has to be chosen again.
+Put a short label in a button with the same padding on every side, and it can still look a little too low or too high. Padding is measured from the edge of the text box, and that box includes space nobody can see. Vertical trim takes the space away,<sup>5</sup> so the [spacing](../design-tokens/spacing.md) is measured from the symbols. But the button around the text can get shorter too,<sup>6</sup> so its padding has to be chosen again.
 
 A trim cuts the box back to an edge, such as the top of the capitals. The font sets where that edge is, because the [cap height](cap-height.md) can be different in each typeface.<sup>7</sup> When the font changes, the trimmed box can get taller or shorter at the same font size, and the button changes with it.
 
@@ -72,7 +72,7 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 | --- | --- |
 | Choose the trim edges for each script, and test with real words. The capitals and the baseline suit text in a script with capital letters, when no accents rise above them. Where no edge fits, leave the text untrimmed. | Use the capitals and the baseline for every script. |
 | Look at the height of the whole component after you trim, because a button or a row around the text can get shorter.<sup>17</sup> | Trim the label and keep the old padding. |
-| Say in the component's notes that its text is trimmed. A padding [token](../design-token.md), a named design decision that tools and code share, leaves a different space above and below the letters when the layer is trimmed. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
+| Say in the component's notes that its text is trimmed. A padding [token](../design-token.md), a named design decision that tools and code share, usually leaves less space above and below the symbols when the layer is trimmed. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
 | Check that the layout still works without the trim. MDN says that `text-box-trim` has worked in the latest browsers since August 2026, and may not work in older ones (read on 26 December 2026).<sup>18</sup> | Rely on it for text that would not fit without it. |
 
 ### Common mistake
@@ -97,9 +97,9 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 <summary>To keep the spacing right in a button or a row: what else changes when you trim? (4)</summary>
 
 * [Component](../component.md): a button or a row can get shorter when its label is trimmed, so choose its padding again
-* [Design token](../design-token.md): a named design decision that tools and code share. The same padding token leaves a different space above and below the letters of a trimmed label than of an untrimmed one
+* [Design token](../design-token.md): a named design decision that tools and code share. The same padding token usually leaves less space above and below the symbols of a trimmed label than of an untrimmed one
 * [Handoff](../design-systems/handoff.md): when a design goes to the people who build it. Say which text layers are trimmed, because the code that Figma shows for them uses old names
-* [Spacing](../design-tokens/spacing.md): the empty space around the things in a container. After a trim, the padding is measured from the letters and not from the taller text box
+* [Spacing](../design-tokens/spacing.md): the empty space around the things in a container. After a trim, the padding is measured from the symbols and not from the taller text box
 
 </details>
 
@@ -107,12 +107,12 @@ In Figma, the setting is called Vertical trim, and it is turned on for a text la
 
 <summary>To choose the edges: where should the box end? (7)</summary>
 
-* [Baseline](baseline.md): the invisible line that letters are lined up on. It is a common bottom edge, and descenders hang below it
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. It is a common bottom edge, and descenders hang below it
 * [Cap height](cap-height.md): the height of the capital letters. It is a common top edge, and it can be different in each typeface
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. A few characters reach higher or lower than the rest, and fonts often keep room for them. A trim can remove that room
 * [Descender](descender.md): the part of a letter that drops below the baseline, such as the tail of a p. It hangs out of a box that is trimmed at the baseline
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. The font decides where each edge is, so a trimmed box can get taller or shorter when the font changes
-* [Leading](leading.md): in CSS, the extra space that line height adds above and below the letters. A trim takes it off above the first line and below the last
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. The font decides where each edge is, so a trimmed box can get taller or shorter when the font changes
+* [Leading](leading.md): in CSS, the extra space that line height adds above and below the symbols. A trim takes it off above the first line and below the last
 * [Line height](line-height.md): how much space each line takes up. A trim does not change the distance between the lines in a paragraph
 
 </details>

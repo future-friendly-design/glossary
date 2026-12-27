@@ -64,7 +64,7 @@ Il1 S5 esa eco 0Oc
 turn tum
 ```
 
-The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line sets groups that are easy to misread the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum".
+The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line sets easily misread groups the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum".
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 
@@ -87,7 +87,7 @@ A test string for another script has to be written with somebody who reads that 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand picks a typeface that looks like handwriting, labels and form fields need a second one
 * [Design system](../design-system.md): may need one typeface for headings and a clearer one for buttons, form fields and other functional text
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is usually less legible, so keep it away from labels and passwords
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. It decides whether l, I and 1 look alike
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. It decides whether l, I and 1 look alike
 * [x-height](x-height.md): the height of the lowercase letters. At small sizes, it matters more for legibility than the height of the capitals
 
 </details>

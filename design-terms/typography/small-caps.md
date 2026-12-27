@@ -74,7 +74,7 @@ Each of these uses the same font, one that holds real small caps.
 | Do | Don't |
 | --- | --- |
 | Check that the font holds small caps before you design with them. In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>21</sup> so a font without small caps shows ordinary letters and the gap is easy to see. | Use the small caps button of a word processor. A style guide for typography, Butterick's Practical Typography, says never to, because it makes imitations, even when the font has real small caps.<sup>22</sup> |
-| Give small caps a text [style](../design-systems/style.md) of their own, with extra [tracking](tracking.md), an even change to the space between letters. The same guide treats them like text in all capitals<sup>23</sup> and suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>24</sup> | Reuse the spacing of the text around them. |
+| Give small caps a text [style](../design-systems/style.md) of their own, with extra [tracking](tracking.md), an even change to the space between characters. The same guide treats them like text in all capitals<sup>23</sup> and suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>24</sup> | Reuse the spacing of the text around them. |
 | Ask for `smcp` and `c2sc` by name when somebody makes a smaller copy of a font file, which is called [font subsetting](../../programming-terms/fonts/font-subsetting.md). | Expect the tool to keep them. One widely used tool keeps a short list of features unless told otherwise, and these two are not on it.<sup>25</sup> |
 
 ### Common mistake
@@ -100,7 +100,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 <summary>To use real small caps: does the font hold them? (6)</summary>
 
 * [Faux bold](../../programming-terms/fonts/faux-bold.md): bold that software imitates when there is no bold font. Browsers usually imitate small caps too, when the font holds none
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. Not every font has small caps, so check before you design with them
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Not every font has small caps, so check before you design with them
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the small caps, so ask for `smcp` and `c2sc` by name
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Real small caps are glyphs of their own, not capitals made smaller
 * [OpenType](../../programming-terms/fonts/opentype.md): the font file format that offers small caps through named features
@@ -130,7 +130,7 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 * [Design system](../design-system.md): when it changes to a font with no small caps, a browser usually imitates them, and that is easy to miss
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
 * [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Give small caps a text style of their own
-* [Tracking](tracking.md): an even change to the space between letters. Give small caps more space than the text around them
+* [Tracking](tracking.md): an even change to the space between characters. Give small caps more tracking than the text around them
 
 </details>
 

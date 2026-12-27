@@ -75,14 +75,14 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 * [Font](../../programming-terms/fonts/font.md): keeps room for its ascenders, and often for a few characters that reach further. That empty room can make a label look off-centre in a button
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, ascenders can touch the descenders in the line above
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has taller ascenders, check each text style again
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. Some typefaces have taller ascenders than others, so the old line height can be too tight
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Some typefaces have taller ascenders than others, so the old line height can be too tight
 * [Vertical trim](vertical-trim.md): cuts off the empty room above the text. Ascenders that are taller than the capitals stick out of a box that is trimmed to the cap height
 
 </details>
 
 <details>
 
-<summary>To add a language in another script: how far up do its letters reach? (4)</summary>
+<summary>To add a language in another script: how far up do its symbols reach? (4)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its ascenders tend to reach further from the baseline than Latin ones, so a line height that works for English can be too tight
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): lowercase letters such as b, d and h have ascenders. Do not take their height as the limit for other scripts

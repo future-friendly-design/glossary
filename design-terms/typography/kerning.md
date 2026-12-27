@@ -40,7 +40,7 @@ In [typography](../../terms/typography.md), kerning is the adjustment of the spa
 
 For example, look at the word "To" in large type. Without kerning, the pair tends to look gappy and loose.<sup>3</sup> With it, the "o" moves closer to the "T".<sup>4</sup>
 
-Kerning is not [tracking](tracking.md), which changes the space between all the letters by one amount.<sup>5</sup> Tracking is a setting that somebody chooses. Most kerning is already in the font:
+Kerning is not [tracking](tracking.md), which changes the space between all the characters by one amount.<sup>5</sup> Tracking is a setting that somebody chooses. Most kerning is already in the font:
 
 | Who | What they do |
 | --- | --- |
@@ -70,7 +70,7 @@ So a team chooses the kerning of its [design system](../design-system.md) when i
 
 ### Common mistake
 
-**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>20</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, Letter spacing, does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two letters and then change the letter spacing.<sup>21</sup>
+**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>20</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, Letter spacing, does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two characters and then change the letter spacing.<sup>21</sup>
 
 ***
 
@@ -85,11 +85,11 @@ So a team chooses the kerning of its [design system](../design-system.md) when i
 <summary>To choose or change a font: does its kerning come with it? (6)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. A new brand typeface has its own kerning, so look at the largest headlines again
-* [Design system](../design-system.md): choosing its fonts also chooses the kerning, because the kerning is stored in them
+* [Design system](../design-system.md): a team that chooses its fonts also chooses the kerning, because the kerning is stored in them
 * [Design token](../design-token.md): a named design decision that tools and code share. No token can add kerning to a font that has none
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. It brings its own kerning, so the gaps can look different
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the letters. It also holds the kerning pairs, if somebody added them
-* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of letters shares. The gaps between letters are part of how it looks, so compare the gaps before you choose a typeface
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. It also holds the kerning pairs, if somebody added them
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. The gaps between the symbols are part of how it looks, so compare the gaps before you choose a typeface
 
 </details>
 
@@ -98,7 +98,7 @@ So a team chooses the kerning of its [design system](../design-system.md) when i
 <summary>To add a language: is there kerning for its script? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): fonts can hold kerning for Arabic. Look at real Arabic words, because good kerning in Latin letters says nothing about them
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): fonts can use kerning to set the distance between a base letter and the parts before or after it
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): fonts can use kerning to set the distance between a base symbol and the parts before or after it
 * [Language](../../language-terms/linguistics/language.md): text in a new language may be shown in another font, with other kerning
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters stand apart, so an uneven gap in a pair such as To is easy to see
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check the kerning in each script that the product supports
@@ -121,10 +121,10 @@ So a team chooses the kerning of its [design system](../design-system.md) when i
 
 <details>
 
-<summary>To fix the space between letters: one pair, or all of them? (2)</summary>
+<summary>To fix the space between characters: one pair, or all of them? (2)</summary>
 
-* [Letter spacing](letter-spacing.md): the field in Figma that also does kerning, when the cursor is between two letters
-* [Tracking](tracking.md): a change to the space between all the letters, by the same amount. It cannot fix one uneven pair without changing the others
+* [Letter spacing](letter-spacing.md): the field in Figma that also does kerning, when the cursor is between two characters
+* [Tracking](tracking.md): a change to the space between all the characters, by the same amount. It cannot fix one uneven pair without changing the others
 
 </details>
 
