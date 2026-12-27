@@ -14,8 +14,9 @@ related:
   - font-coverage
   - font-subsetting
   - font
+child_of: font
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -76,16 +77,80 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 ***
 
+## References
+
+**Parent:** [Font](font.md)
+
+**Also called:**
+
+* Font stack: the ordered list of fonts, with the main one first, as in [MDN's guide to styling text](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals). Every font after the first one is a fallback
+* Font fallback: what software does when it moves on to another font, as in the [CSS specification for fonts](https://www.w3.org/TR/css-fonts-3/)
+
 ### Related terms and mentions
 
-[Ascent and descent](ascent-and-descent.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Character](../text-in-software/character.md) · [Design system](../../design-terms/design-system.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Line height](../../design-terms/typography/line-height.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [x-height](../../design-terms/typography/x-height.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To choose the fallback yourself: what goes in the list? (7)</summary>
+
+* [CSS](../css.md): the code that styles web pages. A developer lists the fonts there in order, so hand over the order as well as the names
+* [Design system](../../design-terms/design-system.md): can name a list of fonts instead of one font, so the device rarely has to choose for you
+* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): if none of the fonts in your list covers it, each device looks for a font of its own, or shows empty boxes
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Add the families for the scripts you support, after your main font
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Put a font in the list for each script you support
+* [SIL fonts](sil.md): free fonts from SIL Global. One of them may be the better fallback when readers use forms of a symbol that other fonts do not have
+* [Typeface](typeface.md): the design that a font carries. Compare the design of the fallback with the design of your main font, in one line of mixed text
+
+</details>
+
+<details>
+
+<summary>To find out why one word looks different: did a fallback step in? (7)</summary>
+
+* [Character](../text-in-software/character.md): software chooses a font for each character, so one word can be shown in two fonts
+* [Faux bold](faux-bold.md): bold that software imitates. The fallback may have no bold, so the same style can be real bold in one script and imitated in another
+* [Font coverage](font-coverage.md): the characters a font has shapes for. A fallback steps in where the coverage of your main font stops
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. A symbol that was left out of the copy is shown in a fallback, although the full font has it
+* [Glyph](glyph.md): the shape a font holds for a character. When the main font has none for a character, software looks in the next font
+* [OpenType features](opentype-features.md): named instructions in a font file. The fallback may not have the feature you switched on, such as digits that line up, and nothing warns you
+* [Tofu](tofu.md): the empty box people see when no fallback has a shape for the character
+
+</details>
+
+<details>
+
+<summary>To keep the layout steady: what can change when a fallback steps in? (6)</summary>
+
+* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The fallback has two numbers of its own, so the text can jump
+* [Font weight](font-weight.md): how thick the strokes are. The fallback can look heavier or lighter than the main font, so compare them in one line
+* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two letters. Most kerning is stored in the font, so the gaps can look different in the fallback
+* [Language](../../language-terms/linguistics/language.md): a button that fits its label in one language may not fit it in another, when that label is shown in the fallback
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Lines can sit further apart where part of the text is in a fallback
+* [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. If it is different in the fallback, that text looks like another size
+
+</details>
+
+<details>
+
+<summary>Backlinks: 42 pages that link to Fallback font</summary>
+
+**Font terms (11):** [Ascent and descent](ascent-and-descent.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
+
+**Writing systems & script terms (25):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (2):** [Autonym](../../language-terms/linguistics/autonym.md) · [Language](../../language-terms/linguistics/language.md)
+
+**Typography (3):** [Kerning](../../design-terms/typography/kerning.md) · [Line height](../../design-terms/typography/line-height.md) · [x-height](../../design-terms/typography/x-height.md)
+
+**Programming Terms (1):** [CSS](../css.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-family (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family)
 * Foundations: [CSS Fonts Module Level 3 (W3C)](https://www.w3.org/TR/css-fonts-3/)
 
-### Sources
+## Cited sources
 
 1. "If no matching face exists or the matched face does not contain a glyph for the character to be rendered, the next family name is selected and the previous three steps repeated" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 2. "A font provides a resource containing the visual representation of characters" "At the simplest level it contains information that maps character codes to shapes (called glyphs) that represent these characters" - CSS Fonts Module Level 3, W3C Recommendation, section 1 [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)

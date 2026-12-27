@@ -126,8 +126,8 @@ To try this in your own system, start here.
 
 <summary>To name it: will people understand the name, and will it stay true? (3)</summary>
 
-* [Design system](../design-system.md): its team can share these tokens with people in other jobs, such as product and marketing, and a short list is easier to choose from
-* [Design token](../design-token.md): a design decision with a name. A name for the intended use can stay true when the value changes, and `purple-button` cannot
+* [Design system](../design-system.md): its team can share these tokens with people in other jobs, such as product and marketing, so the names have to fit the way those people work
+* [Design token](../design-token.md): a design decision with a name. A name for the intended use can stay true when the button turns green, and `purple-button` cannot
 * [Token name](token-name.md): how people and code ask for a token. A name that only its writer understands sends other people to a different token, so ask the people who will use it, such as marketing
 
 </details>
@@ -146,11 +146,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Decision token</summary>
+<summary>Backlinks: 22 pages that link to Decision token</summary>
 
 **Design tokens (18):** [Alias token](alias-token.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Design token](../design-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Option token](option-token.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Token description](token-description.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
 
-**Design systems (5):** [Accessibility](../design-systems/accessibility.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md)
+**Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Theme](../theme.md)
 
 </details>
 

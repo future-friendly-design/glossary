@@ -18,8 +18,10 @@ related:
   - faux-bold
   - typeface
   - variable-font
+  - font
+child_of: font
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -76,16 +78,69 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 ***
 
+## References
+
+**Parent:** [Font](font.md)
+
+**Also called:**
+
+* Fake, pseudo or synthesized: other words for "faux" in [Google Fonts Knowledge](https://fonts.google.com/knowledge/glossary/faux_fake_pseudo_synthesized)
+* Synthetic oblique: the name in the [CSS specification for fonts](https://www.w3.org/TR/css-fonts-4/). Oblique means that the regular shapes are sloped, and not drawn again
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To find out whether an italic is real: where do you look? (4)</summary>
+
+* [Faux bold](faux-bold.md): the same kind of imitation for bold, made by thickening the regular shapes. Check both, because bold and italic are usually separate font files
+* [Font](font.md): the file that holds the shapes. A real italic is usually a file of its own, so look at the list of files and not at the preview
+* [Typeface](typeface.md): the design that a font carries. Some families have a real italic, some have a drawn slant, and some have neither
+* [Variable font](variable-font.md): one file that holds a range of styles. It can have an axis for italic or for slant, so check for one before you call its italic faux
+
+</details>
+
+<details>
+
+<summary>To add a language: what happens to italic there? (7)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font for several scripts sometimes leaves Arabic out of its italic, so Arabic text may be slanted by the software
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their fonts almost never have an italic, so slanted text there was almost always made by the software
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): many of its italic letters have other shapes than the upright ones, so slanting the upright letters gives the wrong shapes for those
+* [Language](../../language-terms/linguistics/language.md): italic can mark a title or stress in English. Ask people who read the other language how they mark those
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a real italic for it usually has shapes of its own, so it is a better choice than letters that software slants
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have no tradition of italic
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In Chinese, Japanese and Korean, slanting the symbols can make text harder to read
+
+</details>
+
+<details>
+
+<summary>To set a rule for the system: what should happen when there is no italic? (4)</summary>
+
+* [CSS](../css.md): the code that styles web pages. `font-synthesis-style: none` keeps text upright when there is no italic, and you can set it for one language only
+* [Design system](../../design-terms/design-system.md): where you switch faux italic off, decide on another way to show emphasis, or the emphasis is lost
+* [Design token](../../design-terms/design-token.md): a design decision with a name. One named emphasis can keep its name, and have another value for each script
+* [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Mark the meaning in the text, and not only the slant, so each language can show it in its own way
+
+</details>
+
+<details>
+
+<summary>Backlinks: 4 pages that link to Faux italic</summary>
+
+**Font terms (3):** [Faux bold](faux-bold.md) · [Font](font.md) · [Typeface](typeface.md)
+
+**Design tokens (1):** [Emphasis](../../design-terms/design-tokens/emphasis.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-style (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-style)
 * Foundations: [Using b and i elements (W3C Internationalization)](https://www.w3.org/International/questions/qa-b-and-i-tags)
 
-### Sources
+## Cited sources
 
 1. "If no italic or oblique face is available, oblique faces can be synthesized by rendering non-obliqued faces with an artificial obliquing operation" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
 2. "Synthetic font faces are a fallback strategy to provide an approximation to the requested font when a font family lacks a suitable face" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)

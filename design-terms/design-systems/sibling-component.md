@@ -130,9 +130,9 @@ It is a choice, not a rule. If one component with all its versions works for you
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Sibling component</summary>
+<summary>Backlinks: 7 pages that link to Sibling component</summary>
 
-**Design systems (7):** [Child component](child-component.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Variant](variant.md) · [Variation](variation.md)
+**Design systems (6):** [Child component](child-component.md) · [Component](../component.md) · [Component library](component-library.md) · [Handoff](handoff.md) · [Variant](variant.md) · [Variation](variation.md)
 
 **Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
 

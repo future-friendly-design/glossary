@@ -117,19 +117,17 @@ To try this in your own file, start here.
 * [Mode](mode.md): one of the sets of values you can switch between. It belongs to one collection. Switch a frame to it, and only variables from that collection change there
 * [Theme](../theme.md): the styling decisions for one context, such as dark mode. The colours that change with it can share a collection, away from sizes that do not
 * [Theme dimension](../design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. With a collection for each switch, you do not need a mode for every mix
-* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. Its name can be a value in a collection for languages, because one typeface may not have the symbols for all of them
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. Its name can be a value in a collection for languages, because each typeface is drawn for some scripts and not for others
 
 </details>
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Variable collection</summary>
+<summary>Backlinks: 10 pages that link to Variable collection</summary>
 
-**Design systems (7):** [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md)
+**Design systems (5):** [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md)
 
 **Design tokens (5):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Option token](../design-tokens/option-token.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token group](../design-tokens/token-group.md)
-
-**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 
 </details>
 

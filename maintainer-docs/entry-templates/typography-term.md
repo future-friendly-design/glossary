@@ -27,7 +27,7 @@ Ascender needs only Definition, "Why it matters in design systems" and the refer
 
 - **Definition:** opens with "In typography, X is ...", with typography linked. That sentence also links any word in it that the next sentence explains, as `glyph` is on Ascender. The shared opening is on purpose: it names the parent term.
 - Use the technically accurate word, and explain it at once. An ascender is part of a glyph, not of a letter. The matching measurement for the whole font is the ascent.
-- Put the clearest example straight after the definition, as `bold` is on Ascender, and leave out an Example section that would repeat it.
+- Put the clearest example straight after the definition, as `bold` is on Ascender, and leave out an Example section that would repeat it. Further down, it came too late for readers.
 - **Why it matters in design systems:** see [every-page.md](every-page.md#why-it-matters-in-design-systems). Think of it as the systems map of the term, and always say it positively. Sam, about Line height: "if we were drawing a systems map of all the parts of a design system with a visible connection to light height, did we do a good job of calling that out here?" Check readability, accessibility, languages, scripts, typeface and font, components, tokens and themes, and keep the ones that apply. What breaks goes under Common mistake: "Text that is cut off isn't why it matters in design systems, its a common mistake" (Sam, 2026-12-26).
 - **Script has two meanings here.** The first time a page uses the word, say which one: a set of symbols used for writing, or a handwriting style of typeface.
 - **Material Design:** use Material 3, and not Material 2. Sam found the Material 2 page on a draft outdated.
@@ -36,7 +36,7 @@ Ascender needs only Definition, "Why it matters in design systems" and the refer
 
 ## "Do and don't", not "In practice"
 
-Line height, published on 2026-12-26, uses "Do and don't": a table with one piece of guidance in each row. The other pages follow it as they are reworked. To list the ones that still have the older section: `git grep -l "^### In practice" -- design-terms/typography`.
+Line height, published on 2026-12-26, uses "Do and don't": a table with one piece of guidance in each row. So does every other typography page that gives guidance.
 Sam, before the two were tested: "I'm fine with do and don't if they performed better on agent tests."
 Ten small AI readers, five for each form, found 11.4 of 12 points on average in the table and 10.8 in the bullets, and neither group said anything wrong.
 The gap is small, and the person counting knew which answer was which, so it is a hint and not proof.
@@ -54,8 +54,7 @@ Sam, about Line height: "So the ways I do things today based on the ADRs you've 
 | | |
 | --- | --- |
 | State | Still changing. The opening, and what "Why it matters" holds, are settled |
-| Last changed | 2026-12-26: "Why it matters" follows every-page.md, and short bullets are gone from it, because they lost the links between the parts. Earlier the same day: the References layout, Line height as the page to copy, and a table in "Why it matters" when a term has many connections. Earlier the same day: "Do and don't" was chosen, and Line height has the approach section. Earlier the same day: "Why it matters" no longer starts from a problem, because Sam said that a problem is a common mistake. Earlier the same day: "In typography, ...", the example at the top, and short bullets, because the example came too late and the text was hard to get into |
-| In the current shape | Line height, for the whole page |
-| Older shape | To list the pages with the older part below the `***`: `git grep -L "^## References" -- 'design-terms/typography/*.md' ':!*README.md'` |
+| Last changed | 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
+| In the current shape | All 17 pages, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md). Letter spacing is a [pointer](short-pages.md#a-pointer) |
 | Open | Whether every typography page with a matching decision record gets "Future friendly approach to ...". Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |

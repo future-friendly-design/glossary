@@ -53,7 +53,7 @@ Somebody on a team might say, "The language picker is already built, so adding J
 
 It's true that `日本語` is only one word in that list, and an autonym stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the name also brings the writing of its language into the picker.
 
-The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Those symbols decide whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
+The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Somebody then has to check whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
 
 The language of the name is just as important as its script. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code, tells software which language the name is in, so that it can be shown and read aloud correctly.<sup>9</sup> The rules for sorting the list are called [collation](../../programming-terms/internationalization-and-localization/collation.md), and there is no simple answer for a list in many languages.<sup>10</sup>
 
@@ -61,7 +61,7 @@ When the font, the layout and the language tag all fit the name, somebody who ca
 
 #### Examples
 
-A website in Finnish adds Japanese. If the picker says `japani`,<sup>11</sup> a Japanese reader has to know the Finnish word. With `日本語`, they only have to know their own language. But a font chosen for Finnish may not have these symbols, and Japanese needs more height than Latin text,<sup>12</sup> so the rows may have to grow.
+A website in Finnish adds Japanese. If the picker says `japani`,<sup>11</sup> a Japanese reader has to know the Finnish word. With `日本語`, they only have to know their own language. But a font chosen for Finnish may not have these symbols, and Japanese text needs more height than Latin text,<sup>12</sup> so the rows may have to grow.
 
 Then the website adds German and Czech. `Deutsch` uses letters the font already has, so little changes except its language tag and its place in the list. `čeština` is in Latin letters too, but some Latin fonts do not have its accented letters.<sup>13</sup>
 
@@ -71,7 +71,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 | --- | --- |
 | In a language picker, show the autonym together with the name in the language of the page, which is its [exonym](exonym.md): `日本語 (Japanese)`. The W3C, which writes standards for the web, says that the exonym is not always necessary or desirable.<sup>14</sup> The option for the page's own language needs only its autonym. | Show only the exonym, such as "French" for `français`.<sup>15</sup> Somebody who cannot read the page may not find their language. |
 | Translate only the exonym: `日本語 (Japanese)` on an English page becomes `日本語 (japani)` on a Finnish one. | Translate the autonym, or leave every exonym in English.<sup>16</sup> |
-| Give each autonym, but not the exonym beside it, its own language tag in the code, and set the direction of autonyms in Arabic or Hebrew.<sup>17</sup> At Level AA, WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires that software can tell the language of each phrase, with exceptions such as proper names.<sup>18</sup> The W3C page that explains this rule uses a list of language names as an example.<sup>19</sup> Test the picker with a screen reader, software that reads the page aloud, because it may read the autonyms in a list of links as if they were in the language of the page.<sup>20</sup> | Let the autonyms take the language tag of the page. |
+| Give each autonym, but not the exonym beside it, its own language tag in the code, and set the direction of autonyms in a script that runs right to left, such as Arabic or Hebrew.<sup>17</sup> At Level AA, WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires that software can tell the language of each phrase, with exceptions such as proper names.<sup>18</sup> The W3C page that explains this rule uses a list of language names as an example.<sup>19</sup> Test the picker with a screen reader, software that reads the page aloud, because it may read the autonyms in a list of links as if they were in the language of the page.<sup>20</sup> | Let the autonyms take the language tag of the page. |
 | Choose a fallback font for each script that the autonyms use. | Check the autonyms only on your own device, which may have fonts that a reader's device does not. |
 | Ask speakers of the language when CLDR, the shared language data, has no autonym for it. | Guess the autonym, or leave the language out. |
 | Mark the picker with a picture, such as a globe, and each language in it with its autonym. | Use a flag for a language. A flag stands for a country, and many countries share a language or have more than one.<sup>21</sup> Or expect everyone to understand the words "Select language".<sup>22</sup> |
@@ -105,7 +105,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 <summary>To show every name on the screen: does a font have all the shapes? (5)</summary>
 
-* [Devanagari script](../writing-systems-and-scripts/devanagari.md): the script used to write Hindi, called `देवनागरी` in Hindi. A font made only for Latin cannot show this name
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): a script used to write Hindi and other languages, called `देवनागरी` in Hindi. A font made only for Latin cannot show this name
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the first one has no shape for a symbol. Choose one for each script in the picker, or the device chooses for you
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A picker can show many scripts in one small menu, so check every name in it and not only the text of the page
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. When a language is offered in two scripts, add the script's own name to each option, written in that script
@@ -126,17 +126,15 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 <details>
 
-<summary>Backlinks: 43 pages that link to Autonym</summary>
+<summary>Backlinks: 39 pages that link to Autonym</summary>
 
 **Language & linguistic terms (9):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Exonym](exonym.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Macrolanguage](macrolanguage.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 **Writing systems & script terms (24):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Armenian script](../writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../writing-systems-and-scripts/georgian-script.md) · [Greek script](../writing-systems-and-scripts/greek-script.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Hangul script](../writing-systems-and-scripts/hangul.md) · [Hebrew script](../writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../writing-systems-and-scripts/hiragana.md) · [Katakana script](../writing-systems-and-scripts/katakana.md) · [Latin script](../writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../writing-systems-and-scripts/tamil-script.md) · [Thai script](../writing-systems-and-scripts/thai-script.md) · [Tibetan script](../writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
 
-**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+**Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
 
-**Font terms (3):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Tofu](../../programming-terms/fonts/tofu.md)
-
-**Internationalization & localization terms (4):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+**Internationalization & localization terms (5):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
 
 </details>
 

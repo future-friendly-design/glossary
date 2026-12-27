@@ -89,15 +89,9 @@ For a [design system](../../design-terms/design-system.md) the payoff is knowing
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Syllabary</summary>
+<summary>Backlinks: 12 pages that link to Syllabary</summary>
 
 **Writing systems & script terms (12):** [Abugida](abugida.md) · [Alphabet](alphabet.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Ethiopic script](ethiopic-script.md) · [Featural script](featural-alphabet.md) · [Hangul script](hangul.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Script](script.md) · [Symbol](symbol.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
-
-**Font terms (1):** [Font coverage](../../programming-terms/fonts/font-coverage.md)
-
-**Internationalization & localization terms (1):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
 
 </details>
 

@@ -20,8 +20,9 @@ related:
   - surrogate-pair
   - utf-16
   - unicode
+child_of: unicode
 status: voice-passed
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -53,15 +54,53 @@ The letter `A` lives in the BMP, while most emoji live in supplementary planes.
 
 ***
 
+## References
+
+**Parent:** [Unicode](unicode.md)
+
+**Also called:**
+
+* BMP: the short form of Basic Multilingual Plane, also in the [Unicode glossary](https://www.unicode.org/glossary/#BMP)
+
 ### Related terms and mentions
 
-[Character](character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Language](../../language-terms/linguistics/language.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To find out why only some text breaks: what is outside the first plane? (4)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. Most of the ones people use every day are in the first plane, so a problem with the others can stay hidden until somebody types an emoji
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. Some of its characters are in another plane, so test with more than the common ones
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Fulani can be written in Adlam, a script outside the first plane, so a problem that English never shows can reach every word
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Many historic ones and some in use today are outside the first plane, so look up yours before you test
+
+</details>
+
+<details>
+
+<summary>To explain a count of two: how is the character stored? (4)</summary>
+
+* [Code point](code-point.md): the number Unicode gives a character. When it has five or six digits after `U+`, the character is outside the first plane
+* [Code unit](code-unit.md): the smallest piece of storage an encoding uses. In UTF-16, a character in the first plane takes one, and any other takes two
+* [Surrogate pair](surrogate-pair.md): the two slots that UTF-16 uses for a character outside the first plane. Code that cuts text can split them, and then a reader can see `�`
+* [UTF-16](utf-16.md): an encoding that JavaScript uses inside. This is where an emoji gets a length of two, so do not use that number as a limit
+
+</details>
+
+<details>
+
+<summary>Backlinks: 3 pages that link to Plane / Basic Multilingual Plane</summary>
+
+**Text encoding & character terms (2):** [Surrogate pair](surrogate-pair.md) · [UTF-16](utf-16.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Plane (Unicode Glossary)](https://www.unicode.org/glossary/#plane)
 
-### Sources
+## Cited sources
 
 1. "A range of 65,536 (10000\_16) contiguous Unicode code points, where the first code point is an integer multiple of 65,536" - Unicode Glossary: Plane [https://www.unicode.org/glossary/#plane](https://www.unicode.org/glossary/#plane)
 2. "By far the majority of all Unicode characters for almost all textual data can be found in the BMP" - The Unicode Standard, Version 18.0, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)

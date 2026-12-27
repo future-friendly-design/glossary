@@ -100,11 +100,9 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Cap height</summary>
+<summary>Backlinks: 6 pages that link to Cap height</summary>
 
 **Typography (5):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Figure styles](figure-styles.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
-
-**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

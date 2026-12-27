@@ -116,17 +116,13 @@ Treating captions as sign language access. Some deaf people who sign do not read
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Sign language</summary>
+<summary>Backlinks: 7 pages that link to Sign language</summary>
 
 **Language & linguistic terms (5):** [Endangered language](endangered-language.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md)
 
-**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+**Design systems (1):** [Accessibility](../../design-terms/design-systems/accessibility.md)
 
-**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
-
-**Internationalization & localization terms (3):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
-
-**Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
+**Internationalization & localization terms (1):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md)
 
 </details>
 

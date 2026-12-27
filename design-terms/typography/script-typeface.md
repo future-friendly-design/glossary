@@ -118,15 +118,13 @@ So the choice may not carry over. For each new script, a team asks a designer wh
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Script (typeface)</summary>
+<summary>Backlinks: 5 pages that link to Script (typeface)</summary>
 
 **Typography (2):** [Legibility](legibility.md) · [Line height](line-height.md)
 
 **Writing systems & script terms (1):** [Script](../../language-terms/writing-systems-and-scripts/script.md)
 
-**Font terms (4):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

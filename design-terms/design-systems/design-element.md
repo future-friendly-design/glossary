@@ -96,7 +96,7 @@ Try it with one component of your own. Write down every element you can find, al
 * [Component property](component-property.md): a choice people can make on a component, such as its size. A design property, such as a background colour, belongs to one element
 * [Design token](../design-token.md): a design decision written down with a name. A token for round corners works on a container and not on text
 * [Font](../../programming-terms/fonts/font.md): a file that holds the shapes software uses to show text. In a design file, you set it on the text. In code, it is often set on the container, and the text gets it from there
-* [Line height](../typography/line-height.md): how much space each line of text takes up. It belongs to the text as well, so an icon or an empty container has none in a design file
+* [Line height](../typography/line-height.md): how much space each line of text takes up. In a design file, it is a setting of the text, so an icon or an empty container has none
 * [Wrapper](wrapper.md): a container that is there only for spacing and alignment, so it usually has no background or border
 
 </details>
@@ -113,13 +113,11 @@ Try it with one component of your own. Write down every element you can find, al
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Design element</summary>
+<summary>Backlinks: 6 pages that link to Design element</summary>
 
-**Design systems (5):** [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component property](component-property.md) · [Parent component](parent-component.md) · [Wrapper](wrapper.md)
+**Design systems (4):** [Component anatomy](component-anatomy.md) · [Component property](component-property.md) · [Parent component](parent-component.md) · [Wrapper](wrapper.md)
 
 **Writing systems & script terms (2):** [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)
-
-**Font terms (1):** [Font](../../programming-terms/fonts/font.md)
 
 </details>
 

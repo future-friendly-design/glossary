@@ -109,7 +109,7 @@ A test question is a problem someone really has, in the words they would use.
 | Text shaping & layout | "The letters are all there, but the word looks broken. Why?" | Proposed |
 | Text encoding & characters | "People's names show up as question marks. Why?" | Proposed |
 | Internationalization & localization | "We are launching in a second country. What needs to be ready before translation starts?" | Proposed |
-| Design tokens | "We are adding a second brand. Which tokens change, and which stay the same?" | Proposed |
+| Design tokens | "We are adding a second brand. Which tokens change, and which stay the same?" | In use |
 | Design systems | "Should this be a new component or a variant?" | Proposed |
 | Systems thinking | "We changed one component and something else broke. How do we see that coming?" | Proposed |
 

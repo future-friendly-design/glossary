@@ -108,17 +108,13 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Descender</summary>
+<summary>Backlinks: 14 pages that link to Descender</summary>
 
 **Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Figure styles](figure-styles.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (5):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Vertical text](../../terms/vertical-text.md)
 
-**Design systems (1):** [Design system](../design-system.md)
-
-**Font terms (4):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
+**Font terms (1):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

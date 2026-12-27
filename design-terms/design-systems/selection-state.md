@@ -128,9 +128,9 @@ One word, such as `selected`, can work for all of these too. If that suits your 
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Selection state</summary>
+<summary>Backlinks: 6 pages that link to Selection state</summary>
 
-**Design systems (7):** [Accessibility](accessibility.md) · [Child component](child-component.md) · [Component](../component.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Interaction state](interaction-state.md) · [Validation state](validation-state.md)
+**Design systems (6):** [Accessibility](accessibility.md) · [Child component](child-component.md) · [Component](../component.md) · [Condition](condition.md) · [Interaction state](interaction-state.md) · [Validation state](validation-state.md)
 
 </details>
 

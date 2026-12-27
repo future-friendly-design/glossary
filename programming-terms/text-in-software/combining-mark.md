@@ -20,8 +20,9 @@ related:
   - spacing-combining-mark
   - enclosing-mark
   - unicode
+child_of: mark
 status: voice-passed
-updated: 2026-06-25T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -53,15 +54,55 @@ The point that matters for software: the same accented letter can be stored eith
 
 ***
 
+## References
+
+**Parent:** [Mark](../../language-terms/writing-systems-and-scripts/mark.md)
+
+**Also called:**
+
+* Combining character: the name in the [Unicode glossary](https://www.unicode.org/glossary/#combining_character)
+
 ### Related terms and mentions
 
-[Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme cluster](grapheme-cluster.md) · [Harakat](../../language-terms/writing-systems-and-scripts/harakat.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Matra](../../language-terms/writing-systems-and-scripts/matra.md) · [Normalization](normalization.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md) · [Precomposed character](precomposed-character.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [Text encoding & character terms](./)
+<details>
 
-### Further reading
+<summary>To count, cut or search text: what can go wrong with an accent? (5)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. The mark is one too, so `ñ` can use up two places of a limit
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
+* [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several, such as `é`. It looks the same as a letter with a combining mark, so one name can be in a list twice
+
+</details>
+
+<details>
+
+<summary>To make room for a mark: does it make the text wider? (3)</summary>
+
+* [Enclosing mark](enclosing-mark.md): draws a shape around the character before it, such as the box of the keycap 1️⃣. The box can be wider than the digit alone, so test a label that has one
+* [Spacing combining mark](spacing-combining-mark.md): sits beside its consonant and has a width of its own, as many vowel marks in Hindi do. Test with real words, because it makes a label longer
+* [Unicode](unicode.md): the standard that gives every character a number. It sorts these marks into three kinds. Most accents add no width, and the other two kinds can make text wider
+
+</details>
+
+<details>
+
+<summary>Backlinks: 17 pages that link to Combining mark</summary>
+
+**Text encoding & character terms (5):** [Character](character.md) · [Enclosing mark](enclosing-mark.md) · [Normalization](normalization.md) · [Precomposed character](precomposed-character.md) · [Spacing combining mark](spacing-combining-mark.md)
+
+**Writing systems & script terms (11):** [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Harakat](../../language-terms/writing-systems-and-scripts/harakat.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Combining Character (Unicode Glossary)](https://www.unicode.org/glossary/#combining_character)
 
-### Sources
+## Cited sources
 
 1. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
 2. "Canonical equivalence is a fundamental equivalency between characters or sequences of characters which represent the same abstract character, and which when correctly displayed should always have the same visual appearance and behavior" - Unicode Standard Annex #15: Unicode Normalization Forms, section 1.1 [https://www.unicode.org/reports/tr15/#Canon\_Compat\_Equivalence](https://www.unicode.org/reports/tr15/#Canon_Compat_Equivalence)

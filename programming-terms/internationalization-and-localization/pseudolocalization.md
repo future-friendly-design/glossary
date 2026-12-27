@@ -16,8 +16,9 @@ related:
   - internationalization
   - localization
   - text-expansion
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,7 +44,7 @@ Pseudolocalization is one of the tools of [internationalization (i18n)](internat
 
 The fake translation is made by software, not by a translator. It changes the letters and makes the text longer, but the result can still be read, so a team can keep using the product while they test it.<sup>3</sup> For example, the English label "Settings" might be shown as "\[Šéţţîñĝš one two]": [accents](../../language-terms/writing-systems-and-scripts/diacritic.md) on the letters, extra words to add length, and a bracket at each end.<sup>4</sup>
 
-The name borrows from [localization](localization.md), which is adapting a product to one particular language and place, with "pseudo" meaning fake. What it actually tests is internationalization, the earlier design and development work that makes a product able to be adapted at all.
+The name borrows from [localization](localization.md), which is adapting a product to one particular language and place, with "pseudo" meaning fake. What it actually tests is the internationalization that came before.
 
 ### Why it matters in design systems
 
@@ -66,12 +67,12 @@ With that in place, a pseudolocalized screen can be read like a checklist:
 | One sentence shown as two or more bracketed pieces       | The sentence was glued together from separate pieces, which is called concatenation.<sup>10</sup> A translator cannot change the order of the pieces, and many languages need a different order<sup>11</sup> |
 | Text overlapping its neighbours or pushed out of its box | The layout has no room for [text expansion](text-expansion.md), the growth in space that translated text often needs<sup>12</sup>                                                                            |
 
-How much longer should the fake text be? One published rule of thumb, when the original text is English, is to add 40 percent. That figure is a guide for testing, not a measurement of any language, and in extreme cases a real translation can turn out 200 or even 400 percent longer.<sup>13</sup>
+How much longer should the fake text be? One published rule of thumb, when the original text is English, is to add 40 percent. That figure is a guide for testing, not a measurement of any language, and in extreme cases a real translation can turn out 200 or even 400 percent longer. Text of one or two words, such as a button label, often grows by a larger share than a longer text does.<sup>13</sup>
 
-Pseudolocalization shows whether a product can be translated. It does not replace testing the real translated product,<sup>14</sup> and it leaves these things unchecked:
+Pseudolocalization finds many of the problems that would get in the way of a translation. It does not replace testing the real translated product,<sup>14</sup> and it leaves these things unchecked:
 
 * **Real scripts.** Accented Latin letters are still letters of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Some tools also mix in [characters](../text-in-software/character.md) from other [scripts](../../language-terms/writing-systems-and-scripts/script.md) to help reveal [font](../fonts/font.md) problems,<sup>15</sup> but scattered characters are not words. Only real text shows whether a script is displayed correctly.
-* **Right-to-left layout**, unless a mirrored version is used. Some platforms offer a second fake translation that turns the text [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so a team can check a mirrored layout without reading a right-to-left language.<sup>16</sup> It works by reversing the original characters, so it is still not [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md).<sup>17</sup>
+* **Right-to-left layout**, unless a mirrored version is used. Some platforms offer a second fake translation that turns the text [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so a team can check a mirrored layout without reading a language that is written right to left.<sup>16</sup> It works by reversing the original characters, so it is still not [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md).<sup>17</sup>
 * **Shorter and taller text.** A translation can be shorter than the original, which is hard to imitate and so is left out.<sup>18</sup> Accented Latin letters also do not show how much taller the text of another script can be.<sup>19</sup>
 * **Translation quality.** No real language is involved, so there is no translation to judge. Whether the words are right, natural, and respectful can only be checked by someone who knows the language.
 
@@ -79,16 +80,63 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
 ### Related terms and mentions
 
-[Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To use the test: when do you run it, and what does the screen tell you? (5)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If one sentence in it has two pairs of brackets, it was built from pieces, and a translator cannot change their order
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Make this test part of how a component is reviewed there, because one component is quicker to repair than forty screens
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. The test adds them to every text it can reach, so a label without any was probably typed into the code
+* [Text expansion](text-expansion.md): the growth in space that translated text often needs. The test makes every label longer. A real translation of a very short label can grow more than the test does
+* [Truncation](truncation.md): cutting text short to fit. When a label has an opening bracket and no closing one, its end was cut off
+
+</details>
+
+<details>
+
+<summary>To test a mirrored layout: is a fake translation enough? (3)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. Its letters connect, and a fake translation in Latin letters cannot show whether they do
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. The mirrored test shows whether a layout turns round, and only real Hebrew shows whether the text is right
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The ordinary test keeps the text running from left to right, so look for a mirrored version of it
+
+</details>
+
+<details>
+
+<summary>To know what is still untested: what do you check with real text? (6)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. Some tools mix in a few from other scripts. They can help to show a font problem, and they are not words that anybody can read
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The accented letters may all look right in a font that has nothing for Thai or Arabic
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The test uses no real one, so only somebody who knows the language can say whether the words are right
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script most fake translations are written in. A design that passes with them can still cut off the marks of another script
+* [Localization (l10n)](localization.md): adapting a product to one language and place. The test can start before that work, and it does not replace a test of the translated product
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. In some, symbols join, stack or change places, and only real text shows whether that works
+
+</details>
+
+<details>
+
+<summary>Backlinks: 6 pages that link to Pseudolocalization</summary>
+
+**Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
+
+**Language & linguistic terms (2):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Language](../../language-terms/linguistics/language.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Test your app with pseudolocales (Android Developers)](https://developer.android.com/guide/topics/resources/pseudolocales)
 * Foundations: [Pseudolocalization (Microsoft Learn)](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 
-### Sources
+## Cited sources
 
 1. "With pseudolocalization, you can verify that your product is localizable without actually localizing into a real language" and "Pseudotranslation is an automated transformation of source text" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 2. "Many potential issues in localization can be discovered independently from actual translation" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
@@ -102,7 +150,7 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 10. "String concatenation, which displays as one message split across two or more brackets" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
 11. "String concatenation can also make correct translation impossible, because different languages might require a different order of parts or a completely different sentence structure" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
 12. "UI layout issues caused by text expansion, showing where the UI can break due to text length" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-13. "When the source language is English, a good heuristic is to lengthen the text by 40%. In practice, there can be extreme cases where a string may be 200% or even 400% longer when translated into a real language" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+13. "When the source language is English, a good heuristic is to lengthen the text by 40%. In practice, there can be extreme cases where a string may be 200% or even 400% longer when translated into a real language. Strings that are one or two words commonly grow proportionally longer than strings with more words" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 14. "While pseudotranslation can help discover many potential issues with localization, it isn't a complete replacement for validating the translated application" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 15. "Pad text to the expansion length using characters from other scripts, such as Greek, Cyrillic, Asian, and Indic scripts. Adding text from other scripts helps reveal clipping and font-handling issues" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 16. "Pseudolocales can help you make an RTL version of your app, even if you don't write or speak any RTL languages" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)

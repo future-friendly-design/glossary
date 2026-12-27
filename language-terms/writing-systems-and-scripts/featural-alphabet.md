@@ -86,13 +86,9 @@ The practical consequence is the unit of layout. Because Hangul builds syllable 
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Featural script</summary>
+<summary>Backlinks: 5 pages that link to Featural script</summary>
 
 **Writing systems & script terms (5):** [Alphabet](alphabet.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Hangul script](hangul.md) · [Script](script.md)
-
-**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
-
-**Text encoding & character terms (1):** [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md)
 
 </details>
 

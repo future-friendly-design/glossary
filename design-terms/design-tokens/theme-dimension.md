@@ -120,7 +120,7 @@ When you plan your own switches, try this.
 
 * [Line height](../typography/line-height.md): how much space each line of text takes up. Before you build a density switch, ask if it changes with density, because people on one team can disagree
 * [Spacing](spacing.md): the empty space between things and inside them. Density and screen size can both change it, so decide which switch controls which spaces
-* [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. A brand and a language can both ask for one, so decide which switch has the last word
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of symbols and marks. A team can choose one for a brand and another for a language, so decide which switch has the last word
 * [White-label](white-label.md): a design system that could work for any brand. The word can also be the name of one brand theme, as in Future Friendly UI, so check which one people mean
 
 </details>
@@ -140,15 +140,13 @@ When you plan your own switches, try this.
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Theme dimension</summary>
+<summary>Backlinks: 13 pages that link to Theme dimension</summary>
 
 **Design tokens (7):** [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Token type](token-type.md) · [White-label](white-label.md)
 
-**Design systems (5):** [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+**Design systems (4):** [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 
 **Systems thinking (2):** [Systems map](../systems-thinking/systems-map.md) · [Systems thinking](../systems-thinking/systems-thinking.md)
-
-**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 
 </details>
 

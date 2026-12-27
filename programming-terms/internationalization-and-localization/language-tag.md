@@ -17,8 +17,9 @@ related:
   - iso-639-3
   - script
   - internationalization
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-13T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,20 +49,20 @@ The code is built from pieces separated by hyphens.<sup>4</sup> The first piece 
 
 ### Why it matters in design systems
 
-A person can usually tell what language a sentence is in by reading it. Software is in a weaker position, and with short text it has very little to go on: `chat` is a conversation in English and a cat in French. So the text carries a label that says which language it is. On a web page the label is written into the page's code, in a setting called the `lang` attribute, and its value has to be a language tag.<sup>7</sup>
+A person can usually tell what language a sentence is in by reading it. Software is in a weaker position, and with short text it has very little to go on: `chat` is a conversation in English and a cat in French. So a team adds a label to the text that says which language it is. On a web page the label is written into the page's code, in a setting called the `lang` attribute, and its value has to be a language tag.<sup>7</sup>
 
 The label is not decoration. Software reads it and changes what it does with the text:
 
 | What the reader notices       | What the software does with the tag                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | The shapes of the characters  | [Chinese, Japanese and Korean](../../language-terms/writing-systems-and-scripts/cjk.md) share many [characters](../text-in-software/character.md), and a shared character is stored the same way whichever language it is in. Yet readers of each language expect it to be drawn a little differently.<sup>8</sup> Some browsers use the tag to choose a [font](../fonts/font.md) with the shapes that language expects.<sup>9</sup> |
-| Words broken across two lines | Breaking a long word with a hyphen follows rules that differ by language, so a browser is only expected to do it for text whose language it has been told.<sup>10</sup>                                                                                                                                                                                                                                                              |
-| Text read aloud               | A screen reader is software that reads the screen aloud, used by people who cannot see it. The tag tells it which language's pronunciation rules to load.<sup>11</sup>                                                                                                                                                                                                                                                               |
+| Words broken across two lines | Breaking a long word with a hyphen follows rules that differ by language, so a browser should only do it by itself when it knows the language of the text and has the rules for that language.<sup>10</sup>                                                                                                                                                                                                                                                              |
+| Text read aloud               | A screen reader is software that reads the screen aloud, used by many people who are blind, and by some who find reading difficult. The tag tells it which language's pronunciation rules to load.<sup>11</sup>                                                                                                                                                                                                                                                               |
 | Spelling                      | A spelling checker can check the text against the right language, or leave alone text in a language it does not know.<sup>12</sup>                                                                                                                                                                                                                                                                                                   |
 
-Leave the tag off, or leave the wrong one on, and each of these goes wrong quietly. The page still appears. It is read aloud with another language's pronunciation, drawn in shapes meant for another language, and never hyphenated, or hyphenated by another language's rules.
+Leave the tag off, or leave the wrong one on, and each of these can go wrong quietly. The page still appears. But it may be read aloud with another language's pronunciation, drawn in shapes meant for another language, not hyphenated, or hyphenated by another language's rules.
 
-A language tag is often confused with a [locale](locale.md). A locale is a code that names a set of preferences, usually those of one language as it is used in one place, covering things such as how dates and numbers are written. A language tag can serve as that code.<sup>13</sup> So one code can do two jobs. As a language tag it describes the text: this paragraph is in French. As a locale it describes the reader: this person expects dates the way they are written in Canada. A design has to get both right, and they are not always the same code.
+A language tag is often confused with a [locale](locale.md). A locale is a short code for a language, and often a place, that software uses to look up how to write things such as dates and numbers. A language tag can serve as that code.<sup>13</sup> So one code can do two jobs. As a language tag it describes the text: this paragraph is in French. As a locale it describes the reader: this person expects dates the way they are written in Canada. A design has to get both right, and they are not always the same code.
 
 ### Examples
 
@@ -79,7 +80,7 @@ The order is fixed: language first, then script, then region.<sup>19</sup> The c
 
 A longer tag is not a better one. The rule is to keep the tag as short as possible and to add a piece only when it separates this text from something else.<sup>21</sup> Japanese is `ja`, not `ja-JP`, unless it matters that this is the Japanese of Japan.
 
-The pieces are not made up by each product. They are all listed in one public file, the IANA Language Subtag Registry.<sup>22</sup> A language gets its two-letter code if it has one, and a three-letter code if it does not.<sup>23</sup> Thousands of those three-letter codes come from a standard list of language codes called [ISO 639-3](../../language-terms/linguistics/iso-639-3.md).<sup>24</sup> This is the point that matters most to a language community: a language with no two-letter code is not a language that cannot be tagged.
+The pieces are not made up by each product. They are all listed in one public file, the IANA Language Subtag Registry.<sup>22</sup> A language gets its two-letter code if it has one, and a three-letter code if it does not.<sup>23</sup> Thousands of those three-letter codes come from a standard list of language codes called [ISO 639-3](../../language-terms/linguistics/iso-639-3.md).<sup>24</sup> So a language with no two-letter code can still have a tag.
 
 ### Common mistake
 
@@ -87,22 +88,88 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 ### In practice
 
-* **Label the page, then label the exceptions.** Give the whole page one tag for its main language, which [accessibility](../../design-terms/design-systems/accessibility.md) guidelines require.<sup>27</sup> Then give a separate tag to any part in another language: a quoted phrase, the title of a book, each language's own name in a language picker.<sup>28</sup>
-* **Look the pieces up; do not guess them.** A language code and a country code can look alike and mean different things. `ja` is the language Japanese,<sup>29</sup> and `JP` is the region Japan.<sup>30</sup> Search the registry for the language by its English name and check that the entry you found is the right type.
-* **Write the tag into the design.** When a [component](../../design-terms/component.md) shows text in more than one language, note the tag for each part in the [handoff](../../design-terms/design-systems/handoff.md), next to the font and the colour. A tag is easy to add while the content is being made and hard to add afterwards.<sup>31</sup>
+* **Label the page, then label the exceptions.** Give the whole page one tag for its main language. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires this at Level A.<sup>27</sup> Then give a separate tag to any part in another language: a quoted phrase, the title of a book, each language's own name in a language picker.<sup>28</sup> WCAG 2.2 requires that at Level AA, with exceptions such as proper names and technical terms.<sup>29</sup>
+* **Look the pieces up; do not guess them.** A language code and a country code can look alike and mean different things. `ja` is the language Japanese,<sup>30</sup> and `JP` is the region Japan.<sup>31</sup> Search the registry for the language by its English name and check that the entry you found is the right type.
+* **Write the tag into the design.** When a [component](../../design-terms/component.md) shows text in more than one language, note the tag for each part in the [handoff](../../design-terms/design-systems/handoff.md), next to the font and the colour. A tag is easy to add while the content is being made and hard to add afterwards.<sup>32</sup>
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
+**Also called:**
+
+* BCP 47 language tag: the name on [MDN](https://developer.mozilla.org/en-US/docs/Glossary/BCP_47_language_tag), a reference site for web developers. BCP 47 is the standard that says how to write one
+
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [CLDR](cldr.md) · [Component](../../design-terms/component.md) · [Creole](../../language-terms/linguistics/creole.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Font](../fonts/font.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Handoff](../../design-terms/design-systems/handoff.md) · [Internationalization (i18n)](internationalization.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To write a tag: which pieces do you need? (6)</summary>
+
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): a script used to write Russian, Serbian and many other languages. Serbian is written in the Latin script too, so `sr-Cyrl` says that this text is in Cyrillic
+* [Language](../../language-terms/linguistics/language.md): the first piece of every tag names it. A language with no two-letter code can still have a tag, such as `ast` for Asturian
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a script used to write languages all over the world. English needs no piece for it, and Azerbaijani does, as in `az-Latn`, because people also write it in other scripts
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Add a piece for it when a language can be written in one script or another, as Serbian can. Japanese is only `ja`, although it mixes several scripts
+* [Sign language](../../language-terms/linguistics/sign-language.md): a language that uses the hands, arms, face and body. A film can have a tag too: `ase` says that it is in American Sign Language
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. To say which form of the Chinese characters a text uses, write `zh-Hans` or `zh-Hant`, because a region such as `CN` does not say it
+
+</details>
+
+<details>
+
+<summary>To know what a tag does: what changes with it, and what does not? (5)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Without a tag, a screen reader can read French aloud as if it were English. WCAG 2.2, the web accessibility standard, requires a tag for each page at Level A
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. The tag alone does not set that direction, so a developer has to set it as well
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. Chinese and Japanese share many, so without a tag software cannot tell which of the two languages a name is in
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Readers of each expect some shared characters to be drawn differently, and the tag is how you ask for the right shapes
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Some browsers use the tag to choose one, so a wrong tag can bring shapes made for another language
+
+</details>
+
+<details>
+
+<summary>To put tags into a design: which text needs its own tag, and who adds it? (3)</summary>
+
+* [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. In a language picker each of these names needs its own tag, because each one is in a different language
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If it can show two languages at once, it needs a place for a tag on each part, not only one for the whole
+* [Handoff](../../design-terms/design-systems/handoff.md): when a design goes to the people who will build it. Write the tag beside each text in another language, because a developer may not recognize the language
+
+</details>
+
+<details>
+
+<summary>To tell it apart from other codes: which one do you need? (2)</summary>
+
+* [ISO 639-3](../../language-terms/linguistics/iso-639-3.md): a standard set of three-letter codes for languages. A tag uses the two-letter code when there is one, so French is `fr` in a tag and not `fra`
+* [Locale](locale.md): a code that says which habits a reader expects, such as how to write a date. It can look the same as a tag, and a page in French can still have a reader who uses Canadian dates
+
+</details>
+
+<details>
+
+<summary>Backlinks: 18 pages that link to Language tag</summary>
+
+**Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
+
+**Writing systems & script terms (2):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
+
+**Language & linguistic terms (12):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
+
+**Design systems (1):** [Accessibility](../../design-terms/design-systems/accessibility.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [lang global attribute (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/lang)
 * Foundations: [Language tags in HTML and XML (W3C)](https://www.w3.org/International/articles/language-tags/)
 
-### Sources
+## Cited sources
 
 1. "Language tags are used to help identify languages, whether spoken, written, signed, or otherwise signaled, for the purpose of communication" - RFC 5646: Tags for Identifying Languages, section 2 [https://www.rfc-editor.org/rfc/rfc5646](https://www.rfc-editor.org/rfc/rfc5646)
 2. "Providing support for features that may not be used until localization occurs. For example, adding markup in your DTD to support bidirectional text, or for identifying language" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)
@@ -132,6 +199,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 26. "The availability of zh-Hans and zh-Hant for Chinese written in Simplified and Traditional scripts should improve consistency and accuracy" - Language tags in HTML and XML, W3C Internationalization [https://www.w3.org/International/articles/language-tags/](https://www.w3.org/International/articles/language-tags/)
 27. "The default human language of each web page can be programmatically determined" - Understanding Success Criterion 3.1.1: Language of Page, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html)
 28. "When the page contains content in another language, add a language attribute to an element surrounding that content" - Declaring language in HTML, W3C Internationalization [https://www.w3.org/International/questions/qa-html-language-declarations](https://www.w3.org/International/questions/qa-html-language-declarations)
-29. "Type: language Subtag: ja Description: Japanese" - IANA Language Subtag Registry [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
-30. "Type: region Subtag: JP Description: Japan" - IANA Language Subtag Registry [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
-31. "It is simple to do when creating content, but more difficult to retrofit later" - Why use the language attribute?, W3C Internationalization [https://www.w3.org/International/questions/qa-lang-why](https://www.w3.org/International/questions/qa-lang-why)
+29. "The human language of each passage or phrase in the content can be programmatically determined except for proper names, technical terms, words of indeterminate language, and words or phrases that have become part of the vernacular of the immediately surrounding text" - Understanding Success Criterion 3.1.2: Language of Parts (Level AA), W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html)
+30. "Type: language Subtag: ja Description: Japanese" - IANA Language Subtag Registry [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+31. "Type: region Subtag: JP Description: Japan" - IANA Language Subtag Registry [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+32. "It is simple to do when creating content, but more difficult to retrofit later" - Why use the language attribute?, W3C Internationalization [https://www.w3.org/International/questions/qa-lang-why](https://www.w3.org/International/questions/qa-lang-why)

@@ -151,9 +151,9 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Style</summary>
+<summary>Backlinks: 14 pages that link to Style</summary>
 
-**Design systems (8):** [Accessibility](accessibility.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md)
+**Design systems (5):** [Component library](component-library.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Variable collection](variable-collection.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 
@@ -161,7 +161,7 @@ To try this in your own file, start here.
 
 **Design tokens (3):** [Composite token](../design-tokens/composite-token.md) · [Design token](../design-token.md) · [Elevation](../design-tokens/elevation.md)
 
-**Font terms (3):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (1):** [Faux bold](../../programming-terms/fonts/faux-bold.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

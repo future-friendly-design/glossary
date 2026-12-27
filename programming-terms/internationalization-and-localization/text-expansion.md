@@ -14,8 +14,9 @@ related:
   - localization
   - internationalization
   - pseudolocalization
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -39,7 +40,7 @@ The name "text expansion" describes the most common case, not the only one. A tr
 
 ### Why it matters in design systems
 
-A button that says "Save" tends to be drawn just wide enough for the word "Save". So is a tab, a menu item, the heading of a column. Each of these fixed widths assumes that the text will stay about as long as it is in the language the product was first written in.
+A button that says "Save" tends to be drawn just wide enough for the word "Save". So is a tab, a menu item, the heading of a column. A width like that assumes that the text will stay about as long as it is in the language the product was first written in.
 
 Here is one short label from a real product, the word "views" shown under a photo, in seven languages:
 
@@ -67,25 +68,23 @@ A word that triples in length looks like an extreme case. For a label this short
 
 The published table also has a row for text of 51 to 70 [characters](../text-in-software/character.md). Its figure does not fit the pattern of the rows around it, so that row is left out here.
 
-The shorter the original text, the more it tends to grow.<sup>8</sup> That is hard on an interface, because the shortest text is exactly the text that gets squeezed into the smallest places: beside a form field, inside a graphic, across a row of tabs.<sup>9</sup> A paragraph has room to absorb its extra third. A four-letter button does not have room to become twelve letters.
-
-Notice also what the table is measured by. It is the length of the original text, not the language it is translated into, and it describes English going into European languages only.
+The shorter the original text, the more it tends to grow.<sup>8</sup> That is hard on an interface, because the shortest text is exactly the text that gets squeezed into the smallest places: beside a form field, inside a graphic, across a row of tabs.<sup>9</sup> A paragraph has room to absorb its extra third. A button drawn for four letters does not have room for twelve.
 
 Width is not the only thing that changes, and text does not always get bigger:
 
 | What changes                   | An example                                                                                                                                                                                                                                                                                                      | What it does to a layout                                                                                                                                    |
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | The text gets shorter          | "views" becomes 조회 in Korean                                                                                                                                                                                                                                                                                    | A [component](../../design-terms/component.md) stretched to fit the longest language is left with empty space, which can be as much of a problem as too little<sup>10</sup>                    |
-| Each character is wider        | English "desktop" becomes デスクトップ in Japanese. That is one character fewer, and it is much wider<sup>11</sup>                                                                                                                                                                                                    | A box sized by counting characters is too narrow                                                                                                            |
+| Each character is wider        | English "desktop" becomes デスクトップ in Japanese. That is one character fewer, and it is much wider<sup>11</sup>                                                                                                                                                                                                    | A box sized by counting characters can be too narrow                                                                                                            |
 | The text becomes one long word | English "Input processing features" becomes "Eingabeverarbeitungsfunktionen" in German                                                                                                                                                                                                                          | The three English words can wrap onto a second line. The single German word may not wrap at all<sup>12</sup>                                                |
-| The text gets taller           | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), Chinese, Devanagari, Japanese, Korean, and [Tibetan](../../language-terms/writing-systems-and-scripts/tibetan-script.md) text all need more height than Latin text.<sup>13</sup> Tibetan, a [stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md), places consonants above and below one another, as in rgyud (རྒྱུད), "string"<sup>14</sup> | A row with a fixed height, or a [line height](../../design-terms/typography/line-height.md) tuned for Latin letters, cuts off the top or bottom of the text |
-| The text runs the other way    | Arabic is written [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), as in marhaba (مرحبا), "hello"<sup>15</sup>                                                                                                                                                               | The line starts on the right,<sup>16</sup> so the room a design left after a label is now on the wrong side                                                 |
+| The text gets taller           | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), Chinese, Devanagari, Japanese, Korean, and [Tibetan](../../language-terms/writing-systems-and-scripts/tibetan-script.md) text all need more height than Latin text.<sup>13</sup> Tibetan, a [stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md), can place consonants above and below one another, as in rgyud (རྒྱུད), "string"<sup>14</sup> | A [line height](../../design-terms/typography/line-height.md) tuned for Latin letters can be too tight, and a row with a fixed height can cut off the top or bottom of the text |
+| The text runs the other way    | Arabic is written [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), as in marhaba (مرحبا), "hello"<sup>15</sup>                                                                                                                                                               | The line starts on the right,<sup>16</sup> so extra room that was fixed on the right of a label is now where the line starts, and not where the text grows                                                 |
 
 So leaving more room is only part of the answer. Width, height, wrapping, and direction can all change in the same translation, and a component has to be able to change with them.
 
 ### Common mistake
 
-Adding one fixed percentage to every component, usually a figure someone remembers as how much longer one language is than another. The published averages are tied to the length of the original text, not to a language, and they are averages. The same product that turns "views" into a word three times as long leaves "FAQ" as "FAQ" in German and French, and turns it into "Perguntas freqüentes" in Portuguese.<sup>17</sup> A figure of 40 percent does appear in testing guidance, as a rule of thumb for how much to lengthen fake test text when the original is English.<sup>18</sup> It is not a measurement of any language. A single percentage gives a short button far too little room, and gives a paragraph more than it needs.
+Adding one fixed percentage to every component, usually a figure someone remembers as how much longer one language is than another. The published averages are tied to the length of the original text, not to a language, and they are averages. The same product that turns "views" into a word three times as long leaves "FAQ" as "FAQ" in German and French, and turns it into "Perguntas freqüentes" in Portuguese.<sup>17</sup> A figure of 40 percent does appear in testing guidance, as a rule of thumb for how much to lengthen fake test text when the original is English.<sup>18</sup> It is not a measurement of any language. A single percentage such as 40 can give a short button far too little room, and a paragraph more than it needs.
 
 ### In practice
 
@@ -97,15 +96,66 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
 ### Related terms and mentions
 
-[Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [Component](../../design-terms/component.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Font](../fonts/font.md) · [Full-width](../text-in-software/full-width.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Line height](../../design-terms/typography/line-height.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To design a component: what happens when the text gets longer? (5)</summary>
+
+* [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md): a language that builds words from many small parts, such as Turkish or Finnish. One long word may not wrap onto a second line, so extra lines do not always help
+* [Component](../../design-terms/component.md): a reusable piece of an interface. Write down whether its text wraps or its box grows, and start with buttons and tabs, because the shortest labels tend to grow the most
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Do not plan one percentage for each, because the length of the original label changes the result a lot
+* [Pseudolocalization](pseudolocalization.md): a test that swaps your text for a longer fake translation. It shows which components break before you have a real translation
+* [Truncation](truncation.md): cutting text short to fit. It hides the end of a longer translation from the reader, so make it the last choice
+
+</details>
+
+<details>
+
+<summary>To plan for taller text: will the height still fit? (6)</summary>
+
+* [Design token](../../design-terms/design-token.md): a design decision saved under a name. Save line height in one, so that a theme can give it another value for a language that needs more height
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. A translation in another script often needs another font, and that font can need more height at the same size
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value chosen for Latin letters can be too tight for a translation
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Arabic, Chinese and Korean text needs more height than Latin text, even when the translation is not longer
+* [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): a type of script that puts consonants above and below each other. A row with a fixed height can cut off a word that is short but tall
+* [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): used to write Tibetan and Dzongkha. Its tallest stacks need the most room, so test a row with a real word such as རྒྱུད
+
+</details>
+
+<details>
+
+<summary>To plan for other changes: what if the text is wider, shorter or runs the other way? (3)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. A translation into Arabic changes height and direction at the same time, so test both together
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. デスクトップ has six, one fewer than "desktop", and is much wider, so do not size a box by counting them
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. Space that you left to the right of a label for a longer translation has to be on its left
+
+</details>
+
+<details>
+
+<summary>Backlinks: 9 pages that link to Text expansion</summary>
+
+**Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Truncation](truncation.md)
+
+**Language & linguistic terms (3):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Language](../../language-terms/linguistics/language.md)
+
+**Typography (1):** [Line height](../../design-terms/typography/line-height.md)
+
+**Design systems (1):** [Component](../../design-terms/component.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Text size in translation (W3C)](https://www.w3.org/International/articles/article-text-size)
 
-### Sources
+## Cited sources
 
 1. "The general message is that text will normally expand" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
 2. "In general, the more flexibly you can design your layout, the better. Allow text to reflow and avoid small fixed-width containers or tight squeezes where possible" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)

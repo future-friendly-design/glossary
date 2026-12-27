@@ -29,7 +29,7 @@ There is no Example and no In practice. Her examples and her advice go in the ap
 - **Definition:** Sam's own sentence first where she has one ([record 0020](../../adr-decisions/0020-design-system-terms-start-from-sams-teaching.md)), then text that holds for any team.
 - **Why it matters in design systems:** names its own term early and explains it in the same breath. It says what goes wrong without it and what it lets a team do, with one small example. It has to hold for any team.
 - **How teams do it:** three or four published design systems side by side. Each name links to the page where the words were checked.
-- **Also called,** under References: every page has it so far. Each name has a source. Where another team uses the same name for something else, say so.
+- **Also called,** under References: leave it out when no other name has a source. Each name has a source. Where another team uses the same name for something else, say so.
 - **Common mistake:** it comes from what Future Friendly Design has seen first-hand in its work, so it is stated plainly. An agent's own idea of a mistake comes out, or goes to Sam as a question. It does not go in the next section, which holds only her way. Never cut one because you cannot find where it came from; ask.
 - **Future friendly approach to ...:** one bold sentence with the idea, then her example and advice, as something to try. It ends by leaving room for another way.
 - Each section has to make sense to someone who reads only that section, and names its own term.

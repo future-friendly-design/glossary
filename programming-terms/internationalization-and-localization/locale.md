@@ -5,10 +5,11 @@ aliases: []
 tags: [i18n-engineering]
 level: intermediate
 depth: core
-summary: A locale is a short code that names a language and a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.
+summary: A locale is a short code that names a language, and often a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.
 related: [internationalization, localization, collation, text-expansion]
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-13
+updated: 2026-12-26
 contributors: [sam-gordashko]
 further_reading:
   - title: "Intl.Locale (MDN)"
@@ -24,7 +25,7 @@ license: CC-BY-4.0
 
 ## Definition
 
-A locale is a short code that names a language and a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.<sup>1</sup>
+A locale is a short code that names a language, and often a specific location, so that software can look up the conventions used there for writing things such as dates, numbers and sorted lists.<sup>1</sup>
 
 Locales are one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>2</sup>
 
@@ -50,28 +51,73 @@ Here is one number, 123456.789, shown for three locales:
 
 The German row uses a period to group the digits and a comma before the decimals. The Indian row uses the comma and the period the other way round, keeps the last three digits together, and groups the rest in twos. The Egyptian row uses the digits of the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), with separators of their own.<sup>14</sup> No word was translated in any of the three, and that is the first thing a locale teaches: adapting a product for a place, which is called [localization](localization.md), is a good deal more than translating it.
 
-A locale stands for more than a language. The two date readers at the top of this page share a language, and what differs between them is the place. The locale covers both. Sometimes even language and place together are not enough: German has one sort order for dictionaries and another for phone books, and a German reader may want either.<sup>15</sup> So think of a locale as pointing to a bundle of separate preferences that usually travel together, and not to a single fact about a person.
+A locale stands for more than a language. The two readers of that date can both be reading English, and what differs between them is the place. The locale covers both. Sometimes even language and place together are not enough: German has one sort order for dictionaries and another for phone books, and a German reader may want either.<sup>15</sup> So think of a locale as pointing to a bundle of separate preferences that usually travel together, and not to a single fact about a person.
 
-In everyday use the two words blur. The same short code that labels the language of a piece of text is also used to choose a locale, and most software treats the two kinds of code as one thing.<sup>16</sup> That works, as long as you remember that two different questions are hiding in it. "What language is this text in?" is a question about the content. "How does this reader expect a date to look?" is a question about the person.
+In practice, software often treats a language tag and a locale as the same code.<sup>16</sup> That works, as long as you remember that there are two different questions. "What language is this text in?" is a question about the content. "How does this reader expect a date to look?" is a question about the person.
 
-The software does not invent these preferences. They are looked up in a shared public collection of each language's conventions, called [CLDR](cldr.md), which every modern operating system and browser includes.<sup>17</sup> The looking up is done by ready-made code that developers build into a product, and one widely used example is called [ICU](icu.md).<sup>18</sup>
+The software does not invent these preferences. They are looked up in a shared public collection of the conventions of many languages, called [CLDR](cldr.md), which every modern operating system and browser includes.<sup>17</sup> The looking up is done by ready-made code that developers build into a product, and one widely used example is called [ICU](icu.md).<sup>18</sup>
 
-A locale is also only a starting guess. People can usually override single items in it, choosing metric units or a different date style while keeping everything else.<sup>19</sup> And a guess made from the language a person's browser asks for can simply be wrong, which is why the advice is to let people change it and say what they want more exactly.<sup>20</sup>
+A locale is also only a starting guess. People can usually override single items in it, choosing metric units or a different date style while keeping everything else.<sup>19</sup> And a guess made from the language a person's browser asks for can simply be wrong, so let people change it and say what they want more exactly.<sup>20</sup>
 
 For a [design system](../../design-terms/design-system.md), this changes what counts as content. A date, a number or a price is not fixed text in a [component](../../design-terms/component.md). It is a value that the software will format for each reader, and it can come out longer, shorter, in another order or in other digits, so the component has to leave room for all of those. Leaving them as values in the first place is part of internationalization, the work of preparing a product to hold any language. And where a product lets people choose, offer the language and the regional habits as separate choices, because a person can read one language and live by another place's calendar.
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Case mapping](case-mapping.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [CLDR](cldr.md) · [Collation](collation.md) · [Component](../../design-terms/component.md) · [Creole](../../language-terms/linguistics/creole.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Keyboard layout](keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Language tag](language-tag.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Localization (l10n)](localization.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Pseudolocalization](pseudolocalization.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text expansion](text-expansion.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Unicode](../text-in-software/unicode.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To choose the right code: is it about the reader or about the text? (3)</summary>
+
+* [Case mapping](case-mapping.md): changing small letters to capitals, or back. It follows the language of the text and not the locale of the reader, so a Turkish name on an English page still needs Turkish capitals
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. One language can have many locales, as English has `en-US`, `en-GB` and `en-CA`
+* [Language tag](language-tag.md): a short code that says which language a text is in. `fr-CA` can be a language tag or a locale, so ask whether you are describing the text or the reader's habits
+
+</details>
+
+<details>
+
+<summary>To show dates, numbers and lists: where do the formats come from? (4)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. The locale `ar-EG` shows numbers in digits of this script, so check that your font has them
+* [CLDR](cldr.md): the shared data that holds the formats for many locales. When a date looks wrong, check the locale first and then this data, before you correct anything by hand
+* [Collation](collation.md): the rules for putting text in order. A locale does not always settle it: German has one order for dictionaries and another for phone books
+* [ICU](icu.md): ready-made code that writes a date or a number for the locale it is given. With the wrong locale, the stored date is still right, but a reader can take 3 April for March 4
+
+</details>
+
+<details>
+
+<summary>To design for more than one locale: what is left for people to do? (3)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. A date or a price can come out longer, shorter or in other digits, so leave room for that in each component that shows one
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that dates, numbers and prices are values that software formats, so that nobody types them as fixed text
+* [Localization (l10n)](localization.md): adapting a product to one language and place. Software can look up the formats for a locale, and people still have to translate the words and check the pictures
+
+</details>
+
+<details>
+
+<summary>Backlinks: 44 pages that link to Locale</summary>
+
+**Internationalization & localization terms (7):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Language tag](language-tag.md) · [Localization (l10n)](localization.md)
+
+**Writing systems & script terms (27):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (10):** [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Language](../../language-terms/linguistics/language.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Intl.Locale (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale)
 * Foundations: [What is a Locale? (Unicode Technical Standard #35)](https://www.unicode.org/reports/tr35/tr35-78/tr35.html#Locale)
 
-### Sources
+## Cited sources
 
 1. "a locale is an identifier (id) that refers to a set of user preferences that tend to be shared across significant swaths of the world" - Unicode Technical Standard #35, version 48.2: What is a Locale? [https://www.unicode.org/reports/tr35/tr35-78/tr35.html#Locale](https://www.unicode.org/reports/tr35/tr35-78/tr35.html#Locale)
 2. "Enabling code to support local, regional, language, or culturally related preferences" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)

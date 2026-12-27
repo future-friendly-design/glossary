@@ -158,9 +158,9 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Mode</summary>
+<summary>Backlinks: 21 pages that link to Mode</summary>
 
-**Design systems (9):** [Accessibility](accessibility.md) · [Component](../component.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Parent component](parent-component.md) · [Style](style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Variant](variant.md)
+**Design systems (7):** [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Parent component](parent-component.md) · [Style](style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md) · [Variant](variant.md)
 
 **Design tokens (13):** [Alias token](../design-tokens/alias-token.md) · [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Decision token](../design-tokens/decision-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md) · [Elevation](../design-tokens/elevation.md) · [Scale](../design-tokens/scale.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token description](../design-tokens/token-description.md) · [Token value](../design-tokens/token-value.md)
 

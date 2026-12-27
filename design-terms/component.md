@@ -21,7 +21,7 @@ related:
   - breaking-change
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -94,24 +94,119 @@ To try this with your own components, start here.
 
 ***
 
-### Also called
+## References
 
-The word covers more or less depending on who is speaking. In code, a component is the actual thing that does the job in the interface. In a design tool, a team may call anything it publishes in its shared library a component, and that could be a pattern, a template or a whole page. Agree on which one you mean.
-
-* **Pattern** is a close neighbour. Nathan Curtis separates the two. For him, a component is how something does work, and a pattern describes how something should work.<sup>7</sup>
-* **Atom, molecule and organism** come from Brad Frost's Atomic Design. Atoms are the basic elements,<sup>8</sup> molecules are simple groups of them,<sup>9</sup> and organisms are relatively complex components made of those smaller pieces.<sup>10</sup> This glossary calls both molecules and organisms [composed components](design-systems/composed-component.md).
-* **Web Components** is the name of a set of web technologies for making reusable custom elements.<sup>11</sup> A component does not have to be built with them.
+**Parent:** [Design system](design-system.md)
 
 ### Related terms and mentions
 
-[Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Accessibility](design-systems/accessibility.md) · [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [Alias token](design-tokens/alias-token.md) · [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Architecture decision record](architecture-decision-record.md) · [Autonym](../language-terms/linguistics/autonym.md) · [Bidirectional text](../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Brand](design-tokens/brand.md) · [Breaking change](breaking-change.md) · [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Casing](design-tokens/casing.md) · [Child component](design-systems/child-component.md) · [Collation](../programming-terms/internationalization-and-localization/collation.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component anatomy](design-systems/component-anatomy.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composed component](design-systems/composed-component.md) · [Composite token](design-tokens/composite-token.md) · [Condition](design-systems/condition.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Decision token](design-tokens/decision-token.md) · [Density](design-tokens/density.md) · [Deprecation](design-systems/deprecation.md) · [Design element](design-systems/design-element.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Dialect](../language-terms/linguistics/dialect.md) · [Documentation](design-systems/documentation.md) · [Emphasis](design-tokens/emphasis.md) · [Exonym](../language-terms/linguistics/exonym.md) · [Figma variable](figma-variable.md) · [Handoff](design-systems/handoff.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hierarchy](design-tokens/hierarchy.md) · [ICU](../programming-terms/internationalization-and-localization/icu.md) · [Instance](design-systems/instance.md) · [Interaction state](design-systems/interaction-state.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [L1 speakers](../language-terms/linguistics/l1-speakers.md) · [L2 speakers](../language-terms/linguistics/l2-speakers.md) · [Language](../language-terms/linguistics/language.md) · [Language tag](../programming-terms/internationalization-and-localization/language-tag.md) · [Line height](typography/line-height.md) · [Locale](../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../programming-terms/internationalization-and-localization/localization.md) · [Macrolanguage](../language-terms/linguistics/macrolanguage.md) · [Main component](design-systems/main-component.md) · [Mode](design-systems/mode.md) · [Naming convention](design-tokens/naming-convention.md) · [Naming pattern](design-tokens/naming-pattern.md) · [Nested component](design-systems/nested-component.md) · [Parent component](design-systems/parent-component.md) · [Phoneme](../language-terms/linguistics/phoneme.md) · [Pidgin](../language-terms/linguistics/pidgin.md) · [Pseudolocalization](../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Readability](typography/readability.md) · [Relationship](systems-thinking/relationship.md) · [Scaling](systems-thinking/scaling.md) · [Scoping](design-systems/scoping.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Selection state](design-systems/selection-state.md) · [Separator](design-tokens/separator.md) · [Sibling component](design-systems/sibling-component.md) · [Sign language](../language-terms/linguistics/sign-language.md) · [Slot](design-systems/slot.md) · [Source of truth](source-of-truth.md) · [Spacing](design-tokens/spacing.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [System](systems-thinking/system.md) · [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md) · [Text shaping](../programming-terms/text-shaping-and-layout/text-shaping.md) · [Theme](theme.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Truncation](../programming-terms/internationalization-and-localization/truncation.md) · [Typography](../terms/typography.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md) · [Variation](design-systems/variation.md) · [Versioning](design-systems/versioning.md) · [Vertical text](../terms/vertical-text.md) · [Vertical trim](typography/vertical-trim.md) · [White-label](design-tokens/white-label.md) · [Wrapper](design-systems/wrapper.md) · [Design systems](design-systems/)
+<details>
 
-### Further reading
+<summary>To decide what to build: a new component, a version of one, or a part of one? (6)</summary>
+
+* [Child component](design-systems/child-component.md): a component made only to go inside one kind of parent, such as a menu row. If people need the row somewhere else too, build one that works alone
+* [Composed component](design-systems/composed-component.md): a component built from other parts, such as a form field with a label and a box. The label and the box can be used again in other components
+* [Nested component](design-systems/nested-component.md): a component that works on its own and is used inside another one. A close button in a window is still the same close button
+* [Sibling component](design-systems/sibling-component.md): a separate component of the same family. Splitting a component can help when the parts inside are different, or when designers would never swap one version for the other
+* [Variant](design-systems/variant.md): one item in a set of versions in a design tool. A new size can be one of these, and does not have to be a new component
+* [Variation](design-systems/variation.md): one way of setting up a component for a use, such as a button for deleting things. In a design file it can be a variant, or a component of its own
+
+</details>
+
+<details>
+
+<summary>To build a component: what is inside, and what can people change? (7)</summary>
+
+* [Component anatomy](design-systems/component-anatomy.md): the parts inside a component and how they are related. When a button looks wrong, the names of the parts help you say where
+* [Component property](design-systems/component-property.md): one thing people are allowed to change, such as the size. If it has the same name in the design file and in code, nobody has to match two names
+* [Instance](design-systems/instance.md): a linked copy of a component. A change to the original can reach it, until somebody breaks the link
+* [Main component](design-systems/main-component.md): the original in a design tool. A change to it can reach every linked copy, so try it in a copy of the file first
+* [Parent component](design-systems/parent-component.md): holds other things and sets rules for them. When a label sits too close to an icon, the rule is often on the container around both
+* [Slot](design-systems/slot.md): an open space inside a component. With one, a list can hold three items or four without a new variant
+* [Spacing](design-tokens/spacing.md): the empty space inside a component and around it. It can come from a token, so that several components change together
+
+</details>
+
+<details>
+
+<summary>To change the look and keep the component: where do the colours and sizes come from? (6)</summary>
+
+* [Brand](design-tokens/brand.md): one kind of theme. A new brand can change the typeface and the corners of the button you already have, and not only its colours
+* [Component-specific token](design-tokens/component-specific-token.md): a token usually made for one part of a component. It says which part gets the colour, such as a button's background. Not every system needs these
+* [Decision token](design-tokens/decision-token.md): named for how a value is meant to be used. A component can ask for it by that name, and does not need to know which blue it is
+* [Design token](design-token.md): a design decision written down with a name. When a button and a menu use the same token, one new value changes both
+* [Theme](theme.md): the styling decisions for one context, such as dark mode. One button can change its colours with the theme, so nobody builds a second button
+* [Typography](../terms/typography.md): every choice about how text looks. The line height of a button's label can come from a token too, so check it again when the typeface changes
+
+</details>
+
+<details>
+
+<summary>To plan every look of a component: what can happen while somebody uses it? (5)</summary>
+
+* [Accessibility](design-systems/accessibility.md): whether people with disabilities can use what you make. A component that people reach with the keyboard needs a visible focus indicator, the sign that shows where the keyboard is (WCAG 2.2, Level AA)
+* [Condition](design-systems/condition.md): what is true about a component right now, such as a pointer over it. It changes while somebody uses the component, and a variation does not
+* [Interaction state](design-systems/interaction-state.md): how a component looks while somebody points at it, presses it or waits for it. Ask the developer which of these the component can really have
+* [Selection state](design-systems/selection-state.md): a choice that stays, such as a checked box. It needs a look of its own together with hover
+* [Validation state](design-systems/validation-state.md): the result of a check, such as a wrong password. The field needs a look for that, and room for a message
+
+</details>
+
+<details>
+
+<summary>To use a component in more languages: what has to be able to change? (4)</summary>
+
+* [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md): making a product ready for other languages. When the words are kept apart from the component, a translation can be put in without building it again
+* [Line height](typography/line-height.md): how much space each line takes up. Some scripts need taller lines, and then the button may have to grow too
+* [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): text in some scripts runs from right to left, so the parts of a component may have to change sides
+* [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md): a translation can need more space than the original, so a button that fits the word "Views" may not fit the same word in the next language
+
+</details>
+
+<details>
+
+<summary>To share a component with other people: how do they find it, and what happens when it changes? (7)</summary>
+
+* [Breaking change](breaking-change.md): an update that makes an engineer change the code by hand. A new name for a component can be one
+* [Component library](design-systems/component-library.md): the collection of components a team publishes. The other names people use can go in the component's description, so that a search finds it
+* [Deprecation](design-systems/deprecation.md): marks a component as no longer recommended while it still works. Its description can say what replaces it
+* [Documentation](design-systems/documentation.md): shows people how to use a component, and when to choose another one
+* [Handoff](design-systems/handoff.md): when a design goes to the people who build it. If the component has the same name in code, they know which one to use
+* [Naming convention](design-tokens/naming-convention.md): a team's rules for names. With one rule for design and code, nobody has to work out that two names mean the same button
+* [Versioning](design-systems/versioning.md): giving each release a number. If two people see two different buttons, compare the numbers first
+
+</details>
+
+<details>
+
+<summary>Backlinks: 92 pages that link to Component</summary>
+
+**Design systems (33):** [Accessibility](design-systems/accessibility.md) · [Architecture decision record](architecture-decision-record.md) · [Breaking change](breaking-change.md) · [Child component](design-systems/child-component.md) · [Component anatomy](design-systems/component-anatomy.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Composed component](design-systems/composed-component.md) · [Condition](design-systems/condition.md) · [Deprecation](design-systems/deprecation.md) · [Design element](design-systems/design-element.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Figma variable](figma-variable.md) · [Handoff](design-systems/handoff.md) · [Instance](design-systems/instance.md) · [Interaction state](design-systems/interaction-state.md) · [Main component](design-systems/main-component.md) · [Mode](design-systems/mode.md) · [Nested component](design-systems/nested-component.md) · [Parent component](design-systems/parent-component.md) · [Scoping](design-systems/scoping.md) · [Selection state](design-systems/selection-state.md) · [Sibling component](design-systems/sibling-component.md) · [Slot](design-systems/slot.md) · [Source of truth](source-of-truth.md) · [Theme](theme.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md) · [Variation](design-systems/variation.md) · [Versioning](design-systems/versioning.md) · [Wrapper](design-systems/wrapper.md)
+
+**Writing systems & script terms (10):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Vertical text](../terms/vertical-text.md)
+
+**Language & linguistic terms (12):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [Autonym](../language-terms/linguistics/autonym.md) · [Dialect](../language-terms/linguistics/dialect.md) · [Exonym](../language-terms/linguistics/exonym.md) · [L1 speakers](../language-terms/linguistics/l1-speakers.md) · [L2 speakers](../language-terms/linguistics/l2-speakers.md) · [Language](../language-terms/linguistics/language.md) · [Macrolanguage](../language-terms/linguistics/macrolanguage.md) · [Phoneme](../language-terms/linguistics/phoneme.md) · [Pidgin](../language-terms/linguistics/pidgin.md) · [Sign language](../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md)
+
+**Typography (3):** [Line height](typography/line-height.md) · [Readability](typography/readability.md) · [Vertical trim](typography/vertical-trim.md)
+
+**Design tokens (19):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Casing](design-tokens/casing.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Density](design-tokens/density.md) · [Design token](design-token.md) · [Emphasis](design-tokens/emphasis.md) · [Hierarchy](design-tokens/hierarchy.md) · [Naming convention](design-tokens/naming-convention.md) · [Naming pattern](design-tokens/naming-pattern.md) · [Separator](design-tokens/separator.md) · [Spacing](design-tokens/spacing.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [White-label](design-tokens/white-label.md)
+
+**Systems thinking (3):** [Relationship](systems-thinking/relationship.md) · [Scaling](systems-thinking/scaling.md) · [System](systems-thinking/system.md)
+
+**Internationalization & localization terms (10):** [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Collation](../programming-terms/internationalization-and-localization/collation.md) · [ICU](../programming-terms/internationalization-and-localization/icu.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Language tag](../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../programming-terms/internationalization-and-localization/locale.md) · [Localization (l10n)](../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../programming-terms/text-shaping-and-layout/text-shaping.md)
+
+**Browse by topic (1):** [Typography](../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Web Components (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)
 * Foundations: [Atomic Design, chapter 2 (Brad Frost)](https://atomicdesign.bradfrost.com/chapter-2/)
 
-### Sources
+## Cited sources
 
 1. "Components are reusable parts of a user interface." - Components, GOV.UK Design System [https://design-system.service.gov.uk/components/](https://design-system.service.gov.uk/components/)
 2. "Patterns are best practice design solutions for specific user-focused tasks and page types." - Patterns, GOV.UK Design System [https://design-system.service.gov.uk/patterns/](https://design-system.service.gov.uk/patterns/)
@@ -119,8 +214,3 @@ The word covers more or less depending on who is speaking. In code, a component 
 4. "A primitive (or, unstyled component) is the lowest‑level building block that provides behavior and accessibility without any styling." - Definitions, components.build [https://www.components.build/definitions](https://www.components.build/definitions)
 5. "Base UI components are unstyled, don’t bundle CSS, and don’t prescribe a styling solution." - About Base UI [https://base-ui.com/react/overview/about](https://base-ui.com/react/overview/about)
 6. "These could be a whole range of things like buttons, icons, layouts, and more." - Guide to components in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)
-7. "Components are how something DOES work, inclusive of tradeoffs and constraints realized through a build process. Patterns describe how something SHOULD work" - Nathan Curtis, Patterns ≠ Components [https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8](https://nathanacurtis.substack.com/p/patterns-components-2ce778cbe4e8)
-8. "These atoms include basic HTML elements like form labels, inputs, buttons, and others that can't be broken down any further without ceasing to be functional." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-9. "In interfaces, molecules are relatively simple groups of UI elements functioning together as a unit." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-10. "Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms." - Brad Frost, Atomic Design, chapter 2 [https://atomicdesign.bradfrost.com/chapter-2/](https://atomicdesign.bradfrost.com/chapter-2/)
-11. "Web Components is a suite of different technologies allowing you to create reusable custom elements" - Web Components, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Web_components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)

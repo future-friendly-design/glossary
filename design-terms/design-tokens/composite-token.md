@@ -119,9 +119,9 @@ Try it with one heading from your own system. Write down every setting it has, a
 
 <summary>To save the look of text: which settings go in? (5)</summary>
 
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the text. A family name in the token does not say which font files your product has, so check those too
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A family name in the token does not say which font files your product has, so check those too
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. A weight that is in the token and not in the font files can come out as another weight or an imitation
-* [Letter spacing](../typography/letter-spacing.md): the space between all the characters. In the shared format it needs a unit, while the line height is a number with none
+* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between all the characters. In the shared format it needs a unit, while the line height is a number with none
 * [Line height](../typography/line-height.md): how much space each line takes up. It is one of the five parts, and it is easy to miss when the settings are put together by hand
 * [Typography](../../terms/typography.md): every choice about how text looks. In the shared format, it is the name of the composite type for text, with five required parts
 
@@ -155,15 +155,15 @@ Try it with one heading from your own system. Write down every setting it has, a
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Composite token</summary>
+<summary>Backlinks: 12 pages that link to Composite token</summary>
 
 **Design tokens (6):** [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Token group](token-group.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
 **Typography (1):** [Line height](../typography/line-height.md)
 
-**Design systems (6):** [Component](../component.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
+**Design systems (3):** [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
 
-**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md)
+**Font terms (1):** [Font weight](../../programming-terms/fonts/font-weight.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

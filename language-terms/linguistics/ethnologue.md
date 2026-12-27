@@ -53,7 +53,7 @@ It is often compared with [Glottolog](glottolog.md). Ethnologue is where you loo
 
 Ethnologue, a catalogue of the living languages of the world, matters most at the start of a project, when a team is deciding which languages to support and looks up who speaks them and where. What the team reads there can affect many later steps.
 
-A number of speakers can put a language on the team's list. The language then leads to a code, a translation and a [script](../writing-systems-and-scripts/script.md), and the script leads to a font. If the number did not mean what the team thought, all of that work may be for the wrong language. Some numbers count only [L1 speakers](l1-speakers.md), who learned the language first, as children. Others include [L2 speakers](l2-speakers.md), who learned it later.
+A number of speakers can put a language on the team's list. The language then leads to a code, a translation and a [script](../writing-systems-and-scripts/script.md), and the script and the language lead to a font. If the number did not mean what the team thought, all of that work may be for the wrong language. Some numbers count only [L1 speakers](l1-speakers.md), who learned the language first, as children. Others include [L2 speakers](l2-speakers.md), who learned it later.
 
 The code can go wrong too, because two languages can share a name. The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, tells people to check a code against its Ethnologue entry and other sources before they use it.<sup>4</sup> The code for the language of a web page is a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which may be shorter than the code in Ethnologue.
 
@@ -116,13 +116,11 @@ Ethnologue focuses on the languages people speak as their first language, and an
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Ethnologue</summary>
+<summary>Backlinks: 8 pages that link to Ethnologue</summary>
 
 **Language & linguistic terms (6):** [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 **Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
-
-**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

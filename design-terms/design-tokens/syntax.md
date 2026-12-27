@@ -140,13 +140,9 @@ To set your own rules, try this.
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Syntax</summary>
+<summary>Backlinks: 5 pages that link to Syntax</summary>
 
 **Design tokens (5):** [Casing](casing.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Separator](separator.md)
-
-**Design systems (1):** [Design system](../design-system.md)
-
-**Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
 </details>
 

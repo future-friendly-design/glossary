@@ -51,7 +51,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 
 ## Every sentence
 
-In the text, the tables and the reasons beside related terms. Where Script, Autonym or Line height breaks a rule here, the page is right.
+In the text, the tables and the reasons beside related terms. Where Script, Autonym or Line height breaks a rule here, the page is right. Sam gave the first example and the last rule; the rest is Claude's wording.
 
 - **It is literally true:** the right one acts, on the right thing. Sam found "Another language in the same script often needs little work on the fonts" on a page that had passed its reviews, and asked: "why is a language working on a font file?" (2026-12-26). The page now says "you can often keep the same font". A figure of speech that nobody can misread is fine, such as "the script rules will help you decide" on Script. So is a mistaken idea in quotation marks.
 - **Name the exact thing when a reader could take one for another:** the language, its script, its text or its speakers; a typeface, a font or a font file; a component, a token or the team.
@@ -97,7 +97,7 @@ On design token, design system and systems thinking pages the same model applies
 
 1. Look at what the page already has.
 2. Write down what changes what, with the page or source that says so beside each step. Start with what brings the term in or makes it change, such as a new language or a new font.
-3. Two effects of the same cause are not a chain. If you have only one step, read the pages the term links to, and never invent one. If there is still only one, a few sentences are enough, as for many pages about a source or an organization. With several causes, finish one chain before you start the next.
+3. Two effects of the same cause are not a chain. If you have only one step, read the pages the term links to, and never invent one. If there is still only one, a few sentences are enough. For a source, such as [Ethnologue](../../language-terms/linguistics/ethnologue.md), the chain starts when a team copies a fact out of it. With several causes, finish one chain before you start the next.
 
 | The term is | Show | Such as |
 | --- | --- | --- |
@@ -115,7 +115,7 @@ On design token, design system and systems thinking pages the same model applies
 
 ### Write it
 
-- **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
+- **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. Read the openings of several pages side by side, so that they do not all say "X connects A to B". An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
 - **Be specific:** Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
   - Does a page or a source say that the first leads to the second? A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
@@ -149,7 +149,6 @@ It does not repeat "Why it matters" or the example.
 
 - A table of scripts or languages "that do X" opens with a line that says the glossary does not cover every one, and to select a linked term to read more. That line has no source number.
 - Check each row against a source of its own, never by family.
-- Add rows and links as pages are written.
 - What a reader needs goes before the table. Text after it is only for something new, as on Line height, and never goes over the same ground again. Sam said this about two tables on Language, and using it on every page is Claude's proposal ([record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)).
 
 ## Length

@@ -166,7 +166,7 @@ To set up your own spacing, try this.
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Spacing</summary>
+<summary>Backlinks: 25 pages that link to Spacing</summary>
 
 **Design tokens (9):** [Alias token](alias-token.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme dimension](theme-dimension.md) · [Token group](token-group.md) · [Token type](token-type.md)
 
@@ -174,11 +174,11 @@ To set up your own spacing, try this.
 
 **Typography (1):** [Vertical trim](../typography/vertical-trim.md)
 
-**Design systems (9):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Parent component](../design-systems/parent-component.md) · [Slot](../design-systems/slot.md) · [Theme](../theme.md) · [Wrapper](../design-systems/wrapper.md)
+**Design systems (8):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Mode](../design-systems/mode.md) · [Parent component](../design-systems/parent-component.md) · [Slot](../design-systems/slot.md) · [Theme](../theme.md) · [Wrapper](../design-systems/wrapper.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 
-**Internationalization & localization terms (2):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md)
 
 </details>
 
