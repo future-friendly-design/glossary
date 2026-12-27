@@ -27,7 +27,7 @@ child_of: design-system
 contrasts_with:
   - figma-variable
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -101,19 +101,79 @@ To try this in your own file, start here.
 
 ***
 
-### Also called
+## References
 
-Figma: style, or by its kind: color style, text style, effect style, layout guide style, animation style. An effect style that holds a shadow is usually a box shadow in CSS, the code that styles web pages, so "box shadow" is the clearer name to use with developers. In everyday talk "style" can also mean the whole look of something. In CSS, developers use it for any rule that changes how a page looks. This page covers only the Figma sense.
+**Parent:** [Design system](../design-system.md)
+
+**Also called:**
+
+* Layer Style: the name in [Sketch](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/), a design tool, for a style on a shape
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Brand](../design-tokens/brand.md) · [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component library](component-library.md) · [Composite token](../design-tokens/composite-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Elevation](../design-tokens/elevation.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Figure styles](../typography/figure-styles.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Language](../../language-terms/linguistics/language.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Small caps](../typography/small-caps.md) · [Text style](text-style.md) · [Theme](../theme.md) · [Tracking](../typography/tracking.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To choose how to save a setting: a style, a variable or both? (8)</summary>
+
+* [Brand](../design-tokens/brand.md): one kind of theme. One text style can show another typeface for each brand when its font family is a variable
+* [Composite token](../design-tokens/composite-token.md): one token with several values that belong together. For text or a shadow, a style can bring one into Figma. There is no style for a border
+* [Design token](../design-token.md): a design decision that can be used in any tool. The style is not the token, and the two may not hold the same settings
+* [Figma variable](../figma-variable.md): a value saved under a name in Figma. It can be enough for one colour or one size, and a style keeps several settings together
+* [Language](../../language-terms/linguistics/language.md): people may read the same screen in English or Ukrainian. When the typeface is a variable, one style can show the right one for each
+* [Mode](mode.md): one of the sets of values you can switch between. A style changes with the mode only when it uses variables that have a value for each
+* [Scoping](scoping.md): limits where a variable shows up in Figma. Styles cannot be scoped, but you can hide one when you publish the library
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A shadow that is different in dark mode can be a style that uses variables
+
+</details>
+
+<details>
+
+<summary>To save text settings: what has to stay together? (5)</summary>
+
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. When people set it by hand, two headings can end up almost the same
+* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a text. It can be right for one size and wrong for another, so save the two together
+* [Line height](../typography/line-height.md): how much space each line takes up. It is easy to forget when somebody copies only the size
+* [Text style](text-style.md): the kind of style that holds the settings for text
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. The size and line height that suit one may not suit another, so save them together
+
+</details>
+
+<details>
+
+<summary>To share a style: what does it bring along, and what does it not say? (4)</summary>
+
+* [Accessibility](accessibility.md): whether people with disabilities can use what you make. A style called `Heading 1` does not make a heading for a screen reader, so say what the text is for
+* [Component library](component-library.md): the collection a team publishes. Styles can be published in it too, so everybody picks from the same ones
+* [CSS](../../programming-terms/css.md): the code that styles web pages. There, the parts of a text style are separate settings, so share the values as well as the name
+* [Elevation](../design-tokens/elevation.md): how far something looks lifted off the page. In CSS, the shadow of a box is `box-shadow`, and a developer may not know the name "effect style"
+
+</details>
+
+<details>
+
+<summary>Backlinks: 19 pages that link to Style</summary>
+
+**Design systems (8):** [Accessibility](accessibility.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md)
+
+**Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
+
+**Typography (2):** [Figure styles](../typography/figure-styles.md) · [Small caps](../typography/small-caps.md)
+
+**Design tokens (3):** [Composite token](../design-tokens/composite-token.md) · [Design token](../design-token.md) · [Elevation](../design-tokens/elevation.md)
+
+**Font terms (3):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [The difference between variables and styles (Figma Learn)](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
 
-### Sources
+## Cited sources
 
 1. "Animation styles can only be applied to objects while in Figma Motion." - Guide to styles in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360039238753-Guide-to-styles-in-Figma](https://help.figma.com/hc/en-us/articles/360039238753-Guide-to-styles-in-Figma)
 2. "Styles are built to hold a combination of values, where all values get expressed all at once." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
