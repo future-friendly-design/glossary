@@ -187,7 +187,7 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 104 pages that link to Design token</summary>
+<summary>Backlinks: 105 pages that link to Design token</summary>
 
 **Design tokens (26):** [Alias token](design-tokens/alias-token.md) · [Casing](design-tokens/casing.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Decision token](design-tokens/decision-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Elevation](design-tokens/elevation.md) · [Naming convention](design-tokens/naming-convention.md) · [Naming pattern](design-tokens/naming-pattern.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Separator](design-tokens/separator.md) · [Spacing](design-tokens/spacing.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Syntax](design-tokens/syntax.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token flattening](design-tokens/token-flattening.md) · [Token group](design-tokens/token-group.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token type](design-tokens/token-type.md) · [Token value](design-tokens/token-value.md) · [White-label](design-tokens/white-label.md)
 
@@ -208,6 +208,8 @@ To try this in your own system, start here.
 **Internationalization & localization terms (3):** [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../programming-terms/text-shaping-and-layout/complex-text-layout.md)
+
+**Text encoding & character terms (1):** [Enclosing mark](../programming-terms/text-in-software/enclosing-mark.md)
 
 **Browse by topic (1):** [Typography](../terms/typography.md)
 

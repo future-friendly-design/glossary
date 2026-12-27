@@ -14,7 +14,7 @@ related:
   - segmentation
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -61,6 +61,8 @@ Chinese and Japanese are the well-known cases, but composition is not limited to
 
 An input method editor is not a [keyboard layout](keyboard-layout.md). A layout is a set of fixed rules, so the same keys always give the same character. An IME is a second way in, built for characters that the keys do not offer,<sup>11</sup> and it usually works by asking the person to choose. A product has to work with both.
 
+Adding Japanese or Chinese to a product therefore reaches its text field [component](../../design-terms/component.md). People can now type in it with an input method editor, so the component has to allow for text that is not confirmed yet, and so does everything the team has built with it, such as a search or a chat.
+
 ### Common mistake
 
 Treating every key press as finished text. A search box that searches on each key press runs a search for `s`, then for し, then for 詩, all before the person has reached 市. A character counter counts symbols that are about to be replaced. A form that checks its input while it is typed shows an error for a word that is only half made. And a message field that sends when Enter is pressed sends too early, because Enter is also a key people press to accept a suggestion.<sup>12</sup> None of this shows up when the product is tested by typing English on a laptop, which is how it reaches the people who type this way every day.
@@ -83,9 +85,10 @@ For each of those mistakes the fix is the same: let the composition finish befor
 
 <details>
 
-<summary>To design a text field: when is the text finished? (4)</summary>
+<summary>To design a text field: when is the text finished? (5)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a counter should wait until they confirm
+* [Component](../../design-terms/component.md): a reusable piece of an interface. A text field is one, and a search or a chat is often built with it, so say in its specification what it does until the person confirms the text
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press `^` and then `e` to write `ê`, so text that is not finished yet can happen in French too
 * [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. Its symbols can appear in the field first and then be replaced, so wait to search or to show an error until the person confirms
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
@@ -104,13 +107,15 @@ For each of those mistakes the fix is the same: let the composition finish befor
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Input method editor (IME)</summary>
+<summary>Backlinks: 10 pages that link to Input method editor (IME)</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md)
 
 **Writing systems & script terms (6):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Syllabary](../../language-terms/writing-systems-and-scripts/syllabary.md)
 
 **Language & linguistic terms (1):** [Endangered language](../../language-terms/linguistics/endangered-language.md)
+
+**Text encoding & character terms (1):** [Full-width](../text-in-software/full-width.md)
 
 </details>
 

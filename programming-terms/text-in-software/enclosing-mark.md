@@ -14,7 +14,7 @@ related:
   - unicode
 child_of: combining-mark
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,6 +40,8 @@ Sometimes a ring or a box belongs to the character inside it: a digit inside a c
 
 The enclosing mark is the third and last member of [Unicode](unicode.md)'s [Mark](../../language-terms/writing-systems-and-scripts/mark.md) category, alongside the nonspacing combining mark, which adds no width, and the [spacing combining mark](spacing-combining-mark.md), which does.<sup>2</sup> Its short name in Unicode is `Me`. Unicode also counts it as a kind of nonspacing mark, one that goes around its base rather than over, under, or through it.<sup>3</sup> It has no width of its own, and it can still make the text wider, because the shape has to fit around the base.<sup>4</sup> For software the same rule applies as for other combining marks: the base and the enclosing mark together are a single [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, so cursor movement, selection, and counting should treat them as one.<sup>5</sup>
 
+Suppose a writer starts a label with the keycap `1️⃣`. In our test in Chrome 159 on a Mac (December 2026), the digit and its box both came from Apple's emoji [font](../fonts/font.md), and they stayed blue in a label that we made red. So when a team changes the font of its labels, or the [design token](../../design-terms/design-token.md) for their colour, the number may not change with them. A team that wants it to match has the [component](../../design-terms/component.md) draw the circle or the box, so the writer types an ordinary `1` and leaves the enclosing mark out.
+
 ***
 
 ## References
@@ -54,6 +56,16 @@ The enclosing mark is the third and last member of [Unicode](unicode.md)'s [Mark
 
 * [Character](character.md): the basic unit of text that software stores. The keycap 1️⃣ is three of them, so a cut after the first leaves a plain `1`
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It holds the mark and what is inside it, so cut and count by clusters, and the keycap stays whole
+
+</details>
+
+<details>
+
+<summary>To number the steps in a design: will the number match the label? (3)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If it draws the circle around a step number, the number stays ordinary text in the label's own font and colour
+* [Design token](../../design-terms/design-token.md): a design decision saved under a name. A new colour for the label may not reach a keycap such as 1️⃣, because an emoji can bring its own colours
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The keycap can come from the emoji font of the device, so it can look different on another one
 
 </details>
 

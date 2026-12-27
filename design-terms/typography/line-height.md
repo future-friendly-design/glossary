@@ -187,7 +187,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 44 pages that link to Line height</summary>
+<summary>Backlinks: 45 pages that link to Line height</summary>
 
 **Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md)
 
@@ -206,6 +206,8 @@ If another way suits your team, use it.
 **Font terms (4):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+
+**Text encoding & character terms (1):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 
