@@ -123,12 +123,13 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 <details>
 
-<summary>To support a script with capitals: which habits are its own? (4)</summary>
+<summary>To support a script with capitals: which rules does the script or the language add? (5)</summary>
 
 * [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): used to write Armenian. It has capital and small letters, so check that the font has both
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. When capitals look like another font or turn into boxes, the font may have no glyphs for them
 * [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. Sentences do not start with a capital. With an uppercase setting, some browsers change the letters to capitals and others leave them as they were
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. `Σ` becomes `ς` at the end of a word and `σ` in other places, so going back to small letters needs the whole word
+* [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md): the rules one language has for using a script. It decides which words take a capital. German gives one to every noun, so do not let one style decide for every language
 
 </details>
 

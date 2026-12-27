@@ -135,11 +135,13 @@ Many decisions in a design file are written in CSS as the value of a property, s
 
 <details>
 
-<summary>Backlinks: 13 pages that link to CSS</summary>
+<summary>Backlinks: 16 pages that link to CSS</summary>
 
 **Design tokens (11):** [Breakpoint](../design-terms/design-tokens/breakpoint.md) · [Casing](../design-terms/design-tokens/casing.md) · [Controlled vocabulary](../design-terms/design-tokens/controlled-vocabulary.md) · [Design token](../design-terms/design-token.md) · [Elevation](../design-terms/design-tokens/elevation.md) · [Naming pattern](../design-terms/design-tokens/naming-pattern.md) · [Separator](../design-terms/design-tokens/separator.md) · [Spacing](../design-terms/design-tokens/spacing.md) · [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) · [Token flattening](../design-terms/design-tokens/token-flattening.md) · [Token name](../design-terms/design-tokens/token-name.md)
 
 **Design systems (2):** [Interaction state](../design-terms/design-systems/interaction-state.md) · [Selection state](../design-terms/design-systems/selection-state.md)
+
+**Internationalization & localization terms (3):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Truncation](internationalization-and-localization/truncation.md)
 
 </details>
 
