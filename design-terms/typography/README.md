@@ -52,7 +52,7 @@ In typography, a descender is the part of a glyph that drops below the baseline,
 
 #### Space between letters
 
-Kerning adjusts the space between one pair of letters. Tracking adjusts the space in a whole piece of text by the same amount, and letter spacing is another name for it, used in Figma and CSS.
+Kerning adjusts the space between one pair of letters. Tracking adjusts the space between all the letters of a piece of text by the same amount, and letter spacing is another name for it, used in Figma and CSS.
 
 [**Kerning**](kerning.md)
 

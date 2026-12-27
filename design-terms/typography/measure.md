@@ -75,7 +75,7 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 
 **Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> Most letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>19</sup> We set the 78 character sentence above at 16px in Chrome, and divided its width by the width of `1ch`. It was about 56ch wide in Georgia, and 63 to 64ch in Arial, Verdana and Times New Roman (December 2026).
 
-Chinese, Japanese and Korean text is different, because its characters are all about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
+Chinese, Japanese and Korean text is different, because its characters are about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
 
 ***
 
