@@ -64,7 +64,7 @@ The font does not place anything. A font is a file, and the placing is done by t
 
 Kerning is a refinement that gives better typographic quality,<sup>13</sup> and in a design tool you can often switch it off. Placing marks is different, because the word itself can depend on it.
 
-The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) needs its marks placed too. In Latin, [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) or [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) text, each separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is expected to be placed on its base letter in this way.<sup>14</sup>
+The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) needs its marks placed too. In Latin, [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) or [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) text, Microsoft's guide for font makers has the shaping engine place each separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) on its base letter in this way.<sup>14</sup> The base letter is the letter that the accent belongs to, such as the e in é.
 
 ***
 
