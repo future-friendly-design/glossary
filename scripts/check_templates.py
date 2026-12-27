@@ -11,8 +11,7 @@ the only list of sections there is. In that table, a heading is in backticks, "E
 that every page needs, {Script} stands for a name, and "..." stands for any ending.
 
 It prints a reminder when a page has a section that its template does not list, or lacks one that every page needs.
-It does not look at the order, or at the smaller #### headings. The one exception is "Also called" on a page that has
-an older bottom part, where it belongs after the ***. scripts/references.py checks the layout of the newer one.
+It does not look at the order, or at the smaller #### headings. scripts/references.py checks the part below the ***.
 
 The wording is in scripts/words-to-avoid.txt. Code and the quotes under Cited sources are left out.
 """
@@ -72,14 +71,7 @@ def headings(text):
     return [re.sub(r"&#x20;|<a\b.*?</a>", "", h).strip() for h in found]
 
 
-# A page that is not converted to the References layout yet has these headings. The reminder is only about its other
-# sections, because pages are converted a whole cluster at a time
-OLDER = {"### Also called": None, "### Further reading": "### Further learning", "### Sources": "## Cited sources"}
-
-
 def differences(page_headings, template):
-    if "## References" not in page_headings:
-        page_headings = [h for h in (OLDER.get(h, h) for h in page_headings) if h] + ["## References"]
     extra = [h for h in page_headings if not any(p.match(h) for p, _, _ in template)]
     missing = [name for p, name, every in template if every and not any(p.match(h) for h in page_headings)]
     return extra, missing
@@ -93,8 +85,6 @@ def reminders(texts, templates):
         if not templates.get(name):
             yield f"{FOLDER}/{name}.md has no table \"Headings, in order\" to compare {path} with"
             continue
-        if re.search(r"^### Also called\b.*?^\*\*\*[ \t]*$", without_code(text), re.M | re.S):
-            yield f"{path} has \"Also called\" too high. Move it after the ***, just before Related terms and mentions"
         extra, missing = differences(headings(text), templates[name])
         for h in extra:
             yield f"{path} has the section \"{h}\", which {FOLDER}/{name}.md does not list. Rename it, or update the template"
@@ -111,7 +101,7 @@ def read_words(text):
 def wording(texts, words):
     for path, text in sorted(texts.items()):
         body = re.sub(r"\A---\n.*?\n---(?:\n|$)", "", text, flags=re.S)
-        body = without_code(re.split(r"^(?:### Sources|## Cited sources)\b", body, maxsplit=1, flags=re.M)[0])
+        body = without_code(re.split(r"^## Cited sources\b", body, maxsplit=1, flags=re.M)[0])
         body = re.sub(r"\]\([^)]*\)", "]", body)
         for m in sorted((m for w in words for m in w.finditer(body)), key=lambda m: m.start()):
             yield f"{path} says \"{' '.join(m[0].split())}\", which {WORDS} asks us to avoid. Leave it out, or say what happens in plain words"

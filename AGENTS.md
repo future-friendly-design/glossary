@@ -18,7 +18,6 @@ If you are using the glossary to answer a question, not editing it, the next sec
   Do not answer from the font alone: direction, text length, line height, formats and components can all change.
 - **To help a team take a design into code:** use the pages to remember what is easy to miss, what it breaks, and which page to open next.
 - **Follow the reasons, not the whole list.** Links in the text and the tables say why they matter, and so do the groups under "Related terms and mentions".
-  Only [Vertical text](terms/vertical-text.md) still has a plain A to Z line there, with no reasons, so use it only when the text did not lead you on.
   The Backlinks block only says which pages mention this one.
 - **If nothing matches,** the glossary has no entry for it yet; say so rather than treating a nearby term as the same thing.
 
@@ -41,7 +40,6 @@ What the page sections hold, for a reader (a page has only the ones it needs, an
 | Further learning | Pages to learn more from |
 | Cited sources | The numbered sources behind the small raised numbers in the text, most with the quoted words and a link |
 
-Vertical text still says Further reading and Sources for the last two.
 The two topic pages, [Characters, encoding & text model](terms/characters-encoding.md) and [Reference sources](terms/reference-sources.md), have a layout of their own.
 
 To back up a fact, quote and link the source listed under Cited sources, not only the glossary page.
@@ -81,7 +79,7 @@ One malformed file fails the entire sync, not just that page.
 - The landing page (`README.md`) of its section links to it.
 - The entry has its Definition, and everything below the `***` in the layout of [every-page.md, "References"](maintainer-docs/entry-templates/every-page.md#references). `python3 scripts/references.py PAGE` says what to change. Its other sections are in the [template](maintainer-docs/entry-templates/README.md) for its kind of page.
 - Every entry it links to, apart from its parent, is in one of its groups, with a reason. When the other entry links back, the check only prints a reminder, so also read what `references.py` prints: only a term that the page names to say that it means something else may stay out.
-- Every entry it links to lists it under "Related terms and mentions". The check only reminds you when that entry is Vertical text, which still has the older one-line list, because converting that page adds it.
+- Every entry it links to lists it under "Related terms and mentions".
   When that entry has a Backlinks block, do not type the link: run `python3 scripts/backlinks.py PAGE`, which writes the block and nothing else. `--check` changes nothing.
 - Every `related` slug has an entry, and every `tags` slug has one or is a known topic tag.
 - If the entry has `aliases` or `tool_names`, its search `keywords` match them: run `python3 scripts/keywords.py PAGE`, and never type them.

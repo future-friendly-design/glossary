@@ -60,6 +60,9 @@ The one A to Z list still passes.
 **Added 2026-12-26, one page left:** the other sections are converted too, so 232 pages have the layout.
 Only [Vertical text](../terms/vertical-text.md) still has the A to Z list. It is in `terms/`, and not in the folder of its section, Writing systems & scripts.
 
+**Added 2026-12-26, every page:** Vertical text was converted later the same day, so all 233 written entries have the layout, and the guides no longer describe the older one.
+`scripts/check_glossary.py` still accepts the older headings, so that a page brought back from an older branch does not fail the check on `main` (Claude's choice).
+
 **Added 2026-12-26, the number of groups:** asked whether the 13 groups on [Language](../language-terms/linguistics/language.md) are too many, Sam decided: "13 groups closed isn't too many if they are genuinely helpful. Thats why they are in collapsible."
 Claude reads this as a rule for every page: there is no fixed limit, and each group has to help a reader.
 

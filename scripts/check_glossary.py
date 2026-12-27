@@ -55,7 +55,7 @@ RELATED_WITHOUT_ENTRY = {("terms/reference-sources.md", "i18n-engineering")}
 NOT_ON_THE_SITE = ("adr-decisions/", "maintainer-docs/")
 # Placeholder pages, still to be written. Remove one when its entry is written.
 UNFINISHED = {"design-terms/design-tokens/pure-alias.md"}
-# The last two have the older name on pages that are not converted to the References layout yet
+# No page has the older names of the last two any more. They still pass, so a page brought back from an older branch does not fail on main
 SECTIONS = ("## Definition", "### Related terms and mentions", "### Further learning|### Further reading", "## Cited sources|### Sources")
 
 
