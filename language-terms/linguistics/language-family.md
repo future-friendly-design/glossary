@@ -61,7 +61,7 @@ The family can also help to group a long list. [Glottolog](glottolog.md), a free
 
 Thinking that two languages are related because they share a script. Japanese and Mandarin Chinese both use [Han characters](../writing-systems-and-scripts/han-characters.md), but they belong to different families.<sup>15</sup>
 
-Look up the family and the script separately. The family tells you about the history of a language, and the script and the orthography tell you what the screen has to show.
+Look up the family and the script separately. The family tells you about the history of a language, and the script and the rules for writing the language tell you what the screen has to show.
 
 ***
 
