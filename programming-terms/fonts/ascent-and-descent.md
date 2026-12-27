@@ -43,7 +43,7 @@ tags:
 
 Ascent and descent are two measurements in a font that tell software how much room to leave above and below the baseline.<sup>1</sup>
 
-The ascent is the height above the [baseline](../../design-terms/typography/baseline.md), the invisible line that letters such as x sit on. The descent is the depth below it. Both belong to the whole [font](font.md), the file that holds the shapes software uses to show text. A font file can store up to three pairs of these numbers, and the system or the app decides which pair it uses.<sup>2</sup>
+The ascent is the height above the [baseline](../../design-terms/typography/baseline.md), the invisible line that letters such as x sit on. The descent is the depth below it. Both belong to the whole [font](font.md), the file that holds the shapes software uses to show text. A font file can store three pairs of these numbers, and the system or the app decides which pair it uses.<sup>2</sup>
 
 They are easy to mix up with an [ascender](../../design-terms/typography/ascender.md) and a [descender](../../design-terms/typography/descender.md). Those are parts of one [glyph](glyph.md), the shape a font holds for a [character](../text-in-software/character.md), such as the top of an `h` or the tail of a `p`. The ascent and the descent do not have to match any one glyph.<sup>3</sup> A mark can reach past them. In the font Noto Sans Thai Looped, the lower mark in ฎู goes below the descent, as we measured in Chrome in December 2026.
 
@@ -57,7 +57,7 @@ One page can also use two fonts. A [fallback font](fallback-font.md), the one so
 
 A new language can show that the two numbers do not leave enough room. Google's guide for font makers asks for an ascent as tall as the Vietnamese letter Ắ, and strongly suggests planning for it even in a font that does not support Vietnamese yet.<sup>7</sup> Not every font is made this way, so check each one with real text in every language you support.
 
-Many font files also store a top and a bottom limit for Windows, and some Windows software cuts off the parts of a glyph that go past them.<sup>8</sup> If marks are cut off in one app and not in another, the font may be the cause, and a higher line height alone may not fix it.
+In many font files, one of the three pairs is a top and a bottom limit for Windows, and some Windows software cuts off the parts of a glyph that go past them.<sup>8</sup> If marks are cut off in one app and not in another, the font may be the cause, and a higher line height alone may not fix it.
 
 ***
 
