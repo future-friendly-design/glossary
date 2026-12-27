@@ -67,11 +67,11 @@ Comparing or searching the text that people enter without normalizing first. A s
 * **Compatibility forms (NFKC/NFKD) are stronger and lossy:** they can help a search find more, but they erase differences that can matter, so never save the result in place of the text.<sup>11</sup> They suit a search better than a check for whether two names are the same, because they treat `①` and `1` as equal.
 * **Consistency across the stack:** the front end, back end, and database all have to compare two names as if both were normalized. If one of them does not, it can say that two names are different when the others say that they match.
 
-You may think that normalized text also has the right length for a character limit. We tested this in Chrome 159 (December 2026) with `ẹ́`, which is used to write Yoruba<sup>12</sup> and which a reader counts as one character, and JavaScript counted more than one [code unit](code-unit.md) in both NFC and NFD. To try it, run one line at a time in a browser's console, where you can type code:
+You may think that normalized text also has the right length for a character limit. We tested this in Chrome 159 (December 2026) with `कि`, which is used to write Hindi<sup>12</sup> and which a reader counts as one character, and JavaScript counted more than one [code unit](code-unit.md) in both NFC and NFD. To try it, run one line at a time in a browser's console, where you can type code:
 
 ```js
-"ẹ́".normalize("NFC").length // 2
-"ẹ́".normalize("NFD").length // 3
+"कि".normalize("NFC").length // 2
+"कि".normalize("NFD").length // 2
 ```
 
 For a limit that people see, count [grapheme clusters](grapheme-cluster.md) instead.
@@ -146,4 +146,4 @@ For a limit that people see, count [grapheme clusters](grapheme-cluster.md) inst
 9. "Map fullwidth and halfwidth code points to their decomposition mappings" - RFC 8265, IETF, section 3.3.1 [https://www.rfc-editor.org/rfc/rfc8265.txt](https://www.rfc-editor.org/rfc/rfc8265.txt)
 10. "Content authors SHOULD use Unicode Normalization Form C (NFC) wherever possible for content. Note that NFC is not always appropriate to the content or even available to content authors in some languages" - Character Model for the World Wide Web: String Matching, W3C [https://www.w3.org/TR/charmod-norm/](https://www.w3.org/TR/charmod-norm/)
 11. "Normalization Forms KC and KD must not be blindly applied to arbitrary text. Because they erase many formatting distinctions, they will prevent round-trip conversion to and from many legacy character sets" - Unicode Standard Annex #15: Unicode Normalization Forms [https://www.unicode.org/reports/tr15/](https://www.unicode.org/reports/tr15/)
-12. `{ẹ́}`, in the list of characters commonly used to write Yoruba (`exemplarCharacters`) - Unicode CLDR, release 49.1, language data for Yoruba [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml)
+12. "किसी को विच्छेद न करें", a Hindi text that starts with `कि` - Unicode CLDR, release 49.1, language data for Hindi [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml)
