@@ -14,8 +14,10 @@ related:
   - font
   - font-weight
   - variable-font
+  - typography
+child_of: typography
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,17 +74,106 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 ***
 
+## References
+
+**Parent:** [Typography](../../terms/typography.md)
+
+**Also called:**
+
+* Font family: the name in CSS, the code that styles web pages, as in [`font-family`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family)
+* Family: a short name for the same thing in [Monotype's glossary](https://support.monotype.com/en/articles/8949273-glossary)
+
 ### Related terms and mentions
 
-[Abjad](../../language-terms/writing-systems-and-scripts/abjad.md) · [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Ascender](../../design-terms/typography/ascender.md) · [Ascent and descent](ascent-and-descent.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brand](../../design-terms/design-tokens/brand.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cap height](../../design-terms/typography/cap-height.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](../../design-terms/typography/descender.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Figma variable](../../design-terms/figma-variable.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glyph](glyph.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Kerning](../../design-terms/typography/kerning.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](../../design-terms/typography/measure.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Noto fonts](noto-fonts.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Platform](../../design-terms/design-systems/platform.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [SIL fonts](sil.md) · [SILICON](../../language-terms/linguistics/silicon.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Style](../../design-terms/design-systems/style.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Theme](../../design-terms/theme.md) · [Theme dimension](../../design-terms/design-tokens/theme-dimension.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Token type](../../design-terms/design-tokens/token-type.md) · [Typography](../../terms/typography.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md) · [Variable font](variable-font.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [x-height](../../design-terms/typography/x-height.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To say what you mean: is it the design or the file? (4)</summary>
+
+* [CSS](../css.md): the code that styles web pages. The code calls a typeface a font family, so look for the property `font-family`
+* [Font](font.md): the file that carries the typeface into software. A licence is for the font files, and the look of a product comes from the typeface
+* [Glyph](glyph.md): the shape a font holds for a character. The typeface is the design that these shapes share
+* [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. "Script" also means a set of symbols, such as Latin, so say which of the two you mean
+
+</details>
+
+<details>
+
+<summary>To add a language: which typeface goes beside the one you have? (7)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters connect, so ask somebody who reads it to judge a typeface by whole words
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. One character can need another shape in each language, so choose a typeface for each of the three. Most have no italic
+* [Language](../../language-terms/linguistics/language.md): list the scripts that your languages are written in, and choose a typeface for each script
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a typeface drawn only for Latin has no shapes for Thai or Arabic text
+* [Noto fonts](noto-fonts.md): a free collection of fonts that are designed to look consistent across many scripts. Readers may still prefer another typeface for their script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Adding one to a typeface is new design work, for somebody who knows how that script is written
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks can stack above the consonants, so check that a typeface for Thai still fits your line height
+
+</details>
+
+<details>
+
+<summary>To check what a family has: is every weight and style you want in it? (6)</summary>
+
+* [Faux bold](faux-bold.md): bold that software imitates when the family has no bold. Nobody drew it, so it is not part of the typeface
+* [Faux italic](faux-italic.md): italic that software imitates by slanting the letters. Some families have a real italic, and some have none
+* [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits, such as the ones that line up in a column of prices. Not every typeface has them
+* [Font weight](font-weight.md): how thick the strokes are. One typeface may come in nine weights, and another in only one
+* [Small caps](../../design-terms/typography/small-caps.md): small capital letters, drawn to sit beside lowercase ones. Not every typeface has them
+* [Variable font](variable-font.md): one file that holds a range of weights or other styles of a typeface, so you may be able to use a weight between two named ones
+
+</details>
+
+<details>
+
+<summary>To change the typeface: what do you look at again? (5)</summary>
+
+* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has its own two numbers, so a label that looked centred may not
+* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell letters apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for the new typeface
+* [Measure](../../design-terms/typography/measure.md): the length of a line. Letters can be wider or narrower in the new typeface, so the same column holds a different number of characters
+* [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. A typeface with a large one looks bigger at the same font size
+
+</details>
+
+<details>
+
+<summary>To save your choice: where does the typeface go in the system? (5)</summary>
+
+* [Brand](../../design-terms/design-tokens/brand.md): can have a typeface of its own. That typeface is a choice for the scripts it was drawn for, so choose one for each other script
+* [Design system](../../design-terms/design-system.md): "we use this typeface" does not say which weights, styles and files, so write those down as well
+* [Design token](../../design-terms/design-token.md): a design decision with a name. A token called `font-family-body` can stand for one typeface in Latin text and another in Arabic text
+* [Text style](../../design-terms/design-systems/text-style.md): saves the typeface with its weight, size and line height. When the typeface changes, check the other three
+* [Theme](../../design-terms/theme.md): can give one token another typeface for each language or brand
+
+</details>
+
+<details>
+
+<summary>Backlinks: 70 pages that link to Typeface</summary>
+
+**Font terms (11):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [SIL fonts](sil.md) · [Variable font](variable-font.md)
+
+**Writing systems & script terms (32):** [Abjad](../../language-terms/writing-systems-and-scripts/abjad.md) · [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (2):** [Language](../../language-terms/linguistics/language.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+
+**Typography (13):** [Ascender](../../design-terms/typography/ascender.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [x-height](../../design-terms/typography/x-height.md)
+
+**Design tokens (4):** [Brand](../../design-terms/design-tokens/brand.md) · [Design token](../../design-terms/design-token.md) · [Theme dimension](../../design-terms/design-tokens/theme-dimension.md) · [Token type](../../design-terms/design-tokens/token-type.md)
+
+**Design systems (7):** [Design system](../../design-terms/design-system.md) · [Figma variable](../../design-terms/figma-variable.md) · [Platform](../../design-terms/design-systems/platform.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-family (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family)
 * Design tools: [Explore text properties (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 * Foundations: [Glossary (Monotype)](https://support.monotype.com/en/articles/8949273-glossary)
 
-### Sources
+## Cited sources
 
 1. "A typeface (or font family) is a design of letters, numbers and other symbols, to be used in printing or for electronic display" - Glossary: Font family/Family/Typeface, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
 2. "font refers to the physical embodiment (whether it’s a case of metal pieces or a computer file) while typeface refers to the design (the way it looks)" - Glossary: Font, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)

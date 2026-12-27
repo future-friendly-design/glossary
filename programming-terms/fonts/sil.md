@@ -17,8 +17,9 @@ related:
   - iso-639-3
   - ethnologue
   - unicode-standard
+child_of: font
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -83,16 +84,85 @@ This matters most when you choose a font for a language that your [brand](../../
 
 ***
 
+## References
+
+**Parent:** [Font](font.md)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Brand](../../design-terms/design-tokens/brand.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../text-in-software/character.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Noto fonts](noto-fonts.md) · [Reference sources](../../terms/reference-sources.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SILICON](../../language-terms/linguistics/silicon.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Typeface](typeface.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To find an SIL font: does it have one for your script? (8)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): SIL has Scheherazade New, made for languages written in Arabic script, and not only for Arabic
+* [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md): SIL has BJCree, in the style that Cree and Naskapi communities in Canada prefer
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): SIL has several fonts for it, such as Andika for people who are learning to read, and Charis for a wide range of languages
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): SIL has Annapurna SIL, made for the more than 225 languages written in this script
+* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): SIL has Abyssinica SIL, with forms for the languages Sebat Bet Gurage and Gumuz
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): SIL has Gentium, which covers Latin and Cyrillic too, so one family can serve all three
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): thousands of languages use it, many with letters that other fonts leave out. Charis was made for these languages
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. SIL has fonts for scripts that few other fonts serve, so look in its catalogue for yours
+
+</details>
+
+<details>
+
+<summary>To check the font with real text: does it have what your readers need? (8)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. Check that the font has every one your language needs, and then test real words
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that changes a sound or a meaning. Many fonts leave out the less common ones, and SIL fonts often have them
+* [Font coverage](font-coverage.md): the characters a font has shapes for. When your font stops short of a language, compare what Noto and SIL cover
+* [Glyph](glyph.md): the shape a font holds for a character. An SIL font can hold several for one symbol, so find out which form your readers use
+* [Language](../../language-terms/linguistics/language.md): ask people who read it to check real text, because a font can have every character, and some in a form they do not use
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Test the marks in real words, and not only the letters
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the less common ones your language uses, such as letters with an added hook
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Languages that share the Myanmar script use different forms, and SIL's font Padauk has several of them
+
+</details>
+
+<details>
+
+<summary>To add an SIL font to a product: what do you set up? (4)</summary>
+
+* [Brand](../../design-terms/design-tokens/brand.md): when a brand's font lacks characters for a language, an SIL font may have them. Compare the two fonts in one line of text
+* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the SIL font as the fallback for its script
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. The licence counts this as a change, so the smaller file may need a new name
+* [Noto fonts](noto-fonts.md): another free collection, under the same licence. It aims for every script, and SIL's fonts are made around particular communities, so compare both
+
+</details>
+
+<details>
+
+<summary>To tell SIL's work apart: is it a font, a code or a catalogue? (5)</summary>
+
+* [Ethnologue](../../language-terms/linguistics/ethnologue.md): SIL's catalogue of the world's languages. It tells you about a language, and has no fonts
+* [ISO 639-3](../../language-terms/linguistics/iso-639-3.md): the set of three-letter codes for languages. SIL looks after it, so ask SIL when a language has no code
+* [SILICON](../../language-terms/linguistics/silicon.md): a different organization with a name that looks alike. It does not make the SIL fonts
+* [Typeface](typeface.md): the design that a font carries. Not every one from SIL has "SIL" in its name: Padauk does not
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. SIL's staff propose new characters to it, when a language needs them
+
+</details>
+
+<details>
+
+<summary>Backlinks: 12 pages that link to SIL fonts</summary>
+
+**Font terms (5):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Noto fonts](noto-fonts.md)
+
+**Language & linguistic terms (3):** [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+
+**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+
+**Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [SIL Open Font License, official text](https://openfontlicense.org/open-font-license-official-text/)
 * Foundations: [Fonts (SIL Language Technology)](https://software.sil.org/fonts/)
 
-### Sources
+## Cited sources
 
 1. "SIL designs and maintains free, open-source fonts", and "specialized fonts for minority-language and complex scripts" - Fonts, SIL Language Technology [https://software.sil.org/fonts/](https://software.sil.org/fonts/)
 2. "a file containing a collection of glyphs and related supporting information used to render text" - Glossary, Computers and Writing Systems (SIL, archived site) [https://scripts.sil.org/cms/scripts/page.php?id=glossary&site\_id=nrsi](https://scripts.sil.org/cms/scripts/page.php?id=glossary&site_id=nrsi)

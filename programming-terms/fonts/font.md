@@ -15,8 +15,9 @@ related:
   - fallback-font
   - font-weight
   - variable-font
+child_of: typeface
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -75,17 +76,117 @@ A [variable font](variable-font.md) is the exception, a single file that holds a
 
 ***
 
+## References
+
+**Parent:** [Typeface](typeface.md)
+
+**Also called:**
+
+* Font file: a longer name that makes clear you mean the file and not the design, as in [Monotype's glossary](https://support.monotype.com/en/articles/8949273-glossary)
+
 ### Related terms and mentions
 
-[Abjad](../../language-terms/writing-systems-and-scripts/abjad.md) · [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Ascender](../../design-terms/typography/ascender.md) · [Ascent and descent](ascent-and-descent.md) · [Baseline](../../design-terms/typography/baseline.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Case mapping](../internationalization-and-localization/case-mapping.md) · [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Code point](../text-in-software/code-point.md) · [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Component anatomy](../../design-terms/design-systems/component-anatomy.md) · [Composite token](../../design-terms/design-tokens/composite-token.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Creole](../../language-terms/linguistics/creole.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Descender](../../design-terms/typography/descender.md) · [Design element](../../design-terms/design-systems/design-element.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [GSUB](gsub.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Kerning](../../design-terms/typography/kerning.md) · [Keyboard layout](../internationalization-and-localization/keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md) · [Language tag](../internationalization-and-localization/language-tag.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Ligature](ligature.md) · [Line height](../../design-terms/typography/line-height.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Logosyllabary](../../language-terms/writing-systems-and-scripts/logosyllabary.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Measure](../../design-terms/typography/measure.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Noto fonts](noto-fonts.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [Option token](../../design-terms/design-tokens/option-token.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Pseudolocalization](../internationalization-and-localization/pseudolocalization.md) · [Readability](../../design-terms/typography/readability.md) · [Reference sources](../../terms/reference-sources.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Reph](../../language-terms/writing-systems-and-scripts/reph.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [SIL fonts](sil.md) · [SILICON](../../language-terms/linguistics/silicon.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Text expansion](../internationalization-and-localization/text-expansion.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tofu](tofu.md) · [Token group](../../design-terms/design-tokens/token-group.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Typeface](typeface.md) · [Typography](../../terms/typography.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md) · [Variable font](variable-font.md) · [Vertical text](../../terms/vertical-text.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [Virama](../../language-terms/writing-systems-and-scripts/virama.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [x-height](../../design-terms/typography/x-height.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To choose fonts for all of your languages: what does each language need? (8)</summary>
+
+* [Font coverage](font-coverage.md): the characters a font has shapes for. Check it for each language, and with the text that people type in, such as names
+* [Language](../../language-terms/linguistics/language.md): two languages can share a script and need different letters. A font made for Arabic may not have every letter that Urdu needs
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. A font made for English may not have the marks that Vietnamese needs
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Look here when your main font has no shapes for a script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. A font may hold one script or several, so list the scripts you need before you choose fonts
+* [SIL fonts](sil.md): free fonts from SIL Global. Look here when a language needs symbols that most fonts leave out
+* [Typeface](typeface.md): the design that a font carries. One drawn for Latin may have nothing for Thai, so choose a typeface for each script
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. With every symbol in the font, Vietnamese may still need a larger line height than French
+
+</details>
+
+<details>
+
+<summary>To find out why text looks wrong: is it the font? (7)</summary>
+
+* [Fallback font](fallback-font.md): the font software uses when the main one is not available or has no shape for a character. If one word looks heavier or larger, it may be in this font
+* [Faux bold](faux-bold.md): bold that software imitates when it has no bold font. Check whether the bold file was loaded
+* [Faux italic](faux-italic.md): italic that software imitates by slanting the letters, when it has no italic font. Fonts for Japanese almost never have one
+* [Reordering](../text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. With most fonts, the software does this, so a new font does not fix a wrong order
+* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that follows the instructions in a font. Different tools can use different ones, so the same font can look right in one tool and wrong in another
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. When every letter is there and the word still looks wrong, look here
+* [Tofu](tofu.md): the empty box people see when no available font has a shape for a character. Find out which script it belongs to, and add a font for that script
+
+</details>
+
+<details>
+
+<summary>To look inside a font file: does it have what your text needs? (8)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. The font has a list that says which shape to start with for each character it covers
+* [Glyph](glyph.md): one of the shapes in the file. A letter can need several of them, as in Arabic, where its shape depends on the letters beside it
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A font can have every letter a language needs and still miss its marks
+* [OpenType](opentype.md): the most widely used format for font files. The format does not tell you which scripts the font has shapes for
+* [OpenType features](opentype-features.md): named instructions in a font file, such as the one for digits that line up in a column. Not every font has every feature, so check before you design with one
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Together, your fonts need a shape for every symbol that your languages use
+* [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): a mark that shows the tone of a syllable. In Vietnamese it can sit on top of another mark, so check that the two do not overlap
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It has more characters than one font file can hold shapes for, so you may need several fonts
+
+</details>
+
+<details>
+
+<summary>To plan your font files: which ones does the product have to load? (6)</summary>
+
+* [Design system](../../design-terms/design-system.md): names the typeface, and also has to say which weights, styles and files the product needs
+* [Design token](../../design-terms/design-token.md): a design decision with a name. It can hold the name of a font family, and software then has to find a font file that matches the name
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file, so that a page can appear sooner. The copy can lack letters that the full font has, so test it with real text
+* [Font weight](font-weight.md): how thick the strokes are. Each weight is usually a file of its own, so every weight in the design can be one more file to load
+* [Theme](../../design-terms/theme.md): can give one token another typeface for each language. The product then needs the font files of each typeface
+* [Variable font](variable-font.md): one file that holds a range of weights or other styles. It can take the place of several files, but it is larger than one ordinary font file
+
+</details>
+
+<details>
+
+<summary>To replace a font: what else in the design can change? (4)</summary>
+
+* [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. Each font file has its own two numbers, so a centred label may move
+* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two letters. Most kerning is stored in the font, so the gaps can change although nobody touched a setting
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for a font with taller letters or deeper tails
+* [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. The new font can look bigger or smaller at the same font size
+
+</details>
+
+<details>
+
+<summary>Backlinks: 109 pages that link to Font</summary>
+
+**Font terms (18):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
+
+**Writing systems & script terms (46):** [Abjad](../../language-terms/writing-systems-and-scripts/abjad.md) · [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Logosyllabary](../../language-terms/writing-systems-and-scripts/logosyllabary.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Reph](../../language-terms/writing-systems-and-scripts/reph.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Virama](../../language-terms/writing-systems-and-scripts/virama.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
+
+**Language & linguistic terms (9):** [Creole](../../language-terms/linguistics/creole.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+
+**Typography (15):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
+
+**Design tokens (2):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Option token](../../design-terms/design-tokens/option-token.md)
+
+**Design systems (3):** [Component anatomy](../../design-terms/design-systems/component-anatomy.md) · [Design element](../../design-terms/design-systems/design-element.md) · [Design system](../../design-terms/design-system.md)
+
+**Internationalization & localization terms (5):** [Case mapping](../internationalization-and-localization/case-mapping.md) · [Keyboard layout](../internationalization-and-localization/keyboard-layout.md) · [Language tag](../internationalization-and-localization/language-tag.md) · [Pseudolocalization](../internationalization-and-localization/pseudolocalization.md) · [Text expansion](../internationalization-and-localization/text-expansion.md)
+
+**Text shaping & layout terms (4):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (5):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Code point](../text-in-software/code-point.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+
+**Browse by topic (2):** [Reference sources](../../terms/reference-sources.md) · [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [@font-face (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face)
 * Design tools: [Explore text properties (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 * Foundations: [Glossary (Monotype)](https://support.monotype.com/en/articles/8949273-glossary)
 
-### Sources
+## Cited sources
 
 1. "A font provides a resource containing the visual representation of characters" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
 2. "This table defines the mapping of character codes to a default glyph index" - cmap: Character to Glyph Index Mapping Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/cmap](https://learn.microsoft.com/en-us/typography/opentype/spec/cmap)

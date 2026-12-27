@@ -115,13 +115,11 @@ So most abugidas need real [shaping](../../programming-terms/text-shaping-and-la
 
 <details>
 
-<summary>Backlinks: 25 pages that link to Abugida</summary>
+<summary>Backlinks: 22 pages that link to Abugida</summary>
 
 **Writing systems & script terms (18):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Alphasyllabary](alphasyllabary.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Featural script](featural-alphabet.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Script](script.md) · [Syllabary](syllabary.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Virama](virama.md)
 
 **Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
-
-**Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 

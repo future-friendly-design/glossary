@@ -181,7 +181,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 28 pages that link to Katakana script</summary>
+<summary>Backlinks: 22 pages that link to Katakana script</summary>
 
 **Writing systems & script terms (5):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Syllabary](syllabary.md) · [Vertical text](../../terms/vertical-text.md)
 
@@ -191,7 +191,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (2):** [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 
 **Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 

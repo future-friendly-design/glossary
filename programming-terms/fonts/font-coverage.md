@@ -16,8 +16,10 @@ related:
   - fallback-font
   - font-subsetting
   - full-width
+  - font
+child_of: font
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -75,16 +77,93 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 ***
 
+## References
+
+**Parent:** [Font](font.md)
+
+**Also called:**
+
+* Character coverage: the words in the [CSS specification for fonts](https://www.w3.org/TR/css-fonts-4/)
+
 ### Related terms and mentions
 
-[Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Full-width](../text-in-software/full-width.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [GSUB](gsub.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Noto fonts](noto-fonts.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [OpenType](opentype.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Pseudolocalization](../internationalization-and-localization/pseudolocalization.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [SIL fonts](sil.md) · [SILICON](../../language-terms/linguistics/silicon.md) · [Syllabary](../../language-terms/writing-systems-and-scripts/syllabary.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Unicode](../text-in-software/unicode.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To make a list for your font: which characters does it need? (7)</summary>
+
+* [Autonym](../../language-terms/linguistics/autonym.md): the name of a language in that language. A language picker can show many scripts in one small menu, so check every name in it
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. Coverage is counted in characters, so list the ones people can type as well as the ones in your design
+* [Language](../../language-terms/linguistics/language.md): make the list for each language. "Supports Latin" does not tell you whether the font covers Vietnamese
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): Unicode keeps the Latin characters that Vietnamese needs in at least four groups, and a font made for English may cover only the first
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. List every script your product has to show, and then choose a font for each one
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It lists more characters than one font file can hold shapes for, so a product for every script needs several fonts
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Two languages can share a script and need different characters
+
+</details>
+
+<details>
+
+<summary>To find out why text looks wrong: is a shape missing, or an instruction? (5)</summary>
+
+* [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. A word in another style is a sign that yours does not cover it
+* [Glyph](glyph.md): the shape a font holds for a character. When a font has no glyph for a character, no setting can add it
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. A font can have the mark and lack the instructions for placing it, so the mark sits in the wrong place
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. When symbols that should connect stand apart, the shapes are there and the instructions may be missing
+* [Tofu](tofu.md): the empty box people see when no available font covers a character
+
+</details>
+
+<details>
+
+<summary>To test real words: does the whole word come out right? (8)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font can cover every letter and still not connect them, so test a word and not single letters
+* [Complex text layout](../text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. In those scripts, a font that covers every character can still show a word wrongly
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): some consonants merge, as न and द do. A font can cover both of those and not have the instruction to merge them
+* [GPOS](gpos.md): the part of a font that says where glyphs go. A font can cover the marks of a script and lack this part, so software cannot tell where to put them
+* [GSUB](gsub.md): the part of a font that lists which glyphs to swap. Without the swaps a script needs, covered letters appear in the wrong form
+* [OpenType](opentype.md): the most widely used format for font files. A font in this format can hold the instructions for a script, or leave them out
+* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that follows the instructions in a font. If the font has the instructions and the word is still wrong, look at the tool
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. It can go wrong although the font has a shape for every character
+
+</details>
+
+<details>
+
+<summary>To choose the files you ship: what does each one cover? (5)</summary>
+
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. The copy can cover less than the font you tested
+* [Font weight](font-weight.md): how thick the strokes are. A bold file can cover fewer characters than the regular one, so check each file
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Use it to fill a gap, and check that the family for your script has every character you need
+* [SIL fonts](sil.md): free fonts from SIL Global. Look here for symbols that many other fonts leave out
+* [Typeface](typeface.md): the design that a font carries. It is drawn for particular scripts, so its name does not tell you which languages the files cover
+
+</details>
+
+<details>
+
+<summary>Backlinks: 60 pages that link to Font coverage</summary>
+
+**Font terms (10):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
+
+**Writing systems & script terms (34):** [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Syllabary](../../language-terms/writing-systems-and-scripts/syllabary.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (8):** [Autonym](../../language-terms/linguistics/autonym.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+
+**Internationalization & localization terms (1):** [Pseudolocalization](../internationalization-and-localization/pseudolocalization.md)
+
+**Text shaping & layout terms (3):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (4):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Full-width](../text-in-software/full-width.md) · [Unicode](../text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [CSS Fonts Module Level 3 (W3C)](https://www.w3.org/TR/css-fonts-3/)
 * Foundations: [The Unicode Standard 18.0, chapter 5: Implementation Guidelines](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
 
-### Sources
+## Cited sources
 
 1. "The character map of a font defines the mapping of characters to glyphs for that font" - CSS Fonts Module Level 3, W3C Recommendation, section 2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 2. "This allows for differences in available fonts across platforms and for differences in the range of characters supported by individual fonts" - CSS Fonts Module Level 3, W3C Recommendation, section 3.1 [https://www.w3.org/TR/css-fonts-3/#font-family-prop](https://www.w3.org/TR/css-fonts-3/#font-family-prop)

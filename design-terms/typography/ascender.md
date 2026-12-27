@@ -108,7 +108,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Ascender</summary>
+<summary>Backlinks: 16 pages that link to Ascender</summary>
 
 **Typography (6):** [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Figure styles](figure-styles.md) · [Line height](line-height.md) · [x-height](x-height.md)
 
@@ -116,7 +116,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 **Design systems (2):** [Design system](../design-system.md) · [Text style](../design-systems/text-style.md)
 
-**Font terms (5):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (2):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [OpenType](../../programming-terms/fonts/opentype.md)
 
 **Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 

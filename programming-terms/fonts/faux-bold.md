@@ -16,8 +16,9 @@ related:
   - faux-italic
   - font-weight
   - variable-font
+child_of: font-weight
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -73,16 +74,76 @@ Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) fon
 
 ***
 
+## References
+
+**Parent:** [Font weight](font-weight.md)
+
+**Also called:**
+
+* Fake, pseudo or synthesized: other words for "faux" in [Google Fonts Knowledge](https://fonts.google.com/knowledge/glossary/faux_fake_pseudo_synthesized)
+* Synthesized bold: the name in the [CSS specification for fonts](https://www.w3.org/TR/css-fonts-4/#font-synthesis-weight)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Brand](../../design-terms/design-tokens/brand.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Fallback font](fallback-font.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Language](../../language-terms/linguistics/language.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Style](../../design-terms/design-systems/style.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Typeface](typeface.md) · [Variable font](variable-font.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To find out why bold looks rough: is it a real one? (6)</summary>
+
+* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It may have no bold, although your main font does
+* [Faux italic](faux-italic.md): the same kind of imitation for italic, made by slanting the letters. A family with no bold file may have no italic file, so check both
+* [Font](font.md): the file that holds the shapes. A real bold is usually a file of its own, so check that the product loads it
+* [Style](../../design-terms/design-systems/style.md): a set of design settings that is saved and used again. One bold text style can show real bold in one script and faux bold in another
+* [Typeface](typeface.md): the design that a font carries. A family may have a real bold for one script and not cover another at all, so check its scripts as well as its weights
+* [Variable font](variable-font.md): one file that can hold a range of weights. A bold inside that range is real, because it comes from the type designer's drawings
+
+</details>
+
+<details>
+
+<summary>To use bold in every language: what can go wrong? (8)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): CSS can switch faux bold off for Arabic text only. That text then needs another way to show importance
+* [Brand](../../design-terms/design-tokens/brand.md): a brand's font may have six weights, and the font for another script only one, so do not check bold only in the brand font
+* [Character](../text-in-software/character.md): software chooses a font for each character, so one line can have real bold and faux bold
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Some characters are too detailed for bold at small sizes, and dots beside them can show emphasis instead
+* [Language](../../language-terms/linguistics/language.md): bold is not the usual way to show importance in every language, so ask somebody who reads it
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Bold does not suit every script equally well
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. One with many strokes may not look good in bold at a small size, so test bold with real text
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): a font for Thai may have only one weight, so look at your bold style with Thai text
+
+</details>
+
+<details>
+
+<summary>To set a rule for the system: what should happen when there is no bold? (4)</summary>
+
+* [CSS](../css.md): the code that styles web pages. `font-synthesis-weight: none` stops a browser from imitating bold, so text whose font has no bold stays regular
+* [Design system](../../design-terms/design-system.md): list the font for each script, and check that it has the weights your styles use
+* [Design token](../../design-terms/design-token.md): a design decision with a name. Name it for its meaning, such as strong, and its value can be different for each script
+* [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Without a real bold, it can come from something else, such as colour or size
+
+</details>
+
+<details>
+
+<summary>Backlinks: 10 pages that link to Faux bold</summary>
+
+**Font terms (6):** [Fallback font](fallback-font.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font weight](font-weight.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
+
+**Typography (1):** [Small caps](../../design-terms/typography/small-caps.md)
+
+**Design systems (2):** [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-synthesis (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
 * Foundations: [Using b and i elements (W3C Internationalization)](https://www.w3.org/International/questions/qa-b-and-i-tags)
 
-### Sources
+## Cited sources
 
 1. "bold faces are often synthesized by user agents for faces that lack actual bold faces" - CSS Fonts Module Level 3, W3C Recommendation, 3.2 Font weight: the font-weight property [https://www.w3.org/TR/css-fonts-3/#font-weight-prop](https://www.w3.org/TR/css-fonts-3/#font-weight-prop)
 2. "Synthetic font faces are a fallback strategy to provide an approximation to the requested font when a font family lacks a suitable face" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)

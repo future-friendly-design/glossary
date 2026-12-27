@@ -126,13 +126,13 @@ A test string for another script has to be written with somebody who reads that 
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Legibility</summary>
+<summary>Backlinks: 11 pages that link to Legibility</summary>
 
 **Typography (4):** [Figure styles](figure-styles.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [x-height](x-height.md)
 
 **Design systems (1):** [Design system](../design-system.md)
 
-**Font terms (7):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (4):** [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 

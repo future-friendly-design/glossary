@@ -135,7 +135,7 @@ Thinking about a multi-language design system, it's important to remember that t
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Baseline</summary>
+<summary>Backlinks: 19 pages that link to Baseline</summary>
 
 **Typography (7):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
@@ -143,7 +143,7 @@ Thinking about a multi-language design system, it's important to remember that t
 
 **Design systems (1):** [Design system](../design-system.md)
 
-**Font terms (3):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md)
+**Font terms (1):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md)
 
 **Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 

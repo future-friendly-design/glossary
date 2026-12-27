@@ -149,13 +149,13 @@ Nothing warns you when it happens, and the text still looks like small caps at a
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Small caps</summary>
+<summary>Backlinks: 11 pages that link to Small caps</summary>
 
 **Typography (3):** [Figure styles](figure-styles.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Design systems (1):** [Style](../design-systems/style.md)
 
-**Font terms (7):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Font](../../programming-terms/fonts/font.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (5):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 

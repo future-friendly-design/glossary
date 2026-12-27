@@ -13,8 +13,9 @@ related:
   - fallback-font
   - variable-font
   - font
+child_of: font
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -69,16 +70,75 @@ Both failures are invisible to the team that caused them, because the team's own
 
 ***
 
+## References
+
+**Parent:** [Font](font.md)
+
+**Also called:**
+
+* Subset: the word for the smaller part of a font, as in the [guide to Google Fonts](https://developers.google.com/fonts/docs/getting_started) for developers
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Fallback font](fallback-font.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Noto fonts](noto-fonts.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [SIL fonts](sil.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Tofu](tofu.md) · [Variable font](variable-font.md) · [Font terms](./)
+<details>
 
-### Further reading
+<summary>To decide what to keep: what will people need? (5)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. Keep the ones people can type, such as in names, and not only the ones on the page today
+* [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. The cut can remove them, so digits may stop lining up in a table
+* [Language](../../language-terms/linguistics/language.md): build the subset from the languages you support. A list made for English leaves out letters that other languages need
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. A subset with only English letters can leave one Vietnamese word shown in two fonts
+* [Small caps](../../design-terms/typography/small-caps.md): small capital letters with shapes of their own. The cut can remove them, so ask for `smcp` and `c2sc` by name
+
+</details>
+
+<details>
+
+<summary>To find out why text broke after a release: did the cut remove something? (7)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): the letters can stop connecting when the cut removes the font's instructions, although every letter still appears
+* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): it has hundreds of characters, one for each syllable, so a partial subset drops real syllables
+* [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. One odd letter in a word can mean that the subset does not have it
+* [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the file you ship, because the subset covers less than the full font
+* [Glyph](glyph.md): one of the shapes in a font. The subset can lack a glyph that the full font has, so compare the two before you look for another font
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Two scripts in one font can share characters, and slicing the font by script can break one of them
+* [Tofu](tofu.md): the empty box people see when no available font has the shape. If the text used to be right, ask whether the font was cut down
+
+</details>
+
+<details>
+
+<summary>To make your fonts smaller: what do you plan first? (4)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their fonts are very large, so plan how to cut and load them
+* [CSS](../css.md): the code that styles web pages. When a font is cut into slices, `unicode-range` tells the browser which characters each slice is for
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. It comes in many families, so load only the ones you need before you cut one down
+* [SIL fonts](sil.md): free fonts from SIL Global. Their licence, which Noto uses too, counts a subset as a changed font, so check whether it needs a new name
+
+</details>
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Font subsetting</summary>
+
+**Font terms (8):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
+
+**Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md)
+
+**Typography (2):** [Figure styles](../../design-terms/typography/figure-styles.md) · [Small caps](../../design-terms/typography/small-caps.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [unicode-range (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/unicode-range)
 * Foundations: [Incremental Font Transfer (W3C)](https://www.w3.org/TR/IFT/)
 
-### Sources
+## Cited sources
 
 1. "A font subset is a modified version of a font file" "that contains only the data needed to render a subset of: the code points, layout features, and design-variation space" - Incremental Font Transfer, W3C Candidate Recommendation Draft, section 3.1 [https://www.w3.org/TR/IFT/#font-subset-dfn](https://www.w3.org/TR/IFT/#font-subset-dfn)
 2. "A font subsetter produces a font subset from an input font based on a desired font subset definition" - Incremental Font Transfer, W3C Candidate Recommendation Draft, section 7.1 [https://www.w3.org/TR/IFT/#encoding-considerations](https://www.w3.org/TR/IFT/#encoding-considerations)

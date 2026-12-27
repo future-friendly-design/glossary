@@ -130,7 +130,7 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Kerning</summary>
+<summary>Backlinks: 22 pages that link to Kerning</summary>
 
 **Typography (2):** [Letter spacing](letter-spacing.md) · [Tracking](tracking.md)
 
@@ -138,7 +138,7 @@ So a [design system](../design-system.md) decides its kerning when it chooses it
 
 **Design systems (1):** [Design system](../design-system.md)
 
-**Font terms (7):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (5):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
 
