@@ -28,7 +28,7 @@ child_of: component
 contrasts_with:
   - main-component
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -93,22 +93,56 @@ Here are some things to try.
 
 ***
 
-### Also called
+## References
 
-Figma: parent. It uses the word for any object that contains other objects.<sup>8</sup> In React, a parent component is one that holds other components, and it can be a child of another one.<sup>9</sup> HTML, the code that gives a web page its structure, uses parent and child for elements in the same way.<sup>10</sup>
+**Parent:** [Component](../component.md)
 
-The people who make a design system sometimes mean the [main component](main-component.md) when they say "the parent". That is a different thing. The main component is the original that copies are linked to. A parent is the container that something sits in.
+**Also called:**
+
+* Parent: the word in [Figma](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships), for any object that contains other objects
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Relationship](../systems-thinking/relationship.md) · [Sibling component](sibling-component.md) · [Spacing](../design-tokens/spacing.md) · [Theme](../theme.md) · [Wrapper](wrapper.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>When something looks wrong: is the cause on the parent? (4)</summary>
+
+* [Child component](child-component.md): made to go inside a parent. Start with the child that looks wrong, and go up one parent at a time until you find the rule that causes it
+* [Mode](mode.md): one of the sets of values you can switch between, such as light and dark. In Figma, a layer set to Auto takes its mode from the container it sits in
+* [Spacing](../design-tokens/spacing.md): the empty space between things. The space between a label and an icon is often set on the parent, so look there before you move the label
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. A theme set on the parent applies to its children, unless a child has one of its own
+
+</details>
+
+<details>
+
+<summary>To build or name a parent: what kind is it? (4)</summary>
+
+* [Composed component](composed-component.md): a component built from other parts, and the parent of those parts
+* [Design element](design-element.md): a basic part of a design, such as text or a container. Text cannot hold anything, so only a container around it can be the parent
+* [Main component](main-component.md): the original that copies are linked to. Some people call it "the parent", and it is not the container that something sits in
+* [Wrapper](wrapper.md): a parent that usually sets only spacing and alignment. With that word in its name, a developer can see what the box is for
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Parent component</summary>
+
+**Design systems (11):** [Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Main component](main-component.md) · [Mode](mode.md) · [Nested component](nested-component.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Wrapper](wrapper.md)
+
+**Design tokens (1):** [Spacing](../design-tokens/spacing.md)
+
+**Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Parent, child, and sibling relationships (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 * Code & specs: [Understanding Your UI as a Tree (React)](https://react.dev/learn/understanding-your-ui-as-a-tree)
 
-### Sources
+## Cited sources
 
 1. "This means they take on the mode of their parent container." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 2. "Elements in an auto layout frame are automatically arranged in a frame based on direction, spacing, padding, alignment, and other auto layout properties." - Guide to auto layout, Figma Learn [https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout)
@@ -117,6 +151,3 @@ The people who make a design system sometimes mean the [main component](main-com
 5. "Groups all parts of the dialog. Doesn’t render its own HTML element." - Dialog, Base UI documentation [https://base-ui.com/react/components/dialog](https://base-ui.com/react/components/dialog)
 6. "Overflow content is not clipped and may be visible outside the element's padding box." - overflow, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow)
 7. "Clip Content: Hide any objects within the frame that extend beyond the frame's bounds." - Frames in Figma Design, Figma Learn [https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design](https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design)
-8. "Parents are objects - namely frames, components and groups - that contain other objects." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
-9. "As we nest components, we have the concept of parent and child components, where each parent component may itself be a child of another component." - Understanding Your UI as a Tree, React [https://react.dev/learn/understanding-your-ui-as-a-tree](https://react.dev/learn/understanding-your-ui-as-a-tree)
-10. "Parent node: A node which has another node inside it." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)

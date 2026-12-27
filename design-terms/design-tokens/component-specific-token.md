@@ -11,7 +11,7 @@ summary: "When it comes to describing token structure (also known as token archi
 related: [token-structure, option-token, decision-token, alias-token, design-token, component, breaking-change, theme]
 child_of: token-structure
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors: [sam-gordashko]
 further_reading:
   - title: Design Tokens Format Module 2025.10 (Design Tokens Community Group)
@@ -86,22 +86,69 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-You may also see component token.<sup>11</sup> Adobe's design system, [Spectrum](https://spectrum.adobe.com/page/design-tokens/), says component-specific tokens.<sup>12</sup>
+**Parent:** [Token structure](token-structure.md)
 
-"Component" can also be confusing here. In the context of design tokens, it does not always mean what a developer means by a component.<sup>13</sup>
+**Also called:**
+
+* Component token: the shorter name in [an article on martinfowler.com](https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied). The article warns that this "component" is not always what a developer calls a component
+* Contextual token: the name in [GitLab](https://design.gitlab.com/product-foundations/design-tokens/), whose tokens of this kind are also for patterns and experiments
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Interaction state](../design-systems/interaction-state.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Variation](../design-systems/variation.md) · [White-label](white-label.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To decide if you need them: is the work worth it? (4)</summary>
+
+* [Component](../component.md): a part you reuse, such as a button. One token can serve several components, such as one corner radius for every form input
+* [Decision token](decision-token.md): named for how a value is meant to be used. If your team keeps asking which one goes where, that is a sign that component-specific tokens can help
+* [Design system](../design-system.md): every token in this tier is one more to write and look after, so not every system needs them
+* [Variation](../design-systems/variation.md): an alternate setup of a component, such as a delete button. If your buttons hardly differ, you probably do not need these tokens
+
+</details>
+
+<details>
+
+<summary>To write one: what does the name have to say? (5)</summary>
+
+* [Design token](../design-token.md): a design decision with a name. This kind is written for developers and tools, so its name can be longer than one that designers pick from a list
+* [Emphasis](emphasis.md): how much something stands out. The word for it, such as `strong`, can be one part of the token's name
+* [Interaction state](../design-systems/interaction-state.md): a temporary change, such as when a pointer is over a button. A button can need a token for each state, so the number of tokens grows quickly
+* [Naming pattern](naming-pattern.md): the order of the parts in a name. Agree on one with your developers, because they are the people who will use these names most
+* [Token name](token-name.md): how people and code ask for a token. This one can say the component, the part and the state, and leave the colour out so that the name can stay
+
+</details>
+
+<details>
+
+<summary>To change the look later: what stays the same for the developer? (6)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. A component-specific token usually does that, so a new decision can reach the button through it
+* [Brand](brand.md): one kind of theme. If the styling of a component changes between brands, these tokens can help there
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Putting a different token on a button can be one, and changing what the button's token references usually is not
+* [Option token](option-token.md): a value you can choose from. A component that uses one directly skips the decision, so nobody can see why the value was chosen
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A theme can change the value of the decision token behind this one, and the name in the component's code stays the same
+* [Token value](token-value.md): the answer a token holds. Here it is usually a reference, and a colour code typed in would not change with the theme
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Component-specific token</summary>
+
+**Design tokens (10):** [Alias token](alias-token.md) · [Brand](brand.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [White-label](white-label.md)
+
+**Design systems (6):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10 (Design Tokens Community Group)](https://www.designtokens.org/tr/2025.10/format/)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "Examples: tooltip-maximum-width divider-thickness-small" - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
 2. "Spectrum prioritizes reusable semantic decisions whenever possible, which reduces the need for component-specific tokens." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
@@ -113,6 +160,3 @@ You may also see component token.<sup>11</sup> Adobe's design system, [Spectrum]
 8. "They can be system tokens or concrete values." - Theming, Material Web (Google) [https://github.com/material-components/material-web/blob/main/docs/theming/README.md](https://github.com/material-components/material-web/blob/main/docs/theming/README.md)
 9. "Once I build components styled with tokens from the decisions I've made, I can create component specific tokens to be shared with engineers in code." - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 10. "writing a token name that tells the system which component, interaction state, and attribute without describing the value of the decision means once the component is built, the token name should never have to change" - A new approach to naming design tokens, Sam Gordashko [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-11. "Component tokens (or component-specific tokens) map the decision tokens to specific parts of the UI." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied)
-12. "Component-specific tokens represent design decisions that apply to a specific component or implementation." - Design tokens, Spectrum, Adobe [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
-13. "The term component in the context of design tokens does not always map to the technical term component." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied](https://martinfowler.com/articles/design-token-based-ui-architecture.html#ComponentTokensDefiningWhereStylesAreApplied)

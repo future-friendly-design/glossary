@@ -133,7 +133,7 @@ When you set up your own brands, try this.
 * [Decision token](decision-token.md): named for how a value is meant to be used. It can take its colour from whichever brand is turned on, and keep its name
 * [Option token](option-token.md): a value you can choose from, such as one green. That green can stay the same while each brand chooses a different colour
 * [Token name](token-name.md): how design and code ask for a token. `signature` can be the name of the main colour in every brand, and `purple` is wrong as soon as the next brand is green
-* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. When each brand's choices have a layer of their own, the tiers after it can stay the same
+* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. When each brand's choices have a step of their own, such as a second step in the first tier, the tiers after it can stay the same
 
 </details>
 
@@ -143,7 +143,7 @@ When you set up your own brands, try this.
 
 * [Accessibility](../design-systems/accessibility.md): text has to be readable in every brand. White text can be easy to read on one brand's colour and hard to read on another's, so check the contrast again
 * [Colour ramp](colour-ramp.md): one colour in steps, for jobs such as backgrounds, borders and text. Check the greys too, because a new brand that still has the old greys can look like the old brand
-* [Density](density.md): how tight or roomy the spacing is. A team can make it part of the brand, or give it a separate switch that works with every brand
+* [Density](density.md): how tight or roomy the spacing in an interface is. A team can make it part of the brand, or give it a separate switch that works with every brand
 * [Spacing](spacing.md): the empty space between things and inside them. All your brands may share it, because some differ only in colour and typeface
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. A brand's typeface covers the scripts it was drawn for, so Thai or Arabic text may need another one
 * [Typography](../../terms/typography.md): every choice about how text looks. A brand can bring a typeface and a choice of weights, such as regular and bold
@@ -184,9 +184,9 @@ When you set up your own brands, try this.
 
 <details>
 
-<summary>Backlinks: 39 pages that link to Brand</summary>
+<summary>Backlinks: 37 pages that link to Brand</summary>
 
-**Design tokens (17):** [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
+**Design tokens (15):** [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Option token](option-token.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
 
 **Typography (3):** [Kerning](../typography/kerning.md) · [Legibility](../typography/legibility.md) · [Script (typeface)](../typography/script-typeface.md)
 

@@ -23,7 +23,7 @@ child_of: component
 contrasts_with:
   - variant
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -92,20 +92,58 @@ It is a choice, not a rule. If one component with all its versions works for you
 
 ***
 
-### Also called
+## References
 
-**Sibling** has another meaning that is more common. In Figma, siblings are objects contained within the same [parent](parent-component.md).<sup>11</sup> On a web page, siblings are on the same level under the same parent.<sup>12</sup> The label and the icon inside a button are siblings in that sense. Here the word is about a family of components in a library, and siblings don't have to be used together.
+**Parent:** [Component](../component.md)
 
 ### Related terms and mentions
 
-[Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Parent component](parent-component.md) · [Relationship](../systems-thinking/relationship.md) · [Variant](variant.md) · [Variation](variation.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To decide whether to split a component: what can stay together? (3)</summary>
+
+* [Component anatomy](component-anatomy.md): the parts inside a component. A version with very different parts, such as a button with only an icon, can be easier to manage on its own
+* [Interaction state](interaction-state.md): how a component looks while somebody uses it. The resting look and the hover look can stay in one component, because the button moves between them
+* [Variant](variant.md): one version in a set. Versions that designers often swap, such as small and medium, can stay in one set, so that a swap is not a search
+
+</details>
+
+<details>
+
+<summary>Before you split: who gets more work, and who gets less? (3)</summary>
+
+* [Component library](component-library.md): the collection a team publishes. Each sibling has a picture of its own there, so a designer can see that there is a danger button
+* [Design system](../design-system.md): is looked after by a team. Each split gives them more components
+* [Handoff](handoff.md): when a design goes to the people who build it. A split can make their checking quicker, even when it is more work for the design system team
+
+</details>
+
+<details>
+
+<summary>To say how two components are related: is it a sibling? (3)</summary>
+
+* [Child component](child-component.md): made only to go inside one parent. A sibling can be used on its own
+* [Parent component](parent-component.md): holds other things. In Figma and on a web page, "siblings" share one parent. In this glossary they are components of the same family
+* [Variation](variation.md): one way of setting up a component for a use. The delete button is still a variation of the button after you split it off
+
+</details>
+
+<details>
+
+<summary>Backlinks: 8 pages that link to Sibling component</summary>
+
+**Design systems (7):** [Child component](child-component.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Variant](variant.md) · [Variation](variation.md)
+
+**Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Create and use variants (Figma Learn)](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
 * Design tools: [Reduce memory usage in files (Figma Learn)](https://help.figma.com/hc/en-us/articles/360040528173-Reduce-memory-usage-in-files)
 
-### Sources
+## Cited sources
 
 1. "When you add an instance with variants to a file, Figma will import every variant in that component set. Importing large component sets will impact Figma's speed and performance." - Create and use variants, Figma Learn [https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants)
 2. "A danger button appears as a final confirmation for a destructive and irreversible action, such as deleting." - Button, Atlassian Design System [https://atlassian.design/components/button/examples](https://atlassian.design/components/button/examples)
@@ -117,5 +155,3 @@ It is a choice, not a rule. If one component with all its versions works for you
 8. "Danger button has three styles: primary, tertiary, and ghost." - Button, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
 9. "4. Icon button A. Container B. Icon" - Button, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)
 10. "We recommend you use the slash-separated convention, such as Component/State or Icon/Name." - Name and organize components, Figma Learn [https://help.figma.com/hc/en-us/articles/360038663994-Name-and-organize-components](https://help.figma.com/hc/en-us/articles/360038663994-Name-and-organize-components)
-11. "Siblings are objects that are contained within the same parent." - Parent, child, and sibling relationships, Figma Learn [https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
-12. "Sibling nodes: Nodes that sit on the same level under the same parent node in the DOM tree." - DOM scripting introduction, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)

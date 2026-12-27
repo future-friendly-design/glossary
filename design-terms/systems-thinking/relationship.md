@@ -22,7 +22,7 @@ related:
   - design-system
 child_of: system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -77,19 +77,66 @@ To find the relationships in your own system, try these.
 
 ***
 
-### Also called
+## References
 
-People also say connection or dependency. A dependency has a direction: one part needs the other. In a [token name](../design-tokens/token-name.md) or a component you may hear family words, such as [parent](../design-systems/parent-component.md), [child](../design-systems/child-component.md) and [sibling](../design-systems/sibling-component.md). Brad Frost uses them for whole systems. He describes content and interface as siblings, and brand and interface as more like a parent and a child.<sup>2</sup>
+**Parent:** [System](system.md)
+
+**Also called:**
+
+* Interconnection: the word Donella Meadows uses in *Thinking in Systems*, quoted in [a review of the book](https://www-users.cs.york.ac.uk/ss44/books/pages/m/DonellaHMeadows.htm)
+* Connection: also used in [a course on system mapping](https://horizons.service.canada.ca/en/our-work/learning-materials/foresight-training-manual-module-4-system-mapping/2/index.shtml) by Policy Horizons Canada, a government team that studies possible futures
 
 ### Related terms and mentions
 
-[Breaking change](../breaking-change.md) · [Child component](../design-systems/child-component.md) · [Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Parent component](../design-systems/parent-component.md) · [Sibling component](../design-systems/sibling-component.md) · [System](system.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md) · [Token name](../design-tokens/token-name.md) · [Systems thinking terms](./)
+<details>
 
-### Further reading
+<summary>To see what a change can reach, or what caused a problem: where do you look? (5)</summary>
+
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. A token's name is connected to all the code that asks for it, so a new name can be one
+* [System boundary](system-boundary.md): the line between what is inside your system and what is outside it. A change can cross that line, to or from something another team looks after
+* [Systems map](systems-map.md): a picture of the parts, often with lines for the relationships. If you cannot draw the line between two parts, you have found a question to ask before the change
+* [Systems thinking](systems-thinking.md): looking at how parts are connected. DSRP, one framework for it, asks "What is connected to what?", and you can ask that before any change
+* [Versioning](../design-systems/versioning.md): giving each release a number. Each team can choose when to update, so one team can have a change that another does not have yet
+
+</details>
+
+<details>
+
+<summary>To find what is connected: what do the parts share, and where can it hide? (4)</summary>
+
+* [Component](../component.md): a part you reuse, such as a button. The pages that use it are connected to it, so they can get a mistake as well as a fix
+* [Design system](../design-system.md): is spread over design files, code and what people know, so a relationship can be missing from the file you have open
+* [Design token](../design-token.md): a design decision with a name. Components that use the same token are connected through it, so one new value can change a button and a menu together
+* [Token name](../design-tokens/token-name.md): what design tools and code use to ask for a token. A name that says which component the token is for shows you one place that a change will reach
+
+</details>
+
+<details>
+
+<summary>When a component is not what you expect: which other component is it connected to? (5)</summary>
+
+* [Child component](../design-systems/child-component.md): made only to go inside one kind of parent. Change the original menu row, and the rows in every menu can change
+* [Instance](../design-systems/instance.md): a linked copy of a component. It can follow the original, until somebody breaks the link
+* [Main component](../design-systems/main-component.md): the original in a design file. Its copies can receive a change. After a layer is renamed, a copy can lose its edits when somebody swaps it
+* [Parent component](../design-systems/parent-component.md): holds other parts and sets rules for them, such as the space between a label and an icon. If a child looks wrong, look at the parent too
+* [Sibling component](../design-systems/sibling-component.md): a separate component of the same family. In a design file, a fix to the neutral button does not reach the danger button. A change to a token they share can reach both
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Relationship</summary>
+
+**Systems thinking (4):** [System](system.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md)
+
+**Design systems (3):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Apply overrides to instances (Figma Learn)](https://help.figma.com/hc/en-us/articles/360039150733-Apply-overrides-to-instances)
 
-### Sources
+## Cited sources
 
 1. "The layer names of the current instance and the variant or instance you’re selecting must match." - Apply overrides to instances, Figma Learn [https://help.figma.com/hc/en-us/articles/360039150733-Apply-overrides-to-instances](https://help.figma.com/hc/en-us/articles/360039150733-Apply-overrides-to-instances)
-2. "some of those systems operate as siblings (like content and UI), while other systems operate more as a parent-child relationship (like brand and UI)." - Brad Frost, Design Systems are for user interfaces [https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/](https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/)

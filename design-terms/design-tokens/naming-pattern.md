@@ -159,11 +159,11 @@ To make your own, try this.
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Naming pattern</summary>
+<summary>Backlinks: 14 pages that link to Naming pattern</summary>
 
-**Design tokens (9):** [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md)
+**Design tokens (8):** [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md)
 
-**Design systems (6):** [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Condition](../design-systems/condition.md) · [Design system](../design-system.md) · [Interaction state](../design-systems/interaction-state.md) · [Variation](../design-systems/variation.md)
+**Design systems (5):** [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Condition](../design-systems/condition.md) · [Design system](../design-system.md) · [Variation](../design-systems/variation.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 

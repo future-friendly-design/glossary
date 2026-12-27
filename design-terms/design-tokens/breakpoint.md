@@ -112,7 +112,7 @@ Your product may need more than two. To find out, try this.
 
 * [Accessibility](../design-systems/accessibility.md): WCAG 2.2 requires content that scrolls up and down to work at a width of 320 CSS pixels with no sideways scrolling, at Level AA, with some exceptions. A page zoomed to 400% can reach that width on a laptop
 * [Decision token](decision-token.md): named for how a value is meant to be used. A heading can use the same name on a phone and a laptop, and get another size at the breakpoint
-* [Density](density.md): how tight or roomy the spacing is. It is about how much somebody wants to see, and not about the size of the screen
+* [Density](density.md): how tight or roomy the spacing in an interface is. It is about how much somebody wants to see, and not about the size of the screen
 * [Spacing](spacing.md): the empty space between things and inside them. It changes with the screen in some systems and not in others, so agree on it with your developers
 * [Text style](../design-systems/text-style.md): a saved set of choices for text. Large headings can shrink on a phone, while the text people read and the label on a button stay the same size
 
@@ -134,9 +134,9 @@ Your product may need more than two. To find out, try this.
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Breakpoint</summary>
+<summary>Backlinks: 12 pages that link to Breakpoint</summary>
 
-**Design tokens (4):** [Decision token](decision-token.md) · [Density](density.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md)
+**Design tokens (3):** [Density](density.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md)
 
 **Design systems (8):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 

@@ -27,7 +27,7 @@ child_of: condition
 contrasts_with:
   - selection-state
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -116,28 +116,68 @@ If you want to try this with your own components, start here.
 
 ***
 
-### Also called
+## References
 
-You may also read component states, button states or interactive states. IBM's [Carbon](https://carbondesignsystem.com/components/text-input/usage/) uses "interactive states" for a wider group that includes error and warning,<sup>16</sup> which this glossary calls validation states. Some people also say component state for any kind of [condition](condition.md), including a choice that stays or the result of a check. In CSS, the language that styles web pages, a state is often reached with a pseudo-class, a keyword such as `:hover` that picks out an element in a specific state.<sup>17</sup>
+**Parent:** [Condition](condition.md)
 
-The names of the states vary more than the name of the group:
+**Also called:**
 
-| The moment | You may see | What to know |
-| --- | --- | --- |
-| Nobody is touching it | rest, default, enabled | [Nielsen Norman Group](https://www.nngroup.com/articles/button-states-communicate-interaction/) says enabled, and notes that it is sometimes called default<sup>18</sup> |
-| It is being held down | active, pressed, down | CSS uses `:active` while something is being activated,<sup>19</sup> and Nielsen Norman Group calls that moment pressed<sup>20</sup> |
-| It cannot be used | disabled, inactive | The Web Content Accessibility Guidelines use inactive for a control that cannot be used, and give a disabled one as the example.<sup>21</sup> The inactive button in [Primer](https://primer.style/product/components/button/guidelines/), by GitHub, is a narrower idea, because it can still respond<sup>22</sup> |
+* Button state: the word in [an article by Nielsen Norman Group](https://www.nngroup.com/articles/button-states-communicate-interaction/), for the same states on a button
+* Interactive state: the word in [Carbon](https://carbondesignsystem.com/components/text-input/usage/), by IBM, for a wider group that includes error and warning
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Condition](condition.md) · [Controlled vocabulary](../design-tokens/controlled-vocabulary.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Naming convention](../design-tokens/naming-convention.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To plan every look: which states are possible, and which can be on together? (7)</summary>
+
+* [Accessibility](accessibility.md): whether people with disabilities can use what you make. Focus can be on together with hover, and WCAG 2.2 requires that the focus indicator can be seen (Level AA)
+* [Component](../component.md): what it does decides which states are possible. A button that sends a form may need a look for waiting, and a link that opens a page may not
+* [Component property](component-property.md): a setting on a component. When each kind of state has a setting of its own, they combine without one long list
+* [CSS](../../programming-terms/css.md): the code that styles web pages. There, focus is separate from the other states, so it can be a separate setting in the design file too
+* [Nested component](nested-component.md): a component used inside another one. It has a state of its own, so in a number field the plus can be disabled while the minus works
+* [Selection state](selection-state.md): a choice that stays, such as a switch that is on. The switch still needs a look for when somebody points at it
+* [Validation state](validation-state.md): the result of a check. People point at a field that failed its check, so `invalid` and `hover` can both be true
+
+</details>
+
+<details>
+
+<summary>To name the states: will design and code use the same word? (2)</summary>
+
+* [Component-specific token](../design-tokens/component-specific-token.md): a token made for one component. The state can be in its name, such as `hover`, and tells a developer when to use it
+* [Controlled vocabulary](../design-tokens/controlled-vocabulary.md): a list of words a team has agreed on. With one, the same moment is `hover` on every component, and not "hovering" on the next
+
+</details>
+
+<details>
+
+<summary>To hand the states to a developer: what is missing if nobody designs a state? (3)</summary>
+
+* [Design system](../design-system.md): when it settles the states once, the same button reacts in the same way in every product
+* [Handoff](handoff.md): when a design goes to the people who build it. If nobody drew the loading button, the developer has to ask about it later, or guess
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A state's colour can be different in each theme, so look at `hover` in all of them
+
+</details>
+
+<details>
+
+<summary>Backlinks: 17 pages that link to Interaction state</summary>
+
+**Design systems (12):** [Accessibility](accessibility.md) · [Component](../component.md) · [Component property](component-property.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Handoff](handoff.md) · [Nested component](nested-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Theme](../theme.md) · [Validation state](validation-state.md) · [Variant](variant.md)
+
+**Design tokens (4):** [Component-specific token](../design-tokens/component-specific-token.md) · [Composite token](../design-tokens/composite-token.md) · [Controlled vocabulary](../design-tokens/controlled-vocabulary.md) · [Naming pattern](../design-tokens/naming-pattern.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Pseudo-classes (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes)
 * Foundations: [Button States: Communicate Interaction (Nielsen Norman Group)](https://www.nngroup.com/articles/button-states-communicate-interaction/)
 
-### Sources
+## Cited sources
 
 1. "No special state; baseline component appearance." and "Pointer button or activation key is currently held down." - State model, Spectrum Design Data (Adobe), a draft specification, on `default` and `down` [https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md](https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md)
 2. "set by runtime user interaction (hover, focus, pressed)." and "The state is transient and is cleared when the interaction ends." - State model, Spectrum Design Data (Adobe), a draft specification [https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md](https://github.com/adobe/spectrum-design-data/blob/main/packages/design-data-spec/spec/state-model.md)
@@ -154,10 +194,3 @@ The names of the states vary more than the name of the group:
 13. "The :focus-visible pseudo-class applies while an element matches the :focus pseudo-class and the UA (User Agent) determines via heuristics that the focus should be made evident on the element." - :focus-visible, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible)
 14. "The Boolean disabled attribute, when present, makes the element not mutable, focusable, or even submitted with the form." - HTML attribute: disabled, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled)
 15. "However, screen reader users are far less likely to discover disabled elements that are not focusable because moving focus is one of their primary methods of discovery." - Developing a Keyboard Interface, ARIA Authoring Practices Guide, W3C (advice) [https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/)
-16. "The text input and text area have multiple interactive states: enabled, active, focus, error, warning, disabled, skeleton, and read-only." - Text input usage, IBM Carbon Design System [https://carbondesignsystem.com/components/text-input/usage/](https://carbondesignsystem.com/components/text-input/usage/)
-17. "A CSS pseudo-class is a keyword added to a selector that lets you select elements based on information that lies outside of the document tree, such as a specific state of the selected element(s)." - Pseudo-classes, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes)
-18. "The enabled state, also sometimes called the default state, indicates that the button can be pressed or otherwise interacted with." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
-19. "The :active CSS pseudo-class represents an element (such as a button) that is being activated by the user." - :active, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/:active](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)
-20. "The pressed state indicates that the user has tapped or clicked a button." - Button States: Communicate Interaction, Nielsen Norman Group [https://www.nngroup.com/articles/button-states-communicate-interaction/](https://www.nngroup.com/articles/button-states-communicate-interaction/)
-21. "User Interface Components that are not available for user interaction (e.g., a disabled control in HTML) are not required to meet contrast requirements." and "An inactive user interface component is visible but not currently operable." - Understanding Success Criterion 1.4.3: Contrast (Minimum), W3C (an explanation, not a requirement) [https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
-22. "Unlike a disabled Button, an inactive Button can respond to user input." - Button guidelines, Primer (GitHub) [https://primer.style/product/components/button/guidelines/](https://primer.style/product/components/button/guidelines/)

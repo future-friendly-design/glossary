@@ -28,7 +28,7 @@ related:
   - style-dictionary
 child_of: design-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -105,20 +105,66 @@ When you start working with the format, try this.
 
 ***
 
-### Also called
+## References
 
-People say DTCG, the spec, or the DTCG format. You may also hear "the W3C spec", because the W3C, an organization that publishes standards for the web, hosts the group. The document itself says that it is not a W3C Standard.<sup>20</sup> The finished documents are community group reports.
+**Parent:** [Design token](../design-token.md)
+
+**Also called:**
+
+* DTCG: the short form on [the group's own site](https://www.designtokens.org/). People also say "the spec" for the format the group writes. The format itself says that it is not a W3C Standard<sup>20</sup>
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Composite token](composite-token.md) · [Deprecation](../design-systems/deprecation.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Figma variable](../figma-variable.md) · [Hierarchy](hierarchy.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Scale](scale.md) · [Source of truth](../source-of-truth.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To write a token file: what does the format decide? (7)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. The format writes the other token's full name in curly braces
+* [Composite token](composite-token.md): one token with several values that belong together. The format has types for these, such as border and shadow. A border holds a colour, a width and a style, and not how round the corners are
+* [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. The format calls it a modifier, and describes it in a separate document
+* [Token group](token-group.md): holds related tokens together, like a folder. A group can carry a type for the tokens inside it, so a token with no type of its own can still have one
+* [Token name](token-name.md): how people and code ask for a token. The format refuses a few characters, such as a period or a curly brace, so check your names before you move them
+* [Token type](token-type.md): says what kind of value a token holds. The format has a fixed list of types, and tools must not guess one from the value
+* [Token value](token-value.md): the answer a token holds. A size is written as a number and a unit apart from each other, and not as text such as `8px`
+
+</details>
+
+<details>
+
+<summary>To know what the format leaves to you: what do you still have to decide? (3)</summary>
+
+* [Design system](../design-system.md): its team can use tokens and not this format. Some teams use an older draft, or a format of their own that looks like it
+* [Source of truth](../source-of-truth.md): the place a team trusts for the current answer. The format lets files move between tools, and does not say which copy is the right one
+* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. The format has no rule about tiers, so a file can be correct and still hard to use
+
+</details>
+
+<details>
+
+<summary>To move tokens between tools: does everything arrive? (3)</summary>
+
+* [Figma variable](../figma-variable.md): Figma's own stored value. In December 2026 Figma imported sizes only if they were in pixels, so a size in `rem` would not come in
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as light and dark. Tools can store these in different ways, so test a token with two values
+* [Style Dictionary](style-dictionary.md): a tool engineers use to turn tokens into code. "Supports DTCG" can mean an older draft, so ask which version it reads
+
+</details>
+
+<details>
+
+<summary>Backlinks: 24 pages that link to Design Tokens Community Group</summary>
+
+**Design tokens (17):** [Alias token](alias-token.md) · [Brand](brand.md) · [Composite token](composite-token.md) · [Design token](../design-token.md) · [Hierarchy](hierarchy.md) · [Option token](option-token.md) · [Scale](scale.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md)
+
+**Design systems (7):** [Deprecation](../design-systems/deprecation.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Source of truth](../source-of-truth.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 * Foundations: [Design Tokens Community Group](https://www.designtokens.org/)
 
-### Sources
+## Cited sources
 
 1. "The Design Tokens W3C Community Group (DTCG) is a community of designers, developers, and tooling vendors standardizing how design tokens are defined and exchanged." - Design Tokens Community Group [https://www.designtokens.org/](https://www.designtokens.org/)
 2. "Industry-leading tools such as Figma, Penpot, Sketch," and "support the spec, and every week or so we discover a new open source token tool that uses the spec as a foundation." - Design Tokens Community Group blog, W3C, 17 June 2026 (list shortened) [https://www.w3.org/community/design-tokens/](https://www.w3.org/community/design-tokens/)

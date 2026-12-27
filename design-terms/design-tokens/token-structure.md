@@ -28,7 +28,7 @@ child_of: design-token
 contrasts_with:
   - alias-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -119,21 +119,70 @@ To try this with your own system, start here.
 
 ***
 
-### Also called
+## References
 
-Token architecture is the technical term for the same thing, and design token architecture means the same. Token structure is the simpler way to say it. You may also read about three layers, as in "a three-layer architecture",<sup>9</sup> or about token tiers.<sup>10</sup>
+**Parent:** [Design token](../design-token.md)
 
-Watch for one other use. The [Design Tokens Community Group](design-tokens-community-group.md)'s format, a W3C community group's specification for token files, also talks about structure when it means the way [groups](token-group.md) arrange tokens inside a file.<sup>11</sup>
+**Also called:**
+
+* Token architecture: the more technical name, as in "a three-tier design token architecture" in [an article by Brad Frost](https://bradfrost.com/blog/post/the-many-faces-of-themeable-design-systems/#a-three-tiered-token-architecture), who writes about design systems
+* Token tiers: the words in [Spectrum](https://spectrum.adobe.com/page/design-tokens/), by Adobe, for the levels themselves. Other people say layers
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Brand](brand.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Scaling](../systems-thinking/scaling.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token value](token-value.md) · [Variable collection](../design-systems/variable-collection.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To sort tokens into tiers: what kind of decision does each one hold? (6)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token, in any tier. In some design systems it is the name of the middle tier, so ask which meaning people have in mind
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. A small system may have none, and a component with many variations is a sign that they can help
+* [Decision token](decision-token.md): named for how a value is meant to be used. In many systems, people mostly apply the tokens in this tier, and most of the growth is often here too
+* [Option token](option-token.md): a value you can choose from. A system with several brands may need a second step here, for each brand's choices
+* [Token group](token-group.md): holds related tokens together, like a folder. The shared format for token files uses "structure" for how groups arrange a file, and that is not the same as tiers
+* [Token value](token-value.md): the answer a token holds. Values are often typed in at one end of the structure, and are mostly references after that
+
+</details>
+
+<details>
+
+<summary>To let people find the right tier: what does the name have to show? (5)</summary>
+
+* [Component](../component.md): a part you reuse, such as a button. A token's name that starts with a component, or with a group of components, can show that the token is in the last tier
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. It has no rule about tiers, so a token file may not show which tier a token is in, and a name can
+* [Naming pattern](naming-pattern.md): the order of the parts in a name. Each tier can have its own, because each one holds different decisions for different people
+* [Token name](token-name.md): how people and code ask for a token. When the name shows the tier, people can tell a colour to choose from and a choice the team has made
+* [Variation](../design-systems/variation.md): an alternate setup of a component, such as a quiet button. The words for it, such as `neutral.subtle`, can be part of a component-specific token's name
+
+</details>
+
+<details>
+
+<summary>To grow: what can you add without rebuilding? (4)</summary>
+
+* [Brand](brand.md): one kind of theme. Decide which tier holds a brand's choices before the second brand arrives, because it is the place where the values will differ
+* [Design system](../design-system.md): can have hundreds of tokens. Drawing them as a map shows where the structure is getting crowded, before you add more
+* [Scaling](../systems-thinking/scaling.md): doing more without the same amount of extra work. Tiers help when a new brand changes a few tokens and the components stay as they are
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A team with several themes may need extra layers in the middle
+
+</details>
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Token structure</summary>
+
+**Design tokens (10):** [Alias token](alias-token.md) · [Brand](brand.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Token group](token-group.md) · [Token value](token-value.md)
+
+**Design systems (4):** [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+
+**Systems thinking (1):** [Scaling](../systems-thinking/scaling.md)
+
+</details>
+
+### Further learning
 
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "Each component token maps to a system token, which has a concrete reference value." - Theming, Material Web (Google) [https://github.com/material-components/material-web/blob/main/docs/theming/README.md](https://github.com/material-components/material-web/blob/main/docs/theming/README.md)
 2. "Primitive (aka Global) tokens", "Semantic tokens" and "Component-specific tokens" - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
@@ -143,6 +192,3 @@ Watch for one other use. The [Design Tokens Community Group](design-tokens-commu
 6. "Base tokens are the lowest level tokens and map directly to a raw value." - Token names, Primer (GitHub) [https://primer.style/product/primitives/token-names/](https://primer.style/product/primitives/token-names/)
 7. "I think about this as tiers of design decisions captured as design tokens." - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 8. "Recalling that each tier of our token structure represents different design decisions with different use cases and purposes in our system, let's write token names that are optimized for that!" - Sam Gordashko, A new approach to naming design tokens [https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
-9. "A three-layer architecture should offer the best developer experience." - Design Token-Based UI Architecture, martinfowler.com [https://martinfowler.com/articles/design-token-based-ui-architecture.html](https://martinfowler.com/articles/design-token-based-ui-architecture.html)
-10. "Spectrum uses multiple token tiers to represent design decisions at different levels of abstraction." - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
-11. "Groups organize design tokens into logical collections and provide a hierarchical structure for token files." - Design Tokens Format Module 2025.10, 6. Groups [https://www.designtokens.org/tr/2025.10/format/#x6-groups](https://www.designtokens.org/tr/2025.10/format/#x6-groups)
