@@ -106,7 +106,7 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font for several scripts sometimes leaves Arabic out of its italic, so Arabic text may be slanted by the software
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their fonts almost never have an italic, so slanted text there was almost always made by the software
-* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): many of its italic letters have other shapes than the upright ones, so slanting the upright letters gives the wrong shapes
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): many of its italic letters have other shapes than the upright ones, so slanting the upright letters gives the wrong shapes for those
 * [Language](../../language-terms/linguistics/language.md): italic can mark a title or stress in English. Ask people who read the other language how they mark those
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a real italic for it usually has shapes of its own, so it is a better choice than letters that software slants
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have no tradition of italic

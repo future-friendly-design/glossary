@@ -22,7 +22,7 @@ related:
   - handoff
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -98,20 +98,65 @@ To keep it useful, try this. If another way suits your team, use it.
 
 ***
 
-### Also called
+## References
 
-Most people say docs. Some teams say guidelines, or call the whole website "the design system", which leaves out the parts that are not on the website.
+**Parent:** [Design system](../design-system.md)
+
+**Also called:**
+
+* Docs: the short word, as in the address of [Storybook's documentation](https://storybook.js.org/docs), a tool that shows coded components
 
 ### Related terms and mentions
 
-[Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Handoff](handoff.md) · [L1 speakers](../../language-terms/linguistics/l1-speakers.md) · [Scoping](scoping.md) · [Source of truth](../source-of-truth.md) · [Token description](../design-tokens/token-description.md) · [UNESCO Atlas of the World's Languages in Danger](../../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md) · [Versioning](versioning.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To decide where an answer goes: which place holds what? (5)</summary>
+
+* [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision. The page for a button says how to use it, and the record can say why its colour is called `danger` and not `red`
+* [Component](../component.md): a reusable piece of an interface. Its page can say when to use it and when to choose something else
+* [Design token](../design-token.md): a design decision written down with a name. The token shows what was decided, and the page for a component shows how to use that component
+* [Scoping](scoping.md): a Figma setting that limits where a variable shows up. It guides people while they choose, but it does not say how to use a token in code, so write that down too
+* [Token description](../design-tokens/token-description.md): a note stored with a design token. It can say what the token is for, right where somebody chooses it
+
+</details>
+
+<details>
+
+<summary>To keep documentation right: what goes out of date, and how can people tell? (2)</summary>
+
+* [Source of truth](../source-of-truth.md): the place a team trusts for the current version of a decision. When a page loads its values from there automatically, nobody has to correct those values by hand
+* [Versioning](versioning.md): giving each release a number. With the number or the date on a page, people can see whether it is older than the change they ask about
+
+</details>
+
+<details>
+
+<summary>To help people when nobody is there to ask: what do they need to find? (3)</summary>
+
+* [Accessibility](accessibility.md): whether people with disabilities can use what you make. Say what was tested, and what each team still has to check for itself
+* [Component library](component-library.md): the collection of components a team publishes. The other names for a component can go in its description there, so that a search for "pill" can find the component your team calls a chip
+* [Handoff](handoff.md): when a design goes to the people who build it. A picture does not show what happens when the text is long, so write it down
+
+</details>
+
+<details>
+
+<summary>Backlinks: 19 pages that link to Documentation</summary>
+
+**Design systems (10):** [Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Governance](governance.md) · [Handoff](handoff.md) · [Scoping](scoping.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md)
+
+**Language & linguistic terms (7):** [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [L1 speakers](../../language-terms/linguistics/l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](../../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md)
+
+**Design tokens (2):** [Style Dictionary](../design-tokens/style-dictionary.md) · [Token description](../design-tokens/token-description.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Documenting Components (Nathan Curtis)](https://nathanacurtis.substack.com/p/documenting-components-9fe59b80c015)
 * Resource library: [Design Tokens aren't enough (Sam Gordashko)](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
 
-### Sources
+## Cited sources
 
 1. "When to use this component" and "How it works" and "Research on this component" and "Recent changes" - headings on the Button page, GOV.UK Design System [https://design-system.service.gov.uk/components/button/](https://design-system.service.gov.uk/components/button/)
 2. "Guidelines Specifications Code Accessibility" - tabs on the Button page, Carbon Design System (IBM) [https://carbondesignsystem.com/components/button/usage/](https://carbondesignsystem.com/components/button/usage/)

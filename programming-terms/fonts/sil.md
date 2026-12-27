@@ -127,7 +127,7 @@ This matters most when you choose a font for a language that your [brand](../../
 * [Brand](../../design-terms/design-tokens/brand.md): when a brand's font lacks characters for a language, an SIL font may have them. Compare the two fonts in one line of text
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the SIL font as the fallback for its script
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. The licence counts this as a change, so the smaller file may need a new name
-* [Noto fonts](noto-fonts.md): another free collection, under the same licence. If a product uses fonts from both, the same rules apply to all of the files
+* [Noto fonts](noto-fonts.md): another free collection, under the same licence, so the same licence rules apply to its files. Check each font for a reserved name before you change the font
 
 </details>
 

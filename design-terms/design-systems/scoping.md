@@ -23,7 +23,7 @@ related:
   - component-specific-token
 child_of: figma-variable
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -86,22 +86,57 @@ When you try this, keep two things in mind.
 
 ***
 
-### Also called
+## References
 
-Figma: scope a variable, or scopes. In code, "scope" means something else. For a CSS variable, a value set in the code that styles web pages, it is the part of the page where that value can be used.<sup>9</sup> People also say "scope" for how much work a project includes.
+**Parent:** [Figma variable](../figma-variable.md)
 
-[Styles](style.md), the sets of properties you save in Figma, cannot be scoped.<sup>10</sup> Putting variables in their own variable collection is a separate step. It keeps them organized, and you still set their scopes.
+**Also called:**
+
+* Scope: in [Figma's documentation for developers](https://developers.figma.com/docs/plugins/api/properties/Variable-scopes/), each place where a variable is shown
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Component-specific token](../design-tokens/component-specific-token.md) · [Design token](../design-token.md) · [Documentation](documentation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Option token](../design-tokens/option-token.md) · [Style](style.md) · [System boundary](../systems-thinking/system-boundary.md) · [Variable collection](variable-collection.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To shorten the list: which variables can people do without? (4)</summary>
+
+* [Component](../component.md): a reusable piece of an interface. Its variables can be hidden from the list, and the component keeps using them
+* [Component-specific token](../design-tokens/component-specific-token.md): a token made for one component. Somebody who uses the button does not need to see the variables inside it
+* [Option token](../design-tokens/option-token.md): a value you can choose from, such as every blue on the scale. In a list of colours, these are often the ones to hide first
+* [Variable collection](variable-collection.md): a group of related variables. When you publish, you can hide a whole one. Scoping is set on one variable, or on several you select
+
+</details>
+
+<details>
+
+<summary>To be sure people choose well: what does scoping not do? (5)</summary>
+
+* [CSS](../../programming-terms/css.md): the code that styles web pages. There, the "scope" of a variable is the part of the page where its value can be used, and scoping in Figma does not set that
+* [Design token](../design-token.md): a design decision written down with a name. Hiding a variable in Figma does not limit where the token is used in code
+* [Documentation](documentation.md): shows people how to use the design system. Write down where a value may be used, because a plugin can still apply it outside its scopes
+* [Extended collection](extended-collection.md): a collection that follows a parent. The scoping cannot be different there, so set it in the parent
+* [Style](style.md): a set of settings saved in Figma. Styles cannot be scoped, so a colour style is offered for text, backgrounds and borders alike
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to Scoping</summary>
+
+**Design systems (5):** [Component](../component.md) · [Documentation](documentation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Style](style.md)
+
+**Design tokens (1):** [Option token](../design-tokens/option-token.md)
+
+**Systems thinking (1):** [System boundary](../systems-thinking/system-boundary.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Variable scopes (Figma developer docs)](https://developers.figma.com/docs/plugins/api/properties/Variable-scopes/)
 * Design tools: [Create and manage variables and collections (Figma Learn)](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
 
-### Sources
+## Cited sources
 
 1. "if you scope a number variable to corner radius, the variable can only be applied to corner radius and won't appear as an option for any other supported properties" - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
 2. "Scoping is available for number, color, and string variables." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
@@ -111,5 +146,3 @@ Figma: scope a variable, or scopes. In code, "scope" means something else. For a
 6. "Hiding primitives from publishing does something similar at the collection level." - How to use design tokens in Figma, Figma [https://www.figma.com/resource-library/how-to-use-design-tokens-in-figma/](https://www.figma.com/resource-library/how-to-use-design-tokens-in-figma/)
 7. "Right-click on a variable, or multiple variables, and select Edit variable." and "Open the Scope tab." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
 8. "Use the checkboxes to toggle the variable's availability in that property. Check Show in all to make the variable available for all supported properties." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
-9. "defines the scope in which the custom property can be used" - Using CSS custom properties (variables), MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)
-10. "Since scoping is available to variables but not styles, use variables if you want to take advantage of scoping capabilities" - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)

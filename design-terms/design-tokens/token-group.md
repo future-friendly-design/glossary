@@ -143,11 +143,11 @@ Try it with one of your longest names. Read it one part at a time, and ask wheth
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Token group</summary>
+<summary>Backlinks: 15 pages that link to Token group</summary>
 
 **Design tokens (12):** [Alias token](alias-token.md) · [Composite token](composite-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Hierarchy](hierarchy.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md)
 
-**Design systems (4):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+**Design systems (3):** [Design system](../design-system.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 
 </details>
 

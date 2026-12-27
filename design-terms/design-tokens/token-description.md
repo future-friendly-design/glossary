@@ -137,11 +137,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Token description</summary>
+<summary>Backlinks: 10 pages that link to Token description</summary>
 
 **Design tokens (5):** [Design token](../design-token.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
-**Design systems (5):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](../design-systems/documentation.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md)
+**Design systems (4):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](../design-systems/documentation.md) · [Theme](../theme.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

@@ -136,9 +136,9 @@ Here are some things to try with your own.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Child component</summary>
+<summary>Backlinks: 13 pages that link to Child component</summary>
 
-**Design systems (10):** [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Wrapper](wrapper.md)
+**Design systems (11):** [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Component library](component-library.md) · [Composed component](composed-component.md) · [Design element](design-element.md) · [Design system](../design-system.md) · [Nested component](nested-component.md) · [Parent component](parent-component.md) · [Selection state](selection-state.md) · [Sibling component](sibling-component.md) · [Wrapper](wrapper.md)
 
 **Systems thinking (1):** [Relationship](../systems-thinking/relationship.md)
 

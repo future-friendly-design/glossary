@@ -126,13 +126,13 @@ Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) fon
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Faux bold</summary>
+<summary>Backlinks: 9 pages that link to Faux bold</summary>
 
 **Font terms (6):** [Fallback font](fallback-font.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font weight](font-weight.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
 **Typography (1):** [Small caps](../../design-terms/typography/small-caps.md)
 
-**Design systems (2):** [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md)
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Text encoding & character terms (1):** [Character](../text-in-software/character.md)
 

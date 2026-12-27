@@ -128,9 +128,9 @@ To try slots in your own components, start here.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Slot</summary>
+<summary>Backlinks: 8 pages that link to Slot</summary>
 
-**Design systems (7):** [Component](../component.md) · [Component library](component-library.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Main component](main-component.md) · [Variant](variant.md)
+**Design systems (6):** [Component](../component.md) · [Component property](component-property.md) · [Design system](../design-system.md) · [Instance](instance.md) · [Main component](main-component.md) · [Variant](variant.md)
 
 **Writing systems & script terms (1):** [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)
 

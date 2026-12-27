@@ -95,8 +95,8 @@ Try it with one component of your own. Write down every element you can find, al
 
 * [Component property](component-property.md): a choice people can make on a component, such as its size. A design property, such as a background colour, belongs to one element
 * [Design token](../design-token.md): a design decision written down with a name. A token for round corners works on a container and not on text
-* [Font](../../programming-terms/fonts/font.md): a file that holds the shapes of letters and other symbols. Text needs one, and a container or a shape does not
-* [Line height](../typography/line-height.md): how much space each line of text takes up. In a design file, you set it on the text. In code, the text can get it from its container
+* [Font](../../programming-terms/fonts/font.md): a file that holds the shapes software uses to show text. In a design file, you set it on the text. In code, it is often set on the container, and the text gets it from there
+* [Line height](../typography/line-height.md): how much space each line of text takes up. It belongs to the text as well, so an icon or an empty container has none in a design file
 * [Wrapper](wrapper.md): a container that is there only for spacing and alignment, so it usually has no background or border
 
 </details>

@@ -127,11 +127,11 @@ When you plan your own, try this.
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Density</summary>
+<summary>Backlinks: 9 pages that link to Density</summary>
 
 **Design tokens (4):** [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md)
 
-**Design systems (6):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md) · [Variation](../design-systems/variation.md)
+**Design systems (5):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md) · [Variation](../design-systems/variation.md)
 
 </details>
 

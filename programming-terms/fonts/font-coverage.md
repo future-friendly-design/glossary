@@ -121,7 +121,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 * [Complex text layout](../text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. In those scripts, a font that covers every character can still show a word wrongly
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): some consonants merge, as न and द do. A font can cover both of those and not have the instruction to merge them
 * [GPOS](gpos.md): the part of a font that says where glyphs go. A font can cover the marks of a script and lack this part, so software cannot tell where to put them
-* [GSUB](gsub.md): the part of a font that lists which glyphs to swap. Without the swaps a script needs, the symbols it covers can appear in the wrong form
+* [GSUB](gsub.md): the part of a font that lists which glyphs to swap. Without the swaps that a script needs, the symbols the font covers can appear in the wrong form
 * [OpenType](opentype.md): the most widely used format for font files. A font in this format can hold the instructions for a script, or leave them out
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that follows the instructions in a font. If the font has the instructions and the word is still wrong, look at the tool
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. It can go wrong although the font has a shape for every character

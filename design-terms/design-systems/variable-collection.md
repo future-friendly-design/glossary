@@ -23,7 +23,7 @@ child_of: figma-variable
 contrasts_with:
   - token-group
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -84,19 +84,58 @@ To try this in your own file, start here.
 
 ***
 
-### Also called
+## References
 
-Figma's own word is "collection". It is not the same as a group, which is a smaller folder of variables inside a collection.<sup>11</sup> It is also not a [style](style.md), which saves a set of properties and not a set of variables.
+**Parent:** [Figma variable](../figma-variable.md)
+
+**Also called:**
+
+* Collection: Figma's own word, in [its overview of variables](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
 
 ### Related terms and mentions
 
-[Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Language](../../language-terms/linguistics/language.md) · [Mode](mode.md) · [Option token](../design-tokens/option-token.md) · [Scoping](scoping.md) · [Style](style.md) · [Theme](../theme.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token group](../design-tokens/token-group.md) · [Token structure](../design-tokens/token-structure.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Design systems](./)
+<details>
 
-### Further reading
+<summary>To split your variables: what belongs together? (5)</summary>
+
+* [Component](../component.md): a reusable piece of an interface. The values made for components can have a collection of their own
+* [Option token](../design-tokens/option-token.md): a value you can choose from, such as one grey. All of them can go in one collection that has one mode and never switches
+* [Style](style.md): a set of settings saved in Figma. A collection holds variables, and it cannot hold a style
+* [Token group](../design-tokens/token-group.md): holds related tokens together, like a folder. In Figma, a group is a smaller folder inside a collection, and it has no modes of its own
+* [Token structure](../design-tokens/token-structure.md): how tokens are organized and named. Each part of a map of your tokens can become a collection, and Figma does not require that
+
+</details>
+
+<details>
+
+<summary>To decide what switches together: one collection, or several? (8)</summary>
+
+* [Brand](../design-tokens/brand.md): one kind of theme. Each brand can be a mode in one collection, and then everybody sees all the brands
+* [Design system](../design-system.md): if its colours change with light and dark and its sizes with the screen, one collection for both needs a mode for every mix
+* [Extended collection](extended-collection.md): gives each brand a collection of its own that follows a shared parent. It is only on some Figma plans
+* [Language](../../language-terms/linguistics/language.md): a collection can have a mode for each one, such as English and Ukrainian
+* [Mode](mode.md): one of the sets of values you can switch between. It belongs to one collection. Switch a frame to it, and only variables from that collection change there
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. The colours that change with it can share a collection, away from sizes that do not
+* [Theme dimension](../design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. With a collection for each switch, you do not need a mode for every mix
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. Its name can be a value in a collection for languages, because one typeface may not have the symbols for all of them
+
+</details>
+
+<details>
+
+<summary>Backlinks: 12 pages that link to Variable collection</summary>
+
+**Design systems (7):** [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Mode](mode.md) · [Scoping](scoping.md) · [Theme](../theme.md)
+
+**Design tokens (5):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Option token](../design-tokens/option-token.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token group](../design-tokens/token-group.md)
+
+</details>
+
+### Further learning
 
 * Design tools: [Create and manage variables and collections (Figma Learn)](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
 
-### Sources
+## Cited sources
 
 1. "The ID of the collection that contains this variable." - Variable, Figma developer docs [https://developers.figma.com/docs/plugins/api/Variable/](https://developers.figma.com/docs/plugins/api/Variable/)
 2. "each mode stores one value per variable" - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
@@ -108,4 +147,3 @@ Figma's own word is "collection". It is not the same as a group, which is a smal
 8. "collection the collection that the token is added to within Figma" - Primer Primitives README, Primer (GitHub) [https://github.com/primer/primitives/blob/main/README.md](https://github.com/primer/primitives/blob/main/README.md)
 9. "Hover over a variable collection and choose a mode." - Modes for variables, Figma Learn [https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 10. "Deleting a variable collection also deletes all of its containing variables." - Create and manage variables and collections, Figma Learn [https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections)
-11. "You can further organize variables by adding them to groups within a collection." - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
