@@ -25,7 +25,7 @@ related:
   - hangul
 child_of: logographic
 status: voice-passed
-updated: 2026-07-06T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -146,17 +146,25 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (9)</summary>
+<summary>To choose a font: does it have everything the script needs? (8)</summary>
 
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the next font in the list, for characters yours does not have. Make a list for each language. In one shared list the first font wins, and Japanese can get Chinese shapes
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. A font for Han characters holds thousands, so the file is large, and you need to plan how it loads
+* [Faux bold](../../programming-terms/fonts/faux-bold.md): an imitation of bold that software makes when it has no bold font to use. In Chinese, Japanese and Korean it can make text harder to read, or even change what it says, so check that you have a real bold for each language you support
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Chinese, Japanese and Korean use different sets of Han characters, so check for every language you support
-* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. A Han character left out of the copy is shown in another font, or as an empty box
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The same Han character can have different shapes for Chinese and Japanese readers, so test one that you know differs
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. For Han characters, it has separate fonts for Simplified Chinese, Traditional Chinese, Japanese and Korean
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A font can be in this format and still leave out the vertical shapes for Han characters, so check
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. The one to look for swaps in the vertical shapes when Han characters are set in columns
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. For Han characters, pick the regional version that matches the language of your text, not just any version
+
+</details>
+
+<details>
+
+<summary>To load the font: how large is the file, and can it be smaller? (2)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. A font for Han characters holds thousands, so the file is large, and you need to plan how it loads
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. A Han character left out of the copy is shown in another font, or as an empty box
 
 </details>
 

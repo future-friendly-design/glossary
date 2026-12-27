@@ -110,10 +110,11 @@ If your code library already has names for the parts, you can start from those.
 
 <details>
 
-<summary>To list the parts: what is easy to miss? (6)</summary>
+<summary>To list the parts: what is easy to miss? (7)</summary>
 
 * [Child component](child-component.md): a part that is a component of its own, made only for this parent. A label that is only text is a part too, and not a child component
 * [Design element](design-element.md): a basic part, such as a container, text or an icon. An icon usually has two inside it, the shape and a container you cannot see
+* [Nested component](nested-component.md): a component that also works on its own, used inside another one. In a number field, the plus and the minus are both buttons like that. Each keeps its own state, so the plus can be switched off while the minus still works
 * [Parent component](parent-component.md): holds other things. In a design file, the outer container is the parent of the other parts, and it is there even when you cannot see it
 * [System](../systems-thinking/system.md): a set of related parts that work together. A list of parts leaves out how they affect each other, and the anatomy is about that too
 * [Validation state](validation-state.md): the result of a check. The error message is part of the anatomy of a text field, although it shows only when the answer is not valid

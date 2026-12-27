@@ -116,9 +116,9 @@ Before you nest a component many times in Figma, try checking what is inside it.
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Nested component</summary>
+<summary>Backlinks: 7 pages that link to Nested component</summary>
 
-**Design systems (6):** [Child component](child-component.md) · [Component](../component.md) · [Composed component](composed-component.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Variant](variant.md)
+**Design systems (7):** [Child component](child-component.md) · [Component](../component.md) · [Component anatomy](component-anatomy.md) · [Composed component](composed-component.md) · [Instance](instance.md) · [Interaction state](interaction-state.md) · [Variant](variant.md)
 
 </details>
 
