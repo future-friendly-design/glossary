@@ -22,7 +22,7 @@ related:
   - token-name
 child_of: design-system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -95,24 +95,69 @@ When you have to make a breaking change, try this.
 
 ***
 
-### Also called
+## References
 
-In software you will also read incompatible change, or backward incompatible change. Backward compatible means that work made with the old version still runs with the new one.
+**Parent:** [Design system](design-system.md)
 
-The signal for one is often in a [version number](design-systems/versioning.md). Semantic Versioning, a widely used set of rules for numbering releases, requires the first number, called the major version, to go up when a change is not backward compatible.<sup>8</sup> If a team gives its whole library one version number, say `1.4.0`, and any component has a breaking change, the next version is `2.0.0`.<sup>9</sup>
+**Also called:**
 
-Some people use the term more widely. Nathan Curtis proposes that certain changes to colour, [typography](../terms/typography.md) and space should count as breaking even when the names stay the same,<sup>10</sup> because new typography can make text wrap or be cut off. If your team agrees, write down which ones.
+* Backward incompatible change: the words in [Semantic Versioning](https://semver.org/spec/v2.0.0.html), a widely used set of rules for numbering releases
 
 ### Related terms and mentions
 
-[Architecture decision record](architecture-decision-record.md) · [Brand](design-tokens/brand.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Decision token](design-tokens/decision-token.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md) · [Relationship](systems-thinking/relationship.md) · [Theme](theme.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md) · [Typography](../terms/typography.md) · [Versioning](design-systems/versioning.md) · [Design systems](design-systems/)
+<details>
 
-### Further reading
+<summary>Before you rename or replace something: will it break somebody's work? (6)</summary>
+
+* [Component](component.md): a reusable piece of an interface. A new name for it can break the code, and new names for its layers can undo changes people made to their copies
+* [Component property](design-systems/component-property.md): a choice people can make on a component, such as its size. Renaming one can break the code that sets it
+* [Design token](design-token.md): a design decision written down with a name. Code asks for that name, so a new name can break it, while a new value can arrive on its own
+* [Relationship](systems-thinking/relationship.md): how a change to one part influences another. A rename can break things for everybody whose work is connected to the old name
+* [Token name](design-tokens/token-name.md): how design and code ask for a token. A name that stays true when the colour changes does not have to be replaced
+* [Typography](../terms/typography.md): every choice about how text looks. Nathan Curtis, who writes about design systems, proposes that some changes to it count as breaking, even when no name changes
+
+</details>
+
+<details>
+
+<summary>To change a decision and keep the name: what can take the change? (4)</summary>
+
+* [Brand](design-tokens/brand.md): one kind of theme. A second brand can give the same names other values, so the code does not have to change
+* [Component-specific token](design-tokens/component-specific-token.md): a token made for one component. The developer keeps using its name while the decisions behind it change
+* [Decision token](design-tokens/decision-token.md): named for how a value is meant to be used. When a button's own token points to another decision token, the name that the code uses stays the same
+* [Theme](theme.md): the styling decisions for one context, such as dark mode. A theme can give a token another value, and that breaks nothing as long as every theme uses the same names
+
+</details>
+
+<details>
+
+<summary>When you have to make a breaking change: how do you give people time? (4)</summary>
+
+* [Architecture decision record](architecture-decision-record.md): keeps the reason for a decision, such as a new name, so that nobody changes it back later
+* [Component library](design-systems/component-library.md): the collection of components a team publishes. Warn people before you publish the change, because everybody who uses the library is offered the update
+* [Deprecation](design-systems/deprecation.md): marks the old part as no longer recommended while it still works. People can move to the new one before the old one is removed
+* [Versioning](design-systems/versioning.md): giving each release a number. In Semantic Versioning, a new first number tells people that something can break
+
+</details>
+
+<details>
+
+<summary>Backlinks: 16 pages that link to Breaking change</summary>
+
+**Design systems (10):** [Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md) · [Theme](theme.md) · [Versioning](design-systems/versioning.md)
+
+**Design tokens (5):** [Brand](design-tokens/brand.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Design token](design-token.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md)
+
+**Systems thinking (1):** [Relationship](systems-thinking/relationship.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html)
 * Foundations: [Visual Breaking Change in Design Systems (Nathan Curtis)](https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4)
 
-### Sources
+## Cited sources
 
 1. "A breaking change is anything that would require a designer to take any action after updating." - Breaking changes, GitLab Pajamas [https://design.gitlab.com/get-started/uik-breaking-changes](https://design.gitlab.com/get-started/uik-breaking-changes)
 2. "Breaking changes might require you to take some action so your service continues to work." - Staying up to date, GOV.UK Frontend [https://frontend.design-system.service.gov.uk/staying-up-to-date/](https://frontend.design-system.service.gov.uk/staying-up-to-date/)
@@ -121,6 +166,3 @@ Some people use the term more widely. Nathan Curtis proposes that certain change
 5. "Changing the name of any .usa- class name (documented or not)" - Release process, U.S. Web Design System [https://github.com/uswds/uswds/wiki/Release-process](https://github.com/uswds/uswds/wiki/Release-process)
 6. "changes to CSS Custom Properties that use values from Primer Primitives are not a breaking change unless the token only exists in a new major version of Primer." - Versioning, Primer (GitHub) [https://github.com/primer/react/blob/main/contributor-docs/versioning.md](https://github.com/primer/react/blob/main/contributor-docs/versioning.md)
 7. "It MUST be incremented if any public API functionality is marked as deprecated." - Semantic Versioning 2.0.0, rule 7, on the minor version (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
-8. "Major version X (X.y.z | X > 0) MUST be incremented if any backward incompatible changes are introduced to the public API." - Semantic Versioning 2.0.0, rule 8 (a requirement) [https://semver.org/spec/v2.0.0.html](https://semver.org/spec/v2.0.0.html)
-9. "if any component has a breaking change, the entire library increments the major number from 1.4.0 to 2.0.0." - Nathan Curtis, Versioning Design Systems [https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d](https://nathanacurtis.substack.com/p/versioning-design-systems-48cceb5ace4d)
-10. "In this article, I propose that at least Color, Typography, and Space warrant criteria that constitute breaking change." and "If you adjust system typography, their elements may wrap or crop in unexpected ways." - Nathan Curtis, Visual Breaking Change in Design Systems [https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4](https://nathanacurtis.substack.com/p/visual-breaking-change-in-design-systems-1e9109fac9c4)

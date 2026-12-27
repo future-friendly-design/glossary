@@ -97,7 +97,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. If a text is cut, give readers a way to all of it, such as showing it when they select it or reach it with the keyboard
 * [Component](../../design-terms/component.md): a reusable piece of an interface. It can also let the text wrap, or let the box grow. Say in its specification which one it does, and take care with button labels and error messages, because the hidden part is often the meaning
-* [CSS](../css.md): the code that styles web pages. Its setting `text-overflow` hides the end of the text and keeps the words. Other code can cut the text itself, and then the rest is gone
+* [CSS](../css.md): the code that styles web pages. It can hide the end of the text and keep the words, and `text-overflow` adds the ellipsis. Other code can cut the text itself, and then the rest is gone
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Name there the text that may never be cut, so that each team does not have to decide this again
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. A label that fits in the first language can be cut in the second, so test with longer text
 
@@ -108,7 +108,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 <summary>To avoid cutting a character in half: what does the software count? (5)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. What a reader sees as one can be several, so "the first 20 characters" can end in the middle of one
-* [Code point](../text-in-software/code-point.md): the number Unicode gives a character. An accent can have its own number, so a cut between two numbers can take the accent off a symbol
+* [Code point](../text-in-software/code-point.md): the number Unicode gives a character. An accent can have a number of its own, so a cut between two numbers can take the accent off its letter
 * [Code unit](../text-in-software/code-unit.md): the smallest piece of storage an encoding uses. The length of a text in JavaScript counts these, and a cut by that length can split an emoji
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): what a reader counts as one character. When a limit has to be counted, count these, and cut only between them
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also has rules for where one visible character ends, so developers do not have to invent their own

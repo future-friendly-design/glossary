@@ -158,7 +158,7 @@ A team can choose zero for one language and keep some tracking for another. When
 
 **Writing systems & script terms (2):** [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md)
 
-**Design systems (2):** [Design system](../design-system.md) · [Style](../design-systems/style.md)
+**Design systems (1):** [Design system](../design-system.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

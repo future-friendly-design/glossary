@@ -93,9 +93,9 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 
 <summary>To find out why a name looks wrong or cannot be found: what do you see? (5)</summary>
 
-* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. When only some symbols of a name are boxes, or look like another font, check this and not the encoding
+* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. When only some characters of a name are boxes, or look like another font, check this and not the encoding
 * [Normalization](normalization.md): rewriting text into one consistent form. A name such as José can look right and still not be found, because `é` can be stored in two ways in the same encoding
-* [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or an apostrophe. In English text, a curly apostrophe or quotation mark that turns into odd symbols can be the first sign of a wrong encoding
+* [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or an apostrophe. In English text, a curly apostrophe or quotation mark that turns into odd characters can be the first sign of a wrong encoding
 * [Surrogate pair](surrogate-pair.md): two UTF-16 storage slots that hold one character, such as an emoji. When software cuts the text between the two, a reader can see `�`. A wrong encoding can show `�` too, so check both
 * [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. It can have a question mark or an X inside. The name is still stored correctly, so add a font for its script
 
@@ -127,7 +127,7 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 
 <summary>To see whose names are at risk: which text did older encodings leave out? (4)</summary>
 
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Latin-1, an older encoding, has no number for `न`, so software that uses it cannot store that symbol
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Latin-1, an older encoding, has no number for `न`, so software that uses it cannot store a name with that character
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar. Many older encodings had room only for English and some European languages, so names in other languages may be lost in old files and databases
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Test each form with a name in a script your team does not use, because English text can look right in the wrong encoding
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. An older encoding could not hold the characters of every one, so a list with names from many countries was hard to keep in one database
@@ -140,7 +140,7 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 
 * [Character](character.md): the basic unit of text that software stores. If the wrong ones are already saved, correcting the encoding is not enough, and the saved names have to be repaired too
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Choosing another one does not repair `Ã©`, because the software is asking it for the wrong characters
-* [Glyph](../fonts/glyph.md): the shape a font holds for a character. Clear shapes that make no sense, such as `Ã©`, point to the encoding, because a missing glyph often shows as a box
+* [Glyph](../fonts/glyph.md): the shape a font holds for a character. Clear shapes that make no sense, such as `Ã©`, point to the encoding. A missing glyph often shows as a box
 
 </details>
 

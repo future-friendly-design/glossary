@@ -118,7 +118,7 @@ To try this in your own design file, start here.
 
 * [Design system](../design-system.md): shares its components with many people. In Figma, a large set can slow down the file of everybody who adds a copy
 * [Interaction state](interaction-state.md): how a component looks while somebody points at it or presses it. Six states and three levels of emphasis already make 18 variants
-* [Nested component](nested-component.md): a component used inside another one. In Figma, a table row with one small button can bring all 100 of the button's variants into the file
+* [Nested component](nested-component.md): a component used inside another one. In Figma, a table row with one small button brings all of that button's variants into the file, even if there are 100
 * [Slot](slot.md): an open space for your own content. With a slot, a list of three items and a list of four do not need two variants
 
 </details>

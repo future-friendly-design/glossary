@@ -114,7 +114,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 
 **Writing systems & script terms (4):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 
-**Design systems (2):** [Design system](../design-system.md) · [Text style](../design-systems/text-style.md)
+**Design systems (1):** [Design system](../design-system.md)
 
 **Font terms (5):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

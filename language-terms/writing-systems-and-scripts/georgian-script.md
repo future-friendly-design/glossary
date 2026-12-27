@@ -196,7 +196,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
-**Design systems (3):** [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

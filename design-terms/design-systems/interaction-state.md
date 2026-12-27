@@ -134,7 +134,7 @@ If you want to try this with your own components, start here.
 * [Accessibility](accessibility.md): whether people with disabilities can use what you make. Focus can be on together with hover, and WCAG 2.2 requires that the focus indicator can be seen (Level AA)
 * [Component](../component.md): what it does decides which states are possible. A button that sends a form may need a look for waiting, and a link that opens a page may not
 * [Component property](component-property.md): a setting on a component. When each kind of state has a setting of its own, they combine without one long list
-* [CSS](../../programming-terms/css.md): the code that styles web pages. There, focus is separate from the other states, so it can be a separate setting in the design file too
+* [CSS](../../programming-terms/css.md): the code that styles web pages. There, `:hover` and `:focus-visible` can both be true at once, so focus can be a separate setting in the design file too
 * [Nested component](nested-component.md): a component used inside another one. It has a state of its own, so in a number field the plus can be disabled while the minus works
 * [Selection state](selection-state.md): a choice that stays, such as a switch that is on. The switch still needs a look for when somebody points at it
 * [Validation state](validation-state.md): the result of a check. People point at a field that failed its check, so `invalid` and `hover` can both be true
@@ -156,7 +156,7 @@ If you want to try this with your own components, start here.
 
 * [Design system](../design-system.md): when it settles the states once, the same button reacts in the same way in every product
 * [Handoff](handoff.md): when a design goes to the people who build it. If nobody drew the loading button, the developer has to ask about it later, or guess
-* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A state's colour can be different in each theme, so look at `hover` in all of them
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. If `hover` was checked only in the light theme, nobody knows whether it works in the dark one
 
 </details>
 

@@ -149,7 +149,7 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>Backlinks: 42 pages that link to Typography</summary>
+<summary>Backlinks: 41 pages that link to Typography</summary>
 
 **Writing systems & script terms (9):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md)
 
@@ -157,7 +157,7 @@ Two languages that share a script can need different values too. A line height t
 
 **Design tokens (6):** [Brand](../design-terms/design-tokens/brand.md) · [Composite token](../design-terms/design-tokens/composite-token.md) · [Density](../design-terms/design-tokens/density.md) · [Scale](../design-terms/design-tokens/scale.md) · [Token type](../design-terms/design-tokens/token-type.md) · [White-label](../design-terms/design-tokens/white-label.md)
 
-**Design systems (5):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md) · [Style](../design-terms/design-systems/style.md) · [Text style](../design-terms/design-systems/text-style.md)
+**Design systems (3):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md)
 
 **Font terms (5):** [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Glyph](../programming-terms/fonts/glyph.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
 

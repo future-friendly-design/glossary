@@ -179,7 +179,7 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 
 **Typography (2):** [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
 
-**Design systems (2):** [Design system](../../design-terms/design-system.md) · [Handoff](../../design-terms/design-systems/handoff.md)
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (9):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

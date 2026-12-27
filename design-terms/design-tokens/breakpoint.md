@@ -134,11 +134,11 @@ Your product may need more than two. To find out, try this.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Breakpoint</summary>
+<summary>Backlinks: 10 pages that link to Breakpoint</summary>
 
 **Design tokens (3):** [Density](density.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md)
 
-**Design systems (8):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+**Design systems (6):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 
