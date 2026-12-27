@@ -63,7 +63,7 @@ This glossary does not list every SIL font. These are a few to explore; select a
 
 Not every SIL font has "SIL" in its name. Abyssinica SIL does, and Padauk and Andika do not.<sup>20</sup>
 
-Two things are worth knowing about many of these fonts. First, they hold the different [glyphs](glyph.md) that different communities use for the same symbol. Padauk includes the alternate forms that different language communities use for the Myanmar script,<sup>21</sup> and Abyssinica SIL includes forms for two languages written in Ethiopic: Gumuz, and Sebat Bet Gurage in its older spelling.<sup>22</sup> <sup>23</sup> Second, they hold the symbols that a script's usual fonts leave out. Charis was made for the thousands of languages that use Latin script,<sup>24</sup> and many of them use letters with a hook added, a [diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) (a small [mark](../../language-terms/writing-systems-and-scripts/mark.md) above or below) or a shape turned upside down.<sup>25</sup>
+Two things are worth knowing about many of these fonts. First, they hold the different [glyphs](glyph.md) that different communities use for the same symbol. Padauk includes the alternate forms that different language communities use for the Myanmar script,<sup>21</sup> and Abyssinica SIL includes forms for two languages written in Ethiopic: Gumuz, and Sebat Bet Gurage in its older [orthography](../../language-terms/writing-systems-and-scripts/orthography.md).<sup>22</sup> <sup>23</sup> Second, they hold the symbols that a script's usual fonts leave out. Charis was made for the thousands of languages that use Latin script,<sup>24</sup> and many of them use letters with a hook added, a [diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) (a small [mark](../../language-terms/writing-systems-and-scripts/mark.md) above or below) or a shape turned upside down.<sup>25</sup>
 
 SIL fonts are released under the SIL Open Font License (OFL),<sup>26</sup> a licence written for fonts.<sup>27</sup> A licence is permission to use font files under specific conditions.
 
@@ -98,7 +98,7 @@ SIL fonts matter most when your [brand](../../design-terms/design-tokens/brand.m
 * [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md): SIL has BJCree, in the style that Cree and Naskapi communities in Canada prefer
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): SIL has several fonts for it, such as Andika for people who are learning to read, and Charis for a wide range of languages
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): SIL has Annapurna SIL, made for the more than 225 languages written in this script
-* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): SIL has Abyssinica SIL, with forms for Gumuz and for the older spelling of Sebat Bet Gurage
+* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): SIL has Abyssinica SIL, with forms for Gumuz and for the older orthography of Sebat Bet Gurage
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): SIL has Gentium, which covers Latin and Cyrillic too, so one family can serve all three
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): thousands of languages use it, many with letters that other fonts leave out. Charis was made for these languages
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. SIL has fonts for scripts that few other fonts serve, so look in its catalogue for yours
@@ -107,7 +107,7 @@ SIL fonts matter most when your [brand](../../design-terms/design-tokens/brand.m
 
 <details>
 
-<summary>To check the font with real text: does it have what your readers need? (8)</summary>
+<summary>To check the font with real text: does it have what your readers need? (9)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Check that the font covers every one your language needs, and then test real words
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that changes a sound or a meaning. Many fonts leave out the less common ones, and SIL fonts often have them
@@ -115,6 +115,7 @@ SIL fonts matter most when your [brand](../../design-terms/design-tokens/brand.m
 * [Glyph](glyph.md): the shape a font holds for a character. An SIL font can hold several for one symbol, so find out which form your readers use
 * [Language](../../language-terms/linguistics/language.md): ask people who read it to check real text, because a font can have every character, and some in a form they do not use
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Test real words that carry marks, and not only a list of single characters
+* [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md): the rules for writing one language with a script. A language can have an older and a newer one, so ask which one your readers use before you choose a font
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the less common ones your language uses, such as letters with an added hook
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Languages that share the Myanmar script use different forms, and SIL's font Padauk has several of them
 
