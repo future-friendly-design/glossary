@@ -16,7 +16,7 @@ related:
   - code-point
 child_of: utf-16
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,7 +48,7 @@ Surrogate pairs are used only in UTF-16.<sup>5</sup> The same character stored a
 
 Where this reaches a [design system](../../design-terms/design-system.md) is anywhere code cuts text after a fixed number of units. [Truncating](../internationalization-and-localization/truncation.md) a string at "20 characters", stepping a cursor, or slicing for a preview can land between the two halves of a pair, and the visible result can be a replacement character (�), which software puts in place of text it cannot read,<sup>6</sup> in the middle of someone's content. Code that cuts only between whole [code points](code-point.md) never splits a pair. Code that cuts only between [grapheme clusters](grapheme-cluster.md) usually keeps a symbol and its [marks](../../language-terms/writing-systems-and-scripts/mark.md) together as well, which is what a reader expects.
 
-This is not an emoji edge case, though emoji are where teams usually meet it. The supplementary [planes](plane-bmp.md) also hold many historic [scripts](../../language-terms/writing-systems-and-scripts/script.md) and some that people use today.<sup>7</sup> In one of those, such as Adlam, every letter is a pair, so a cut after a fixed number of units can break any word.
+This is not an emoji edge case, though emoji are where teams usually meet it. The supplementary [planes](plane-bmp.md) also hold many historic [scripts](../../language-terms/writing-systems-and-scripts/script.md) and some that people use today.<sup>7</sup> So the communities affected when code cuts text this way include the ones whose scripts arrived in Unicode most recently. Every script added since 2012 is outside the first plane, which holds Unicode's first 65,536 numbers.<sup>8</sup> In a script such as Adlam, every letter is a pair, so a cut after a fixed number of units can break any word.
 
 ***
 
@@ -115,3 +115,4 @@ This is not an emoji edge case, though emoji are where teams usually meet it. Th
 5. "Surrogate pairs are used only in UTF-16" - The Unicode Standard, Core Specification, Chapter 3, definition D75 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/)
 6. "It can also be used as one means of indicating a conversion error, when encountering an ill-formed sequence in a conversion between Unicode encoding forms" - The Unicode Standard, Core Specification, Chapter 23, U+FFFD Replacement Character [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-23/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-23/)
 7. "This includes many historic scripts, a number of lesser-used contemporary scripts" - The Unicode Standard, Version 18.0, Core Specification, Chapter 2, on Plane 1 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
+8. Counted in two files of Unicode data, Version 18.0.0: 82 scripts were added from Version 6.1 to Version 18.0, and every character listed under one of them is above U+FFFF - Scripts [https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt](https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt) and DerivedAge [https://www.unicode.org/Public/18.0.0/ucd/DerivedAge.txt](https://www.unicode.org/Public/18.0.0/ucd/DerivedAge.txt). Version 6.1 was released on "2012 January 31" - Unicode 6.1.0 [https://www.unicode.org/versions/Unicode6.1.0/](https://www.unicode.org/versions/Unicode6.1.0/)
