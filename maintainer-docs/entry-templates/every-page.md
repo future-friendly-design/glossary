@@ -51,7 +51,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 
 ## Every sentence
 
-In the text, the tables and the reasons beside related terms. Where Script, Autonym or Line height breaks a rule here, the page is right.
+In the text, the tables and the reasons beside related terms. Where Script, Autonym or Line height breaks a rule here, the page is right. Sam gave the first example and the last rule; the rest is Claude's wording.
 
 - **It is literally true:** the right one acts, on the right thing. Sam found "Another language in the same script often needs little work on the fonts" on a page that had passed its reviews, and asked: "why is a language working on a font file?" (2026-12-26). The page now says "you can often keep the same font". A figure of speech that nobody can misread is fine, such as "the script rules will help you decide" on Script. So is a mistaken idea in quotation marks.
 - **Name the exact thing when a reader could take one for another:** the language, its script, its text or its speakers; a typeface, a font or a font file; a component, a token or the team.
