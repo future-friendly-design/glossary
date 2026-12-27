@@ -188,11 +188,11 @@ Then check the work. Pseudolocalization swaps a product's text for a fake transl
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Internationalization (i18n)</summary>
+<summary>Backlinks: 18 pages that link to Internationalization (i18n)</summary>
 
 **Internationalization & localization terms (12):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Input method editor (IME)](input-method-editor.md) · [Keyboard layout](keyboard-layout.md) · [Language tag](language-tag.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md) · [Truncation](truncation.md)
 
-**Writing systems & script terms (2):** [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Vertical text](../../terms/vertical-text.md)
+**Writing systems & script terms (1):** [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md)
 
 **Language & linguistic terms (1):** [Language](../../language-terms/linguistics/language.md)
 
