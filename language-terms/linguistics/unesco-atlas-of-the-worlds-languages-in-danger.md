@@ -43,7 +43,7 @@ You open it to look up one [language](language.md) or one region. The third edit
 
 The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level.<sup>3</sup>
 
-The online Atlas is no longer at its old UNESCO address (checked December 26, 2026). The 2010 book can still be read in the copy linked under Further reading. In 2021 UNESCO launched another reference with a similar name, the World Atlas of Languages, which covers all languages and not only endangered ones.<sup>4</sup>
+The online Atlas is no longer at its old UNESCO address (checked December 26, 2026). The 2010 book can still be read in the copy linked under Further learning. In 2021 UNESCO launched another reference with a similar name, the World Atlas of Languages, which covers all languages and not only endangered ones.<sup>4</sup>
 
 ### Why it matters in design systems
 
@@ -67,7 +67,7 @@ The Atlas can tell you other names for an [endangered language](endangered-langu
 
 Quoting the Atlas as if it described today. Its editors wrote in 2010 that work to bring languages back had already gained strength in many places since the edition before.<sup>7</sup>
 
-The pentl’ach language, from British Columbia in Canada, shows what a team can miss. The Atlas spells it Pentlatch and lists it as extinct since 1940.<sup>8</sup> The Qualicum First Nation, whose language it is, never accepted that it was gone, and in November 2023 pentl’ach was announced as a living language in British Columbia.<sup>9</sup> Because the spellings differ, a search for the name in the Atlas can miss the newer pages. Use a level as a dated fact, then look for what has happened since.
+The pentl’ach language, from British Columbia in Canada, shows what a team can miss. The Atlas spells it Pentlatch and lists it as extinct since 1940.<sup>8</sup> The Qualicum First Nation, whose language it is, never accepted that it was gone, and in November 2023 pentl’ach was announced as a living language in British Columbia.<sup>9</sup> Because the spellings differ, a search for the Atlas's spelling can miss the newer pages. Use a level as a dated fact, then look for what has happened since.
 
 ***
 

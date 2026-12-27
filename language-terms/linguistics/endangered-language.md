@@ -49,9 +49,9 @@ Endangered does not mean finished. Many communities are working to keep their la
 
 Sending a message to your family in your own language takes more than knowing the language. The device has to hold its characters, show them and let you type them. This is where an endangered language, one at risk of falling out of use, is connected most strongly to a [design system](../../design-terms/design-system.md).
 
-Every symbol in the language's [orthography](../writing-systems-and-scripts/orthography.md), its agreed way of writing, has to be writable in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses. A symbol can be one character, or a letter followed by one or more [marks](../writing-systems-and-scripts/mark.md). If a symbol is missing from Unicode, people may need a special font, and a keyboard made for that font. On a device without the font, the symbol can turn into an empty box or random characters,<sup>4</sup> so a name that has the symbol may look wrong in a form.
+Every symbol in the language's [orthography](../writing-systems-and-scripts/orthography.md), its agreed way of writing, has to be writable in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses. A symbol can be one character, or a letter followed by one or more [marks](../writing-systems-and-scripts/mark.md). If a symbol is missing from Unicode, people may need a special font, and a keyboard made for that font. On a device without the font, people can see an empty box or random characters in place of the symbol,<sup>4</sup> so a name that has the symbol may look wrong in a form.
 
-Adding a [script](../writing-systems-and-scripts/script.md) or a letter to Unicode is only the beginning of the work, because fonts and keyboards still have to follow.<sup>5</sup> A [font](../../programming-terms/fonts/font.md) needs a shape for each character, which is called [font coverage](../../programming-terms/fonts/font-coverage.md). When a shape is missing, people often see an empty box, called [tofu](../../programming-terms/fonts/tofu.md). To type the characters, people also need a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) with the right keys, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), software that turns what they type into the characters they mean.
+Adding a [script](../writing-systems-and-scripts/script.md) or a letter to Unicode is only the beginning of the work, because fonts and keyboards still have to follow.<sup>5</sup> A [font](../../programming-terms/fonts/font.md) needs a shape for each character, and the characters it has shapes for are its [font coverage](../../programming-terms/fonts/font-coverage.md). When a shape is missing, people often see an empty box, called [tofu](../../programming-terms/fonts/tofu.md). To type the characters, people also need a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) with the right keys, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), software that turns what they type into the characters they mean.
 
 A product can also have a gap of its own. A form that rejects a letter or a mark rejects a person's name. In 2021, a member of the Heiltsuk (Haíɫzaqv) Nation asked provincial and federal agencies in Canada to restore the correct spelling of their name on identity documents, and was told that the existing systems could not hold the marks.<sup>6</sup> Under the United Nations Declaration on the Rights of Indigenous Peoples, Indigenous peoples have the right to use and pass on their own writing systems, and to keep their own names for communities, places and people.<sup>7</sup>
 
@@ -76,7 +76,7 @@ Haíɫzaqvḷa is the language of the Heiltsuk (Haíɫzaqv) Nation, whose territ
 
 Heiltsuk Revitalization, the University of British Columbia and the type design company Typotheque worked together to add them.<sup>17</sup> Software that follows Unicode can now store and exchange the two letters. To type and see them, people also need an updated keyboard and font.<sup>18</sup>
 
-So when a letter will not show, check Unicode first, then the font, then the keyboard.
+So when people cannot see or type a letter, check Unicode first, then the font, then the keyboard.
 
 ***
 
@@ -113,8 +113,8 @@ So when a letter will not show, check Unicode first, then the font, then the key
 
 <summary>To show the language on screen: does the font have every letter, and is the spelling right? (6)</summary>
 
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If its name field or its font cannot handle a letter, every product that uses it has the same fault, so test both with the characters the community needs
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. When a letter will not show, check Unicode first, then the font, then the keyboard
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. If its name field rejects a letter, or its font has no shape for it, every product that uses the system has the same fault, so test both with the characters the community needs
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. When people cannot see or type a letter, check Unicode first, then the font, then the keyboard
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Get the list of characters from the community, and check every one
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Never simplify the spelling so that it fits the font you have
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It can be in Unicode for years before good fonts and keyboards exist

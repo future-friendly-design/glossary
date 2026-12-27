@@ -110,7 +110,7 @@ Look up the family and the script separately. The family tells you about the his
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan each language on its own, because one family can need several fonts and both text directions
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Choose it by script and language, and not by language family
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, even when two of them are closely related
-* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Languages in one family can run in different directions
+* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Text can run in different directions in two languages of one family
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Hindi and Urdu need much more of it than English, so test with real words
 * [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Give it a column of its own in your list of supported languages
 

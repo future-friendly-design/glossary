@@ -111,7 +111,7 @@ First ask which language the content is in, and whether it is written or spoken.
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check that your fonts cover every script the macrolanguage uses
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language in the group, and not for the group as a whole
 * [Latin script](../writing-systems-and-scripts/latin-script.md): used to write Inuinnaqtun. Inuktitut can be written in Canadian Aboriginal Syllabics, so ask which script each group of readers needs
-* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Languages that share a code can use different ones, so the code does not tell you which script to show
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Languages that share a code can use different scripts, so the code does not tell you which one to show
 
 </details>
 

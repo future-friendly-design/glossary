@@ -39,7 +39,7 @@ tags:
 
 The UNESCO endangerment scale is a set of six named levels that describe how far a language is still being passed on from one generation to the next.<sup>1</sup>
 
-It is used to describe an [endangered language](endangered-language.md), and it runs from safe to extinct. These are the levels as UNESCO's Atlas defined them in 2010:<sup>2</sup>
+It is used to say how [endangered](endangered-language.md) a language is, and it runs from safe to extinct. These are the levels as UNESCO's Atlas defined them in 2010:<sup>2</sup>
 
 | Level | Who uses the language |
 | --- | --- |
