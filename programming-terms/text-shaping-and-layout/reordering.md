@@ -120,7 +120,7 @@ Retyping text to make it look right. If a mark is on the wrong side, the stored 
 <summary>To cut or count text: how do you keep a syllable together? (3)</summary>
 
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader sees as one character. Ask for text to be cut by these, so a consonant keeps its vowel mark
-* [Segmentation](../text-in-software/segmentation.md): dividing text into units, such as words. It finds the places where text can be cut safely
+* [Segmentation](../text-in-software/segmentation.md): dividing text into units, such as words. It finds the places where text can usually be cut safely
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. If you cut the last stored one from कि, the symbol on the left is the one that goes
 
 </details>
