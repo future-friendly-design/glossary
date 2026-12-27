@@ -49,7 +49,7 @@ While this glossary doesn't cover every script, here are some to be aware of tha
 | ---------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | [Tibetan](tibetan-script.md) | Tibetan, Dzongkha  | Subjoined consonant forms pile below a root consonant, and a superscript consonant can sit above it.                            | རྒྱུད   |
 | Khmer                        | Khmer, Pali        | A second consonant takes a subscript form, called coeng, written below the base consonant.                                      | ស្ន     |
-| Myanmar                      | Burmese, Mon       | A second consonant is written below the first to mark a cluster with no vowel between them, mostly in words borrowed from Pali. | ဗុဒ္ဓ   |
+| Myanmar                      | Burmese, Mon       | A second consonant is written below the first to mark a cluster with no vowel between them, mostly in words borrowed from Pali. | ဗုဒ္ဓ   |
 
 ### Why it matters in design systems
 
