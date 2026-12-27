@@ -116,9 +116,9 @@ Counting "characters" by code points, or worse by [UTF-16](utf-16.md) [code unit
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Grapheme cluster</summary>
+<summary>Backlinks: 19 pages that link to Grapheme cluster</summary>
 
-**Text encoding & character terms (13):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme](grapheme.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md)
+**Text encoding & character terms (14):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme](grapheme.md) · [Normalization](normalization.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md)
 
 **Writing systems & script terms (1):** [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md)
 
