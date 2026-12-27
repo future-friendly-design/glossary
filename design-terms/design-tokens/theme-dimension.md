@@ -140,11 +140,11 @@ When you plan your own switches, try this.
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Theme dimension</summary>
+<summary>Backlinks: 14 pages that link to Theme dimension</summary>
 
 **Design tokens (7):** [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Token type](token-type.md) · [White-label](white-label.md)
 
-**Design systems (5):** [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+**Design systems (4):** [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 
 **Systems thinking (2):** [Systems map](../systems-thinking/systems-map.md) · [Systems thinking](../systems-thinking/systems-thinking.md)
 

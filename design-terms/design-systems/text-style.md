@@ -142,7 +142,7 @@ To try this with your own text styles, start here.
 
 * [Figma variable](../figma-variable.md): a value saved under a name in Figma. It can hold another typeface for each language, so check which text styles use it
 * [Language](../../language-terms/linguistics/language.md): try each style with real text in every language you support
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): the set of symbols a language is written with. A line height that suits English can be too tight for the marks in another script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols, marks and rules used to write one or more languages. A line height that suits English text can be too tight for the marks in another script
 * [Theme](../theme.md): the styling decisions for one context, such as a brand. Only the parts of the style that use variables can change with it
 
 </details>
@@ -160,9 +160,9 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Text style</summary>
+<summary>Backlinks: 16 pages that link to Text style</summary>
 
-**Design systems (4):** [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Style](style.md) · [Theme](../theme.md)
+**Design systems (2):** [Figma variable](../figma-variable.md) · [Style](style.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 

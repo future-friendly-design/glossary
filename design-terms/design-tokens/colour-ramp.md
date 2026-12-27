@@ -151,11 +151,11 @@ If one ramp suits your team better, use one. Whichever way you go, try this.
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Colour ramp</summary>
+<summary>Backlinks: 7 pages that link to Colour ramp</summary>
 
 **Design tokens (6):** [Brand](brand.md) · [Decision token](decision-token.md) · [Elevation](elevation.md) · [Emphasis](emphasis.md) · [Option token](option-token.md) · [Scale](scale.md)
 
-**Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md)
+**Design systems (1):** [Accessibility](../design-systems/accessibility.md)
 
 </details>
 

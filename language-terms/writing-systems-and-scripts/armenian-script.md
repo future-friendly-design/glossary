@@ -186,15 +186,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Armenian script</summary>
+<summary>Backlinks: 21 pages that link to Armenian script</summary>
 
 **Writing systems & script terms (2):** [Alphabet](alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
 **Typography (1):** [Small caps](../../design-terms/typography/small-caps.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (8):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

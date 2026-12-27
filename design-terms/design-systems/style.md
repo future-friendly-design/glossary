@@ -151,9 +151,9 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Style</summary>
+<summary>Backlinks: 16 pages that link to Style</summary>
 
-**Design systems (8):** [Accessibility](accessibility.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Theme](../theme.md) · [Variable collection](variable-collection.md)
+**Design systems (5):** [Component library](component-library.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Variable collection](variable-collection.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 

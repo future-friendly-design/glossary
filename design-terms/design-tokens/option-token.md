@@ -144,11 +144,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Option token</summary>
+<summary>Backlinks: 17 pages that link to Option token</summary>
 
 **Design tokens (14):** [Alias token](alias-token.md) · [Brand](brand.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Spacing](spacing.md) · [Token description](token-description.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
-**Design systems (4):** [Design system](../design-system.md) · [Scoping](../design-systems/scoping.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+**Design systems (2):** [Scoping](../design-systems/scoping.md) · [Variable collection](../design-systems/variable-collection.md)
 
 **Font terms (1):** [Font](../../programming-terms/fonts/font.md)
 

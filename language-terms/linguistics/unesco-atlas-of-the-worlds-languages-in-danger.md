@@ -109,11 +109,9 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 
 <details>
 
-<summary>Backlinks: 6 pages that link to UNESCO Atlas of the World's Languages in Danger</summary>
+<summary>Backlinks: 5 pages that link to UNESCO Atlas of the World's Languages in Danger</summary>
 
 **Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

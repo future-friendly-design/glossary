@@ -146,11 +146,11 @@ If another casing suits your team better, use it. These help with any of them.
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Casing</summary>
+<summary>Backlinks: 6 pages that link to Casing</summary>
 
 **Design tokens (4):** [Naming convention](naming-convention.md) · [Separator](separator.md) · [Syntax](syntax.md) · [Token flattening](token-flattening.md)
 
-**Design systems (3):** [Component](../component.md) · [Component property](../design-systems/component-property.md) · [Design system](../design-system.md)
+**Design systems (1):** [Component property](../design-systems/component-property.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

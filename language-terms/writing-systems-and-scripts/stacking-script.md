@@ -109,13 +109,11 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Stacking script</summary>
+<summary>Backlinks: 16 pages that link to Stacking script</summary>
 
 **Writing systems & script terms (8):** [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Text direction](text-direction.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md)
 
 **Typography (1):** [Line height](../../design-terms/typography/line-height.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Glyph](../../programming-terms/fonts/glyph.md)
 

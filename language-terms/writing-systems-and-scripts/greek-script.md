@@ -183,15 +183,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 32 pages that link to Greek script</summary>
+<summary>Backlinks: 31 pages that link to Greek script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Latin script](latin-script.md) · [Text direction](text-direction.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
 **Typography (2):** [Cap height](../../design-terms/typography/cap-height.md) · [Small caps](../../design-terms/typography/small-caps.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (10):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

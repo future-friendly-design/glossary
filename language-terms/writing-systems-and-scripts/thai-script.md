@@ -197,15 +197,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 34 pages that link to Thai script</summary>
+<summary>Backlinks: 33 pages that link to Thai script</summary>
 
 **Writing systems & script terms (4):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Mark](mark.md) · [Script rules](script-rules.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
 **Typography (8):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (8):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

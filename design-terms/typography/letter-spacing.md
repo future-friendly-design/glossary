@@ -94,7 +94,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Letter spacing</summary>
+<summary>Backlinks: 26 pages that link to Letter spacing</summary>
 
 **Typography (3):** [Kerning](kerning.md) · [Readability](readability.md) · [Tracking](tracking.md)
 
@@ -102,7 +102,7 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 **Design tokens (2):** [Composite token](../design-tokens/composite-token.md) · [Density](../design-tokens/density.md)
 
-**Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
+**Design systems (3):** [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
 
 **Systems thinking (1):** [System](../systems-thinking/system.md)
 

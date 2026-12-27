@@ -121,9 +121,9 @@ When you try this, keep two things in mind.
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Scoping</summary>
+<summary>Backlinks: 6 pages that link to Scoping</summary>
 
-**Design systems (5):** [Component](../component.md) · [Documentation](documentation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Style](style.md)
+**Design systems (4):** [Documentation](documentation.md) · [Extended collection](extended-collection.md) · [Figma variable](../figma-variable.md) · [Style](style.md)
 
 **Design tokens (1):** [Option token](../design-tokens/option-token.md)
 

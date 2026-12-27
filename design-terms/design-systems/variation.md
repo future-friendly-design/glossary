@@ -137,9 +137,9 @@ To try this with a component of your own, start here.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Variation</summary>
+<summary>Backlinks: 10 pages that link to Variation</summary>
 
-**Design systems (7):** [Component](../component.md) · [Condition](condition.md) · [Design system](../design-system.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Versioning](versioning.md)
+**Design systems (6):** [Component](../component.md) · [Condition](condition.md) · [Sibling component](sibling-component.md) · [Validation state](validation-state.md) · [Variant](variant.md) · [Versioning](versioning.md)
 
 **Design tokens (3):** [Component-specific token](../design-tokens/component-specific-token.md) · [Naming pattern](../design-tokens/naming-pattern.md) · [Token structure](../design-tokens/token-structure.md)
 

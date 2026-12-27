@@ -168,11 +168,11 @@ To try this with your own system, start here.
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Token structure</summary>
+<summary>Backlinks: 13 pages that link to Token structure</summary>
 
 **Design tokens (10):** [Alias token](alias-token.md) · [Brand](brand.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming pattern](naming-pattern.md) · [Option token](option-token.md) · [Token group](token-group.md) · [Token value](token-value.md)
 
-**Design systems (4):** [Component](../component.md) · [Design system](../design-system.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+**Design systems (2):** [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 
 **Systems thinking (1):** [Scaling](../systems-thinking/scaling.md)
 

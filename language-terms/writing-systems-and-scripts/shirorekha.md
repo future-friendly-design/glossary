@@ -147,13 +147,11 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Shirorekha</summary>
+<summary>Backlinks: 11 pages that link to Shirorekha</summary>
 
 **Writing systems & script terms (6):** [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Script rules](script-rules.md) · [Tamil script](tamil-script.md)
 
 **Typography (2):** [Baseline](../../design-terms/typography/baseline.md) · [Tracking](../../design-terms/typography/tracking.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md)
 

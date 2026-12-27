@@ -125,11 +125,11 @@ To find the relationships in your own system, try these.
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Relationship</summary>
+<summary>Backlinks: 6 pages that link to Relationship</summary>
 
 **Systems thinking (4):** [System](system.md) · [System boundary](system-boundary.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md)
 
-**Design systems (3):** [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md)
+**Design systems (2):** [Breaking change](../breaking-change.md) · [Design system](../design-system.md)
 
 </details>
 

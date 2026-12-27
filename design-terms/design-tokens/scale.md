@@ -173,11 +173,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Scale</summary>
+<summary>Backlinks: 10 pages that link to Scale</summary>
 
 **Design tokens (7):** [Colour ramp](colour-ramp.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Token flattening](token-flattening.md)
 
-**Design systems (3):** [Design system](../design-system.md) · [Governance](../design-systems/governance.md) · [Theme](../theme.md)
+**Design systems (1):** [Governance](../design-systems/governance.md)
 
 **Systems thinking (1):** [Scaling](../systems-thinking/scaling.md)
 

@@ -23,7 +23,7 @@ contrasts_with:
   - extended-collection
   - mode
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -102,25 +102,102 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| Theming | The work of making themes and switching between them. |
-| Mode | Often used for the same thing in "dark mode". In Figma a mode is a set of values inside a [variable collection](design-systems/variable-collection.md), a group of related variables. A theme can be wider than a mode, because it can be made of several modes. |
-| Color scheme | The words CSS, the code that styles web pages, uses for light and dark only. A page can check `prefers-color-scheme` to find out which one a person has asked for.<sup>12</sup> |
-| Context | The word in the community group's document for one alternative set of tokens.<sup>13</sup> |
+**Parent:** [Design system](design-system.md)
+
+**Also called:**
+
+* Color scheme: the words in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme), the code that styles web pages, for light and dark only
+* Context: the word in [the shared format for token files](https://www.designtokens.org/tr/2025.10/resolver/) for one set of values
 
 ### Related terms and mentions
 
-[Accessibility](design-systems/accessibility.md) · [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breaking change](breaking-change.md) · [Breakpoint](design-tokens/breakpoint.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component](component.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Density](design-tokens/density.md) · [Design system](design-system.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Emphasis](design-tokens/emphasis.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Language](../language-terms/linguistics/language.md) · [Line height](typography/line-height.md) · [Mode](design-systems/mode.md) · [Option token](design-tokens/option-token.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Scale](design-tokens/scale.md) · [Scaling](systems-thinking/scaling.md) · [Source of truth](source-of-truth.md) · [Spacing](design-tokens/spacing.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token group](design-tokens/token-group.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token value](design-tokens/token-value.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md) · [White-label](design-tokens/white-label.md) · [Design systems](design-systems/)
+<details>
 
-### Further reading
+<summary>To list your themes: what can change the look of a product? (7)</summary>
+
+* [Brand](design-tokens/brand.md): one kind of theme. Two brands can share one button, and each brings its own colours to it
+* [Breakpoint](design-tokens/breakpoint.md): the width at which a design changes. The sizes for a small screen can be a theme that nobody has to turn on
+* [Density](design-tokens/density.md): how tight or roomy the spacing is. It can be a theme that people choose for themselves
+* [Language](../language-terms/linguistics/language.md): the words and grammar a community uses. Text in some of them needs another typeface, so there can be a theme for a language too
+* [Platform](design-systems/platform.md): an environment that apps are built for, such as Android or iOS. The colour for "something went wrong" can be the usual one on each platform
+* [Spacing](design-tokens/spacing.md): the empty space around things and between them. Some of it can change with the screen, the density or the brand, and some can stay
+* [Typeface](../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. A theme can bring another one. Each is drawn for some scripts, so text in another script may need its own
+
+</details>
+
+<details>
+
+<summary>To switch themes: what stays the same? (5)</summary>
+
+* [Component](component.md): a reusable piece of an interface. You build one button, and it takes the colours of the theme that is on
+* [Decision token](design-tokens/decision-token.md): named for how a value is meant to be used. The button asks for this name, and the theme that is turned on gives it a value
+* [Design token](design-token.md): a design decision written down with a name. A theme changes its value and not its name
+* [Token name](design-tokens/token-name.md): how design and code ask for a token. When a brand's own name is in it, the other brand needs a different name, and the switch no longer works
+* [Token structure](design-tokens/token-structure.md): how tokens are organized and named, often in tiers. When a name says what a value is for, a theme can change the value and leave the name
+
+</details>
+
+<details>
+
+<summary>To use several themes at once: what can be combined? (2)</summary>
+
+* [Design Tokens Community Group](design-tokens/design-tokens-community-group.md): writes a shared format for token files. In its document about theming, a brand and a dark theme can both set one colour, and the one applied last wins
+* [Theme dimension](design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. Each option in it is a theme, and options from two switches can be on together
+
+</details>
+
+<details>
+
+<summary>To set up a theme in Figma: where do the values go? (4)</summary>
+
+* [Extended collection](design-systems/extended-collection.md): a collection that follows a parent. It can hold the few values that are different for one brand, on some Figma plans
+* [Figma variable](figma-variable.md): a value saved under a name in Figma. Only the parts of a design that use variables with a value for each mode can switch
+* [Mode](design-systems/mode.md): one of the sets of values you can switch between. A theme such as dark mode can be one mode, with a value for each variable
+* [Variable collection](design-systems/variable-collection.md): a group of related variables that switch together. Colours and sizes in two collections can switch apart from each other
+
+</details>
+
+<details>
+
+<summary>To support more brands: what do you build only once? (2)</summary>
+
+* [Scaling](systems-thinking/scaling.md): doing more without the same amount of extra work. With themes, a new brand can bring values and no new components
+* [White-label](design-tokens/white-label.md): a design system that could work for any brand. It has one set of components, and a new client can get a theme of its own
+
+</details>
+
+<details>
+
+<summary>Backlinks: 65 pages that link to Theme</summary>
+
+**Design systems (15):** [Accessibility](design-systems/accessibility.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Mode](design-systems/mode.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md)
+
+**Writing systems & script terms (25):** [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (1):** [Language](../language-terms/linguistics/language.md)
+
+**Typography (2):** [Line height](typography/line-height.md) · [Tracking](typography/tracking.md)
+
+**Design tokens (18):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Density](design-tokens/density.md) · [Design token](design-token.md) · [Emphasis](design-tokens/emphasis.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token value](design-tokens/token-value.md) · [White-label](design-tokens/white-label.md)
+
+**Systems thinking (1):** [Scaling](systems-thinking/scaling.md)
+
+**Programming Terms (1):** [CSS](../programming-terms/css.md)
+
+**Font terms (1):** [Typeface](../programming-terms/fonts/typeface.md)
+
+**Browse by topic (1):** [Typography](../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Resolver Module 2025.10](https://www.designtokens.org/tr/2025.10/resolver/)
 * Design tools: [Modes for variables (Figma Learn)](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables)
 
-### Sources
+## Cited sources
 
 1. "A theme is a collection of token values designed to achieve a certain look or style." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
 2. "Light mode, dark mode, and high-contrast mode are all examples of theming." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
@@ -133,5 +210,3 @@ To try this in your own system, start here.
 9. "Theming, such as light mode, dark mode, and high contrast color modes" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
 10. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
 11. "Different color themes, like light and dark modes" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-12. "The prefers-color-scheme CSS media feature is used to detect if a user has requested light or dark color themes." - prefers-color-scheme, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
-13. "A modifier SHOULD have two or more contexts, since one is the equivalent of a set." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)

@@ -133,13 +133,11 @@ So when people cannot see or type a symbol or a mark, check Unicode first, then 
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Endangered language</summary>
+<summary>Backlinks: 18 pages that link to Endangered language</summary>
 
 **Language & linguistic terms (5):** [L1 speakers](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Writing systems & script terms (6):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (3):** [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Tofu](../../programming-terms/fonts/tofu.md)
 

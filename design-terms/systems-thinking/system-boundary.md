@@ -23,7 +23,7 @@ related:
   - design-system
 child_of: system
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -88,20 +88,60 @@ The "is" and "is not" groups ask one question: what is it, and what is it not? T
 
 ***
 
-### Also called
+## References
 
-In a project, people usually say scope. What is inside the boundary is in scope, and what is outside is out of scope. What is outside has two common names. One is the context. The other is the environment, which is the word The Open University uses.<sup>14</sup> [Scoping](../design-systems/scoping.md) is a different thing in Figma. It limits where a variable, a stored value, can be used.
+**Parent:** [System](system.md)
+
+**Also called:**
+
+* Scope: the usual word in projects, as in "out of scope" in [GitLab's guide to contributing](https://design.gitlab.com/get-started/contribute)
 
 ### Related terms and mentions
 
-[Architecture decision record](../architecture-decision-record.md) · [Design system](../design-system.md) · [Governance](../design-systems/governance.md) · [Relationship](relationship.md) · [Scoping](../design-systems/scoping.md) · [System](system.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md) · [Systems thinking terms](./)
+<details>
 
-### Further reading
+<summary>To decide where the boundary goes: what is inside, and who says so? (4)</summary>
+
+* [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision. When you move the line for a new product, write down why
+* [Design system](../design-system.md): touches almost everything a company makes. If nobody decides who makes the slide templates, two people can make them, or nobody does
+* [Governance](../design-systems/governance.md): how a team decides who can change the design system. The boundary says what is inside, and governance says how something new gets in
+* [Systems thinking](systems-thinking.md): a way of looking at how parts are connected. One of its frameworks asks "What is it, and what is it not?"
+
+</details>
+
+<details>
+
+<summary>To see what crosses the boundary: who do you have to talk to? (2)</summary>
+
+* [Relationship](relationship.md): how a change to one part influences another. If the marketing team chooses the brand's colours, that choice can change every button inside the boundary
+* [Systems map](systems-map.md): a picture of the parts and how they are related. Some kinds draw the boundary as well, so people can see what is outside
+
+</details>
+
+<details>
+
+<summary>To say "scope" in Figma: do people hear something else? (1)</summary>
+
+* [Scoping](../design-systems/scoping.md): a setting that limits where a variable shows up in Figma. It is not about what belongs to the design system
+
+</details>
+
+<details>
+
+<summary>Backlinks: 7 pages that link to System boundary</summary>
+
+**Systems thinking (4):** [Relationship](relationship.md) · [System](system.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md)
+
+**Design systems (3):** [Architecture decision record](../architecture-decision-record.md) · [Design system](../design-system.md) · [Governance](../design-systems/governance.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Design Systems are for user interfaces (Brad Frost)](https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/)
 * Resource library: [(Re)drawing System Boundaries (Jorge Arango)](https://jarango.com/2021/04/21/redrawing-system-boundaries/)
 
-### Sources
+## Cited sources
 
 1. "The environment of a system is made up of those things that are not part of the system, but can affect the system or be affected by the system." - Systems maps, OpenLearn, The Open University [https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps)
 2. "The boundary is a notional line, a subjective idea, that doesn’t have to correspond to any real life barrier (e.g. the limits of an organisation)." - Systems maps, OpenLearn, The Open University [https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps)
@@ -116,4 +156,3 @@ In a project, people usually say scope. What is inside the boundary is in scope,
 11. "The teams who create extended contributions own them." - Contributing, GitLab Pajamas [https://design.gitlab.com/get-started/contribute](https://design.gitlab.com/get-started/contribute)
 12. "the Design System team will classify the contribution as core, extended, or out of scope for the design system." - Contributing, GitLab Pajamas [https://design.gitlab.com/get-started/contribute](https://design.gitlab.com/get-started/contribute)
 13. "design systems handle everything related to common interface patterns that can be used across the organization." - Brad Frost, Design Systems are for user interfaces [https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/](https://bradfrost.com/blog/post/design-systems-are-for-user-interfaces/)
-14. "you cannot think of a system without thinking of its ‘boundary’ and its environment." - Systems maps, OpenLearn, The Open University [https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/systems-maps)

@@ -108,11 +108,9 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 
 <details>
 
-<summary>Backlinks: 7 pages that link to UNESCO endangerment scale</summary>
+<summary>Backlinks: 4 pages that link to UNESCO endangerment scale</summary>
 
 **Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
-
-**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 </details>
 

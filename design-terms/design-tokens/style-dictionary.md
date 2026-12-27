@@ -134,11 +134,11 @@ To try this with your own tokens, start here.
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Style Dictionary</summary>
+<summary>Backlinks: 8 pages that link to Style Dictionary</summary>
 
 **Design tokens (5):** [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Token flattening](token-flattening.md) · [Token name](token-name.md) · [Token type](token-type.md)
 
-**Design systems (4):** [Component](../component.md) · [Design system](../design-system.md) · [Platform](../design-systems/platform.md) · [Source of truth](../source-of-truth.md)
+**Design systems (2):** [Platform](../design-systems/platform.md) · [Source of truth](../source-of-truth.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 
