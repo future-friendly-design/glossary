@@ -5,8 +5,8 @@ aliases: []
 level: foundational
 depth: core
 summary: >-
-  UTF-8 is the most common way to store Unicode text, using one to four bytes
-  per character.
+  UTF-8 is the most common way to store Unicode text on the web, using one to
+  four bytes per character.
 related:
   - utf-16
   - character-encoding
@@ -33,17 +33,17 @@ tags:
 
 ## Definition
 
-UTF-8 is the most common way to store Unicode text, using one to four bytes per character.<sup>1</sup>
+UTF-8 is the most common way to store Unicode text on the web, using one to four bytes per character.<sup>1</sup>
 
-A byte is the small fixed-size unit computers count storage in, so that sentence is really about room: in UTF-8, some [characters](character.md) take one byte of room and others take as many as four.
+A byte is a small number, and the fixed-size unit computers count storage in. In UTF-8, some [characters](character.md) take one byte of room and others take as many as four.
 
 ### Why it matters in design systems
 
-A [character encoding](character-encoding.md) is the agreed way of turning characters into numbers a computer can store. UTF-8 is one of those agreements, and the one to use. What makes it distinctive is that it is variable-width: a character takes as many bytes as it needs rather than a fixed amount each. The first 128 numbers [Unicode](unicode.md) assigns are the ones the old English-only ASCII list had already assigned, and in UTF-8 those take exactly one byte each and are indistinguishable from ASCII itself, which is why UTF-8 slotted into a world already full of ASCII-based systems without breaking them.<sup>2</sup> It is the encoding the WHATWG calls the mandatory encoding for all things,<sup>3</sup> and the practical guidance, use it everywhere, lives in the character encoding entry.
+A [character encoding](character-encoding.md) is the agreed way of turning characters into bytes a computer can store. UTF-8 is one of those agreements, and the one to use for files and the web. It does not give every character the same amount of room: a character takes as many bytes as it needs. The first 128 numbers [Unicode](unicode.md) assigns are the ones the old English-only ASCII list had already assigned, and in UTF-8 those take exactly one byte each and are indistinguishable from ASCII itself, so a file with only those characters is the same in ASCII and in UTF-8.<sup>2</sup> The WHATWG, the group that writes the HTML standard, calls UTF-8 "the mandatory encoding for all things".<sup>3</sup>
 
-The part worth knowing as a designer is what that variable width costs, because the cost is not distributed evenly across the world's [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md). Unicode spells it out: many non-ideographic [scripts](../../language-terms/writing-systems-and-scripts/script.md) take two bytes per [code point](code-point.md), everything from U+0800 to U+FFFF takes three, and anything above U+FFFF takes four.<sup>4</sup> English text is close to one byte per character. A modern [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) or Cyrillic character takes two bytes, and a Devanagari, [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), or common Han character takes three.
+The part worth knowing as a designer is that the same text takes more room in some [scripts](../../language-terms/writing-systems-and-scripts/script.md) than in others. The characters of some scripts take two bytes each, those of many others take three, and those of many historic scripts, and of some in use today, such as Adlam, take four. Most emoji take four or more.<sup>4</sup> English text is close to one byte per character. A modern [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) or Cyrillic character takes two bytes, and a Devanagari, [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), or common Han character takes three.
 
-That has consequences that surface in unglamorous places. A database column defined as 20 _bytes_ holds 20 English characters and perhaps 6 Devanagari ones, so a field that comfortably fits your team's names can silently [truncate](../internationalization-and-localization/truncation.md) a user's. Payload sizes, search index sizes, and any limit expressed in bytes rather than characters all shift depending on the script. When you specify a limit, specify the unit, and check what your database is actually counting.
+This matters wherever a limit is counted in bytes. A database column defined as 20 _bytes_ holds 20 English letters and only 6 Devanagari characters, so a field that comfortably fits a name in English can [truncate](../internationalization-and-localization/truncation.md) a name in Hindi. When you specify a limit, specify the unit, and check what your database is actually counting.
 
 ***
 
