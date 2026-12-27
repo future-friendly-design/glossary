@@ -171,7 +171,7 @@ Then check the work before any translator is involved. Pseudolocalization swaps 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. A reader can see one symbol where software counts two characters, so a limit of 20 may stop a name too early
 * [Character encoding](../text-in-software/character-encoding.md): the agreed way to store characters as numbers. When two tools use different ones, `é` can turn into `Ã©`
 * [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. A name can be stored correctly and still appear as empty boxes, so check the font for every language you add
-* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. Thai has no spaces between words, so a search that splits text at the spaces treats a whole sentence as one word
+* [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. Thai has no spaces between words, so a search that splits text at the spaces can treat a whole phrase as one word
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Storing text with it makes room for many scripts, and you still need fonts to show them
 
 </details>
