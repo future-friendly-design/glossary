@@ -54,7 +54,7 @@ These terms sit close to language:
 
 ### Why it matters in design systems
 
-Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same typeface, if its fonts have the [glyphs](../../programming-terms/fonts/glyph.md), the shapes, for every symbol and mark the new language uses. Having the glyphs is only the first check. The software also has to place the marks well, and the orthography of the language can ask for something else, such as more line height for the stacked marks of Vietnamese, or different quotation marks for French. Longer words and different formats can also break a layout. Adding a language with a different direction or script is a much bigger job.
+Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same typeface, if its fonts have the [glyphs](../../programming-terms/fonts/glyph.md), the shapes, for every symbol and mark the new language uses. Checking for the glyphs is only the first step. The software also has to pick the right glyphs and place any marks well. The orthography of the new language can also change what the text needs: the stacked marks of Vietnamese need more line height, and French uses other quotation marks than English does. Longer words and different formats can also break a layout. Adding a language with a different direction or script is often a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
@@ -229,7 +229,7 @@ Some languages are the example on another page:
 * [Hebrew script](../writing-systems-and-scripts/hebrew-script.md): used to write Hebrew, Yiddish and Ladino, from right to left. Its letters do not connect, but software still has to place the marks, so test them in every tool you use
 * [Mongolian script (traditional)](../writing-systems-and-scripts/mongolian-script.md): used to write Mongolian in columns, from top to bottom. A layout made for horizontal lines cannot simply be reused
 * [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The whole layout is mirrored, and developers have to set the direction, because naming the language in the code does not do it
-* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Adding a language is a much bigger job when it has a new direction or a new script
+* [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Adding a language is often a much bigger job when it has a new direction or a new script
 
 </details>
 
@@ -323,7 +323,7 @@ Some languages are the example on another page:
 
 <details>
 
-<summary>Backlinks: 132 pages that link to Language</summary>
+<summary>Backlinks: 130 pages that link to Language</summary>
 
 **Language & linguistic terms (19):** [Agglutinative language](agglutinative-language.md) · [Autonym](autonym.md) · [Creole](creole.md) · [Dialect](dialect.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Exonym](exonym.md) · [Glottolog](glottolog.md) · [ISO 639-3](iso-639-3.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
@@ -333,7 +333,7 @@ Some languages are the example on another page:
 
 **Design tokens (2):** [Design token](../../design-terms/design-token.md) · [Theme dimension](../../design-terms/design-tokens/theme-dimension.md)
 
-**Design systems (9):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Figma variable](../../design-terms/figma-variable.md) · [Mode](../../design-terms/design-systems/mode.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
+**Design systems (7):** [Design system](../../design-terms/design-system.md) · [Figma variable](../../design-terms/figma-variable.md) · [Mode](../../design-terms/design-systems/mode.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
 
 **Font terms (14):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

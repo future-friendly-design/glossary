@@ -145,9 +145,9 @@ To start your own, try this.
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Architecture decision record</summary>
+<summary>Backlinks: 13 pages that link to Architecture decision record</summary>
 
-**Design systems (8):** [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md)
+**Design systems (7):** [Breaking change](breaking-change.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Governance](design-systems/governance.md) · [Handoff](design-systems/handoff.md) · [Source of truth](source-of-truth.md) · [Versioning](design-systems/versioning.md)
 
 **Language & linguistic terms (1):** [Dialect](../language-terms/linguistics/dialect.md)
 

@@ -53,11 +53,11 @@ Here is a person typing the Japanese word for city, which is pronounced "shi":
 | Presses the convert key again | 市, the character that means city |
 | Presses the accept key, which can be Enter | 市, now part of the text |
 
-Five key presses made one [character](../text-in-software/character.md), and the field showed four different things on the way.<sup>4</sup> The two characters sound the same, so the software cannot know which one is meant. Only the person can choose.<sup>5</sup>
+Five key presses made one [character](../text-in-software/character.md), and the field showed four different things on the way.<sup>4</sup> The two characters sound the same, so the software cannot be sure which one is meant, and the person has to choose.<sup>5</sup>
 
-This whole stretch, from the first key to the confirmation, is called a composition. Software is told when a composition starts, each time it changes, and when it ends.<sup>6</sup> It can end with the text accepted, or with the person cancelling it.<sup>7</sup>
+This whole stretch, from the first key to the confirmation, is called a composition. On the web, the browser tells the code when a composition starts, each time it changes, and when it ends.<sup>6</sup> It can end with the text accepted, or with the person cancelling it.<sup>7</sup>
 
-Chinese and Japanese are the well-known cases, but composition is not limited to them. Writing by hand on a touch screen works this way, and so does typing words on a number pad.<sup>8</sup> So do the word suggestions on a phone keyboard.<sup>9</sup> Even an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) can be a short composition: on a keyboard with a key that adds an accent to the next letter, pressing `^` and then `e` to get `ê` counts as one.<sup>10</sup>
+Chinese and Japanese are the well-known cases, but composition is not limited to them. Writing by hand on a touch screen can work this way, and so can typing words on a number pad.<sup>8</sup> So can the word suggestions on a phone keyboard.<sup>9</sup> Even an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) can be a short composition: on a keyboard with a key that adds an accent to the next letter, pressing `^` and then `e` to get `ê` counts as one.<sup>10</sup>
 
 An input method editor is not a [keyboard layout](keyboard-layout.md). A layout is a set of fixed rules, so the same keys always give the same character. An IME is a second way in, built for characters that the keys do not offer,<sup>11</sup> and it usually works by asking the person to choose. A product has to work with both.
 
@@ -67,10 +67,10 @@ Treating every key press as finished text. A search box that searches on each ke
 
 ### In practice
 
-The fix is the same in every case: let the composition finish before the product reacts.
+For each of those mistakes the fix is the same: let the composition finish before the product reacts.
 
-* **Wait for the end of the composition.** Searching, counting, checking, and sending can all wait until the person has confirmed the text. Write that into the specification of every text field. It is possible to build: on the web, the browser announces the start of a composition with an event named `compositionstart`,<sup>13</sup> and the end with one named `compositionend`, and any key press can be asked whether it happened in between.<sup>14</sup>
-* **Design around the suggestion window.** The IME opens its own window of suggestions,<sup>15</sup> and that window is not part of your design. Check what your own dropdowns, tooltips, and error messages do while it is open, because they are likely to want the same space next to the text.
+* **Wait for the end of the composition.** Searching, counting, checking, and sending can all wait until the person has confirmed the text. Write that into the specification of every text field. It is possible to build: on the web, the browser announces the start of a composition with an event named `compositionstart`,<sup>13</sup> and the end with one named `compositionend`, and code can check whether a key press happened in between.<sup>14</sup> For the last key press, such as the Enter that accepts the text, that answer can be wrong, so ask the developer to test that one.<sup>15</sup>
+* **Design around the suggestion window.** The IME opens its own window of suggestions,<sup>16</sup> and that window is not part of your design. Check what your own dropdowns, tooltips, and error messages do while it is open, because they are likely to want the same space next to the text.
 * **Test by typing with a real IME.** Add a Japanese or Chinese input method in the settings of the operating system, then type into every field: search, tags, chat, and anything with a length limit. You do not need to read the language to see a search fire too early or a message send itself.
 
 ***
@@ -135,4 +135,5 @@ The fix is the same in every case: let the composition finish before the product
 12. "The keys Convert and Accept MAY be replaced by others depending on the input device in use and the configuration of the IME, e.g., it can be respectively U+0020 (Space key) and Enter" - UI Events, W3C Working Draft, section 4.3.3 Input Method Editors [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
 13. "The compositionstart event is fired when a text composition system such as an input method editor starts a new composition session" - MDN Web Docs, Element: compositionstart event [https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionstart_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionstart_event)
 14. "returns a boolean value indicating if the event is fired within a composition session, i.e., after compositionstart and before compositionend" - MDN Web Docs, KeyboardEvent: isComposing property [https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/isComposing](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/isComposing)
-15. Default action of the compositionstart event: "Show a text composition system candidate window" - UI Events, W3C Working Draft, section 3.1 List of Event Types [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
+15. "compositionend may fire before keydown when typing the last character that closes the IME. In these cases, isComposing is false even when the event is part of composition" - Element: keydown event, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event)
+16. Default action of the compositionstart event: "Show a text composition system candidate window" - UI Events, W3C Working Draft, section 3.1 List of Event Types [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)

@@ -93,11 +93,9 @@ This is not an emoji edge case, though emoji are where teams usually meet it. Th
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Surrogate pair</summary>
+<summary>Backlinks: 5 pages that link to Surrogate pair</summary>
 
 **Text encoding & character terms (4):** [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [UTF-16](utf-16.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 

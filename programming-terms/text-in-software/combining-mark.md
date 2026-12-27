@@ -72,7 +72,7 @@ The point that matters for software: the same accented letter can be stored eith
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
-* [Precomposed character](precomposed-character.md): one character with its accent built in. It looks the same as a letter with a combining mark, so one name can be in a list twice
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several, such as `é`. It looks the same as a letter with a combining mark, so one name can be in a list twice
 
 </details>
 

@@ -133,11 +133,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Hierarchy</summary>
+<summary>Backlinks: 4 pages that link to Hierarchy</summary>
 
 **Design tokens (2):** [Controlled vocabulary](controlled-vocabulary.md) · [Emphasis](emphasis.md)
 
-**Design systems (4):** [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Design system](../design-system.md) · [Text style](../design-systems/text-style.md)
+**Design systems (2):** [Architecture decision record](../architecture-decision-record.md) · [Text style](../design-systems/text-style.md)
 
 </details>
 

@@ -75,7 +75,7 @@ This matters in search indexing and when your design system has form inputs with
 * [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Names can be longer in one than in another, so try a limit with real names in each
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. In a script that uses many, such as Devanagari, a word can have twice as many characters as a reader counts
-* [Precomposed character](precomposed-character.md): one character with its accent built in. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two
 
 </details>
 
@@ -120,7 +120,7 @@ This matters in search indexing and when your design system has form inputs with
 
 <details>
 
-<summary>Backlinks: 105 pages that link to Character</summary>
+<summary>Backlinks: 104 pages that link to Character</summary>
 
 **Text encoding & character terms (18):** [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
 
@@ -131,8 +131,6 @@ This matters in search indexing and when your design system has form inputs with
 **Typography (12):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 
 **Design tokens (2):** [Separator](../../design-terms/design-tokens/separator.md) · [Syntax](../../design-terms/design-tokens/syntax.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (16):** [Ascent and descent](../fonts/ascent-and-descent.md) · [Fallback font](../fonts/fallback-font.md) · [Faux bold](../fonts/faux-bold.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Font subsetting](../fonts/font-subsetting.md) · [Font weight](../fonts/font-weight.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [Noto fonts](../fonts/noto-fonts.md) · [OpenType](../fonts/opentype.md) · [OpenType features](../fonts/opentype-features.md) · [SIL fonts](../fonts/sil.md) · [Tofu](../fonts/tofu.md)
 

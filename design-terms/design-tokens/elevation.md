@@ -148,11 +148,11 @@ Your levels can be different from these. To plan your own, try this.
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Elevation</summary>
+<summary>Backlinks: 6 pages that link to Elevation</summary>
 
 **Design tokens (3):** [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Emphasis](emphasis.md)
 
-**Design systems (3):** [Accessibility](../design-systems/accessibility.md) · [Design system](../design-system.md) · [Style](../design-systems/style.md)
+**Design systems (2):** [Accessibility](../design-systems/accessibility.md) · [Style](../design-systems/style.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 

@@ -28,7 +28,7 @@ child_of: design-system
 contrasts_with:
   - scale
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -89,23 +89,64 @@ Scaling a design system means ensuring it remains consistent, efficient, and ada
 
 ***
 
-### Also called
+## References
 
-In business, "growing" and "scaling" are often used as if they meant the same thing, so ask which one people mean. Scalability is how well something can scale. In computing, it often means handling more work by adding resources, such as more servers,<sup>4</sup> which is closer to what we call growth here.
+**Parent:** [Design system](../design-system.md)
 
-A [scale](../design-tokens/scale.md) is something else. It is a range of design decisions in order, such as small, medium and large.
+**Also called:**
+
+* Scalability: how well something can scale. In computing it is [how well a system can handle a growing amount of work](https://phoenixnap.com/glossary/scalability), often with more servers
 
 ### Related terms and mentions
 
-[Component](../component.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Governance](../design-systems/governance.md) · [Scale](../design-tokens/scale.md) · [System](system.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md) · [Theme](../theme.md) · [Token structure](../design-tokens/token-structure.md) · [Systems thinking terms](./)
+<details>
 
-### Further reading
+<summary>To support a new brand or product: what do you build again, and what do you only change? (4)</summary>
+
+* [Component](../component.md): a reusable piece of an interface. If each brand gets its own copy, every fix has to be made once for each brand
+* [Design token](../design-token.md): a design decision written down with a name. A new brand can give the same token another value, and the button follows
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. With one for each brand, the components can stay the same
+* [Token structure](../design-tokens/token-structure.md): how tokens are organized and named. When a new brand only has to bring its own values, adding it takes less work, and every extra token has to be looked after
+
+</details>
+
+<details>
+
+<summary>Before you add something: what will it reach, and who will look after it? (4)</summary>
+
+* [Governance](../design-systems/governance.md): how a team decides who can change the design system. When other teams make some of the parts, the work is shared as well
+* [System](system.md): a set of related parts that work together. More people or products are a change to what goes into it, so the old decisions may not fit
+* [Systems map](systems-map.md): a picture of the parts and how they are related. It can show which parts a new brand would change
+* [Systems thinking](systems-thinking.md): a way of looking at how parts are connected. Asking what each part is connected to can show what a new brand will touch
+
+</details>
+
+<details>
+
+<summary>To say "scale": do people mean the same thing? (1)</summary>
+
+* [Scale](../design-tokens/scale.md): a range of decisions in order, such as small to large or light to dark. Scaling is doing more without the same amount of extra work
+
+</details>
+
+<details>
+
+<summary>Backlinks: 9 pages that link to Scaling</summary>
+
+**Systems thinking (3):** [System](system.md) · [Systems map](systems-map.md) · [Systems thinking](systems-thinking.md)
+
+**Design tokens (3):** [Brand](../design-tokens/brand.md) · [Scale](../design-tokens/scale.md) · [Token structure](../design-tokens/token-structure.md)
+
+**Design systems (3):** [Design system](../design-system.md) · [Governance](../design-systems/governance.md) · [Theme](../theme.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Team Models for Scaling a Design System (Nathan Curtis)](https://nathanacurtis.substack.com/p/team-models-for-scaling-a-design-system-2cf9d03be6a0)
 
-### Sources
+## Cited sources
 
 1. "The components themselves stayed the same, but the token values changed across brands." - Davor Naumoski, How Design Tokens Helped Us Build Four Different Brand Experiences From One Design System, Infinum [https://infinum.com/blog/multibrand-design-system-tokens/](https://infinum.com/blog/multibrand-design-system-tokens/)
 2. "Tokens are universal and never change across themes" and "The actual style (such as a hex code) assigned to a token" - Themes, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/themes/overview/](https://carbondesignsystem.com/elements/themes/overview/)
 3. "The teams who create extended contributions own them." - Contributing, GitLab Pajamas [https://design.gitlab.com/get-started/contribute](https://design.gitlab.com/get-started/contribute)
-4. "capability to increase throughput under an increased load when resources (such as CPU, RAM, bandwidth) are added." - What Is Scalability?, phoenixNAP IT Glossary [https://phoenixnap.com/glossary/scalability](https://phoenixnap.com/glossary/scalability)

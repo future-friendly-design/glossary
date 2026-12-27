@@ -142,7 +142,7 @@ For a design system, this means doing three things:
 
 <details>
 
-<summary>Backlinks: 20 pages that link to Font weight</summary>
+<summary>Backlinks: 19 pages that link to Font weight</summary>
 
 **Font terms (8):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -150,7 +150,7 @@ For a design system, this means doing three things:
 
 **Design tokens (3):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token type](../../design-terms/design-tokens/token-type.md)
 
-**Design systems (3):** [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
+**Design systems (2):** [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
 
 **Systems thinking (1):** [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md)
 

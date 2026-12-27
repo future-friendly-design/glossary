@@ -173,13 +173,11 @@ Treating joining as an optional styling choice. A [ligature](../../programming-t
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Joining</summary>
+<summary>Backlinks: 21 pages that link to Joining</summary>
 
 **Writing systems & script terms (11):** [Arabic script](arabic-script.md) · [Han characters script](han-characters.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Mongolian script (traditional)](mongolian-script.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Text direction](text-direction.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Typography (2):** [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (5):** [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 

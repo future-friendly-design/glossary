@@ -132,7 +132,7 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 
 <details>
 
-<summary>Backlinks: 43 pages that link to Fallback font</summary>
+<summary>Backlinks: 42 pages that link to Fallback font</summary>
 
 **Font terms (11):** [Ascent and descent](ascent-and-descent.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
@@ -141,8 +141,6 @@ Judging the fallback on your own screen. Step 3 depends on which fonts a device 
 **Language & linguistic terms (2):** [Autonym](../../language-terms/linguistics/autonym.md) · [Language](../../language-terms/linguistics/language.md)
 
 **Typography (3):** [Kerning](../../design-terms/typography/kerning.md) · [Line height](../../design-terms/typography/line-height.md) · [x-height](../../design-terms/typography/x-height.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Programming Terms (1):** [CSS](../css.md)
 

@@ -48,7 +48,7 @@ Truncation is cutting text short so it fits the space it is given, usually with 
 
 Truncation is one of the things [internationalization (i18n)](internationalization.md) has to plan for, because translated text is often longer and can be cut off.<sup>2</sup> Internationalization is the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.
 
-When the styling of a page truncates text, the words are not deleted. They are still there, only hidden, and the end of the visible text is either replaced with an ellipsis or clipped,<sup>3</sup> and a clip can cut through the middle of a character.<sup>4</sup> Cutting text in code is different: the characters after the cut are gone.
+When the styling of a page truncates text, the words are not deleted. They are still there, only hidden, and the end of the visible text is either replaced with an ellipsis or clipped,<sup>3</sup> and a clip can cut through the middle of a glyph, the shape you see on the screen.<sup>4</sup> Cutting text in code is different: the characters after the cut are gone.
 
 A [design system](../../design-terms/design-system.md) usually gives a [component](../../design-terms/component.md) three choices when its text does not fit: wrap the text onto another line, let the box grow, or truncate the text.
 
@@ -56,17 +56,17 @@ A [design system](../../design-terms/design-system.md) usually gives a [componen
 
 Most people have seen a long name in a narrow table column end in three dots. The dots tell the reader that something is missing, but not what.
 
-Translation makes this come up far more often. Text translated from a compact language such as English grows the most when it is short,<sup>5</sup> and a translation three times as long is not unusual for a single word ([text expansion](text-expansion.md)).<sup>6</sup> A button that fit its label in the first language can show only the first few [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) of the second.
+Translation makes this come up more often. Text translated from a compact language such as English grows the most when it is short,<sup>5</sup> and a translation three times as long is not unusual for a single word ([text expansion](text-expansion.md)).<sup>6</sup> A button that fit its label in the first language can show only the first few [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) of the second.
 
-Cutting text also has an [accessibility](../../design-terms/design-systems/accessibility.md) side. W3C's accessibility guidance on resizing text says truncation is acceptable when the reader can still get to the full text, on focus (when they tab or click to it) or when they select it, and when something other than the cut itself tells them it is there.<sup>7</sup> A truncated label with no way to read the rest fails the reader who needs it.
+Cutting text also has an [accessibility](../../design-terms/design-systems/accessibility.md) side. W3C's accessibility guidance on resizing text gives the example of columns that a user can resize, as in a spreadsheet. It says truncation is acceptable there when the reader can still get to the full text, on focus (when they tab or click to it) or when they select it, and when something other than the cut itself tells them it is there.<sup>7</sup> A truncated label with no way to read the rest fails the reader who needs it.
 
 Where the cut falls depends on the [script](../../language-terms/writing-systems-and-scripts/script.md) and the [writing direction](../../language-terms/writing-systems-and-scripts/text-direction.md), in three ways:
 
 * **The unit of the cut.** Software should cut between whole [grapheme clusters](../text-in-software/grapheme-cluster.md), the units a reader sees as single characters.<sup>8</sup> The Hindi greeting नमस्ते, written in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), is three grapheme clusters, न, म and स्ते, but six [code points](../text-in-software/code-point.md), the numbers [Unicode](../text-in-software/unicode.md) gives each [character](../text-in-software/character.md). Cut after the fourth code point, it becomes नमस्, which ends on a [virama](../../language-terms/writing-systems-and-scripts/virama.md), the [mark](../../language-terms/writing-systems-and-scripts/mark.md) that cancels the vowel sound built into a consonant, in the middle of the third cluster.
-* **The side of the cut.** The ellipsis goes at the end of the line,<sup>9</sup> and the end is not always the right-hand side. In [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) text the end is on the left. In [vertical text](../../terms/vertical-text.md), such as [Mongolian](../../language-terms/writing-systems-and-scripts/mongolian-script.md), the line runs from top to bottom, so the end is at the bottom.<sup>10</sup> In a line that mixes both directions ([bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)), the hidden characters are the ones that sit visually at the end.<sup>11</sup>
-* **Where a word ends.** Cutting at the end of a whole word means finding where words end. [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) does not put spaces between words,<sup>12</sup> so finding a word's end takes [segmentation](../text-in-software/segmentation.md), the process of dividing text into words, which for Thai needs software that knows the language's words.
+* **The side of the cut.** The ellipsis goes at the end of the line,<sup>9</sup> and the end is not always the right-hand side. In [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) text the end is on the left. In [vertical text](../../terms/vertical-text.md), such as the traditional [Mongolian script](../../language-terms/writing-systems-and-scripts/mongolian-script.md), the line runs from top to bottom, so the end is at the bottom.<sup>10</sup> In a line that mixes both directions ([bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)), the hidden characters are the ones that sit visually at the end,<sup>11</sup> which may not be the last words of the sentence.
+* **Where a word ends.** Cutting at the end of a whole word means finding where words end. [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) does not put spaces between words,<sup>12</sup> so finding a word's end takes [segmentation](../text-in-software/segmentation.md), the process of dividing text into units such as words, which for Thai needs software that knows the language's words.
 
-A truncation rule that was only tested in one language can break in all three ways at once, in a component that looks finished.
+A truncation rule that was only tested in one language can break in any of these three ways, in a component that looks finished.
 
 ### Common mistake
 
@@ -74,7 +74,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 ### In practice
 
-* **Write the overflow rule into every component that holds text.** Say whether the text wraps, the box grows, or the text is truncated, and make truncation the last choice. Name the text that must never be truncated, such as button labels and error messages, because the cut part of those is often the meaning.
+* **Write the overflow rule into every component that holds text.** Say whether the text wraps, the box grows, or the text is truncated, and make truncation the last choice. Name the text that must never be truncated, such as error messages, because the cut part is often the meaning. Decide for each component whether its label may be truncated.
 * **Choose the way back for each component.** A table cell or a navigation item can show its full text when it receives focus.<sup>14</sup> A truncated line inside a link, such as a headline on a card, can leave the full text to the page the link opens.<sup>15</sup>
 * **Test with fake translations.** [Pseudolocalization](pseudolocalization.md) puts a marker at the start and end of every piece of text, often a bracket, so a missing end marker shows where text was truncated.<sup>16</sup>
 
@@ -152,15 +152,13 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Truncation</summary>
+<summary>Backlinks: 16 pages that link to Truncation</summary>
 
 **Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md)
 
 **Writing systems & script terms (4):** [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (2):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Language](../../language-terms/linguistics/language.md)
-
-**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
 
 **Text encoding & character terms (6):** [Code point](../text-in-software/code-point.md) · [Grapheme](../text-in-software/grapheme.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Segmentation](../text-in-software/segmentation.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [UTF-8](../text-in-software/utf-8.md)
 

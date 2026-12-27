@@ -47,9 +47,9 @@ A computer can only store numbers. Not letters, not shapes, only numbers. So to 
 
 For that to work, both ends have to agree on which number means which character. If the software that saves the text uses one character encoding and the software that opens it uses a different one, the text being shown as [glyphs](../fonts/glyph.md) on the page will be different from the characters being stored in the code to represent the text. Nothing in the file changed. The numbers are still there, they were just turned back into characters using the wrong list, which is why the original text can often be recovered.
 
-Early character encodings did both jobs at once: they listed the characters and set the numbers. Many had room for about 256 characters, which covered English and some European [languages](../../language-terms/linguistics/language.md), and left no room for Devanagari, Chinese, or Amharic, because the people who built them were not designing for those languages. It is usually not possible to mix character encoding sources in one page or one database, which made supporting more than a few languages difficult.<sup>2</sup>
+Early character encodings did both jobs at once: they listed the characters and set the numbers. Many had room for about 256 characters, which covered English and some European [languages](../../language-terms/linguistics/language.md), and left no room for Hindi, Chinese, or Amharic, because the people who built them were not designing for those languages. It is usually not possible to mix character encoding sources in one page or one database, which made supporting more than a few languages difficult.<sup>2</sup>
 
-[Unicode](unicode.md) split that job in two. Unicode now owns the list, giving every character in every [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) its own number, called a [code point](code-point.md).<sup>3</sup> The character encoding owns the second half: the rule for writing those numbers into a file.<sup>4</sup>
+[Unicode](unicode.md) split that job in two. Unicode now owns the list, aiming to give every character in every [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) its own number, called a [code point](code-point.md).<sup>3</sup> The character encoding owns the second half: the rule for writing those numbers into a file.<sup>4</sup>
 
 That is why [UTF-8](utf-8.md) is not an alternative to Unicode. UTF-8 is one of Unicode's own encodings, and it can store every character Unicode has ever assigned, using between one and four numbers per character.<sup>5</sup> Latin-1 is one of the older lists for character encoding, still sitting in older files and databases.
 
@@ -146,11 +146,9 @@ The answer is always UTF-8. The WHATWG Encoding Standard requires that new forma
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Character encoding</summary>
+<summary>Backlinks: 8 pages that link to Character encoding</summary>
 
 **Text encoding & character terms (5):** [Code point](code-point.md) · [Code unit](code-unit.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Font terms (1):** [Tofu](../fonts/tofu.md)
 

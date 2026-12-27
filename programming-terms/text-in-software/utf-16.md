@@ -87,11 +87,9 @@ For a [design system](../../design-terms/design-system.md), the takeaway is not 
 
 <details>
 
-<summary>Backlinks: 8 pages that link to UTF-16</summary>
+<summary>Backlinks: 7 pages that link to UTF-16</summary>
 
 **Text encoding & character terms (6):** [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Grapheme cluster](grapheme-cluster.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Surrogate pair](surrogate-pair.md) · [UTF-8](utf-8.md)
-
-**Design systems (1):** [Design system](../../design-terms/design-system.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 
