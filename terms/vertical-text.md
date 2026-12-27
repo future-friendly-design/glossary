@@ -69,7 +69,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 * [Left-to-right](../language-terms/writing-systems-and-scripts/left-to-right.md): runs in horizontal lines, and is the default on the web. Even traditional Mongolian text appears in horizontal lines on a web page until a developer sets `writing-mode`
 * [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md): its first column is on the left. In Chinese, Japanese and Korean it is on the right, so the CSS value for those, `vertical-rl`, puts Mongolian columns in the wrong order. Use `vertical-lr`
 * [Right-to-left](../language-terms/writing-systems-and-scripts/right-to-left.md): runs in horizontal lines, as in Arabic. Japanese columns are ordered from right to left too, but do not set `dir="rtl"` for them, because a line that is shorter than the column then moves to the bottom
-* [Script](../language-terms/writing-systems-and-scripts/script.md): the direction comes from the script, not from the language. Mongolian runs in columns in its traditional script and in horizontal lines in Cyrillic, so find out which script your readers use
+* [Script](../language-terms/writing-systems-and-scripts/script.md): the directions that are possible come from the script, not from the language. Mongolian runs in columns in its traditional script and in horizontal lines in Cyrillic, so find out which script your readers use
 * [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md): the traditional Japanese form of vertical text. Digits and short Latin words follow their own rules inside a column, such as a short number set upright across it, so test with both
 
 </details>
@@ -79,7 +79,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 <summary>To show it on screen: what does it need to look right? (4)</summary>
 
 * [Font](../programming-terms/fonts/font.md): the file that holds the shapes of symbols. One that looks right in horizontal Japanese text can still lack the forms and spacing that columns need, so test it in a real column before you choose it
-* [Joining](../language-terms/writing-systems-and-scripts/joining.md): a script rule that makes letters connect. Traditional Mongolian has it, so a tool that can set columns also has to join the letters. Test a real word in a column
+* [Joining](../language-terms/writing-systems-and-scripts/joining.md): a script rule that makes symbols connect. Traditional Mongolian has it, so a tool that can set columns also has to join the letters. Test a real word in a column
 * [Symbol](../language-terms/writing-systems-and-scripts/symbol.md): one visual element of a script. Most Chinese, Japanese and Korean symbols stay upright in a column, but some, such as brackets, need a different shape, so put brackets in your test
 * [Text shaping](../programming-terms/text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. A font can hold the vertical forms while a tool still shows the horizontal ones, so test in every tool your team uses
 
@@ -90,7 +90,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 <summary>To space and align the text: will the choices made for horizontal lines still work? (5)</summary>
 
 * [Baseline](../design-terms/typography/baseline.md): the line that symbols are lined up on. In vertical Japanese text they line up along the middle of the column, so check any alignment or trimming that was set by a bottom baseline
-* [Kerning](../design-terms/typography/kerning.md): changes the space between specific glyphs. A font keeps any kerning for vertical text in a separate feature, so good spacing in a horizontal line does not tell you how a column will look
+* [Kerning](../design-terms/typography/kerning.md): changes the space between specific glyphs. For upright symbols, such as Japanese ones, a font keeps any kerning for columns in a separate feature, so good spacing in a horizontal line does not tell you how a column will look
 * [Leading](../design-terms/typography/leading.md): an older word for line height. Some people mean the whole step from one column to the next, and some mean only the empty space between them, so ask which one a number stands for
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. In vertical text each line is a column, so a larger value moves the columns further apart and does not make them taller. Check a value chosen for horizontal lines again
 * [Measure](../design-terms/typography/measure.md): the length of a line, which in vertical text is the height of a column. For Japanese, W3C gives a limit of about 52 characters in vertical text and about 40 in horizontal text, so do not reuse the horizontal number
@@ -102,8 +102,8 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 <summary>To build it: what changes besides the text? (3)</summary>
 
 * [Component](../design-terms/component.md): a reusable piece of a user interface. Its scroll direction, form controls and line breaks change with vertical text, so test a whole form and not only a paragraph
-* [Design system](../design-terms/design-system.md): a set of related systems, such as components and code. Vertical text changes the fonts and the components as well as the code, so plan for all three from the start
-* [Truncation](../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit its space. In a column the end of the line is at the bottom, so the height of the box decides how much people can read, and not its width
+* [Design system](../design-terms/design-system.md): a set of related systems, such as components and code. Vertical text affects which fonts you choose, the components and the code, so plan for all three from the start
+* [Truncation](../programming-terms/internationalization-and-localization/truncation.md): cutting text short to fit its space. In a column the end of the line is at the bottom, so for a single line, the height of the box decides how much people can read, and not its width
 
 </details>
 
@@ -127,4 +127,4 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 ## Cited sources
 
 1. "The primary mechanism for vertical layout is the CSS writing-mode property: use vertical-rl for Chinese/Japanese/Korean (lines top-to-bottom; columns progress right-to-left) and vertical-lr for Mongolian (columns progress left-to-right)." - Vertical text (W3C Internationalization) [https://www.w3.org/International/articles/vertical-text/](https://www.w3.org/International/articles/vertical-text/)
-2. "While the glyphs for most characters in East Asian writing systems remain upright when set in vertical writing mode, some must be transformed" ... "In vertical writing mode, the opening parenthesis (U+FF08) is replaced by the rotated form (U+FE35)." ... "setting glyph vertical origins through the use of appropriate topSideBearing values in the 'vmtx' table" ... "is recommended as it provides the desired spacing for vertical layout by default" - Registered features, u-z (OpenType 1.9.1), Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz)
+2. "While the glyphs for most characters in East Asian writing systems remain upright when set in vertical writing mode, some must be transformed" ... "In vertical writing mode, the opening parenthesis (U+FF08) is replaced by the rotated form (U+FE35)." - Registered features, u-z (OpenType 1.9.1), Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz); "The vertical metrics table allows you to specify the vertical spacing for each glyph in a vertical font" - vmtx, Vertical metrics table (OpenType 1.9.1), Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/vmtx](https://learn.microsoft.com/en-us/typography/opentype/spec/vmtx)
