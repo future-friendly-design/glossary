@@ -14,8 +14,9 @@ related:
   - localization
   - internationalization
   - pseudolocalization
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -97,15 +98,72 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
 ### Related terms and mentions
 
-[Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [Component](../../design-terms/component.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Font](../fonts/font.md) · [Full-width](../text-in-software/full-width.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) · [Line height](../../design-terms/typography/line-height.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Truncation](truncation.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To design a component: what happens when the text gets longer? (5)</summary>
+
+* [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md): a language that builds words from many small parts, such as Turkish or Finnish. One long word may not wrap onto a second line, so extra lines do not always help
+* [Component](../../design-terms/component.md): a reusable piece of an interface. Write down whether its text wraps, the box grows or the text is cut, and start with buttons and tabs, because the shortest labels tend to grow the most
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Do not plan one percentage for each, because the length of the original label changes the result a lot
+* [Pseudolocalization](pseudolocalization.md): a test that swaps your text for a longer fake translation. It shows which components break before you have a real translation
+* [Truncation](truncation.md): cutting text short to fit. It hides the end of a longer translation from the reader, so make it the last choice
+
+</details>
+
+<details>
+
+<summary>To plan for taller text: will the height still fit? (6)</summary>
+
+* [Design token](../../design-terms/design-token.md): a design decision saved under a name. Save line height in one, so that a theme can give it another value for a language that needs more height
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. A translation in another script often needs another font, and that font can need more height at the same size
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value chosen for Latin letters can cut off the top or bottom of a translation
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Arabic, Chinese and Korean text needs more height than Latin text, even when the translation is not longer
+* [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): a type of script that puts consonants above and below each other. A row with a fixed height can cut off a word that is only a few letters wide
+* [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): used to write Tibetan and Dzongkha. Its tallest stacks need the most room, so test a row with a real word such as རྒྱུད
+
+</details>
+
+<details>
+
+<summary>To plan for other changes: what if the text is wider, shorter or runs the other way? (3)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. A translation into Arabic changes height and direction at the same time, so test both together
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. デスクトップ has one fewer than "desktop" and is much wider, so do not size a box by counting them
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. The space you left after a label for a longer translation has to be on its other side
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Text expansion</summary>
+
+**Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Truncation](truncation.md)
+
+**Language & linguistic terms (3):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Language](../../language-terms/linguistics/language.md)
+
+**Typography (1):** [Line height](../../design-terms/typography/line-height.md)
+
+**Design tokens (1):** [Design token](../../design-terms/design-token.md)
+
+**Design systems (1):** [Component](../../design-terms/component.md)
+
+**Font terms (1):** [Font](../fonts/font.md)
+
+**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Full-width](../text-in-software/full-width.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Text size in translation (W3C)](https://www.w3.org/International/articles/article-text-size)
 
-### Sources
+## Cited sources
 
 1. "The general message is that text will normally expand" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
 2. "In general, the more flexibly you can design your layout, the better. Allow text to reflow and avoid small fixed-width containers or tight squeezes where possible" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)

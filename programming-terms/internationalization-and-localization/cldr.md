@@ -11,8 +11,9 @@ level: advanced
 depth: core
 summary: CLDR is a shared public collection of data that records how each language writes things such as dates, numbers and sorted lists in each place it is used, so that software can look those conventions up instead of every product working them out.
 related: [icu, locale, collation, internationalization]
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-13
+updated: 2026-12-26
 contributors: [sam-gordashko]
 further_reading:
   - title: "Unicode CLDR Project"
@@ -61,15 +62,64 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
+**Also called:**
+
+* Common Locale Data Repository: the full name in the [specification](https://www.unicode.org/reports/tr35/tr35-78/tr35.html)
+* Common Locale Data & Rules: the full name on the [project's own site](https://cldr.unicode.org/)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Collation](collation.md) · [Creole](../../language-terms/linguistics/creole.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Keyboard layout](keyboard-layout.md) · [Language](../../language-terms/linguistics/language.md) · [Language tag](language-tag.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Segmentation](../text-in-software/segmentation.md) · [SILICON](../../language-terms/linguistics/silicon.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Unicode](../text-in-software/unicode.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To find out why a date or a list looks wrong: where do you look first? (3)</summary>
+
+* [Collation](collation.md): the rules for putting text in order. CLDR can hold more than one set for a language, as it does for Spanish, so check which set your product asks for
+* [ICU](icu.md): ready-made code that reads CLDR. A wrong month name is a question about the data in CLDR. A product that ignores the reader's language is a question about the code
+* [Locale](locale.md): a code for a language and a place, such as `en-US`. Check which one the product asked for, because the right format for the wrong place looks like a mistake in the data
+
+</details>
+
+<details>
+
+<summary>To see if a language is ready: does CLDR have it? (2)</summary>
+
+* [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. CLDR has it for many languages, so look there before you type one into a language picker
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. When one is not in CLDR, each product has to supply its formats itself. People who speak it can propose the data
+
+</details>
+
+<details>
+
+<summary>To tell it apart from Unicode: what does each one hold? (2)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. Unicode lists the characters, and CLDR says how a language uses them to write a date or a number
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. Software may be able to store a language because of Unicode, and still have no date format for it because CLDR does not have the language
+
+</details>
+
+<details>
+
+<summary>Backlinks: 44 pages that link to CLDR</summary>
+
+**Internationalization & localization terms (6):** [Collation](collation.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
+
+**Writing systems & script terms (25):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (10):** [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Language](../../language-terms/linguistics/language.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [SILICON](../../language-terms/linguistics/silicon.md)
+
+**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Segmentation](../text-in-software/segmentation.md) · [Unicode](../text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Foundations: [Unicode CLDR Project](https://cldr.unicode.org/)
 
-### Sources
+## Cited sources
 
 1. "Formatting dates, numbers, currencies, and units of measurement is far more complicated across different languages and regions than most people recognize. Part of the goal of CLDR is to provide the foundation for APIs that handle that complexity without developers needing to know about 100+ languages" - Unicode CLDR Project: What is CLDR? [https://cldr.unicode.org/](https://cldr.unicode.org/)
 2. "The standards, data, and algorithms that make up CLDR provide the basis for international language support and cultural adaptation of software" - Unicode CLDR Project [https://cldr.unicode.org/](https://cldr.unicode.org/)

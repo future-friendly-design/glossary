@@ -10,9 +10,10 @@ tags: [i18n-engineering]
 level: intermediate
 depth: core
 summary: Collation is the set of rules that software follows to put text in order, for example when it sorts a list of names.
-related: [locale, icu, cldr, localization]
+related: [locale, icu, cldr, localization, internationalization]
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors: [sam-gordashko]
 further_reading:
   - title: "Intl.Collator (MDN)"
@@ -66,16 +67,69 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
+**Also called:**
+
+* Sort order: the name on [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator), a reference site for web developers
+
 ### Related terms and mentions
 
-[Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Character](../text-in-software/character.md) · [CLDR](cldr.md) · [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To choose the order of a list: whose rules does it follow? (4)</summary>
+
+* [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Two languages can use the same letters and still put them in a different order
+* [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give `ch` a place of its own
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts `ä` after `z` and German puts it with `a`, so the same names can come in another order
+* [Locale](locale.md): a code for a language and a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's
+
+</details>
+
+<details>
+
+<summary>To sort names in several scripts: where does each one go? (4)</summary>
+
+* [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. A language picker puts these names in many scripts into one list, and there is no simple rule for their order
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. To sort names by sound, a form usually needs a second field for the pronunciation
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a script used to write languages all over the world. A button that says "A to Z" does not tell people where names in other scripts are
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Many scripts are not alphabets, so decide where their names go and write it down
+
+</details>
+
+<details>
+
+<summary>To build the list: what happens when nobody chooses the rules? (4)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores, as a number. Code that sorts by those numbers puts `Zorn` before `anna`, which is not the order of any language
+* [Component](../../design-terms/component.md): a reusable piece of an interface. In the specification of each one that sorts, such as a table, say whose order it uses and what for
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for sorted lists there, because somebody who does not see a name in its usual place may think that it is missing
+* [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
+
+</details>
+
+<details>
+
+<summary>Backlinks: 13 pages that link to Collation</summary>
+
+**Internationalization & localization terms (5):** [CLDR](cldr.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
+
+**Language & linguistic terms (3):** [Autonym](../../language-terms/linguistics/autonym.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md)
+
+**Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
+
+**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Intl.Collator (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator)
 * Foundations: [UTS #10: Unicode Collation Algorithm](https://www.unicode.org/reports/tr10/)
 
-### Sources
+## Cited sources
 
 1. "Collation is the general term for the process and function of determining the sorting order of strings of characters" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1 Introduction [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
 2. "Examples include date and time formats, local calendars, number formats and numeral systems, sorting and presentation of lists" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)

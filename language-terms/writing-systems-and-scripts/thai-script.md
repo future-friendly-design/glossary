@@ -197,7 +197,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 35 pages that link to Thai script</summary>
+<summary>Backlinks: 32 pages that link to Thai script</summary>
 
 **Writing systems & script terms (4):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Mark](mark.md) · [Script rules](script-rules.md)
 
@@ -211,7 +211,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Font terms (8):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
-**Internationalization & localization terms (4):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [ICU](../../programming-terms/internationalization-and-localization/icu.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+**Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 

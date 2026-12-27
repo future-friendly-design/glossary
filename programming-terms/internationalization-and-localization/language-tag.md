@@ -17,8 +17,9 @@ related:
   - iso-639-3
   - script
   - internationalization
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-13T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -93,16 +94,86 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
+**Also called:**
+
+* BCP 47 language tag: the name on [MDN](https://developer.mozilla.org/en-US/docs/Glossary/BCP_47_language_tag), a reference site for web developers. BCP 47 is the standard that says how to write one
+
 ### Related terms and mentions
 
-[Accessibility](../../design-terms/design-systems/accessibility.md) · [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Character](../text-in-software/character.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [CLDR](cldr.md) · [Component](../../design-terms/component.md) · [Creole](../../language-terms/linguistics/creole.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Font](../fonts/font.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Handoff](../../design-terms/design-systems/handoff.md) · [Internationalization (i18n)](internationalization.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To write a tag: which pieces do you need? (5)</summary>
+
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): a script used to write Russian, Serbian and many other languages. Serbian is written in Latin letters too, so `sr-Cyrl` says that this text is in Cyrillic
+* [Language](../../language-terms/linguistics/language.md): the first piece of every tag names it. A language with no two-letter code can still have a tag, such as `ast` for Asturian
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a script used to write languages all over the world. English needs no piece for it, and Azerbaijani does, as in `az-Latn`, because people also write it in other scripts
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Add a piece for it when one language is written in more than one, and leave it out when there is only one to expect
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. To say which form of the Chinese characters a text uses, write `zh-Hans` or `zh-Hant`, because a region such as `CN` does not say it
+
+</details>
+
+<details>
+
+<summary>To see what a tag changes: what goes wrong when it is missing? (6)</summary>
+
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Without a tag, a screen reader can read French aloud as if it were English. WCAG 2.2, the web accessibility standard, requires a tag for each page at Level A
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. The tag alone does not set that direction, so a developer has to set it as well
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. Chinese and Japanese share many, so without a tag software cannot tell which of the two languages a name is in
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Readers of each expect some shared characters to be drawn differently, and the tag is how you ask for the right shapes
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Some browsers use the tag to choose one, so a wrong tag can bring shapes made for another language
+* [Sign language](../../language-terms/linguistics/sign-language.md): a language that uses the hands, arms, face and body. A film can have a tag too: `ase` says that it is in American Sign Language
+
+</details>
+
+<details>
+
+<summary>To put tags into a design: who has to know about them? (3)</summary>
+
+* [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. In a language picker each of these names needs its own tag, because each one is in a different language
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If it can show two languages at once, it needs a place for a tag on each part, not only one for the whole
+* [Handoff](../../design-terms/design-systems/handoff.md): when a design goes to the people who will build it. Write the tag beside each text in another language, because a developer may not recognize the language
+
+</details>
+
+<details>
+
+<summary>To tell it apart from other codes: which one do you need? (2)</summary>
+
+* [ISO 639-3](../../language-terms/linguistics/iso-639-3.md): a standard set of three-letter codes for languages. A tag uses the two-letter code when there is one, so French is `fr` in a tag and not `fra`
+* [Locale](locale.md): a code that says which habits a reader expects, such as how to write a date. It can look the same as a tag, and a page in French can still have a reader who uses Canadian dates
+
+</details>
+
+<details>
+
+<summary>Backlinks: 22 pages that link to Language tag</summary>
+
+**Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
+
+**Writing systems & script terms (2):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
+
+**Language & linguistic terms (12):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
+
+**Design systems (3):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Component](../../design-terms/component.md) · [Handoff](../../design-terms/design-systems/handoff.md)
+
+**Font terms (1):** [Font](../fonts/font.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [lang global attribute (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/lang)
 * Foundations: [Language tags in HTML and XML (W3C)](https://www.w3.org/International/articles/language-tags/)
 
-### Sources
+## Cited sources
 
 1. "Language tags are used to help identify languages, whether spoken, written, signed, or otherwise signaled, for the purpose of communication" - RFC 5646: Tags for Identifying Languages, section 2 [https://www.rfc-editor.org/rfc/rfc5646](https://www.rfc-editor.org/rfc/rfc5646)
 2. "Providing support for features that may not be used until localization occurs. For example, adding markup in your DTD to support bidirectional text, or for identifying language" - Localization vs. Internationalization, W3C Internationalization [https://www.w3.org/International/questions/qa-i18n](https://www.w3.org/International/questions/qa-i18n)

@@ -21,8 +21,9 @@ related:
   - locale
   - internationalization
   - orthography
+child_of: internationalization
 status: voice-passed
-updated: 2026-10-14T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -86,20 +87,89 @@ Changing the case of the text that is stored, on the assumption that it can be c
 
 ***
 
-### Also called
+## References
 
-CSS: `text-transform`
+**Parent:** [Internationalization (i18n)](internationalization.md)
+
+**Also called:**
+
+* `text-transform`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform) that changes how the text is shown, and not the text that is stored
 
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Casing](../../design-terms/design-tokens/casing.md) · [Character](../text-in-software/character.md) · [Component](../../design-terms/component.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Design system](../../design-terms/design-system.md) · [Design token](../../design-terms/design-token.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Font](../fonts/font.md) · [Font weight](../fonts/font-weight.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Internationalization (i18n)](internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Locale](locale.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Token description](../../design-terms/design-tokens/token-description.md) · [Unicode](../text-in-software/unicode.md) · [Internationalization & localization terms](./)
+<details>
 
-### Further reading
+<summary>To set text in capitals: what can go wrong with the words? (5)</summary>
+
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. A capital is a different character and not another look of the same one, and German `ß` becomes two, so a label can get longer
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark on a letter, such as an accent. Greek vowels usually lose it in capitals, and software cannot put it back later, so keep the original text
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Turkish `i` becomes `İ`, so software needs to know the language of each name, not only of the page
+* [Locale](locale.md): a code for the language and place whose habits a reader follows. A reader's locale can be English while a name on the page is Turkish, so do not use it to choose the capitals
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also lists the capital for each letter, but some languages need rules of their own
+
+</details>
+
+<details>
+
+<summary>To plan for scripts without capitals: what makes the text stand out instead? (5)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, with no capitals. Do not space the letters out instead, because that can break the joins between them
+* [Emphasis](../../design-terms/design-tokens/emphasis.md): a combination of design decisions that draws attention to one part. If capitals are the only one, a label loses its emphasis in Hindi or Chinese, so choose a second
+* [Font weight](../fonts/font-weight.md): how thick the strokes of a font are. A heavier weight can replace capitals, if the font has that weight for the script
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. It has no capitals, so a heading that relies on them looks like the text around it
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Only some have capitals, so check this for each one you support
+
+</details>
+
+<details>
+
+<summary>To support a script with capitals: which habits are its own? (4)</summary>
+
+* [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): used to write Armenian. It has capital and small letters, so check that the font has both
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. When capitals look like another font or turn into boxes, the font may have only the small letters
+* [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. Sentences do not start with a capital, and some browsers change a whole word to capitals while others leave it as it was
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. Small `σ` and `ς` become the same capital, `Σ`, so test whole words and not single letters
+
+</details>
+
+<details>
+
+<summary>To save capitals in a design: where does the setting live, and who needs to know? (7)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If it shows people's names in capitals, it needs to know the language of each name
+* [CSS](../css.md): the code that styles web pages. Its uppercase setting follows the rules of a language only when the page says which language the text is in
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Try its styles for capitals with `istanbul` in Turkish and with `straße` before you release them
+* [Design token](../../design-terms/design-token.md): a design decision saved under a name. If yours includes capitals, decide what it does in a script that has none
+* [Style](../../design-terms/design-systems/style.md): a set of properties saved under one name in Figma. The setting for capitals sits beside the size and the weight, so it is easy to miss that it changes the letters too
+* [Text style](../../design-terms/design-systems/text-style.md): saves the settings for a kind of text together. When capitals are one of them, everybody who uses the style gets them in every language
+* [Token description](../../design-terms/design-tokens/token-description.md): a short note stored with a token. Use it to say what replaces the capitals in Arabic, Hindi, Chinese and Korean
+
+</details>
+
+<details>
+
+<summary>Backlinks: 18 pages that link to Case mapping</summary>
+
+**Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
+
+**Writing systems & script terms (4):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
+
+**Design tokens (4):** [Casing](../../design-terms/design-tokens/casing.md) · [Design token](../../design-terms/design-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token description](../../design-terms/design-tokens/token-description.md)
+
+**Design systems (4):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
+
+**Font terms (2):** [Font](../fonts/font.md) · [Font weight](../fonts/font-weight.md)
+
+**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Unicode](../text-in-software/unicode.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [text-transform (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform)
 * Foundations: [The Unicode Standard 18.0, Chapter 5: Implementation Guidelines, section 5.18 Case Mappings](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
 
-### Sources
+## Cited sources
 
 1. Case mapping: "The process of transforming characters to a specific case, such as UPPER, lower, or Titlecase" - Internationalization Glossary, W3C Group Note [https://www.w3.org/TR/i18n-glossary/#def\_case\_mapping](https://www.w3.org/TR/i18n-glossary/#def_case_mapping)
 2. "Case mapping, at first, appears simple. However there are variations that need to be considered when treating the full range of Unicode in diverse languages" - Internationalization Glossary, W3C Group Note [https://www.w3.org/TR/i18n-glossary/#def\_case\_mapping](https://www.w3.org/TR/i18n-glossary/#def_case_mapping)
