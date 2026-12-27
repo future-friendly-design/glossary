@@ -73,9 +73,9 @@ The work that prepares a product for all of this is called [internationalization
 
 #### One language, several regions
 
-The same language can change from one place to another. A code such as `fr-CA` names the language first and the region second. Even the script can change: Punjabi is written in the Gurmukhi script in India, from left to right, and in a form of the [Arabic script](../writing-systems-and-scripts/arabic-script.md) in Pakistan, from right to left.<sup>11</sup>
+The same language can change from one place to another: the words, the dates, the numbers and the prices. A code such as `fr-CA` names the language first and the region second. Sometimes the script changes too. Punjabi is written in the Gurmukhi script in India, from left to right, and in a form of the [Arabic script](../writing-systems-and-scripts/arabic-script.md) in Pakistan, from right to left.<sup>11</sup>
 
-The dates in this table are what software shows by default, and people in one place do not all write the same way.
+The dates in this table are what software shows by default, and people in one place do not all write dates the same way.
 
 | Code | Short date for December 26, 2026 | A word that changes |
 | --- | --- | --- |
