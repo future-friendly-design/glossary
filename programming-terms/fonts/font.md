@@ -50,7 +50,7 @@ Alongside the glyphs, the font file holds a list called the character map. [Unic
 
 ### Why it matters in design systems
 
-A font is not the same thing as a typeface. The typeface is the design of the symbols and marks, and it provides the visual identity to written content in a [design system](../../design-terms/design-system.md). The font is the file that delivers the typeface to a screen or a printer.<sup>4</sup> A font licence is permission to use specific font files under specific conditions, so licences are written about fonts, not typefaces.<sup>5</sup>
+A font is not the same thing as a typeface. The typeface is the design of each glyph which provides the visual identity to written content in a [design system](../../design-terms/design-system.md). The font is the file that delivers the typeface to a screen or a printer.<sup>4</sup> A font licence is permission to use specific font files under specific conditions, so licences are written about fonts, not typefaces.<sup>5</sup>
 
 It's important to remember that each [language](../../language-terms/linguistics/language.md) has different requirements for the [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) needs, even when two languages share the same [script](../../language-terms/writing-systems-and-scripts/script.md)! Vietnamese and English both use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese also needs [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) placed on top of other marks.<sup>6</sup>
 

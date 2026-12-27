@@ -43,11 +43,11 @@ tags:
 
 A variable font is a kind of font file that holds a range of styles of a typeface, such as its weights, in a single file.<sup>1</sup>
 
-This is different from a standard [font](font.md), which has only one style or weight per file. This means to support a normal font weight and a bold font weight, a product loads one file with a variable font that has a weight axis, and two files with standard fonts.
+This is different from a standard [font](font.md), which has only one style or weight per file. This means to support a normal font weight and a bold font weight, with a variable font that holds both weights the product only needs to load one font file, and with a standard font it would need to load two font files.
 
 ### Why it matters in design systems
 
-A design tool's style menu usually offers several weights of a font family: Light, Regular, Semibold, Bold. Behind each name on that list there is normally a separate font file.<sup>2</sup> With a variable font the list can become a slider, because the weight changes along a line called an axis.
+A design tool's style menu usually offers a range of weights: Light, Regular, Semibold, Bold. Behind each name on that list there is normally a separate font file.<sup>2</sup> With a variable font the list can become a slider, because the weight changes along a line called an axis.
 
 Weight is one of five axes with agreed names (weight, width, slant, italic and optical size),<sup>3</sup> and a type designer can add axes of their own.<sup>4</sup> The type designer can also give familiar names to points along an axis, so a style menu can still show Light and Semibold the way an ordinary [typeface](typeface.md) family does.<sup>5</sup> Variable fonts are a later addition to [OpenType](opentype.md), the most widely used font format.<sup>6</sup>
 
