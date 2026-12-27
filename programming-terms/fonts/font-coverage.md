@@ -19,7 +19,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -71,7 +71,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 ### In practice
 
 * **Decide the scripts first, then choose the fonts.** List every script the product must display, including the text people type in. Name a font for each one on purpose, so the choice is not left to whatever the device happens to have. The [Noto fonts](noto-fonts.md) are a free collection built to fill these gaps.
-* **Test with a real word and a real reader.** A grid of single characters only tests level 1. Type a real word in the script, and ask someone who reads it whether it looks right. That check touches all three levels, but only for the characters in that word and the software you ran it in. So test several words in each language, and repeat it in each tool your text passes through.
+* **Test with a real word and a real reader.** A grid of single characters only tests level 1. Type a real word in the script, and ask someone who reads it whether it looks right. That check touches all three levels, but only for the characters in that word and the software you ran it in. So test several words in each language, and repeat it in each tool your text passes through. A font can also list a character and draw it with the shape of another one. In our test on a Mac, Menlo drew Georgian capitals with the shapes of the small letters, so nothing looked missing (December 2026).
 * **Check each [weight](font-weight.md) and style.** Bold and italic are usually separate font files, and they can cover less than the regular one. A family that mixes scripts will sometimes leave a script such as Arabic out of its italic.<sup>17</sup>
 * **Check the file you ship, not the font you licensed.** Font files are often cut down to make them smaller, which is called [font subsetting](font-subsetting.md), and the cut can remove characters or instructions that the full font had.
 

@@ -13,7 +13,7 @@ related:
   - locale
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -47,7 +47,7 @@ Here is one key, the one labelled `2` on a keyboard sold in the United States, u
 | Layout         | Pressing the key | Pressing it with Shift held down |
 | -------------- | ---------------- | -------------------------------- |
 | United States  | `2`              | `@`                              |
-| United Kingdom | `2`              | `"`                              |
+| United Kingdom (PC) | `2`              | `"`                              |
 | French         | `é`              | `2`                              |
 
 Same key, same finger, three results.<sup>5</sup>

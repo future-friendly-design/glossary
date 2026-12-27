@@ -21,7 +21,7 @@ related:
   - characters-encoding
 child_of: characters-encoding
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -64,9 +64,9 @@ Here is the same text stored under two different character encodings. The stored
 | `é`       | 233              | `C3 A9`            | `E9`                   |
 | `न`       | 2344             | `E0 A4 A8`         | cannot store it at all |
 
-Two things fall out of that table. Text written by one encoding and read by the other can come out wrong: save `é` as UTF-8 and it is stored as `C3 A9`, but Latin-1 reads each number as a whole character, so you get `Ã` and `©` instead. That failure has a name, mojibake.<sup>6</sup> And Latin-1 simply has no number for `न`, so a product using it cannot store a name with `न` in it at all. Not truncated, not garbled. Impossible.
+Two things fall out of that table. Text written by one encoding and read by the other can come out wrong: save `é` as UTF-8 and it is stored as `C3 A9`, but Latin-1 reads each number as a whole character, so you get `Ã` and `©` instead. That failure has a name, mojibake.<sup>6</sup> And Latin-1 simply has no number for `न`, so a product using it cannot store the `न` in a name at all. Not truncated, not garbled. Impossible.
 
-What happens to that name then depends on the software. Some software stops with an error. Some saves a plain `?` for each character it cannot store,<sup>7</sup> so the name नमन becomes `???`. That is one way people's names turn into question marks. The name is then gone from that file, and correcting the encoding afterwards does not bring it back.
+What happens to that name then depends on the software. Some software stops with an error. Some saves a plain `?` for each character it cannot store,<sup>7</sup> so the name नमन becomes `???`. That is one way people's names turn into question marks. The name is then gone from that file, and correcting the encoding afterwards does not bring it back. A web form can do something else: it can send a code in place of the character, `&#2344;` for `न`, and a reader may then see the code.<sup>8</sup>
 
 ### Common mistake
 
@@ -74,11 +74,11 @@ Assuming it is already handled. Encoding is invisible when it works, so nobody c
 
 ### In practice
 
-For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard requires that new formats and protocols, and existing ones used in new contexts, use it exclusively.<sup>8</sup> What a [design systems](../../design-terms/design-system.md) team can actually do about it:
+For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard requires that new formats and protocols, and existing ones used in new contexts, use it exclusively.<sup>9</sup> What a [design systems](../../design-terms/design-system.md) team can actually do about it:
 
 * **Ask what the whole chain uses.** Design tool, front end, database, API, exports, and any spreadsheet a translator opens. One step disagreeing can corrupt everything after it, and the step that breaks it is rarely the one where anybody notices. To find it, follow one name from step to step, and look for the first place where it is stored wrong.
 * **Test with text you cannot read.** Put a name in a script your team does not use into every form, save it, load it back, and look at it. Testing in English cannot find this class of bug, which is exactly why it reaches real users.
-* **Learn to tell it apart from a [font](../fonts/font.md) problem.** Text turning into `Ã©`-style rubble is an encoding failure: the right characters were stored, then read with the wrong list. A `�` can be an encoding failure too, or text that was cut in the wrong place: the software read something that it could not turn into a character,<sup>9</sup> and what is stored may still be right. A plain `?` inside a name usually means that the character was lost when a step saved or exported the text. If no earlier step still has the name, somebody has to enter it again. Empty boxes are a [font coverage](../fonts/font-coverage.md) failure: the right characters arrived, but no available font has a glyph to draw them. They all look equally broken on screen, and encoding and font problems go to completely different people to fix.
+* **Learn to tell it apart from a [font](../fonts/font.md) problem.** Text turning into `Ã©`-style rubble is an encoding failure: the right characters were stored, then read with the wrong list. A `�` can be an encoding failure too, or text that was cut in the wrong place: the software read something that it could not turn into a character,<sup>10</sup> and what is stored may still be right. A plain `?` inside a name usually means that the character was lost when a step saved or exported the text. If no earlier step still has the name, somebody has to enter it again. Empty boxes are a [font coverage](../fonts/font-coverage.md) failure: the right characters arrived, but no available font has a glyph to draw them. They all look equally broken on screen, and encoding and font problems go to completely different people to fix.
 
 ***
 
@@ -175,5 +175,6 @@ For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard 
 5. "The Unicode encoding form that assigns each Unicode scalar value to an unsigned byte sequence of one to four bytes in length" - Unicode Glossary: UTF-8 Encoding Form [https://www.unicode.org/glossary/#utf\_8\_encoding\_form](https://www.unicode.org/glossary/#utf_8_encoding_form)
 6. "Garbled or incorrectly rendered or processed characters, generally caused by using the wrong character encoding to interpret the bytes in a string or file" - Internationalization Glossary, W3C Group Note: Mojibake [https://www.w3.org/TR/i18n-glossary/#dfn-mojibake](https://www.w3.org/TR/i18n-glossary/#dfn-mojibake)
 7. "each non-ASCII character encodes as a question mark (?). If the application then decodes this data, the information is lost" - Character encoding in .NET, Microsoft Learn, on ASCII, an encoding with room for even fewer characters than Latin-1 [https://learn.microsoft.com/en-us/dotnet/standard/base-types/character-encoding](https://learn.microsoft.com/en-us/dotnet/standard/base-types/character-encoding)
-8. "New protocols and formats, as well as existing formats deployed in new contexts, must use the UTF-8 encoding exclusively" - Encoding Standard, WHATWG, Names and labels [https://encoding.spec.whatwg.org/#names-and-labels](https://encoding.spec.whatwg.org/#names-and-labels)
-9. "On encoding, use ? (ASCII character). On decoding, use � (U+FFFD, the official REPLACEMENT CHARACTER)", for the setting "replace". Without a setting, the software stops: "The default error handler is 'strict'" - Python documentation: codecs [https://docs.python.org/3/library/codecs.html](https://docs.python.org/3/library/codecs.html)
+8. "when a resource uses the windows-1252 encoding a server will not be able to distinguish between an end user entering “💩” and “`&#128169;`” into a form", on the encoding that browsers use when a page says Latin-1 - Encoding Standard, WHATWG, Security background [https://encoding.spec.whatwg.org/#security-background](https://encoding.spec.whatwg.org/#security-background)
+9. "New protocols and formats, as well as existing formats deployed in new contexts, must use the UTF-8 encoding exclusively" - Encoding Standard, WHATWG, Names and labels [https://encoding.spec.whatwg.org/#names-and-labels](https://encoding.spec.whatwg.org/#names-and-labels)
+10. "On encoding, use ? (ASCII character). On decoding, use � (U+FFFD, the official REPLACEMENT CHARACTER)", for the setting "replace". Without a setting, the software stops: "The default error handler is 'strict'" - Python documentation: codecs [https://docs.python.org/3/library/codecs.html](https://docs.python.org/3/library/codecs.html)

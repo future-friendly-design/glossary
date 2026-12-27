@@ -90,9 +90,9 @@ So when you write a character limit into a spec, say which unit you mean. Code u
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Code unit</summary>
+<summary>Backlinks: 8 pages that link to Code unit</summary>
 
-**Text encoding & character terms (5):** [Character encoding](character-encoding.md) · [Grapheme cluster](grapheme-cluster.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Surrogate pair](surrogate-pair.md) · [UTF-16](utf-16.md)
+**Text encoding & character terms (6):** [Character encoding](character-encoding.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Surrogate pair](surrogate-pair.md) · [UTF-16](utf-16.md)
 
 **Internationalization & localization terms (1):** [Truncation](../internationalization-and-localization/truncation.md)
 
