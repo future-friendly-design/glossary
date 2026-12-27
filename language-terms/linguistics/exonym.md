@@ -62,8 +62,6 @@ An exonym can also go out of date, when the people it names want another name. T
 | Update an exonym when the people it names want another name, even if your data source still has the old one. | Copy exonyms once and never look at them again. |
 | Use a code as the ID for a language in your data. | Use an exonym as the ID, because the name can change. |
 
-All of this is advice, not a requirement of a standard.
-
 ### Common mistake
 
 Using one list of language names for two different jobs. A team builds a language picker, the menu that changes the language of the page, and fills it with autonyms. Then they use the same list in a profile form that asks "Which languages do you speak?". Somebody who fills in the form in French now has to find Japanese under `日本語`, which they may not be able to read. The W3C, which writes standards for the web, separates the two jobs. It says that a list inside a form should be all in the language of the page.<sup>14</sup>

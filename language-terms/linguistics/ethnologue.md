@@ -68,8 +68,6 @@ A number from Ethnologue can also change, because a new edition comes out every 
 | Ask speakers which language and which script they want to read on a screen. | Choose a script or a [locale](../../programming-terms/internationalization-and-localization/locale.md), the code that sets how dates and numbers are written, from a number in Ethnologue. |
 | Use the number to ask better questions. | Use a small number as the reason to leave a community out. |
 
-All of this is advice, not a requirement of a standard.
-
 ### Common mistake
 
 Choosing the language with the most speakers as the language of the interface. The CLDR team gives Egypt as an example. In Ethnologue, the language with the largest population there is Egyptian Arabic, with the code `arz`. For the text of an interface or a document, the CLDR team says to use Standard Arabic, and its tag is `ar`.<sup>7</sup>

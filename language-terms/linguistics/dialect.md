@@ -66,8 +66,6 @@ Speech changes with the dialect as well, so speech-to-text, software that turns 
 
 ### Do and don't
 
-This table is advice, not a requirement.
-
 | Do | Don't |
 | --- | --- |
 | Let search find the same thing under the words of different dialects, such as "lift" and "elevator". | Show "no results" because somebody used the word from their own dialect. |

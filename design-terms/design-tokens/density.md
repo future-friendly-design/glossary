@@ -84,7 +84,7 @@ The tokens in the table are not the same as `dimension.space.dynamic.sm` and `di
 When you plan your own, try this.
 
 * **Leave enough room to tap.** Smaller spacing brings buttons closer together. WCAG 2.2, the web [accessibility](../design-systems/accessibility.md) standard, has a requirement at level AA for this. A target, meaning something you can tap or click, has to be at least 24 by 24 CSS pixels, or have enough space around it, with a few other exceptions.<sup>5</sup> A CSS pixel is the unit websites are measured in, not one dot on the screen. Check your tightest density against it first.
-* **Let people choose.** This is advice, not a rule in a standard. Cloudscape warns that its compact mode can be harder to read, and says people should always be able to switch back to comfortable.<sup>6</sup>
+* **Let people choose.** Cloudscape warns that its compact mode can be harder to read, and says people should always be able to switch back to comfortable.<sup>6</sup>
 * **Keep density apart from screen size.** They are easy to mix up, because both can change spacing. Density answers "how much do I want to see at once?" and screen size answers "how much room is there?" Someone on a very large screen may still want a compact table.
 
 ***

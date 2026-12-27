@@ -66,8 +66,6 @@ In a filter, the level decides which languages are shown together. But catalogue
 
 ### Do and don't
 
-Only the row about colour holds a requirement. The others are advice.
-
 | Do | Don't |
 | --- | --- |
 | In your [documentation](../../design-terms/design-systems/documentation.md), write the level, the name of the scale, the source and the year together, such as "vulnerable, UNESCO endangerment scale, UNESCO Atlas, 2010". | Write "endangered" with no source, or work out a level yourself. |
