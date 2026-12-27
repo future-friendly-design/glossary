@@ -21,7 +21,7 @@ child_of: design-token
 contrasts_with:
   - token-group
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -93,22 +93,88 @@ Try it with one heading from your own system. Write down every setting it has, a
 
 ***
 
-### Also called
+## References
 
-The format says composite token, or composite design token.<sup>18</sup> Composite design decision is another way to say it. In Figma, the closest thing you will work with is a style, such as a text style. Figma has no border style, so there a border's colour and width are set one at a time.
+**Parent:** [Design token](../design-token.md)
 
-A composite token is not the same as a [token group](token-group.md). A composite token is one token with one value made of parts. A group is a container that holds separate tokens.
+**Also called:**
+
+* Composite (design) token: the full name in the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x3-9-composite-design-token)
 
 ### Related terms and mentions
 
-[Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Figma variable](../figma-variable.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Font](../../programming-terms/fonts/font.md) · [Interaction state](../design-systems/interaction-state.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Option token](option-token.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Typography](../../terms/typography.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To decide if you need one: do the values belong together? (5)</summary>
+
+* [Elevation](elevation.md): how far something looks lifted off the page. Its shadow has a position, a blur, a spread and a colour, so it can be saved as one composite token
+* [Token group](token-group.md): holds separate tokens together, like a folder. Another token can take its value from a composite token, and not from a group
+* [Token name](token-name.md): how people and code ask for a token. One name brings all the parts, so nobody has to remember each setting
+* [Token type](token-type.md): says what kind of value a token holds. The shared format has composite types for border, shadow, gradient, typography, transition and stroke style. How round the corners are is not part of a border
+* [Token value](token-value.md): the answer a token holds. In a composite token, it has several named parts, and a part can be typed in or taken from another token
+
+</details>
+
+<details>
+
+<summary>To save the look of text: which settings go in? (5)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the text. A family name in the token does not say which font files your product has, so check those too
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. A weight that is in the token and not in the font files can come out as another weight or an imitation
+* [Letter spacing](../typography/letter-spacing.md): the space between all the characters. In the shared format it needs a unit, while the line height is a number with none
+* [Line height](../typography/line-height.md): how much space each line takes up. It is one of the five parts, and it is easy to miss when the settings are put together by hand
+* [Typography](../../terms/typography.md): every choice about how text looks. In the shared format, it is the name of the composite type for text, with five required parts
+
+</details>
+
+<details>
+
+<summary>To place it in your tokens: where do the parts get their values? (8)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. A part of a composite token can do that too, so one new border width can reach every border that uses it
+* [Component](../component.md): a part you reuse, such as a text input. When its border is one token, nobody has to add the colour, the width and the style one by one
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. One token for the border of a text input can hold its colour, width and style
+* [Decision token](decision-token.md): named for how a value is meant to be used. A shared decision, such as the style of a heading, can be a composite token
+* [Design system](../design-system.md): when the team changes one part, such as the size of a heading, every heading that uses the token can follow
+* [Interaction state](../design-systems/interaction-state.md): a temporary change, such as when a pointer is over something. A border can have a composite token for each state
+* [Option token](option-token.md): a value you can choose from. These usually hold one value each, such as a font family by itself, and a composite token can put them together
+* [Theme](../theme.md): the styling decisions for one context, such as dark mode. A theme can change one part, such as the colour of a border, and leave the width and the style
+
+</details>
+
+<details>
+
+<summary>To bring it into another tool: what can hold several values? (4)</summary>
+
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. A tool can support that format and still not read every composite type, so test a shadow and a text style
+* [Figma variable](../figma-variable.md): holds a single value at a time, so one variable cannot hold a whole text style or shadow
+* [Style](../design-systems/style.md): holds a combination of values in Figma, so it is the closest thing there to a composite token. Figma has no style for borders
+* [Text style](../design-systems/text-style.md): a Figma style for text. It can also save letter case and underlines, which are not among the five parts of a typography token
+
+</details>
+
+<details>
+
+<summary>Backlinks: 22 pages that link to Composite token</summary>
+
+**Design tokens (11):** [Alias token](alias-token.md) · [Component-specific token](component-specific-token.md) · [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Elevation](elevation.md) · [Option token](option-token.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md)
+
+**Typography (1):** [Line height](../typography/line-height.md)
+
+**Design systems (7):** [Component](../component.md) · [Design system](../design-system.md) · [Figma variable](../figma-variable.md) · [Interaction state](../design-systems/interaction-state.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
+
+**Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Composite types, Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
 * Design tools: [The difference between variables and styles (Figma Learn)](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
 
-### Sources
+## Cited sources
 
 1. "A design token whose value is made up of multiple, named child values." - Design Tokens Format Module 2025.10, 3.9 Composite (design) token [https://www.designtokens.org/tr/2025.10/format/#x3-9-composite-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-9-composite-design-token)
 2. "Use the font declaration to set all font properties at once ( font-weight , font-size , line-height , and font-family )." - Typography, Primer (GitHub) [https://primer.style/product/primitives/typography/](https://primer.style/product/primitives/typography/)
@@ -127,4 +193,3 @@ A composite token is not the same as a [token group](token-group.md). A composit
 15. "color : The color of the border." and "width : The width or thickness of the border." and "style : The border's style." - Design Tokens Format Module 2025.10, 9.4 Border (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-4-border](https://www.designtokens.org/tr/2025.10/format/#x9-4-border)
 16. "Variables can store single, raw values." and "Styles are built to hold a combination of values, where all values get expressed all at once." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
 17. "Sub-values may be explicit values (e.g. color values) or references to other design tokens that have the sub-value's type" - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
-18. "A design token whose type happens to be a composite type is sometimes also called a composite (design) token." - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)

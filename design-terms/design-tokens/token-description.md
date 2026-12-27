@@ -20,7 +20,7 @@ related:
   - decision-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -90,19 +90,68 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-In a token file, a description is labelled `$description`. People call it a description, or a design token description. It is not the same as a code comment, although a tool may turn it into one.
+**Parent:** [Design token](../design-token.md)
+
+**Also called:**
+
+* `$description`: how the description is labelled in the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
+* Usage description: the name in [Atlassian](https://atlassian.design/foundations/tokens/design-tokens), a design system
 
 ### Related terms and mentions
 
-[Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Component](../component.md) · [Decision token](decision-token.md) · [Design system](../design-system.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Documentation](../design-systems/documentation.md) · [Mode](../design-systems/mode.md) · [Option token](option-token.md) · [Theme](../theme.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To write a useful note: what do the other parts of the token say already? (4)</summary>
+
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): how software changes text from one letter case to another. If a style uses all capitals, the note can say what to do in scripts that have none
+* [Token name](token-name.md): how people and code ask for the token. A note that repeats the name adds nothing, so use words that people may search for and the name does not have
+* [Token type](token-type.md): says what kind of value the token holds. It does not say when to use the token, and the description can
+* [Token value](token-value.md): the answer itself, such as a colour. Written in the note as well, it can go out of date there when the token changes
+
+</details>
+
+<details>
+
+<summary>To decide which tokens need a note: where does it help most? (6)</summary>
+
+* [Component](../component.md): a part you reuse, such as a menu. A note can say which components a token is meant for
+* [Decision token](decision-token.md): named for how a value is meant to be used. A note can add what the name leaves out, such as which of two border widths is for selected items
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as light and dark. The same token can be a dark grey in one and a light grey in the other, so a colour in the note can be wrong
+* [Option token](option-token.md): a value you can choose from. Its description can often stay empty, because there is nothing to add to the name and the value
+* [Theme](../theme.md): the styling decisions for one context, such as a brand. A note that says how to use the token, and not its value, can fit every theme
+* [Token group](token-group.md): holds related tokens together, like a folder. It can have a description too, for a note that is true for every token in the group
+
+</details>
+
+<details>
+
+<summary>To get the note to the people and tools that need it: where will they see it? (3)</summary>
+
+* [Design system](../design-system.md): its team shares tokens with designers and developers, who can read the note while they choose one. An AI tool that turns designs into code can read it too
+* [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. Its format lets a tool show the note beside a token, or write it into the code, and does not require either
+* [Documentation](../design-systems/documentation.md): the part of a design system that shows people how to use it. The description is short and stays with the token, so longer guidance needs another place
+
+</details>
+
+<details>
+
+<summary>Backlinks: 14 pages that link to Token description</summary>
+
+**Design tokens (8):** [Decision token](decision-token.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Option token](option-token.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token type](token-type.md) · [Token value](token-value.md)
+
+**Design systems (5):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](../design-systems/documentation.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 
-### Sources
+## Cited sources
 
 1. "For use as a background color, in components such as Page and Frame backgrounds." - Polaris Tokens README, Polaris (Shopify) [https://github.com/Shopify/polaris/blob/main/polaris-tokens/README.md](https://github.com/Shopify/polaris/blob/main/polaris-tokens/README.md)
 2. "$layer-01 Container color on $background" - Color tokens, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/color/tokens/](https://carbondesignsystem.com/elements/color/tokens/)

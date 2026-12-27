@@ -24,7 +24,7 @@ child_of: design-system
 contrasts_with:
   - figma-variable
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -100,21 +100,126 @@ To try this in your own system, start here.
 
 ***
 
-### Also called
+## References
 
-People say "token" for short,<sup>14</sup> and "design tokens" for more than one. You may also hear "variable", as in [Figma variable](figma-variable.md), which is Figma's word for its own stored value,<sup>15</sup> and not another name for a token.
+**Parent:** [Design system](design-system.md)
+
+**Also called:**
+
+* Token: the short form, also used in the [shared format for token files](https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token)
 
 ### Related terms and mentions
 
-[Alias token](design-tokens/alias-token.md) · [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Architecture decision record](architecture-decision-record.md) · [Armenian script](../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Breaking change](breaking-change.md) · [Canadian Aboriginal Syllabics script](../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Casing](design-tokens/casing.md) · [CJK](../language-terms/writing-systems-and-scripts/cjk.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Complex text layout](../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](component.md) · [Component anatomy](design-systems/component-anatomy.md) · [Component library](design-systems/component-library.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Cyrillic script](../language-terms/writing-systems-and-scripts/cyrillic.md) · [Decision token](design-tokens/decision-token.md) · [Deprecation](design-systems/deprecation.md) · [Design element](design-systems/design-element.md) · [Design system](design-system.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Devanagari script](../language-terms/writing-systems-and-scripts/devanagari.md) · [Dialect](../language-terms/linguistics/dialect.md) · [Documentation](design-systems/documentation.md) · [Elevation](design-tokens/elevation.md) · [Ethiopic script](../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Faux bold](../programming-terms/fonts/faux-bold.md) · [Faux italic](../programming-terms/fonts/faux-italic.md) · [Figma variable](figma-variable.md) · [Figure styles](typography/figure-styles.md) · [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Georgian script (Mkhedruli)](../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../language-terms/writing-systems-and-scripts/han-characters.md) · [Handoff](design-systems/handoff.md) · [Hanging baseline](../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../language-terms/writing-systems-and-scripts/hiragana.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Katakana script](../language-terms/writing-systems-and-scripts/katakana.md) · [Kerning](typography/kerning.md) · [Language](../language-terms/linguistics/language.md) · [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Measure](typography/measure.md) · [Mode](design-systems/mode.md) · [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Naming convention](design-tokens/naming-convention.md) · [Naming pattern](design-tokens/naming-pattern.md) · [Ol Chiki script](../language-terms/writing-systems-and-scripts/ol-chiki.md) · [OpenType features](../programming-terms/fonts/opentype-features.md) · [Option token](design-tokens/option-token.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Platform](design-systems/platform.md) · [Readability](typography/readability.md) · [Relationship](systems-thinking/relationship.md) · [Scale](design-tokens/scale.md) · [Scaling](systems-thinking/scaling.md) · [Scoping](design-systems/scoping.md) · [Script (typeface)](typography/script-typeface.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Separator](design-tokens/separator.md) · [Shirorekha](../language-terms/writing-systems-and-scripts/shirorekha.md) · [Source of truth](source-of-truth.md) · [Spacing](design-tokens/spacing.md) · [Style](design-systems/style.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Syloti Nagri script](../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Syntax](design-tokens/syntax.md) · [System](systems-thinking/system.md) · [Tamil script](../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md) · [Text style](design-systems/text-style.md) · [Thai script](../language-terms/writing-systems-and-scripts/thai-script.md) · [Theme](theme.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Tibetan script](../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Token description](design-tokens/token-description.md) · [Token flattening](design-tokens/token-flattening.md) · [Token group](design-tokens/token-group.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token type](design-tokens/token-type.md) · [Token value](design-tokens/token-value.md) · [Tracking](typography/tracking.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md) · [Vertical trim](typography/vertical-trim.md) · [Wancho script](../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../language-terms/writing-systems-and-scripts/warang-citi.md) · [White-label](design-tokens/white-label.md) · [Wrapper](design-systems/wrapper.md) · [x-height](typography/x-height.md) · [Design tokens](design-tokens/)
+<details>
 
-### Further reading
+<summary>To write down one decision: what can a token hold? (6)</summary>
+
+* [Composite token](design-tokens/composite-token.md): one token with several values that belong together, such as the font, size and line height of a heading
+* [Design Tokens Community Group](design-tokens/design-tokens-community-group.md): the group that writes the shared format for token files. The format says how to write a token and refuses a few characters in names, and it leaves your tiers to you
+* [Token description](design-tokens/token-description.md): an optional note on how to use a token. A note that says "dark grey" is wrong as soon as a theme changes the colour
+* [Token name](design-tokens/token-name.md): the ID of the decision. Code asks for a token by its name, so a new name can break the code that uses it
+* [Token type](design-tokens/token-type.md): says what kind of value a token holds, such as a colour or a size. With the wrong type, a tool can offer the token in the wrong places
+* [Token value](design-tokens/token-value.md): the answer itself, such as the exact colour. When only the value changes, everything that asks for the token by name can follow
+
+</details>
+
+<details>
+
+<summary>To sort hundreds of tokens: which one should a person use? (8)</summary>
+
+* [Alias token](design-tokens/alias-token.md): takes its value from another token. Some teams use the name for one tier, so ask which meaning they have in mind
+* [Component-specific token](design-tokens/component-specific-token.md): says where in a component a decision goes. The tier is optional, because each token in it is one more to look after
+* [Decision token](design-tokens/decision-token.md): named for how a value is meant to be used. In many systems, people mostly apply these, because a theme can change the value behind the name
+* [Naming convention](design-tokens/naming-convention.md): a team's rules for names. People who know the rules can guess the name of a token they have never seen
+* [Option token](design-tokens/option-token.md): a value you can choose from. Its name usually does not say where to use it, so a design that uses it may not show why
+* [Scale](design-tokens/scale.md): steps in an order, such as small to large. People choose a step, and nobody has to invent a value
+* [Token group](design-tokens/token-group.md): holds related tokens together, like a folder. Without groups, people scroll past every colour to find an amount of space, and may add one that already exists
+* [Token structure](design-tokens/token-structure.md): how tokens are organized and named, often in tiers. Three tiers is the simple picture, and some systems need fewer or more
+
+</details>
+
+<details>
+
+<summary>To support another brand, theme or language: which values change while the names stay? (6)</summary>
+
+* [Brand](design-tokens/brand.md): one kind of theme. It is often more than one colour, because greys, typefaces and corners can change with the brand
+* [Language](../language-terms/linguistics/language.md): some languages need another typeface or line height. When a team saves both in tokens, a theme can change them for each language
+* [Line height](typography/line-height.md): when it is saved as a token with no unit, such as `1.5`, it still follows the font size after a theme raises it
+* [Theme](theme.md): the styling decisions for one context, such as a brand or dark mode. It gives the same token another value, so the token's name has to be the same in every theme
+* [Theme dimension](design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. With separate switches, a team can add a brand and does not have to make a new theme for every mix
+* [Typeface](../programming-terms/fonts/typeface.md): the design of the letters and marks. A token named for a role, such as `font-family-body`, can hold another typeface for another script
+
+</details>
+
+<details>
+
+<summary>To use tokens in Figma: what can hold the value there? (3)</summary>
+
+* [Figma variable](figma-variable.md): Figma's own stored value. It is a way to use a token in Figma and not the token itself, so check what arrives in the code
+* [Mode](design-systems/mode.md): one of the sets of values you can switch between in Figma, such as light and dark. The names stay the same, as they do for tokens in a theme
+* [Style](design-systems/style.md): can hold several values at once in Figma, such as text settings or a shadow. A single variable holds only one value at a time
+
+</details>
+
+<details>
+
+<summary>To turn tokens into code: what changes on the way? (6)</summary>
+
+* [Component](component.md): a part you reuse, such as a button. When its code uses tokens, a new value can reach it and nobody has to edit the button
+* [CSS](../programming-terms/css.md): the code that styles web pages. When a CSS rule uses the token's name, a new value can reach the page after somebody makes the CSS again and publishes the site
+* [Handoff](design-systems/handoff.md): when a design goes to the people who build it. A shared token name saves them from measuring a picture or copying a colour code
+* [Platform](design-systems/platform.md): an environment that apps are built for, such as Android or iOS. Each one can need the same token in its own kind of code
+* [Style Dictionary](design-tokens/style-dictionary.md): a tool engineers use to turn tokens into code for each platform. It can change a token's name on the way, so ask to see one token at both ends
+* [Token flattening](design-tokens/token-flattening.md): joins a token's groups and name into one long name for code. Two names that differ only by a hyphen can end up the same
+
+</details>
+
+<details>
+
+<summary>To settle or change a decision: who is right, what breaks, and why was it made? (4)</summary>
+
+* [Architecture decision record](architecture-decision-record.md): a note of a decision and its reasons. A token holds what was decided, and not the full reasoning
+* [Breaking change](breaking-change.md): an update that makes an engineer change the code by hand. Renaming a token is often one, and teams differ on whether a new value counts
+* [Deprecation](design-systems/deprecation.md): marks an old token as no longer recommended while it still works, so people have time to move to the new one
+* [Source of truth](source-of-truth.md): the place a team trusts for the current answer. When the design file and the code show different values, it tells you which one to follow
+
+</details>
+
+<details>
+
+<summary>Backlinks: 104 pages that link to Design token</summary>
+
+**Design tokens (26):** [Alias token](design-tokens/alias-token.md) · [Casing](design-tokens/casing.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Controlled vocabulary](design-tokens/controlled-vocabulary.md) · [Decision token](design-tokens/decision-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Elevation](design-tokens/elevation.md) · [Naming convention](design-tokens/naming-convention.md) · [Naming pattern](design-tokens/naming-pattern.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Separator](design-tokens/separator.md) · [Spacing](design-tokens/spacing.md) · [Style Dictionary](design-tokens/style-dictionary.md) · [Syntax](design-tokens/syntax.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token flattening](design-tokens/token-flattening.md) · [Token group](design-tokens/token-group.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token type](design-tokens/token-type.md) · [Token value](design-tokens/token-value.md) · [White-label](design-tokens/white-label.md)
+
+**Writing systems & script terms (31):** [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../language-terms/writing-systems-and-scripts/han-characters.md) · [Hanging baseline](../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../language-terms/writing-systems-and-scripts/shirorekha.md) · [Syloti Nagri script](../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Language & linguistic terms (2):** [Dialect](../language-terms/linguistics/dialect.md) · [Language](../language-terms/linguistics/language.md)
+
+**Typography (10):** [Figure styles](typography/figure-styles.md) · [Kerning](typography/kerning.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Measure](typography/measure.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
+
+**Design systems (19):** [Architecture decision record](architecture-decision-record.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Component anatomy](design-systems/component-anatomy.md) · [Component library](design-systems/component-library.md) · [Deprecation](design-systems/deprecation.md) · [Design element](design-systems/design-element.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Figma variable](figma-variable.md) · [Handoff](design-systems/handoff.md) · [Mode](design-systems/mode.md) · [Platform](design-systems/platform.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Theme](theme.md) · [Wrapper](design-systems/wrapper.md)
+
+**Systems thinking (3):** [Relationship](systems-thinking/relationship.md) · [Scaling](systems-thinking/scaling.md) · [System](systems-thinking/system.md)
+
+**Programming Terms (1):** [CSS](../programming-terms/css.md)
+
+**Font terms (7):** [Faux bold](../programming-terms/fonts/faux-bold.md) · [Faux italic](../programming-terms/fonts/faux-italic.md) · [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [OpenType features](../programming-terms/fonts/opentype-features.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
+
+**Internationalization & localization terms (3):** [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md)
+
+**Text shaping & layout terms (1):** [Complex text layout](../programming-terms/text-shaping-and-layout/complex-text-layout.md)
+
+**Browse by topic (1):** [Typography](../terms/typography.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/)
 * Design tools: [Guide to variables in Figma (Figma Learn)](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)
 * Resource library: [A new approach to naming design tokens (Sam Gordashko)](https://samiamdesigns.substack.com/p/a-new-approach-to-naming-design-tokens)
 
-### Sources
+## Cited sources
 
 1. "Design tokens are name and value pairings that represent small, repeatable design decisions." - Design tokens, Atlassian Design System [https://atlassian.design/foundations/tokens/design-tokens](https://atlassian.design/foundations/tokens/design-tokens)
 2. "At its simplest, a token connects a design use case to a value" - Design tokens, Adobe Spectrum [https://spectrum.adobe.com/page/design-tokens/](https://spectrum.adobe.com/page/design-tokens/)
@@ -129,5 +234,3 @@ People say "token" for short,<sup>14</sup> and "design tokens" for more than one
 11. "A plain text description explaining the token's purpose can be provided via the optional $description property." - Design Tokens Format Module 2025.10, 5.2.1 Description [https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description](https://www.designtokens.org/tr/2025.10/format/#x5-2-1-description)
 12. "Use variables and modes to implement design tokens for your design system" - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)
 13. "They describe WHAT the design decision is, but not WHY it was made." - Sam Gordashko, Design Tokens aren't enough [https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture](https://samiamdesigns.substack.com/p/design-tokens-arent-enough-architecture)
-14. "A (Design) Token is information associated with a human readable name, at minimum a name/value pair." - Design Tokens Format Module 2025.10, 3.1 (Design) Token [https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token](https://www.designtokens.org/tr/2025.10/format/#x3-1-design-token)
-15. "Variables in Figma Design store reusable values that can be applied to all kinds of design properties and prototyping actions." - Guide to variables in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)

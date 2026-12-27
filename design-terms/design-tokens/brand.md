@@ -22,7 +22,7 @@ related:
   - design-system
 child_of: theme
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -112,37 +112,102 @@ When you set up your own brands, try this.
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| Brand theme | The set of tokens that make up one brand.<sup>5</sup> |
-| Brand identity | Often used for the visual side of a brand: its colours, type and shape. |
-| Product | Some teams say they have four products and no brands. You can call it either one, as long as everyone on the team agrees. |
-| Context | The word for one option in a theming document by the [Design Tokens Community Group](design-tokens-community-group.md), a W3C community group. In one of its examples, brand is the switch, and `brandA` and `brandB` are its options.<sup>6</sup> |
+**Parent:** [Theme](../theme.md)
 
-Brand, theme and product get mixed up. A brand is one kind of theme, and a brand can have products.
+**Also called:**
 
-| Word | What it means | Example |
-| --- | --- | --- |
-| Brand | One context, and the decisions that make it unique | A company that sells plants |
-| Theme | The styling decisions for any context. A brand is one, and so is dark mode | The plant company's colours, or its dark mode |
-| Product | Something a brand offers. A brand can have several, and each can have its own look | The plant company's ordering app, its website and its stock system |
+* Brand theme: the name in [an article by Clearleft](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system), a design agency, for the set of tokens that makes one brand look unique
+* Skin: the name in [Mística](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md), the design system of Telefónica
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Alias token](alias-token.md) · [Breaking change](../breaking-change.md) · [Colour ramp](colour-ramp.md) · [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Component](../component.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design system](../design-system.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Extended collection](../design-systems/extended-collection.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Figma variable](../figma-variable.md) · [Hierarchy](hierarchy.md) · [Kerning](../typography/kerning.md) · [Mode](../design-systems/mode.md) · [Naming convention](naming-convention.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Option token](option-token.md) · [Platform](../design-systems/platform.md) · [Script (typeface)](../typography/script-typeface.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Source of truth](../source-of-truth.md) · [Spacing](spacing.md) · [Style](../design-systems/style.md) · [Style Dictionary](style-dictionary.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Typography](../../terms/typography.md) · [Variable collection](../design-systems/variable-collection.md) · [White-label](white-label.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To add a second brand: which tokens and names change, and which stay the same? (7)</summary>
+
+* [Alias token](alias-token.md): takes its value from another token. A brand's token can keep its name and take a green in place of a purple
+* [Breaking change](../breaking-change.md): an update that makes an engineer change the code by hand. Renaming a colour that is already in use, to make room for a second brand, can be one
+* [Component-specific token](component-specific-token.md): says where in a component a decision goes. Not every system needs these. The name can stay while a brand changes the value behind it
+* [Decision token](decision-token.md): named for how a value is meant to be used. It can take its colour from whichever brand is turned on, and keep its name
+* [Option token](option-token.md): a value you can choose from, such as one green. That green can stay the same while each brand chooses a different colour
+* [Token name](token-name.md): how design and code ask for a token. `signature` can be the name of the main colour in every brand, and `purple` is wrong as soon as the next brand is green
+* [Token structure](token-structure.md): how tokens are organized and named, often in tiers. When each brand's choices have a layer of their own, the tiers after it can stay the same
+
+</details>
+
+<details>
+
+<summary>To list what makes a brand different: what changes besides the main colour? (6)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): text has to be readable in every brand. White text can be easy to read on one brand's colour and hard to read on another's, so check the contrast again
+* [Colour ramp](colour-ramp.md): one colour in steps, for jobs such as backgrounds, borders and text. Check the greys too, because a new brand that still has the old greys can look like the old brand
+* [Density](density.md): how tight or roomy the spacing is. A team can make it part of the brand, or give it a separate switch that works with every brand
+* [Spacing](spacing.md): the empty space between things and inside them. All your brands may share it, because some differ only in colour and typeface
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the letters and marks. A brand's typeface covers the scripts it was drawn for, so Thai or Arabic text may need another one
+* [Typography](../../terms/typography.md): every choice about how text looks. A brand can bring a typeface and a choice of weights, such as regular and bold
+
+</details>
+
+<details>
+
+<summary>To combine a brand with dark mode or a platform: what can be on at the same time? (4)</summary>
+
+* [Design Tokens Community Group](design-tokens-community-group.md): writes a shared format for token files. In its document about theming, a brand and a dark theme can both set one colour, and the one applied last wins
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as dark mode. A brand's green can be a different green in dark mode
+* [Platform](../design-systems/platform.md): an environment that apps are built for, such as Android or iOS. The brand colour can be the same on all of them while the colour for "something went wrong" follows each phone
+* [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. When each has a switch, a team can add a brand and use it with the light and dark modes they have, with no new theme for every mix
+
+</details>
+
+<details>
+
+<summary>To look after several brands or clients: how do you avoid a copy for each one? (4)</summary>
+
+* [Component](../component.md): a part you reuse, such as a button. One button can serve every brand when it gets its look from the brand that is turned on
+* [Design system](../design-system.md): can hold one brand or many. If nobody knows which decisions belong to a brand, a team can end up looking after a button for each one
+* [Scaling](../systems-thinking/scaling.md): doing more without the same amount of extra work. Another brand costs much less when it brings new values and the components are shared
+* [White-label](white-label.md): a design system that could work for any brand, even for a client you have not met yet. A client's name in a shared component gets in the way of the next client
+
+</details>
+
+<details>
+
+<summary>To set up brands in Figma: who sees which brand? (3)</summary>
+
+* [Extended collection](../design-systems/extended-collection.md): a collection that follows a parent and changes only the values that are different. Designers who work on one brand can open only that brand's collection. It is only on some Figma plans
+* [Figma variable](../figma-variable.md): a named value in Figma. It can keep its name and hold another value for each brand, if your Figma plan has modes
+* [Variable collection](../design-systems/variable-collection.md): a group of related variables. When each brand is a mode in one collection, somebody who works on one brand still scrolls past the others
+
+</details>
+
+<details>
+
+<summary>Backlinks: 41 pages that link to Brand</summary>
+
+**Design tokens (19):** [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Naming convention](naming-convention.md) · [Option token](option-token.md) · [Spacing](spacing.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
+
+**Typography (3):** [Kerning](../typography/kerning.md) · [Legibility](../typography/legibility.md) · [Script (typeface)](../typography/script-typeface.md)
+
+**Design systems (12):** [Accessibility](../design-systems/accessibility.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](../design-systems/extended-collection.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Source of truth](../source-of-truth.md) · [Style](../design-systems/style.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
+
+**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+**Font terms (5):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Design Tokens Resolver Module 2025.10](https://www.designtokens.org/tr/2025.10/resolver/)
 * Resource library: [Designing with tokens for a flexible multi-brand design system (Clearleft)](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system)
 
-### Sources
+## Cited sources
 
 1. "Controls the color palette and identity layer applied on top of the base tokens" - Theme and mode, Dialtone (Dialpad) [https://dialtone.dialpad.com/guides/theme-and-mode/](https://dialtone.dialpad.com/guides/theme-and-mode/)
 2. "determines the look and feel used by the lib (colors, font weight, etc)." - Theme config, Mística (Telefónica) [https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md)
 3. "These properties allow you to adapt core visual decisions such as colors and logos" - Themes, Halstack (DXC Technology) [https://developer.assure.dxc.com/halstack/16/guidelines/themes/](https://developer.assure.dxc.com/halstack/16/guidelines/themes/)
 4. "There are three categories of design tokens: typography, colors, and border radii." - Theming, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/theming/](https://cloudscape.design/foundation/visual-foundation/theming/)
-5. "A set of unique tokens that make up a unique brand theme." - Designing with tokens for a flexible multi-brand design system, Clearleft [https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system](https://clearleft.com/thinking/designing-with-tokens-for-a-flexible-multi-brand-design-system)
-6. "A brand modifier has the values brandA and brandB." - Design Tokens Resolver Module 2025.10, Orthogonality [https://www.designtokens.org/tr/2025.10/resolver/#orthogonality](https://www.designtokens.org/tr/2025.10/resolver/#orthogonality)

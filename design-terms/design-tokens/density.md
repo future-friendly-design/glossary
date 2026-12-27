@@ -22,7 +22,7 @@ child_of: theme-dimension
 contrasts_with:
   - breakpoint
 status: voice-passed
-updated: 2026-12-25
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -89,26 +89,58 @@ When you plan your own, try this.
 
 ***
 
-### Also called
+## References
 
-| Name | What to know |
-| --- | --- |
-| Content density | The name in Cloudscape, a design system from Amazon Web Services. It means how much information you can see compared to the space available.<sup>7</sup> |
-| Density theme | The set of decisions for one density. |
-| Compact, cozy, classic, comfortable | Names for the options, not for density itself. Teams choose their own. Cloudscape has two, comfortable and compact.<sup>8</sup> |
+**Parent:** [Theme dimension](theme-dimension.md)
 
-Watch out for pixel density, which is a different thing. It describes a screen: how many pixels fit in the same amount of space.<sup>9</sup>
+**Also called:**
+
+* Content density: the name in [Cloudscape](https://cloudscape.design/foundation/visual-foundation/content-density/), a design system by Amazon Web Services, for how much information people can see in the space there is
 
 ### Related terms and mentions
 
-[Accessibility](../design-systems/accessibility.md) · [Brand](brand.md) · [Component](../component.md) · [Design system](../design-system.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Mode](../design-systems/mode.md) · [Spacing](spacing.md) · [Theme](../theme.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md) · [Typography](../../terms/typography.md) · [Variation](../design-systems/variation.md) · [Design tokens](./)
+<details>
 
-### Further reading
+<summary>To agree on what your density changes: is it only the space, and can people still press things? (6)</summary>
+
+* [Accessibility](../design-systems/accessibility.md): smaller spacing brings buttons closer together. WCAG 2.2 requires a target of at least 24 by 24 CSS pixels, or enough space around it, at Level AA, with a few exceptions
+* [Component](../component.md): a part you reuse, such as a button. One button can serve every density when the space inside it changes, so nobody needs to build a smaller copy
+* [Letter spacing](../typography/letter-spacing.md): the space between all the characters. A team can expect it to change with density or to stay, so ask before you build the switch
+* [Line height](../typography/line-height.md): how much space each line of text takes up. If the rows of a table get shorter, it may have to change too
+* [Spacing](spacing.md): the empty space between things and inside them. Some systems change it inside components and others between things on the screen, so say which one you mean
+* [Typography](../../terms/typography.md): every choice about how text looks. A client may say that it stays the same and still expect smaller text in a compact table
+
+</details>
+
+<details>
+
+<summary>To build it as a switch: what is it separate from? (6)</summary>
+
+* [Brand](brand.md): one kind of theme. A team can make one brand roomy and another tight, or keep density as a separate choice in every brand
+* [Breakpoint](breakpoint.md): the width at which a design changes. A breakpoint is about how much room there is, and density is about how much somebody wants to see, so people with a large screen can still want a compact table
+* [Design system](../design-system.md): if it has no plan for density, one team can build a smaller table and another a smaller button, and the two may not match
+* [Mode](../design-systems/mode.md): one of the sets of values you can switch between. Somebody can want a compact table in light mode or in dark mode, so keep the two switches apart
+* [Theme](../theme.md): the styling decisions for one context. A dense theme can give the same token a smaller value
+* [Token name](token-name.md): how design and code ask for a token. A card can ask for `density.space.md` in every density, and only the value changes
+
+</details>
+
+<details>
+
+<summary>Backlinks: 11 pages that link to Density</summary>
+
+**Design tokens (5):** [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md) · [Token name](token-name.md)
+
+**Design systems (6):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design system](../design-system.md) · [Mode](../design-systems/mode.md) · [Theme](../theme.md) · [Variation](../design-systems/variation.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Target Size (Minimum), WCAG 2.2 (W3C)](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 * Foundations: [Content density (Cloudscape Design System)](https://cloudscape.design/foundation/visual-foundation/content-density/)
 
-### Sources
+## Cited sources
 
 1. "Don't apply compact mode to individual pages or standalone components of your application, unless the component specifically offers that capability." and "It increases the visibility of large amounts of data by reducing the space between elements on the screen." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
 2. "The compact density uses smaller spacing, text presets and border radii." and "Use DensityProvider to change the density of a part of your app only" - Theme config, Mística (Telefónica) [https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md](https://github.com/Telefonica/mistica-web/blob/master/doc/theme-config.md)
@@ -116,6 +148,3 @@ Watch out for pixel density, which is a different thing. It describes a screen: 
 4. "Data table header and row heights are available in five sizes: extra small, small, medium, large, and extra large." - Data table usage, Carbon Design System (IBM) [https://carbondesignsystem.com/components/data-table/usage/](https://carbondesignsystem.com/components/data-table/usage/)
 5. "The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when: Spacing Undersized targets (those less than 24 by 24 CSS pixels) are positioned so that if a 24 CSS pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target or the circle for another undersized target" - Web Content Accessibility Guidelines (WCAG) 2.2, Success Criterion 2.5.8 Target Size (Minimum), Level AA [https://www.w3.org/TR/WCAG22/#target-size-minimum](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 6. "Compact mode can hinder readability, overwhelm, and prolong content consumption. Ensure users can always switch between comfortable and compact mode." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
-7. "Content density is defined by the ratio of information visible compared to the space available in the interface." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
-8. "Cloudscape supports two density modes: comfortable and compact." - Content density, Cloudscape Design System [https://cloudscape.design/foundation/visual-foundation/content-density/](https://cloudscape.design/foundation/visual-foundation/content-density/)
-9. "160 pixels per inch, while another device fits 480 pixels in the same space." - Support different pixel densities, Android Developers [https://developer.android.com/training/multiscreen/screendensities](https://developer.android.com/training/multiscreen/screendensities)
