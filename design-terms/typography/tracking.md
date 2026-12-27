@@ -115,7 +115,7 @@ So a value chosen for English cannot serve every language. A team decides the tr
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters stand apart, so tracking works. Advice about capitals and small text may hold only for Latin letters
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check what a script allows between its letters before you choose a style
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts, the symbols of a word are meant to touch
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): loose tracking can collide with the marks that are stacked on Thai letters, so test it with real Thai words
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): marks and tone marks sit above and below the letters, so test any tracking with real Thai words
 
 </details>
 
