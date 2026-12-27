@@ -129,10 +129,11 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 
 <details>
 
-<summary>To plan for other changes: what if the text is wider, shorter or runs the other way? (3)</summary>
+<summary>To plan for other changes: what if the text is wider, shorter or runs the other way? (4)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. A translation into Arabic changes height and direction at the same time, so test both together
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. デスクトップ has six, one fewer than "desktop", and is much wider, so do not size a box by counting them
+* [Locale](locale.md): a code for a language, and often a place, such as `en-IN`. Software uses it to format dates, numbers and prices, so these can come out longer or shorter although nobody translated a word. Test a table column or a price label with real values, formatted for each locale you support
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew. Space that you left to the right of a label for a longer translation has to be on its left
 
 </details>
