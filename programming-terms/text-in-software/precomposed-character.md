@@ -18,7 +18,7 @@ related:
   - character
 child_of: character
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,7 +42,7 @@ There are two ways to store `é`. The first is as one character of its own, with
 
 Both come out looking the same on screen, and neither is wrong. The trouble is that software comparing two pieces of text normally compares them piece by piece, so the one-character `é` (U+00E9) and the two-character `é` (U+0065 U+0301) do not match, even though a reader would say they are the same letter. When a product holds both, a search can miss a name, and a sign-up form can accept the same name twice, with no error.
 
-[Normalization](normalization.md) is what resolves it: rewrite both into the same chosen form before comparing anything.<sup>3</sup> Of Unicode's named forms, NFC (Normalization Form C) tends to prefer precomposed characters,<sup>4</sup> with some exceptions, such as the Hindi letter `क़`, which it stores as two characters.<sup>5</sup> NFD (Normalization Form D) takes them apart: `é` into a base letter and a separate [mark](../../language-terms/writing-systems-and-scripts/mark.md), and the Korean syllable `한` into its three letters.<sup>6</sup>
+[Normalization](normalization.md) is what resolves it: rewrite both into the same chosen form before comparing anything.<sup>3</sup> Of Unicode's named forms, NFC (Normalization Form C) tends to prefer precomposed characters,<sup>4</sup> with some exceptions, such as the Hindi letter `क़`, which it stores as two characters.<sup>5</sup> NFD (Normalization Form D) takes them apart: `é` into a base letter and a separate [mark](../../language-terms/writing-systems-and-scripts/mark.md), and the Korean syllable `한` into its three letters.<sup>6</sup> If the search turns what a person types into NFC, and the list of names is in NFD, an `é` in one still does not match an `é` in the other, so the people who build the search, the sign-up form and the database have to compare names in the same form.
 
 ***
 

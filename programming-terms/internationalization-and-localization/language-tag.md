@@ -19,7 +19,7 @@ related:
   - internationalization
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,7 +49,7 @@ The code is built from pieces separated by hyphens.<sup>4</sup> The first piece 
 
 ### Why it matters in design systems
 
-A person can usually tell what language a sentence is in by reading it. Software is in a weaker position, and with short text it has very little to go on: `chat` is a conversation in English and a cat in French. So a team adds a label to the text that says which language it is. On a web page the label is written into the page's code, in a setting called the `lang` attribute, and its value has to be a language tag.<sup>7</sup>
+A person can usually tell what language a sentence is in by reading it. Software is in a weaker position, and with short text it has very little to go on: `chat` is a conversation in English and a cat in French. So a team adds a label to the text that says which language it is. On a web page the label is written into the page's code, in a setting called the `lang` attribute, and its value has to be a language tag, or be left empty to say that the language is not known.<sup>7</sup>
 
 The label is not decoration. Software reads it and changes what it does with the text:
 
@@ -66,7 +66,7 @@ A language tag is often confused with a [locale](locale.md). A locale is a short
 
 ### Examples
 
-Each row below adds one piece to the tag.
+The tags below are built from one, two or three pieces.
 
 | Tag          | Pieces                   | What it says                                                                                                                                                                                                                 |
 | ------------ | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -123,7 +123,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Without a tag, a screen reader can read French aloud as if it were English. WCAG 2.2, the web accessibility standard, requires a tag for each page at Level A
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. The tag alone does not set that direction, so a developer has to set it as well
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. Chinese and Japanese share many, so without a tag software cannot tell which of the two languages a name is in
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. Chinese and Japanese share many. When a name has only shared ones, software cannot tell from them which of the two languages it is in, so give it a tag
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Readers of each expect some shared characters to be drawn differently, and the tag is how you ask for the right shapes
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Some browsers use the tag to choose one, so a wrong tag can bring shapes made for another language
 
@@ -177,7 +177,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 4. "distinguished and separated from other subtags in a tag by a hyphen" - RFC 5646: Tags for Identifying Languages, section 2.1 [https://www.rfc-editor.org/rfc/rfc5646](https://www.rfc-editor.org/rfc/rfc5646)
 5. "All language tags must begin with a primary language subtag" - Language tags in HTML and XML, W3C Internationalization [https://www.w3.org/International/articles/language-tags/](https://www.w3.org/International/articles/language-tags/)
 6. "each of which refines or narrows the range of language identified by the overall tag" - RFC 5646: Tags for Identifying Languages, section 2.1 [https://www.rfc-editor.org/rfc/rfc5646](https://www.rfc-editor.org/rfc/rfc5646)
-7. "Its value must be a valid BCP 47 language tag, or the empty string" - HTML Standard, WHATWG: The lang and xml:lang attributes [https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes](https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes)
+7. "Its value must be a valid BCP 47 language tag, or the empty string. Setting the attribute to the empty string indicates that the primary language is unknown" - HTML Standard, WHATWG: The lang and xml:lang attributes [https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes](https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes)
 8. "text in Simplified Chinese, Traditional Chinese, Japanese, and Korean languages may share the same code point for an ideographic character, but speakers of these languages expect the glyphs used to vary in small details from language to language" - Why use the language attribute?, W3C Internationalization [https://www.w3.org/International/questions/qa-lang-why](https://www.w3.org/International/questions/qa-lang-why)
 9. "some browsers automatically assign appropriate fonts according to the language of the content" - Why use the language attribute?, W3C Internationalization [https://www.w3.org/International/questions/qa-lang-why](https://www.w3.org/International/questions/qa-lang-why)
 10. "The UA must therefore only automatically hyphenate text for which the content language is known and for which it has an appropriate hyphenation resource" - CSS Text Module Level 3, W3C [https://www.w3.org/TR/css-text-3/#hyphens-property](https://www.w3.org/TR/css-text-3/#hyphens-property)

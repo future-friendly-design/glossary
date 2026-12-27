@@ -19,7 +19,7 @@ related:
   - character
 child_of: character
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-27
 contributors:
   - sam-gordashko
 further_reading:
@@ -45,6 +45,8 @@ A full-width character fills one full square cell, the same width as a typical C
 Chinese<sup>2</sup> and Japanese<sup>3</sup> text is traditionally set on a grid: each character sits in its own square cell, and the cells line up down the column and across the line. A full-width [character](character.md) fills the cell, which in typographic terms is one em, the full width of the type size; a half-width character takes about half of it.<sup>4</sup> The two names come from older East Asian encodings, where a half-width character took up one narrow column on the screen, and a full-width one took up two.<sup>5</sup> Latin letters and digits mixed into that text can be full-width or half-width. In horizontal Japanese text, letters usually keep the different widths of an ordinary font,<sup>6</sup> so the characters after them may no longer line up with the grid.
 
 [Unicode](unicode.md) includes a Halfwidth and Fullwidth Forms block (U+FF00 to U+FFEF) that holds full-width Latin letters, digits, and punctuation, plus half-width Katakana and half-width Hangul, the Korean [script](../../language-terms/writing-systems-and-scripts/script.md).<sup>7</sup> Those exist mainly so that text from older character lists, the ones that predate Unicode, could be converted into Unicode and back without losing anything.<sup>8</sup>
+
+Full-width digits also reach a form. A person who types with an [input method editor](../internationalization-and-localization/input-method-editor.md), software used to write languages such as Chinese and Japanese, may not know which width their digits have.<sup>9</sup> A phone number can then start with `０９０`, and a check that allows only `0` to `9` refuses it, as Chrome 159 did in our test (December 2026). So a developer makes the text field [component](../../design-terms/component.md) turn full-width digits into ordinary ones before the check,<sup>10</sup> and every form that uses the component can accept both.
 
 ### Example
 
@@ -72,6 +74,15 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 * Zenkaku: the Japanese word, in the same [glossary](https://www.unicode.org/glossary/#fullwidth)
 
 ### Related terms and mentions
+
+<details>
+
+<summary>To accept a number that people type: why does a form refuse the right digits? (2)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If the text field turns wide digits into ordinary ones before it checks them, each form that uses it does not have to solve this again
+* [Input method editor (IME)](../internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. The digits it gives can be wide, so test phone and card number fields with one
+
+</details>
 
 <details>
 
@@ -131,3 +142,5 @@ Treating the letters and digits in the Halfwidth and Fullwidth Forms block as th
 6. "In horizontal writing mode the basic approach is to use proportional Western fonts" - Requirements for Japanese Text Layout, W3C, section 3.2.2 [https://www.w3.org/TR/jlreq/](https://www.w3.org/TR/jlreq/)
 7. "The characters in this block consist of fullwidth forms of the ASCII block (except SPACE), certain characters of the Latin-1 Supplement, and some currency symbols. In addition, this block contains halfwidth forms of the Katakana and Hangul Compatibility Jamo characters" - The Unicode Standard, Core Specification, Chapter 18, section 18.5 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
 8. "To achieve round-trip conversion compatibility with such mixed-width encoding systems, it is necessary to encode both fullwidth and halfwidth forms of certain characters" - The Unicode Standard, Core Specification, Chapter 18, section 18.5 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
+9. "many input mechanisms, particularly in Asia, do not allow you to easily enter characters in the form used by IDNA2008. Even if they do allow the correct character form, the user might not know which form they are entering", about full-width and half-width characters in the names of websites - RFC 5895, Mapping Characters for Internationalized Domain Names in Applications (IDNA) 2008, IETF, section 2 [https://www.rfc-editor.org/rfc/rfc5895.txt](https://www.rfc-editor.org/rfc/rfc5895.txt)
+10. "as an example, "０" (FULLWIDTH DIGIT ZERO, U+FF10) would be mapped to "0" (DIGIT ZERO U+0030)" - RFC 8264, PRECIS Framework: Preparation, Enforcement, and Comparison of Internationalized Strings in Application Protocols, IETF, section 5.2.1 [https://www.rfc-editor.org/rfc/rfc8264.txt](https://www.rfc-editor.org/rfc/rfc8264.txt)
