@@ -101,7 +101,7 @@ Treating ligatures as one switch. A type guideline that says "ligatures off" is 
 * [CSS](../css.md): the code that styles web pages. Even `font-variant-ligatures: none` leaves the required ligatures in place
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): consonants with no vowel between them can merge. A rule made for English ligatures does not fit them
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): it has only a few ligatures today. One such as "fi" is a style choice, and nothing breaks without it
-* [Letter spacing](../../design-terms/typography/letter-spacing.md): a change to the space between all the letters. When it is not zero, browsers are told to leave out the optional ligatures, so "fi" comes apart on purpose
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): a change to the space between all the characters. When it is not zero, browsers are told to leave out the optional ligatures, so "fi" comes apart on purpose
 * [OpenType features](opentype-features.md): named instructions in a font. `rlig` is for required ligatures, `liga` for standard ones and `dlig` for ones that start switched off
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The script decides whether a ligature is needed or only looks nice
 

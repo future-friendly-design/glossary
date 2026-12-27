@@ -97,8 +97,8 @@ For your work, this changes the question to ask about a font. The answer to "Is 
 <summary>To find your way in the file: what can an OpenType font hold? (8)</summary>
 
 * [Font weight](font-weight.md): how thick the strokes are. Some OpenType fonts hold one weight, and others hold a whole range
-* [Glyph](glyph.md): the shape a font holds for a character. The outlines of all the glyphs in the font are stored in the file
-* [GPOS](gpos.md): the part of the file that says where glyphs go, such as a mark above or below a letter
+* [Glyph](glyph.md): the shape a font holds for a character. All the glyphs in the font are stored in the file, usually as outlines
+* [GPOS](gpos.md): the part of the file that says where glyphs go, such as a mark above or below a symbol
 * [GSUB](gsub.md): the part of the file that lists which glyphs to swap, such as several glyphs for one merged glyph
 * [OpenType features](opentype-features.md): named groups of instructions in the file, such as `liga` for standard ligatures. Design tools show some of them as switches
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The file can hold several shapes for one symbol

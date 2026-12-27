@@ -79,11 +79,10 @@ That gives you a way to tell two failures apart. Empty boxes mean that no availa
 
 <details>
 
-<summary>To find out why a word looks wrong: is it the engine or the font? (9)</summary>
+<summary>To find out why a word looks wrong: is it the engine or the font? (8)</summary>
 
 * [Font](../fonts/font.md): the file that holds the shapes and the instructions. The engine can only follow instructions that the font has, so check the font too
 * [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. Empty boxes mean that shapes are missing, and the engine cannot add them
-* [Glyph](../fonts/glyph.md): the shape a font holds for a character. The engine chooses between the glyphs in the font, and does not draw new ones
 * [GPOS](../fonts/gpos.md): the part of a font that says where glyphs go. When marks are in the wrong place, the font may lack these measurements
 * [GSUB](../fonts/gsub.md): the part of a font that lists which glyphs to swap. When Arabic letters stand apart, the font may lack these swaps
 * [Noto fonts](../fonts/noto-fonts.md): a free collection of fonts for many scripts. Try the word in the one for your script. If it comes out right, your first font is the problem
@@ -95,12 +94,13 @@ That gives you a way to tell two failures apart. Empty boxes mean that no availa
 
 <details>
 
-<summary>To test your tools: what should each one show? (6)</summary>
+<summary>To test your tools: what should each one show? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most of its letters connect. In a tool that does not shape text, all of them stand apart
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the vowel mark in कि belongs on the left. A tool that does not shape text shows it on the right
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect and change shape with their place in the word. The engine chooses the form by looking at the letters beside each one
 * [Language](../../language-terms/linguistics/language.md): test a word from each one in every tool, because different tools can use different engines
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): a change to the space between all the characters. In some tools it pulls connected letters apart, so set it to zero before you test a font or a tool
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Check that the engine puts each mark with the symbol it belongs to
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. An engine can shape one script correctly and another one wrongly
 
@@ -112,8 +112,8 @@ That gives you a way to tell two failures apart. Empty boxes mean that no availa
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. The engine reads the stored characters, and does not change them
 * [Complex text layout](complex-text-layout.md): a name for text shaping in the scripts that need the most of it. The same engine does it, so it is not another tool to look for
+* [Glyph](../fonts/glyph.md): the shape a font holds for a character. The engine chooses between the glyphs in the font, and does not draw new ones
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The engine can show the same one in different shapes
-* [Text shaping](text-shaping.md): the name of the job. The engine is the software that does it
 
 </details>
 

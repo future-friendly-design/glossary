@@ -139,7 +139,7 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 * [Brand](../../design-terms/design-tokens/brand.md): in LibreOffice, choose the brand's font for these scripts in the second font setting, or the text may use another font
 * [Design system](../../design-terms/design-system.md): list the tools your team uses, and test each script in every one
 * [Design token](../../design-terms/design-token.md): a design decision with a name. In a theme for Arabic, a token for letter spacing can have the value zero
-* [Letter spacing](../../design-terms/typography/letter-spacing.md): the space between all the letters. Keep it at zero for scripts that connect, because it can pull the letters apart
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): the space between all the characters. Keep it at zero for scripts that connect, because it can pull connected letters apart
 
 </details>
 

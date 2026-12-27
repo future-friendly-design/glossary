@@ -88,7 +88,7 @@ All of this matters when you choose a font, because the swaps come from the font
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): needs a swap for lam and alef, and others for the letters that connect, so test a word that has both
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that merge, as in Devanagari. When the font lacks the swap, they do not merge
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): consonants merge into new shapes. Test a word with a merge, because the consonants one by one can all look right
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. They are swapped for the shapes that fit their place in the word, and without the swaps they stand apart
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. They are swapped for the shapes that fit their place in the word, and without the swaps they can stand apart
 * [Ligature](ligature.md): one glyph that stands for two or more characters. It is made by a swap, and some are required and others are a style choice
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. In Devanagari, a mark that removes a vowel can lead to a swap
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Some need many swaps and others only a few, so test each script you support

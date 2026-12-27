@@ -96,7 +96,7 @@ Working out how much room text needs by counting its characters. A character lim
 * [Font subsetting](../fonts/font-subsetting.md): making a smaller copy of a font file. The cut can remove instructions for shaping, and every character still appears
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Browsers use it to choose glyphs, so without it a character can appear in the form of another language
 * [Shaping engine](shaping-engine.md): the software that does the shaping. Different tools can use different ones, so a word can be right in one tool and broken in another
-* [Tracking](../../design-terms/typography/tracking.md): extra space between letters, also called letter spacing. In some tools it pulls the connected letters of Arabic apart, so keep it at zero for scripts like Arabic
+* [Tracking](../../design-terms/typography/tracking.md): extra space between characters, also called letter spacing. In some tools it pulls the connected letters of Arabic apart, so keep it at zero for scripts like Arabic
 
 </details>
 
@@ -134,7 +134,7 @@ Working out how much room text needs by counting its characters. A character lim
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Shaping starts from the stored characters, and does not change them
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. Shaping ends with a list of glyphs, and a position for each one
-* [GPOS](../fonts/gpos.md): the part of a font that says where glyphs go, such as a mark above or below a letter
+* [GPOS](../fonts/gpos.md): the part of a font that says where glyphs go, such as a mark above or below a symbol
 * [GSUB](../fonts/gsub.md): the part of a font that lists which glyphs to swap, such as the joined forms of an Arabic letter
 * [OpenType](../fonts/opentype.md): the most widely used format for font files. It has a place for shaping instructions, and a font can still leave them out
 * [OpenType features](../fonts/opentype-features.md): named groups of the instructions in a font. The ones a script needs are applied by the software, so you may not find them in the menu of a design tool
@@ -159,7 +159,7 @@ Working out how much room text needs by counting its characters. A character lim
 
 * [Component](../../design-terms/component.md): a reusable part of an interface, such as a button. Size it with real words in the real font, because the number of characters does not tell you how wide a word is
 * [Design system](../../design-terms/design-system.md): can name a font for each script. It cannot supply the shaping, so write down in which tools a reader has checked each script
-* [Grapheme cluster](../text-in-software/grapheme-cluster.md): what a reader sees as one character. Shaping can show several stored characters as one shape, and a limit on characters can still split them
+* [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader sees as one character. Shaping can show several stored characters as one shape, and a limit on characters can still split them
 
 </details>
 
