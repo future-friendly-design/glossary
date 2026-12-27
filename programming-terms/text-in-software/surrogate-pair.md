@@ -46,7 +46,7 @@ It is a mechanism of [UTF-16](utf-16.md), a way of storing text in pieces of one
 
 Surrogate pairs are used only in UTF-16.<sup>5</sup> The same character stored as [UTF-8](utf-8.md) is simply four bytes long, with no surrogates involved.
 
-Where this reaches a [design system](../../design-terms/design-system.md) is anywhere text gets cut by index. [Truncating](../internationalization-and-localization/truncation.md) a string at "20 characters", stepping a cursor, or slicing for a preview can land between the two halves of a pair, and the visible result can be a replacement character (�), which software puts in place of text it cannot read,<sup>6</sup> in the middle of someone's content. Code that cuts only between whole [code points](code-point.md) never splits a pair. Code that cuts only between [grapheme clusters](grapheme-cluster.md) also keeps a symbol and its [marks](../../language-terms/writing-systems-and-scripts/mark.md) together, which is what a reader expects.
+Where this reaches a [design system](../../design-terms/design-system.md) is anywhere code cuts text after a fixed number of units. [Truncating](../internationalization-and-localization/truncation.md) a string at "20 characters", stepping a cursor, or slicing for a preview can land between the two halves of a pair, and the visible result can be a replacement character (�), which software puts in place of text it cannot read,<sup>6</sup> in the middle of someone's content. Code that cuts only between whole [code points](code-point.md) never splits a pair. Code that cuts only between [grapheme clusters](grapheme-cluster.md) also keeps a symbol and its [marks](../../language-terms/writing-systems-and-scripts/mark.md) together, which is what a reader expects.
 
 This is not an emoji edge case, though emoji are where teams usually meet it. The supplementary [planes](plane-bmp.md) also hold many historic [scripts](../../language-terms/writing-systems-and-scripts/script.md) and some that people use today.<sup>7</sup> In one of those, such as Adlam, every letter is a pair, so a cut after a fixed number of units can break any word.
 
@@ -64,7 +64,7 @@ This is not an emoji edge case, though emoji are where teams usually meet it. Th
 
 * [Code unit](code-unit.md): the smallest piece of storage an encoding uses, and one half of a pair. Code that cuts after a fixed number of these can stop between the two halves of an emoji
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Look for each component in it that shortens text by a count, because each of those can break an emoji
-* [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. That name or message is usually still stored correctly. Half a pair is not, so another font does not repair a `�`
+* [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. Its text is usually still stored correctly. Half a pair is not, so another font does not repair a `�`
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut "after 20 characters" in the code can fall inside a pair, so let the layout cut the text. If nothing cuts it, check the encoding
 * [Unicode](unicode.md): the standard that gives every character a number. It keeps two ranges of numbers for the halves of a pair, so software can see that half a pair is a mistake and show `�` in its place
 
