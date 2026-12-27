@@ -50,7 +50,7 @@ Counting shows how much there is to get wrong. English has two forms for a count
 
 A label such as "3 items" is therefore not a number with a fixed word after it. In Arabic that label can need six versions, one for each of the six forms in the table, and software that only knows about two will often show the wrong one.
 
-Plural forms are one kind of entry among many. CLDR also holds how many languages write dates, numbers, money and units of measurement,<sup>11</sup> and the order in which they sort a list.<sup>12</sup> This glossary covers sorting under [collation](collation.md).
+Plural forms are one kind of entry among many. CLDR also holds the way many languages write dates, numbers, money and units of measurement,<sup>11</sup> and the order in which they sort a list.<sup>12</sup> This glossary covers sorting under [collation](collation.md).
 
 CLDR is data, and data does nothing by itself. Software has to read it and apply it. One widely used piece of software that does so is [ICU](icu.md), a collection of ready-made code that developers build into their products. The pair is easy to confuse. CLDR is the record of the conventions, and ICU is software that uses the record. The usual path is a chain. An app asks the operating system to format a date, the operating system calls ICU, and ICU reads CLDR.<sup>13</sup> That is why most developers use CLDR without ever opening it.<sup>14</sup>
 

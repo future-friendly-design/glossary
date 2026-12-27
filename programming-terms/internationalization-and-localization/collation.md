@@ -59,7 +59,7 @@ Not every [script](../../language-terms/writing-systems-and-scripts/script.md) h
 
 Search follows sorting. If the rules of a language sort two symbols as the same one, a search in that language should treat them as the same one too.<sup>13</sup>
 
-The shared rulebook for all of this is the Unicode Collation Algorithm. It gives one starting order for every character, built so that it can be adjusted for each language.<sup>14</sup> It is published as Unicode Technical Standard #10, which is a specification of its own and not a part of the [Unicode Standard](../text-in-software/unicode-standard.md).<sup>15</sup> The adjustments for each language are published in [CLDR](cldr.md), a public collection of language conventions. Software chooses a set of rules from a [locale](locale.md), the code that says which language and regional conventions the reader expects. The order follows the reader and not the names: in a list of cities, a German reader expects a Swedish city in its German place too.<sup>16</sup>
+The shared rulebook for all of this is the Unicode Collation Algorithm. It gives one starting order for every character, built so that it can be adjusted for each language.<sup>14</sup> It is published as Unicode Technical Standard #10, which is a specification of its own and not a part of the [Unicode Standard](../text-in-software/unicode-standard.md).<sup>15</sup> The adjustments for many languages are published in [CLDR](cldr.md), a public collection of language conventions. Software chooses a set of rules from a [locale](locale.md), the code that says which language and regional conventions the reader expects. The order follows the reader and not the names: in a list of cities, a German reader expects a Swedish city in its German place too.<sup>16</sup>
 
 Those published rules are worth reading before you trust what you remember about a language. The standard rules for Spanish move one letter: ñ goes after n.<sup>17</sup> A second, optional set of Spanish rules, called traditional, also sorts ch after c and ll after l.<sup>18</sup> Which of the two a Spanish reader expects is a question to ask, and the answer may differ between a phone book and a product catalogue.
 
@@ -81,7 +81,7 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 
 <summary>To choose the order of a list: whose rules does it follow? (5)</summary>
 
-* [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and each language that uses an alphabet has its own
+* [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and two languages with the same alphabet can order it differently
 * [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give `ch` a place of its own
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts `ä` after `z` and German can put it with `a`, so the same names can come in another order
 * [Locale](locale.md): a code for a language and a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's
