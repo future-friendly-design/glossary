@@ -128,7 +128,7 @@ What to learn from it (Claude's proposal):
 3. **Say when to pay attention to the term,** in those two sentences or right after.
 4. **Follow one real case, and only then zoom in to the technology.** The reason comes first, and a term is explained before it is used.
 
-Not like this, from Baseline before this opening, which that page does not have yet: "At the script level of the design system, the position of symbols along its baseline is defined by the script rules". The reader meets a part before the whole.
+Not like this, from Baseline before this opening: "At the script level of the design system, the position of symbols along its baseline is defined by the script rules". The reader meets a part before the whole.
 
 Use the move, and not the words.
 
