@@ -62,11 +62,9 @@ This glossary uses abugida as the main entry. See [abugida](abugida.md) for the 
 
 <details>
 
-<summary>Backlinks: 3 pages that link to Alphasyllabary</summary>
+<summary>Backlinks: 2 pages that link to Alphasyllabary</summary>
 
 **Writing systems & script terms (2):** [Abugida](abugida.md) · [Script](script.md)
-
-**Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
 </details>
 

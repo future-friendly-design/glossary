@@ -10,7 +10,7 @@ Computers store text as numbers. [Unicode](../text-in-software/unicode.md) is th
 
 Before that text appears on a screen, software has to pick the right shapes from a font and decide where each one goes. That step is called text shaping. When a [design system](../../design-terms/design-system.md) supports multiple languages, writing systems, and scripts, the text shaping process becomes more important.
 
-For example, in English and many other languages that use a [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), text shaping looks like it does nothing: one character comes in, one [glyph](../fonts/glyph.md) goes out, placed to the right of the last one.
+For example, in English and many other languages that use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), text shaping looks like it does nothing: one character comes in, one [glyph](../fonts/glyph.md) goes out, placed to the right of the last one.
 
 For many other scripts it has much more to work out. [Symbols](../../language-terms/writing-systems-and-scripts/symbol.md) change shape depending on their neighbours, [marks](../../language-terms/writing-systems-and-scripts/mark.md) are positioned over or under a base, pairs merge into a single form, and some vowel marks appear in a different order from the one they were typed in.
 

@@ -14,8 +14,9 @@ related:
   - opentype-features
   - ligature
   - text-shaping
+child_of: opentype
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,9 +37,9 @@ tags:
 
 GSUB is the part of a font file that lists which glyphs to swap for other glyphs, and when.<sup>1</sup>
 
-GSUB is one of the tools of [text shaping](../text-shaping-and-layout/text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that does it, reads GSUB from the font.<sup>2</sup>
+GSUB is one of the parts of a font in the [OpenType](opentype.md) format, the most widely used one.<sup>2</sup> It is also one of the tools of [text shaping](../text-shaping-and-layout/text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that does it, reads GSUB from the font.<sup>3</sup>
 
-The name is short for Glyph Substitution. A [glyph](glyph.md) is one of the shapes stored in a [font](font.md), and substitution means swapping one thing for another. GSUB belongs to [OpenType](opentype.md), the most widely used font format.<sup>3</sup>
+The name is short for Glyph Substitution. A [glyph](glyph.md) is one of the shapes stored in a [font](font.md), and substitution means swapping one thing for another.
 
 ### Why it matters in design systems
 
@@ -66,24 +67,81 @@ GSUB only swaps glyphs. Two jobs that sit close to it belong somewhere else:
 
 Swapping also leaves the stored text alone. The text is still saved as the same characters, and only the glyphs shown for them change.<sup>15</sup>
 
-All of this matters when you choose a font, because every swap has to come from the font itself.<sup>16</sup> A font can have a glyph for every character of a [script](../../language-terms/writing-systems-and-scripts/script.md) and still lack the swaps that script needs, so the text appears with the wrong glyphs and Arabic letters stand apart instead of [joining](../../language-terms/writing-systems-and-scripts/joining.md). [Font coverage](font-coverage.md) explains how to test for that.
+All of this matters when you choose a font, because the swaps come from the font itself.<sup>16</sup> A font can have a glyph for every character of a [script](../../language-terms/writing-systems-and-scripts/script.md) and still lack the swaps that script needs. Then the text can appear with the wrong glyphs, and Arabic letters can stand apart instead of [joining](../../language-terms/writing-systems-and-scripts/joining.md). [Font coverage](font-coverage.md) explains how to test for that.
 
 ***
 
+## References
+
+**Parent:** [OpenType](opentype.md)
+
+**Also called:**
+
+* Glyph Substitution Table: the full name in the [OpenType specification](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Character](../text-in-software/character.md) · [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Ligature](ligature.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Matra](../../language-terms/writing-systems-and-scripts/matra.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Virama](../../language-terms/writing-systems-and-scripts/virama.md) · [Text shaping & layout terms](../text-shaping-and-layout/)
+<details>
 
-### Further reading
+<summary>To test a font: which swaps does your text need? (8)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): needs a swap for lam and alef, and others for the letters that connect, so test a word that has both
+* [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that merge, as in Devanagari. When the font lacks the swap, they do not merge
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): consonants merge into new shapes. Test a word with a merge, because the consonants one by one can all look right
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. They are swapped for the shapes that fit their place in the word, and without the swaps they stand apart
+* [Ligature](ligature.md): one glyph that stands for two or more characters. It is made by a swap, and some are required and others are a style choice
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. In Devanagari, a mark that removes a vowel can lead to a swap
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Some need many swaps and others only a few, so test each script you support
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A swap can change its shape because of the symbol beside it
+
+</details>
+
+<details>
+
+<summary>To find who does what: is it the font or the software? (7)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. The stored characters stay the same after a swap, so searching and copying still use them
+* [Font](font.md): the file that holds the shapes and the list of swaps. Each font has its own list, so a new font can change which characters appear as one shape
+* [Font coverage](font-coverage.md): the characters a font has shapes for. A font can cover every character and lack the swaps, and the page on font coverage says how to test for both
+* [Glyph](glyph.md): the shape a font holds for a character. A swap can only use glyphs that are in the same font
+* [OpenType features](opentype-features.md): named groups of instructions. A designer can switch some of the groups on or off, and the swaps in them with it
+* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that reads the list and makes the swaps. A tool without it shows the unswapped shapes
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the whole step of picking and placing shapes. The swaps are one part of it
+
+</details>
+
+<details>
+
+<summary>To fix a shape in the wrong place: is a swap the cause? (3)</summary>
+
+* [GPOS](gpos.md): the part of a font that says where glyphs go. When a glyph is the one you expect and its position is wrong, look here
+* [Matra](../../language-terms/writing-systems-and-scripts/matra.md): a vowel mark. When one is on the wrong side of its consonant, the cause is usually the software, and not a swap in the font
+* [Reordering](../text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. The software does it, and fonts are told not to try
+
+</details>
+
+<details>
+
+<summary>Backlinks: 9 pages that link to GSUB</summary>
+
+**Font terms (6):** [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Ligature](ligature.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
+
+**Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (1):** [Character](../text-in-software/character.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [GSUB: Glyph Substitution Table (Microsoft)](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
 * Foundations: [Why do I need a shaping engine? (HarfBuzz)](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
 
-### Sources
+## Cited sources
 
 1. "The Glyph Substitution (GSUB) table provides data for substitution of glyphs for appropriate rendering of scripts, such as cursively-connecting forms in Arabic script, or for advanced typographic effects, such as ligatures" - GSUB: Glyph Substitution Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gsub](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
-2. "Apply OpenType GSUB font features to get the correct glyph shape" - Developing OpenType Fonts for Devanagari Script (Microsoft), Shaping Engine [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
-3. "There are several font formats that a program might encounter, each of which has a set of standard text-shaping rules. The dominant format is OpenType" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
+2. "There are several font formats that a program might encounter, each of which has a set of standard text-shaping rules. The dominant format is OpenType" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
+3. "Apply OpenType GSUB font features to get the correct glyph shape" - Developing OpenType Fonts for Devanagari Script (Microsoft), Shaping Engine [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
 4. "In other language systems, glyph substitutes are aesthetic options for the user, such as the use of ligature glyphs in the English language" - GSUB: Glyph Substitution Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gsub](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
 5. "The Arabic character lam followed by alef will always form a ligated lam-alef form. This ligated form is a requirement of the script’s shaping" - Registered features, p-t: 'rlig', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
 6. "in the Arabic script, the glyph shape that depicts a particular character varies according to its position in a word or text string" - GSUB: Glyph Substitution Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gsub](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)

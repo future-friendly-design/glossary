@@ -188,7 +188,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Tamil script</summary>
+<summary>Backlinks: 10 pages that link to Tamil script</summary>
 
 **Writing systems & script terms (3):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md)
 
@@ -198,9 +198,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
 
-**Font terms (2):** [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
-
-**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+**Text shaping & layout terms (1):** [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md)
 
 **Text encoding & character terms (3):** [Character](../../programming-terms/text-in-software/character.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 

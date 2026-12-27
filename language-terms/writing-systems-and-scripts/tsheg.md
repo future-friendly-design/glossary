@@ -79,13 +79,11 @@ So for a [design system](../../design-terms/design-system.md), the tsheg is what
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Tsheg</summary>
+<summary>Backlinks: 7 pages that link to Tsheg</summary>
 
 **Writing systems & script terms (5):** [Brahmic scripts](brahmic-scripts.md) · [Punctuation mark](punctuation-mark.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Tibetan script](tibetan-script.md)
 
 **Design systems (1):** [Design system](../../design-terms/design-system.md)
-
-**Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
 
 **Text encoding & character terms (1):** [Segmentation](../../programming-terms/text-in-software/segmentation.md)
 

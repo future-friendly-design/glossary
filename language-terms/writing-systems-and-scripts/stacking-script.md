@@ -109,7 +109,7 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Stacking script</summary>
+<summary>Backlinks: 12 pages that link to Stacking script</summary>
 
 **Writing systems & script terms (8):** [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Text direction](text-direction.md) · [Tibetan script](tibetan-script.md) · [Tsheg](tsheg.md)
 
@@ -119,7 +119,7 @@ Because the stack is assembled rather than placed in sequence, this is a [comple
 
 **Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
 
-**Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+**Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
 </details>
 

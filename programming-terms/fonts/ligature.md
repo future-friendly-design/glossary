@@ -12,8 +12,9 @@ related:
   - gsub
   - opentype-features
   - conjunct
+child_of: glyph
 status: voice-passed
-updated: 2026-10-14
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -58,13 +59,15 @@ There are three kinds you will meet most often:
 | Standard                                       | `f` and `i` appear as one "fi" glyph                 | On            | Yes.<sup>8</sup>                                                                                            |
 | Discretionary, which means left to your choice | `c` and `t` appear as one merged "ct" glyph          | Off           | Yes. You switch it on for a special effect.<sup>9</sup>                                                     |
 
-[Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) has ligatures too. When consonants meet with no vowel between them they can merge, so the consonants क and ष become क्ष. That merged shape is called a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md), a ligature of two or more consonants.<sup>10</sup>
+[Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) has ligatures too. When consonants meet with no vowel between them they can merge, so the consonants क and ष, with a [virama](../../language-terms/writing-systems-and-scripts/virama.md) (the mark that removes a vowel) between them, become क्ष. A merged shape like this is called a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md).<sup>10</sup>
 
 It helps to keep three levels apart:
 
 * **The script** sets whether a ligature is expected. Arabic expects lam and alef to merge into one shape, in almost every style of the script.<sup>11</sup>
 * **The font** has to hold the merged glyph, and an instruction that says when to use it.<sup>12</sup>
 * **The software** that shapes the text, the shaping engine, has to follow that instruction.<sup>13</sup>
+
+So when a product adds a language written in Arabic script, choose a font that has the required ligatures, and check that each tool your team uses shows them.
 
 A ligature changes what is shown, not what is stored. The text still holds two characters, and they can be shown as two glyphs or as one.<sup>14</sup>
 
@@ -74,27 +77,80 @@ A ligature is also not the same as [joining](../../language-terms/writing-system
 
 ### Common mistake
 
-Treating ligatures as one switch. A type guideline that says "ligatures off" is usually thinking of English, where a ligature is a style choice. The same word also covers the lam and alef of Arabic, which is not a style choice at all. Write the rule by kind instead: standard and discretionary ligatures are yours to choose, and required ligatures are not yours to switch off. CSS, the code that styles web pages, already separates the two. Its strongest setting, `font-variant-ligatures: none`, leaves required ligatures in place.<sup>17</sup>
+Treating ligatures as one switch. A type guideline that says "ligatures off" is usually thinking of English, where a ligature is a style choice. The same word also covers the lam and alef of Arabic, which is not a style choice at all. Write the rule by kind instead: standard and discretionary ligatures are yours to choose, and required ligatures are not yours to switch off. [CSS](../css.md), the code that styles web pages, already separates the two. Even the setting `font-variant-ligatures: none` leaves required ligatures in place.<sup>17</sup>
 
 ### In practice
 
 * **Find the control before you write the rule.** On the web it is the CSS property `font-variant-ligatures`, where the value `common-ligatures` covers the standard kind.<sup>18</sup> In Figma, the Details tab of the Type menu lists Ligatures and Rare Ligatures under Letterforms.<sup>19</sup> Rare Ligatures is Figma's name for the discretionary kind.<sup>20</sup> Make the same choice in both places, so the design and the built product match.
 * **Expect letter spacing to remove them.** When [letter spacing](../../design-terms/typography/letter-spacing.md) is anything other than zero, the CSS rules tell browsers not to use optional ligatures, because a merged pair cannot be spaced evenly with the letters around it.<sup>21</sup> So a heading set with wide letter spacing loses its "fi" ligature, and that is the intended result. Required ligatures are kept.
-* **Test required ligatures with a real word.** Put a word that contains lam and alef into each tool and each font your team uses, and you should see the one merged glyph, لا. If you see anything else, either the font lacks the ligature or the tool is not shaping the text. Ask someone who reads the script to check, because a missing ligature is easy to overlook when you do not.
+* **Test required ligatures with a real word.** Put a word in which alef comes directly after lam, such as سلام ("salām", "peace"), into each tool and each font your team uses, and you should see the one merged glyph, لا. If you see two separate letters, the font lacks the ligature, the tool is not shaping the text, or the font is one of the few modern styles without it.<sup>22</sup> Ask someone who reads the script to check, because a missing ligature is easy to overlook when you do not.
 
 ***
 
+## References
+
+**Parent:** [Glyph](glyph.md)
+
 ### Related terms and mentions
 
-[Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Character](../text-in-software/character.md) · [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Font](font.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Glyph](glyph.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [GSUB](gsub.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Normalization](../text-in-software/normalization.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Text shaping & layout terms](../text-shaping-and-layout/)
+<details>
 
-### Further reading
+<summary>To write a rule about ligatures: may you switch them off? (7)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): lam and alef appear as one shape in almost every style, so a rule such as "ligatures off" must not touch them
+* [CSS](../css.md): the code that styles web pages. Even `font-variant-ligatures: none` leaves the required ligatures in place
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): consonants with no vowel between them can merge. A rule made for English ligatures does not fit them
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): it has only a few ligatures today. One such as "fi" is a style choice, and nothing breaks without it
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): a change to the space between all the letters. When it is not zero, browsers are told to leave out the optional ligatures, so "fi" comes apart on purpose
+* [OpenType features](opentype-features.md): named instructions in a font. `rlig` is for required ligatures, `liga` for standard ones and `dlig` for ones that start switched off
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The script decides whether a ligature is needed or only looks nice
+
+</details>
+
+<details>
+
+<summary>To find out why one is missing: is it the font or the tool? (6)</summary>
+
+* [Font](font.md): the file that holds the shapes. It needs the merged shape and an instruction for when to use it, so a new font can lose a ligature
+* [GSUB](gsub.md): the part of a font that lists which glyphs to swap. If the swap is not listed there, the font is the cause
+* [OpenType](opentype.md): the most widely used format for font files. It has a place for ligatures, and a font has only the ones its maker put in
+* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that makes the swap. If the font has a required ligature and it does not appear, try another tool
+* [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. A tool that skips it shows lam and alef as two shapes
+* [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that removes a vowel. Between two consonants of Devanagari it asks software to merge them, so check that it is in the text
+
+</details>
+
+<details>
+
+<summary>To name what you see: is it a ligature or something else? (3)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. A ligature still counts as two or more of them in the stored text
+* [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): a ligature of two or more consonants, in scripts such as Devanagari
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect and each keep a glyph of their own. In a ligature, one glyph takes the place of several
+
+</details>
+
+<details>
+
+<summary>Backlinks: 18 pages that link to Ligature</summary>
+
+**Font terms (3):** [Glyph](glyph.md) · [GSUB](gsub.md) · [OpenType features](opentype-features.md)
+
+**Writing systems & script terms (11):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
+
+**Text shaping & layout terms (2):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
+
+**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Normalization](../text-in-software/normalization.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [font-variant-ligatures (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-ligatures)
 * Design tools: [Use OpenType features (Figma Learn)](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
 * Foundations: [Unicode Glossary: Ligature](https://www.unicode.org/glossary/#ligature)
 
-### Sources
+## Cited sources
 
 1. "A glyph representing a combination of two or more characters" - Unicode Glossary: Ligature [https://www.unicode.org/glossary/#ligature](https://www.unicode.org/glossary/#ligature)
 2. "correctly shaping a text run in any script may still involve Unicode normalization, ligature substitutions, mark positioning, kerning, and applying other font features" - Script-specific shaping, HarfBuzz Manual [https://harfbuzz.github.io/script-specific-shaping.html](https://harfbuzz.github.io/script-specific-shaping.html)
@@ -117,3 +173,4 @@ Treating ligatures as one switch. A type guideline that says "ligatures off" is 
 19. The Details tab of the Type menu lists Ligatures and Rare Ligatures under Letterforms - Use OpenType features (Figma Learn) [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
 20. "(As an example, "discretionary ligatures" became "rare ligatures.")" - An ode to OpenType: Fall in love with the secret world of fonts, Figma blog (Marcin Wichary, 2019) [https://www.figma.com/blog/opentype-font-features/](https://www.figma.com/blog/opentype-font-features/)
 21. "When the effective spacing between two characters is not zero (due to either justification or a non-zero value of letter-spacing), user agents should not apply optional ligatures, i.e. those that are not defined as required for fundamentally correct glyph shaping" - CSS Text Module Level 3, W3C, Tracking: the letter-spacing property [https://www.w3.org/TR/css-text-3/#letter-spacing-property](https://www.w3.org/TR/css-text-3/#letter-spacing-property)
+22. "The lam-alef type of ligatures are extremely common in the Arabic script. These ligatures occur in almost all font designs, except for a few modern styles" - The Unicode Standard, Version 18.0, Chapter 9: Middle East-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
