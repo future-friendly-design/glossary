@@ -103,7 +103,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 
 <details>
 
-<summary>Backlinks: 44 pages that link to CLDR</summary>
+<summary>Backlinks: 42 pages that link to CLDR</summary>
 
 **Internationalization & localization terms (6):** [Collation](collation.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
 
@@ -111,7 +111,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 
 **Language & linguistic terms (10):** [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Language](../../language-terms/linguistics/language.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [SILICON](../../language-terms/linguistics/silicon.md)
 
-**Text encoding & character terms (3):** [Character](../text-in-software/character.md) · [Segmentation](../text-in-software/segmentation.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (1):** [Unicode](../text-in-software/unicode.md)
 
 </details>
 

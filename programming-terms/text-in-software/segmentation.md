@@ -17,8 +17,9 @@ related:
   - cldr
   - internationalization
   - grapheme-cluster
+child_of: internationalization
 status: voice-passed
-updated: 2026-06-18T00:00:00.000Z
+updated: 2026-12-26
 contributors:
   - sam-gordashko
 further_reading:
@@ -64,16 +65,68 @@ Splitting on whitespace to count words, truncate text, or build a search index. 
 
 ***
 
+## References
+
+**Parent:** [Internationalization (i18n)](../internationalization-and-localization/internationalization.md)
+
 ### Related terms and mentions
 
-[Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Character](character.md) · [Characters, encoding & text model](../../terms/characters-encoding.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [CLDR](../internationalization-and-localization/cldr.md) · [Design system](../../design-terms/design-system.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Grapheme cluster](grapheme-cluster.md) · [ICU](../internationalization-and-localization/icu.md) · [Input method editor (IME)](../internationalization-and-localization/input-method-editor.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Language](../../language-terms/linguistics/language.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Truncation](../internationalization-and-localization/truncation.md) · [Tsheg](../../language-terms/writing-systems-and-scripts/tsheg.md) · [Unicode](unicode.md) · [Unicode Standard](unicode-standard.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) · [Internationalization & localization terms](../internationalization-and-localization/)
+<details>
 
-### Further reading
+<summary>To find where a word ends: what if there are no spaces? (5)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Chinese and Japanese have no spaces between words, so a word count made for English is wrong there
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. In some, words are written without spaces, and software needs a dictionary to find them. It does not have one for every language, so test with real text in yours
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. One rule for finding words does not work in all of them, so test a search and a line break in each one
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. It has no spaces between words, so code that looks for spaces can take a whole phrase for one word
+* [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. It decides what shows the end of a word or a sentence, and that is not always a space or a period
+
+</details>
+
+<details>
+
+<summary>To count or cut text: which unit fits the task? (4)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. Several can make up what a reader counts as one, so do not use them as the unit for a limit
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component counts, such as words for a reading time and grapheme clusters for a limit
+* [Grapheme cluster](grapheme-cluster.md): what a reader counts as one character. Use this unit to limit or cut text, and use words for a search
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. To cut after a whole word, software has to find the end of that word first
+
+</details>
+
+<details>
+
+<summary>To build it: who has solved this already? (2)</summary>
+
+* [ICU](../internationalization-and-localization/icu.md): ready-made code for many languages. It finds words in Thai, Chinese and Japanese with a dictionary, so your developers do not have to write that
+* [Unicode](unicode.md): the standard that gives every character a number. It also has default rules for dividing text, and says that they are not enough for a script without spaces
+
+</details>
+
+<details>
+
+<summary>Backlinks: 15 pages that link to Segmentation</summary>
+
+**Text encoding & character terms (2):** [Grapheme cluster](grapheme-cluster.md) · [Unicode Standard](unicode-standard.md)
+
+**Writing systems & script terms (7):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tsheg](../../language-terms/writing-systems-and-scripts/tsheg.md)
+
+**Design systems (1):** [Design system](../../design-terms/design-system.md)
+
+**Internationalization & localization terms (3):** [ICU](../internationalization-and-localization/icu.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md) · [Truncation](../internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (1):** [Reordering](../text-shaping-and-layout/reordering.md)
+
+**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+
+</details>
+
+### Further learning
 
 * Code & specs: [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter)
 * Foundations: [UAX #29: Unicode Text Segmentation](https://unicode.org/reports/tr29/)
 
-### Sources
+## Cited sources
 
 1. "This annex describes guidelines for determining default segmentation boundaries between certain significant text elements: grapheme clusters ("user-perceived characters"), words, and sentences" - Unicode Standard Annex #29: Unicode Text Segmentation [https://unicode.org/reports/tr29/](https://unicode.org/reports/tr29/)
 2. "reliable detection of word boundaries in languages such as Thai, Lao, Chinese, or Japanese requires the use of dictionary lookup or other mechanisms, analogous to English hyphenation" - Unicode Standard Annex #29: Unicode Text Segmentation, section 2 Conformance [https://unicode.org/reports/tr29/#Conformance](https://unicode.org/reports/tr29/#Conformance)

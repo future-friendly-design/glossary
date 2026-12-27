@@ -104,15 +104,13 @@ For each of those mistakes the fix is the same: let the composition finish befor
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Input method editor (IME)</summary>
+<summary>Backlinks: 8 pages that link to Input method editor (IME)</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md)
 
 **Writing systems & script terms (5):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Syllabary](../../language-terms/writing-systems-and-scripts/syllabary.md)
 
 **Language & linguistic terms (1):** [Endangered language](../../language-terms/linguistics/endangered-language.md)
-
-**Text encoding & character terms (2):** [Character](../text-in-software/character.md) · [Segmentation](../text-in-software/segmentation.md)
 
 </details>
 

@@ -102,7 +102,7 @@ For a [design system](../../design-terms/design-system.md), this changes what co
 
 <details>
 
-<summary>Backlinks: 47 pages that link to Locale</summary>
+<summary>Backlinks: 46 pages that link to Locale</summary>
 
 **Internationalization & localization terms (7):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Language tag](language-tag.md) · [Localization (l10n)](localization.md)
 
@@ -111,8 +111,6 @@ For a [design system](../../design-terms/design-system.md), this changes what co
 **Language & linguistic terms (10):** [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639-3](../../language-terms/linguistics/iso-639-3.md) · [Language](../../language-terms/linguistics/language.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Design systems (2):** [Component](../../design-terms/component.md) · [Design system](../../design-terms/design-system.md)
-
-**Text encoding & character terms (1):** [Unicode](../text-in-software/unicode.md)
 
 </details>
 
