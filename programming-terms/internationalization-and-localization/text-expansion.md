@@ -120,7 +120,7 @@ Test all of this before real translations arrive. [Pseudolocalization](pseudoloc
 
 * [Design token](../../design-terms/design-token.md): a design decision saved under a name. Save line height in one, so that a theme can give it another value for a language that needs more height
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. A translation in another script often needs another font, and that font can need more height at the same size
-* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value chosen for Latin letters can cut off the top or bottom of a translation
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A value chosen for Latin letters can be too tight for a translation
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Arabic, Chinese and Korean text needs more height than Latin text, even when the translation is not longer
 * [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): a type of script that puts consonants above and below each other. A row with a fixed height can cut off a word that is short but tall
 * [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): used to write Tibetan and Dzongkha. Its tallest stacks need the most room, so test a row with a real word such as རྒྱུད

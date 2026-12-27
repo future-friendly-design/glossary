@@ -55,7 +55,7 @@ A locale stands for more than a language. The two readers of that date can both 
 
 In practice, software often treats a language tag and a locale as the same code.<sup>16</sup> That works, as long as you remember that there are two different questions. "What language is this text in?" is a question about the content. "How does this reader expect a date to look?" is a question about the person.
 
-The software does not invent these preferences. They are looked up in a shared public collection of each language's conventions, called [CLDR](cldr.md), which every modern operating system and browser includes.<sup>17</sup> The looking up is done by ready-made code that developers build into a product, and one widely used example is called [ICU](icu.md).<sup>18</sup>
+The software does not invent these preferences. They are looked up in a shared public collection of the conventions of many languages, called [CLDR](cldr.md), which every modern operating system and browser includes.<sup>17</sup> The looking up is done by ready-made code that developers build into a product, and one widely used example is called [ICU](icu.md).<sup>18</sup>
 
 A locale is also only a starting guess. People can usually override single items in it, choosing metric units or a different date style while keeping everything else.<sup>19</sup> And a guess made from the language a person's browser asks for can simply be wrong, so let people change it and say what they want more exactly.<sup>20</sup>
 

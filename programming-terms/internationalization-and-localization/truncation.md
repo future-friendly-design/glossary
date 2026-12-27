@@ -74,7 +74,7 @@ Cutting text to a fixed number of characters in code, such as "the first 20 char
 
 ### In practice
 
-* **Write the overflow rule into every component that holds text.** Say whether the text wraps, the box grows, or the text is truncated, and make truncation the last choice. Name the text that must never be truncated, such as error messages, because the cut part is often the meaning. Decide for each component whether its label may be.
+* **Write the overflow rule into every component that holds text.** Say whether the text wraps, the box grows, or the text is truncated, and make truncation the last choice. Name the text that must never be truncated, such as error messages, because the cut part is often the meaning. Decide for each component whether its label may be truncated.
 * **Choose the way back for each component.** A table cell or a navigation item can show its full text when it receives focus.<sup>14</sup> A truncated line inside a link, such as a headline on a card, can leave the full text to the page the link opens.<sup>15</sup>
 * **Test with fake translations.** [Pseudolocalization](pseudolocalization.md) puts a marker at the start and end of every piece of text, often a bracket, so a missing end marker shows where text was truncated.<sup>16</sup>
 

@@ -37,7 +37,7 @@ Alphabetical order is one kind of collation. It is the kind used by languages wr
 
 ### Why it matters in design systems
 
-Open a contacts screen, a country picker, or a table with a column you can sort, and the entries arrive in order. In English that order is called alphabetical, and it feels like a fact about the letters instead of a decision somebody made. It is a decision, and each [language](../../language-terms/linguistics/language.md) makes it differently: languages that share the same letters do not all agree on where those letters go.<sup>3</sup>
+Open a contacts screen, a country picker, or a table with a column you can sort, and the entries arrive in order. In English that order is called alphabetical, and it feels like a fact about the letters instead of a decision somebody made. It is a decision, and [languages](../../language-terms/linguistics/language.md) can make it differently: languages that share the same letters do not all agree on where those letters go.<sup>3</sup>
 
 Here are the same five entries, sorted three ways:
 
@@ -83,7 +83,7 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 
 * [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and each language that uses an alphabet has its own
 * [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give `ch` a place of its own
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts `ä` after `z` and German usually puts it with `a`, so the same names can come in another order
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts `ä` after `z` and German can put it with `a`, so the same names can come in another order
 * [Locale](locale.md): a code for a language and a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's
 * [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
 

@@ -48,7 +48,7 @@ A language and a place come with habits that readers there expect a product to f
 | What changes | An example |
 | ------------ | ---------- |
 | How a date is written | The date 03/04/02 is read month first in the United States, day first in most of Europe, and year first in Japan<sup>7</sup> |
-| The order of a sorted list (see [collation](collation.md)) | Swedish sorts ä as a letter of its own, after z. German usually sorts it with a<sup>8</sup> |
+| The order of a sorted list (see [collation](collation.md)) | Swedish sorts ä as a letter of its own, after z. German can sort it with a<sup>8</sup> |
 | The direction of the text | English is written left to right. Arabic and Hebrew are written right to left<sup>9</sup> |
 | How a person's name is ordered | In the Chinese name Yao Ming, the family name, Yao, comes first<sup>10</sup> |
 | Pictures and icons | An image or icon can be misread, or give offence, in another culture<sup>11</sup> |
