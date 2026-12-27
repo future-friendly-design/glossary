@@ -76,7 +76,7 @@ Retyping text to make it look right. If a mark is on the wrong side, the stored 
 
 ### In practice
 
-* **Do not shorten text by counting stored characters.** Cut the last stored character from कि and the symbol that disappears is the one on the left, not the one at the end. Software has a unit for symbols that belong together, called a [grapheme cluster](../text-in-software/grapheme-cluster.md), and splitting text into those units is called [segmentation](../text-in-software/segmentation.md). Ask for text to be cut and counted that way.
+* **Do not shorten text by counting stored characters.** Cut the last stored character from कि and the symbol that disappears is the one on the left, not the one at the end. Software has a unit for symbols that belong together, called a [grapheme cluster](../text-in-software/grapheme-cluster.md), and splitting text into those units is called [segmentation](../text-in-software/segmentation.md). Ask for text to be cut and counted that way. It does not protect every shape: the Tamil shape க்ஷ counts as two grapheme clusters, so a cut can still split it.<sup>19</sup>
 * **Test a word that reorders.** Put a real word with a left-side vowel mark, and one with a reph, into each tool your text passes through, and ask a reader of the script whether every symbol is where it belongs.
 
 ***
@@ -120,7 +120,7 @@ Retyping text to make it look right. If a mark is on the wrong side, the stored 
 <summary>To cut or count text: how do you keep a syllable together? (3)</summary>
 
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader sees as one character. Ask for text to be cut by these, so a consonant keeps its vowel mark
-* [Segmentation](../text-in-software/segmentation.md): dividing text into units, such as words. It finds the places where text can be cut safely
+* [Segmentation](../text-in-software/segmentation.md): dividing text into units, such as words. It finds the places where text can usually be cut safely
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. If you cut the last stored one from कि, the symbol on the left is the one that goes
 
 </details>
@@ -173,3 +173,4 @@ Retyping text to make it look right. If a mark is on the wrong side, the stored 
 16. "Some of the clearest examples are situations where a right-to-left script (such as Arabic or Hebrew) is mixed with a left-to-right script (such as Latin or Greek)" and "The logical start character of the Hebrew text, however, is represented by the Hebrew glyph closest to the right margin" - The Unicode Standard, Version 18.0, Chapter 2: General Structure [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 17. "This reordering is not commonly seen in non-Indic scripts and occurs independently of any bidirectional character reordering that might be required" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
 18. "Combining marks and signs that do not occur in conjunction with a valid base are considered invalid" and "a shaping engine implementation might treat an invalid mark as a separate cluster and display the stand-alone mark positioned on some default base glyph, such as a dotted circle" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
+19. "Do not break within certain combinations with Indic_Conjunct_Break (InCB)=Linker" - Unicode Standard Annex #29, Revision 49, rule GB9c [https://www.unicode.org/reports/tr29/tr29-49.html](https://www.unicode.org/reports/tr29/tr29-49.html). The list is in the Unicode data, where a script is covered if its vowel-cancelling mark is marked Linker: "094D ; InCB; Linker # Mn DEVANAGARI SIGN VIRAMA" but "0BCD ; InCB; Extend # Mn TAMIL SIGN VIRAMA" - DerivedCoreProperties, Version 18.0.0 [https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt](https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt)

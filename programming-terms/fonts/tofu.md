@@ -52,7 +52,7 @@ Each box stands for one real character. The software received the character corr
 
 The box is put there on purpose. A font keeps one special shape to show when a character is missing, which font makers call `.notdef`,<sup>4</sup> and the recommended drawing for it is an empty rectangle, or a rectangle with a question mark or an X inside.<sup>5</sup> Some software shows the character's number in its place.<sup>6</sup> A visible box is far better than the alternative. If nothing were shown, a reader would see what looks like a space and never learn that something is missing.<sup>7</sup>
 
-Tofu is the last step of a longer search. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), then the fonts on the device.<sup>8</sup> For text, a box means all of them failed. A box where an icon should be usually means that the icon font did not load.<sup>9</sup> This is why tofu is a matter of [font coverage](font-coverage.md), the set of characters a font has shapes for, and why the same page can show boxes on one device and readable text on another.
+Tofu is the last step of a longer search. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), then the fonts on the device that it can use.<sup>8</sup> For text, a box means all of them failed. A box where an icon should be usually means that the icon font did not load.<sup>9</sup> This is why tofu is a matter of [font coverage](font-coverage.md), the set of characters a font has shapes for, and why the same page can show boxes on one device and readable text on another.
 
 Tofu is often confused with a different failure that looks just as broken.
 
@@ -83,7 +83,7 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Each box stands for one that was stored correctly, so nobody has to type it again
 * [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong characters, such as `Ã©` for `é`, point to this, and empty boxes point to a font
-* [Fallback font](fallback-font.md): the next font that software tries. For text, a box means that every font in your list failed, and the fonts on the device too
+* [Fallback font](fallback-font.md): the next font that software tries. For text, a box means that software found no font it could use, in your list or on the device
 * [Font](font.md): the file that holds the shapes. The same page can show boxes on one device and text on another, because devices have different fonts
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the font you want to add, before you ship it
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. If the text used to be right, the cut may have removed its shapes

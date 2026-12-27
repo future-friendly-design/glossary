@@ -45,7 +45,7 @@ A font only has [glyphs](glyph.md) for the [characters](../text-in-software/char
 
 Look closely at a line of text that mixes two [scripts](../../language-terms/writing-systems-and-scripts/script.md), such as an English sentence with a name written in another script in the middle of it. Often the name looks a little heavier than the words around it, or a little larger, or it sits slightly higher on the line. It is being shown in a different font.
 
-This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, the browser found no font with Ethiopic glyphs on your device.
+This page may be doing it right now. The Amharic word ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). Unless the font this page uses for English also covers Ethiopic, some other font on your device is supplying those three glyphs, and it may not be a font that anyone who made this page chose. If you see three empty boxes instead, the browser found no font with Ethiopic glyphs that it could use on your device.
 
 The software goes through the text one character at a time, and for each character it works down these steps until one of them succeeds.<sup>3</sup> A character and the marks stored after it are kept together when one font has them all.<sup>4</sup>
 

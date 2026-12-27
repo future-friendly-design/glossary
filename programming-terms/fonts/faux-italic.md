@@ -72,9 +72,9 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 ### In practice
 
-* **Decide what should happen when the italic is missing.** On the web, this is set in [CSS](../css.md), the code that styles web pages, with a setting called `font-synthesis-style`. The value `none` forbids the faked slant, so the text stays upright.<sup>17</sup> The value `oblique-only` allows it when a style asks for oblique but not when it asks for italic.<sup>18</sup> With either one, text that asks for italic stays upright, so a missing italic is easier to notice.
-* **Switch the slant off by language, not for the whole product.** The setting can be applied to one language, so Latin text can still fall back on the faked slant while Arabic or Japanese text never leans. Then give those languages their own emphasis style, or the emphasis disappears.
-* **Mark the meaning, not the look.** Ask writers and developers to mark a phrase as emphasis, a title or a foreign term, and not simply as italic. A translator or a style for another script can then give each of the three its own treatment. If all three were marked only as italic, they can no longer be told apart.<sup>19</sup>
+* **Decide what should happen when the italic is missing.** On the web, this is set in [CSS](../css.md), the code that styles web pages, with a setting called `font-synthesis-style`. The value `none` forbids the faked slant.<sup>17</sup> The value `oblique-only` allows it when a style asks for oblique but not when it asks for italic.<sup>18</sup> With either one, text that asks for italic stays upright unless the font family has a drawn oblique,<sup>19</sup> so a missing italic is easier to notice.
+* **Switch the slant off by language, not for the whole product.** The setting can be applied to one language, so Latin text can still fall back on the faked slant while Arabic or Japanese text never gets it. Then give those languages their own emphasis style, or the emphasis disappears.
+* **Mark the meaning, not the look.** Ask writers and developers to mark a phrase as emphasis, a title or a foreign term, and not simply as italic. A translator or a style for another script can then give each of the three its own treatment. If all three were marked only as italic, they can no longer be told apart.<sup>20</sup>
 
 ***
 
@@ -118,7 +118,7 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 <summary>To set a rule for the system: what should happen when there is no italic? (4)</summary>
 
-* [CSS](../css.md): the code that styles web pages. `font-synthesis-style: none` keeps text upright when there is no italic, and you can set it for one language only
+* [CSS](../css.md): the code that styles web pages. `font-synthesis-style: none` keeps text upright when there is no italic and no drawn oblique, and you can set it for one language only
 * [Design system](../../design-terms/design-system.md): where you switch faux italic off, decide on another way to show emphasis, or the emphasis is lost
 * [Design token](../../design-terms/design-token.md): a design decision with a name. One named emphasis can keep its name, and have another value for each script
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Mark the meaning in the text, and not only the slant, so each language can show it in its own way
@@ -160,4 +160,5 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 16. "Italic forms are generally cursive in nature while oblique faces are typically sloped versions of the regular face" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
 17. font-synthesis-style: "none Synthesis of oblique faces is not allowed" - CSS Fonts Module Level 4, W3C Working Draft, 2.8.2 Controlling synthesized oblique: The font-synthesis-style property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-style](https://www.w3.org/TR/css-fonts-4/#font-synthesis-style)
 18. font-synthesis-style: "oblique-only Synthesis of oblique faces is allowed, but they must not be used as fallback if italic is specified" - CSS Fonts Module Level 4, W3C Working Draft, 2.8.2 Controlling synthesized oblique: The font-synthesis-style property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-style](https://www.w3.org/TR/css-fonts-4/#font-synthesis-style)
-19. "If, however, you had used i without distinguishing the different semantics, you’d have to hunt through every page for relevant i tags and change them individually" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
+19. "If no match is found, oblique values greater than or equal to 11deg are checked" (when a style asks for italic) - CSS Fonts Module Level 4, W3C Working Draft, 5.2 Matching font styles [https://www.w3.org/TR/css-fonts-4/#font-style-matching](https://www.w3.org/TR/css-fonts-4/#font-style-matching)
+20. "If, however, you had used i without distinguishing the different semantics, you’d have to hunt through every page for relevant i tags and change them individually" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
