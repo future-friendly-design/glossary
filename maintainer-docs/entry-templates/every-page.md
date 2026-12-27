@@ -47,7 +47,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 - Name the term, and start with the advice a designer needs most.
 - A row that belongs on another term's page goes there.
 - In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
-- Try the advice literally, on an odd case and in the tool it is about. A draft for Autonym gave `English (English)`. A draft about tracking said to save a share of the font size, but Figma reads a number variable for letter spacing as pixels.
+- Try the advice literally, on an odd case and in the tool it is about. A draft for Autonym gave `English (English)`.
 - "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
 - To test it, cover the page's title. Which term is it about, and which row matters most?
 
@@ -60,7 +60,7 @@ In the text, the tables and the reasons beside related terms. Where Script, Auto
 - **Name who does it only when a reader could picture the wrong one,** or miss that somebody has to do it.
 - **It never says that something is advice.** Sam: "We should never be stating something is advice." A requirement from a standard is named in its own row or sentence, with the standard and the level, as on [Language](../../language-terms/linguistics/language.md): "The accessibility standard WCAG 2.2 requires this at Level A." Naming it that way is Claude's proposal; see [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md).
 
-A writer reads what they meant, so give the changed sentences to a fresh reader, who writes down for each one who does what to which exact thing. An AI reader has to be Opus: in a small trial it caught Sam's sentence 2 of 2 times, and Sonnet 0 of 4. Have the fixes read too, because new words bring new mistakes.
+A writer reads what they meant, so give the changed sentences to a fresh reader, who writes down for each one who does what to which exact thing. An AI reader has to be Opus. Have the fixes read too, because new words bring new mistakes.
 
 ## Definition
 
@@ -115,9 +115,25 @@ On design token, design system and systems thinking pages the same model applies
 - **Not bullets with one effect in each,** because they lose the links between the parts.
 - **`#### Examples`** at the end of the section, usually only when a second case changes the answer. On Script, Serbian keeps the layout and Punjabi changes it.
 
+### Open with the whole, then go in
+
+Sam approved this opening for Baseline on 2026-12-27. The first sentence is hers, tidied, and the second is Claude's:
+
+> If we zoom out to look at the entire design system, the baseline is a part of the typography and text rendering part of the system for horizontal text that runs left-to-right (LTR) or right-to-left (RTL). It helps decide whether a label looks right in a button, and whether it still does in another language.
+
+What to learn from it (Claude's proposal):
+
+1. **Zoom out.** Say early which part of the design system the term belongs to.
+2. **Say what it helps a team decide,** on something they know, such as a button.
+3. **Follow one real case, and only then zoom in to the technology.** The reason comes first, and a term is explained before it is used.
+
+Not like this, from an older version of Baseline: "At the script level of the design system, the position of symbols along its baseline is defined by the script rules". The reader meets a part before the whole.
+
+Use the move, and not the words.
+
 ### Write it
 
-- **Open in the page's own words.** Say when to pay attention to the term, and usually what it is, in a few words. Start from something that a person who is not a specialist knows or can see, or zoom out to the system. Read the openings of several pages side by side, so that they do not all say "X connects A to B". An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
+- **Open in the page's own words.** Start from something that a person who is not a specialist knows or can see, or from the whole system. Say when to pay attention to the term, and usually what it is, in a few words. Read the openings of several pages side by side. If they all say "If we zoom out", or "X connects A to B", they read as copies. An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
 - **Be specific:** Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
   - Does a page or a source say that the first leads to the second? A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
@@ -131,13 +147,12 @@ On design token, design system and systems thinking pages the same model applies
 
 ### Test it
 
-Give a fresh reader this section alone, without the page's title, and ask for the three things in the list at the top, with the words each came from. For a term about words, ask who could misunderstand it and what then goes wrong.
+Give a fresh reader this section alone, without the page's title, and ask for the three things in the list at the top, with the words each came from. Ask too, after the first two sentences: where in a design system does this belong, and what does it help decide? For a term about words, ask who could misunderstand it and what then goes wrong.
 
 ## Example
 
 An example is on almost every page, most often in the Definition.
 A section of its own is for a few examples that build on each other, or for one that needs more room. Examples of how a change travels go [inside "Why it matters"](#choose-the-form).
-Leave the section out when the points or a table already show the case.
 
 A page about something people can see in a script has to show it, not only describe it.
 Copy the sample from a page that already has it, or from the source you cite. Never type it from memory.
@@ -162,7 +177,6 @@ Cut before you add, and never add words to reach a number. Sam, about a draft of
 
 `depth` in the frontmatter says how much a page holds.
 A page with a Common mistake is `deep`, and a page without one is `core`, apart from [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md).
-A `core` page is complete. Do not add sections only to make a page `deep`.
 
 ## References
 
@@ -213,7 +227,7 @@ The page to copy is [Line height](../../design-terms/typography/line-height.md).
 
 ### Parent
 
-The term in `child_of`, linked, by the `term` in that page's frontmatter. Leave the line out when the page has no `child_of`.
+The term in `child_of`, linked, by the `term` in that page's frontmatter.
 
 ### Also called
 
@@ -221,10 +235,10 @@ The term in `child_of`, linked, by the `term` in that page's frontmatter. Leave 
 - Say who uses the name, and explain a word the reader may not know, as "the code that styles web pages" does.
 - When a name also means something else, say so. When it has a page of its own, link that page, and list the term in a group too.
 - The link is the source, so a name needs a number only when its line claims something that the linked page does not show.
-- Do not repeat the title. Leave the whole part out when the term has no other name.
+- Do not repeat the title.
 - When another common name helps somebody understand the term, it can be in the Definition as well, as leading is on Line height (proposed).
 
-The names a reader might search for are in `aliases`. GitBook's search does not read that field, so a script copies them to `keywords`: `python3 scripts/keywords.py PAGE`. Edit `aliases`, and never `keywords`. The script leaves out a name that has an entry of its own; see [record 0022](../../adr-decisions/0022-other-names-are-shown-on-the-page.md).
+Names to search for go in `aliases`, and a script copies them to `keywords`; see [record 0022](../../adr-decisions/0022-other-names-are-shown-on-the-page.md).
 
 ### Related terms and mentions
 
@@ -232,7 +246,7 @@ This is the full map of the term: every term the page links, tables included, ap
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
 - **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. With many terms, add a group before one passes eight. Do not make a group for one leftover term if it fits another.
-- **There is no limit on the number of groups,** and each one has to help a reader. This is Claude's reading of Sam's words about the 13 on Language: "13 groups closed isn't too many if they are genuinely helpful." (2026-12-26)
+- **There is no limit on the number of groups,** and each one has to help a reader ([record 0037](../../adr-decisions/0037-the-references-part-of-a-page.md)).
 - **A term that the page links only to explain a word** goes in a group too, with how it is connected as its reason.
 - **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). That name is the `term` in the other page's frontmatter, which can differ from its heading. The groups keep the order you give them: put what a reader needs first at the top.
 - **A term is in one group,** the one it fits best.
@@ -247,7 +261,6 @@ For agents these lines are, in Sam's words, "all the little gotchas along the wa
 1. Open the term's page. Read its Definition and every sentence that mentions your term. Write the reason from those, and never from memory. When that page says nothing about your term, use the text and sources of your own page.
 2. Check it with the six questions in [How to convert a cluster, step 5](../convert-a-cluster.md#for-each-page), for a single new reason too.
 3. When a reason matters for a decision and the term's own page does not say it, that is a gap on the other page ([record 0031](../../adr-decisions/0031-each-round-maps-relationships-at-both-ends.md)). Put it in the pull request. Do not fix it there.
-4. Have a fresh reviewer compare every reason with the term's page.
 
 ### Backlinks
 
@@ -269,6 +282,6 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-26: "Every sentence" is new, because fact checks had passed sentences that were not literally true. Every "so" is checked by itself, because reviewers found more wrong links than wrong facts. Older changes are in records 0036 to 0039 |
+| Last changed | 2026-12-27: "Open with the whole, then go in" is new; see record 0038. Older changes are in records 0036 to 0039 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
-| Open | Whether "Why it matters" on Sam's own subjects keeps its form, what goes wrong without the term and what a team can do with it; see [own-subject.md](own-subject.md). "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md). Whether a page also links the landing page of its section: the References layout has the parent there, and no such link |
+| Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |

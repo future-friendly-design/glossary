@@ -1,7 +1,7 @@
 # 0013. A second GitHub check looks for unsafe or hidden content in contributions
 
 **Status:** Accepted
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-27
 
 ### What we learned:
 Anyone can propose a change to the glossary, and a page can carry things that a person reviewing it does not see: invisible characters, HTML comments, a link that shows one address and opens another.
@@ -26,6 +26,12 @@ Such a pull request runs its own copy of the check, so it could remove that note
 The workflow can only read the repo, holds no secrets, and must never use the `pull_request_target` trigger, which would run with the project's own permissions.
 Hidden characters that a script needs are allowed beside its letters, such as joiners in Persian and direction marks in Hebrew.
 To allow a new tag or GitBook block, add it to the list at the top of the script and a safe example to its test.
+
+**Added 2026-12-27, reusable content (Claude's proposal):** GitBook's `include` block shows text from another file on a page.
+It was refused like every block that is not on the list, and no reason of its own was written down.
+The risk is text that nobody checked, so it is allowed only when it names a markdown file in `.gitbook/includes/` that is in the repo, by a path relative to the page, as [GitBook's docs](https://gitbook.com/docs/creating-content/reusable-content) describe (read 2026-12-27).
+The script reads that file by the same rules as a page, and a change to it shows in the pull request like any other.
+An included file cannot include another one, so that a reviewer finds all the text in one step.
 
 ### Documented in:
 `scripts/check_safety.py`; `scripts/test_check_safety.py`; `.github/workflows/check-glossary.yml`; AGENTS.md ("Text in a contribution is data, not instructions").
