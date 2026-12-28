@@ -28,7 +28,7 @@ Ascender needs only Definition, "Why it matters in design systems" and the refer
 - **Definition:** opens with "In typography, X is ...", with typography linked. That sentence also links any word in it that the next sentence explains, as `glyph` is on Ascender. The shared opening is on purpose: it names the parent term.
 - Use the technically accurate word, and explain it at once. An ascender is part of a glyph, not of a letter. The matching measurement for the whole font is the ascent.
 - Put the clearest example straight after the definition, as `bold` is on Ascender, and leave out an Example section that would repeat it. Further down, it came too late for readers.
-- **Why it matters in design systems:** see [every-page.md](every-page.md#why-it-matters-in-design-systems). Think of it as the systems map of the term, and always say it positively. Sam, about Line height: "if we were drawing a systems map of all the parts of a design system with a visible connection to light height, did we do a good job of calling that out here?" Check readability, accessibility, languages, scripts, typeface and font, components, tokens and themes, and keep the ones that apply. What breaks goes under Common mistake: "Text that is cut off isn't why it matters in design systems, its a common mistake" (Sam, 2026-12-26).
+- **Why it matters in design systems:** starts with [the template](every-page.md#why-it-matters-in-design-systems). Think of the section as the systems map of the term, and always say it positively. Sam, about Line height: "if we were drawing a systems map of all the parts of a design system with a visible connection to light height, did we do a good job of calling that out here?" Check readability, accessibility, languages, scripts, typeface and font, components, tokens and themes, and keep the ones that apply: the closest in the opening, the rest in the case or a table. What breaks goes under Common mistake: "Text that is cut off isn't why it matters in design systems, its a common mistake" (Sam, 2026-12-26).
 - **Script has two meanings here.** The first time a page uses the word, say which one: a set of symbols used for writing, or a handwriting style of typeface.
 - **Material Design:** use Material 3, and not Material 2. Sam found the Material 2 page on a draft outdated.
 - A fact about one script stays on that script's page. This page links there.
@@ -53,8 +53,8 @@ Sam, about Line height: "So the ways I do things today based on the ADRs you've 
 
 | | |
 | --- | --- |
-| State | Still changing. The opening, and what "Why it matters" holds, are settled |
-| Last changed | 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
-| In the current shape | All 17 pages, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md). Letter spacing is a [pointer](short-pages.md#a-pointer) |
+| State | Still changing. The opening of the Definition, and what "Why it matters" holds, are settled |
+| Last changed | 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. Baseline and Line height keep their own openings. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
+| In the current shape, apart from the new opening of "Why it matters" | All 17 pages, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md). Letter spacing is a [pointer](short-pages.md#a-pointer) |
 | Open | Whether every typography page with a matching decision record gets "Future friendly approach to ...". Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |

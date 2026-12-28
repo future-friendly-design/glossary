@@ -27,7 +27,7 @@ There is no Example and no In practice. Her examples and her advice go in the ap
 ## What is particular to this kind
 
 - **Definition:** Sam's own sentence first where she has one ([record 0020](../../adr-decisions/0020-design-system-terms-start-from-sams-teaching.md)), then text that holds for any team.
-- **Why it matters in design systems:** names its own term early and explains it in the same breath. It says what goes wrong without it and what it lets a team do, with one small example. It has to hold for any team.
+- **Why it matters in design systems:** starts with [the template](every-page.md#why-it-matters-in-design-systems), and explains the term in the same breath. The case can show what goes wrong without the term and what it lets a team do. It has to hold for any team.
 - **How teams do it:** three or four published design systems side by side. Each name links to the page where the words were checked.
 - **Also called,** under References: leave it out when no other name has a source. Each name has a source. Where another team uses the same name for something else, say so.
 - **Common mistake:** it comes from what Future Friendly Design has seen first-hand in its work, so it is stated plainly. An agent's own idea of a mistake comes out, or goes to Sam as a question. It does not go in the next section, which holds only her way. Never cut one because you cannot find where it came from; ask.
@@ -40,8 +40,8 @@ There is no Example and no In practice. Her examples and her advice go in the ap
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-25: "How teams do it" and "Future friendly approach to ..." replaced Example and In practice, so that readers can tell the definition from one team's way of working |
-| Older shape | None. All 77 written entries have the approach section. The 78th page, [Pure alias](../../design-terms/design-tokens/pure-alias.md), is a placeholder. All 77 have the References layout |
+| Last changed | 2026-12-28: "Why it matters" starts with Sam's template here too, because she said that the mental model applies "across all the clusters of docs we have in the system so far"; see [record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md). 2026-12-25: "How teams do it" and "Future friendly approach to ..." replaced Example and In practice, so that readers can tell the definition from one team's way of working |
+| Older shape | The opening of "Why it matters", on every page. Otherwise none. All 77 written entries have the approach section. The 78th page, [Pure alias](../../design-terms/design-tokens/pure-alias.md), is a placeholder. All 77 have the References layout |
 | Without "How teams do it" | [Extended collection](../../design-terms/design-systems/extended-collection.md), [Relationship](../../design-terms/systems-thinking/relationship.md) and [System](../../design-terms/systems-thinking/system.md) |
-| Open | "Why it matters" follows a change through the system here too ([every-page.md](every-page.md#why-it-matters-in-design-systems)). Whether it keeps its form, what goes wrong without the term and what a team can do with it, is a question for Sam |
+| Open | Whether the case in "Why it matters" keeps showing what goes wrong without the term, or whether that goes under Common mistake, as on other pages |
 | Decided by | Claude proposed the two sections, and Sam approved them for design tokens and design systems and named the second one. Using them for systems thinking, the number of design systems and the rule for `depth` are Claude's choices |

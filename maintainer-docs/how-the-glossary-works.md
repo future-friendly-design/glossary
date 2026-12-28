@@ -94,7 +94,7 @@ Open the template before you write a page, or a brief for somebody else, and cop
 
 Templates change as the sections shape each other, so expect it.
 Add a middle section only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
-[every-page.md](entry-templates/every-page.md) has what all pages share, such as how "Why it matters in design systems" works and what the References below the line hold.
+[every-page.md](entry-templates/every-page.md) has what all pages share, such as the words that "Why it matters in design systems" starts with, and what the References below the line hold.
 
 ## A test question for each section
 
@@ -140,6 +140,7 @@ Still missing: a page that starts from "my text is cut off", an example of a lin
 
 ## Always true
 
+- **Keep it simple.** "The glossary should be simple to read and understand." A page can be right in every fact and still not be clear.
 - **Teach a beginner.** Explain each new word when it appears.
 - **No language is the default.** Say which script or direction a claim is true for.
 - **Name the level:** script, font, design tool or code.

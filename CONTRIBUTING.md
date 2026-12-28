@@ -106,9 +106,9 @@ One or two sentences. Neutral, self-contained, and quotable. The first matches `
 Then place the term among its neighbours, with links.
 
 ### Why it matters in design systems
-When to pay attention to this term, and how a change travels: what makes it matter,
-what changes next, and what changes after that. Running text, or a table when many
-parts sit side by side.
+If we zoom out to look at a design system, {topic} is part of {its larger system}, and is
+related to {one to three others}. It matters because {what changes for a person or a team}.
+Then one real case, told plainly, and what to check, if there is something.
 
 ### Example              (a single short example can go in the Definition instead)
 Concrete and specific. Briefly gloss any jargon you name.

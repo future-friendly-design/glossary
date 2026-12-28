@@ -11,7 +11,7 @@ AI drafted them from sources.
 No linguist, type designer or reader of the languages has reviewed them.
 Nothing in them is a decision, and a page still needs its own sources.
 
-[Every page, "Why it matters in design systems"](../entry-templates/every-page.md#why-it-matters-in-design-systems) says how a page uses its place on a map.
+[Every page, "Why it matters in design systems"](../entry-templates/every-page.md#why-it-matters-in-design-systems) says how a map is used to check a page. The words of a map do not go on the page.
 
 ## How to read a diagram
 
