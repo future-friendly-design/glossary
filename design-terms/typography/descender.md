@@ -46,7 +46,7 @@ The opposite of a descender is an [ascender](ascender.md), the part of a glyph t
 
 In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the lowercase letters g, j, p, q and y are the most common ones with descenders.<sup>2</sup> In italic styles, the letter f often has one too. Digits can also have descenders. In the [figure style](figure-styles.md) called oldstyle, they are usually the 3, 4, 5, 7 and 9.<sup>3</sup>
 
-In a font file, "descender" is also the name of a number, and it is written as a negative value.<sup>4</sup> It tells software how much room to leave below the baseline, and [CSS](../../programming-terms/css.md), the code that styles web pages, calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>5</sup>
+In a font file, "descender" is also the name of a number, and it is usually written as a negative value.<sup>4</sup> It tells software how much room to leave below the baseline, and [CSS](../../programming-terms/css.md), the code that styles web pages, calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>5</sup>
 
 ### Why it matters in design systems
 

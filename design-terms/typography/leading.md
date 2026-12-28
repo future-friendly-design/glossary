@@ -14,7 +14,7 @@ related:
   - baseline
   - typography
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -53,7 +53,7 @@ A brand guideline may say "16 point type with 24 point leading". For a print des
 
 So when a value arrives with the word leading, a team first asks which of the two it is. Then it saves the value as [line height](line-height.md), the name that Figma and CSS use. If the number was leading in the CSS meaning, the height that the font sets aside has to be added first. The Line height page says what changes the value later, such as a new [language](../../language-terms/linguistics/language.md) or a new [typeface](../../programming-terms/fonts/typeface.md).
 
-The whole step does not start at a baseline everywhere. Japanese typesetting has the same two ideas under its own names. The line gap is the empty space between two lines. The line feed is the whole step, usually measured between the centres of the frames that the [characters](../../programming-terms/text-in-software/character.md) sit in.<sup>8</sup> So ask the same question about a number from a Japanese guideline.
+The whole step does not start at a baseline everywhere. Japanese typesetting has two similar ideas under its own names. The line gap is the empty space between two lines. The line feed is the whole step, usually measured between the centres of the frames that the [characters](../../programming-terms/text-in-software/character.md) sit in.<sup>8</sup> So ask the same question about a number from a Japanese guideline.
 
 ### Example
 

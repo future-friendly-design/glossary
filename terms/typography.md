@@ -34,7 +34,7 @@ Typography is the work of deciding how written text looks.<sup>1</sup>
 
 The same words stay the same text however they are shown, and typography is every choice about how they appear.<sup>2</sup> Choosing a [typeface](../programming-terms/fonts/typeface.md), the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), is one of those choices, and the [font](../programming-terms/fonts/font.md) that carries it is only one part of typography.<sup>3</sup>
 
-Typography works with type, which is a set of ready-made shapes that can be used for any text. A word that somebody draws by hand for one logo or one poster is called lettering, and that is a different craft.<sup>4</sup>
+Typography works with type, which is a set of ready-made shapes that can be used again and again. A word that somebody draws by hand for one logo or one poster is called lettering, and that is a different craft.<sup>4</sup>
 
 The other terms in this section are the pieces of typography, and what it aims for:
 
@@ -70,7 +70,7 @@ Two languages that share a script can need different values too. A line height t
 
 * [Font](../programming-terms/fonts/font.md): the file that holds the shapes. A new font can change how tall the symbols are, how they are spaced and how the digits look
 * [Font weight](../programming-terms/fonts/font-weight.md): how thick the strokes are. Not every font has every weight, so check before you use one in a text style
-* [Script (typeface)](../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. It suits some brands, and it is less legible in labels and passwords
+* [Script (typeface)](../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. It suits some brands, and it is usually less legible in labels and passwords
 * [Typeface](../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Choosing one is a part of typography, and it is the part that people notice most
 
 </details>
@@ -82,7 +82,7 @@ Two languages that share a script can need different values too. A line height t
 * [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of glyphs. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
 * [Letter spacing](../design-terms/typography/letter-spacing.md): the name for tracking in Figma and CSS
-* [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It often has to change when you add a language
+* [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It may have to change when you add a language
 * [Measure](../design-terms/typography/measure.md): the length of a line. Lines that are too long make the next one hard to find
 * [Tracking](../design-terms/typography/tracking.md): a change to the space between all the characters of a text, by the same amount. In a script with connected letters, some software may pull them apart
 * [Vertical trim](../design-terms/typography/vertical-trim.md): removes the extra space above and below the text, so that a label can look centred in a button
