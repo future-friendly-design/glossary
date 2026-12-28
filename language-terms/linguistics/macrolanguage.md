@@ -99,7 +99,7 @@ First ask which language the content is in, and whether it is written or spoken.
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It replaces some codes for one language with the code of the group. For Eastern Canadian Inuktitut, `ike` becomes `iu`, so check what your software does
 * [ISO 639](iso-639.md): the standard for language codes. In the list of its three-letter set, ISO 639-3, the "Scope" column says whether a code stands for one language or for a macrolanguage
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a text. The code for one language is often better, but keep the code of the group for some, such as `zh` for Mandarin text and `ar` for Standard Arabic text
-* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place. It can start with a broad code, so check which language its data describes
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language, and often a place. It can start with a broad code, so check which language its data describes
 
 </details>
 
