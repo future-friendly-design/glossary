@@ -69,7 +69,7 @@ In a filter, the level decides which languages are shown together. But catalogue
 | Do | Don't |
 | --- | --- |
 | In your [documentation](../../design-terms/design-systems/documentation.md), write the level, the name of the scale, the source and the year together, such as "vulnerable, UNESCO endangerment scale, UNESCO Atlas, 2010". | Write "endangered" with no source, or work out a level yourself. |
-| Show the level in words as well as colour. WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires at Level A that colour is not the only cue.<sup>8</sup> | Use a scale from green to red with no text. |
+| Show the level in words as well as colour. WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires at Level A, the first of its three levels, that colour is not the only cue.<sup>8</sup> | Use a scale from green to red with no text. |
 | Ask the community how it describes its own language, and use that word. | Correct a community with a level from a database. |
 
 ### Common mistake
