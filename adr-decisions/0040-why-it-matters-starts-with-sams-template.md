@@ -67,6 +67,8 @@ Grade 7 is a guide. The text on Ethnologue that Sam called cryptic measured 7.8,
 A page gets the template when its section is next written or reviewed.
 When Sam gives the words for a template, they go in as she gave them, and a limit that Claude would add is a question for her (Claude's proposal, in the README of the templates).
 
+2026-12-28: [0041](0041-facts-about-the-term-are-in-the-definition.md) adds what this section leaves to the Definition.
+
 **Open:** on design token, design system and systems thinking pages, whether the case keeps showing what goes wrong without the term.
 
 ### Documented in:

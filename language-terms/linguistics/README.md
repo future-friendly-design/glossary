@@ -138,4 +138,4 @@ SILICON is an initiative at Stanford University that aims to make more languages
 
 [**UNESCO Atlas of the World's Languages in Danger**](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
-The UNESCO Atlas of the World's Languages in Danger is a reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk.
+The UNESCO Atlas of the World's Languages in Danger is an older reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk.

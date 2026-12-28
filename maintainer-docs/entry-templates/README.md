@@ -57,7 +57,7 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam app
 - [ ] Every piece of advice has been compared with Sam's own decision records, newest first, apart from the check of the facts. If one disagrees, the page does not go to her yet. A recording of a workshop shows how she explains something, and does not say what her method is.
 - [ ] No point appears twice on the page. The same connection may be on other pages too, from the side of their terms ([what may repeat](every-page.md#what-may-repeat-and-what-may-not)).
 - [ ] A fresh reader who sees only "Why it matters" says in their own words why the term matters, and then draws the map ([the test](every-page.md#test-it)).
-- [ ] "Why it matters" starts with [the template](every-page.md#why-it-matters-in-design-systems), or the page is one that keeps its own opening. Each blank is true.
+- [ ] "Why it matters" starts with [the template](every-page.md#why-it-matters-in-design-systems), or the page is one that keeps its own opening. Each blank is true. The section brings no new fact about the term, and somebody in its case uses the term.
 - [ ] A fresh reader has read every changed sentence [literally](every-page.md#every-sentence).
 - [ ] It is no longer than the page it replaces, unless she asked for more.
 - [ ] No section is there only because the template has it. Leave a section out when it would only repeat something.
