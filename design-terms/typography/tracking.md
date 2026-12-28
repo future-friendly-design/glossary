@@ -153,9 +153,9 @@ A reader can change the tracking too. WCAG 2.2, the [accessibility](../design-sy
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Tracking</summary>
+<summary>Backlinks: 10 pages that link to Tracking</summary>
 
-**Typography (5):** [Kerning](kerning.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Small caps](small-caps.md)
+**Typography (6):** [Kerning](kerning.md) · [Leading](leading.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Small caps](small-caps.md)
 
 **Writing systems & script terms (2):** [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md)
 
