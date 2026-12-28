@@ -59,7 +59,7 @@ A new language can show that the two numbers do not leave enough room. Google's 
 
 In many font files, one of the three pairs is a top and a bottom limit for Windows, and some Windows software cuts off the parts of a glyph that go past them.<sup>8</sup> If marks are cut off in one app and not in another, the font may be the cause, and a higher line height alone may not fix it.
 
-Fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), can use one pair for another job. When such a font is made for both horizontal and [vertical text](../../terms/vertical-text.md), the pair called `sTypoAscender` and `sTypoDescender` has to mark the top and the bottom of the box that each glyph is designed in.<sup>9</sup> So these two numbers do not tell you how far a symbol or a mark reaches.
+Fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), can use one pair for another job as well. When such a font is made for both horizontal and [vertical text](../../terms/vertical-text.md), the pair called `sTypoAscender` and `sTypoDescender` has to mark the top and the bottom of the box that each glyph is designed in.<sup>9</sup> So these two numbers do not tell you how far a symbol or a mark reaches.
 
 ***
 

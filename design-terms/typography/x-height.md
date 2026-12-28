@@ -48,11 +48,11 @@ A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for 
 
 ### Why it matters in design systems
 
-A [design system](../design-system.md) saves its text sizes as numbers, such as 16 pixels for body text. In a language that is written with lowercase letters, such as English, the x-height changes how big the text looks at each of those sizes, and how easily people can read a small label. When the typeface changes, the x-height can change with it, so text at the same 16 pixels can look bigger or smaller, and the team has to check every size again. Look at the x-height too when you choose a typeface for captions, labels and other small text.
+A [design system](../design-system.md) saves the text sizes in its typography as numbers, such as 16 pixels for body text. In a language that is written with lowercase letters, such as English, the x-height changes how big the text looks at each of those sizes, and how easily people can read a small label. When the typeface changes, the x-height can change with it, so text at the same 16 pixels can look bigger or smaller, and the team has to check every size again. Look at the x-height too when you choose a typeface for captions, labels and other small text.
 
 Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. A font size measures the imaginary box that each glyph is designed in, not the glyph you see.<sup>5</sup> That box is called the em square, and parts of a glyph can reach outside it.<sup>6</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>7</sup>
 
-So when the typeface changes, all the text can look bigger or smaller, although no size was changed. A team then has to check the font sizes, and may have to change them. The line height and the number of characters in a line depend on the size, so they have to be checked too.
+If a team changes a font size because of this, the line height and the number of characters in a line have to be checked too, because they depend on the size.
 
 The x-height also changes [legibility](legibility.md), how easily a reader can tell one character from another. At small sizes, the size of the lowercase letters matters more than the size of the capitals.<sup>8</sup> Taller is not always better. In text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), a very large x-height leaves less room for them above the letters.<sup>9</sup> A typeface that is easy to read in English can be harder to read in a language with many accents.
 
