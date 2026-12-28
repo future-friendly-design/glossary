@@ -51,7 +51,7 @@ A font may also include digits designed to sit with its small caps, one of its [
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), small caps are part of typography, and are related to the font files in the code and the languages you support. They matter because they let an acronym such as UNICEF sit quietly in a sentence. In full capitals, the same word stands out and can disrupt the flow of the text.<sup>11</sup> But not every font has small caps, and not every language can use them.
+If we zoom out to look at a [design system](../design-system.md), small caps are part of typography, and are related to the font files in the code and the languages you support. They matter because they let an acronym such as UNICEF blend into a sentence. In full capitals, the same word stands out and can disrupt the flow of the text.<sup>11</sup> But not every font has small caps, and not every language can use them.
 
 In a font with real small caps, their height and how dark they look are tuned to blend in with the letters beside them.<sup>12</sup> When the font has none, a browser will usually make its own by shrinking the capitals.<sup>13</sup> The strokes get thinner too, so the acronym can look lighter than the words around it. Nothing warns your team.
 

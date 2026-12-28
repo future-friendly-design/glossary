@@ -78,7 +78,7 @@ In some fonts the digits have the same width from the start.<sup>21</sup> In oth
 
 Say your price table asks for tabular figures, and the font is Open Sans. The amounts `1,111.11` and `8,000.00` are equally wide, so their digits line up. Then your team changes the font to DM Sans. The file on Google Fonts has no tabular figures, and `8,000.00` is now almost twice as wide as `1,111.11`.<sup>24</sup> The digits no longer sit under each other, so the prices are harder to compare.
 
-So check the digits each time the font changes, even when somebody only makes a smaller copy of the font file. Making such a copy is called [font subsetting](../../programming-terms/fonts/font-subsetting.md), and one widely used tool for it leaves tabular figures out unless you ask for them.<sup>25</sup> Check again when you add a language that has digits of its own. In our test of [Noto Sans Thai](../../programming-terms/fonts/noto-fonts.md), 0 and 1 were equally wide, but the Thai digit ๑ was narrower than ๐.<sup>26</sup> If the digits are not equally wide, the table needs another font.
+So check the digits each time the font changes, even when somebody only makes a smaller copy of the font file. Making such a copy is called [font subsetting](../../programming-terms/fonts/font-subsetting.md), and one widely used tool for it leaves tabular figures out unless you ask for them.<sup>25</sup> Check again when you add a language that has digits of its own. In our test of [Noto Sans Thai](../../programming-terms/fonts/noto-fonts.md), 0 and 1 were equally wide, but the Thai digit ๑ was narrower than ๐.<sup>26</sup> If the digits are not equally wide, even when you ask for tabular figures, the table needs another font.
 
 ### Examples
 

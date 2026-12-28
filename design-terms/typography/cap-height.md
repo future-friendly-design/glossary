@@ -47,7 +47,7 @@ Type designers record cap height as one of four vertical measurements of a [type
 
 If we zoom out to look at a [design system](../design-system.md), cap height is part of typography, and is related to the [components](../component.md) that put an icon beside text, such as a button. It matters because it gives your team a point to line an icon up with, so that the icon beside a heading looks level with the text.
 
-Halfway between the baseline and the top of the capitals is the middle of a letter such as H, and a team can centre an icon there. Some icon sets place an icon at a set distance from the baseline.<sup>6</sup> Say your team does this beside a heading, so that the icon is centred on the capitals. Then the typeface changes. At the same font size, the new capitals can be taller or shorter than the old ones.<sup>7</sup> The middle of the letters moves, and the icon stays, so it looks a little too low or too high.
+Halfway between the baseline and the top of the capitals is the middle of a letter such as H, and a team can centre an icon there. Some icon sets place an icon at a set distance from the baseline.<sup>6</sup> Say your team does this beside a heading, so that the icon is centred on the capitals. Then the typeface changes. At the same font size, the new capitals can be taller or shorter than the old ones.<sup>7</sup> The middle of the letters moves, and the icon does not, so the icon looks a little too low or too high.
 
 Somebody then has to move the icon by half the difference. Say a heading of 40 pixels changes from Cormorant Garamond to Lora. Its capitals get 3 pixels taller, as we measured in Chrome in December 2026, so the icon moves up by 1.5 pixels.
 
