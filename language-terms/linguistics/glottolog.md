@@ -88,7 +88,7 @@ If you are adding a language to your product, the font is only one part. For the
 
 <summary>To check a fact in another source: how many people use the language, and is it at risk? (3)</summary>
 
-* [Ethnologue](ethnologue.md): a catalogue of living languages. Go there for the number of people who use a language. The pages that are free to read give only a wide range
+* [Ethnologue](ethnologue.md): a catalogue of living languages. Go there for the number of people who use a language. Without a paid subscription, you see only a wide range
 * [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work on endangered languages. Glottolog uses it as one source for its status labels, so the two are not always separate evidence
 * [UNESCO endangerment scale](unesco-endangerment-scale.md): six named levels of risk. Glottolog uses other labels, such as "shifting", so store the name of the scale beside each label
 

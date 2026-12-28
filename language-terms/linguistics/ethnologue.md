@@ -43,7 +43,7 @@ tags:
 
 Ethnologue is a reference work, published by [SIL Global](https://global.sil.org/), that catalogues the living languages of the world.<sup>1</sup>
 
-People open it to find out where a [language](language.md) is used and how many people use it. It covers [sign languages](sign-language.md) as well as spoken ones.<sup>2</sup> It is a website and a set of books. The first edition came out in 1951, and a new one is now published every year.<sup>3</sup> On the web pages that are free to read, the number of people is only a wide range, such as 1 million to 1 billion (checked December 28, 2026).<sup>4</sup>
+People open it to find out where a [language](language.md) is used and how many people use it. It covers [sign languages](sign-language.md) as well as spoken ones.<sup>2</sup> It is a website and a set of books. The first edition came out in 1951, and a new one is now published every year.<sup>3</sup> You can read part of the website for free, and the rest needs a paid subscription. Without one, you see only a wide range for the number of people, such as 1 million to 1 billion (checked December 28, 2026).<sup>4</sup>
 
 Ethnologue is closely tied to [ISO 639-3](iso-639.md), the standard set of three-letter language codes, which SIL Global also looks after. That set started from older lists of codes, and most of the living languages added to them came from Ethnologue.<sup>5</sup>
 
@@ -53,7 +53,7 @@ SIL Global also makes free [fonts](../../programming-terms/fonts/font.md), many 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of the research behind language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people,<sup>6</sup> but the free pages give only a wide range. And the language most people speak is not always the one they read.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of the research behind language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people,<sup>6</sup> but without a paid subscription you see only a wide range. And the language most people speak is not always the one they read.
 
 Adding a language is a big choice, because it can change the words, the fonts and even the layout in the whole system. Say your team wants to add a language for people in Egypt. You open Ethnologue to see which languages are used there. It lists 21,<sup>7</sup> and Egyptian Arabic has the most people.<sup>8</sup> That looks like your answer. But Ethnologue also says that Egyptian Arabic is not known to be taught in schools,<sup>9</sup> and that Standard Arabic is used for teaching.<sup>10</sup> So people may speak one of these languages and read the other.
 
@@ -155,7 +155,7 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 1. "is the comprehensive reference work that catalogs all known living languages" - Ethnologue, SIL Global [https://www.sil.org/resources/publications/ethnologue](https://www.sil.org/resources/publications/ethnologue)
 2. "This edition of Ethnologue lists 159 living sign languages" - Methodology, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/methodology/](https://www.ethnologue.com/methodology/)
 3. "The first edition in 1951 was 10 mimeographed pages" and "Today Ethnologue is published annually in three volumes" - Ethnologue, SIL Global [https://www.sil.org/resources/publications/ethnologue](https://www.sil.org/resources/publications/ethnologue)
-4. "1M–1B people use this language" - Egyptian Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arz/](https://www.ethnologue.com/language/arz/)
+4. "1M–1B people use this language" and "Upgrade to an Essentials or Standard subscription for unlimited access to Ethnologue’s complete collection of country and language profiles" - Egyptian Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arz/](https://www.ethnologue.com/language/arz/)
 5. "The large number of living languages in the initial inventory of ISO 639-3 beyond those already included in ISO 639-2 was derived primarily from Ethnologue (15th edition)" - About ISO 639-3, SIL Global [https://iso639-3.sil.org/about](https://iso639-3.sil.org/about)
 6. "User population gives the number of people in the country who use this language" - Methodology, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/methodology/](https://www.ethnologue.com/methodology/)
 7. "Explore Egyptian Arabic and 20 other languages used in Egypt" - Egyptian Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arz/](https://www.ethnologue.com/language/arz/)
