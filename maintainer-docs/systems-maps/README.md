@@ -1,6 +1,6 @@
 # Systems maps
 
-A systems map is made of a whole cluster of terms before its pages are written, so that the pages fit together.
+A systems map is made of a whole cluster of terms before its pages are written or revised, so that the pages fit together.
 It names the parts, the lines between them, where each term stands, and which page says what.
 
 These maps are working material.

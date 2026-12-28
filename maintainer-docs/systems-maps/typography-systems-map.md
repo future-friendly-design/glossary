@@ -8,7 +8,7 @@ Short names in square brackets, such as [CSS-text], are in the [source list](#so
 "Definition" means that the step follows from the definition of the term, or from arithmetic.
 "Run" means tested on 2026-12-28, on one Mac: Chrome 159, and Firefox 162 where it says "both browsers".
 Fonts came from Google Fonts.
-The runs are described [at the end](#the-runs).
+Most runs are described [at the end](#the-runs). The others are described in the line that uses them.
 
 ## 1. The whole system
 

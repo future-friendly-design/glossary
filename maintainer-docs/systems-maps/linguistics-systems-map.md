@@ -337,6 +337,8 @@ flowchart TD
 
 - [LVE], the UNESCO paper of 2003: the address now shows a check for human visitors. Its quotes are taken from the glossary's pages, which had them checked earlier.
 - [Ethn-method] and [Ethn-pages] were read by hand in a browser on 2026-12-28, because automated reading is refused.
+- [Eakins], on multilingual.com: matched against one copy that was downloaded on 2026-12-28. The site refuses automated reading, so the quote was not checked a second time.
+- RFC 5646: not reopened, and not quoted.
 - iso.org: not opened. ISO facts come from SIL.
 - Not tested: Safari, Windows, phones, screen readers, design tools.
 - No linguist, and nobody who uses these languages, has read this map.
