@@ -16,7 +16,7 @@ related:
   - pidgin
   - language-family
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,11 +46,11 @@ The name comes from "lexicon", the word linguists use for the vocabulary of a la
 
 ### Why it matters in design systems
 
-A lexifier, the language that gave a pidgin or a creole most of its words, matters most to a [design system](../../design-terms/design-system.md) when a translation is missing, and software or a team has to choose which language to show instead. The lexifier often looks like the obvious choice, because the two languages share so many words.
+A team can meet the word "lexifier", or a description such as "an English-based creole", when it reads about a language that it plans to support. The word is background: it says which language most of the words came from, and no part of the interface changes because of it. What can go wrong is that somebody reads it as the language people will understand. Then it can lead to a wrong choice in the [design system](../../design-terms/design-system.md): which language the product shows when a translation is missing.
 
-When a product does not have a person's language, software can show another one, called a fallback. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> So one missing translation into Haitian Creole can put a page in French in front of the reader. Only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains, so many readers may not understand the French text. These two matches do not work in the other direction: a reader of French is not sent to Haitian Creole.<sup>10</sup> A team can choose another fallback when it sets up a [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place.
+That language is called a fallback. Your team can choose it when it sets up a [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, and people see the result in the text of a page, a button or a label. The lexifier often looks like the obvious choice, because the two languages share so many words. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> So one missing translation into Haitian Creole can put a page in French in front of the reader. Only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains, so many readers may not understand the French text. When the team chooses a fallback that these readers know, the text on that page changes, so more of them can understand it. CLDR's two matches do not work in the other direction: a reader of French is not sent to Haitian Creole.<sup>10</sup>
 
-The shared words also hide what is different. A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. The word "creole" is créole in French and kreyòl in Haitian Creole,<sup>11</sup> so a spelling checker set to French can mark the correct word as a mistake. A different spelling can also need different symbols or marks. Haitian Creole uses `ò`,<sup>12</sup> which French spelling does not normally use,<sup>13</sup> so a [font](../../programming-terms/fonts/font.md) that was tested only with French text has not been tested for Haitian Creole.
+The shared words also hide what is different, so a team that counts the two as one language may test only with text in the lexifier. A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. The word "creole" is créole in French and kreyòl in Haitian Creole,<sup>11</sup> so a spelling checker set to French can mark the correct word as a mistake.
 
 ### Do and don't
 
@@ -61,7 +61,7 @@ The shared words also hide what is different. A pidgin or a creole can have its 
 
 ### Common mistake
 
-Reading "French-based" as "French will do". Many creoles are described by their lexifier, as French-based or English-based, and that label can make a creole sound like a [dialect](dialect.md), a variety of that language. It describes the words and nothing else. CLDR does not always pick the lexifier either. Most words in Mauritian Creole come from French,<sup>14</sup> and CLDR, which calls the language Morisyen, gives English as its fallback.<sup>15</sup> What people can read depends on where they live and went to school, so ask them.
+Reading "French-based" as "French will do". Many creoles are described by their lexifier, as French-based or English-based, and that label can make a creole sound like a [dialect](dialect.md), a variety of that language. It describes the words and nothing else. CLDR does not always pick the lexifier either. Most words in Mauritian Creole come from French,<sup>12</sup> and CLDR, which calls the language Morisyen, gives English as its fallback.<sup>13</sup> What people can read depends on where they live and went to school, so ask them.
 
 ***
 
@@ -133,7 +133,5 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 9. "Nigerian Pidgin pcm en 20 →" - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
 10. "A → indicates that the distance is not symmetric: this is usually a fallback match." - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
 11. "Autoglossonym: kreyòl" and "French: créole haïtien" - Survey chapter: Haitian Creole, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/surveys/49](https://apics-online.info/surveys/49)
-12. "oò {on}" - Haitian Creole locale data (`ht.xml`), main exemplar characters, Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/ht.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/ht.xml)
-13. "m n oô œ p" - French locale data (`fr.xml`), main exemplar characters, which list `ô` and not `ò`, Unicode CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/fr.xml)
-14. "Mauritian, and Seychellois (lexified by French)" - Pidgin and Creole Languages, Salikoko S. Mufwene, International Encyclopedia of the Social & Behavioral Sciences, 2015 [https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf](https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf)
-15. "Morisyen English mfe en 30 →" - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
+12. "Mauritian, and Seychellois (lexified by French)" - Pidgin and Creole Languages, Salikoko S. Mufwene, International Encyclopedia of the Social & Behavioral Sciences, 2015 [https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf](https://mufwene.uchicago.edu/publications/CREOLES%20AND%20PIDGINS%20-%20IESBS%202015.pdf)
+13. "Morisyen English mfe en 30 →" - Language Matching, Unicode CLDR 48 [https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/48/supplemental/language_matching.html)
