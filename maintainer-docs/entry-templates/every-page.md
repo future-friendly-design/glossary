@@ -45,7 +45,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 
 - Say what to do first, and why second. What a tool cannot do is a reason, and never the advice itself.
 - Name the term, and start with the advice a designer needs most.
-- A row that belongs on another term's page goes there.
+- Write each row from the side of this page's term. Advice that is only about another term goes on that term's page.
 - In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
 - Try the advice literally, on an odd case and in the tool it is about. A draft for Autonym gave `English (English)`.
 - "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
@@ -81,8 +81,10 @@ Start with these words, and fill in the blanks:
 
 > If we zoom out to look at a design system, {topic} is part of {its larger system}, and is related to {one to three others}. It matters because {what changes for a person or a team}.
 
-Sam gave this template on 2026-12-28.
-Every page uses these words, because the same start in the same place helps people and agents find where a term belongs ([record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md)).
+Sam gave this template on 2026-12-28, and every page uses its words ([record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md)).
+"It matters because" is Claude's wording of her "and then describe why it matters in design systems".
+Her reason: "We are building teaching resources, its ok if the templates read as copies, that consistenty and repetition is what helps people learn."
+The same start in the same place also helps people and agents find where a term belongs.
 
 Then write:
 
@@ -124,6 +126,17 @@ Give a new reader this section alone, without the page's title. The reader:
 
 If the first answer is wrong or vague, write the section again, even when every fact in it is right.
 Then compare the drawing with the sources, or with the systems map if there is one. It shows a connection that is wrong or missing.
+
+## What may repeat, and what may not
+
+**The same connection may be on several pages,** each time from the side of that page's term, in a sentence or two, with a link to the page that has the detail.
+Line height says what a language does to it, Font says it from the font, and Dialect from the dialect.
+That is teaching, and not repetition to cut. Sam, 2026-12-28: "It also allows us to teach the same concept from multiple perspectives (systems thinking again here), you learn how working on multi-language designs systems need to consider so many different parts, like line height, which may have different requirements depending on the languages you support, and then you realize you may need different token values, or to look at a different font".
+
+**Two things are still cut:**
+
+- **The same point twice on one page.** Sam, about Language: "We already talk about multi-language before the table, why also below the table?"
+- **All the detail on every page.** Sam does not want to "bloat every term with all the information". The full explanation is on one page, and the others link to it ([record 0019](../../adr-decisions/0019-a-fact-lives-on-one-page.md)).
 
 ## Example
 
@@ -258,7 +271,7 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: "Why it matters" starts with Sam's template, and every sentence is simple; see record 0040. Older changes are in records 0036 to 0039 |
+| Last changed | 2026-12-28: "Why it matters" starts with Sam's template, and every sentence is simple, and a connection may be on several pages; see record 0040. Older changes are in records 0036 to 0039 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | New on 2026-12-28, so no page has it yet. A page gets it when its section is next written or reviewed |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |

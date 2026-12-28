@@ -55,14 +55,14 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam app
 
 - [ ] The page matches its template, the [References](every-page.md#references) included, and `python3 scripts/references.py PAGE` finds no problem, and you have decided each reminder it prints. A fresh reviewer has compared the reason beside each term with that term's page.
 - [ ] Every piece of advice has been compared with Sam's own decision records, newest first, apart from the check of the facts. If one disagrees, the page does not go to her yet. A recording of a workshop shows how she explains something, and does not say what her method is.
-- [ ] No point appears twice.
+- [ ] No point appears twice on the page. The same connection may be on other pages too, from the side of their terms ([what may repeat](every-page.md#what-may-repeat-and-what-may-not)).
 - [ ] A fresh reader who sees only "Why it matters" says in their own words why the term matters, and then draws the map ([the test](every-page.md#test-it)).
 - [ ] "Why it matters" starts with [the template](every-page.md#why-it-matters-in-design-systems), or the page is one that keeps its own opening. Each blank is true.
 - [ ] A fresh reader has read every changed sentence [literally](every-page.md#every-sentence).
 - [ ] It is no longer than the page it replaces, unless she asked for more.
 - [ ] No section is there only because the template has it. Leave a section out when it would only repeat something.
 - [ ] The pull request lists everything that came off the page, each with one of three outcomes:
-  - **Cut:** it was more than a reader needs, or another page says it. Name that page.
+  - **Cut:** it was more than a reader needs, the page said it twice, or it was detail that another page has. Name that page. That another page has the same connection is not a reason to cut it.
   - **Moved:** name the page it is on now.
   - **Waiting:** the follow-up for the page that will hold it has a row for it, with where to find the text and its sources. A file in somebody's working folder is not enough.
 

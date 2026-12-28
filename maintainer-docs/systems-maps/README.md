@@ -1,7 +1,7 @@
 # Systems maps
 
 A systems map is made of a whole cluster of terms before its pages are written or revised, so that the pages fit together.
-It names the parts, the lines between them, where each term stands, and which page says what.
+It names the parts, the lines between them, where each term stands, and which page has the detail about what.
 
 These maps are working material.
 They are in the repo and not on the site, so never list them in `SUMMARY.md`.
@@ -31,10 +31,16 @@ In the text of a diagram, `A -->|fills| B` draws an arrow from box `A` to box `B
 | [Typography](typography-systems-map.md) | 2026-12-28 | Typography and code, and where the typography terms stand among them |
 | [Fallback font](fallback-font-systems-map.md) | 2026-12-28 | One page and not a cluster: only a diagram of what brings a fallback font in, and what it changes |
 
+## Which page has the detail
+
+A map names one home page for each question. That page has the full explanation.
+The other pages may still say the connection, each from the side of its own term, in a sentence or two with a link, also where a map says only "link" or "none of it".
+[What may repeat, and what may not](../entry-templates/every-page.md#what-may-repeat-and-what-may-not) has the reason.
+
 ## How to add a map
 
 Name the file `<cluster>-systems-map.md`, and add it to the table above with its date.
-Give it the parts, the lines between them as a table and a diagram, where each term stands, a block for each term, which page says what, what no page may claim, what was not tested or not found, and the sources.
+Give it the parts, the lines between them as a table and a diagram, where each term stands, a block for each term, which page has the detail about what, what no page may claim, what was not tested or not found, and the sources.
 
 A term's block holds:
 

@@ -85,6 +85,9 @@ Running a test question before and after is proposed.
 
 **The limit:** do not "bloat every term with all the information".
 Point to the path; do not copy the page.
+A page may still say a connection that another page also has, from the side of its own term, in a sentence or two with a link.
+"It also allows us to teach the same concept from multiple perspectives".
+[What may repeat, and what may not](entry-templates/every-page.md#what-may-repeat-and-what-may-not) has the difference.
 
 ## Page shapes
 

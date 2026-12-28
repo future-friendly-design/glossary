@@ -22,14 +22,25 @@ She asked for a text that is "technically accurate down to specific details, but
 The same day she said about Ethnologue: "the language is pretty cryptic ... What even are we trying to say here?"
 And about all of it: "The glossary should be simple to read and understand."
 
+Then she gave the reason, and a second point:
+
+> We are building teaching resources, its ok if the templates read as copies, that consistenty and repetition is what helps people learn. It also allows us to teach the same concept from multiple perspectives (systems thinking again here), you learn how working on multi-language designs systems need to consider so many different parts, like line height, which may have different requirements depending on the languages you support, and then you realize you may need different token values, or to look at a different font, and then you learn yu need to think about dialects, blah blah blah
+
+So every page uses the words of the template.
+And the same connection may be on several pages, each time from the side of that page's term.
+
 **What Claude proposed:**
 
-- Every page uses these words. This is Claude's reading of "fill in the template".
 - The words "It matters because", and one to three related parts in the opening.
 - One real case, and then what to check.
 - The test: a new reader says in their own words why the term matters, and then draws the map.
 - The map of the section is for checking the connections, and its words do not go on the page.
+- How a connection is repeated: a sentence or two, with a link to the page that has the detail.
 - The list of pages that keep their own openings, because Sam wrote or approved them.
+
+**What is still cut.**
+The same point twice on one page: "We already talk about multi-language before the table, why also below the table?" (Sam, about Language, 2026-12-26).
+And all the detail on every page: she does not want to "bloat every term with all the information" ([0031](0031-each-round-maps-relationships-at-both-ends.md)).
 
 **What this replaces in [0038](0038-why-it-matters-shows-how-a-change-travels.md):**
 
@@ -45,7 +56,9 @@ So writers wrote around it, and the pages came out hard to understand, although 
 She had to give the same sentence twice.
 
 The worry behind the rule was that pages would read as copies.
-People and agents often read one page and not twenty, and a start they know helps them find where a term belongs.
+In a teaching resource that is fine, because repetition helps people learn.
+Other rules had the same worry, and could make a writer cut a connection because another page already had it.
+A reader who meets language, line height, tokens and fonts from several sides learns how they belong together.
 
 ### Implementation notes:
 The blanks can hold more than one larger system, because Sam said on 2026-12-27 that a term can belong to two parts of a system map.
@@ -57,4 +70,4 @@ When Sam gives the words for a template, they go in as she gave them, and a limi
 **Open:** on design token, design system and systems thinking pages, whether the case keeps showing what goes wrong without the term.
 
 ### Documented in:
-`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems"), and the other templates in that folder; `maintainer-docs/how-the-glossary-works.md`; `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.
+`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems" and "What may repeat, and what may not"), and the other templates in that folder; `maintainer-docs/how-the-glossary-works.md`; `maintainer-docs/systems-maps/README.md`; [0019](0019-a-fact-lives-on-one-page.md); `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.

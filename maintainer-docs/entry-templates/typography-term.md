@@ -31,7 +31,7 @@ Ascender needs only Definition, "Why it matters in design systems" and the refer
 - **Why it matters in design systems:** starts with [the template](every-page.md#why-it-matters-in-design-systems). Think of the section as the systems map of the term, and always say it positively. Sam, about Line height: "if we were drawing a systems map of all the parts of a design system with a visible connection to light height, did we do a good job of calling that out here?" Check readability, accessibility, languages, scripts, typeface and font, components, tokens and themes, and keep the ones that apply: the closest in the opening, the rest in the case or a table. What breaks goes under Common mistake: "Text that is cut off isn't why it matters in design systems, its a common mistake" (Sam, 2026-12-26).
 - **Script has two meanings here.** The first time a page uses the word, say which one: a set of symbols used for writing, or a handwriting style of typeface.
 - **Material Design:** use Material 3, and not Material 2. Sam found the Material 2 page on a draft outdated.
-- A fact about one script stays on that script's page. This page links there.
+- The detail about one script is on that script's page. This page can say in a sentence or two what the script does to its own term, and links there.
 - The page is `deep` when it has a Common mistake, and `core` when it does not.
 
 ## "Do and don't", not "In practice"
