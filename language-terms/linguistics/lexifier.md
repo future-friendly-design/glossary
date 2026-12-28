@@ -46,15 +46,15 @@ The name comes from "lexicon", the word linguists use for the vocabulary of a la
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a lexifier is part of language support, and is related to the content and to the code that chooses which language to show when a translation is missing. It matters because the lexifier can look like the obvious language to show instead, as a pidgin or a creole shares so many words with it. But people who speak the pidgin or creole may not be able to read the lexifier.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a lexifier is part of language support, and is related to the content and to the code that chooses which language to show when a translation is missing. It matters because the lexifier can look like the obvious language to show instead, because a pidgin or a creole shares so many words with it. But people who speak the pidgin or creole may not be able to read the lexifier.
 
 The language that a site shows when a translation is missing is called the fallback. Your team can choose it, with the people who will read it. If nobody chooses, the software may do it for you. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) is a shared collection of facts about languages, and many products use it. It has a list of which language to try next. For Haitian Creole, the list gives French,<sup>11</sup> its lexifier. A site that follows the list, and has no text in Haitian Creole, can show the page in French. Only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains, so many readers may not understand it.
 
 Text in the lexifier can mislead people on paper too. In Haiti, the labels on medicine are generally written in French. The linguist Michel DeGraff tells of a woman who misread a label in French. The label told her to take two `cuillères à café`, which means two teaspoons. She understood "two spoons of coffee".<sup>12</sup>
 
-The list in CLDR does not always pick the lexifier. For Mauritian Creole it gives English,<sup>13</sup> and not French. So find out which language your site shows when a translation is missing, and ask speakers whether they can read it. If they cannot, your team can set another language in the code, for the [locale](../../programming-terms/internationalization-and-localization/locale.md) of the pidgin or creole.
+The list in CLDR does not always pick the lexifier. For Mauritian Creole, which has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `mfe`, it gives English,<sup>13</sup> and not French. So find out which language your site shows when a translation is missing, and ask speakers whether they can read it. If they cannot, ask a developer to set another fallback language for the [locale](../../programming-terms/internationalization-and-localization/locale.md) of the pidgin or creole. How to do that depends on the software. In i18next, for example, which is ready-made code for translations, the setting is called `fallbackLng`.<sup>14</sup> Text in the fallback language also needs the language tag of that language, so that a screen reader can load the right pronunciation rules.<sup>15</sup>
 
-To add the pidgin or creole itself, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
+To add any language to your product, including a pidgin or a creole, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
 ### Do and don't
 
@@ -66,7 +66,7 @@ To add the pidgin or creole itself, follow the steps in [Trace a language's requ
 
 ### Common mistake
 
-Reading "French-based" as "French will do". Many creoles are described by their lexifier, as French-based<sup>14</sup> or English-based, and that label can make a creole sound like a [dialect](dialect.md), a variety of that language. The label says where most of the words come from. It does not say what people can read, so ask them.
+Reading "French-based" as "French will do". Many creoles are described by their lexifier, as French-based<sup>16</sup> or English-based, and that label can make a creole sound like a [dialect](dialect.md), a variety of that language. The label says where most of the words come from. It does not say what people can read, so ask them.
 
 ***
 
@@ -93,10 +93,11 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 
 <details>
 
-<summary>To choose what to show when a translation is missing: is the lexifier the right choice? (3)</summary>
+<summary>To choose what to show when a translation is missing: is the lexifier the right choice? (4)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It has a list of which language to try next, and that is not always the lexifier: the words of Mauritian Creole mostly come from French, and CLDR gives English
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Decide there which language people see when theirs is missing, after you have asked them
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. When a page shows text in the fallback language, give that text the tag of the fallback language, and not the tag of the pidgin or creole
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code that names a language and often a place. Your team can choose a different fallback language from the one in the shared data
 
 </details>
@@ -140,4 +141,6 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 11. "Haitian Creole French ht fr 20 →" - Language Matching, Unicode CLDR 49 [https://www.unicode.org/cldr/charts/49/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/49/supplemental/language_matching.html)
 12. "Professor Michel DeGraff, a linguist at the Massachusetts Institute of Technology" and "DeGraff recounted a story of one woman whose health was put at risk because she misread the French instructions on how to take her medicine" and "The label prescribed two cuillères à café, which she took to mean “two spoons of coffee” instead of two teaspoonfuls of the medicine" and "Documents including birth certificates, land deeds, and pharmaceutical labels are generally written in French." - A Creole Call for Localization, MultiLingual, September/October 2020 [https://multilingual.com/issues/sept-oct-2020/a-creole-call-for-localization/](https://multilingual.com/issues/sept-oct-2020/a-creole-call-for-localization/)
 13. "Morisyen English mfe en 30 →" - Language Matching, Unicode CLDR 49 [https://www.unicode.org/cldr/charts/49/supplemental/language_matching.html](https://www.unicode.org/cldr/charts/49/supplemental/language_matching.html)
-14. "Morisyen, a French-based Creole" - The Acquisition of Creole Languages: How Children Surpass their Input (excerpt), Dany Adone, Cambridge University Press [https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf](https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf)
+14. "If you cannot provide the preferred language for a user, you can specify another language as a fallback." and "fallback depending on user language" - Fallback, i18next documentation [https://www.i18next.com/principles/fallback](https://www.i18next.com/principles/fallback)
+15. "Screen readers can load the correct pronunciation rules." - Understanding Success Criterion 3.1.1: Language of Page, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html)
+16. "Morisyen, a French-based Creole" - The Acquisition of Creole Languages: How Children Surpass their Input (excerpt), Dany Adone, Cambridge University Press [https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf](https://assets.cambridge.org/97805211/99650/excerpt/9780521199650_excerpt.pdf)

@@ -44,25 +44,25 @@ For example, merchants who speak different [languages](language.md) can bargain 
 
 A pidgin can change over time. Some stay small, and others grow until people use them in almost every part of life. Linguists call those expanded pidgins.<sup>6</sup> Nigerian Pidgin, spoken in Nigeria, and Tok Pisin, spoken in Papua New Guinea, are two of them. Their grammar is complex,<sup>7</sup> and both have people who learned them as a first language.<sup>8</sup> <sup>9</sup>
 
-Linguists do not agree on where a pidgin ends and a [creole](creole.md) begins. Many say that a creole has [native speakers](l1-speakers.md), the people who learn a language from early childhood, and that a pidgin does not.<sup>10</sup> Nigerian Pidgin and Tok Pisin do not fit neatly on either side. [Glottolog](glottolog.md), a catalogue of languages, has a group for pidgins,<sup>11</sup> but it lists both of them with the languages that people learn first.<sup>12</sup> <sup>13</sup>
+Linguists do not agree on where a pidgin ends and a [creole](creole.md) begins. Many say that a creole has [native speakers](l1-speakers.md), the people who learn a language from early childhood, and that a pidgin does not.<sup>10</sup> Nigerian Pidgin and Tok Pisin do not fit neatly on either side. [Glottolog](glottolog.md), a catalogue of languages, has a group for pidgins,<sup>11</sup> but it lists both of them with the languages that people have as a first language.<sup>12</sup> <sup>13</sup>
 
-Many pidgins do not have a [standard spelling](../writing-systems-and-scripts/orthography.md) yet.<sup>14</sup> Nigerian Pidgin has none that everybody accepts: English "thing" is often written `thing`, but `tin` is possible too.<sup>15</sup> Tok Pisin has competing spellings, and one of them is widely used.<sup>16</sup>
+Nigerian Pidgin and Tok Pisin are written in the [Latin script](../writing-systems-and-scripts/latin-script.md).<sup>14</sup> But many pidgins do not have a [standard spelling](../writing-systems-and-scripts/orthography.md) yet.<sup>15</sup> Nigerian Pidgin has none that everybody accepts: English "thing" is often written `thing`, but `tin` is possible too.<sup>16</sup> Tok Pisin has competing spellings, and one of them is widely used.<sup>17</sup>
 
-A pidgin can also have more than one name. The name that people use for their own language is its [autonym](autonym.md). A 2013 atlas of pidgins and creoles lists two autonyms for Nigerian Pidgin, "Broken" and "Pidgin".<sup>17</sup> A language academy adopted the name `Naijá` in 2009, when it also proposed a shared spelling.<sup>18</sup>
+A pidgin can also have more than one name. The name that people use for their own language is its [autonym](autonym.md). A 2013 atlas of pidgins and creoles lists two autonyms for Nigerian Pidgin, "Broken" and "Pidgin".<sup>18</sup> A language academy adopted the name `Naijá` in 2009, when it also proposed a shared spelling.<sup>19</sup>
 
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support, and is related to the content, the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because your team may have to choose how each word is spelled. If every writer spells by ear, people can see the same word spelled in two ways.
 
-So before you put a pidgin on a button, choose a spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
+So before you write a button in a pidgin, choose a spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
 
-In 2017, the BBC started a [news service in Pidgin](https://www.bbc.com/pidgin) for West and Central Africa. The BBC's own report said that the language had no standardized written form.<sup>19</sup> If the pidgin that you add has no standard spelling either, write down each spelling that you choose, such as `thing` or `tin`. Search is different. It has to find the other spellings too, because people may type them.
+In 2017, the BBC started a [news service in Pidgin](https://www.bbc.com/pidgin) for West and Central Africa. The BBC's own report said that the language had no standardized written form.<sup>20</sup> If the pidgin that you add has no standard spelling either, write down each spelling that you choose, such as `thing` or `tin`. But the search in your product should also find the other spellings, because people may type them.
 
-Your spelling also tells you what the font needs. Nigerian Pidgin can use ẹ́ and ọ́, with a dot below and an [accent](../writing-systems-and-scripts/diacritic.md) above.<sup>20</sup> If your spelling has them, check that the font has both [marks](../writing-systems-and-scripts/mark.md), which is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md). Then ask people who read the pidgin whether real words look right, because a mark can sit in the wrong place.
+Your spelling also tells you what the font needs. Nigerian Pidgin can use ẹ́ and ọ́, with a dot below and an [accent](../writing-systems-and-scripts/diacritic.md) above.<sup>21</sup> If your spelling has them, check that the font has both [marks](../writing-systems-and-scripts/mark.md), which is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md). Then ask people who read the pidgin whether real words look right, because a mark can sit in the wrong place.
 
-You also need a name for the language picker, the [component](../../design-terms/component.md) where people choose their language. Nigerian Pidgin has several names. The name in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, is `Naijíriá Píjin`.<sup>21</sup> Ask speakers which name to show.
+You also need a name for the language picker, the [component](../../design-terms/component.md) where people choose their language. Nigerian Pidgin has several names. The name in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, is `Naijíriá Píjin`.<sup>22</sup> Ask speakers which name to show.
 
-In the code, Nigerian Pidgin has its own language tag, `pcm`,<sup>22</sup> so do not label the text as English. Test the dates too. In our test, Firefox 162 wrote a date in Nigerian Pidgin, but Chrome 159 wrote it in English (both browsers set to English, on a Mac, December 2026).
+In the code, Nigerian Pidgin has its own language tag, `pcm`,<sup>23</sup> so do not label the text as English. Test the dates too. In our test, Firefox 162 wrote a date in Nigerian Pidgin, but Chrome 159 wrote it in English (both browsers set to English, on a Mac, December 2026). If a browser that you support writes English, a developer can add the names of the months. CLDR has them for Nigerian Pidgin.<sup>24</sup>
 
 For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -91,7 +91,7 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 * [Creole](creole.md): a language that formed when groups came into contact, and that became the native language of a community. The line between a pidgin and a creole is not clear, so do not decide from the name whether a language needs support
 * [Lexifier](lexifier.md): the language that most words of a pidgin come from. English is the lexifier of Nigerian Pidgin, and that does not make Nigerian Pidgin "broken English"
-* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some researchers call International Sign a pidgin. The World Federation of the Deaf says that national sign languages still come first
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some researchers call International Sign a pidgin. The World Federation of the Deaf says that national sign languages stay the most important ones in the lives of deaf people
 
 </details>
 
@@ -99,7 +99,7 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 <summary>To understand who speaks it: is it a first or a second language for them? (3)</summary>
 
-* [Glottolog](glottolog.md): a catalogue of languages. It lists Nigerian Pidgin and Tok Pisin with the languages that people learn first, and not in its group for pidgins, so the word "Pidgin" in a name does not tell you how a language is used today
+* [Glottolog](glottolog.md): a catalogue of languages. It lists Nigerian Pidgin and Tok Pisin with the languages that people have as a first language, and not in its group for pidgins, so the word "Pidgin" in a name does not tell you how a language is used today
 * [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Nigerian Pidgin and Tok Pisin have them, although many linguists say that a pidgin does not
 * [L2 speakers](l2-speakers.md): the people who learned a language after their first. At first, everybody who speaks a pidgin is one of them
 
@@ -120,11 +120,12 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 <details>
 
-<summary>To write and show the text: which spelling will you use, and does the font have shapes for the symbols and marks? (5)</summary>
+<summary>To write and show the text: which spelling will you use, and does the font have shapes for the symbols and marks? (6)</summary>
 
 * [Diacritic](../writing-systems-and-scripts/diacritic.md): a small mark added to a symbol. The dot and the accent in ẹ́ are two of them, so check that the font shows both
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Test it with real words, because Nigerian Pidgin can be written with a dot below and an accent above some letters
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Nigerian Pidgin, check ẹ́ and ọ́, which a font made for English may not have
+* [Latin script](../writing-systems-and-scripts/latin-script.md): the script of Nigerian Pidgin, and of English. A font made for English may still lack ẹ́ and ọ́, so check both
 * [Mark](../writing-systems-and-scripts/mark.md): a symbol that is added to another symbol. A letter of Nigerian Pidgin can have one below and one above, so check that both show and are in the right place
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A pidgin may have none that everybody accepts, so choose your spellings with speakers, keep a list of them, and let search find the other spellings
 
@@ -158,12 +159,14 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 11. "also includes the following non-genealogical trees : Sign Language Unclassifiable Pidgin" - Glottolog information, Glottolog 5.4 [https://glottolog.org/glottolog/glottologinformation](https://glottolog.org/glottolog/glottologinformation)
 12. "Spoken L1 Language: Nigerian Pidgin" - Nigerian Pidgin, Glottolog 5.4 [https://glottolog.org/resource/languoid/id/nige1257](https://glottolog.org/resource/languoid/id/nige1257)
 13. "Spoken L1 Language: Tok Pisin" - Tok Pisin, Glottolog 5.4 [https://glottolog.org/resource/languoid/id/tokp1240](https://glottolog.org/resource/languoid/id/tokp1240)
-14. "languages that do not have a standardized and normalized orthography yet, which is the case for many creoles and pidgins" - Modeling Orthographic Variation Improves NLP Performance for Nigerian Pidgin, 2024 [https://arxiv.org/html/2404.18264v1](https://arxiv.org/html/2404.18264v1)
-15. "English ‘thing’ is often written as Pidgin thing , although a non-English spelling ( tin ) is also possible" and "Nigerian Pidgin is a predominantly spoken language, without a normalized orthography in place" - Modeling Orthographic Variation Improves NLP Performance for Nigerian Pidgin, 2024 [https://arxiv.org/html/2404.18264v1](https://arxiv.org/html/2404.18264v1)
-16. "the existence of competing systems from the government and different missions has led to some confusion" and "whose orthography in his pioneering dictionary (1971) is widely used" - Survey chapter: Tok Pisin, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/surveys/22](https://apics-online.info/surveys/22)
-17. "Autoglossonyms: Broken, Pidgin" - Structure dataset 17: Nigerian Pidgin, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/contributions/17](https://apics-online.info/contributions/17)
-18. "the Naijá Langwej Akedemi (NLA) proposed a harmonized orthography for writing the language and adopted Naijá as the name for the language that was hitherto known as Nigerian Pidgin" - Naijá, Language Varieties, Charlene Junko Sato Center, University of Hawaiʻi [https://hawaii.edu/satocenter/langnet/definitions/naija.html](https://hawaii.edu/satocenter/langnet/definitions/naija.html)
-19. "A new language service for digital platforms in English-based Pidgin for West and Central Africa" and "it does not currently have a standardised written form" - BBC starts Pidgin digital service for West Africa audiences, BBC News, 21 August 2017 [https://www.bbc.com/news/world-africa-40975399](https://www.bbc.com/news/world-africa-40975399)
-20. "eéẹ{ẹ́}" and "oóọ{ọ́}" - Nigerian Pidgin locale data (`pcm.xml`), main exemplar characters, Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
-21. "Naijíriá Píjin" - Nigerian Pidgin locale data (`pcm.xml`), Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
-22. "Subtag: pcm Description: Nigerian Pidgin" - Language Subtag Registry, IANA [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+14. `<language type="pcm" scripts="Latn"/>` and `<language type="tpi" scripts="Latn"/>` - supplemental data, which lists the scripts of each language, Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/supplemental/supplementalData.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/supplemental/supplementalData.xml)
+15. "languages that do not have a standardized and normalized orthography yet, which is the case for many creoles and pidgins" - Modeling Orthographic Variation Improves NLP Performance for Nigerian Pidgin, 2024 [https://arxiv.org/html/2404.18264v1](https://arxiv.org/html/2404.18264v1)
+16. "English ‘thing’ is often written as Pidgin thing , although a non-English spelling ( tin ) is also possible" and "Nigerian Pidgin is a predominantly spoken language, without a normalized orthography in place" - Modeling Orthographic Variation Improves NLP Performance for Nigerian Pidgin, 2024 [https://arxiv.org/html/2404.18264v1](https://arxiv.org/html/2404.18264v1)
+17. "the existence of competing systems from the government and different missions has led to some confusion" and "whose orthography in his pioneering dictionary (1971) is widely used" - Survey chapter: Tok Pisin, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/surveys/22](https://apics-online.info/surveys/22)
+18. "Autoglossonyms: Broken, Pidgin" - Structure dataset 17: Nigerian Pidgin, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/contributions/17](https://apics-online.info/contributions/17)
+19. "the Naijá Langwej Akedemi (NLA) proposed a harmonized orthography for writing the language and adopted Naijá as the name for the language that was hitherto known as Nigerian Pidgin" - Naijá, Language Varieties, Charlene Junko Sato Center, University of Hawaiʻi [https://hawaii.edu/satocenter/langnet/definitions/naija.html](https://hawaii.edu/satocenter/langnet/definitions/naija.html)
+20. "A new language service for digital platforms in English-based Pidgin for West and Central Africa" and "it does not currently have a standardised written form" - BBC starts Pidgin digital service for West Africa audiences, BBC News, 21 August 2017 [https://www.bbc.com/news/world-africa-40975399](https://www.bbc.com/news/world-africa-40975399)
+21. "eéẹ{ẹ́}" and "oóọ{ọ́}" - Nigerian Pidgin locale data (`pcm.xml`), main exemplar characters, Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
+22. "Naijíriá Píjin" - Nigerian Pidgin locale data (`pcm.xml`), Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
+23. "Subtag: pcm Description: Nigerian Pidgin" - Language Subtag Registry, IANA [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+24. `<month type="1">Jénúári</month>` - Nigerian Pidgin locale data (`pcm.xml`), names of months, Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
