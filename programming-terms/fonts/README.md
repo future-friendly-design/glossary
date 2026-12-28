@@ -102,7 +102,7 @@ Font coverage is the set of characters that a font file has glyphs for.
 
 [**Fallback font**](fallback-font.md)
 
-A fallback font is a font that software uses when your main font has no glyph for a character in the text, or is not available.
+A fallback font is a font that software uses when your main font is not available, or has no shape for a character in the text.
 
 [**Tofu**](tofu.md)
 
