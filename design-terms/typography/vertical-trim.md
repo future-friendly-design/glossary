@@ -50,7 +50,7 @@ Vertical trim can remove both kinds of space.<sup>3</sup> It only cuts above the
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), vertical trim is part of typography, and is related to the [components](../component.md) that are a box with text inside, such as a button or a table row. It matters because it can make it easier to centre the text in that box. It can also change how tall the box is, and leave too little room for the text in some [languages](../../language-terms/linguistics/language.md).
+If we zoom out to look at a [design system](../design-system.md), vertical trim is part of typography, and is related to the [components](../component.md) that hold text in a box, such as a button or a table row. It matters because it can make it easier to centre the text in that box. It can also change how tall the box is, and leave too little room for the text in some [languages](../../language-terms/linguistics/language.md).
 
 Put a short label in a button with the same padding on every side, and it can still look too low or too high. The padding starts at the edge of the text box, and that box includes space you cannot see. Vertical trim takes that space away,<sup>5</sup> so the [spacing](../design-tokens/spacing.md) starts at the edges you choose, such as the top of the capitals.
 
