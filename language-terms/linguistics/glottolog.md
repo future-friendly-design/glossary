@@ -59,7 +59,7 @@ Take Guató, a language of Brazil. [Hyperglot](https://hyperglot.rosettatype.com
 
 | Do | Don't |
 | --- | --- |
-| Keep a glottocode in a field of its own. | Put a glottocode in the `lang` attribute, alone or joined to a tag, as in `en-cana1268`. The HTML standard says that the value there has to be a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md).<sup>13</sup> |
+| Keep a glottocode in a field of its own. | Put a glottocode in the `lang` attribute, alone or joined straight to a tag, as in `en-cana1268`. The HTML standard says that the value there has to be a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md).<sup>13</sup> |
 | Say in your [documentation](../../design-terms/design-systems/documentation.md) where each fact came from, with the version, such as Glottolog 5.4. | Take an entry or a code as proof that a language exists. Ethnologue once listed a language called Yarsun, and Glottolog's editors say there is not enough evidence that it was ever a separate language.<sup>14</sup> ISO 639-3 still has an active code for it, `yrs`.<sup>15</sup> |
 | Expect the family tree to change in a later version. | Treat its family tree as final. The editors say that it can change as research continues.<sup>16</sup> |
 | Check what Glottolog says about a dialect with people who use it. Ask them too when another catalogue disagrees. | Rely on its list of dialects alone. The editors say that it has many errors they have not been able to correct yet.<sup>17</sup> |
