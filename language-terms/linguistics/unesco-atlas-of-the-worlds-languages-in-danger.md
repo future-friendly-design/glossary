@@ -6,7 +6,7 @@ aliases:
 keywords:
   - Atlas of the World's Languages in Danger
 level: foundational
-depth: deep
+depth: core
 summary: "The UNESCO Atlas of the World's Languages in Danger is a reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk."
 related:
   - ethnologue
@@ -14,7 +14,7 @@ related:
   - endangered-language
   - unesco-endangerment-scale
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,33 +41,32 @@ The UNESCO Atlas of the World's Languages in Danger is a reference work that lis
 
 You open it to look up one [language](language.md) or one region. The third edition, from 2010, covers about 2,500 languages. Its online version added other names, countries, numbers of speakers, sources and the [ISO 639-3](iso-639.md) code, a standard three-letter code for each language.<sup>2</sup>
 
-The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level.<sup>3</sup>
+The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level.<sup>3</sup> Being in the Atlas does not always mean a high risk. For Canada, the Atlas lists every Indigenous language, because it says that even the largest can be seen as potentially vulnerable.<sup>4</sup>
 
-The online Atlas is no longer at its old UNESCO address (checked December 26, 2026). The 2010 book can still be read in the copy linked under Further learning. In 2021 UNESCO launched another reference with a similar name, the World Atlas of Languages, which covers all languages and not only endangered ones.<sup>4</sup>
+The chapters on each region explain the history behind the entries. The maps do not show whether a language has a written form,<sup>5</sup> so look elsewhere for the characters and the fonts that a language needs.
+
+The online Atlas is no longer at its old UNESCO address (checked December 26, 2026). The 2010 book can still be read in the copy linked under Further learning. In 2021 UNESCO launched another reference with a similar name, the World Atlas of Languages, which covers all languages and not only endangered ones.<sup>6</sup>
 
 ### Why it matters in design systems
 
-A team that wants to add a language often starts by searching for facts about it, and copies what it finds into a plan or a spreadsheet. The UNESCO Atlas of the World's Languages in Danger matters most to a [design system](../../design-terms/design-system.md) at that point, when facts from a reference work become product data.
+The UNESCO Atlas gave each language its level in 2010, and some of those levels were copied into a newer catalogue. So an old level can reach a product through a newer source. It starts as language data, facts kept outside the [design system](../../design-terms/design-system.md), and ends up in the content, as a word that people read. This matters when a product shows the status or the name of an [endangered language](endangered-language.md).
 
-The name of a language can go from the Atlas into a list, and from the list onto a label that people read. That name may not be the [autonym](autonym.md), the name the community uses. Names also differ between sources, so a team that matches languages by name can add the same language twice. The three-letter code from ISO 639-3, the standard list of language codes, is a safer match.
+The Atlas lists pentl’ach, the language of the Qualicum First Nation in British Columbia, Canada, as extinct since 1940.<sup>7</sup> [Glottolog](glottolog.md), a newer catalogue, says "extinct" too, and names the editor of the Atlas and the year 2010 as its source.<sup>8</sup> A product that takes its labels from Glottolog would repeat it.
 
-A copied fact gets older while the community changes. An online reference can also move or close, as the online Atlas did, and then the fact is hard to check. So your [source of truth](../../design-terms/source-of-truth.md) needs the edition and the year beside each fact. Keep a copy of the fact in your [documentation](../../design-terms/design-systems/documentation.md), so that you still have it when a link breaks.
+But the community never accepted that the language was gone, and in November 2023 pentl’ach was announced as a living language in British Columbia.<sup>9</sup> Somebody from the community could open that product and read that their own language is extinct.
 
-The Atlas can tell you other names for an [endangered language](endangered-language.md), where it is spoken and which sources to read next. Its regional chapters explain the history behind the entries. It cannot tell you which characters or fonts the language needs, and its maps do not show whether it has a written form.<sup>5</sup>
+The team can notice an old level when the product's data, its [source of truth](../../design-terms/source-of-truth.md), keeps the source and the year beside it. Then the label can show the year too, and the team knows what to check again.
+
+Names can go wrong in the same way. The Atlas writes "Pentlatch", so a search for that name can miss newer pages that use pentl’ach, the [autonym](autonym.md), which is the community's own name. The ISO 639-3 code is a safer match.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Look for a newer source than the UNESCO Atlas as well. [Glottolog](glottolog.md) is free, and it includes the Atlas among the sources for its own status labels.<sup>6</sup> [Ethnologue](ethnologue.md) is another catalogue. | Rely on one catalogue for a decision about a community's language. |
-| Look for a report by the community or by an organization it leads. | Treat an international list as more correct than the people who speak the language. |
-| Cite the edition of the Atlas, the year and the date you looked. | Write "according to UNESCO" with no date. |
-
-### Common mistake
-
-Quoting the Atlas as if it described today. Its editors wrote in 2010 that work to bring languages back had already gained strength in many places since the edition before.<sup>7</sup>
-
-The pentl’ach language, from British Columbia in Canada, shows what a team can miss. The Atlas spells it Pentlatch and lists it as extinct since 1940.<sup>8</sup> The Qualicum First Nation, whose language it is, never accepted that it was gone, and in November 2023 pentl’ach was announced as a living language in British Columbia.<sup>9</sup> Because the spellings differ, a search for the Atlas's spelling can miss the newer pages. Use a level as a dated fact, then look for what has happened since.
+| Expect some levels to be out of date. The editors wrote in 2010 that work to bring languages back had already gained strength in many places since the edition before.<sup>10</sup> | Quote a level as if it described today. |
+| Look for a newer source than the UNESCO Atlas as well, and check where that source got its level. Glottolog is free, and it includes the Atlas among the sources for its own status labels.<sup>11</sup> [Ethnologue](ethnologue.md) is another catalogue. | Count the Atlas and Glottolog as two separate sources when one copied the other. |
+| Look for a report by the community or by an organization it leads. | Treat an international list as more correct than the people who use the language. |
+| Cite the edition of the Atlas, the year and the date you looked. Keep a copy of the fact in your [documentation](../../design-terms/design-systems/documentation.md), because a link can break, as the link to the online Atlas did. | Write "according to UNESCO" with no date. |
 
 ***
 
@@ -81,7 +80,7 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 
 <summary>To read the levels it gives: what do they mean, and are they still true? (4)</summary>
 
-* [Ethnologue](ethnologue.md): a catalogue of living languages, with a new edition every year. Use it for newer facts about where a language is spoken and by how many people, and compare the numbers with a second source
+* [Ethnologue](ethnologue.md): a catalogue of living languages, with a new edition every year. Use it for newer facts about where a language is used and by how many people, and compare the numbers with a second source
 * [Glottolog](glottolog.md): a free catalogue of languages. The Atlas is one of the sources for its status labels, so a label there may repeat an old level from the Atlas
 * [Language](language.md): a system of words and grammar that a community uses. Ask the community before you call its language extinct. The Atlas lists the pentl’ach language as extinct. Its community never accepted that, and in 2023 the language was announced as living
 * [UNESCO endangerment scale](unesco-endangerment-scale.md): the six levels that the Atlas uses. The Atlas does not list languages at the level "safe", so a language that is missing from it may be safe, or may have been missed
@@ -101,7 +100,7 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 
 <summary>To keep the facts you find: where will the team look when a link breaks? (3)</summary>
 
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep every fact you use from the Atlas with its year, so that the team still has it, and knows its age, when a link breaks
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep every fact you use from the Atlas with its year, so that a label in the product does not show a level from 2010 as if it were from today
 * [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Copy each fact you use there, with the edition and the date you looked, because the online Atlas is no longer at its old address
 * [Source of truth](../../design-terms/source-of-truth.md): the place a team trusts for the current version of something. Do not make a link to another organization's site your only record, because the page can disappear
 
@@ -127,9 +126,11 @@ The pentl’ach language, from British Columbia in Canada, shows what a team can
 1. "languages are plotted using a colour-coded system showing the degree of endangerment" and "those included here are only those that have died recently, within the past couple of generations" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
 2. "includes the 2500 languages listed in this print version and provides for each of them additional data such as alternative names, countries, numbers of speakers, sources and corresponding ISO 639-3 codes" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
 3. "Thus such languages are not indicated in this Atlas" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
-4. "The World Atlas of Languages presents basic data on the existing 8,324 languages spoken or signed in the world, in use and not in use" - UNESCO launches the World Atlas of Languages to celebrate and protect linguistic diversity, UNESCO, November 2021 [https://www.unesco.org/en/articles/unesco-launches-world-atlas-languages-celebrate-and-protect-linguistic-diversity](https://www.unesco.org/en/articles/unesco-launches-world-atlas-languages-celebrate-and-protect-linguistic-diversity)
+4. "even the largest and most viable of Canada’s indigenous languages can be considered potentially vulnerable, and hence all Aboriginal languages are included in this Atlas" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
 5. "With so many variables, it is not possible to present this information in graphically coded form" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
-6. "Originally, most of the endangerment assessments were aggregated from The Catalogue of Endangered Languages (ELCat), UNESCO Atlas of the World's Languages in Danger and Ethnologue. Over time, assessments from other sources were included as well" - GlottoScope, Glottolog 5.4 [https://glottolog.org/langdoc/status](https://glottolog.org/langdoc/status)
-7. "since the last edition, in many places, they have gained strength and second-language speakers" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
-8. "two languages listed here are known to have become extinct within living memory: Pentlatch (1940) and Tsetsaut (c. 1930)" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+6. "The World Atlas of Languages presents basic data on the existing 8,324 languages spoken or signed in the world, in use and not in use" - UNESCO launches the World Atlas of Languages to celebrate and protect linguistic diversity, UNESCO, November 2021 [https://www.unesco.org/en/articles/unesco-launches-world-atlas-languages-celebrate-and-protect-linguistic-diversity](https://www.unesco.org/en/articles/unesco-launches-world-atlas-languages-celebrate-and-protect-linguistic-diversity)
+7. "two languages listed here are known to have become extinct within living memory: Pentlatch (1940) and Tsetsaut (c. 1930)" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+8. "AES status: extinct" and "Moseley, Christopher 2010" - Pentlatch, Glottolog 5.4, read December 28, 2026 [https://glottolog.org/resource/languoid/id/pent1242](https://glottolog.org/resource/languoid/id/pent1242). Christopher Moseley is the editor-in-chief of the Atlas
 9. "On November 17, 2023, pentl’ach was officially announced as a living language in B.C." and "The community never accepted the language was gone" - pentl’ach Language Reawakening, First Peoples' Cultural Council, November 30, 2023 [https://fpcc.ca/stories/pentlach-language/](https://fpcc.ca/stories/pentlach-language/)
+10. "since the last edition, in many places, they have gained strength and second-language speakers" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+11. "Originally, most of the endangerment assessments were aggregated from The Catalogue of Endangered Languages (ELCat), UNESCO Atlas of the World's Languages in Danger and Ethnologue. Over time, assessments from other sources were included as well" - GlottoScope, Glottolog 5.4 [https://glottolog.org/langdoc/status](https://glottolog.org/langdoc/status)
