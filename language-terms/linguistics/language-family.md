@@ -118,9 +118,9 @@ Look up the family and the script separately. The family tells you about the his
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Language family</summary>
+<summary>Backlinks: 13 pages that link to Language family</summary>
 
-**Language & linguistic terms (7):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
+**Language & linguistic terms (8):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
 
 **Writing systems & script terms (5):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
 

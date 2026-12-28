@@ -12,7 +12,7 @@ related:
   - vertical-trim
   - typography
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -39,19 +39,21 @@ tags:
 
 In [typography](../../terms/typography.md), cap height is the distance from the baseline to the top of flat-topped capital letters, such as H.<sup>1</sup>
 
-The [baseline](baseline.md) is the invisible line that symbols are lined up on. The measurement leaves out [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), the accents and other small [marks](../../language-terms/writing-systems-and-scripts/mark.md) that can sit above a capital, as in É.<sup>2</sup> Type designers record cap height as one of four vertical measurements of a [typeface](../../programming-terms/fonts/typeface.md). The other three are the [x-height](x-height.md), which is the height of short lowercase letters such as x, the height of the [ascenders](ascender.md), and the reach of the [descenders](descender.md) below the baseline.<sup>3</sup> The [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) of a font are different numbers.
+The [baseline](baseline.md) is the invisible line that [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) are lined up on. The measurement leaves out [diacritics](../../language-terms/writing-systems-and-scripts/diacritic.md), the accents and other small [marks](../../language-terms/writing-systems-and-scripts/mark.md) that can sit above a capital, as in É.<sup>2</sup> Round letters such as O reach a little higher than H, so that they do not look smaller,<sup>3</sup> and that is why a flat letter is used.
+
+Type designers record cap height as one of four vertical measurements of a [typeface](../../programming-terms/fonts/typeface.md). The other three are the [x-height](x-height.md), which is the height of short lowercase letters such as x, the height of the [ascenders](ascender.md), and the reach of the [descenders](descender.md) below the baseline.<sup>4</sup> A [font](../../programming-terms/fonts/font.md) file also stores an [ascent and a descent](../../programming-terms/fonts/ascent-and-descent.md). Those two tell software how much room to leave above and below the baseline, and they do not have to match any one letter.<sup>5</sup>
 
 ### Why it matters in design systems
 
-Whether a label looks centred, beside an icon or inside a button, depends partly on the cap height of its [typeface](../../programming-terms/fonts/typeface.md). It matters most when the typeface changes, and when a label is shown in a script that has no capital letters.
+If we zoom out to look at a [design system](../design-system.md), cap height is part of typography, and is related to the [components](../component.md) that put an icon beside text, such as a button. It matters because it gives your team a point to line an icon up with, so that the icon beside a heading looks level with the text.
 
-Type a capital H in two typefaces at the same font size. One can be taller than the other.<sup>4</sup> An icon that looked level with the capitals can now look too high or too low, so its place or its size has to be checked again. Measure with a letter that has a flat top. Round letters such as O reach a little higher, so that they do not look smaller, and the extra amount is called overshoot.<sup>5</sup>
+Halfway between the baseline and the top of the capitals is the middle of a letter such as H, and a team can centre an icon there. Some icon sets place an icon at a set distance from the baseline.<sup>6</sup> Say your team does this beside a heading, so that the icon is centred on the capitals. Then the typeface changes. At the same font size, the new capitals can be taller or shorter than the old ones.<sup>7</sup> The middle of the letters moves, and the icon does not, so the icon looks a little too low or too high.
 
-Software uses the cap height as well. A [font](../../programming-terms/fonts/font.md) file can store its cap height, and [vertical trim](vertical-trim.md), which cuts off the empty space above and below text, can cut the text box there.<sup>6</sup> When the font changes, the trimmed box can get taller or shorter, and the button around it can change with it. Cap height leaves out accents, so the accent on É sits outside that box.
+Somebody then has to move the icon by half the difference. Say a heading of 40 pixels changes from Cormorant Garamond to Lora. Its capitals get 3 pixels taller, as we measured in Chrome in December 2026, so the icon moves up by 1.5 pixels.
 
-Then the product adds a language in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing. Cap height belongs to scripts with capitals, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md).<sup>7</sup> [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) has none.<sup>8</sup> CSS, the code that styles web pages, still defines a cap height for every font,<sup>9</sup> and the number may not match anything a reader sees.
+The size of a button can change too. [Vertical trim](vertical-trim.md) can cut the text box at the top of the capitals.<sup>8</sup> With taller capitals, that box gets taller, and the button may grow.
 
-So a rule such as "centre the icon on the cap height" is a rule for scripts with capitals. For any other script, a team has to decide again what the icon and the label line up with, together with somebody who reads it.
+Look at this again when you add a [language](../../language-terms/linguistics/language.md). Cap height only helps in a [script](../../language-terms/writing-systems-and-scripts/script.md) with capitals, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) or [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md).<sup>9</sup> [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) has none.<sup>10</sup> On the web, every font still has a cap height,<sup>11</sup> but in Hebrew that number may not match the height of any letter. Ask somebody who reads the script what the icon should line up with.
 
 ***
 
@@ -63,8 +65,10 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 <details>
 
-<summary>To line up a label with an icon or a button: what changes when the font does? (3)</summary>
+<summary>To line up a label with an icon or a button: what changes when the font does? (5)</summary>
 
+* [Component](../component.md): a reusable part of an interface, such as a button. If it puts an icon beside a label, check the two together when the cap height changes
+* [Design system](../design-system.md): a rule such as "centre the icon on the cap height" works for scripts with capitals, so a system that supports other scripts needs another rule for them
 * [Font](../../programming-terms/fonts/font.md): a font file can store its cap height, so a new font can move the line that an icon is centred on
 * [Typeface](../../programming-terms/fonts/typeface.md): capitals can be taller in one typeface than in another at the same font size, so check the icon beside a label again
 * [Vertical trim](vertical-trim.md): can cut the text box at the top of the capitals. When the font changes, the box can get taller or shorter, and the button with it
@@ -73,12 +77,13 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 <details>
 
-<summary>To add a language: does the script have capitals, and do they carry accents? (7)</summary>
+<summary>To add a language: does the script have capitals, and do they carry accents? (8)</summary>
 
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital letters, so a Cyrillic font has a cap height to line up with
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as the accent on É. The cap height leaves it out, so it sits outside a box that is trimmed to the capitals
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital letters, so a rule about cap height can work for Greek text
-* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no capitals. CSS still defines a cap height for every font, and the number may not match anything a reader sees
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no capitals. On the web, every font still has a cap height, but the number may not match the height of any Hebrew letter
+* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. If it is written without capitals, a rule about cap height does not help its text
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital letters. The ones with accents reach above the cap height, so test a label with a letter such as É
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A capital can carry one or more, and the cap height stays the same
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. If it has no capitals, ask somebody who reads it what an icon should line up with
@@ -87,13 +92,14 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 <details>
 
-<summary>To compare the heights of a typeface: which measurement is which? (6)</summary>
+<summary>To compare the heights of a typeface: which measurement is which? (7)</summary>
 
 * [Ascender](ascender.md): the tall part of a letter such as h. It can be taller than the capitals, so its height is measured separately from the cap height
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): how much room a font asks for above and below the baseline. The ascent is a different number from the cap height
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. The cap height is measured up from it
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a p. The cap height does not include it
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Lining digits are usually as tall as the capitals, so they suit a heading in capitals
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The cap height is the height of one kind of symbol, the flat-topped capitals
 * [x-height](x-height.md): the matching measurement for short lowercase letters, such as x
 
 </details>
@@ -118,10 +124,12 @@ So a rule such as "centre the icon on the cap height" is a rule for scripts with
 
 1. "Cap height is the height of a typeface’s uppercase letters, measured from the baseline to the top of flat-topped glyphs" - Cap height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/cap_height](https://fonts.google.com/knowledge/glossary/cap_height)
 2. "The height from the baseline to the top of the uppercase letters (not including diacritics)" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
-3. "the vertical metrics you enter for each of your masters: ascender, cap height, x-height and descender" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
-4. "This is usually slightly lower than the ascender height, and cap height can vary between typefaces" - Cap height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/cap_height](https://fonts.google.com/knowledge/glossary/cap_height)
-5. "The amount to which a round or pointed letter extends beyond comparable letters with flat tops or bottoms. This optical correction prevents those letters from appearing smaller" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
-6. "Use the cap-height baseline as the over edge" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-7. "Corresponds to the top of capital letters (such as “T”, “Б”, “Σ”) in Latin, Cyrillic, Greek, etc." - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-8. "There is no case distinction" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
-9. "However, a cap is defined even for fonts that do not contain Latin letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
+3. "The amount to which a round or pointed letter extends beyond comparable letters with flat tops or bottoms. This optical correction prevents those letters from appearing smaller" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
+4. "the vertical metrics you enter for each of your masters: ascender, cap height, x-height and descender" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
+5. "these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+6. "vertical-align: -.125em" - Bootstrap Icons 1.13.2, bootstrap-icons.css [https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css](https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css)
+7. "This is usually slightly lower than the ascender height, and cap height can vary between typefaces" - Cap height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/cap_height](https://fonts.google.com/knowledge/glossary/cap_height)
+8. "Use the cap-height baseline as the over edge" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+9. "Corresponds to the top of capital letters (such as “T”, “Б”, “Σ”) in Latin, Cyrillic, Greek, etc." - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+10. "There is no case distinction" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
+11. "However, a cap is defined even for fonts that do not contain Latin letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)

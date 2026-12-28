@@ -18,7 +18,7 @@ related:
   - line-height
   - fallback-font
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -59,6 +59,8 @@ A new language can show that the two numbers do not leave enough room. Google's 
 
 In many font files, one of the three pairs is a top and a bottom limit for Windows, and some Windows software cuts off the parts of a glyph that go past them.<sup>8</sup> If marks are cut off in one app and not in another, the font may be the cause, and a higher line height alone may not fix it.
 
+Fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), can use one pair for another job as well. When such a font is made for both horizontal and [vertical text](../../terms/vertical-text.md), the pair called `sTypoAscender` and `sTypoDescender` has to mark the top and the bottom of the box that each glyph is designed in.<sup>9</sup> So these two numbers do not tell you how far a symbol or a mark reaches.
+
 ***
 
 ## References
@@ -67,8 +69,8 @@ In many font files, one of the three pairs is a top and a bottom limit for Windo
 
 **Also called:**
 
-* Vertical metrics: what type designers call these and similar measurements, as in the font editor [Glyphs](https://glyphsapp.com/learn/vertical-metrics)<sup>9</sup>
-* Ascender and descender: the names that a font file often uses for the two numbers, as in its [`hhea` table](https://learn.microsoft.com/en-us/typography/opentype/spec/hhea).<sup>10</sup> When a developer says "the font's ascender", they may mean the ascent
+* Vertical metrics: what type designers call these and similar measurements, as in the font editor [Glyphs](https://glyphsapp.com/learn/vertical-metrics)<sup>10</sup>
+* Ascender and descender: the names that a font file often uses for the two numbers, as in its [`hhea` table](https://learn.microsoft.com/en-us/typography/opentype/spec/hhea).<sup>11</sup> When a developer says "the font's ascender", they may mean the ascent
 
 ### Related terms and mentions
 
@@ -94,13 +96,15 @@ In many font files, one of the three pairs is a top and a bottom limit for Windo
 
 <details>
 
-<summary>To name what you measure: is it the whole font or one glyph? (5)</summary>
+<summary>To name what you measure: is it the whole font or one glyph? (7)</summary>
 
 * [Ascender](../../design-terms/typography/ascender.md): the part of one glyph that rises above the short letters, such as the top of an h. The ascent is about the whole font
 * [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. The ascent is measured up from it, and the descent down
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. The ascent and the descent belong to the whole font, so they do not have to match the shape of any one character
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean. In fonts made for vertical and horizontal text, one pair of numbers has to mark the box each glyph is designed in, not how far the symbols reach
 * [Descender](../../design-terms/typography/descender.md): the part of one glyph that drops below the baseline, such as the tail of a p. The descent is about the whole font
 * [Glyph](glyph.md): the shape a font holds for a character. It can be shorter than the ascent, or reach past it
+* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. A CJK font made for it uses one pair of numbers for the top and the bottom of each glyph's box
 
 </details>
 
@@ -129,5 +133,6 @@ In many font files, one of the three pairs is a top and a bottom limit for Windo
 6. "Since December 2026, this feature works across the latest devices and browser versions", with Safari from version 27.3 in the browser compatibility data, read 26 December 2026 - ascent-override and descent-override, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/ascent-override](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/ascent-override) and [https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/descent-override](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/descent-override)
 7. "we now require that (typo/hhea)Ascender be equal to Abreveacute U+1EAE" and "Even if the font does not support Vietnamese yet" - Vertical metrics, Google Fonts guide [https://googlefonts.github.io/gf-guide/metrics.html](https://googlefonts.github.io/gf-guide/metrics.html)
 8. "Windows GDI will clip any portion of a TrueType glyph outline that appears above the usWinAscent value" and "appears below (-1 × usWinDescent)" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
-9. "the vertical metrics you enter for each of your masters: ascender, cap height, x-height and descender" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
-10. The 'hhea' table of a font holds "ascender Typographic ascent" and "descender Typographic descent" - hhea - Horizontal header table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/hhea](https://learn.microsoft.com/en-us/typography/opentype/spec/hhea)
+9. "For CJK (Chinese, Japanese, and Korean) fonts that are intended to be used for vertical (as well as horizontal) layout, the required value for sTypoAscender is that which describes the top of the ideographic em-box", and the same for sTypoDescender and "the bottom of the ideographic em-box" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
+10. "the vertical metrics you enter for each of your masters: ascender, cap height, x-height and descender" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
+11. The 'hhea' table of a font holds "ascender Typographic ascent" and "descender Typographic descent" - hhea - Horizontal header table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/hhea](https://learn.microsoft.com/en-us/typography/opentype/spec/hhea)

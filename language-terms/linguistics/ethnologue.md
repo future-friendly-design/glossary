@@ -43,23 +43,25 @@ tags:
 
 Ethnologue is a reference work, published by [SIL Global](https://global.sil.org/), that catalogues the living languages of the world.<sup>1</sup>
 
-People open it to find out where a [language](language.md) is used and how many people use it. It covers sign languages as well as spoken ones.<sup>2</sup> It is a website and a set of books. The first edition came out in 1951, and a new one is now published every year.<sup>3</sup> On the web pages that are free to read, the number of people is only a wide range, such as 1 million to 1 billion (checked December 28, 2026).<sup>4</sup>
+People open it to find out where a [language](language.md) is used and how many people use it. It covers [sign languages](sign-language.md) as well as spoken ones.<sup>2</sup> It is a website and a set of books. The first edition came out in 1951, and a new one is now published every year.<sup>3</sup> On the web pages that are free to read, the number of people is only a wide range, such as 1 million to 1 billion (checked December 28, 2026).<sup>4</sup>
 
-Ethnologue is closely tied to [ISO 639-3](iso-639.md), the standard set of three-letter language codes, which SIL Global also looks after. When that set began, most of the living languages it added to the older code lists came from Ethnologue.<sup>5</sup>
+Ethnologue is closely tied to [ISO 639-3](iso-639.md), the standard set of three-letter language codes, which SIL Global also looks after. That set started from older lists of codes, and most of the living languages added to them came from Ethnologue.<sup>5</sup>
 
-It is often compared with [Glottolog](glottolog.md). Ethnologue is where you look for places and for the number of people who use a language. Glottolog is where you look for dialects, language families and books about a language.
+It is often compared with [Glottolog](glottolog.md). Ethnologue is where you look for places and for the number of people who use a language. Glottolog is where you look for [dialects](dialect.md), [language families](language-family.md) and books about a language.
 
-SIL Global also makes free fonts, many of them for languages that other fonts do not support well. They have a page of their own, [SIL fonts](../../programming-terms/fonts/sil.md).
+SIL Global also makes free [fonts](../../programming-terms/fonts/font.md), many of them for languages that other fonts do not support well. They have a page of their own, [SIL fonts](../../programming-terms/fonts/sil.md).
 
 ### Why it matters in design systems
 
-A team that adds a language to its [design system](../../design-terms/design-system.md) first has to choose one. Ethnologue, a catalogue of living languages, can influence that choice, because it has figures for how many people use a language in a country.<sup>6</sup> What it holds is language data, facts that another organization keeps outside the design system. The choice then changes two parts inside it: the content, which here means the words people read, and the code, where the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) tells software which language those words are in.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of the research behind language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people.<sup>6</sup> But the language most people speak is not always the one they read.
 
-Say a team is adding a language for people in Egypt. Ethnologue has one entry for Egyptian Arabic and another for Standard Arabic. Egyptian Arabic is not known to be taught in schools,<sup>7</sup> and Standard Arabic is used for teaching.<sup>8</sup> So people may speak one of these languages and read the other.
+Adding a language is a big choice, because it can change the words, the fonts and even the layout in the whole system. Say your team wants to add one for people in Egypt. The people who run [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, say that Egyptian Arabic has the largest population in Ethnologue's entry for Egypt,<sup>7</sup> so it looks like the one to choose. But Egyptian Arabic is not known to be taught in schools.<sup>8</sup> Standard Arabic is used for teaching.<sup>9</sup> So people may speak one of these languages and read the other.
 
-The team behind [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data, says that Egyptian Arabic has the largest population in the Ethnologue entry for Egypt.<sup>9</sup> If a team goes by that number alone, people may get labels in a language they are not used to reading. For the text of an interface, the CLDR team says to use Standard Arabic, with the tag `ar`.<sup>10</sup> A voice assistant may need the other choice, because it has to understand the Arabic that people speak, which has a code of its own (see [Macrolanguage](macrolanguage.md)). So ask people which language they want to read. Some languages are written in more than one [script](../writing-systems-and-scripts/script.md), so ask about that too.
+For the text in an interface, the CLDR team says to use Standard Arabic, with the language tag `ar`.<sup>10</sup> A voice assistant is different. It has to understand the Arabic that people speak, so Egyptian Arabic may be the better choice there.
 
-Ethnologue also helps to check a language code. Two languages can share a name, and the entry for a code shows which one it stands for.<sup>11</sup> That code has three letters, and a language tag uses the two-letter code if there is one.<sup>12</sup>
+Before you decide, ask people which language they want to read. Some languages are written in more than one [script](../writing-systems-and-scripts/script.md), so ask about that too.
+
+You can also use Ethnologue to check a language code. Two languages can share a name, so open the entry for the code and make sure that it is the language you mean.<sup>11</sup> The codes there have three letters. If the language also has a two-letter code, use that one in the language tag.<sup>12</sup>
 
 ### Do and don't
 
@@ -97,16 +99,34 @@ Ethnologue also helps to check a language code. Two languages can share a name, 
 
 <details>
 
-<summary>To go from a name to a product: which code, script, font and formats go with the language? (8)</summary>
+<summary>To go from a name to a product: which code and formats go with the language? (6)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Its team tells people to check a code in Ethnologue and in other sources before they use it, because two languages can share a name
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. The number of people who use a language can decide which one a team adds, and that changes the text and its language tag
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. The number of people who use a language can decide which one a team adds, and people then read every label in that language
 * [ISO 639](iso-639.md): the standard for language codes. Ethnologue uses the codes of its three-letter set, ISO 639-3. Two languages can share a name, so check that the code is for the language you mean
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a web page. It can be shorter than the three-letter code in Ethnologue, so look the tag up and do not copy the Ethnologue code into it
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, which sets how dates and numbers are written. A speaker number does not tell you which one to choose
 * [Macrolanguage](macrolanguage.md): a group of close languages with one code for the group. Arabic is one, so an entry for Egyptian Arabic in Ethnologue does not mean that `arz` is the right tag for the text
+
+</details>
+
+<details>
+
+<summary>To choose a font: which script do people read, and does the font have it? (3)</summary>
+
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Ethnologue helps you choose a language, and then you still have to check that your font has every symbol the language needs
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Ask speakers which one they want to read on a screen, because a speaker number does not say
 * [SIL fonts](../../programming-terms/fonts/sil.md): fonts from SIL Global, the organization that also publishes Ethnologue. SIL has free fonts for many scripts, so look there when your font is missing symbols that a language needs
+
+</details>
+
+<details>
+
+<summary>To know what you are looking up: is it a language, a dialect or a family? (3)</summary>
+
+* [Dialect](dialect.md): a form of a language that one group of people uses. To look one up, start with Glottolog, which gives many of them an ID
+* [Language family](language-family.md): a group of languages that developed from the same earlier one. For a family tree with an ID for each family, use Glottolog
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body instead of the voice. Ethnologue lists many of them as languages, so look it up by its own name, and not under the spoken language of the country
 
 </details>
 
@@ -135,9 +155,9 @@ Ethnologue also helps to check a language code. Two languages can share a name, 
 4. "1M–1B people use this language" - Egyptian Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arz/](https://www.ethnologue.com/language/arz/)
 5. "The large number of living languages in the initial inventory of ISO 639-3 beyond those already included in ISO 639-2 was derived primarily from Ethnologue (15th edition)" - About ISO 639-3, SIL Global [https://iso639-3.sil.org/about](https://iso639-3.sil.org/about)
 6. "User population gives the number of people in the country who use this language" - Methodology, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/methodology/](https://www.ethnologue.com/methodology/)
-7. "It is not known to be taught in schools" - Egyptian Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arz/](https://www.ethnologue.com/language/arz/)
-8. "It is used as a language of instruction in education" - Standard Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arb/](https://www.ethnologue.com/language/arb/)
-9. "it would be a mistake to look at the Ethnologue entry for Egypt and conclude that the right language subtag for the Arabic used in Egypt is ‘arz’, which has the largest population" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+7. "it would be a mistake to look at the Ethnologue entry for Egypt and conclude that the right language subtag for the Arabic used in Egypt is ‘arz’, which has the largest population" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+8. "It is not known to be taught in schools" - Egyptian Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arz/](https://www.ethnologue.com/language/arz/)
+9. "It is used as a language of instruction in education" - Standard Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arb/](https://www.ethnologue.com/language/arb/)
 10. "the right code is ‘ar’, Standard Arabic, which would be the one used for document and UI translation" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
 11. "There are many other cases where the same name is used for different languages" and "Click on the Ethnologue link and you get to the corresponding Ethnologue entry. Verify that is indeed the language" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
 12. "Once you have the right three-letter code, you are still not done" and "Use the two-letter code if there is one" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
