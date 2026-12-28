@@ -13,7 +13,7 @@ related:
   - baseline
   - ascent-and-descent
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,13 +49,13 @@ The word is mostly used for lowercase letters.<sup>2</sup> Capital letters have 
 
 ### Why it matters in design systems
 
-Ascenders need room above a line of text, and a [design system](../design-system.md) decides how much. That decision has to be looked at again when the [typeface](../../programming-terms/fonts/typeface.md) changes, and when a product adds a language in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
+One of the typography decisions in a [design system](../design-system.md) is how far apart the lines of text are. Ascenders are part of the reason: each line needs enough room for its tall parts, such as the top of a `b`, to stay clear of the line above it. Look at that decision again when the [typeface](../../programming-terms/fonts/typeface.md) changes, and when a product adds a language in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
 
-Type two lines of text. The ascenders in the second line reach up towards the descenders in the first, and the [line height](line-height.md) saved in the [text style](../design-systems/text-style.md) decides how far apart they stay. In a typeface with taller ascenders, the same line height can be too tight, and they touch.<sup>4</sup> Then the line height has to go up, and every button, field and table row that holds this text may need to grow.
+Type two lines of text. The ascenders in the second line reach up towards the descenders in the first, and the [line height](line-height.md) saved in the [text style](../design-systems/text-style.md) decides how far apart they stay. When the typeface changes to one with taller ascenders, the same line height can be too tight, and they touch.<sup>4</sup> Then the line height has to go up, and every button, field and table row that holds this text may need to grow.
 
 A new script can change more than a new typeface. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) has no lowercase letters, so it has no x-height.<sup>5</sup> The word "ascender" is still used for the parts of its letters that reach high above the baseline, and they reach much further than ascenders in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>6</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask someone who reads the script.
 
-The room for ascenders also changes the space around a label. The font keeps that room for them, and often for the few characters and marks that reach further,<sup>7</sup> and that empty room can make a label look off-centre in a button with equal padding. [Vertical trim](vertical-trim.md) removes the room.<sup>8</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
+The room for ascenders also changes the space around a label. A font file tells software how much room to leave above the baseline, for the ascenders and often for the few characters and marks that reach further.<sup>7</sup> The part of that room that a label leaves empty still belongs to its text box, so the label can look off-centre in a button with equal padding. [Vertical trim](vertical-trim.md) removes the empty room.<sup>8</sup> If you trim to the cap height, ascenders that are taller than the capitals stick out above the box.
 
 In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells software how much room to leave above the baseline, and CSS, the code that styles web pages, calls it the [ascent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the ascender of any one glyph.<sup>10</sup>
 
@@ -72,7 +72,7 @@ In a font file, "ascender" is also the name of a number.<sup>9</sup> It tells so
 <summary>To give text enough room: what has to change when ascenders are taller? (6)</summary>
 
 * [Design system](../design-system.md): decides how much room the ascenders in a line of text get. Look at that decision again when the typeface or the script changes
-* [Font](../../programming-terms/fonts/font.md): keeps room for its ascenders, and often for a few characters that reach further. That empty room can make a label look off-centre in a button
+* [Font](../../programming-terms/fonts/font.md): tells software how much room to leave for ascenders, and often for a few characters that reach further. The part that stays empty can make a label look off-centre in a button
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, ascenders can touch the descenders in the line above
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has taller ascenders, check each text style again
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Some typefaces have taller ascenders than others, so the old line height can be too tight
