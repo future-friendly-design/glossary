@@ -49,26 +49,28 @@ Ethnologue is closely tied to [ISO 639-3](iso-639.md), the standard set of three
 
 It is often compared with [Glottolog](glottolog.md). Ethnologue is where you look for places and for the number of people who use a language. Glottolog is where you look for [dialects](dialect.md), [language families](language-family.md) and books about a language.
 
-SIL Global also makes free [fonts](../../programming-terms/fonts/font.md), many of them for languages that other fonts do not support well. They have a page of their own, [SIL fonts](../../programming-terms/fonts/sil.md).
+SIL Global also makes free [fonts](../../programming-terms/fonts/font.md), many of them for languages that other fonts do not support well. These fonts have a page of their own, [SIL fonts](../../programming-terms/fonts/sil.md).
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of the research behind language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people.<sup>6</sup> But the language most people speak is not always the one they read.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of the research behind language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people,<sup>6</sup> but the free pages give only a wide range. And the language most people speak is not always the one they read.
 
-Adding a language is a big choice, because it can change the words, the fonts and even the layout in the whole system. Say your team wants to add one for people in Egypt. The people who run [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, say that Egyptian Arabic has the largest population in Ethnologue's entry for Egypt,<sup>7</sup> so it looks like the one to choose. But Egyptian Arabic is not known to be taught in schools.<sup>8</sup> Standard Arabic is used for teaching.<sup>9</sup> So people may speak one of these languages and read the other.
+Adding a language is a big choice, because it can change the words, the fonts and even the layout in the whole system. Say your team wants to add one for people in Egypt. The people who run [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, say that Egyptian Arabic has the largest population in Ethnologue's entry for Egypt.<sup>7</sup> From that number alone, it looks like the one to choose. But Egyptian Arabic is not known to be taught in schools.<sup>8</sup> Standard Arabic is used for teaching.<sup>9</sup> So people may speak one of these languages and read the other.
 
 For the text in an interface, the CLDR team says to use Standard Arabic, with the language tag `ar`.<sup>10</sup> A voice assistant is different. It has to understand the Arabic that people speak, so Egyptian Arabic may be the better choice there.
 
-Before you decide, ask people which language they want to read. Some languages are written in more than one [script](../writing-systems-and-scripts/script.md), so ask about that too.
+Before you decide, ask people which language they want to read, hear or watch. Some languages are written in more than one [script](../writing-systems-and-scripts/script.md), so ask about that too.
 
-You can also use Ethnologue to check a language code. Two languages can share a name, so open the entry for the code and make sure that it is the language you mean.<sup>11</sup> The codes there have three letters. If the language also has a two-letter code, use that one in the language tag.<sup>12</sup>
+Then plan the work. For a product in English, Arabic is a much bigger job than French. The [Arabic script](../writing-systems-and-scripts/arabic-script.md) runs from right to left, so the layout has to be mirrored. Its letters join, so you need a font that can join them. To see what your language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
+
+You can also use Ethnologue to check a language code. Two languages can share a name, so open the entry for the code and make sure that it is the language you mean.<sup>11</sup> The codes there have three letters. If the language also has a two-letter code, use that one in the language tag.<sup>12</sup> A few languages use the code of a larger group, such as `zh` for Mandarin Chinese and `ar` for Standard Arabic.<sup>13</sup>
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Compare a number from Ethnologue with a second source, such as a census. The CLDR team calls Ethnologue a great source to use with some caution, because many of its population figures are out of date or not well supported.<sup>13</sup> | Treat the number as the number of people who will use your product, or use a small number as the reason to leave a community out. |
-| In your [documentation](../../design-terms/design-systems/documentation.md), write the edition and the year beside the number. Say whether it counts [L1 speakers](l1-speakers.md), who learned the language first, [L2 speakers](l2-speakers.md), who learned it later, or both. Ethnologue gives the two groups separately when it has the data.<sup>14</sup> | Write "according to Ethnologue" with no year. |
+| Compare a number from Ethnologue with a second source, such as a census. The CLDR team calls Ethnologue a great source to use with some caution, because many of its population figures are out of date or not well supported.<sup>14</sup> | Treat the number as the number of people who will use your product, or use a small number as the reason to leave a community out. |
+| In your [documentation](../../design-terms/design-systems/documentation.md), write the edition and the year beside the number. Say whether it counts [L1 speakers](l1-speakers.md) (who learned the language first), [L2 speakers](l2-speakers.md) (who learned it later) or both. Ethnologue gives the two groups separately when it has the data.<sup>15</sup> | Write "according to Ethnologue" with no year. |
 
 ***
 
@@ -102,18 +104,19 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 <summary>To go from a name to a product: which code and formats go with the language? (6)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Its team tells people to check a code in Ethnologue and in other sources before they use it, because two languages can share a name
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. The number of people who use a language can decide which one a team adds, and people then read every label in that language
+* [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. The number of people who use a language can decide which one a team adds, and people then read every label in that language
 * [ISO 639](iso-639.md): the standard for language codes. Ethnologue uses the codes of its three-letter set, ISO 639-3. Two languages can share a name, so check that the code is for the language you mean
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a web page. It can be shorter than the three-letter code in Ethnologue, so look the tag up and do not copy the Ethnologue code into it
-* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, which sets how dates and numbers are written. A speaker number does not tell you which one to choose
-* [Macrolanguage](macrolanguage.md): a group of close languages with one code for the group. Arabic is one, so an entry for Egyptian Arabic in Ethnologue does not mean that `arz` is the right tag for the text
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language, and often a place, which sets how dates and numbers are written. A speaker number does not tell you which one to choose
+* [Macrolanguage](macrolanguage.md): a group of close languages with one code for the group. Arabic is one, so an entry for Egyptian Arabic in Ethnologue does not mean that `arz` is the right tag for text in Standard Arabic
 
 </details>
 
 <details>
 
-<summary>To choose a font: which script do people read, and does the font have it? (3)</summary>
+<summary>To choose a font: which script do people read, and does the font have it? (4)</summary>
 
+* [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Arabic and many other languages, from right to left. Read it before you plan the work, because the layout, the font and the line height can all change
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Ethnologue helps you choose a language, and then you still have to check that your font has every symbol the language needs
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Ask speakers which one they want to read on a screen, because a speaker number does not say
 * [SIL fonts](../../programming-terms/fonts/sil.md): fonts from SIL Global, the organization that also publishes Ethnologue. SIL has free fonts for many scripts, so look there when your font is missing symbols that a language needs
@@ -161,5 +164,6 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 10. "the right code is ‘ar’, Standard Arabic, which would be the one used for document and UI translation" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
 11. "There are many other cases where the same name is used for different languages" and "Click on the Ethnologue link and you get to the corresponding Ethnologue entry. Verify that is indeed the language" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
 12. "Once you have the right three-letter code, you are still not done" and "Use the two-letter code if there is one" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
-13. "The Ethnologue is a great source of information, but it must be approached with a certain degree of caution. Many of the population figures are out of date or not well substantiated" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
-14. "broken down into first and second language users when the data are available" - Methodology, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/methodology/](https://www.ethnologue.com/methodology/)
+13. "Unicode language and locale identifiers always use the Macrolanguage to identify the predominant form. Thus the Macrolanguage subtag ‘zh’ (Chinese) is used instead of ‘cmn’ (Mandarin)" and "the right code is ‘ar’, Standard Arabic" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+14. "The Ethnologue is a great source of information, but it must be approached with a certain degree of caution. Many of the population figures are out of date or not well substantiated" - Picking the Right Language Identifier, Unicode CLDR Project [https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code](https://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code)
+15. "broken down into first and second language users when the data are available" - Methodology, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/methodology/](https://www.ethnologue.com/methodology/)
