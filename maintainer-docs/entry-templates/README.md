@@ -37,7 +37,7 @@ Claude proposed these steps, and Sam decided on 2026-12-26 ("Ok, that sounds goo
 
 1. Something does not work on a real page. Usually Sam finds it while reading, or a test does.
 2. Whoever is working on that topic tries the new idea on one page.
-3. Sam approves it, changes it or drops it.
+3. Sam approves it, changes it or drops it. When she gives the words, they go in the template as she gave them. A limit that Claude would add to them is a question for her, and not a rule (Claude's proposal, after [record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md)).
 4. The same pull request updates the template file and its state block, with the reason. If the change affects other topics, note it on their templates too. If the standard format changed, change "Entry format" in [CONTRIBUTING.md](../../CONTRIBUTING.md) as well.
 5. An independent reviewer checks that the page and its template match.
 6. The older pages are listed in the state block, and are changed when their topic is next reviewed.
@@ -55,13 +55,14 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam app
 
 - [ ] The page matches its template, the [References](every-page.md#references) included, and `python3 scripts/references.py PAGE` finds no problem, and you have decided each reminder it prints. A fresh reviewer has compared the reason beside each term with that term's page.
 - [ ] Every piece of advice has been compared with Sam's own decision records, newest first, apart from the check of the facts. If one disagrees, the page does not go to her yet. A recording of a workshop shows how she explains something, and does not say what her method is.
-- [ ] No point appears twice.
-- [ ] A fresh reader who sees only "Why it matters" passes [its test](every-page.md#test-it), which asks something else about a term that is mostly about words.
+- [ ] No point appears twice on the page. The same connection may be on other pages too, from the side of their terms ([what may repeat](every-page.md#what-may-repeat-and-what-may-not)).
+- [ ] A fresh reader who sees only "Why it matters" says in their own words why the term matters, and then draws the map ([the test](every-page.md#test-it)).
+- [ ] "Why it matters" starts with [the template](every-page.md#why-it-matters-in-design-systems), or the page is one that keeps its own opening. Each blank is true.
 - [ ] A fresh reader has read every changed sentence [literally](every-page.md#every-sentence).
 - [ ] It is no longer than the page it replaces, unless she asked for more.
 - [ ] No section is there only because the template has it. Leave a section out when it would only repeat something.
 - [ ] The pull request lists everything that came off the page, each with one of three outcomes:
-  - **Cut:** it was more than a reader needs, or another page says it. Name that page.
+  - **Cut:** it was more than a reader needs, the page said it twice, or it was detail that another page has. Name that page. That another page has the same connection is not a reason to cut it.
   - **Moved:** name the page it is on now.
   - **Waiting:** the follow-up for the page that will hold it has a row for it, with where to find the text and its sources. A file in somebody's working folder is not enough.
 

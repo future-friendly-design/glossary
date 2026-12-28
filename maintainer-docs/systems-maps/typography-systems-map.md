@@ -322,7 +322,9 @@ On nearly every page the change starts in one of two places, and this is what ma
 
 ---
 
-## 3. Easy to mix up: which page says what
+## 3. Easy to mix up: which page has the detail
+
+The other pages may still say the connection from their own side; see [the README](README.md#which-page-has-the-detail).
 
 | Question | Home | The others |
 | --- | --- | --- |

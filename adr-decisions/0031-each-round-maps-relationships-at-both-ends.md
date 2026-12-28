@@ -1,7 +1,7 @@
 # 0031. Each round of work maps the relationships, at both ends
 
 **Status:** Accepted
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 
 ### What we learned:
 Before a term is added or reviewed, its relationships to the rest of the glossary are mapped, and each one is checked on both pages.
@@ -20,7 +20,7 @@ Sam asked for these to be looked at together: the term, its `child_of` term, its
 How it is done is Claude's choice, as follows.
 For each related page, ask whether the relationship is stated in the text at both ends, and not only in "Related terms and mentions".
 The page that holds a fact says, in one or two sentences, which decision the fact affects, and links to the page about that decision.
-That page explains the decision, so nothing is explained twice; see [0019](0019-a-fact-lives-on-one-page.md).
+That page explains the decision, so the full explanation is in one place; see [0019](0019-a-fact-lives-on-one-page.md). Each page may say the connection from its own side ([0040](0040-why-it-matters-starts-with-sams-template.md)).
 Where the two pages only mention each other, the bottom list is enough.
 Put the map in the pull request: each relationship, what each end said before, and what changed.
 Ascender and Descender were the first round.

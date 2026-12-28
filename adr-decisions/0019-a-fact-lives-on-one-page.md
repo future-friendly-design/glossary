@@ -1,7 +1,9 @@
 # 0019. A fact is explained on one page, and other pages link to it
 
 **Status:** Accepted
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-28
+
+> Revision note (2026-12-28): the full explanation is still on one page. Other pages may say the same connection from the side of their own term, in a sentence or two with a link, because Sam wants "to teach the same concept from multiple perspectives"; see [0040](0040-why-it-matters-starts-with-sams-template.md).
 
 ### What we learned:
 When a reader or an agent cannot find something the glossary already says, we add a link to the page that says it, not a second copy.

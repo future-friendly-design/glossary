@@ -1,7 +1,11 @@
 # 0038. "Why it matters" shows how a change travels
 
-**Status:** Accepted
-**Last updated:** 2026-12-27
+**Status:** Accepted, with the opening, the form and the test replaced by [0040](0040-why-it-matters-starts-with-sams-template.md)
+**Last updated:** 2026-12-28
+
+> Revision note (2026-12-28): the section now starts with a template that Sam gave, and every page uses its words.
+> [0040](0040-why-it-matters-starts-with-sams-template.md) replaces the rule below that a page "takes the move and not the words", the kinds of term with a form of their own, the test, and the open question about design token, design system and systems thinking pages.
+> What still holds: the term is one part of a system, and every "so" is checked by itself.
 
 ### What we learned:
 "Why it matters in design systems" shows the term as one part of a system: when to pay attention to it, and how one change leads to the next.

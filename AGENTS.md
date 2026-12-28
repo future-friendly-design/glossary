@@ -26,7 +26,7 @@ What the page sections hold, for a reader (a page has only the ones it needs, an
 | Section | What it holds |
 | --- | --- |
 | Definition | What the term is; `summary` in the frontmatter is a short version |
-| Why it matters in design systems | When to pay attention to it, and how a change to it, or because of it, reaches other parts |
+| Why it matters in design systems | Where the term belongs in a design system, what it is related to, and why that matters, with a real case |
 | Example | A concrete case |
 | How teams do it | Published design systems side by side, each linked to its source |
 | Do and don't | What to do about it, and what to avoid |
