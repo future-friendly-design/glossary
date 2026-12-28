@@ -273,5 +273,5 @@ It is closed, and last in Related terms and mentions.
 | State | Settled |
 | Last changed | 2026-12-28: "Why it matters" starts with Sam's template, and every sentence is simple, and a connection may be on several pages; see record 0040. Older changes are in records 0036 to 0039 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
-| "Why it matters" from the template | New on 2026-12-28, so no page has it yet. A page gets it when its section is next written or reviewed |
+| "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |
