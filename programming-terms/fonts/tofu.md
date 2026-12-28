@@ -103,11 +103,11 @@ When you see tofu in a product, treat it as a missing font and act on that. Find
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Tofu</summary>
+<summary>Backlinks: 13 pages that link to Tofu</summary>
 
 **Font terms (6):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md)
 
-**Language & linguistic terms (2):** [Autonym](../../language-terms/linguistics/autonym.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md)
+**Language & linguistic terms (3):** [Autonym](../../language-terms/linguistics/autonym.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Glottolog](../../language-terms/linguistics/glottolog.md)
 
 **Text encoding & character terms (3):** [Character encoding](../text-in-software/character-encoding.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md)
 
