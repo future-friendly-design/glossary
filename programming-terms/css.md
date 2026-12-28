@@ -135,7 +135,9 @@ Many decisions in a design file are written in CSS as the value of a property, s
 
 <details>
 
-<summary>Backlinks: 29 pages that link to CSS</summary>
+<summary>Backlinks: 39 pages that link to CSS</summary>
+
+**Typography (9):** [Ascender](../design-terms/typography/ascender.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Kerning](../design-terms/typography/kerning.md) · [Measure](../design-terms/typography/measure.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
 
 **Design tokens (11):** [Breakpoint](../design-terms/design-tokens/breakpoint.md) · [Casing](../design-terms/design-tokens/casing.md) · [Controlled vocabulary](../design-terms/design-tokens/controlled-vocabulary.md) · [Design token](../design-terms/design-token.md) · [Elevation](../design-terms/design-tokens/elevation.md) · [Naming pattern](../design-terms/design-tokens/naming-pattern.md) · [Separator](../design-terms/design-tokens/separator.md) · [Spacing](../design-terms/design-tokens/spacing.md) · [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) · [Token flattening](../design-terms/design-tokens/token-flattening.md) · [Token name](../design-terms/design-tokens/token-name.md)
 
@@ -146,6 +148,8 @@ Many decisions in a design file are written in CSS as the value of a property, s
 **Internationalization & localization terms (3):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Truncation](internationalization-and-localization/truncation.md)
 
 **Text encoding & character terms (1):** [Full-width](text-in-software/full-width.md)
+
+**Browse by topic (1):** [Typography](../terms/typography.md)
 
 </details>
 

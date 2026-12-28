@@ -160,13 +160,13 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Text style</summary>
+<summary>Backlinks: 21 pages that link to Text style</summary>
 
 **Design systems (2):** [Figma variable](../figma-variable.md) · [Style](style.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 
-**Typography (6):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Line height](../typography/line-height.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
+**Typography (8):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Line height](../typography/line-height.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
 
 **Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
 

@@ -38,28 +38,28 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), a script typeface is a typeface drawn to look like handwriting.<sup>1</sup>
+In [typography](../../terms/typography.md), a script typeface is a typeface drawn to look like handwriting.<sup>1</sup> The letters are often connected and slanted,<sup>2</sup> as on a wedding invitation.
 
-A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) shares, the look that makes them belong together. In this term, "script" names a style of drawing. It does not mean a [script](../../language-terms/writing-systems-and-scripts/script.md) in the sense used everywhere else in this glossary, which is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md), such as Latin, [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or Devanagari. One word, two different meanings.
+A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) shares, the look that makes them belong together. In this term, "script" names a style of drawing. It does not mean a [script](../../language-terms/writing-systems-and-scripts/script.md) in the sense used almost everywhere else in this glossary, which is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md), such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md). One word, two different meanings.
 
 ### Why it matters in design systems
 
-Think of a wedding invitation or the label on a jar of jam. The letters are often connected and slanted,<sup>2</sup> as if somebody wrote them by hand. A [brand](../design-tokens/brand.md) that wants this feeling can use a script typeface for its headings. That is a typography decision in a [design system](../design-system.md), and it depends on the font in the code, the file that holds the shapes. Look at the decision again when the product adds a [language](../../language-terms/linguistics/language.md) that is written with other symbols.
+If we zoom out to look at a [design system](../design-system.md), a script typeface is part of typography, and is related to your [brand](../design-tokens/brand.md) and the languages your product supports. It matters because it can make a heading feel like a wedding invitation. But a [font](../../programming-terms/fonts/font.md) can only show the symbols it has shapes for. In another language, the same heading can lose that feeling.
 
-A [font](../../programming-terms/fonts/font.md) can only show the symbols it has shapes for. Pacifico is a font that looks like handwriting, and it covers the Latin and Cyrillic scripts.<sup>3</sup> In a heading set in Pacifico, the word `Welcome` looks as if it was written with a brush. Now the heading is translated into Arabic and Hindi, and the text style still asks for Pacifico. The font has no shapes for مرحبا or नमस्ते, so the browser goes on to another font,<sup>4</sup> called a [fallback font](../../programming-terms/fonts/fallback-font.md). In our test, both words appeared in a plain font from the computer.<sup>5</sup> The words are there, and the feeling is gone.
+Pacifico is a font that looks like handwriting, and it covers the Latin and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) scripts.<sup>3</sup> Say your team uses it for headings, and `Welcome` looks as if somebody wrote it with a brush. Then the heading is translated into Arabic and Hindi. Pacifico has no shapes for مرحبا or नमस्ते, so the browser goes on to another font,<sup>4</sup> called a [fallback font](../../programming-terms/fonts/fallback-font.md). In our test, both words appeared in a plain font from the computer.<sup>5</sup> The words are there, and the feeling is gone.
 
-Looking for another font with connected letters does not solve it. In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), connected letters look like handwriting, because printed Latin letters usually stand apart. In Arabic, they are not a clue to a style, because the script is connected in print as well.<sup>6</sup> The letters kāf ك, tāʾ ت and bāʾ ب are written كتب, joined, in plain typefaces and ornate ones alike. This is a rule of the script, called [joining](../../language-terms/writing-systems-and-scripts/joining.md). Other scripts have handwriting styles with other jobs. Kai, a style for Chinese text with clear handwriting features, is commonly used in official documents and textbooks.<sup>7</sup>
+Another font with connected letters may not bring it back. In Latin, connected letters look like handwriting, because printed ones usually stand apart. Arabic letters [join](../../language-terms/writing-systems-and-scripts/joining.md) in print as well,<sup>6</sup> so connected letters are no sign of handwriting there. In Chinese, a style with clear handwriting features, called Kai, is commonly used in official documents and textbooks.<sup>7</sup>
 
-So the choice may not carry over. For each new script, a team asks a designer who reads it which style carries the same feeling. It may not be a handwriting style at all. The product can then have a different typeface for each script, and the code names each of those fonts, so that the browser does not have to pick one.
+So for each new script, ask a designer who reads it which typeface carries the same feeling. It may not look like handwriting at all. Then name that font in the code, so that the browser does not have to pick one.
 
-The word "script" can confuse that conversation. "Does the brand have a script?" and "Which scripts does the brand font support?" sound like the same subject. They are not:
+The word "script" can confuse that conversation, because it has two meanings:
 
 | What somebody says | What "script" means there | Examples |
 | --- | --- | --- |
-| "A script typeface", "a script font", "set the headline in a script" | A style of typeface that imitates handwriting | Snell Roundhand, Zapfino, Mistral<sup>8</sup> |
+| "A script typeface", "a script font", "set the headline in a script" | A style of typeface that looks like handwriting | Snell Roundhand, Zapfino, Mistral<sup>8</sup> |
 | "The Arabic script", "the font supports three scripts", "[right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) scripts" | A set of symbols used to write languages | Latin, Arabic, Devanagari |
 
-So write "script typeface" or "handwriting style" in full in guidelines, and keep the bare word "script" for the symbols a language is written with. A [design token](../design-token.md), a named design decision that tools and code share, can be read both ways if it is called `script`.
+In your guidelines, write "script typeface" in full, and keep "script" for the symbols a language is written with. A [design token](../design-token.md) called `script` can be read both ways, so choose a clearer name.
 
 ***
 
@@ -102,8 +102,10 @@ So write "script typeface" or "handwriting style" in full in guidelines, and kee
 
 <details>
 
-<summary>To carry the feeling into another script: does handwriting mean the same there? (3)</summary>
+<summary>To carry the feeling into another script: does handwriting mean the same there? (5)</summary>
 
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): some handwriting fonts, such as Pacifico, cover it as well as Latin. Check this for each font before you choose it
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi. A handwriting font made for Latin may have no shapes for it, and then the heading appears in another font
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese. Kai, a style with clear handwriting features, is common in official documents and textbooks
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. It holds in every typeface, so joined Arabic letters are no sign of a handwriting style
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): printed Latin letters usually stand apart, so connected letters look like handwriting

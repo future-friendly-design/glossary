@@ -27,30 +27,30 @@ license: CC-BY-4.0
 
 ## Definition
 
-In [typography](../../terms/typography.md), measure is the length of a line of text, usually counted in characters per line.<sup>1</sup> A [character](../../programming-terms/text-in-software/character.md) here is one letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) of a script, or one digit, [punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) or space.
+In [typography](../../terms/typography.md), measure is the length of a line of text, usually counted in characters per line.<sup>1</sup> Every letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) usually counts as one [character](../../programming-terms/text-in-software/character.md), and so does every digit, [punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) and space.
 
 "Line length" is the everyday name for the same thing, the distance from one edge of a block of text to the other.<sup>2</sup> It is counted in characters because a width in centimetres or pixels holds more characters when the type is small and fewer when it is large.<sup>3</sup> Measure works together with [line height](line-height.md), which is how much space each line takes up.
 
 ### Why it matters in design systems
 
-Measure is where typography meets the [components](../component.md) that hold text, such as a card or a dialog. The width, the typeface and the script decide together how many characters fit in a line, and that affects how easily a person can read the text. Look at the measure again when a column gets wider, when the typeface changes, and when the product adds a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.
+If we zoom out to look at a [design system](../design-system.md), measure is part of typography, and is related to the [components](../component.md) and layouts that decide how wide a block of text can get. It matters because in a very long line, it is easy to lose your place.
 
-Open an article on a wide screen. If the text runs from edge to edge, you reach the end of a line and have trouble finding the start of the next one.<sup>4</sup> Nobody changed the text. The layout got wider, and the lines got longer with it. For people with some reading or vision disabilities, long lines can become a serious barrier.<sup>5</sup>
+Picture an article on a wide screen, with text that runs from one edge to the other. You reach the end of a line, and you have trouble finding the start of the next one.<sup>4</sup> For people with some reading or vision disabilities, long lines can become a serious barrier.<sup>5</sup> The text needs a limit on its width.
 
-The [typeface](../../programming-terms/fonts/typeface.md) changes the measure too. Its symbols can be wider or narrower at the same font size. We set one English text at 16px in a column 600 pixels wide. In Open Sans a line held about 79 characters on average, and in EB Garamond about 92.<sup>6</sup> That is more than any number in the table below, and nobody touched the layout. So when the typeface changes, the team works out the width again.
+But one width does not suit all text. A new [typeface](../../programming-terms/fonts/typeface.md) can make lines longer, even when nobody touches the layout. We set the same English text in the same column twice, at the same font size. In Open Sans, a line held about 79 characters on average. In EB Garamond, it held about 92,<sup>6</sup> which is more than any number in the table below. So check the width again when the typeface changes.
 
-The script decides what a good number is. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>7</sup> In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowel marks and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the consonants,<sup>8</sup> so they add to the count and not to the length of the line.
+When you add a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), look for the number of characters that suits it. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>7</sup> In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowel [marks](../../language-terms/writing-systems-and-scripts/mark.md) and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the consonants,<sup>8</sup> so each one counts as a character, but the line gets no longer. In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column.
 
-So a measure is a number plus the script it was counted in. These are the numbers people quote, and the text that each one is about:
+When the measure changes, look at the [line height](line-height.md) next, because longer lines usually need more space between them.<sup>9</sup>
+
+These are some numbers that people quote, and the text each one is about:
 
 | Where the number comes from | What it says | What it is about |
 | --- | --- | --- |
-| Butterick's Practical Typography, a style guide | An average of 45 to 90 characters, counting spaces<sup>9</sup> | Text in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) |
-| A print guideline, quoted in The Elements of Typographic Style Applied to the Web | 45 to 75 characters for one column of text, with 66 as the ideal<sup>10</sup> | One column of text in a serif typeface |
-| Requirements for Japanese Text Layout, from the W3C | At most about 40 characters in horizontal text, and about 52 in vertical text<sup>11</sup> | Japanese text |
-| WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, success criterion 1.4.8 | Readers can get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean<sup>12</sup> | Web pages. It is a requirement at Level AAA, the strictest. The page does not have to provide this, because the browser can<sup>13</sup> |
-
-When the measure changes, a team looks at the [line height](line-height.md) next, because longer lines usually need more space between them.<sup>14</sup>
+| Butterick's Practical Typography, a style guide | An average of 45 to 90 characters, counting spaces<sup>10</sup> | Text in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) |
+| A print guideline, quoted in The Elements of Typographic Style Applied to the Web | 45 to 75 characters for one column of text, with 66 as the ideal<sup>11</sup> | One column of text in a serif typeface |
+| Requirements for Japanese Text Layout, from the W3C | At most about 40 characters in horizontal text, and about 52 in vertical text<sup>12</sup> | Japanese text |
+| WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, success criterion 1.4.8 | Readers can get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean<sup>13</sup> | Web pages. It is a requirement at Level AAA, the strictest. The page does not have to provide this, because the browser can<sup>14</sup> |
 
 ### Example
 
@@ -70,7 +70,7 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 
 ### Common mistake
 
-**Reading `ch` as "characters".** In CSS, the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>16</sup> In most fonts, most Latin letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>17</sup> <sup>18</sup> In a monospaced font, where every Latin character has the same width, the box holds 66.<sup>19</sup>
+**Reading `ch` as "characters".** In [CSS](../../programming-terms/css.md), the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>16</sup> In most fonts, most Latin letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>17</sup> <sup>18</sup> In a monospaced font, where every Latin character has the same width, the box holds 66.<sup>19</sup>
 
 Chinese, Japanese and Korean text is different, because its characters are about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
 
@@ -88,9 +88,10 @@ Chinese, Japanese and Korean text is different, because its characters are about
 
 <details>
 
-<summary>To choose a maximum width: how long can a line get before reading is hard? (4)</summary>
+<summary>To choose a maximum width: how long can a line get before reading is hard? (5)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): at its strictest level, the WCAG 2.2 standard says that readers can get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean
+* [Design system](../design-system.md): shares components across teams. Set a maximum width for text once, so that each team does not have to choose its own
 * [Design token](../design-token.md): a named design decision that tools and code share. Save the maximum width as a token, in a unit that grows with the text and not in pixels
 * [Line height](line-height.md): how much space each line takes up. Longer lines usually need more, so check the line height when the measure changes
 * [Readability](readability.md): how comfortably a reader moves through a block of text. In a long line, the start of the next line is harder to find
@@ -99,10 +100,12 @@ Chinese, Japanese and Korean text is different, because its characters are about
 
 <details>
 
-<summary>To count the characters in a line: what counts, and what can mislead you? (5)</summary>
+<summary>To count the characters in a line: what counts, and what can mislead you? (7)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit that measure is usually counted in. A letter, a digit and a space each count as one
+* [CSS](../../programming-terms/css.md): the code that styles web pages. Choose the unit with care, because a width in `ch` is not a number of characters
 * [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not always mean 66 characters
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. In Thai text, a vowel mark above a consonant can add to the count, and not to the length of the line
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Each one counts as a character in the measure
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts `é` as one character, and it can also count as two
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it adds a character to the count, and adds nothing to the length of the line
@@ -152,15 +155,15 @@ Chinese, Japanese and Korean text is different, because its characters are about
 3. "Measuring in inches or centimeters is less useful because the point size of the font affects the number of characters per inch" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
 4. "As line length increases, your eye has to travel farther from the end of one line to the beginning of the next, making it harder to track your progress vertically" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
 5. "For people with some reading or vision disabilities, long lines of text can become a significant barrier" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
-6. Our own test, December 2026: an English text of 1,661 characters, counting spaces, in Chrome 159 and Firefox 162 on a Mac. We divided the number of characters by the number of lines, which was 21 in Open Sans and 18 in EB Garamond. Another text gives slightly different numbers
+6. Our own test, December 2026: an English text of 1,661 characters, counting spaces, at 16px in a column 600 pixels wide, in Chrome 159 and Firefox 162 on a Mac. We divided the number of characters by the number of lines, which was 21 in Open Sans and 18 in EB Garamond. Another text gives slightly different numbers
 7. "Chinese, Japanese and Korean (CJK) characters are approximately twice as wide as non-CJK characters when both types of characters are displayed with characteristics that achieve the same readability, so the maximum line width for CJK characters is half that of non-CJK characters" - Understanding Success Criterion 1.4.8: Visual Presentation, W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html)
 8. "Thai places vowel and tone marks above base characters, one above the other" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
-9. The page gives the range as 45 to 90 (written with a dash): "Aim for an average line length of" 45 to 90 "characters, including spaces" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
-10. "Anything from 45 to 75 characters is widely regarded as a satisfactory length of line for a single-column page set in a serifed text face in a text size. The 66-character line (counting both letters and spaces) is widely regarded as ideal" - Choose a comfortable measure, The Elements of Typographic Style Applied to the Web [https://webtypography.net/2.1.2](https://webtypography.net/2.1.2)
-11. "The best line length (number of characters per line) is around 52 characters, maximum, in vertical writing mode, and 40 characters, maximum, in horizontal writing mode" - Requirements for Japanese Text Layout, W3C Working Group Note, 11 August 2020 [https://www.w3.org/TR/2020/NOTE-jlreq-20200811/](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/)
-12. "Width is no more than 80 characters or glyphs (40 if CJK)" - Success Criterion 1.4.8 Visual Presentation (Level AAA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation)
-13. "The mechanism can be provided by the browser or other user agent. Content is not required to provide the mechanism" - Note 1 to Success Criterion 1.4.8 Visual Presentation (Level AAA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation)
-14. "Longer lines usually require more line height" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)
+9. "Longer lines usually require more line height" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)
+10. The page gives the range as 45 to 90 (written with a dash): "Aim for an average line length of" 45 to 90 "characters, including spaces" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
+11. "Anything from 45 to 75 characters is widely regarded as a satisfactory length of line for a single-column page set in a serifed text face in a text size. The 66-character line (counting both letters and spaces) is widely regarded as ideal" - Choose a comfortable measure, The Elements of Typographic Style Applied to the Web [https://webtypography.net/2.1.2](https://webtypography.net/2.1.2)
+12. "The best line length (number of characters per line) is around 52 characters, maximum, in vertical writing mode, and 40 characters, maximum, in horizontal writing mode" - Requirements for Japanese Text Layout, W3C Working Group Note, 11 August 2020 [https://www.w3.org/TR/2020/NOTE-jlreq-20200811/](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/)
+13. "Width is no more than 80 characters or glyphs (40 if CJK)" - Success Criterion 1.4.8 Visual Presentation (Level AAA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation)
+14. "The mechanism can be provided by the browser or other user agent. Content is not required to provide the mechanism" - Note 1 to Success Criterion 1.4.8 Visual Presentation (Level AAA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation)
 15. "Represents the calculated font-size of the element" - length, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/length](https://developer.mozilla.org/en-US/docs/Web/CSS/length)
 16. The ch unit is "measured as the used advance measure of the “0” (ZERO, U+0030) glyph in the font used to render it" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
 17. "despite what the letters ch might imply, ch units are not “character” units" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)

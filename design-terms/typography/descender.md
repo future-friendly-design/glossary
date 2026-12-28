@@ -46,17 +46,17 @@ The opposite of a descender is an [ascender](ascender.md), the part of a glyph t
 
 In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the lowercase letters g, j, p, q and y are the most common ones with descenders.<sup>2</sup> In italic styles, the letter f often has one too. Digits can also have descenders. In the [figure style](figure-styles.md) called oldstyle, they are usually the 3, 4, 5, 7 and 9.<sup>3</sup>
 
+In a font file, "descender" is also the name of a number, and it is written as a negative value.<sup>4</sup> It tells software how much room to leave below the baseline, and [CSS](../../programming-terms/css.md), the code that styles web pages, calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>5</sup>
+
 ### Why it matters in design systems
 
-Below a line of text comes something else: the next line, or the bottom edge of a button. In a [design system](../design-system.md), typography and spacing together decide how much room there is in between, and descenders are one part of the text that reaches down into it, so there has to be enough room for them. A team has to look at that room again when the [typeface](../../programming-terms/fonts/typeface.md) changes or a product adds a language.
+If we zoom out to look at a [design system](../design-system.md), descenders are part of typography, and are related to the [line height](line-height.md) and to the padding in [components](../component.md) such as buttons. They matter because they hang down into the space under a line of text. When there is not enough room for them, they can touch the next line, or the space under a label can look smaller than your team planned.
 
-In a paragraph, the tails of letters such as p and g reach towards the next line. The [line height](line-height.md) saved in the [text style](../design-systems/text-style.md) keeps the two apart. When the typeface changes to one with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>4</sup> so it has to go up.
+In a paragraph, the tails of letters such as p and g reach towards the next line. If you change to a [typeface](../../programming-terms/fonts/typeface.md) with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>6</sup> and the lines are harder to read. When your team raises it in the [text style](../design-systems/text-style.md), the rows and buttons that hold the text may need to grow.
 
-The language decides what the descenders meet in the next line. In English, that is mostly plain letters. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), so put `gyp` above `ÉÀ` to test it. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), descenders themselves can reach much further from the baseline than they do in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>5</sup> When the line height goes up, for a new typeface or a new language, the rows and buttons that hold the text may need to grow.
+A new [language](../../language-terms/linguistics/language.md) can also use up that space. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `gyp` above `ÉÀ` to test it. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the descenders themselves can reach much further from the baseline than they do in Latin.<sup>7</sup>
 
-Put the word `page` in a button and `HELLO` in the one beside it. CSS, the code that styles web pages, can cut the text box at the baseline with [vertical trim](vertical-trim.md). This happens only when somebody turns it on,<sup>6</sup> and then the tails of the `p` and the `g` hang below the box. The padding is the same number in both buttons, and it looks tighter under `page`.
-
-In a font file, "descender" is also the name of a number, and it is written as a negative value.<sup>7</sup> It tells software how much room to leave below the baseline, and CSS calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>8</sup>
+Now put the word `page` in a button, and `HELLO` in the one beside it. A setting called [vertical trim](vertical-trim.md) can cut the text box at the baseline. On the web, this happens only when somebody turns it on.<sup>8</sup> The tails of the `p` and the `g` then hang below the box. The padding is the same number in both buttons, and it looks tighter under `page`.
 
 ***
 
@@ -68,8 +68,10 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>To give text enough room: what has to change when descenders are longer? (6)</summary>
+<summary>To give text enough room: what has to change when descenders are longer? (8)</summary>
 
+* [Component](../component.md): a reusable part of an interface, such as a button. When its text box is cut at the baseline, the padding looks tighter under a word with descenders
+* [CSS](../../programming-terms/css.md): the code that styles web pages. It can cut the text box at the baseline, and then descenders hang below the box
 * [Design system](../design-system.md): decides how much room there is below a line of text. Look at that decision again when the typeface or the language changes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Its "descender" number tells software how much room to leave below the baseline
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, descenders can touch the next line, or be cut off by the edge of a box
@@ -81,10 +83,11 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>To add a language: what changes below the line? (4)</summary>
+<summary>To add a language: what changes below the line? (5)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `gyp` above `ÉÀ`
+* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. It decides which letters and accents meet between two lines, so test the line height with real text in each language
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): consonants and marks can reach well below Latin descenders, so test the line height with real Thai words
 
@@ -129,8 +132,8 @@ In a font file, "descender" is also the name of a number, and it is written as a
 1. "A descender goes the other way: It’s a downward vertical stroke that extends below the baseline, such as the stem of a lowercase g or p" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
 2. "The lower-case g, j, p, q, and y are the most common characters with descenders" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 3. "In italics, f often has a descender. The old-style numerals 3, 4, 5, 7, and 9 also have descenders" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
-4. "In paragraph text, the interplay between the descenders of one line with the ascenders of the line below can be a good indicator of an appropriate line height setting. If they touch, the line height is too tight" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
-5. "Arabic ascenders and descenders extend much further than those of the Latin script" - Text Layout Requirements for the Arabic Script, W3C Group Draft Note, 2 October 2025 [https://www.w3.org/TR/2025/DNOTE-alreq-20251002/](https://www.w3.org/TR/2025/DNOTE-alreq-20251002/)
-6. "Use the alphabetic baseline as the under edge", and for text-box-trim, "Initial: none" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-7. "typoDescender: the depth of the descenders in units (negative value)" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
-8. "Note that these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+4. "typoDescender: the depth of the descenders in units (negative value)" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
+5. "Note that these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+6. "In paragraph text, the interplay between the descenders of one line with the ascenders of the line below can be a good indicator of an appropriate line height setting. If they touch, the line height is too tight" - Ascenders & descenders, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/ascenders_descenders](https://fonts.google.com/knowledge/glossary/ascenders_descenders)
+7. "Arabic ascenders and descenders extend much further than those of the Latin script" - Text Layout Requirements for the Arabic Script, W3C Group Draft Note, 2 October 2025 [https://www.w3.org/TR/2025/DNOTE-alreq-20251002/](https://www.w3.org/TR/2025/DNOTE-alreq-20251002/)
+8. "Use the alphabetic baseline as the under edge", and for text-box-trim, "Initial: none" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

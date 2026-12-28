@@ -51,18 +51,18 @@ tags:
 
 In [typography](../../terms/typography.md), figure styles are the different designs a font can hold for a whole set of digits, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
 
-Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a writing system look and feel cohesive.<sup>2</sup> A script is a set of symbols used for writing.
+Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the [script](../../language-terms/writing-systems-and-scripts/script.md) in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.<sup>2</sup> A script is a set of symbols used for writing.
 
 "Figure" is the word typographers use for a digit.<sup>3</sup> A figure style is a set of [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) holds, for the same ten [characters](../../programming-terms/text-in-software/character.md), such as 0 to 9. Choosing a style changes how the digits look and how wide they are, but not which characters are in the text.<sup>4</sup>
 
-The examples here use the digits 0 to 9, which are used with the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) and with a large variety of [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md).<sup>5</sup> Many [scripts](../../language-terms/writing-systems-and-scripts/script.md) also have digits of their own,<sup>6</sup> such as the digits ٠ to ٩ used with the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), ० to ९ in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and ๐ to ๙ in the [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md). Those are different characters. Choosing between them and 0 to 9 is a decision about a [language](../../language-terms/linguistics/language.md) and its readers, not a figure style.
+The examples here use the digits 0 to 9, which are used with the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) and with a large variety of writing systems.<sup>5</sup> Many scripts also have digits of their own,<sup>6</sup> such as the digits ٠ to ٩ used with the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), ० to ९ in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and ๐ to ๙ in the [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md). Those are different characters. Choosing between them and 0 to 9 is a decision about a [language](../../language-terms/linguistics/language.md) and its readers, not a figure style.
 
-[OpenType](../../programming-terms/fonts/opentype.md) is a font file format. Each style has an [OpenType feature](../../programming-terms/fonts/opentype-features.md), which is a named instruction in a font file that tells software how to swap or place the font's glyphs, and a value of the CSS property `font-variant-numeric`. CSS is the code that styles web pages.
+[OpenType](../../programming-terms/fonts/opentype.md) is a font file format. A font in that format has a named instruction for each style it holds, called an [OpenType feature](../../programming-terms/fonts/opentype-features.md). It tells software which glyphs to use. On the web, you ask for a style with the [CSS](../../programming-terms/css.md) property `font-variant-numeric`. CSS is the code that styles web pages.
 
 | Choice | Style        | What it is                                                                                                                                                         | OpenType feature and CSS value            |
 | ------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------- |
 | Shape  | Lining       | Digits that line up at the top and bottom, usually at the height of capital letters.<sup>7</sup> They fit text set in all capitals.<sup>8</sup>                     | `lnum`, `lining-nums`<sup>9</sup>         |
-| Shape  | Oldstyle     | Digits designed to look more like lowercase letters. Some are short, some have a [descender](descender.md) that drops below the baseline and some have an [ascender](ascender.md) that rises above the others.<sup>10</sup> They fit running text.<sup>11</sup> | `onum`, `oldstyle-nums`<sup>12</sup>      |
+| Shape  | Oldstyle     | Digits designed to look more like lowercase letters. Some are short, some have a [descender](descender.md) that drops below the [baseline](baseline.md) and some have an [ascender](ascender.md) that rises above the others.<sup>10</sup> They fit running text.<sup>11</sup> | `onum`, `oldstyle-nums`<sup>12</sup>      |
 | Width  | Tabular      | Every digit takes the same width.<sup>13</sup>                                                                                                                     | `tnum`, `tabular-nums`<sup>14</sup>       |
 | Width  | Proportional | Each digit takes a width that suits its own shape.<sup>15</sup>                                                                                                    | `pnum`, `proportional-nums`<sup>16</sup>  |
 
@@ -72,23 +72,19 @@ Two other features are easy to mix up with figure styles. A slashed zero helps t
 
 ### Why it matters in design systems
 
-Look at a bank statement. The amounts are easy to compare, because every digit sits under another digit. That only works when all the digits have the same width. The amounts also have to line up on the right, with the same number of decimals.
+If we zoom out to look at a [design system](../design-system.md), figure styles are part of typography, and are related to the font files in the code and to [components](../component.md) that show numbers, such as a table of prices or a timer. They matter because people compare amounts by looking down a column, and that is easier when every digit sits right under another digit. For that, all the digits have to be equally wide.
 
-The width of the digits belongs to the typography of a [design system](../design-system.md), and the font file in the code decides it. In some fonts all digits have the same width to begin with, and in others they do not.<sup>21</sup> That matters when numbers stand in a column, such as in a price list, or change while somebody watches, such as in a timer, where they can shift. It matters again when the font changes.
+In some fonts the digits have the same width from the start.<sup>21</sup> In others you have to ask for tabular figures. Your team can save that choice in the [text style](../design-systems/text-style.md) for tables, prices and timers, or in a [design token](../design-token.md). But not every font has tabular figures.<sup>22</sup> When they are missing, a browser shows the ordinary digits,<sup>23</sup> and nothing warns you.
 
-For tables, prices and timers, a team saves the figure style in the text [style](../design-systems/style.md), or in a separate [design token](../design-token.md), a named design decision that tools and code share. Then the digits do not depend on what one font does by default, as long as the font holds that style. Not every font does.<sup>22</sup> When the style is missing, a browser shows the digits as they are,<sup>23</sup> with no warning.
+Say your price table asks for tabular figures, and the font is Open Sans. The amounts `1,111.11` and `8,000.00` are equally wide, so their digits line up. Then your team changes the font to DM Sans. The file on Google Fonts has no tabular figures, and `8,000.00` is now almost twice as wide as `1,111.11`.<sup>24</sup> The digits no longer sit under each other, so the prices are harder to compare.
 
-Take a price table that asks for tabular figures. In the font Open Sans, `1,111.11` and `8,000.00` are equally wide. Then the team changes the font to DM Sans. Its file on Google Fonts has no tabular figures, and `8,000.00` is almost twice as wide as `1,111.11`.<sup>24</sup> The digits no longer sit under each other, so the prices are harder to compare. Each time the font changes, the team checks that the digits are still equally wide. If they are not, the table needs another font.
-
-A smaller copy of the same font can lose its figure styles. One widely used tool for [font subsetting](../../programming-terms/fonts/font-subsetting.md), which makes such copies, leaves the four figure features out unless told otherwise.<sup>25</sup>
-
-A new language brings one more check. The features are not limited to any [script](../../language-terms/writing-systems-and-scripts/script.md).<sup>26</sup> <sup>27</sup> Whether a font holds them for another script's own digits depends on that font, so test it with those digits. In Noto Sans Thai, the digits 0 and 1 were equally wide, but ๑ was narrower than ๐. That font has no tabular figures.<sup>28</sup>
+So check the digits each time the font changes, even when somebody only makes a smaller copy of the font file. Making such a copy is called [font subsetting](../../programming-terms/fonts/font-subsetting.md), and one widely used tool for it leaves tabular figures out unless you ask for them.<sup>25</sup> Check again when you add a language that has digits of its own. In our test of [Noto Sans Thai](../../programming-terms/fonts/noto-fonts.md), 0 and 1 were equally wide, but the Thai digit ๑ was narrower than ๐.<sup>26</sup> If the digits are not equally wide, the table needs another font.
 
 ### Examples
 
-1. **A column of prices.** Use tabular lining figures. To check a font, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>29</sup>
-2. **A date inside a sentence.** The default figures of the font are fine here, because they were put there to work across a range of contexts.<sup>30</sup> If you want "in 2019" to blend in with the words around it, try oldstyle proportional figures.
-3. **Numbers beside capitals.** In a heading such as "GATE 42", use lining figures. They come closest to the height of the capitals, the [cap height](cap-height.md).<sup>31</sup>
+1. **A column of prices.** Use tabular lining figures. Line the amounts up on the right, with the same number of decimals. To check a font, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>27</sup>
+2. **A date inside a sentence.** The default figures of the font are fine here, because they were put there to work across a range of contexts.<sup>28</sup> If you want "in 2019" to blend in with the words around it, try oldstyle proportional figures.
+3. **Numbers beside capitals.** In a heading such as "GATE 42", use lining figures. They come closest to the height of the capitals, the [cap height](cap-height.md).<sup>29</sup>
 
 ***
 
@@ -105,20 +101,23 @@ A new language brings one more check. The features are not limited to any [scrip
 
 <details>
 
-<summary>To line numbers up in a table: where do you set the style? (3)</summary>
+<summary>To line numbers up in a table: where do you set the style? (5)</summary>
 
+* [Component](../component.md): a reusable part of an interface, such as a table or a timer. Ask for tabular figures in the ones that show amounts in a column
+* [CSS](../../programming-terms/css.md): the code that styles web pages. `font-variant-numeric` asks for a figure style, and nothing warns you when the font does not hold it
 * [Design system](../design-system.md): when it changes its font, the prices in a table can stop lining up, so check that the digits of the new font are equally wide
 * [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in a token, and check that the font holds that style, because the token cannot add it
-* [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Save the figure style in the text style for tables, prices and timers
+* [Text style](../design-systems/text-style.md): saves the font, the size and the other settings of a text together. Save the figure style in the one for tables, prices and timers
 
 </details>
 
 <details>
 
-<summary>To choose or change a font: does it hold the style you need? (4)</summary>
+<summary>To choose or change a font: does it hold the style you need? (5)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. It may have only one set of digits, and it decides which set is the default
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the figure styles, so ask for them by name
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a collection of free fonts for many scripts. A font for a script does not always have tabular digits for it, so test the digits you use
 * [OpenType](../../programming-terms/fonts/opentype.md): the font file format in which each figure style has a named feature
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. `tnum` turns on tabular figures, the ones that line up in columns
 
@@ -141,9 +140,10 @@ A new language brings one more check. The features are not limited to any [scrip
 
 <details>
 
-<summary>To match digits with the text around them: which heights and shapes fit? (4)</summary>
+<summary>To match digits with the text around them: which heights and shapes fit? (5)</summary>
 
 * [Ascender](ascender.md): the part of a glyph that rises above the short letters. Some oldstyle digits have one, so they blend in with lowercase text
+* [Baseline](baseline.md): the invisible line that symbols are lined up on. Lining digits line up at the bottom, and some oldstyle digits drop below the baseline
 * [Cap height](cap-height.md): the height of the capital letters. Lining digits usually come closest to it, so use them beside words in capitals
 * [Descender](descender.md): the part of a glyph that drops below the baseline. Some oldstyle digits have one
 * [Small caps](small-caps.md): capitals in a smaller design. Some fonts have digits that are made to sit beside them
@@ -215,9 +215,7 @@ A new language brings one more check. The features are not limited to any [scrip
 23. "When a font lacks support for a given underlying font feature, text is simply rendered as if that font feature was not enabled" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 7.2 Feature and variation precedence [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#feature-variation-precedence](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#feature-variation-precedence)
 24. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with both fonts from Google Fonts, a font size of 16px and `font-variant-numeric: tabular-nums`. In Open Sans both amounts were 63px wide. In DM Sans `1,111.11` was 36px wide and `8,000.00` was 69px. The list of features in the DM Sans font file has no `tnum`. The file is at [https://github.com/google/fonts/tree/main/ofl/dmsans](https://github.com/google/fonts/tree/main/ofl/dmsans)
 25. "By default, 'calt', 'ccmp', 'clig', 'curs', 'dnom', 'frac', 'kern', 'liga', 'locl', 'mark', 'mkmk', 'numr', 'rclt', 'rlig', 'rvrn', and all features required for script shaping are preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
-26. 'lnum' and 'onum', each: "Script/language sensitivity: None" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
-27. 'pnum' and 'tnum', each: "Script/language sensitivity: None" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-28. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with Noto Sans Thai from Google Fonts at a font size of 100px. Four of the digit ๑ were 218px wide and four of the digit ๐ were 228px, with and without `font-variant-numeric: tabular-nums`. Four of the digit 1 and four of the digit 0 were both 228.8px wide. The list of features in the font file has no `tnum`
-29. "To check if your font has tabular figures, type a line of zeroes above a line of ones. If they're the same length, then your font has tabular figures" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-30. "It's never wrong to use the default figures in your font" and "Those are put in the default position because they're intended to work well across a range of contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-31. "Lining figures are always preferred for all caps text because they come closest to cap height" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+26. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with Noto Sans Thai from Google Fonts at a font size of 100px. Four of the digit ๑ were 218px wide and four of the digit ๐ were 228px, with and without `font-variant-numeric: tabular-nums`. Four of the digit 1 and four of the digit 0 were both 228.8px wide. The list of features in the font file has no `tnum`
+27. "To check if your font has tabular figures, type a line of zeroes above a line of ones. If they're the same length, then your font has tabular figures" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+28. "It's never wrong to use the default figures in your font" and "Those are put in the default position because they're intended to work well across a range of contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+29. "Lining figures are always preferred for all caps text because they come closest to cap height" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)

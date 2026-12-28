@@ -179,13 +179,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Cyrillic script</summary>
+<summary>Backlinks: 19 pages that link to Cyrillic script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Greek script](greek-script.md) · [Latin script](latin-script.md) · [Mongolian script (traditional)](mongolian-script.md) · [Orthography](orthography.md) · [Text direction](text-direction.md)
 
 **Language & linguistic terms (2):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md)
 
-**Typography (4):** [Cap height](../../design-terms/typography/cap-height.md) · [Legibility](../../design-terms/typography/legibility.md) · [Small caps](../../design-terms/typography/small-caps.md) · [x-height](../../design-terms/typography/x-height.md)
+**Typography (5):** [Cap height](../../design-terms/typography/cap-height.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [x-height](../../design-terms/typography/x-height.md)
 
 **Font terms (4):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 

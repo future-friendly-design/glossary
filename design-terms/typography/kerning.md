@@ -44,21 +44,21 @@ Kerning is not [tracking](tracking.md), which changes the space between all the 
 
 | Who | What they do |
 | --- | --- |
-| The type designer | Finds the pairs that sit badly together, and stores how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>6</sup> In [OpenType](../../programming-terms/fonts/opentype.md), a font file format, they usually belong to a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in [GPOS](../../programming-terms/fonts/gpos.md), the part of the font that says where glyphs go.<sup>7</sup> An older font can keep them in a separate table, also named `kern`.<sup>8</sup> |
-| Software | Uses the pairs, or not. Some tools can work out spacing of their own instead, as Adobe InDesign does with its Optical setting.<sup>9</sup> In CSS, the code that styles web pages, the property is `font-kerning`.<sup>10</sup> It changes nothing in a font that holds no kerning.<sup>11</sup> |
+| The type designer | Finds the pairs that sit badly together, and stores how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>6</sup> In an [OpenType](../../programming-terms/fonts/opentype.md) font, they are usually stored as a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>7</sup> An older font can keep them in a table that is also named `kern`.<sup>8</sup> |
+| Software | Uses the pairs, or ignores them. Some tools can work out the gaps by themselves instead, as Adobe InDesign does with its Optical setting.<sup>9</sup> In [CSS](../../programming-terms/css.md), the code that styles web pages, the property `font-kerning` turns the pairs on or off.<sup>10</sup> It changes nothing in a font that holds no kerning.<sup>11</sup> |
 | The designer | Chooses the font, and adjusts a pair by hand now and then in very large type. |
 
 ### Why it matters in design systems
 
-In a [design system](../design-system.md), kerning is a part of the typeface, on the typography side. The type designer makes it together with the letters, and it reaches the code as data inside the font file. So a new font can change the kerning when nobody touched a setting. Pay attention to it when the [typeface](../../programming-terms/fonts/typeface.md) changes, when a second font shows part of the text, and when type is set large.
+If we zoom out to look at a [design system](../design-system.md), kerning is part of typography, and is related to the font files in the code. It matters because your team chooses the gaps between the letters when it chooses a font. A new font can change how evenly your words are spaced on every screen, even when nobody touches a setting.
 
-Think of an English headline on a home page. With good kerning, nobody notices the gaps between its letters. Then the [brand](../design-tokens/brand.md) changes its typeface from Raleway to Open Sans. In Raleway, the "o" of "To" moves about 7 pixels closer to the "T" when the text is 60 pixels in size. In December 2026, the Open Sans on Google Fonts had no kerning in its file, so there the "o" did not move.<sup>12</sup> The same headline can now have a gap that catches the eye. The size, the tracking and the words are the same as before.
+Think of a large headline on your home page, with the word "To" in it. Then your [brand](../design-tokens/brand.md) changes its [typeface](../../programming-terms/fonts/typeface.md) from Raleway to Open Sans. In Raleway, the "o" moves a little closer to the "T". The Open Sans that we tested, from Google Fonts, had no kerning in its file, so the "o" stayed where it was.<sup>12</sup> The words and the size are the same as before, but now there can be a gap that catches the eye.
 
-The kerning can also change inside one page. When the main font has no shape for a character, software shows it in a [fallback font](../../programming-terms/fonts/fallback-font.md), and that font brings its own kerning. Kerning works between glyphs of the same font. So when the fallback font shows one letter inside a word, that letter has no kerning with the letters beside it.<sup>13</sup>
+It can also happen in the middle of a word. When your font has no shape for a letter, software shows that letter in another font, called a [fallback font](../../programming-terms/fonts/fallback-font.md). Kerning works between glyphs of the same font, so the borrowed letter has no kerning with the letters beside it.<sup>13</sup>
 
-When a new [language](../../language-terms/linguistics/language.md) uses another script, check the kerning again. A font can hold kerning for many [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that languages are written with, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>14</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md).<sup>15</sup> But good kerning in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters of a brand font tells you nothing about the font that shows your Arabic text. The space between characters can also start from another idea. Japanese characters, for example, are designed in a square box and normally placed with no extra space between them.<sup>16</sup> For [vertical text](../../terms/vertical-text.md), which runs from top to bottom, a font can hold a separate kerning feature.<sup>17</sup>
+Look again when you add a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md). Good kerning in your [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters tells you nothing about the font that shows your Arabic text. A font can hold kerning for many scripts, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>14</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md),<sup>15</sup> so check each one. Japanese is different. Its characters are normally placed with no extra space between them.<sup>16</sup> [Vertical text](../../terms/vertical-text.md) can have its own kerning in the font.<sup>17</sup>
 
-So a team chooses the kerning of its design system when it chooses the fonts. There is no [design token](../design-token.md), a named design decision that tools and code share, that can add pairs to a font that has none. A team looks at real words in each language before it says yes to a font, and looks at its largest headlines again after every change of font.
+So look at real words in each language before you say yes to a font. You cannot fix it later with a [design token](../design-token.md), because no token can add kerning to a font that has none.
 
 ### Do and don't
 
@@ -66,11 +66,11 @@ So a team chooses the kerning of its design system when it chooses the fonts. Th
 | --- | --- |
 | Look at the kerning before you choose a font. Set real words at the sizes you use, in every language the product supports, and ask somebody who reads that language. | Judge a font by its Latin letters alone. |
 | Keep kerning turned on. Butterick's Practical Typography, a style guide, says to always use it.<sup>18</sup> In CSS, `font-kerning: normal` applies the kerning in the font.<sup>19</sup> | Assume that it is on. With the `auto` setting the browser decides, and some browsers turn it off for small text.<sup>20</sup> |
-| Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>21</sup> To find an uneven gap, flip the text upside down,<sup>22</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that comes with most well-designed fonts is fine for smaller text,<sup>23</sup> and a change by hand is not saved in the font. |
+| After a change of font, look at your largest headlines again. Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>21</sup> To find an uneven gap, flip the text upside down,<sup>22</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that comes with most well-designed fonts is fine for smaller text,<sup>23</sup> and a change by hand is not saved in the font. |
 
 ### Common mistake
 
-**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>24</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, Letter spacing, does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two characters and then change the letter spacing.<sup>25</sup>
+**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>24</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, [Letter spacing](letter-spacing.md), does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two characters and then change the letter spacing.<sup>25</sup>
 
 ***
 
@@ -109,9 +109,10 @@ So a team chooses the kerning of its design system when it chooses the fonts. Th
 
 <details>
 
-<summary>To find it in a font or in code: what is it called there? (5)</summary>
+<summary>To find it in a font or in code: what is it called there? (6)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Kerning moves the shapes on the screen, and the characters in the text stay the same
+* [CSS](../../programming-terms/css.md): the code that styles web pages. Its `font-kerning` property can turn the kerning in a font on or off, and it cannot add any
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Kerning is stored for pairs of glyphs
 * [GPOS](../../programming-terms/fonts/gpos.md): the part of a font that says where glyphs go. The kerning of an OpenType font can be kept there
 * [OpenType](../../programming-terms/fonts/opentype.md): a font file format. It names its kerning feature `kern`
