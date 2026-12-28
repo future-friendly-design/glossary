@@ -40,7 +40,7 @@ tags:
 
 A pidgin is a new language that forms when groups of people who share no language need to communicate, and that starts as nobody's first language.<sup>1</sup> <sup>2</sup> At first it usually has a small vocabulary and a simple grammar.<sup>3</sup>
 
-For example, merchants who speak different [languages](language.md) can bargain in a trade pidgin without learning each other's language. Each of them learns the pidgin as a [second language](l2-speakers.md) and speaks another language at home. Most of its words usually come from one language, which linguists call its [lexifier](lexifier.md). A pidgin can be [signed](sign-language.md) too.<sup>4</sup> Some researchers use the word for International Sign, which deaf people from different countries may use when they meet.<sup>5</sup>
+For example, merchants who speak different [languages](language.md) can bargain in a trade pidgin without learning each other's language. Each of them learns the pidgin as a [second language](l2-speakers.md) and speaks another language at home. Most of its words usually come from one language, which linguists call its [lexifier](lexifier.md). A pidgin can be [signed](sign-language.md) too.<sup>4</sup> Some researchers use the word "pidgin" for International Sign, which deaf people from different countries may use when they meet.<sup>5</sup>
 
 A pidgin can change over time. Some stay small, and others grow until people use them in almost every part of life. Linguists call those expanded pidgins.<sup>6</sup> Nigerian Pidgin, spoken in Nigeria, and Tok Pisin, spoken in Papua New Guinea, are two of them. Their grammar is complex,<sup>7</sup> and both have people who learned them as a first language.<sup>8</sup> <sup>9</sup>
 
@@ -48,7 +48,7 @@ Linguists do not agree on where a pidgin ends and a [creole](creole.md) begins. 
 
 Many pidgins do not have a [standard spelling](../writing-systems-and-scripts/orthography.md) yet.<sup>14</sup> Nigerian Pidgin has none that everybody accepts: English "thing" is often written `thing`, but `tin` is possible too.<sup>15</sup> Tok Pisin has competing spellings, and one of them is widely used.<sup>16</sup>
 
-A pidgin can also have more than one name. In a survey from 2013, the names that speakers of Nigerian Pidgin use for it are "Broken" and "Pidgin".<sup>17</sup> A language academy adopted the name `Naijá` in 2009, when it also proposed a shared spelling.<sup>18</sup>
+A pidgin can also have more than one name. The name that people use for their own language is its [autonym](autonym.md). A 2013 atlas of pidgins and creoles lists two autonyms for Nigerian Pidgin, "Broken" and "Pidgin".<sup>17</sup> A language academy adopted the name `Naijá` in 2009, when it also proposed a shared spelling.<sup>18</sup>
 
 ### Why it matters in design systems
 
@@ -60,7 +60,9 @@ In 2017, the BBC started a [news service in Pidgin](https://www.bbc.com/pidgin) 
 
 Your spelling also tells you what the font needs. Nigerian Pidgin can use ẹ́ and ọ́, with a dot below and an [accent](../writing-systems-and-scripts/diacritic.md) above.<sup>20</sup> If your spelling has them, check that the font has both [marks](../writing-systems-and-scripts/mark.md), which is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md). Then ask people who read the pidgin whether real words look right, because a mark can sit in the wrong place.
 
-You also need a name for the language picker, the [component](../../design-terms/component.md) where people choose their language. Nigerian Pidgin has several names. The one in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, is `Naijíriá Píjin`.<sup>21</sup> Ask speakers which name to show. In the code, Nigerian Pidgin has its own language tag, `pcm`,<sup>22</sup> so do not label the text as English. Test the dates too. In our test, Firefox 162 wrote a date in Nigerian Pidgin, but Chrome 159 wrote it in English (both browsers set to English, on a Mac, December 2026).
+You also need a name for the language picker, the [component](../../design-terms/component.md) where people choose their language. Nigerian Pidgin has several names. The name in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, is `Naijíriá Píjin`.<sup>21</sup> Ask speakers which name to show.
+
+In the code, Nigerian Pidgin has its own language tag, `pcm`,<sup>22</sup> so do not label the text as English. Test the dates too. In our test, Firefox 162 wrote a date in Nigerian Pidgin, but Chrome 159 wrote it in English (both browsers set to English, on a Mac, December 2026).
 
 For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -68,7 +70,7 @@ For the other things a new language needs, follow the steps in [Trace a language
 
 | Do | Don't |
 | --- | --- |
-| Ask speakers of the pidgin which name to show in the picker, before you show any. The name that people use for their own language is its [autonym](autonym.md). | Take the name from a data file or a textbook without asking. |
+| Ask speakers of the pidgin which name to show in the picker, before you show any. They may use more than one autonym. | Take the name from a data file or a textbook without asking. |
 | Keep a list of the spellings you chose for the pidgin, and use those spellings in every button, label and help page. | Let each writer spell by ear. |
 
 ### Common mistake
@@ -89,7 +91,7 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 * [Creole](creole.md): a language that formed when groups came into contact, and that became the native language of a community. The line between a pidgin and a creole is not clear, so do not decide from the name whether a language needs support
 * [Lexifier](lexifier.md): the language that most words of a pidgin come from. English is the lexifier of Nigerian Pidgin, and that does not make Nigerian Pidgin "broken English"
-* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some researchers call International Sign a pidgin, and it does not replace the sign language of a country
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some researchers call International Sign a pidgin. The World Federation of the Deaf says that national sign languages still come first
 
 </details>
 

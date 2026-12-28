@@ -42,9 +42,9 @@ tags:
 
 A creole is a language that formed when groups who spoke different languages came into contact, and that became the native language of a community.<sup>1</sup> <sup>2</sup> It took much of its vocabulary from one of those [languages](language.md),<sup>3</sup> or sometimes from two.<sup>4</sup>
 
-Haitian Creole is one example. Its speakers call it kreyòl, and most of its words come from French.<sup>5</sup> It is still a different language from French, with its own grammar. It has had its own official [orthography](../writing-systems-and-scripts/orthography.md), or spelling rules, since 1979.<sup>6</sup> It uses `ò`,<sup>7</sup> which French normally does not.<sup>8</sup> The language that gave a creole most of its words is called its [lexifier](lexifier.md).
+Haitian Creole is one example. Its [autonym](autonym.md), the name that its own speakers use, is kreyòl, and most of its words come from French.<sup>5</sup> It is still a different language from French, with its own grammar. It has had its own official [orthography](../writing-systems-and-scripts/orthography.md), or spelling rules, since 1979.<sup>6</sup> It uses `ò`,<sup>7</sup> which French normally does not.<sup>8</sup> The language that gave a creole most of its words is called its [lexifier](lexifier.md).
 
-A creole is a full language. Its words and grammar can say everything its [native speakers](l1-speakers.md), the people who grew up with it, need to say.<sup>9</sup> Still, a creole is sometimes taken for a version of its lexifier,<sup>10</sup> also by some of the people who speak it.<sup>11</sup> Linguists still discuss this, but in general they treat creoles as languages of their own.<sup>12</sup>
+A creole is a full language. Its words and grammar can say everything its [native speakers](l1-speakers.md), the people who grew up with it, need to say.<sup>9</sup> Still, a creole is sometimes taken for a version of its lexifier,<sup>10</sup> also by some of the people who speak it.<sup>11</sup> Linguists debate this, but in general they treat creoles as languages of their own.<sup>12</sup>
 
 Linguists do not agree on where a [pidgin](pidgin.md) ends and a creole begins. A pidgin also forms when groups share no language, but it starts out small, with no native speakers. In an older, common view, a pidgin becomes a creole when children grow up speaking it,<sup>13</sup> and Tok Pisin, spoken in Papua New Guinea, is given as an example.<sup>14</sup> Some linguists doubt that creoles began as pidgins, because the history of the European colonies, where many creoles formed, does not support it.<sup>15</sup> One of them says that neither Tok Pisin nor Nigerian Pidgin should be called a creole.<sup>16</sup>
 
@@ -56,12 +56,12 @@ Not every language that came from contact is a creole. Michif is the official la
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a creole is part of language support, and is related to the [components](../../design-terms/component.md), the [fonts](../../programming-terms/fonts/font.md) and the code. It matters because people who read a creole may not be able to read its lexifier. Somebody who reads only Haitian Creole cannot use a page in French.
 
-When your site has to reach people in the language they grew up with, such as for a health service or an emergency alert, plan for the creole as a language of its own. The website of the [United Nations in Haiti](https://haiti.un.org/ht) does this. Its language picker, the component where people change the language of the site, lists `Français`, `English` and `Kreyòl` side by side.<sup>20</sup> `Kreyòl` is the [autonym](autonym.md) of Haitian Creole, the name its own speakers use. Select it, and a page in Haitian Creole opens. In the code, that page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `ht`,<sup>21</sup> <sup>22</sup> which tells a screen reader that the text is not French.
+When your site has to reach people in the language they grew up with, such as for a health service or an emergency alert, plan for the creole as a language of its own. The website of the [United Nations in Haiti](https://haiti.un.org/ht) does this. Its language picker, the component where people change the language of the site, lists `Français`, `English` and `Kreyòl` side by side.<sup>20</sup> `Kreyòl` is the autonym of Haitian Creole. Select `Kreyòl`, and a page in Haitian Creole opens. In the code, that page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `ht`,<sup>21</sup> <sup>22</sup> which tells a screen reader that the text is not French.
 
 When you add a creole to your own site, look at two more things:
 
-* **The font:** Check that it has a shape for every symbol and mark of the creole, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). A font that worked for French may not have the `ò` of Haitian Creole. Check every [weight](../../programming-terms/fonts/font-weight.md) you use. Then ask people who read the creole whether real words look right.
-* **The dates:** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) is a shared collection of facts about languages, and software can take the names of months from it. Version 49.1 has none for Haitian Creole.<sup>23</sup> In our test, Chrome 159 and Firefox 162, both set to English, wrote a date in Haitian Creole in English (on a Mac, December 2026). Your team may have to add the names of the months, with help from people who use the creole.
+* **The font:** Check that it has a shape for every [symbol](../writing-systems-and-scripts/symbol.md) and [mark](../writing-systems-and-scripts/mark.md) of the creole, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). A font that worked for French may not have the `ò` of Haitian Creole. Check every [weight](../../programming-terms/fonts/font-weight.md) you use. Then ask people who read the creole whether real words look right.
+* **The dates:** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) is a shared collection of facts about languages, and software can take the names of months from it. Version 49.1 has none for Haitian Creole.<sup>23</sup> In our test, we asked Chrome 159 and Firefox 162, both set to English, for a date in Haitian Creole. Both browsers wrote the date in English (on a Mac, December 2026). Your team may have to add the names of the months, with help from people who use the creole.
 
 For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -110,13 +110,15 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <details>
 
-<summary>To write and show the text: which spelling will you use, and does the font fit it? (5)</summary>
+<summary>To write and show the text: which spelling will you use, and does the font fit it? (7)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It lists the letters of Haitian Creole, so you can use it to check a font. Version 49.1 has no names of months for it, so check the dates too
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the symbols and marks of the creole, such as `è` and `ò` in Haitian Creole
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font chosen for French may not have `ò`, so check it before you use the font for Haitian Creole
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Each weight is usually a font file of its own, so `ò` can be in the regular file and missing from the bold one
+* [Mark](../writing-systems-and-scripts/mark.md): a symbol that is added to another symbol, such as the accent on `ò`. A font can have `o` and not `ò`, so check each letter together with its mark
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Haitian Creole has had an official one since 1979, so do not make up spellings from French
+* [Symbol](../writing-systems-and-scripts/symbol.md): an individual visual element that makes up a script. Two languages can share a script and use different symbols: Haitian Creole uses `ò`, and French normally does not
 
 </details>
 

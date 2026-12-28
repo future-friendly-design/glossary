@@ -35,7 +35,7 @@ tags:
 
 ## Definition
 
-A sign language is a natural language that uses the hands, arms, face and body instead of the voice.<sup>1</sup> It grew among the people who use it, which is what "natural" means here. It is the [first language](l1-speakers.md) of many deaf people.<sup>2</sup> Most sign languages are not usually [written](../writing-systems-and-scripts/writing-system.md).<sup>3</sup>
+A sign language is a natural language that uses the hands, arms, face and body instead of the voice.<sup>1</sup> It grew among the people who use it, which is what "natural" means here. Many deaf people have a sign language as their [first language](l1-speakers.md).<sup>2</sup> Most sign languages are not usually [written](../writing-systems-and-scripts/writing-system.md).<sup>3</sup>
 
 There is no universal sign language. The [World Federation of the Deaf](https://wfdeaf.org/) says that there are more than 200 national sign languages.<sup>4</sup> American Sign Language (ASL) and British Sign Language (BSL) are two different [languages](language.md), and somebody who knows ASL may not understand BSL.<sup>5</sup> When deaf people from different countries meet, they may use International Sign, which some researchers call a [pidgin](pidgin.md).<sup>6</sup> The World Federation of the Deaf says that deaf people have the right to choose it for interpreting, but that national sign languages still come first.<sup>7</sup>
 
@@ -49,7 +49,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 People have to find the video before they can watch it. The NHS, the health service in England, has [an icon for this](https://service-manual.nhs.uk/design-system/patterns/find-bsl-content) in its design system. The icon shows when information is available in British Sign Language (BSL), for example on a video.<sup>14</sup>
 
-Then check the video player, and the tool for video calls if you have one:
+Then check the video player and, if your product has video calls, the tool for them:
 
 * **Leave room for the signer:** Some people want signing and captions together,<sup>15</sup> so make sure that neither of them covers the other.
 * **Give people control:** Let them turn the signing on and off, and choose a sign language when there is more than one. The [W3C](https://www.w3.org/) develops web standards, and it asks for both in its [guidance from 2015](https://www.w3.org/TR/media-accessibility-reqs/).<sup>16</sup>
@@ -86,7 +86,7 @@ Treating captions as sign language access. Captions are in a written language, w
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires captions at Level A for recorded video with sound, and signing only at Level AAA, so signing has to be your own decision
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a video player. Leave a place for the signer that captions, buttons and logos do not cover
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Plan the signer and the captions in its video player from the start, because some people want both together
-* [L1 speakers](l1-speakers.md): the people who learned a language first. For many deaf people that language is a sign language, so do not take the written language of the country for their first one
+* [L1 speakers](l1-speakers.md): the people who learned a language first. For many deaf people that language is a sign language, so do not assume that the written language of the country is their first language
 * [L2 speakers](l2-speakers.md): the people who learned a language after their first. A written language is often the second one for people who sign, so captions do not replace signing
 
 </details>
