@@ -187,7 +187,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that a user types (set it apart in the code), so that it cannot change the order of the Devanagari text around it
 * [Hebrew script](hebrew-script.md): runs right to left. Test Devanagari text with a Hebrew name and punctuation in it, because the punctuation can land in the wrong place
 * [Left-to-right](left-to-right.md): the direction Devanagari runs in, so Devanagari text is aligned to the left by default
-* [Right-to-left](right-to-left.md): the opposite direction to Devanagari. If you add a language that runs this way, most of the layout has to be mirrored, not only the text
+* [Right-to-left](right-to-left.md): the opposite direction to Devanagari. If you add a language written this way, most of the layout has to be mirrored, not only the text
 * [Text direction](text-direction.md): the script rule that says which way text runs. It is left to right for every language written in Devanagari
 
 </details>

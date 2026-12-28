@@ -172,7 +172,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Warang Citi text around it
 * [Hebrew script](hebrew-script.md): Hebrew words keep their right-to-left direction inside a line of Warang Citi, but a number among those words still runs left to right
 * [Left-to-right](left-to-right.md): the direction Warang Citi runs in, and the default on the web. That makes it easy to fix a layout to the left edge, which breaks in a right-to-left language
-* [Right-to-left](right-to-left.md): the opposite direction to Warang Citi. A language that runs this way needs most of the layout mirrored, not only the text
+* [Right-to-left](right-to-left.md): the opposite direction to Warang Citi. A language written this way needs most of the layout mirrored, not only the text
 * [Text direction](text-direction.md): the script rule that says which way text runs. Warang Citi runs the same way as Latin, so a layout made for Latin text needs fewer changes for Warang Citi than for Arabic
 
 </details>

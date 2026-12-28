@@ -48,7 +48,7 @@ Most of the world's [scripts](script.md) run left to right,<sup>1</sup> and on t
 
 So for a [design system](../../design-terms/design-system.md), the risk is building as if LTR is the only direction. A layout pinned to the left edge breaks the moment it meets a [right-to-left](right-to-left.md) script. Building the layout with logical CSS properties (such as `text-align: start` and `margin-inline`) lets the same layout serve both directions, so supporting LTR is necessary but not sufficient on its own.
 
-When you add a right-to-left script later and a developer sets the direction, the browser mirrors that layout.<sup>3</sup> Your team still has to flip the icons that show direction, such as arrows,<sup>4</sup> so list them now.
+When you add a right-to-left script later and a developer sets the direction, the browser mirrors a layout built this way.<sup>3</sup> Your team still has to flip the icons that follow the reading direction, such as a "next" arrow,<sup>4</sup> so list them now. [Text direction](text-direction.md) shows what is not flipped.
 
 ***
 
@@ -107,4 +107,4 @@ When you add a right-to-left script later and a developer sets the direction, th
 1. "When text is presented in horizontal lines, most scripts display characters from left to right." - Unicode Standard Annex #9: Unicode Bidirectional Algorithm [https://www.unicode.org/reports/tr9/](https://www.unicode.org/reports/tr9/)
 2. "In HTML the base direction is either (a) set explicitly by the nearest parent element that uses the dir attribute (which could be the html element), or, (b) in the absence of such an attribute, left-to-right (LTR)." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
 3. "If you write the style sheet correctly, CSS will automatically mirror the layout." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
-4. "Icons that communicate direction, like arrows, are mirrored" ... "The most common way to mirror images is by flipping the X axis" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
+4. "Icons or animations that imply directionality or motion like back/forward buttons or progress bars" ... "The most common way to mirror images is by flipping the X axis" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)

@@ -88,12 +88,12 @@ So mirror icons whose direction tracks reading order,<sup>1</sup> but leave icon
 
 Zooming out from individual elements to components, patterns, and whole pages, text direction sets the reading flow, which in turn influences where key interface elements sit across a layout: navigation, forms, buttons, and icons.
 
-When text runs right to left, most of the layout of a component or page is mirrored: what was on the left moves to the right. Some parts stay as they are.
+When text runs right to left, most of the layout of a component or page is mirrored: what was on the left moves to the right. Some things are not flipped.
 
 | When text runs right to left | For example |
 | --- | --- |
-| What mirrors | The order of the navigation buttons, the side that text lines up on, the side an icon sits on, and icons that show direction, such as arrows<sup>3</sup> |
-| What stays the same | Logos, checkmarks and the controls of a media player.<sup>4</sup> Apple's guidelines add photographs, clocks and, in Arabic and Hebrew, the order of the digits in a number.<sup>5</sup> Material Design adds charts and graphs<sup>6</sup> |
+| What mirrors | The order of the navigation buttons, the side that text lines up on, the side an icon sits on, and arrows that mean next or back<sup>3</sup> |
+| What is not flipped, even when it moves to the other side | Logos, checkmarks and the controls of a media player.<sup>4</sup> Apple's guidelines also list photographs, clocks and, in Arabic and Hebrew, the order of the digits in a number.<sup>5</sup> Material Design 2 adds charts and graphs<sup>6</sup> |
 | What your team does | Sets the direction in the code, and places things by start and end instead of left and right.<sup>7</sup> Decides icon by icon which ones to flip, and flips the drawing itself<sup>8</sup> |
 | What the browser does | Moves what was placed by start and end to the other side.<sup>9</sup> Reverses the items in a row made with flexbox, a way to lay things out in CSS,<sup>10</sup> and the columns of a table<sup>11</sup> |
 
@@ -256,7 +256,7 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 5. "Avoid flipping images like photographs, illustrations, and general artwork." ... "clocks work the same everywhere, so a traditional clock interface icon needs to look the same regardless of language direction." ... "Don't reverse the order of numerals in a specific number." - Right to left, Human Interface Guidelines (Apple) [https://developer.apple.com/design/human-interface-guidelines/right-to-left](https://developer.apple.com/design/human-interface-guidelines/right-to-left)
 6. "These items are not mirrored" ... "Charts and graphs" - Bidirectionality (Material Design 2) [https://m2.material.io/design/usability/bidirectionality.html](https://m2.material.io/design/usability/bidirectionality.html)
 7. "You must always declare the directionality using the dir attribute." ... "use 'start' and 'end', rather than 'left' or 'right'" - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
-8. "Icons that communicate direction, like arrows, are mirrored" ... "The most common way to mirror images is by flipping the X axis" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
+8. "Icons or animations that imply directionality or motion like back/forward buttons or progress bars" ... "The most common way to mirror images is by flipping the X axis" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
 9. "When you use these properties in your style sheet and set the direction of your content to RTL, the alignment of that content treats start as right, and end as left." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
 10. "The main-start and main-end directions are equivalent to the inline-start and inline-end directions, respectively, of the current writing mode." The table "Axis Mappings for rtl + horizontal-tb Writing Mode" shows a row starting on the right - CSS Flexible Box Layout Module Level 1 (W3C) [https://www.w3.org/TR/css-flexbox-1/](https://www.w3.org/TR/css-flexbox-1/)
 11. "Table columns will progress from right-to-left, and their contents will be right-aligned." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
