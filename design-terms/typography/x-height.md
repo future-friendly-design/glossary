@@ -63,12 +63,12 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 | Do | Don't |
 | --- | --- |
 | When a typeface changes, compare the x-heights. Set the old and the new one side by side, and adjust the sizes until they look alike.<sup>12</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
-| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text to match your main font. This CSS property changes the size of a fallback font until its x-height matches.<sup>13</sup> | Expect two fonts at 16px to look the same size. |
-| When a text mixes scripts, ask somebody who reads each one to check it. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height.<sup>14</sup> |
+| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text to match your main font. This CSS property changes the size of a [fallback font](../../programming-terms/fonts/fallback-font.md) until its x-height matches.<sup>13</sup> A fallback font is the font software uses when your main font is missing, or has no shape for a character in the text. | Expect two fonts at 16px to look the same size. |
+| When a text mixes scripts, ask somebody who reads each one to check it. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height,<sup>14</sup> so compare them with the Latin letters by eye instead. |
 
 ### Common mistake
 
-**Choosing a fallback font by name alone.** A [fallback font](../../programming-terms/fonts/fallback-font.md) is the font software uses when your main font is missing, or has no shape for a character in the text. In a script with lowercase letters, if its x-height is taller or shorter at the same font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>15</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
+**Choosing a fallback font by name alone.** In a script with lowercase letters, if the x-height of a fallback font is taller or shorter at the same font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>15</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
 
 ***
 

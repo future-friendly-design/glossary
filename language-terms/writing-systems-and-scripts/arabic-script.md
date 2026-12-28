@@ -154,8 +154,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To space the text well: will one value work for every language? (5)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. In Arabic, these parts reach much further up than in Latin, and vowel marks add more height
-* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. In Arabic, these parts reach much further down, so they can touch the next line
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. In Arabic, these parts can reach much further up than in Latin, and vowel marks add more height
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. In Arabic, these parts can reach much further down, so they can touch the next line
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. Keep it at zero for Arabic, because extra space can pull joined letters apart
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Choose the value with real Arabic text, not from English, and test with vowel marks if your product shows them
 * [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Arabic letters or marks end up outside the text box
