@@ -50,6 +50,12 @@ Many [endangered languages](endangered-language.md), which are at risk of fallin
 
 SILICON is not part of SIL Global, the organization that makes [SIL fonts](../../programming-terms/fonts/sil.md), although the names look alike.
 
+{% hint style="info" %}
+**Fun fact: this glossary has its roots here.** In 2026, Sam Gordashko taught at the [KBI UX Incubator](https://www.kbiux.org/about/), powered by SILICON. "It's going to be an open source project because y'all have inspired me," she told the students. [Read the origin story](../../origin-story.md).
+
+**Want to join?** The next [KBI UX Incubator](https://www.kbiux.org/apply/) is free, online and open to adults worldwide. Applications for 2027 are not open yet, so sign up for the newsletter on that page to hear when they open. Stanford undergraduates can also look at [SILICON's internships](https://silicon.stanford.edu/silicon-internships/).
+{% endhint %}
+
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), the work of SILICON is part of language support, and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the fonts and the code. It matters because your team may be ready to add a language, but a good font, a keyboard or a date format for it may not exist yet. SILICON supports people who make pieces like these, so its [project pages](https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/) can show you who is working on a language and what may come next.
