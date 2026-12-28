@@ -16,7 +16,7 @@ related:
   - pidgin
   - language-family
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,11 +46,11 @@ The name comes from "lexicon", the word linguists use for the vocabulary of a la
 
 ### Why it matters in design systems
 
-A lexifier, the language that gave a pidgin or a creole most of its words, matters most to a [design system](../../design-terms/design-system.md) when a translation is missing, and software or a team has to choose which language to show instead. The lexifier often looks like the obvious choice, because the two languages share so many words.
+A team can meet the word "lexifier", or a description such as "an English-based creole", when it reads about a language that it plans to support. The word is background: it says which language most of the words came from, and no part of the interface changes because of it. What can go wrong is that somebody reads it as the language people will understand. Then it can lead to a wrong choice in the [design system](../../design-terms/design-system.md): which language the product shows when a translation is missing.
 
-When a product does not have a person's language, software can show another one, called a fallback. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> So one missing translation into Haitian Creole can put a page in French in front of the reader. Only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains, so many readers may not understand the French text. These two matches do not work in the other direction: a reader of French is not sent to Haitian Creole.<sup>10</sup> A team can choose another fallback when it sets up a [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place.
+That language is called a fallback. Your team can choose it when it sets up a [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, and people see the result in the text of a page, a button or a label. The lexifier often looks like the obvious choice, because the two languages share so many words. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), the shared language data that many products use, has a list of which language to try next. For Haitian Creole it gives French,<sup>8</sup> and for Nigerian Pidgin it gives English.<sup>9</sup> So one missing translation into Haitian Creole can put a page in French in front of the reader. Only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains, so many readers may not understand the French text. When the team chooses a fallback that these readers know, the text on that page changes, so more of them can understand it. These two matches do not work in the other direction: a reader of French is not sent to Haitian Creole.<sup>10</sup>
 
-The shared words also hide what is different. A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. The word "creole" is créole in French and kreyòl in Haitian Creole,<sup>11</sup> so a spelling checker set to French can mark the correct word as a mistake. A different spelling can also need different symbols or marks. Haitian Creole uses `ò`,<sup>12</sup> which French spelling does not normally use,<sup>13</sup> so a [font](../../programming-terms/fonts/font.md) that was tested only with French text has not been tested for Haitian Creole.
+The shared words also hide what is different, so a team that counts the two as one language may test only with text in the lexifier. A pidgin or a creole can have its own [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language. The word "creole" is créole in French and kreyòl in Haitian Creole,<sup>11</sup> so a spelling checker set to French can mark the correct word as a mistake. A different spelling can also need different symbols or marks. Haitian Creole uses `ò`,<sup>12</sup> which French spelling does not normally use,<sup>13</sup> so a [font](../../programming-terms/fonts/font.md) that was tested only with French text has not been tested for Haitian Creole.
 
 ### Do and don't
 

@@ -18,7 +18,7 @@ related:
   - l1-speakers
   - language-family
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,9 +54,9 @@ Not every language that came from contact is a creole. Michif is the official la
 
 ### Why it matters in design systems
 
-A creole is a language of its own, even though many of its words come from another one. For a [design system](../../design-terms/design-system.md), it matters most when a product has to reach people in the language they grew up with, such as a health service, a school website or an emergency alert.
+In a [design system](../../design-terms/design-system.md), a creole is a language to support like any other. It needs its own entry in the language picker, the [component](../../design-terms/component.md) where people change the language of a website or an app. It also needs its own text, and a font that fits its spelling. It needs all of these even when the product already has the language that most of its words come from. Knowing this helps a team decide what to list in the picker, and what to check before the new text is published. It matters most when a product has to reach people in the language they grew up with, such as a health service, a school website or an emergency alert.
 
-French text on a website does not replace text in Haitian Creole. The language list of the United States Environmental Protection Agency shows `Français` and `Kreyòl ayisyen` as two separate choices.<sup>14</sup> The second is the [autonym](autonym.md) of Haitian Creole, its name in the language itself. Behind that second choice, the text needs a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) of its own, the short code that says which language a text is in. Haitian Creole is `ht`.<sup>15</sup> The tag `fr-HT` means something else: French as used in Haiti. The translated text also needs its own [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, so that the text can be stored and shown separately.
+Say that a website has French, and the team adds Haitian Creole. The French text does not replace text in Haitian Creole, so the picker gets a second entry, and people can choose the language they read. The language list of the [United States Environmental Protection Agency](https://www.epa.gov/) shows `Français` and `Kreyòl ayisyen` as two separate choices.<sup>14</sup> The second label is the [autonym](autonym.md) of Haitian Creole, its name in the language itself. Behind that second entry, the text needs a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) of its own, the short code that says which language a text is in. Haitian Creole is `ht`.<sup>15</sup> The tag `fr-HT` means something else: French as used in Haiti. The translated text also needs its own [locale](../../programming-terms/internationalization-and-localization/locale.md), a code that names a language and often a place, so that the text can be stored and shown separately.
 
 The new text brings its own spelling. Haitian Creole has had an official [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language, since 1979, and it is based on sounds.<sup>16</sup> The spelling decides which letters the text needs, and the shared language data called [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) lists `è` and `ò` among them.<sup>17</sup> French spelling does not normally use `ò`,<sup>18</sup> so a [font](../../programming-terms/fonts/font.md) that worked for French still needs a check, in every weight.
 
@@ -94,15 +94,23 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <details>
 
-<summary>To add a creole to a product: which name, code and spelling will you use? (8)</summary>
+<summary>To add a creole to a product: which name and code will you use? (6)</summary>
 
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. A screen reader may read Haitian Creole as if it were French when the text is labelled as French
 * [Autonym](autonym.md): the name people use for their own language. List Haitian Creole as `Kreyòl ayisyen`, and not as a kind of French
-* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It lists the letters of Haitian Creole, so you can use it to check a font
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. Give the creole an entry of its own there, also when the picker already lists its lexifier
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan for a creole as for any other language, with its own name, code, spelling and tested fonts
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the symbols and marks of the creole, such as `è` and `ò` in Haitian Creole
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Haitian Creole is `ht`, and `fr-HT` means French as used in Haiti
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code that names a language and often a place. A creole needs one of its own, so that its text is stored apart from the text of its lexifier
+
+</details>
+
+<details>
+
+<summary>To write and show the text: which spelling will you use, and does the font fit it? (3)</summary>
+
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It lists the letters of Haitian Creole, so you can use it to check a font
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the symbols and marks of the creole, such as `è` and `ò` in Haitian Creole
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Haitian Creole has had an official one since 1979, so do not make up spellings from French
 
 </details>

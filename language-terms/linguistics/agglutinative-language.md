@@ -14,7 +14,7 @@ related:
   - language-family
   - text-expansion
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,9 +42,9 @@ Other languages build words in other ways. In a fusional language, one ending ca
 
 ### Why it matters in design systems
 
-An agglutinative language builds words from many small parts, so its words can get long. That matters most to a [design system](../../design-terms/design-system.md) where a short piece of text sits in a small space: a button, a tab, a menu item, a table header or a narrow column.
+A button, a tab, a menu item, a table header and a narrow column all hold text in a small space. These are the parts of a [design system](../../design-terms/design-system.md) to look at first when a product adds an agglutinative language, such as Turkish or Finnish. Such a language builds words from many small parts, so its words can get long. Planning for them helps a team decide whether a [component](../../design-terms/component.md) can grow, and how a long word may break.
 
-Three short words in one language can be one long word in another. Text often needs more room after it is translated, which is called [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md), and a long word needs that room on one line. In the Latin script, which Turkish and Finnish use, a line normally breaks at the spaces between words. One long word has no spaces, so it may not wrap onto a second line by itself.<sup>8</sup> Then the [component](../../design-terms/component.md) has to grow, or the word has to break.
+Three short words in one language can be one long word in another. Text often needs more room after it is translated, which is called [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md), and a long word needs that room on one line. In the Latin script, which Turkish and Finnish use, a line normally breaks at the spaces between words. One long word has no spaces, so it may not wrap onto a second line by itself.<sup>8</sup> Then the component has to grow, or the word has to break.
 
 Breaking the word depends on the code. A browser can break a long word with a hyphen for you, if the code turns that on, the page says which language the text is in, and the browser has hyphenation rules for that language.<sup>9</sup> So the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the label that says which language a text is in, can affect the layout. If the component cannot grow and the word cannot break, the product may cut the word off, which is called [truncation](../../programming-terms/internationalization-and-localization/truncation.md). Turkish adds its parts at the end of the word, so when `evlerim` is cut after `ev`, "my houses" becomes "house".
 

@@ -15,7 +15,7 @@ related:
   - localization
   - locale
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -37,19 +37,19 @@ tags:
 
 A sign language is a natural language that uses the hands, arms, face and body instead of the voice.<sup>1</sup> It grew among the people who use it, which is what "natural" means here.
 
-There is no universal sign language. American Sign Language (ASL) and British Sign Language (BSL) are two different [languages](language.md), and somebody who knows ASL may not understand BSL.<sup>2</sup> When deaf people from different countries meet, they may use International Sign, which some researchers call a [pidgin](pidgin.md).<sup>3</sup> The World Federation of the Deaf says that deaf people have the right to choose it for interpreting, but that national sign languages still come first.<sup>4</sup>
+There is no universal sign language. American Sign Language (ASL) and British Sign Language (BSL) are two different [languages](language.md), and somebody who knows ASL may not understand BSL.<sup>2</sup> When deaf people from different countries meet, they may use International Sign, which some researchers call a [pidgin](pidgin.md).<sup>3</sup> The [World Federation of the Deaf](https://wfdeaf.org/) says that deaf people have the right to choose it for interpreting, but that national sign languages still come first.<sup>4</sup>
 
 A sign language has its own grammar, and it is not a spoken language turned into signs.<sup>5</sup> It is not mime either. Someone who does not know the language usually cannot guess what is being signed, and sentences follow rules.<sup>6</sup> Some linguists compare the parts of a sign, such as the handshape and the movement, to [phonemes](phoneme.md), the smallest sounds that separate one spoken word from another.<sup>7</sup>
 
-You will see both "deaf" and "Deaf". Where people use both, the capital D stands for a shared language and culture, and the small d for hearing loss.<sup>8</sup> The World Federation of the Deaf writes "deaf people",<sup>9</sup> as this page does, and the National Association of the Deaf in the United States lists "Deaf" among the most accepted terms.<sup>10</sup> Ask people how they describe themselves.
+You will see both "deaf" and "Deaf". Where people use both, the capital D stands for a shared language and culture, and the small d for hearing loss.<sup>8</sup> The World Federation of the Deaf writes "deaf people",<sup>9</sup> as this page does, and the [National Association of the Deaf](https://nad.org/) in the United States lists "Deaf" among the most accepted terms.<sup>10</sup> Ask people how they describe themselves.
 
 ### Why it matters in design systems
 
-A sign language is a language of its own, and not a version of the spoken language around it. It matters most to a [design system](../../design-terms/design-system.md) when a product uses video or speech, or lets people choose a language.
+A sign language is a language of its own, and not a version of the spoken language around it. It reaches a [design system](../../design-terms/design-system.md) wherever a product uses video or speech, or lets people choose a language. It helps a team decide which films to make, and what the video player has to offer.
 
 In a new country, the sign language can change even when the written language stays the same. English captions can serve both the United States and the United Kingdom, but American Sign Language (ASL) and British Sign Language (BSL) are two different languages. [Localization](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place, then needs a film for each one. Most sign languages are not usually written,<sup>11</sup> so there may be no written form to translate the text into. There are ways to write signs, such as the SignWriting symbols in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared standard for text on computers.<sup>12</sup>
 
-A film in a sign language changes what the video player has to offer. W3C guidance asks for a control to turn the signing on and off, and when the same video is signed in more than one sign language, people also need a way to choose theirs.<sup>13</sup> Each film also needs a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code that tells software which language it is in: `ase` for ASL and `bfi` for BSL.<sup>14</sup> The two codes come from the standard [ISO 639-3](iso-639.md).
+A film in a sign language changes what the video player has to offer. Guidance from the [W3C](https://www.w3.org/), the organization that develops web standards, [asks for a control](https://www.w3.org/TR/media-accessibility-reqs/) to turn the signing on and off, and when the same video is signed in more than one sign language, people also need a way to choose theirs.<sup>13</sup> Each film also needs a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code that tells software which language it is in: `ase` for ASL and `bfi` for BSL.<sup>14</sup> The two codes come from the standard [ISO 639-3](iso-639.md).
 
 The player [component](../../design-terms/component.md) also needs room for the signer in its layout. Some people want signing and captions together,<sup>15</sup> so neither can cover the other. The captions cannot replace the signer, because captions are in a written language, which is often a [second language](l2-speakers.md) for people who sign.<sup>16</sup> In a video call, a deaf person may need to see the interpreter and the speaker at the same time, and to make the signer's window larger.<sup>17</sup>
 
@@ -61,7 +61,7 @@ The player [component](../../design-terms/component.md) also needs room for the 
 | Add captions as well as sign language. WCAG 2.2 requires captions at Level A for recorded video with sound, unless it only repeats text on the page and says so,<sup>20</sup> and at Level AA for live video.<sup>21</sup> | Publish the video first and leave the captions for later. |
 | Say which sign language a film is in, as in "Watch in BSL". | Offer "sign language" as if there were only one. |
 | Keep the signer large, well lit and in clear contrast with the background. | Put captions, buttons or a logo on top of the signer. |
-| Work with deaf people and qualified sign language interpreters. | Replace the person who signs with a signing avatar, a computer-made figure. One narrow case may be acceptable. In 2018, the World Federation of the Deaf and the interpreters' association WASLI said avatars might be used for recorded customer information that does not change, such as check-in instructions, if deaf people help to check the signing.<sup>22</sup> |
+| Work with deaf people and qualified sign language interpreters on the film: which sign language it uses, how the message is signed, and whether people can follow the signer in the video player. | Replace the person who signs with a signing avatar, a computer-made figure. One narrow case may be acceptable. In 2018, the World Federation of the Deaf and the interpreters' association [WASLI](https://wasli.org/) said avatars might be used for recorded customer information that does not change, such as check-in instructions, if deaf people help to check the signing.<sup>22</sup> |
 
 ### Common mistake
 
