@@ -41,7 +41,7 @@ Glottolog is a free online catalogue of the world's languages, dialects and lang
 
 Every entry has its own ID, called a glottocode. For example, English is `stan1293`,<sup>2</sup> and Canadian English has a code of its own, `cana1268`.<sup>3</sup> A glottocode always has eight characters. The first four are lower-case letters or digits, and the last four are digits.<sup>4</sup> [ISO 639-3](iso-639.md), the standard set of three-letter language codes, has one code for English, `eng`, and no separate code for a [dialect](dialect.md).
 
-Glottolog arranges its entries as a family tree, based on research into how languages are related.<sup>5</sup> Each [language family](language-family.md) has a glottocode too. Glottolog also lists works that describe a [language](language.md), such as grammars, dictionaries and word lists.<sup>6</sup> The Max Planck Institute for Evolutionary Anthropology, a research institute in Germany, runs it.<sup>7</sup> Anyone can read it without paying, and its licence, Creative Commons Attribution 4.0, lets you reuse the data if you give credit.<sup>8</sup>
+Glottolog arranges its entries as a family tree, based on research into how languages are related.<sup>5</sup> Each [language family](language-family.md) has a glottocode too. Glottolog also lists works that describe a [language](language.md), such as grammars, dictionaries and word lists.<sup>6</sup> The [Max Planck Institute for Evolutionary Anthropology](https://www.eva.mpg.de/), a research institute in Germany, runs it.<sup>7</sup> Anyone can read it without paying, and its licence, Creative Commons Attribution 4.0, lets you reuse the data if you give credit.<sup>8</sup>
 
 It is often compared with [Ethnologue](ethnologue.md), which is where people look for the number of people who use a language.
 
@@ -51,15 +51,15 @@ A code such as `en` names a whole language, and sometimes a [design system](../.
 
 Take a website with recorded stories, some of them in a [dialect](dialect.md), the form of a language that one group of people uses. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) tells software which language each recording is in. It can name some regional forms, such as `en-CA` for English in Canada, but many dialects have no code to put there. The team can add a second field for the glottocode. A filter, which is a [component](../../design-terms/component.md), can use that field, and then people can find the stories told in their own dialect.
 
-For typography, the way starts with a grammar or a dictionary, especially for lesser-known languages.<sup>9</sup> It can show the [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and so the letters and marks to look for when the team checks the [font coverage](../../programming-terms/fonts/font-coverage.md). A letter that the font lacks can show as an empty box.
+For typography, a team can start with the books that Glottolog lists. They include grammars and dictionaries of the world's lesser-known languages.<sup>9</sup> A grammar or a dictionary can show the [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and so the letters and marks to look for when the team checks the [font coverage](../../programming-terms/fonts/font-coverage.md). A letter that the font lacks can show in another font, or as an empty box if no font has it.<sup>10</sup>
 
-Hyperglot, a database for checking which languages a font supports,<sup>10</sup> lists the letters that Guató, a language of Brazil, needs, such as `ẽ` and `ỹ`. Glottolog is one of its four sources for that entry.<sup>11</sup> But a book can use a spelling of its own. One study of Nigerian [Pidgin](pidgin.md), a language with no widely accepted spelling, uses one that a linguist proposed.<sup>12</sup> So people who read the language have to confirm the letters.
+Take Guató, a language of Brazil. [Hyperglot](https://hyperglot.rosettatype.com/), a database for checking which languages a font supports,<sup>11</sup> lists the letters that Guató needs, such as `ẽ` and `ỹ`. Glottolog is one of the four sources of that entry. But the entry is still marked as preliminary, and it does not say which source gave the letters.<sup>12</sup> So the team has to confirm the letters with people who read Guató.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Keep a glottocode in a field of its own. | Put a glottocode in the `lang` attribute. The HTML standard says that the value there has to be a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md).<sup>13</sup> |
+| Keep a glottocode in a field of its own. | Put a glottocode in the `lang` attribute, alone or joined to a tag, as in `en-cana1268`. The HTML standard says that the value there has to be a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md).<sup>13</sup> |
 | Say in your [documentation](../../design-terms/design-systems/documentation.md) where each fact came from, with the version, such as Glottolog 5.4. | Take an entry or a code as proof that a language exists. Ethnologue once listed a language called Yarsun, and Glottolog's editors say there is not enough evidence that it was ever a separate language.<sup>14</sup> ISO 639-3 still has an active code for it, `yrs`.<sup>15</sup> |
 | Expect the family tree to change in a later version. | Treat its family tree as final. The editors say that it can change as research continues.<sup>16</sup> |
 | Check what Glottolog says about a dialect with people who use it. Ask them too when another catalogue disagrees. | Rely on its list of dialects alone. The editors say that it has many errors they have not been able to correct yet.<sup>17</sup> |
@@ -107,11 +107,10 @@ Hyperglot, a database for checking which languages a font supports,<sup>10</sup>
 
 <details>
 
-<summary>To plan the written text: how is the language written, and does the font have every symbol? (4)</summary>
+<summary>To plan the written text: how is the language written, and does the font have every symbol? (3)</summary>
 
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Use the grammars and dictionaries that Glottolog lists to find out which ones the language needs
-* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A grammar or a dictionary listed in Glottolog can show them, but it may use a spelling of its own, so confirm the letters with people who read the language
-* [Pidgin](pidgin.md): a type of language that starts between groups who share no language. It often has no agreed spelling, so the letters in a study that Glottolog lists may not be the ones people write
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A grammar or a dictionary listed in Glottolog can show them, but confirm the letters with people who read the language
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A Glottolog ID does not say which one a text uses, so look it up separately
 
 </details>
@@ -141,10 +140,10 @@ Hyperglot, a database for checking which languages a font supports,<sup>10</sup>
 6. "references of descriptive works such as grammars, dictionaries, word lists, texts etc" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
 7. "Glottolog is an initiative of the Max Planck Institute for Evolutionary Anthropology, Leipzig" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
 8. "is licensed under a Creative Commons Attribution 4.0 International License" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
-9. "Comprehensive reference information for the world's languages, especially the lesser known languages" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
-10. "a database and tools for detecting language support in fonts" - Hyperglot, Rosetta Type [https://github.com/rosettatype/hyperglot](https://github.com/rosettatype/hyperglot)
-11. The entry has `ẽ` and `ỹ` in its base letters, and four sources, one of them "Glottolog. (n.d.)". It is marked "validity: preliminary" - Guató, Hyperglot, Rosetta Type [https://github.com/rosettatype/hyperglot/blob/master/lib/hyperglot/data/gta.yaml](https://github.com/rosettatype/hyperglot/blob/master/lib/hyperglot/data/gta.yaml)
-12. "While there is no widely accepted orthography for Nigerian Pidgin, the symbols used in the examples in this chapter are those included in the orthography proposed in Faraclas (1986)" - Nigerian Pidgin, Atlas of Pidgin and Creole Language Structures Online [https://apics-online.info/surveys/17](https://apics-online.info/surveys/17)
+9. "provides a comprehensive collection of bibliographical data for the world's lesser known languages. It provides access to 471,399 references of descriptive works such as grammars, dictionaries, word lists, texts etc" - Glottolog 5.4 [https://glottolog.org/](https://glottolog.org/)
+10. "a user agent may use a system font fallback procedure to locate an appropriate font that does. If no appropriate font can be found, some form of “missing glyph” character will be rendered by the user agent". A user agent is software such as a browser - CSS Fonts Module Level 3, section 2, W3C [https://www.w3.org/TR/css-fonts-3/#typography-background](https://www.w3.org/TR/css-fonts-3/#typography-background)
+11. "a database and tools for detecting language support in fonts" - Hyperglot, Rosetta Type [https://github.com/rosettatype/hyperglot](https://github.com/rosettatype/hyperglot)
+12. The entry has `ẽ` and `ỹ` in its base letters, and four sources, one of them "Glottolog. (n.d.)". It is marked "validity: preliminary" - Guató, Hyperglot, Rosetta Type [https://github.com/rosettatype/hyperglot/blob/master/lib/hyperglot/data/gta.yaml](https://github.com/rosettatype/hyperglot/blob/master/lib/hyperglot/data/gta.yaml)
 13. "Its value must be a valid BCP 47 language tag, or the empty string" - HTML Standard, WHATWG: The lang and xml:lang attributes [https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes](https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes)
 14. "Yarsun was once claimed by Ethnologue to be an Austronesian language of northern New Guinea" and "recent research provided insufficient evidence that such a language ever existed in the sense of being distinct from every other language" - About Languoids, Glottolog 5.4 [https://glottolog.org/glottolog/glottologinformation](https://glottolog.org/glottolog/glottologinformation)
 15. The page lists "Yarsun [yrs]" with the status "Active" - 639 Identifier Documentation: yrs, SIL Global [https://iso639-3.sil.org/code/yrs](https://iso639-3.sil.org/code/yrs)
