@@ -21,8 +21,8 @@ Every other section is there only when it adds something, because "not every ent
 
 | Section | Its job | Leave it out when |
 | --- | --- | --- |
-| Definition | What the term is, with an example close to the start | Never |
-| Why it matters in design systems | Where the term belongs in a design system, what it is related to, and why that matters | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
+| Definition | What the term is, with the facts about it and an example close to the start | Never |
+| Why it matters in design systems | Where the term belongs in a design system, what it is related to, and why that matters. It brings no new fact about the term | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
 | How teams do it | Published design systems side by side, each linked to the page where it was checked | Teams do not really differ |
 | Example | One real case, or a few that build on each other | The Definition, or a table on the page, already shows it |
 | Do and don't | What to do about it and what to avoid, as a table | It would add nothing |
@@ -70,6 +70,7 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 - It says what kind of thing the term is, not only what it looks like or does. A nukta is "a dot-shaped mark", not "a dot".
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
+- **A page about a resource, a standard or an organization** says early who runs it, and links to the resource itself, as [ISO 639](../../language-terms/linguistics/iso-639.md) does. Here the first sentence can link who runs it. Two such pages were "missing the governing agency and a link to the actual resource" (Sam, 2026-12-28).
 - The next one to four sentences place the term among its neighbours, with links. When the term is a type, name the things of that type and show them.
 - Lead into the example with "For example".
 - **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". A typography term names its parent in the first sentence instead.
@@ -88,8 +89,11 @@ The same start in the same place also helps people and agents find where a term 
 
 Then write:
 
-1. **One real case, told plainly:** who does what, what changes, and what changes next.
+1. **One real case, told plainly:** who does what, what changes, and what changes next. Somebody in the case uses this page's term, and each paragraph says what the term does there. Sam asked about a case on Ethnologue: "How is any of this related to ethnolog or SIL Global?"
 2. **What to check,** if there is something.
+
+**No new fact about the term comes in here.** Sam, 2026-12-28: "That section is about connecting the dots from the topic to the rest of the glossary and other not-yet documented parts of a design system."
+A fact about the term itself, such as that a resource has a free and a paid version, goes in the Definition. This section can then use it ([record 0041](../../adr-decisions/0041-facts-about-the-term-are-in-the-definition.md)).
 
 For example, for tracking (Claude's example, not yet on the page): "If we zoom out to look at a design system, tracking is part of typography, and is related to scripts, text styles and components. It matters because a team saves it once and uses it in many labels, and scripts differ in the space they need between symbols."
 
@@ -115,7 +119,7 @@ For example, for tracking (Claude's example, not yet on the page): "If we zoom o
 - **Use a table when the section gets long,** after the opening, as on [Line height](../../design-terms/typography/line-height.md). It needs no paragraph after it.
 - **Add `#### Examples` at the end only where they help.** Sam: "some entries they will be helpful, in others they will end up being overkill."
 - **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
-- **Move what does not fit, and do not lose it.** Advice goes in the [section for guidance](#guidance), and a fact in the section it fits. A fact with no source comes out, and the pull request says so.
+- **Move what does not fit, and do not lose it.** Advice goes in the [section for guidance](#guidance), a fact about the term in the Definition, and any other fact in the section it fits. A fact with no source comes out, and the pull request says so.
 
 ### Test it
 
@@ -271,7 +275,8 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: "Why it matters" starts with Sam's template, and every sentence is simple, and a connection may be on several pages; see record 0040. Older changes are in records 0036 to 0039 |
+| Last changed | 2026-12-28: facts about the term are in the Definition, and "Why it matters" only connects; see record 0041. The same day: "Why it matters" starts with Sam's template, and every sentence is simple, and a connection may be on several pages; see record 0040. Older changes are in records 0036 to 0039 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
+| No new facts in "Why it matters" | The older pages have not all been checked for this. Each one is checked when it is next reviewed |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |
