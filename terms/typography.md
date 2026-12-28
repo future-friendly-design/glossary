@@ -82,7 +82,7 @@ Two languages that share a script can need different values too. A line height t
 * [Letter spacing](../design-terms/typography/letter-spacing.md): the name for tracking in Figma and CSS
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It often has to change when you add a language
 * [Measure](../design-terms/typography/measure.md): the length of a line. Lines that are too long make the next one hard to find
-* [Tracking](../design-terms/typography/tracking.md): a change to the space between all the characters of a text, by the same amount. In a script with connected letters, it can break the connections
+* [Tracking](../design-terms/typography/tracking.md): a change to the space between all the characters of a text, by the same amount. In a script with connected letters, some software may pull them apart
 * [Vertical trim](../design-terms/typography/vertical-trim.md): removes the extra space above and below the text, so that a label can look centred in a button
 
 </details>
