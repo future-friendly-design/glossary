@@ -113,7 +113,7 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 * [ISO 639](iso-639.md): the standard for language codes. Ethnologue uses the codes of its three-letter set, ISO 639-3. Two languages can share a name, so check that the code is for the language you mean
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a web page. It can be shorter than the three-letter code in Ethnologue, so look the tag up and do not copy the Ethnologue code into it
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language, and often a place, which sets how dates and numbers are written. A speaker number does not tell you which one to choose
-* [Macrolanguage](macrolanguage.md): a group of close languages with one code for the group. Arabic is one, so an entry for Egyptian Arabic in Ethnologue does not mean that `arz` is the right tag for text in Standard Arabic
+* [Macrolanguage](macrolanguage.md): a group of close languages with one code for the group. Arabic is one. Ethnologue has an entry for Egyptian Arabic, `arz`, but text for people in Egypt is usually in Standard Arabic, and its tag is `ar`
 
 </details>
 

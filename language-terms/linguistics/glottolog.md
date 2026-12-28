@@ -118,7 +118,7 @@ If you are adding a language to your product, the font is only one part. For the
 * [Mark](../writing-systems-and-scripts/mark.md): a symbol that goes with another symbol, and can change its sound or meaning. Look for the marks in a grammar or a dictionary too, and not only for the other symbols
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A grammar or a dictionary listed in Glottolog can show them, but confirm the symbols with people who read the language
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A glottocode does not say which one a text uses, so look it up separately
-* [Symbol](../writing-systems-and-scripts/symbol.md): one element of a script. Each script has its own name for its symbols, so ask for all of them, and not only for the letters
+* [Symbol](../writing-systems-and-scripts/symbol.md): one element of a script. Not every symbol is a letter, so ask for all the symbols that the language uses
 
 </details>
 

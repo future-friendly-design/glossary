@@ -107,7 +107,7 @@ People also need a way to type. A keyboard often comes many years after a script
 
 <summary>To know how the language is written: which script do people read? (4)</summary>
 
-* [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi and many other languages of South Asia, and Wancho too. A font for the Wancho script does not cover text in Devanagari
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi and many other languages of South Asia, and Wancho too. A font for the Wancho script may not cover Devanagari, so check both if people read both
 * [Ideographic](../writing-systems-and-scripts/ideographic.md): describes a symbol that stands for an idea. "Ideographs" is part of a name here, and does not mean that every symbol stands for an idea
 * [Latin script](../writing-systems-and-scripts/latin-script.md): used to write languages all over the world, and Wancho too. Check your font for the marks that the language adds to its letters
 * [Syllabary](../writing-systems-and-scripts/syllabary.md): a script in which each symbol stands for a whole syllable, such as the modern Yi script. It needs a symbol for each syllable, so check that the font has all of them

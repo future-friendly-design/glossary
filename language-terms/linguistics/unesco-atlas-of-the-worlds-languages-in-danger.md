@@ -39,9 +39,9 @@ tags:
 
 The UNESCO Atlas of the World's Languages in Danger is a reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk.<sup>1</sup>
 
-You open it to look up one [language](language.md) or one region. The third edition, which [UNESCO](https://www.unesco.org/en) published in 2010, covers about 2,500 languages. Its online version added other names, countries, numbers of speakers, sources and the [ISO 639-3](iso-639.md) code, a standard three-letter code for each language.<sup>2</sup>
+You open it to look up one [language](language.md) or one region. The [third edition](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf), which [UNESCO](https://www.unesco.org/en) published in 2010, covers about 2,500 languages. Its online version added other names, countries, numbers of speakers, sources and the [ISO 639-3](iso-639.md) code, a standard three-letter code for each language.<sup>2</sup>
 
-The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level,<sup>3</sup> and almost all [sign languages](sign-language.md).<sup>4</sup> Being in the Atlas does not always mean a high risk. For Canada, the Atlas lists every Indigenous language, because it says that even the largest can be seen as potentially vulnerable.<sup>5</sup> The editors also say that the word "extinct" does not fit some of the languages that they list under it.<sup>6</sup>
+The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level,<sup>3</sup> and almost all [sign languages](sign-language.md).<sup>4</sup> Being in the Atlas does not always mean a high risk. For Canada, the Atlas lists every Indigenous language, because it says that even the largest can be seen as potentially vulnerable.<sup>5</sup> The editors also say that the word "extinct" does not show the true situation of some languages that people are bringing back.<sup>6</sup>
 
 Newer catalogues can use the Atlas as a source. [Glottolog](glottolog.md), for example, took many of its labels for [endangered languages](endangered-language.md) from the Atlas and two other catalogues.<sup>7</sup>
 
@@ -59,7 +59,7 @@ But the community never accepted that the language was gone.<sup>12</sup> They a
 
 So write down where each status first came from, and the year. For pentl’ach, that is the Atlas and 2010, and not only Glottolog. Keep the source and the year in your [source of truth](../../design-terms/source-of-truth.md), the place your team trusts for its facts. Then you know which labels are old. Check them with the community before you show them, because a year beside the word "extinct" does not make it true.
 
-Check the name too. The Atlas writes "Pentlatch", and a search for that can miss newer pages that use pentl’ach, the community's own name for the language. This kind of name is called an [autonym](autonym.md). To find the same language in another catalogue, use its ISO 639-3 code, which is `ptw`. SIL Global's page for that code still says "Extinct" too.<sup>14</sup>
+Check the name too. The Atlas writes "Pentlatch", and a search for that can miss newer pages that use pentl’ach, the community's own name for the language. This kind of name is called an [autonym](autonym.md). To find the same language in another catalogue, use its ISO 639-3 code, which is `ptw`. SIL Global, the organization that looks after ISO 639-3, still says "Extinct" on its page for that code.<sup>14</sup>
 
 ### Do and don't
 
