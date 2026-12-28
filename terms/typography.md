@@ -11,7 +11,7 @@ related:
   - legibility
   - readability
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,15 +46,15 @@ The other terms in this section are the pieces of typography, and what it aims f
 
 ### Why it matters in design systems
 
-Open almost any screen of a product and most of what you see is text. Somebody decided how that text looks, or nobody did and the defaults decided for them. It matters most when a product changes its typeface, and when it adds a language.
+Open almost any screen of a product and a lot of what you see is text. Somebody decided how that text looks, or nobody did and the defaults decided for them. Pay attention to it when a product changes its typeface, and when it adds a language.
 
 In a [design system](../design-terms/design-system.md), typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text [style](../design-terms/design-systems/style.md) is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A [text style](../design-terms/design-systems/text-style.md) is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again.
 
-Those decisions are made once and then used on every screen, which is why they are worth making on purpose.
+Those decisions are made once and then used on every screen, which is why they are worth making on purpose. They also have to reach the screen. The typeface arrives in the code as a font file. The browser or the design tool takes the shapes from that file, applies the values in the text style, and places the text in a [component](../design-terms/component.md), such as a button.
 
-But they do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, to another. When a product adds a [language](../language-terms/linguistics/language.md), look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), identify which typography properties it maps to, and decide again for that script.
+But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, to another. When a product adds a [language](../language-terms/linguistics/language.md), look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), identify which typography properties it maps to, such as line height, and decide again for that script.
 
-Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those [components](../design-terms/component.md) get their line height from a [design token](../design-terms/design-token.md), a named design decision that tools and code share, a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code. Line height is one setting. A team checks each of the others in the text style the same way.
+Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those components get their line height from a [design token](../design-terms/design-token.md), a named design decision that tools and code share, a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code. Line height is one setting. A team checks each of the others in the text style the same way.
 
 ***
 

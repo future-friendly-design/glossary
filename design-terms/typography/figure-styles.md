@@ -29,7 +29,7 @@ related:
   - cap-height
   - typeface
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,31 +66,29 @@ There are two separate choices. One is about the shape of the digits and the oth
 | Width  | Tabular      | Every digit takes the same width.<sup>13</sup>                                                                                                                     | `tnum`, `tabular-nums`<sup>14</sup>       |
 | Width  | Proportional | Each digit takes a width that suits its own shape.<sup>15</sup>                                                                                                    | `pnum`, `proportional-nums`<sup>16</sup>  |
 
-The two choices do not depend on each other, so a font can hold all four combinations.<sup>17</sup> Tabular figures are what make numbers line up in columns. Proportional figures space more evenly in body text.<sup>18</sup>
+The two choices do not depend on each other, so a font can hold all four combinations.<sup>17</sup> Proportional figures space more evenly in body text.<sup>18</sup>
+
+Two other features are easy to mix up with figure styles. A slashed zero helps tell 0 from a capital O, which is a matter of [legibility](legibility.md).<sup>19</sup> [Full-width](../../programming-terms/text-in-software/full-width.md) forms fill one square cell in Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text.<sup>20</sup>
 
 ### Why it matters in design systems
 
-Figure styles connect a font to how easily a person can compare numbers. They matter most when numbers stand in a column or change while somebody watches, such as in a price list or a timer, and when the font changes.
-
 Look at a bank statement. The amounts are easy to compare, because every digit sits under another digit. That only works when all the digits have the same width, and the amounts line up on the right.
 
-The font decides how wide its digits are. Tabular widths are usually the default, but not always,<sup>19</sup> and a font may hold only one set of figures.<sup>20</sup> When a [design system](../design-system.md) changes its font, the prices in a table can stop lining up.
+The width of the digits belongs to the typography of a [design system](../design-system.md), and the font file in the code decides it. In some fonts all digits have the same width to begin with, and in others they do not.<sup>21</sup> That matters when numbers stand in a column or change while somebody watches, such as in a price list or a timer, and when the font changes.
 
-So, for tables, prices and timers, a team saves the figure style in the text [style](../design-systems/style.md), or in a separate [design token](../design-token.md), a named design decision that tools and code share. Then the digits do not depend on what one font does by default. Each time the font changes, the team checks that the new one holds that style.
+For tables, prices and timers, a team saves the figure style in the text [style](../design-systems/style.md), or in a separate [design token](../design-token.md), a named design decision that tools and code share. Then the digits do not depend on what one font does by default, as long as the font holds that style. Not every font does.<sup>22</sup> When the style is missing, a browser shows the digits as they are,<sup>23</sup> with no warning.
 
-A smaller copy of the same font can lose its figure styles. [Font subsetting](../../programming-terms/fonts/font-subsetting.md) removes what a product is not expected to use. One widely used tool keeps a short list of features unless told otherwise, and the four figure features are not on it.<sup>21</sup>
+Take a price table that asks for tabular figures. In the font Open Sans, `1,111.11` and `8,000.00` are equally wide. Then the team changes the font to DM Sans. Its file on Google Fonts has no tabular figures, and `8,000.00` is almost twice as wide as `1,111.11`.<sup>24</sup> The digits no longer sit under each other, so the prices are harder to compare. Each time the font changes, the team checks that the new one holds the style. If it does not, the table needs another font.
 
-A new language brings one more check. The features are not limited to any [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.<sup>22</sup> <sup>23</sup> Whether a font holds them for another script's own digits depends on that font, so test it with those digits.
+A smaller copy of the same font can lose its figure styles. One widely used tool for [font subsetting](../../programming-terms/fonts/font-subsetting.md), which makes such copies, leaves the four figure features out unless told otherwise.<sup>25</sup>
 
-Two neighbours are easy to mix up with figure styles, and each is a separate feature. A slashed zero helps tell 0 from a capital O, which is a matter of [legibility](legibility.md).<sup>24</sup> [Full-width](../../programming-terms/text-in-software/full-width.md) forms fill one square cell in Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text.<sup>25</sup>
+A new language brings one more check. The features are not limited to any [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing.<sup>26</sup> <sup>27</sup> Whether a font holds them for another script's own digits depends on that font, so test it with those digits. In Noto Sans Thai, the digit ๑ was narrower than the digit ๐, even when we asked for tabular figures.<sup>28</sup>
 
 ### Examples
 
-1. **A column of prices.** Use tabular lining figures, so the digits and decimal points sit under each other. Figma calls tabular figures monospace figures, and calls lining "uppercase".<sup>26</sup> To check whether a font's default figures are tabular, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>27</sup>
-2. **A date inside a sentence.** The default figures of the font are fine here. If you want the year to blend in, try oldstyle proportional figures, so that "in 2019" sits in the line like the words around it.
-3. **Numbers beside capitals.** Use lining figures. In a heading such as "GATE 42", lining figures come closest to the height of the capitals, which is the [cap height](cap-height.md).<sup>28</sup>
-
-Butterick's Practical Typography, a style guide, says it is never wrong to use the default figures in a font, because they were put there to work across a range of contexts.<sup>29</sup> Choose another figure style when the text has a job the default does not do.
+1. **A column of prices.** Use tabular lining figures. To check whether a font's default figures are tabular, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>29</sup>
+2. **A date inside a sentence.** The default figures of the font are fine here, because they were put there to work across a range of contexts.<sup>30</sup> If you want the year to blend in, try oldstyle proportional figures, so that "in 2019" sits in the line like the words around it.
+3. **Numbers beside capitals.** Use lining figures. In a heading such as "GATE 42", lining figures come closest to the height of the capitals, which is the [cap height](cap-height.md).<sup>31</sup>
 
 ***
 
@@ -110,7 +108,7 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 <summary>To line numbers up in a table: where do you set the style? (3)</summary>
 
 * [Design system](../design-system.md): when it changes its font, the prices in a table can stop lining up, so check the figure styles of the new font
-* [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in a token, so that the digits do not depend on what one font does by default
+* [Design token](../design-token.md): a named design decision that tools and code share. Save the figure style in a token, and check that the font holds that style, because the token cannot add it
 * [Style](../design-systems/style.md): a set of design settings that is saved once and used again. Save the figure style in the text style for tables, prices and timers
 
 </details>
@@ -136,7 +134,7 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 * [Language](../../language-terms/linguistics/language.md): which digits to use depends on the language and its readers. Settle that before any figure style
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is used with the digits 0 to 9. The examples of figure styles on this page use those digits
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Many scripts have their own digits, and a font may not have figure styles for them
-* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has digits of its own, ๐ to ๙. They are other characters, not a style of 0 to 9, and Thai text can use both
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has digits of its own, ๐ to ๙. They are other characters, not a style of 0 to 9, and Thai text can use both. Test whether both line up
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. The digits 0 to 9 are used in many writing systems
 
 </details>
@@ -210,14 +208,16 @@ Butterick's Practical Typography, a style guide, says it is never wrong to use t
 16. "proportional-nums Enables display of proportional numerals (OpenType feature: pnum)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop)
 17. "whether figures are lining or oldstyle is separate from whether they're tabular or proportional. In fact, some fonts (like Concourse) have all four possible combinations" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
 18. "In body text, proportional figures are preferred because they tend to have more even spacing and a more consistent appearance. But tabular figures are essential for one purpose: vertically aligned columns, like you find in grids of numbers" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-19. 'tnum': "Tabular widths will generally, but not always, be the default" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-20. "Not every font has every set of alternate figures listed here. Alternate figures are added based on the type designer's impression of how the font will be used, and whether the alternates will be useful" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-21. "By default, 'calt', 'ccmp', 'clig', 'curs', 'dnom', 'frac', 'kern', 'liga', 'locl', 'mark', 'mkmk', 'numr', 'rclt', 'rlig', 'rvrn', and all features required for script shaping are preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
-22. 'lnum' and 'onum', each: "Script/language sensitivity: None" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
-23. 'pnum' and 'tnum', each: "Script/language sensitivity: None" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-24. 'zero': "it can be difficult to distinguish between 0 and O (zero and capital O) in any situation where capitals and lining figures might be arbitrarily mixed. This feature allows the user to change from the default 0 to a slashed form" - Registered features, u-z, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz)
-25. "full-width Enables rendering of full-width variants (OpenType feature: fwid)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.10 East Asian text rendering: the font-variant-east-asian property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-east-asian-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-east-asian-prop)
-26. "Monospace figures, also known as tabular figures, have the same width regardless of the character being used" and "Both figures are offered in uppercase (also called lining style) or lowercase (also called old-style)" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-27. "To check if your font has tabular figures, type a line of zeroes above a line of ones. If they're the same length, then your font has tabular figures" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-28. "Lining figures are always preferred for all caps text because they come closest to cap height" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
-29. "It's never wrong to use the default figures in your font" and "Those are put in the default position because they're intended to work well across a range of contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+19. 'zero': "it can be difficult to distinguish between 0 and O (zero and capital O) in any situation where capitals and lining figures might be arbitrarily mixed. This feature allows the user to change from the default 0 to a slashed form" - Registered features, u-z, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz)
+20. "full-width Enables rendering of full-width variants (OpenType feature: fwid)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.10 East Asian text rendering: the font-variant-east-asian property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-east-asian-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-east-asian-prop)
+21. 'tnum': "Tabular widths will generally, but not always, be the default" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+22. "Not every font has every set of alternate figures listed here. Alternate figures are added based on the type designer's impression of how the font will be used, and whether the alternates will be useful" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+23. "When a font lacks support for a given underlying font feature, text is simply rendered as if that font feature was not enabled" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 7.2 Feature and variation precedence [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#feature-variation-precedence](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#feature-variation-precedence)
+24. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with both fonts from Google Fonts, a font size of 16px and `font-variant-numeric: tabular-nums`. In Open Sans both amounts were 63px wide. In DM Sans `1,111.11` was 36px wide and `8,000.00` was 69px. The list of features in the DM Sans font file has no `tnum`. The file is at [https://github.com/google/fonts/tree/main/ofl/dmsans](https://github.com/google/fonts/tree/main/ofl/dmsans)
+25. "By default, 'calt', 'ccmp', 'clig', 'curs', 'dnom', 'frac', 'kern', 'liga', 'locl', 'mark', 'mkmk', 'numr', 'rclt', 'rlig', 'rvrn', and all features required for script shaping are preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
+26. 'lnum' and 'onum', each: "Script/language sensitivity: None" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
+27. 'pnum' and 'tnum', each: "Script/language sensitivity: None" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
+28. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with Noto Sans Thai from Google Fonts at a font size of 100px. Four of the digit ๑ were 218px wide and four of the digit ๐ were 228px, with and without `font-variant-numeric: tabular-nums`
+29. "To check if your font has tabular figures, type a line of zeroes above a line of ones. If they're the same length, then your font has tabular figures" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+30. "It's never wrong to use the default figures in your font" and "Those are put in the default position because they're intended to work well across a range of contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+31. "Lining figures are always preferred for all caps text because they come closest to cap height" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
