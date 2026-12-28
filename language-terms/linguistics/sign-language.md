@@ -57,7 +57,7 @@ The player [component](../../design-terms/component.md) also needs room for the 
 
 | Do | Don't |
 | --- | --- |
-| Plan sign language for the videos that matter most, such as health and safety. WCAG 2.2, the W3C standard for web [accessibility](../../design-terms/design-systems/accessibility.md), requires it only at Level AAA, the strictest, for recorded video with sound.<sup>18</sup> | Skip it only because your policy does not ask for it. Most do not.<sup>19</sup> |
+| Plan sign language for the videos that matter most, such as health and safety. WCAG 2.2, the W3C standard for web [accessibility](../../design-terms/design-systems/accessibility.md), requires it only at Level AAA, the strictest, for recorded video with sound.<sup>18</sup> | Use a policy that does not ask for it as a reason to skip it. Most policies do not ask for it.<sup>19</sup> |
 | Add captions as well as sign language. WCAG 2.2 requires captions at Level A for recorded video with sound, unless it only repeats text on the page and says so,<sup>20</sup> and at Level AA for live video.<sup>21</sup> | Publish the video first and leave the captions for later. |
 | Say which sign language a film is in, as in "Watch in BSL". | Offer "sign language" as if there were only one. |
 | Keep the signer large, well lit and in clear contrast with the background. | Put captions, buttons or a logo on top of the signer. |
