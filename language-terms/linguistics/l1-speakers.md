@@ -19,7 +19,7 @@ related:
   - endangered-language
   - macrolanguage
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -45,17 +45,17 @@ The L1 speakers of a language are the people who learned it as a first language,
 
 L1 is short for "first language". Mother tongue and native language are other names for it. For example, someone raised speaking Spanish at home is an L1 speaker of Spanish, whatever other [languages](language.md) they learn later. A first language can also be a [sign language](sign-language.md).
 
-A person can have more than one L1. Statistics Canada, for example, counts two or more mother tongues when a person learned the languages at the same time at home, before starting school, and still understands them.<sup>2</sup> People who learned a language after their first are its [L2 speakers](l2-speakers.md). One person can be an L1 speaker of one language and an L2 speaker of another.
+A person can have more than one L1. [Statistics Canada](https://www.statcan.gc.ca/en/start), for example, counts two or more mother tongues when a person learned the languages at the same time at home, before starting school, and still understands them.<sup>2</sup> People who learned a language after their first are its [L2 speakers](l2-speakers.md). One person can be an L1 speaker of one language and an L2 speaker of another.
 
 ### Why it matters in design systems
 
-The idea of an L1, a first language, turns up in the speaker count of a report, in a question on a form and in the words of the product itself. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages.
+"What is your native language?" looks like a simple question to put on a form. An L1, a first language, matters to a [design system](../../design-terms/design-system.md) in the form fields that ask people about their languages, and in the words of the product itself. It helps a team decide what type of field to use and what its label says. It matters earlier too, when a team uses speaker numbers to choose which languages to support.
 
-A speaker count depends on who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2, a language they learned later.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse. So the count that a team picks can move a language up or down its list, and that can change which translations are made.
+Take a field called "Native language" that accepts one answer. Some people have more than one L1, so anyone who grew up with two has to leave one out. When the team lets the field accept several answers, the label, the help text and the type of form field change, so people can name all of their first languages. The data behind this [component](../../design-terms/component.md) then has to hold a list instead of one value.
 
-On a form, the same idea changes a [component](../../design-terms/component.md). Some people have more than one L1, so a field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field. The data behind the field then has to hold a list instead of one value.
+The same idea is behind the speaker numbers in a report. A speaker count depends on who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2, a language they learned later.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse. So the count that a team picks can move a language up or down its list, and that can change which translations are made. Each [language](language.md) that a team adds can then change the layout, the length of the text and the fonts.
 
-L1 speakers also affect the wording. They have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup>
+L1 speakers also affect the wording of labels, help text and error messages. They have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. When both groups read the same label, the team needs words that both know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup>
 
 ### Do and don't
 

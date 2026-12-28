@@ -15,7 +15,7 @@ related:
   - unesco-atlas-of-the-worlds-languages-in-danger
   - l1-speakers
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -39,7 +39,7 @@ tags:
 
 The UNESCO endangerment scale is a set of six named levels that describe how far a language is still being passed on from one generation to the next.<sup>1</sup>
 
-It is used to say how [endangered](endangered-language.md) a language is, and it runs from safe to extinct. These are the levels as UNESCO's Atlas defined them in 2010:<sup>2</sup>
+It is used to say how [endangered](endangered-language.md) a language is, and it runs from safe to extinct. These are the levels as [UNESCO](https://www.unesco.org/en)'s Atlas defined them in 2010:<sup>2</sup>
 
 | Level | Who uses the language |
 | --- | --- |
@@ -56,9 +56,9 @@ To look up the level a language was given in 2010, use the [UNESCO Atlas of the 
 
 ### Why it matters in design systems
 
-The six levels of the UNESCO endangerment scale, from safe to extinct, turn up in products, on maps, in filters and in plans. They matter most to a [design system](../../design-terms/design-system.md) when you show a language's status to people, or when you use a level to help decide what to build.
+Some products show people how endangered a language is, for example on a map or in a list of languages. There, the six levels of the UNESCO endangerment scale, from safe to extinct, reach the words, the colours and the data of a [design system](../../design-terms/design-system.md). The scale helps a team decide what a status label says, how a map shows each level and which languages a filter puts together. It also matters in a plan, when you use a level to help decide what to build.
 
-A level that is stored in your data can become something people see. On a label [component](../../design-terms/component.md), "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The First Peoples' Cultural Council in British Columbia used "sleeping" for the pentl’ach language when it had no active speakers.<sup>5</sup>
+Take the status label. A level that is stored in your data can become something people see. On a label [component](../../design-terms/component.md), "Extinct" speaks to the people whose language it is. The editors of UNESCO's 2010 Atlas met objections to that word from people who are bringing their languages back.<sup>4</sup> The [First Peoples' Cultural Council](https://fpcc.ca/) in British Columbia used "sleeping" for the pentl’ach language when it had no active speakers.<sup>5</sup> So when a community uses another word for the status of its language, the text on the label has to change, and the label can no longer copy the level straight from the data.
 
 On a map, the level becomes a colour, as it does in the Atlas.<sup>6</sup> Somebody who cannot tell two of the colours apart cannot tell the levels apart either, unless the map shows them in another way too.
 

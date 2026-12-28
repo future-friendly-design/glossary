@@ -15,7 +15,7 @@ related:
   - pidgin
   - creole
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,9 +48,9 @@ L2 says when somebody learned a language. It does not say how well they use it. 
 
 ### Why it matters in design systems
 
-Put yourself in front of a government form in a language you learned at school. You can read most of the words, and one phrase stops you. L2 speakers, the people who learned a language after their first, and a [design system](../../design-terms/design-system.md) are connected most strongly at that moment, when people have to understand text in their second language and then act on it.
+The words in a [design system](../../design-terms/design-system.md), on its labels, buttons, help text and error messages, are often read by L2 speakers, the people who learned a language after their first. Thinking about them helps a team decide which words to use there. This matters most when people have to understand text in their second language and then act on it.
 
-Labels, buttons, help text and error messages are short, so little around an unclear word explains it. The digital team at the UK Home Office gives the example of "maintenance", which can mean money that supports a person or work that keeps something in good condition.<sup>3</sup> An L2 speaker who knows only one of the meanings may answer the wrong question. And a design system uses the same words again in many [components](../../design-terms/component.md), so one unclear word can stop people in many places.
+Put yourself in front of a government form in a language you learned at school. You can read most of the words, and one phrase stops you. Labels and error messages are short, so little around an unclear word explains it. The digital team at the [UK Home Office](https://www.gov.uk/government/organisations/home-office) gives the example of "maintenance", which can mean money that supports a person or work that keeps something in good condition.<sup>3</sup> An L2 speaker who knows only one of the meanings may answer the wrong question. And a design system uses the same words again in many [components](../../design-terms/component.md), so one unclear word can stop people in many places. When a team chooses a clearer word, the text has to change in each of those components, so that more people can answer the right question.
 
 Some people then translate the text themselves. The same team saw people copy questions from a form into a translation tool,<sup>4</sup> which is far easier when the words are real text and not part of a picture. The choice of word matters again here: "money" is simpler than "maintenance", and it translates more accurately.<sup>5</sup>
 
@@ -64,7 +64,7 @@ L2 speakers can also change which languages a team supports. Swahili has more L2
 | --- | --- |
 | Use literal words, because an L2 speaker may read an idiom, a phrase whose meaning is not in its words, word by word. If you need idioms or specialist terms, explain them. WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires a way to find the meaning at Level AAA, the strictest of its three levels.<sup>9</sup> | Use jokes, idioms or cultural references in a label, an error message or an instruction. |
 | Keep words as real text, so that L2 speakers can copy them into a translation tool. WCAG requires text instead of images of text at Level AA, with a few exceptions.<sup>10</sup> | Put a heading, a price or an instruction inside a picture. |
-| Write for a person with up to nine years of school. If the text has to be harder, WCAG requires extra help or a simpler version at Level AAA.<sup>11</sup> <sup>12</sup> Plain language can also be a rule of its own, as it is for the Government of Canada's web content.<sup>13</sup> | Treat simple wording as a replacement for [localization](../../programming-terms/internationalization-and-localization/localization.md). L2 speakers may still need the text in their own language. |
+| Write for a person with up to nine years of school. If the text has to be harder, WCAG requires extra help or a simpler version at Level AAA.<sup>11</sup> <sup>12</sup> Plain language can also be a rule of its own, as it is for the [Government of Canada](https://www.canada.ca/en.html)'s web content.<sup>13</sup> | Treat simple wording as a replacement for [localization](../../programming-terms/internationalization-and-localization/localization.md). L2 speakers may still need the text in their own language. |
 
 ### Common mistake
 
