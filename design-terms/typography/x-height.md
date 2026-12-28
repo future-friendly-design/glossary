@@ -42,7 +42,7 @@ tags:
 
 In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) are lined up on.
 
-It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, can store it as a number.<sup>3</sup> Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
+It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, can store it as a number.<sup>3</sup> Round letters such as o usually reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
 
 A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for a [character](../../programming-terms/text-in-software/character.md). An [ascender](ascender.md) is the part of a glyph, such as the top of an h, that rises above the x-height. A [descender](descender.md) is the part of a glyph, such as the tail of a p, that drops below the baseline. The [cap height](cap-height.md) is the matching measurement for capital letters.
 
@@ -50,7 +50,7 @@ A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for 
 
 If we zoom out to look at a [design system](../design-system.md), the x-height is part of typography, and is related to the sizes in your [text styles](../design-systems/text-style.md) and to [legibility](legibility.md), how easily people can tell characters apart. It matters because the size in a text style does not tell you how big the text will look to a reader. That also depends on the typeface.
 
-The font size is the height of an imaginary box around each glyph, and not of the glyph itself.<sup>5</sup> A typeface with a large x-height fills more of that box, so its text looks much bigger at the same size.<sup>6</sup>
+The font size is the height of an imaginary box that each glyph is designed in, and not of the glyph itself.<sup>5</sup> A typeface with a large x-height fills more of that box, so its text looks much bigger at the same size.<sup>6</sup>
 
 You notice this most in small text, such as captions and labels. There, the size of the lowercase letters matters more for legibility than the size of the capitals.<sup>7</sup>
 

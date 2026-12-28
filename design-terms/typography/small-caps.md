@@ -36,11 +36,11 @@ tags:
 
 In [typography](../../terms/typography.md), small caps are glyphs shaped like capital letters but shorter, designed to sit beside lowercase letters.<sup>1</sup> They are usually a little taller than a lowercase x.<sup>2</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), and the [x-height](x-height.md) is the height of short lowercase letters such as x.
 
-Small caps are one of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the [script](../../language-terms/writing-systems-and-scripts/script.md) in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.<sup>3</sup> A script is the set of symbols a [language](../../language-terms/linguistics/language.md) is written with.
+Small caps are one of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the [script](../../language-terms/writing-systems-and-scripts/script.md) in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.<sup>3</sup> A script is a set of symbols used for writing.
 
 Small caps belong to scripts that have two letter cases, which means that each letter has a capital form and a small form. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) scripts are four of them.<sup>4</sup> In a font, real small caps are a set of glyphs of their own. They are not capitals made smaller. Some fonts also hold petite caps, which are shorter still.<sup>5</sup>
 
-[OpenType](../../programming-terms/fonts/opentype.md) is a font file format. A font in that format offers small caps through [OpenType features](../../programming-terms/fonts/opentype-features.md), which are named instructions in the file. They tell software which glyphs to swap. On the web, you switch them on with [CSS](../../programming-terms/css.md), the code that styles web pages:
+[OpenType](../../programming-terms/fonts/opentype.md) is a font file format. A font in that format can offer small caps through [OpenType features](../../programming-terms/fonts/opentype-features.md), which are named instructions in the file. They tell software which glyphs to swap. On the web, you switch them on with [CSS](../../programming-terms/css.md), the code that styles web pages:
 
 | What it changes                                             | OpenType feature | CSS                                               |
 | ----------------------------------------------------------- | ---------------- | ------------------------------------------------- |
@@ -100,7 +100,7 @@ Each of these uses the same font, one that holds real small caps.
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Not every font has small caps, so check before you design with them
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the small caps, so a font that has them can arrive on the site without them
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Real small caps are glyphs of their own, not capitals made smaller
-* [OpenType](../../programming-terms/fonts/opentype.md): the font file format that offers small caps through named features
+* [OpenType](../../programming-terms/fonts/opentype.md): the font file format that can offer small caps through named features
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. `smcp` changes lowercase letters into small caps, and `c2sc` changes capitals
 
 </details>
@@ -126,7 +126,7 @@ Each of these uses the same font, one that holds real small caps.
 
 * [Design system](../design-system.md): when its font changes, or another copy of the font is used, the small caps may be imitated, and that is easy to miss
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
-* [Text style](../design-systems/text-style.md): saves the font, the size and the other settings of a text together. Give small caps a text style of their own, because they need more tracking than the text around them
+* [Text style](../design-systems/text-style.md): saves the font, the size and the other settings of a text together. Give small caps a text style of their own, because they usually need more tracking than the text around them
 * [Tracking](tracking.md): an even change to the space between characters. Give small caps more tracking than the text around them
 
 </details>

@@ -62,13 +62,15 @@ Then think about the languages you support. English and Vietnamese are both writ
 
 A button label in CSS can be trimmed with one line, `text-box: trim-both cap alphabetic`. The first word, `trim-both`, trims the top and the bottom.<sup>11</sup> The next two, `cap alphabetic`, put the top edge at the top of the capital letters and the bottom edge on the baseline.<sup>12</sup> A [descender](descender.md), such as the tail of a p, still hangs below the box.
 
-In Figma, the setting is called Vertical trim. Figma's documentation for developers gives the setting two values, `CAP_HEIGHT` and `NONE`.<sup>13</sup>
+The line does nothing on a button that is laid out with flexbox, a way in CSS to place things side by side, such as an icon and a label. There, put the label in an element of its own, such as a `span`, and trim that element.<sup>13</sup>
+
+In Figma, the setting is called Vertical trim. Figma's documentation for developers gives the setting two values, `CAP_HEIGHT` and `NONE`.<sup>14</sup>
 
 The top of the capitals and the baseline do not fit every [script](../../language-terms/writing-systems-and-scripts/script.md):
 
-* [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) sits on the same baseline as Latin letters,<sup>14</sup> but it has no capitals.
+* [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) sits on the same baseline as Latin letters,<sup>15</sup> but it has no capitals.
 * [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) hangs from a line at the top, called the [hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md).
-* Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text has other edges in a draft of CSS.<sup>15</sup> The one we tried worked in Firefox and not in Chrome,<sup>16</sup> so test before you count on them.
+* Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text has other edges in a draft of CSS.<sup>16</sup> The one we tried worked in Firefox and not in Chrome,<sup>17</sup> so test before you count on them.
 
 ### Do and don't
 
@@ -76,11 +78,11 @@ The top of the capitals and the baseline do not fit every [script](../../languag
 | --- | --- |
 | Choose the trim edges for each script, and test with real words. Where no edge fits, leave the text untrimmed. | Use the capitals and the baseline for every script. |
 | Say in the component's notes that its text is trimmed. | Compare the padding of a trimmed and an untrimmed component as if they were the same. |
-| Check that the layout still works without the trim. MDN says that `text-box-trim` has worked in the latest browsers since August 2026, and may not work in older ones (read on 26 December 2026).<sup>17</sup> | Rely on it for text that would not fit without it. |
+| Check that the layout still works without the trim. MDN says that `text-box-trim` has worked in the latest browsers since August 2026, and may not work in older ones (read on 26 December 2026).<sup>18</sup> | Rely on it for text that would not fit without it. |
 
 ### Common mistake
 
-**Copying the CSS that Figma shows for a trimmed layer.** Figma Learn says that Dev Mode, the view developers use to inspect a design, shows `leading-trim: both;` for a layer with vertical trim turned on.<sup>18</sup> That is the name from the earlier draft,<sup>19</sup> and when we tested it, Chrome did not trim the text.<sup>20</sup> So the component comes out taller than the design. Write the current properties, `text-box-trim` and `text-box-edge`, by hand.
+**Copying the CSS that Figma shows for a trimmed layer.** Figma Learn says that Dev Mode, the view developers use to inspect a design, shows `leading-trim: both;` for a layer with vertical trim turned on.<sup>19</sup> That is the name from the earlier draft,<sup>20</sup> and when we tested it, Chrome did not trim the text.<sup>21</sup> So the component comes out taller than the design. Write the current properties, `text-box-trim` and `text-box-edge`, by hand.
 
 ***
 
@@ -90,8 +92,8 @@ The top of the capitals and the baseline do not fit every [script](../../languag
 
 **Also called:**
 
-* `text-box-trim`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim), the code that styles web pages. It is used with `text-box-edge`, which sets the edges, and `text-box` sets both at once<sup>21</sup>
-* Leading trim, or `leading-trim`: the name in [earlier drafts of the CSS specification](https://www.w3.org/TR/2020/WD-css-inline-3-20200618/).<sup>22</sup> Figma still shows it to developers
+* `text-box-trim`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim), the code that styles web pages. It is used with `text-box-edge`, which sets the edges, and `text-box` sets both at once<sup>22</sup>
+* Leading trim, or `leading-trim`: the name in [earlier drafts of the CSS specification](https://www.w3.org/TR/2020/WD-css-inline-3-20200618/).<sup>23</sup> Figma still shows it to developers
 
 ### Related terms and mentions
 
@@ -135,7 +137,7 @@ The top of the capitals and the baseline do not fit every [script](../../languag
 * [Language](../../language-terms/linguistics/language.md): two languages can share a script and still need a different trim. Vietnamese stacks marks above its letters, and English does not
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capitals, so the cap height can be an edge. Accents above the capitals still end up outside the box
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Leave room for the marks outside the box, or do not trim
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The top of the capitals is an edge only in a script that has capitals
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The top of the capitals fits the text only in a script that has capitals
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): sits on a baseline, and it has no capitals. Its marks can end up outside a trimmed box, so check with real words
 
 </details>
@@ -175,13 +177,14 @@ The top of the capitals and the baseline do not fit every [script](../../languag
 10. The same draft warns about this for `line-fit-edge`, a property beside `text-box-trim` that uses the same kind of edges: "Other values are more likely to result in overlap or overflow caused by ascents above the specified metrics (such as for diacritics), so authors using these values need to be careful to provide sufficient spacing for the text, particularly in multi-lingual contexts" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 11. "The start (over) and end (under) edges are both trimmed" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
 12. "trims the over edge of the text elements' block containers to the top of the capital letters and the under edge flush with the text baseline" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
-13. "type: 'CAP_HEIGHT' | 'NONE'" - LeadingTrim, Figma Developer Docs, Plugin API [https://developers.figma.com/docs/plugins/api/LeadingTrim/](https://developers.figma.com/docs/plugins/api/LeadingTrim/)
-14. "Thai uses the so-called 'alphabetic' baseline, which is the same as for Latin and many other scripts" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
-15. The values ideographic and ideographic-ink are defined as "Use the ideographic-over baseline/ideographic-under baseline as the over/under edge" and "Use the ideographic-ink-over baseline/ideographic-ink-under baseline as the over/under edge", and the ideographic-under baseline "Corresponds to the line-under design edge of CJK (Han/Hangul/Kana) text" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-16. Our own test, December 2026: a Japanese label, 保存 ("save"), at 16px with a 24px line height and `text-box: trim-both ideographic ideographic`. In Firefox 162 the box went from 24 to 16.5 pixels. In Chrome 159 it stayed at 24
-17. "Since August 2026, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
-18. "If vertical trim is enabled on a text layer, you'll see leading-trim: both; in the Typography section in Dev Mode" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-19. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-20. Our own test, December 2026: the word Save at 16px with a 24px line height, in Chrome 159 on a Mac. With `leading-trim: both` the box stayed 24 pixels tall, and Chrome reported that it does not support that property. With `text-box: trim-both cap alphabetic` it got shorter
-21. "The text-box CSS shorthand property corresponds to the text-box-trim and text-box-edge properties" - text-box, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box)
-22. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+13. `text-box` applies to "block containers and inline boxes", and a flexbox container is neither of them - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/). In our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, the flexbox button stayed 48 pixels tall. With the line on a `span` around the label, it was 35.4 pixels tall in Open Sans
+14. "type: 'CAP_HEIGHT' | 'NONE'" - LeadingTrim, Figma Developer Docs, Plugin API [https://developers.figma.com/docs/plugins/api/LeadingTrim/](https://developers.figma.com/docs/plugins/api/LeadingTrim/)
+15. "Thai uses the so-called 'alphabetic' baseline, which is the same as for Latin and many other scripts" - Thai orthography notes, r12a [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
+16. The values ideographic and ideographic-ink are defined as "Use the ideographic-over baseline/ideographic-under baseline as the over/under edge" and "Use the ideographic-ink-over baseline/ideographic-ink-under baseline as the over/under edge", and the ideographic-under baseline "Corresponds to the line-under design edge of CJK (Han/Hangul/Kana) text" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+17. Our own test, December 2026: a Japanese label, 保存 ("save"), at 16px with a 24px line height and `text-box: trim-both ideographic ideographic`. In Firefox 162 the box went from 24 to 16.5 pixels. In Chrome 159 it stayed at 24
+18. "Since August 2026, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
+19. "If vertical trim is enabled on a text layer, you'll see leading-trim: both; in the Typography section in Dev Mode" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+20. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+21. Our own test, December 2026: the word Save at 16px with a 24px line height, in Chrome 159 on a Mac. With `leading-trim: both` the box stayed 24 pixels tall, and Chrome reported that it does not support that property. With `text-box: trim-both cap alphabetic` it got shorter
+22. "The text-box CSS shorthand property corresponds to the text-box-trim and text-box-edge properties" - text-box, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box)
+23. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)

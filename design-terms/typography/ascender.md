@@ -57,7 +57,7 @@ Type two lines of text. The ascenders in the second line reach up towards the de
 
 A new [language](../../language-terms/linguistics/language.md) can need even more room. In the Arabic script, ascenders can reach much further from the baseline than they do in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup> A line height that works for English can be too tight for Arabic, so test it with real text and ask somebody who reads the [script](../../language-terms/writing-systems-and-scripts/script.md).
 
-Now look at a label in a button. The font tells software how much room to leave above the baseline, for the ascenders, and how much to leave below it.<sup>9</sup> If more of that room stays empty on one side, the label can look too high or too low, even when the padding is equal. [Vertical trim](vertical-trim.md) removes the empty room.<sup>10</sup>
+Now look at a label in a button. The font tells software how much room to leave above the baseline, for the ascenders, and how much to leave below it.<sup>9</sup> If more of that room stays empty on one side, the label can look too high or too low, even when the padding is equal. [Vertical trim](vertical-trim.md) can remove the empty room.<sup>10</sup>
 
 ***
 
@@ -78,7 +78,7 @@ Now look at a label in a button. The font tells software how much room to leave 
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, ascenders can touch the descenders in the line above
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has taller ascenders, check each text style again
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Some typefaces have taller ascenders than others, so the old line height can be too tight
-* [Vertical trim](vertical-trim.md): cuts off the empty room above the text. Ascenders that are taller than the capitals stick out of a box that is trimmed to the cap height
+* [Vertical trim](vertical-trim.md): can cut off the empty room above the text. Ascenders that are taller than the capitals stick out of a box that is trimmed to the cap height
 
 </details>
 

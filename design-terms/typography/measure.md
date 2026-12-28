@@ -39,7 +39,7 @@ Picture an article on a wide screen, with text that runs from one edge to the ot
 
 But one width does not suit all text. A new [typeface](../../programming-terms/fonts/typeface.md) can fit more characters in each line, even when the column stays the same width. We set the same English text in the same column twice, at the same font size. In Open Sans, a line held about 79 characters on average. In EB Garamond, it held about 92,<sup>6</sup> which is more than any number in the table below. So check the width again when the typeface changes.
 
-When you add a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), look for the number of characters that suits it. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>7</sup> In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), some vowel [marks](../../language-terms/writing-systems-and-scripts/mark.md) and [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) sit above the consonants,<sup>8</sup> so each one counts as a character, but the line gets no longer. In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column.
+When you add a [language](../../language-terms/linguistics/language.md) in another [script](../../language-terms/writing-systems-and-scripts/script.md), look for the number of characters that suits it. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many.<sup>7</sup> In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) and some vowel [marks](../../language-terms/writing-systems-and-scripts/mark.md) sit above the consonants.<sup>8</sup> Software can count each one as a character, but the line gets no longer. In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column.
 
 When the measure changes, look at the [line height](line-height.md) next, because longer lines usually need more space between them.<sup>9</sup>
 
@@ -65,14 +65,14 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 | Do | Don't |
 | --- | --- |
 | Give paragraphs a maximum measure, as a width of their own. Save it as a [token](../design-token.md), a named design decision that tools and code share. | Let a wide column decide how long the lines get. |
-| Set the width in a unit that grows with the text, such as `em`, which is equal to the font size.<sup>15</sup> | Save it in pixels. When a reader makes the text larger, fewer characters fit. |
+| Set the width in a unit that grows with the text, such as `em`, which is equal to the font size.<sup>15</sup> | Save it in pixels. When a reader sets a larger text size in the browser, fewer characters fit. |
 | Set a measure for each script, and check it with real text. | Count in English and use the number for every script. |
 
 ### Common mistake
 
 **Reading `ch` as "characters".** In [CSS](../../programming-terms/css.md), the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>16</sup> In most fonts, most Latin letters in a sentence are narrower than that, so a box of `66ch` holds more than 66 characters.<sup>17</sup> <sup>18</sup> In a monospaced font, where every Latin character has the same width, the box holds 66.<sup>19</sup>
 
-Chinese, Japanese and Korean text is different, because its characters are about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
+Chinese, Japanese and Korean text is different, because its characters are usually about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>20</sup>
 
 ***
 
@@ -108,7 +108,7 @@ Chinese, Japanese and Korean text is different, because its characters are about
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. In Thai text, a vowel mark above a consonant can add to the count, and not to the length of the line
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Each one counts as a character in the measure
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts `é` as one character, and it can also count as two
-* [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it adds a character to the count, and adds nothing to the length of the line
+* [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it can add a character to the count, and adds nothing to the length of the line
 
 </details>
 
