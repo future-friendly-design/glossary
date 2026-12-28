@@ -59,7 +59,7 @@ Then check the video player and, if your product has video calls, the tool for t
 
 One signed video may not be enough. The same English captions can work in the US and the UK, but American Sign Language (ASL) and BSL are two languages. So if you serve both countries, plan a video for each as part of your [localization](../../programming-terms/internationalization-and-localization/localization.md). In the code, label each video with the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) of its sign language, which is `ase` for ASL and `bfi` for BSL.<sup>20</sup> Do not use the tag for English. The codes `ase` and `bfi` come from the standard [ISO 639-3](iso-639.md).<sup>21</sup>
 
-If you are adding a written language too, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements). Those steps start from the script, so they do not fit a sign language that is not written.
+If you are adding a written language too, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements). Those steps start from the [script](../writing-systems-and-scripts/script.md), so they do not fit a sign language that is not written.
 
 ### Do and don't
 
@@ -115,10 +115,11 @@ Treating captions as sign language access. Captions are in a written language, w
 
 <details>
 
-<summary>To understand how signing works: what are signs made of, can they be written, and how do sign languages meet? (4)</summary>
+<summary>To understand how signing works: what are signs made of, can they be written, and how do sign languages meet? (5)</summary>
 
 * [Phoneme](phoneme.md): the smallest sound that tells one word from another. Some linguists compare the parts of a sign, such as the handshape, to phonemes, so keep the signer large and clear enough to see them
 * [Pidgin](pidgin.md): a new language that forms between groups who share no language. Some researchers use the word for International Sign, which deaf people from different countries may use when they meet. The World Federation of the Deaf says that national sign languages stay the most important ones in the lives of deaf people
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols and marks for writing. The steps for adding a written language start by finding its script, so they do not fit a sign language that is not written
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that aims to give every character a number. It has symbols for writing signs, called SignWriting, but most sign languages are not usually written, so do not count on written signs
 * [Writing system](../writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Most sign languages are not usually written, so plan for video, and not only for text
 
