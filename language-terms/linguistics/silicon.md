@@ -53,7 +53,7 @@ SILICON is not part of SIL Global, the organization that makes [SIL fonts](../..
 {% hint style="info" %}
 **Fun fact: this glossary has its roots here.** In 2026, Sam Gordashko taught at the [KBI UX Incubator](https://www.kbiux.org/about/), powered by SILICON. "It's going to be an open source project because y'all have inspired me," she told the students. [Read the origin story](../../origin-story.md).
 
-**Want to join?** The next [KBI UX Incubator](https://www.kbiux.org/apply/) is free, online and open to adults worldwide. Applications for 2027 close at the beginning of May. Stanford undergraduates can also look at [SILICON's internships](https://silicon.stanford.edu/silicon-internships/).
+**Want to join?** The next [KBI UX Incubator](https://www.kbiux.org/apply/) is free, online and open to adults worldwide. Applications for 2027 are not open yet, so sign up for the newsletter on that page to hear when they open. Stanford undergraduates can also look at [SILICON's internships](https://silicon.stanford.edu/silicon-internships/).
 {% endhint %}
 
 ### Why it matters in design systems
