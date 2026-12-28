@@ -77,7 +77,7 @@ Take one English paragraph in which every character is clear, and make it hard t
 
 **Reading the WCAG numbers as a recipe,** as in "set line height to 1.5 and the text passes". Neither criterion asks for that. For 1.4.12, content is not required to use the spacing values. The requirement is that nothing is lost when a reader overrides the spacing.<sup>21</sup> For 1.4.8, the requirement is that a mechanism is available for the reader to change these settings, and the browser can be the one that provides it.<sup>22</sup>
 
-So a page can use comfortable spacing and still fail, because text inside a box that cannot grow can be cut off when a reader adds space, and it is a failure when the reader has no way to see the text that was cut off.<sup>23</sup> The numbers describe what a reader may need. Your layout has to survive them.
+So a page can use comfortable spacing and still fail, because text inside a box that cannot grow can be cut off when a reader adds space. If the reader then has no way to see that text, it is a failure.<sup>23</sup> The numbers describe what a reader may need. Your layout has to survive them.
 
 ***
 
