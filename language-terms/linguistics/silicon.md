@@ -58,7 +58,7 @@ These are four of the projects announced for 2027.<sup>4</sup> They are plans, a
 
 | Project | What it could mean for your product |
 | --- | --- |
-| A reviewed collection of Yi Ideographs (Classical Yi) | The Yi Ideographs are not yet in Unicode as a complete script. If they are added later, software will have a standard way to store text written in them. The modern Yi [syllabary](../writing-systems-and-scripts/syllabary.md) is already in Unicode. |
+| A reviewed collection of Yi [Ideographs](../writing-systems-and-scripts/ideographic.md) (Classical Yi) | The Yi Ideographs are not yet in Unicode as a complete script. If they are added later, software will have a standard way to store text written in them. The modern Yi [syllabary](../writing-systems-and-scripts/syllabary.md) is already in Unicode. |
 | A typeface for the [Wancho script](../writing-systems-and-scripts/wancho-script.md) | You could choose a font with better shapes. |
 | Data for 19 African languages in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), where software looks up things such as date formats and the names of languages | More [platforms](../../design-terms/design-systems/platform.md) could let people choose these languages. Many platforms ask for this data first, but having it does not guarantee support.<sup>9</sup> |
 | Speech recognition and text to speech for Dagbani, a language of northern Ghana | You could offer a voice feature in Dagbani. |
@@ -105,11 +105,12 @@ People also need a way to type. A keyboard often comes many years after a script
 
 <details>
 
-<summary>To know how the language is written: which script do people read? (3)</summary>
+<summary>To know how the language is written: which script do people read? (4)</summary>
 
 * [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi and many other languages of South Asia, and Wancho too. A font for the Wancho script does not cover text in Devanagari
+* [Ideographic](../writing-systems-and-scripts/ideographic.md): describes a symbol that stands for an idea. "Ideographs" is part of a name here, and does not mean that every symbol stands for an idea
 * [Latin script](../writing-systems-and-scripts/latin-script.md): used to write languages all over the world, and Wancho too. Check your font for the marks that the language adds to its letters
-* [Syllabary](../writing-systems-and-scripts/syllabary.md): a script in which each symbol stands for a whole syllable, such as the modern Yi script. It can have hundreds of symbols, so check that the font has all of them
+* [Syllabary](../writing-systems-and-scripts/syllabary.md): a script in which each symbol stands for a whole syllable, such as the modern Yi script. It needs a symbol for each syllable, so check that the font has all of them
 
 </details>
 
