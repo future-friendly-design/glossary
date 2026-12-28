@@ -49,15 +49,15 @@ A person can have more than one L1. [Statistics Canada](https://www.statcan.gc.c
 
 ### Why it matters in design systems
 
-"What is your native language?" looks like a simple question to put on a form. But some people grew up with two, and if the form has room for only one, they have to leave the other out. A form is one place where your [design system](../../design-terms/design-system.md) has to plan for L1 speakers. The list of languages that your team supports is another, because speaker numbers do not all count the same people.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), planning for L1 speakers is part of language support, and is related to speaker numbers and to the [components](../../design-terms/component.md) that ask people about their languages. It matters because some people grew up with two first languages. If a form has room for only one, they have to leave the other out.
 
 Start with the form. Statistics Canada plans for people with more than one first language. When somebody reports two, it can put the answer in a category for multiple responses, or look at each language separately.<sup>3</sup> To do something similar on your own form, change three things together:
 
-* The field, or [component](../../design-terms/component.md), accepts more than one answer.
+* The field, or component, accepts more than one answer.
 * The label or the help text says that people can give more than one.
 * The code saves a list, and not a single answer.
 
-Then look at your speaker numbers. Statistics Canada publishes one number for the people who learned a language first and still understand it. It publishes another for everyone who says that they can hold a conversation in it,<sup>4</sup> and that one includes L2 speakers. The two can be far apart. Swahili, for example, has more L2 speakers than L1 speakers.<sup>5</sup> If you count only its L1 speakers, you can miss most of the people who could use your product in Swahili. So find out who a number counts before you use it to choose which languages to support.
+Then look at your speaker numbers, because they do not all count the same people. Statistics Canada publishes one number for the people who learned a language first and still understand it. It publishes another for everyone who says that they can hold a conversation in it,<sup>4</sup> and that one includes L2 speakers. The two can be far apart. Swahili, for example, has more L2 speakers than L1 speakers.<sup>5</sup> If you count only its L1 speakers, you can miss most of the people who could use your product in Swahili. So find out who a number counts before you use it to choose which languages to support.
 
 ### Do and don't
 

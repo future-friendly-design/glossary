@@ -45,25 +45,25 @@ You will see both "deaf" and "Deaf". Where people use both, the capital D stands
 
 ### Why it matters in design systems
 
-You can translate every word on your site and still leave out people who use a sign language. Most sign languages are not usually written,<sup>11</sup> so people need a video of somebody signing. In your [design system](../../design-terms/design-system.md), that makes the video player the [component](../../design-terms/component.md) to look at first.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a sign language is part of language support, and is related to the content, the [components](../../design-terms/component.md) and [accessibility](../../design-terms/design-systems/accessibility.md). It matters because most sign languages are not usually written.<sup>11</sup> You can translate every word on your site and still leave out people who need a video of somebody signing.
 
-People have to find the video before they can watch it. The design system of the NHS, the health service in England, has an icon that shows when information is available in British Sign Language (BSL), for example on a video.<sup>12</sup>
+People have to find the video before they can watch it. The NHS, the health service in England, has an icon for this in its design system. It shows when information is available in British Sign Language (BSL), for example on a video.<sup>12</sup>
 
-Then check what the player can do:
+Then check what the video player can do:
 
 * **Leave room for the signer:** Some people want signing and captions together,<sup>13</sup> so neither can cover the other.
-* **Give people control:** Let them turn the signing on and off, and choose a sign language when there is more than one. Guidance from 2015 by the [W3C](https://www.w3.org/), which develops web standards, [asks for both](https://www.w3.org/TR/media-accessibility-reqs/).<sup>14</sup>
-* **Show two people in a video call:** A deaf person may need to see the interpreter and the speaker together, and to make the interpreter's window larger.<sup>15</sup>
+* **Give people control:** Let them turn the signing on and off, and choose a sign language when there is more than one. The [W3C](https://www.w3.org/) develops web standards, and it asks for both in its [guidance from 2015](https://www.w3.org/TR/media-accessibility-reqs/).<sup>14</sup>
+* **Show two people in a video call:** A deaf person may need to see the interpreter and the speaker together. They may also need to make the interpreter larger.<sup>15</sup>
 
 Captions do not replace the signer. They are in a written language, which is often a [second language](l2-speakers.md) for people who sign.<sup>16</sup>
 
-One signed video may not be enough, either. The same English captions can work in the United States and the United Kingdom, but American Sign Language (ASL) and BSL are two languages. If you serve both countries, plan a video for each as part of your [localization](../../programming-terms/internationalization-and-localization/localization.md). In the code, each one gets its own [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which is `ase` for ASL and `bfi` for BSL.<sup>17</sup> Both codes come from the standard [ISO 639-3](iso-639.md).
+One signed video may not be enough, either. The same English captions can work in the US and the UK, but American Sign Language (ASL) and BSL are two languages. So if you serve both countries, plan a video for each as part of your [localization](../../programming-terms/internationalization-and-localization/localization.md). In the code, each one gets its own [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), which is `ase` for ASL and `bfi` for BSL.<sup>17</sup> Both codes come from the standard [ISO 639-3](iso-639.md).
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Plan sign language for the videos that matter most, such as health and safety. WCAG 2.2, the W3C standard for web [accessibility](../../design-terms/design-systems/accessibility.md), requires it only at Level AAA, the strictest, for recorded video with sound.<sup>18</sup> | Use a policy that does not ask for it as a reason to skip it. Most policies do not ask for it.<sup>19</sup> |
+| Plan sign language for the videos that matter most, such as health and safety. WCAG 2.2, the W3C standard for web accessibility, requires it only at Level AAA, the strictest, for recorded video with sound.<sup>18</sup> | Use a policy that does not ask for it as a reason to skip it. Most policies do not ask for it.<sup>19</sup> |
 | Add captions as well as sign language. WCAG 2.2 requires captions at Level A for recorded video with sound, unless it only repeats text on the page and says so,<sup>20</sup> and at Level AA for live video.<sup>21</sup> | Publish the video first and leave the captions for later. |
 | Say in words which sign language a video is in, even when you show an icon too, as in "Watch in British Sign Language (BSL)".<sup>22</sup> | Offer "sign language" as if there were only one. |
 | Keep the signer large, well lit and in clear contrast with the background. | Put captions, buttons or a logo on top of the signer. |

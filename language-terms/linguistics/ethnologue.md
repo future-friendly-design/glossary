@@ -53,13 +53,11 @@ SIL Global also makes free [fonts](../../programming-terms/fonts/font.md), many 
 
 ### Why it matters in design systems
 
-Ethnologue can help your team choose which language your [design system](../../design-terms/design-system.md) supports next, because it tells you where a language is used and by how many people.<sup>6</sup> That is a big choice, because a new language can change the words, the fonts and even the layout in the whole system.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people.<sup>6</sup> But the language most people speak is not always the one they read.
 
-The number of people is a good place to start, but the language most people speak is not always the one they read. If you choose by the number alone, people may get labels in a language they are not used to reading.
+Adding a language is a big choice, because it can change the words, the fonts and even the layout in the whole system. Say your team wants to add one for people in Egypt. The people who run [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, say that Egyptian Arabic has the largest population in Ethnologue's entry for Egypt,<sup>7</sup> so it looks like the one to choose. But Egyptian Arabic is not known to be taught in schools.<sup>8</sup> Standard Arabic is used for teaching.<sup>9</sup> So people may speak one of these languages and read the other.
 
-Say your team wants to add a language for people in Egypt. The people who run [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, say that Egyptian Arabic has the largest population in Ethnologue's entry for Egypt,<sup>7</sup> so it looks like the one to choose. But Egyptian Arabic is not known to be taught in schools.<sup>8</sup> Standard Arabic is used for teaching.<sup>9</sup> So people may speak one of these languages and read the other.
-
-For the text in an interface, they say to use Standard Arabic, with the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `ar`.<sup>10</sup> A voice assistant is different. It has to understand the Arabic that people speak, so Egyptian Arabic may be the better choice there.
+For the text in an interface, they say to use Standard Arabic, with the language tag `ar`.<sup>10</sup> A voice assistant is different. It has to understand the Arabic that people speak, so Egyptian Arabic may be the better choice there.
 
 Before you decide, ask people which language they want to read. Some languages are written in more than one [script](../writing-systems-and-scripts/script.md), so ask about that too.
 

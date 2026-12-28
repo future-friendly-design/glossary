@@ -56,15 +56,15 @@ To look up the level a language was given in 2010, use the [UNESCO Atlas of the 
 
 ### Why it matters in design systems
 
-A product can show how endangered a language is, with a label, a map colour or a filter from its [design system](../../design-terms/design-system.md). The people whose language it is can see it too. So take care with the word you show, and keep a note of where it came from.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the UNESCO endangerment scale is part of language support, and is related to the content and to the [components](../../design-terms/component.md) that show a level, such as a label, a map or a filter. It matters because people can see the level that you give to their own language. The word may be old, or not the one that their community uses.
 
-Take pentl’ach, a language in British Columbia, Canada. UNESCO's Atlas [lists it as extinct](unesco-atlas-of-the-worlds-languages-in-danger.md). The [First Peoples' Cultural Council](https://fpcc.ca/) uses another word. It writes that pentl’ach was a "sleeping" language, which means that it had no active speakers. In 2023, it was announced as a living language.<sup>4</sup> A label that copies the Atlas would still say "extinct", and the editors of the Atlas have met objections to that word from people who are bringing their languages back.<sup>5</sup> So let your team change the text of the label [component](../../design-terms/component.md), and use the word that the community uses.
+Take pentl’ach, a language in British Columbia, Canada. UNESCO's Atlas [lists it as extinct](unesco-atlas-of-the-worlds-languages-in-danger.md). The [First Peoples' Cultural Council](https://fpcc.ca/) uses another word. It writes that pentl’ach was a "sleeping" language, which means that it had no active speakers. In 2023, it was announced as a living language.<sup>4</sup> A label that copies the Atlas would still say "extinct", and the editors of the Atlas have met objections to that word from people who are bringing their languages back.<sup>5</sup> So let your team change the text of the label, and use the word that the community uses.
 
 On a map, each level is often a colour, as it is in the Atlas.<sup>6</sup> Some people cannot tell two of the colours apart, so show the level in words as well.
 
-A filter needs care too, because not every source uses the UNESCO scale. [Glottolog](glottolog.md), a free catalogue, has labels of its own, such as "threatened" and "shifting".<sup>7</sup> If you mix them with UNESCO's levels in one filter, you group languages that were not measured in the same way.
+A filter needs care, because not every source uses the UNESCO scale. [Glottolog](glottolog.md), a free catalogue, has labels of its own, such as "threatened" and "shifting".<sup>7</sup> If you mix them with UNESCO's levels in one filter, you group languages that were not measured in the same way.
 
-A label can also hide a doubt. Glottolog calls Wancho, a language of India, "threatened". The source behind that label is only "20 percent certain" of the level it gives.<sup>8</sup> Somebody who sees only the word "threatened" cannot know that.
+A label can hide a doubt too. Glottolog calls Wancho, a language of India, "threatened". The source behind that label is only "20 percent certain" of the level it gives.<sup>8</sup>
 
 So store the name of the scale, the source and the year beside each level, in the place your team uses as its [source of truth](../../design-terms/source-of-truth.md).
 

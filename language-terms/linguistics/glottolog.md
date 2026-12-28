@@ -47,11 +47,11 @@ It is often compared with [Ethnologue](ethnologue.md), which is where people loo
 
 ### Why it matters in design systems
 
-The name of a language is not always specific enough. People may want to find stories or lessons in their own [dialect](dialect.md), and not only in their language. Glottolog has an ID for many dialects, and your [design system](../../design-terms/design-system.md) can use those IDs when people search or filter.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Glottolog is part of language support, and is related to the content people search and the [fonts](../../programming-terms/fonts/font.md) that show it. It matters because it has an ID for many [dialects](dialect.md). With those IDs, people can find a story or a lesson in their own dialect, and not only in their language.
 
 Say your website has recorded stories, and your team wants people to be able to filter them by dialect. Each recording already has a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code such as `en-CA` for English in Canada. But many dialects have no code that you can use in a language tag. So your team adds a second field to each recording and puts the glottocode there. The filter [component](../../design-terms/component.md) can use that field, and people can find the stories told in their own dialect.
 
-Glottolog can also help when you need a [font](../../programming-terms/fonts/font.md) for a language that your team does not know. It lists grammars and dictionaries of the world's lesser-known languages.<sup>9</sup> One of these books can show you the [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and which letters and [marks](../writing-systems-and-scripts/mark.md) it uses. Ask people who read the language to confirm them.
+Glottolog can also help when you need a font for a language that your team does not know. It lists grammars and dictionaries of the world's lesser-known languages.<sup>9</sup> One of these books can show you the [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and which letters and [marks](../writing-systems-and-scripts/mark.md) it uses. Ask people who read the language to confirm them.
 
 Then check that your font has them all, which is called [font coverage](../../programming-terms/fonts/font-coverage.md). If a letter is missing, people may see it in a different font, or see an empty box if no font has it.<sup>10</sup>
 

@@ -52,13 +52,13 @@ SILICON is not part of SIL Global, the organization that makes [SIL fonts](../..
 
 ### Why it matters in design systems
 
-Sometimes your team is ready to add a language, but something that your [design system](../../design-terms/design-system.md) needs for it does not exist yet. There may be no good font, no keyboard, or no date format. SILICON supports people who make pieces like these, so its project pages can show you who is working on a language and what may come next.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the work of SILICON is part of language support, and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the fonts and the code. It matters because your team may be ready to add a language, but a good font, a keyboard or a date format for it may not exist yet. SILICON supports people who make pieces like these, so its project pages can show you who is working on a language and what may come next.
 
 These are four of the projects announced for 2027.<sup>8</sup> They are plans, and not finished work.
 
 | Project | What it could mean for your product |
 | --- | --- |
-| A reviewed collection of Yi Ideographs (Classical Yi) | The Yi Ideographs are not yet in Unicode as a complete [writing system](../writing-systems-and-scripts/writing-system.md). If they are added later, software can store text written in them. |
+| A reviewed collection of Yi Ideographs (Classical Yi) | The Yi Ideographs are not yet in Unicode as a complete writing system. If they are added later, software can store text written in them. |
 | A [typeface](../../programming-terms/fonts/typeface.md) for the [Wancho script](../writing-systems-and-scripts/wancho-script.md) | You could choose a font with better shapes. |
 | Data for 19 African languages in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), where software looks up things such as date formats and the names of languages | More platforms could let people choose these languages. Many ask for this data first, but having it does not guarantee support.<sup>9</sup> |
 | Speech recognition and text to speech for Dagbani, a language of northern Ghana | You could offer a voice feature in Dagbani. |

@@ -49,7 +49,7 @@ The online Atlas is no longer at its old UNESCO address (checked December 26, 20
 
 ### Why it matters in design systems
 
-If your product shows the status of an [endangered language](endangered-language.md), such as "extinct", check how old that status is. It may come from the UNESCO Atlas, which is from 2010, even if you copied it from a newer source. A label in your [design system](../../design-terms/design-system.md) could then tell people something about their own language that is not true today.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the UNESCO Atlas is part of language support, and is related to the content people read and the facts your team stores about [endangered languages](endangered-language.md). It matters because its levels are from 2010, and a newer source may still repeat them. Then a label in your product can tell people something about their own language that is not true today.
 
 This can happen with pentl’ach, a language of the [Qualicum First Nation](https://www.qualicumfirstnation.com/pentlach-alphabet) in British Columbia, Canada. The Atlas lists it as extinct since 1940.<sup>7</sup> [Glottolog](glottolog.md), a newer catalogue, says "extinct" too, and it names the editor of the Atlas and the year 2010 as its source.<sup>8</sup> If your team copies the label from Glottolog, your product will say the same.
 
