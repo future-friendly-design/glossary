@@ -57,7 +57,7 @@ SIL Global also makes free [fonts](../../programming-terms/fonts/font.md), many 
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of the research behind language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people,<sup>7</sup> though the free version gives only a wide range. And the language most people speak is not always the one they read.
 
-A new language always changes the content. Some languages also need another font. When a language is written in a different [text direction](../writing-systems-and-scripts/text-direction.md) from the languages you already have, component and page layouts change too. For text that runs from right to left, most of these layouts have to be mirrored. So before your team starts that work, use Ethnologue to find out where the language is used and by how many people.
+A new language always changes the content. Some languages also need another font. When a language is written in a different [text direction](../writing-systems-and-scripts/text-direction.md) from the languages you already have, [component](../../design-terms/component.md) and page layouts change too. For text that runs from [right to left](../writing-systems-and-scripts/right-to-left.md) (RTL), most of these layouts have to be mirrored. So before your team starts that work, use Ethnologue to find out where the language is used and by how many people.
 
 Say your team wants to add a language for people in Egypt. You open Ethnologue to see which languages are used there. It lists 21,<sup>8</sup> and in its entry for Egypt, Egyptian Arabic has the most people.<sup>9</sup> To compare the exact numbers, you need the paid version. Egyptian Arabic looks like your answer. But Ethnologue also says that Egyptian Arabic is not known to be taught in schools,<sup>10</sup> and that Standard Arabic is used for teaching.<sup>11</sup> So people may speak one of these languages and read the other.
 
@@ -65,9 +65,9 @@ The team behind [CLDR](../../programming-terms/internationalization-and-localiza
 
 So Ethnologue can show you which languages to ask about, but not which one people want to read, hear or watch. Ask them before you decide. Some languages are written in more than one [script](../writing-systems-and-scripts/script.md), so ask about that too.
 
-Ethnologue also does not show how much work a language is for your team. For a product in English, Arabic is usually a much bigger job than French. The [Arabic script](../writing-systems-and-scripts/arabic-script.md) runs from right to left. Most of its letters join, so you need a font and software that can join them. To see what your language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
+Ethnologue also does not show how much work a language is for your team. For a product in English, Arabic is usually a much bigger job than French. The [Arabic script](../writing-systems-and-scripts/arabic-script.md) runs from right to left. Most of its letters [join](../writing-systems-and-scripts/joining.md), so you need a font and software that can [join them](../../programming-terms/text-shaping-and-layout/text-shaping.md). To see what your language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
-You can also use Ethnologue to check a language code. Two languages can share a name, so open the entry for the code and make sure that it is the language you mean.<sup>13</sup> The codes there have three letters. If the language also has a two-letter code, use that one in the language tag.<sup>14</sup> Some languages use the code of a larger group, such as `zh` for Mandarin Chinese and `ar` for Standard Arabic.<sup>15</sup>
+You can also use Ethnologue to check a language code. Two languages can share a name, so open the entry for the code and make sure that it is the language you mean.<sup>13</sup> The codes there have three letters. If the language also has a two-letter code, use that one in the language tag.<sup>14</sup> Some languages use the code of a [larger group](macrolanguage.md), such as `zh` for Mandarin Chinese and `ar` for Standard Arabic.<sup>15</sup>
 
 ### Do and don't
 
@@ -118,13 +118,24 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 
 <details>
 
-<summary>To choose a font: which script do people read, and does the font have it? (5)</summary>
+<summary>To plan the work: what changes besides the content? (6)</summary>
 
 * [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Arabic and many other languages, from right to left. Read it before you plan the work, because the font, the line height, and the component and page layouts can all change
+* [Component](../../design-terms/component.md): a reusable piece of a user interface. When a language runs in a different direction, check the layout of each one
+* [Joining](../writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. Test a real word, because a font can have every letter and still not join them
+* [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew, often called RTL. Read it when you add an RTL language, because Ethnologue does not show that most layouts then have to be mirrored
+* [Text direction](../writing-systems-and-scripts/text-direction.md): the direction a script is read and written in. Check it before you plan the work, because a new direction changes component and page layouts too
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. Your design tools and your product both have to do it, so test the same words in each
+
+</details>
+
+<details>
+
+<summary>To choose a font: which script do people read, and does the font have it? (3)</summary>
+
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Ethnologue helps you choose a language, and then you still have to check that your font has every symbol the language needs
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Ask speakers which one they want to read on a screen, because a speaker number does not say
 * [SIL fonts](../../programming-terms/fonts/sil.md): fonts from SIL Global, the organization that also publishes Ethnologue. SIL has free fonts for many scripts, so look there when your font is missing symbols that a language needs
-* [Text direction](../writing-systems-and-scripts/text-direction.md): the direction a script is read and written in. Check it before you plan the work, because a new direction changes component and page layouts too
 
 </details>
 
