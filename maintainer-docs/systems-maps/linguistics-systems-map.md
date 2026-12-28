@@ -43,7 +43,7 @@ The names of the parts are proposed names.
 | Components | show, play or accept something for | a person |
 
 ```mermaid
-graph LR
+flowchart TD
   D[Language data<br/>kept by others] -->|helps choose| L[Language]
   D -->|codes, names, formats| C[Code]
   L -->|may be written with| W[Writing]

@@ -60,7 +60,7 @@ On the map they stand between the components and the person.
 | Components | show text to | a person |
 
 ```mermaid
-flowchart LR
+flowchart TD
   L[Language] -->|is written with| W[Writing<br/>script, orthography]
   W -->|decides which measurements<br/>and settings make sense in| TD
   W -->|decides which values fit in| TS
