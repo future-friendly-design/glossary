@@ -62,7 +62,7 @@ Then think about the languages you support. English and Vietnamese are both writ
 
 A button label in CSS can be trimmed with one line, `text-box: trim-both cap alphabetic`. The first word, `trim-both`, trims the top and the bottom.<sup>11</sup> The next two, `cap alphabetic`, put the top edge at the top of the capital letters and the bottom edge on the baseline.<sup>12</sup> A [descender](descender.md), such as the tail of a p, still hangs below the box.
 
-The line does nothing on a button that is laid out with flexbox, a way in CSS to place things side by side, such as an icon and a label. Put it on the element around the label instead.<sup>13</sup>
+The line does nothing on a button that is laid out with flexbox, a way in CSS to place things side by side, such as an icon and a label. There, put the label in an element of its own, such as a `span`, and trim that element.<sup>13</sup>
 
 In Figma, the setting is called Vertical trim. Figma's documentation for developers gives the setting two values, `CAP_HEIGHT` and `NONE`.<sup>14</sup>
 
