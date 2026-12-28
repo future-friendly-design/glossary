@@ -125,9 +125,9 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 <details>
 
-<summary>Backlinks: 7 pages that link to L1 speakers</summary>
+<summary>Backlinks: 8 pages that link to L1 speakers</summary>
 
-**Language & linguistic terms (7):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (8):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 </details>
 
