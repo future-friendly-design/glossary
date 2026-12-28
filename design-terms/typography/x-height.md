@@ -52,23 +52,23 @@ A [design system](../design-system.md) saves its text sizes as numbers, such as 
 
 Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. A font size measures the imaginary box that each glyph is designed in, not the glyph you see.<sup>5</sup> That box is called the em square, and parts of a glyph can reach outside it.<sup>6</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>7</sup>
 
-So when the typeface changes, all the text can look bigger or smaller, although no size was changed. A team then has to choose the font sizes again. The line height and the number of characters in a line depend on the size, so they have to be checked too.
+So when the typeface changes, all the text can look bigger or smaller, although no size was changed. A team then has to check the font sizes, and may have to change them. The line height and the number of characters in a line depend on the size, so they have to be checked too.
 
 The x-height also changes [legibility](legibility.md), how easily a reader can tell one character from another. At small sizes, the size of the lowercase letters matters more than the size of the capitals.<sup>8</sup> Taller is not always better. In text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), a very large x-height leaves less room for them above the letters.<sup>9</sup> A typeface that is easy to read in English can be harder to read in a language with many accents.
 
-All of this holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) with uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>10</sup> A script without letter case has no lowercase x to measure. For Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text, CSS, the code that styles web pages, can match the sizes of two fonts by the width or the height set aside for one full [character](../../programming-terms/text-in-software/character.md) instead, 水 ("water").<sup>11</sup> When a product adds such a script, a team compares the two by eye, because one font size does not promise that they look the same size.
+All of this holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) with uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>10</sup> A script without letter case has no lowercase x to measure. For Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text, CSS, the code that styles web pages, can match the sizes of two fonts by the width or the height set aside for the [character](../../programming-terms/text-in-software/character.md) 水 ("water") instead.<sup>11</sup> When a product adds such a script, a team compares its font with the main one by eye, because one font size does not promise that they look the same size.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
 | When a typeface changes, compare the x-heights. Set the old and the new one side by side, and adjust the sizes until they look alike.<sup>12</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
-| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text. This CSS property makes the lowercase letters of a fallback font match the height of your main one.<sup>13</sup> | Expect two fonts at 16px to look the same size. |
+| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text to match your main font. This CSS property changes the size of a fallback font until its x-height matches.<sup>13</sup> | Expect two fonts at 16px to look the same size. |
 | When a text mixes scripts, ask somebody who reads each one to check it. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height.<sup>14</sup> |
 
 ### Common mistake
 
-**Choosing a fallback font by name alone.** A [fallback font](../../programming-terms/fonts/fallback-font.md) is the font software uses when your main font is missing, or has no shape for a character in the text. If its x-height is taller or shorter at the same font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>15</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
+**Choosing a fallback font by name alone.** A [fallback font](../../programming-terms/fonts/fallback-font.md) is the font software uses when your main font is missing, or has no shape for a character in the text. In a script with lowercase letters, if its x-height is taller or shorter at the same font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>15</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
 
 ***
 
@@ -95,7 +95,7 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <summary>To support another script or language: does the x-height still help you? (7)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. For Chinese, Japanese and Korean fonts, CSS can match sizes by the width or the height of one full character, not by the x-height
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. For Chinese, Japanese and Korean fonts, CSS can match sizes by the width or the height set aside for the character 水, not by the x-height
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean text has no lowercase letters, so there is no x-height to compare
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has lowercase letters, so you can compare typefaces by their x-height
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as an accent. A very large x-height leaves less room for accents above the lowercase letters

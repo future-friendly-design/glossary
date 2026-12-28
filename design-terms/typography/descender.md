@@ -48,15 +48,15 @@ In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-scr
 
 ### Why it matters in design systems
 
-Below a line of text comes something else: the next line, or the bottom edge of a button. In a [design system](../design-system.md), typography and spacing together decide how much room there is in between, and descenders are the part of the text that reaches down into it. A team has to look at that room again when the [typeface](../../programming-terms/fonts/typeface.md) changes or a product adds a language.
+Below a line of text comes something else: the next line, or the bottom edge of a button. In a [design system](../design-system.md), typography and spacing together decide how much room there is in between, and descenders are one part of the text that reaches down into it. A team has to look at that room again when the [typeface](../../programming-terms/fonts/typeface.md) changes or a product adds a language.
 
 In a paragraph, the tails of letters such as p and g reach towards the next line. The [line height](line-height.md) saved in the [text style](../design-systems/text-style.md) keeps the two apart. When the typeface changes to one with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>4</sup> so it has to go up.
 
-The language decides what the descenders meet in the next line. In English, that is mostly plain letters. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), so put `gyp` above `ÉÀ` to test it. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), descenders themselves reach much further from the baseline than they do in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>5</sup> When the line height goes up for one of these, the rows and buttons that hold the text may need to grow.
+The language decides what the descenders meet in the next line. In English, that is mostly plain letters. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), so put `gyp` above `ÉÀ` to test it. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), descenders themselves can reach much further from the baseline than they do in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>5</sup> When the line height goes up for one of these, the rows and buttons that hold the text may need to grow.
 
 Put the word `page` in a button and `HELLO` in the one beside it. CSS, the code that styles web pages, can cut the text box at the baseline with [vertical trim](vertical-trim.md).<sup>6</sup> Then the tails of the `p` and the `g` hang below the box. The padding is the same number in both buttons, and it looks tighter under `page`.
 
-In a font file, "descender" is also the name of a number, and it is written as a negative value.<sup>7</sup> It tells software how much room to leave below the baseline, and CSS calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>8</sup> A font file can store more than one of these numbers.<sup>9</sup> In fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md), that are made for both horizontal and [vertical text](../../terms/vertical-text.md), one of them, `sTypoDescender`, marks the bottom of the box each glyph is designed in, not the reach of a tail.<sup>10</sup>
+In a font file, "descender" is also the name of a number, and it is written as a negative value.<sup>7</sup> It tells software how much room to leave below the baseline, and CSS calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>8</sup>
 
 ***
 
@@ -81,14 +81,12 @@ In a font file, "descender" is also the name of a number, and it is written as a
 
 <details>
 
-<summary>To add a language: what changes below the line? (6)</summary>
+<summary>To add a language: what changes below the line? (4)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean fonts can store a "descender" number that has nothing to do with the tail of a letter
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `gyp` above `ÉÀ`
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): consonants and marks can reach well below Latin descenders, so test the line height with real Thai words
-* [Vertical text](../../terms/vertical-text.md): text in columns that run from top to bottom. In Chinese, Japanese and Korean fonts that are made for vertical and horizontal text, one "descender" number marks the bottom of each glyph's box
 
 </details>
 
@@ -136,5 +134,3 @@ In a font file, "descender" is also the name of a number, and it is written as a
 6. "Use the alphabetic baseline as the under edge" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 7. "typoDescender: the depth of the descenders in units (negative value)" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
 8. "Note that these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-9. "there are no less than three sets of values that deal with your vertical metrics inside a font file" and "Depending on which OS you’re on and which application you’re in, a different set is used for rendering the font on the screen" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
-10. "For CJK (Chinese, Japanese, and Korean) fonts that are intended to be used for vertical (as well as horizontal) layout, the required value for sTypoDescender is that which describes the bottom of the ideographic em-box" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
