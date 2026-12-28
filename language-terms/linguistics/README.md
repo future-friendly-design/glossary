@@ -106,7 +106,7 @@ Who speaks a language, and whether it is being passed on to the next generation.
 
 [**Endangered language**](endangered-language.md)
 
-An endangered language is a language at risk of falling out of use, as its community uses it in fewer places or passes it on to fewer children.
+An endangered language is a language at risk of falling out of use, as its community uses it in fewer parts of daily life or passes it on to fewer children.
 
 [**L1 speakers**](l1-speakers.md)
 
