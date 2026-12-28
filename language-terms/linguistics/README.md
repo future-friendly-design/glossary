@@ -58,7 +58,7 @@ A dialect is a variety, or form, of a language that one group of people uses, su
 
 [**ISO 639**](iso-639.md)
 
-ISO 639 is an international standard of short codes for languages and groups of languages.
+ISO 639 is an international standard of short codes for languages and groups of languages, published by ISO, the International Organization for Standardization.
 
 [**Language family**](language-family.md)
 
@@ -130,7 +130,7 @@ Ethnologue is a reference work, published by SIL Global, that catalogues the liv
 
 [**Glottolog**](glottolog.md)
 
-Glottolog is a free online catalogue of the world's languages, dialects and language families.
+Glottolog is a free online catalogue of the world's languages, dialects and language families, run by the Max Planck Institute for Evolutionary Anthropology, a research institute in Germany.
 
 [**SILICON**](silicon.md)
 
