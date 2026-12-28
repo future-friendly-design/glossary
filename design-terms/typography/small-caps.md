@@ -36,7 +36,7 @@ tags:
 
 In [typography](../../terms/typography.md), small caps are glyphs shaped like capital letters but shorter, designed to sit beside lowercase letters.<sup>1</sup> They are usually a little taller than a lowercase x.<sup>2</sup> A [glyph](../../programming-terms/fonts/glyph.md) is the shape a [font](../../programming-terms/fonts/font.md) holds for a [character](../../programming-terms/text-in-software/character.md), and the [x-height](x-height.md) is the height of short lowercase letters such as x.
 
-Small caps are one of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.<sup>3</sup>
+Small caps are one of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. A typeface is the design of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) that makes the script in a [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) look and feel cohesive.<sup>3</sup> A script is the set of symbols a language is written with.
 
 They belong to [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have two letter cases, which means each letter has a capital form and a small form. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) scripts are four of them.<sup>4</sup> In a font, real small caps are a set of glyphs of their own. They are not capitals made smaller. Some fonts also hold petite caps, which are shorter still.<sup>5</sup>
 
@@ -57,7 +57,7 @@ In a font that holds real small caps, their height and how dark they look have b
 
 This can happen with a font that does have small caps. The full font file of EB Garamond holds them. The copy that Google Fonts sent to our test page in December 2026 did not, so Chrome 159 and Firefox 162 imitated them.<sup>15</sup>
 
-They depend on the script too, which is the set of symbols a language is written with. A script without letter case has no capitals, and so no small caps. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>16</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>17</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>18</sup> are three examples.
+They depend on the script too. A script without letter case has no capitals, and so no small caps. The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>16</sup> the [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md)<sup>17</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>18</sup> are three examples.
 
 When a label in small caps is translated into Arabic or Hindi, there are no small caps to show. What they were there to tell people, such as that the text is a heading or a category, is lost. A team then has to show it another way in that script, and decide how with somebody who reads it.
 
@@ -72,14 +72,14 @@ Each of these uses the same font, one that holds real small caps.
 
 | Do | Don't |
 | --- | --- |
-| Check that the font on the site holds small caps, and not only the font in your design tool. In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>20</sup> so that the gap is easy to see. | Use the small caps button of a word processor. It makes imitations, even when the font has real small caps.<sup>21</sup> |
-| Give small caps a text [style](../design-systems/style.md) of their own, with extra [tracking](tracking.md), an even change to the space between characters. For text in capitals and small caps,<sup>22</sup> a style guide called Butterick's Practical Typography suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>23</sup> | Reuse the spacing of the text around them. |
+| Check that the font on the site holds small caps, and not only the font in your design tool. In CSS, `font-synthesis-small-caps: none` stops the browser from imitating them,<sup>20</sup> so that the gap is easy to see. | Use the small caps button of a word processor. Butterick's Practical Typography, a style guide, says that it makes imitations, even when the font has real small caps.<sup>21</sup> |
+| Give small caps a text [style](../design-systems/style.md) of their own, with extra [tracking](tracking.md), an even change to the space between characters. For text in capitals and small caps,<sup>22</sup> the same guide suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>23</sup> | Reuse the spacing of the text around them. |
 | Ask for `smcp` and `c2sc` by name when somebody makes a smaller copy of a font file, which is called [font subsetting](../../programming-terms/fonts/font-subsetting.md). | Expect the tool to keep them. One widely used tool keeps a short list of features unless told otherwise, and these two are not on it.<sup>24</sup> |
 | Turn small caps off for a script without letter case. | Leave `all-small-caps` on for every language. The CSS rules forbid imitating small caps for characters without case.<sup>25</sup> Chrome 159 still shrank Arabic and Hindi words to about 70 percent in our test, and Firefox 162 did not.<sup>26</sup> |
 
 ### Common mistake
 
-**Letting software fake them.** The result is an imitation of the same kind as [faux bold](../../programming-terms/fonts/faux-bold.md). Fake small caps come out too tall, and their vertical strokes are too light beside the rest of the font.<sup>27</sup> At a glance the text still looks like small caps, so compare it with the words around it.
+**Letting software fake them.** Fake small caps are an imitation of the same kind as [faux bold](../../programming-terms/fonts/faux-bold.md). Butterick's Practical Typography describes them as too tall, with vertical strokes that are too light.<sup>27</sup> At a glance the text still looks like small caps, so compare it with the words around it.
 
 ***
 
