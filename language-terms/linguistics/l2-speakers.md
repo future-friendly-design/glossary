@@ -48,7 +48,7 @@ L2 says when somebody learned a language. It does not say how well they use it. 
 
 ### Why it matters in design systems
 
-The words in a [design system](../../design-terms/design-system.md), on its labels, buttons, help text and error messages, are often read by L2 speakers, the people who learned a language after their first. Thinking about them helps a team decide which words to use there. This matters most when people have to understand text in their second language and then act on it.
+The words in a [design system](../../design-terms/design-system.md), on its labels, buttons, help text and error messages, can be read by L2 speakers, the people who learned a language after their first. Thinking about them helps a team decide which words to use there. This matters most when people have to understand text in an L2 and then act on it.
 
 Put yourself in front of a government form in a language you learned at school. You can read most of the words, and one phrase stops you. Labels and error messages are short, so little around an unclear word explains it. The digital team at the [UK Home Office](https://www.gov.uk/government/organisations/home-office) gives the example of "maintenance", which can mean money that supports a person or work that keeps something in good condition.<sup>3</sup> An L2 speaker who knows only one of the meanings may answer the wrong question. And a design system uses the same words again in many [components](../../design-terms/component.md), so one unclear word can stop people in many places. When a team chooses a clearer word, the text has to change in each of those components, so that more people can answer the right question.
 
