@@ -53,11 +53,11 @@ SIL Global also makes free [fonts](../../programming-terms/fonts/font.md), many 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people.<sup>6</sup> But the language most people speak is not always the one they read.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Ethnologue is part of the research behind language support, and is related to the content people read and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because it can help your team choose which language to add next. It tells you where a language is used and by how many people.<sup>6</sup> But the language most people speak is not always the one they read.
 
 Adding a language is a big choice, because it can change the words, the fonts and even the layout in the whole system. Say your team wants to add one for people in Egypt. The people who run [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, say that Egyptian Arabic has the largest population in Ethnologue's entry for Egypt,<sup>7</sup> so it looks like the one to choose. But Egyptian Arabic is not known to be taught in schools.<sup>8</sup> Standard Arabic is used for teaching.<sup>9</sup> So people may speak one of these languages and read the other.
 
-For the text in an interface, they say to use Standard Arabic, with the language tag `ar`.<sup>10</sup> A voice assistant is different. It has to understand the Arabic that people speak, so Egyptian Arabic may be the better choice there.
+For the text in an interface, the CLDR team says to use Standard Arabic, with the language tag `ar`.<sup>10</sup> A voice assistant is different. It has to understand the Arabic that people speak, so Egyptian Arabic may be the better choice there.
 
 Before you decide, ask people which language they want to read. Some languages are written in more than one [script](../writing-systems-and-scripts/script.md), so ask about that too.
 
@@ -126,7 +126,7 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 
 * [Dialect](dialect.md): a form of a language that one group of people uses. To look one up, start with Glottolog, which gives many of them an ID
 * [Language family](language-family.md): a group of languages that developed from the same earlier one. For a family tree with an ID for each family, use Glottolog
-* [Sign language](sign-language.md): a language that uses the hands, arms, face and body instead of the voice. Ethnologue lists each one as a language, so look it up by its own name, and not under the spoken language of the country
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body instead of the voice. Ethnologue lists many of them as languages, so look it up by its own name, and not under the spoken language of the country
 
 </details>
 

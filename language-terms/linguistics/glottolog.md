@@ -47,7 +47,7 @@ It is often compared with [Ethnologue](ethnologue.md), which is where people loo
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), Glottolog is part of language support, and is related to the content people search and the [fonts](../../programming-terms/fonts/font.md) that show it. It matters because it has an ID for many [dialects](dialect.md). With those IDs, people can find a story or a lesson in their own dialect, and not only in their language.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Glottolog is part of the research behind language support, and is related to the content people search and the [fonts](../../programming-terms/fonts/font.md) that show it. It matters because it has an ID for many [dialects](dialect.md). With those IDs, people can find a story or a lesson in their own dialect, and not only in their language.
 
 Say your website has recorded stories, and your team wants people to be able to filter them by dialect. Each recording already has a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code such as `en-CA` for English in Canada. But many dialects have no code that you can use in a language tag. So your team adds a second field to each recording and puts the glottocode there. The filter [component](../../design-terms/component.md) can use that field, and people can find the stories told in their own dialect.
 

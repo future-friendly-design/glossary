@@ -52,7 +52,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Labels are short, so there is little text around a word to help. The digital team at the [UK Home Office](https://www.gov.uk/government/organisations/home-office) gives the example of "maintenance". It can mean money that supports a person, or work that keeps something in good condition.<sup>3</sup> Somebody who knows only the second meaning may give the wrong answer. "Money" is simpler, and it translates more accurately.<sup>4</sup> If the label is part of a shared component, changing it once can improve every form that uses it.
 
-The same team saw people copy questions from a form into a translation tool.<sup>5</sup> That is far easier when the question is real text, and not a picture of text. Long sentences and paragraphs can also be more confusing for these readers,<sup>6</sup> and the page on [readability](../../design-terms/typography/readability.md) can help you with longer text.
+The same team saw people copy questions from a form into a translation tool.<sup>5</sup> That is far easier when the question is real text, and not a picture of text. Long sentences and paragraphs can also be more confusing for L2 speakers,<sup>6</sup> and the page on [readability](../../design-terms/typography/readability.md) can help you with longer text.
 
 Think about speaking as well as reading. A study from 2024 tested three tools that turn Swedish speech into text. When people read sentences aloud, all three made more errors for L2 speakers than for L1 speakers. In conversation, only one of the three was clearly worse for L2 speakers.<sup>7</sup> If your product has a feature like this, let people correct the words that come out wrong.
 
