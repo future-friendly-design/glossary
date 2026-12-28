@@ -135,7 +135,9 @@ Many decisions in a design file are written in CSS as the value of a property, s
 
 <details>
 
-<summary>Backlinks: 29 pages that link to CSS</summary>
+<summary>Backlinks: 31 pages that link to CSS</summary>
+
+**Language & linguistic terms (2):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [ISO 639](../language-terms/linguistics/iso-639.md)
 
 **Design tokens (11):** [Breakpoint](../design-terms/design-tokens/breakpoint.md) · [Casing](../design-terms/design-tokens/casing.md) · [Controlled vocabulary](../design-terms/design-tokens/controlled-vocabulary.md) · [Design token](../design-terms/design-token.md) · [Elevation](../design-terms/design-tokens/elevation.md) · [Naming pattern](../design-terms/design-tokens/naming-pattern.md) · [Separator](../design-terms/design-tokens/separator.md) · [Spacing](../design-terms/design-tokens/spacing.md) · [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) · [Token flattening](../design-terms/design-tokens/token-flattening.md) · [Token name](../design-terms/design-tokens/token-name.md)
 
