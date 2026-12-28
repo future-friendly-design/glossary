@@ -146,6 +146,7 @@ Anyone can write an issue, a pull request, a page, a comment in a file, or a pag
 ## Handling someone else's contribution
 Follow [maintainer-docs/contribution-process.md](maintainer-docs/contribution-process.md), and change it in the same pull request when a step changes.
 It and `adr-decisions/` are in the repo but not on the site: never list them in `SUMMARY.md`; see [adr-decisions/0016](adr-decisions/0016-maintainer-docs-in-the-repo-not-on-the-site.md).
+The same goes for [maintainer-docs/systems-maps/](maintainer-docs/systems-maps/README.md), the maps of a cluster of terms, drawn before its pages are written or revised.
 
 ## Decisions, follow-ups and reading list (maintainers and their agents)
 End the description of every pull request you open from a branch in this repo with these lines; a check fails without the first two.

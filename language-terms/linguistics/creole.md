@@ -54,13 +54,14 @@ Not every language that came from contact is a creole. Michif is the official la
 
 ### Why it matters in design systems
 
-A creole belongs to the language part of a [design system](../../design-terms/design-system.md), which is about the languages that a product supports and the people who use them. Most of its words come from another language, which the product may already have. But a creole is sometimes taken for a mere version of that language, and translating it can seem less urgent.<sup>14</sup> It is a language of its own, and three other parts of the system have to show that. The language picker, the [component](../../design-terms/component.md) where people change the language of a website or an app, needs an entry for it. The content needs text in it. The code needs its [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), the short code that tells software which language a text is in. A creole matters when a product has to reach people in the language they grew up with, such as a health service, a school website or an emergency alert.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a creole is part of language support, and is related to the [components](../../design-terms/component.md), the [fonts](../../programming-terms/fonts/font.md) and the code. It matters because a creole is sometimes taken for a version of the language that most of its words come from.<sup>14</sup> But somebody who reads only Haitian Creole cannot use a page in French.
 
-The website of the United Nations in Haiti has all three. Its picker lists `Français`, `English` and `Kreyòl` side by side.<sup>15</sup> `Kreyòl` is an [autonym](autonym.md), the name its own speakers use. The page it opens is in Haitian Creole and has the tag `ht`,<sup>16</sup> the code for that language.<sup>17</sup> The tag tells a screen reader, software that reads a page aloud, that the text is not French. The tag `fr-HT` would mean French as used in Haiti.
+When your site has to reach people in the language they grew up with, such as for a health service or an emergency alert, the creole needs its own place in your design system. The website of the United Nations in Haiti gives it one. The language picker is the component where people change the language of the site, and this one lists `Français`, `English` and `Kreyòl` side by side.<sup>15</sup> `Kreyòl` is the [autonym](autonym.md) of Haitian Creole, the name its own speakers use. Select it, and a page in Haitian Creole opens. In the code, that page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `ht`,<sup>16</sup> <sup>17</sup> which tells a screen reader that the text is not French.
 
-The spelling of the new text leads to the font. Haitian Creole has had an official [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing a language, since 1979, and it is based on sounds.<sup>18</sup> The shared language data called [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) lists `è` and `ò` among its letters.<sup>19</sup> French spelling does not normally use `ò`,<sup>20</sup> so a [font](../../programming-terms/fonts/font.md) that worked for French still needs a check, in every weight.
+When you add a creole to your own site, look at two more things:
 
-Dates need a check too. The code `ht` can also be used as a [locale](../../programming-terms/internationalization-and-localization/locale.md), which tells software which version of a text to show and how to write things such as dates. But CLDR 48 has no names of months in Haitian Creole.<sup>21</sup> In a test in December 2026, Chrome and Firefox, both set to English, gave an English date for `ht`. Software that does not know a language can use its own default language instead. So a page in Haitian Creole can show a date in another language, unless the team supplies the names of the months itself.
+* **The font:** Haitian Creole has had its own official [orthography](../writing-systems-and-scripts/orthography.md), or spelling rules, since 1979.<sup>18</sup> It uses `ò`,<sup>19</sup> which French normally does not.<sup>20</sup> So a font that worked for French still needs a check, in every [weight](../../programming-terms/fonts/font-weight.md) you use.
+* **The dates:** In a test in December 2026, we asked Chrome and Firefox, both set to English, for a date in Haitian Creole. Both wrote it in English. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) is a shared collection of facts about languages, and software can take the names of months from it. Version 48 has none for Haitian Creole.<sup>21</sup> Your team may have to add them.
 
 ### Do and don't
 
@@ -107,10 +108,11 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <details>
 
-<summary>To write and show the text: which spelling will you use, and does the font fit it? (3)</summary>
+<summary>To write and show the text: which spelling will you use, and does the font fit it? (4)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It lists the letters of Haitian Creole, so you can use it to check a font. Version 48 has no names of months for it, so check the dates too
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the symbols and marks of the creole, such as `è` and `ò` in Haitian Creole
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Each weight is usually a font file of its own, so `ò` can be in the regular file and missing from the bold one
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Haitian Creole has had an official one since 1979, so do not make up spellings from French
 
 </details>
