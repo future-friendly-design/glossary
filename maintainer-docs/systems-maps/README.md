@@ -29,7 +29,7 @@ In the text of a diagram, `A -->|fills| B` draws an arrow from box `A` to box `B
 | --- | --- | --- |
 | [Language & linguistic terms](linguistics-systems-map.md) | 2026-12-28 | Seven parts of a design system and where 14 language terms stand among them |
 | [Typography](typography-systems-map.md) | 2026-12-28 | Typography and code, and where the typography terms stand among them |
-| [Fallback font](fallback-font-systems-map.md) | 2026-12-28 | One diagram of what brings a fallback font in, and what it changes |
+| [Fallback font](fallback-font-systems-map.md) | 2026-12-28 | One page and not a cluster: only a diagram of what brings a fallback font in, and what it changes |
 
 ## How to add a map
 

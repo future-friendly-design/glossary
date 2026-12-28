@@ -4,7 +4,7 @@ AI drafted this map from sources.
 No linguist, and nobody who uses these languages, has reviewed it.
 It is working material for the pages of the [Language & linguistics cluster](../../language-terms/linguistics/README.md), and nothing in it is a decision.
 
-Quotes from outside sources were matched by script against the raw page, except those listed as not reopened in [part 4](#4-limits).
+Quotes from outside sources were matched by script against the raw page, except those listed in [part 4](#4-limits), which were read by hand or not reopened.
 Short names in square brackets, such as [SIL-rel], are in the [source list](#sources).
 "Definition" means that the step follows from the definition of the term.
 "Run" means tested on 2026-12-28: Node with CLDR 48, Chrome 159 and Firefox 162, on one Mac.

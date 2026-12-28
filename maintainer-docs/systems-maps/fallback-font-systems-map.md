@@ -1,6 +1,6 @@
 # Systems map: Fallback font, 2026-12-28
 
-This diagram was drawn by AI from one section only, the "Why it matters in design systems" text proposed for the [Fallback font](../../programming-terms/fonts/fallback-font.md) page on 2026-12-28.
+This diagram was drawn by AI from one section only, the "Why it matters in design systems" text proposed for the [Fallback font](../../programming-terms/fonts/fallback-font.md) page in [pull request 178](https://github.com/future-friendly-design/glossary/pull/178).
 It was drawn to show which links that text states by itself, and no link had to be guessed.
 No linguist, type designer or reader of the languages has reviewed it.
 [How to read a diagram](README.md#how-to-read-a-diagram).
