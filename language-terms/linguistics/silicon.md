@@ -19,7 +19,7 @@ related:
   - sil
   - language
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,7 +42,7 @@ tags:
 
 SILICON is an initiative at Stanford University that aims to make more languages fully usable by their communities on digital devices.<sup>1</sup>
 
-The name is short for the Stanford Initiative on Language Inclusion and Conservation in Old and New Media. It aims to bring together the people who add [scripts](../writing-systems-and-scripts/script.md) to [Unicode](../../programming-terms/text-in-software/unicode.md) (the shared list of characters that software uses), the designers of [fonts](../../programming-terms/fonts/font.md) and keyboards, and language communities.<sup>2</sup> As of December 2026, it also supports projects on particular languages and scripts.<sup>3</sup>
+The name is short for the [Stanford Initiative on Language Inclusion and Conservation in Old and New Media](https://silicon.stanford.edu/). It aims to bring together the people who add [scripts](../writing-systems-and-scripts/script.md) to [Unicode](../../programming-terms/text-in-software/unicode.md) (the shared list of characters that software uses), the designers of [fonts](../../programming-terms/fonts/font.md) and keyboards, and language communities.<sup>2</sup> As of December 2026, it also supports projects on particular languages and scripts.<sup>3</sup>
 
 SILICON's work is about digitally disadvantaged languages. A digitally disadvantaged [language](language.md) is one that common devices, operating systems, browsers and apps do not fully support. People at the Unicode Consortium, the organization that maintains Unicode, are credited with the term,<sup>4</sup> and researchers use it too. Some languages have a little support and others have almost none, so there is no exact line around the group.<sup>5</sup>
 
@@ -52,15 +52,20 @@ SILICON is not part of SIL Global, the organization that makes [SIL fonts](../..
 
 ### Why it matters in design systems
 
-A person can own a new phone, know their language well, and still have no way to write a message in it. SILICON, an initiative at Stanford University, works on that gap. SILICON's work matters most to a [design system](../../design-terms/design-system.md) when a product supports a language that common fonts, keyboards or platforms do not fully cover. SILICON's project pages show which languages and scripts its own projects cover, and who is doing the work.
+Sometimes a team is ready to add a language, and something its [design system](../../design-terms/design-system.md) needs does not exist yet, such as a good font, or the data that software uses to write a date. SILICON, an initiative at Stanford University, stands outside the design system and supports people who make these missing pieces. It matters when a product supports a language that common fonts, keyboards or platforms do not fully cover. Its project pages show who is working on which language or script, so a team can see whom to ask.
 
-Closing that gap takes several steps, and a delay in one can hold up the next. While some of a language's symbols are missing from Unicode, the shared list of characters that software uses, people may need a special font, and a keyboard made for that font. So on a device without the font, those symbols can show in your product as empty boxes, or as other, random characters.<sup>8</sup>
+These are four of the projects announced for 2027.<sup>8</sup> They are plans, and not finished work.
 
-After a script is added to Unicode, type designers may still have to improve its fonts. The [Wancho script](../writing-systems-and-scripts/wancho-script.md) was added in 2019, and a [typeface](../../programming-terms/fonts/typeface.md) project that SILICON supports for 2027 says that the existing fonts still have problems.<sup>9</sup> So a team has to check the [font coverage](../../programming-terms/fonts/font-coverage.md) for every [character](../../programming-terms/text-in-software/character.md) that the language uses in its [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and ask readers whether real words look right. Being able to type often comes many years after a script is added to Unicode,<sup>10</sup> so people may be able to read your product and still have no [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) to search it with. Ask how they type now, and test your text fields that way.
+| Project | The part it can reach | What could change |
+| --- | --- | --- |
+| A reviewed collection of Yi Ideographs (Classical Yi). Unlike the standard Yi syllabary, they are not yet in Unicode as a complete writing system. | Code, where text is stored as [characters](../../programming-terms/text-in-software/character.md) | If they are added to Unicode later, software can store text written in them. |
+| A [typeface](../../programming-terms/fonts/typeface.md) for the [Wancho script](../writing-systems-and-scripts/wancho-script.md) | Typography | A team can choose a font with better shapes. |
+| Data for 19 African languages in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data | Code, where software looks up names and formats | More platforms could let people choose these languages. Many ask for this data first, but having it does not guarantee support.<sup>9</sup> |
+| Speech recognition and text to speech for Dagbani, a language of northern Ghana | Content that people speak or hear | A product could offer a voice feature in Dagbani. |
 
-Many platforms let people choose a language only after it has basic data in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>11</sup> Another project that SILICON supports for 2027 plans to add that data for 19 African languages.<sup>12</sup> Until a language has this data, your team may have to supply the date and number formats, with help from people who use the language.
+Wancho shows how one piece reaches a person. The script was added to Unicode in 2019, so software can store its text, but the project says that the existing fonts still have problems.<sup>10</sup> Once the new typeface is ready, a design system could use it, and people would read every label in Wancho in those shapes. Until then, the team can check the [font coverage](../../programming-terms/fonts/font-coverage.md) of the existing fonts against the [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and ask readers whether real words look right.
 
-When you plan support for a language, treat the day its script enters Unicode as the start. Allow time for the font, the keyboard and the language data.
+A font shows text, but it does not let anybody type it. Being able to type often comes many years after a script is added to Unicode,<sup>11</sup> so readers may have no [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) to search your product with. Ask how they type now, and test your text fields that way.
 
 ***
 
@@ -88,10 +93,10 @@ When you plan support for a language, treat the day its script enters Unicode as
 <summary>To check what a language still needs: are the characters, the keyboard and the data ready? (5)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. List every one the language uses, and check each of them in your font and in your text fields
-* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Many platforms offer a language only when it has basic data here, so your team may have to supply the date and number formats until then
+* [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Many platforms offer a language only when it has basic data here. Until then, your team may have to supply the date and number formats, with help from people who use the language
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan time for the font, the keyboard and the language data, because they often arrive after a script is added to Unicode
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when somebody presses a key. It often comes many years after a script is added to Unicode, so ask what people use now
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Treat the day a script is added as the start of the work, and not the end
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. A script that is not in it yet has no characters for software to store, and one that is may still need a good font and a keyboard
 
 </details>
 
@@ -137,8 +142,7 @@ When you plan support for a language, treat the day its script enters Unicode as
 5. "There is no sharp line that delineates whether a language is digitally-disadvantaged. Rather, the term captures a relative degree of disadvantage" - Digitally-disadvantaged languages, Internet Policy Review, 2022 [https://policyreview.info/glossary/digitally-disadvantaged-languages](https://policyreview.info/glossary/digitally-disadvantaged-languages)
 6. "includes many if not all minoritised languages, Indigenous languages, oral languages, signed languages, and endangered languages" - Digitally-disadvantaged languages, Internet Policy Review, 2022 [https://policyreview.info/glossary/digitally-disadvantaged-languages](https://policyreview.info/glossary/digitally-disadvantaged-languages)
 7. "Languages like Taiwanese Hokkien are digitally unsupported but continue to have tens of millions of speakers" and "some endangered languages (e.g., Irish Gaelic) enjoy substantial digital infrastructure due to state investment" - How Can AI Support Language Digitization and Digital Inclusion?, Stanford HAI and SILICON white paper, February 26, 2026, section 2.1 [https://hai.stanford.edu/assets/files/hai-silicon-white-paper-how-can-ai-support-language-digitization.pdf](https://hai.stanford.edu/assets/files/hai-silicon-white-paper-how-can-ai-support-language-digitization.pdf)
-8. "both the creator and the recipient needed to have the same font installed on their device", "they would need a keyboard input system that paired with that same custom font" and "Without these elements in place, the missing characters would be shown as “tofu,” or worse yet, rendered as a random string of meaningless characters" - Why is it so hard to type in Indigenous languages?, Mark Turin and N̓a̓ṇ̓gáinúx̌v - Robyn Humchitt, UBC Magazine, January 3, 2025 [https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages](https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages)
-9. "Although Wancho was encoded in Unicode only in 2019, the script has continued to evolve since then, and existing fonts carry shortcomings" - 2027 Dr. Chan Yeh Practitioners, SILICON [https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/](https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/)
-10. "input support often lags many years behind when a script is added to Unicode" - CLDR Keyboard Working Group, Unicode CLDR [https://cldr.unicode.org/index/keyboard-workgroup](https://cldr.unicode.org/index/keyboard-workgroup)
-11. "Having a CLDR locale at Basic Coverage is a necessary step for being selectable on many platforms" - DDL: Help Center, Unicode CLDR [https://cldr.unicode.org/translation/ddl](https://cldr.unicode.org/translation/ddl)
-12. "adding CLDR coverage for 19 linguistically and geographically diverse African languages" - 2027 Dr. Chan Yeh Practitioners, SILICON [https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/](https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/)
+8. "Unlike the Liangshan standard Yi syllabary, which is encoded in Unicode, Yi Ideographs have not yet been encoded as a complete writing system", "These outputs will provide a foundation for future Unicode encoding", "adding CLDR coverage for 19 linguistically and geographically diverse African languages" and "We will build an Automatic Speech Recognition (ASR) model and a Text-to-Speech (TTS) model" - 2027 Dr. Chan Yeh Practitioners, SILICON [https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/](https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/)
+9. "Having a CLDR locale at Basic Coverage is a necessary step for being selectable on many platforms" and "is no guarentee that it will be supported on any given application or platform" (the spelling is theirs) - DDL: Help Center, Unicode CLDR [https://cldr.unicode.org/translation/ddl](https://cldr.unicode.org/translation/ddl)
+10. "Although Wancho was encoded in Unicode only in 2019, the script has continued to evolve since then, and existing fonts carry shortcomings that only direct collaboration with its inventor can correct" - 2027 Dr. Chan Yeh Practitioners, SILICON [https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/](https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/)
+11. "input support often lags many years behind when a script is added to Unicode" - CLDR Keyboard Working Group, Unicode CLDR [https://cldr.unicode.org/index/keyboard-workgroup](https://cldr.unicode.org/index/keyboard-workgroup)

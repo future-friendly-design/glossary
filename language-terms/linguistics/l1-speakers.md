@@ -19,7 +19,7 @@ related:
   - endangered-language
   - macrolanguage
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -45,17 +45,15 @@ The L1 speakers of a language are the people who learned it as a first language,
 
 L1 is short for "first language". Mother tongue and native language are other names for it. For example, someone raised speaking Spanish at home is an L1 speaker of Spanish, whatever other [languages](language.md) they learn later. A first language can also be a [sign language](sign-language.md).
 
-A person can have more than one L1. Statistics Canada, for example, counts two or more mother tongues when a person learned the languages at the same time at home, before starting school, and still understands them.<sup>2</sup> People who learned a language after their first are its [L2 speakers](l2-speakers.md). One person can be an L1 speaker of one language and an L2 speaker of another.
+A person can have more than one L1. [Statistics Canada](https://www.statcan.gc.ca/en/start), for example, counts two or more mother tongues when a person learned the languages at the same time at home, before starting school, and still understands them.<sup>2</sup> People who learned a language after their first are its [L2 speakers](l2-speakers.md). One person can be an L1 speaker of one language and an L2 speaker of another.
 
 ### Why it matters in design systems
 
-The idea of an L1, a first language, turns up in the speaker count of a report, in a question on a form and in the words of the product itself. The connection to a [design system](../../design-terms/design-system.md) is strongest when a team uses speaker numbers to choose which languages to support, and when a product asks people about their languages.
+"What is your native language?" looks like a simple question to put on a form. But a person can have more than one L1, or first language, and the form needs room for that. L1 speakers belong to the language part of a [design system](../../design-terms/design-system.md), which is about languages and the people who use them. A question about their L1 also involves the components, such as the field that takes the answer, and the code, which stores it. L1 matters when a form asks people about their languages, and when a team uses speaker numbers to choose which languages to support.
 
-A speaker count depends on who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who can hold a conversation in it, whether it is their L1 or their L2, a language they learned later.<sup>3</sup> A language can have few L1 speakers and many L2 speakers, or the reverse. So the count that a team picks can move a language up or down its list, and that can change which translations are made.
+Take a field called "Native language" that accepts one answer. Anyone who grew up with two first languages has to leave one out. Statistics Canada plans for this in its own data. When a person reports two or more mother tongues, it can put the answer in a category for multiple responses, or count each language separately.<sup>3</sup> A team that wants to record every first language has three things to change together. The field in the [component](../../design-terms/component.md) has to accept several answers. The label or the help text has to say that people can give more than one. The code has to store a list, and not a single value.
 
-On a form, the same idea changes a [component](../../design-terms/component.md). Some people have more than one L1, so a field called "Native language" that accepts one answer leaves out everyone who grew up with two. Accepting several answers changes the label, the help text and the type of form field. The data behind the field then has to hold a list instead of one value.
-
-L1 speakers also affect the wording. They have known the language since childhood, so a text for them can use everyday expressions that an L2 reader may not know. Being an L1 speaker does not mean that reading is easy, though. Some people find it hard to understand text even when it is clear and simple.<sup>4</sup>
+The numbers in a report raise a similar question, because a count depends on who was counted. Statistics Canada publishes two different counts. "Mother tongue" counts the people who learned the language first and still understand it, so it is close to L1. "Knowledge of a language" counts everyone who says that they can hold a conversation in it, whether it is their L1 or their L2, a language they learned later.<sup>4</sup> A language can have few L1 speakers and many [L2 speakers](l2-speakers.md), or the reverse. So the count that a team picks can move a language up or down its list, and that can change which translations are made.
 
 ### Do and don't
 
@@ -67,7 +65,7 @@ L1 speakers also affect the wording. They have known the language since childhoo
 
 ### Common mistake
 
-Assuming that a person's first language is the one they want to read. Some people who speak a language at home learned to read in another one.<sup>5</sup> If a product sets its language from an answer about mother tongue, it can hand somebody a page they cannot read well. Ask which language the person wants to read. Offer a list, show each language by its [autonym](autonym.md), the name its own speakers use, and let people change the choice at any time.
+Assuming that a person's first language is the one they want to read. Some people who speak a language at home learned to read in another one.<sup>5</sup> If a product sets its language from an answer about mother tongue, it can hand somebody a page they cannot read well. Ask which language the person wants to read. Offer a list, show each language by its [autonym](autonym.md), the name its own speakers use, and let people change the choice at any time. Reading can also be hard in any language, because some people find it hard to understand text even when it is clear and simple.<sup>6</sup>
 
 ***
 
@@ -130,6 +128,7 @@ Assuming that a person's first language is the one they want to read. Some peopl
 
 1. "Mother tongue refers to the first language learned at home in childhood and still understood by the person at the time the data was collected" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
 2. "A person has two or more mother tongues only if those languages were learned at the same time at home before the person started school, and are still understood" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
-3. "Mother tongue refers to the first language learned in childhood that is still understood. Knowledge of a language refers to whether a person reported they could conduct a conversation in the language" - Indigenous language speakers in Canada, The Daily, Statistics Canada, March 31, 2025 [https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm](https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm)
-4. "Even when content is presented clearly and simply, people who have low literacy levels and other difficulties can find it hard to understand text" - Canada.ca Content Style Guide, Government of Canada [https://design.canada.ca/style-guide/](https://design.canada.ca/style-guide/)
+3. "if the person reported two or more languages, they are classified using the appropriate 'multiple responses' category" and "'Mother tongue' may also be analyzed by looking at each language separately" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
+4. "Mother tongue refers to the first language learned in childhood that is still understood. Knowledge of a language refers to whether a person reported they could conduct a conversation in the language" - Indigenous language speakers in Canada, The Daily, Statistics Canada, March 31, 2025 [https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm](https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm)
 5. "the speakers may possess literacy, but not in their own tongue" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+6. "Even when content is presented clearly and simply, people who have low literacy levels and other difficulties can find it hard to understand text" - Canada.ca Content Style Guide, Government of Canada [https://design.canada.ca/style-guide/](https://design.canada.ca/style-guide/)
