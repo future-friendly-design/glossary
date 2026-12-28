@@ -44,11 +44,15 @@ Right-to-left (RTL) refers to the text direction script rule that defines readin
 
 For example, the [Arabic](arabic-script.md) and [Hebrew](hebrew-script.md) scripts run right to left.
 
+When a page runs right to left, most of its layout is mirrored too. Text lines up on the right, navigation buttons run in the opposite order, and arrows that show direction are flipped.<sup>1</sup> Some things stay the same, such as logos and checkmarks.<sup>2</sup> [Text direction](text-direction.md) shows what mirrors, what stays, and who does the work.
+
 ### Why it matters in design systems
 
-Several widely used [scripts](script.md) run right to left, including Arabic, Hebrew, Adlam, N'Ko, Syriac, and Thaana. On the web, right to left is never the default: you have to declare it with the `dir` attribute, because a [language](../linguistics/language.md) or script declaration alone does not set direction.<sup>1</sup>
+Several widely used [scripts](script.md) run right to left, including Arabic, Hebrew, Adlam, N'Ko, Syriac, and Thaana. On the web, right to left is never the default: you have to declare it with the `dir` attribute, because a [language](../linguistics/language.md) or script declaration alone does not set direction.<sup>3</sup>
 
-So for a [design system](../../design-terms/design-system.md), supporting RTL is more than flipping the text. The whole layout mirrors, so [spacing](../../design-terms/design-tokens/spacing.md), alignment, and icons should be set with logical CSS properties rather than pinned to physical sides, and any [left-to-right](left-to-right.md) runs inside an RTL line, such as a brand name or a number, need the bidirectional algorithm to place them. That wider work is [bidirectional text](bidirectional-text.md), which is why declaring RTL is necessary but not sufficient on its own.
+So for a [design system](../../design-terms/design-system.md), supporting RTL is more than flipping the text. Most of the layout mirrors, so [spacing](../../design-terms/design-tokens/spacing.md), alignment, and the position of icons should be set with logical CSS properties rather than pinned to physical sides, and any [left-to-right](left-to-right.md) runs inside an RTL line, such as a brand name or a number, need the bidirectional algorithm to place them. That wider work is [bidirectional text](bidirectional-text.md), which is why declaring RTL is necessary but not sufficient on its own.
+
+Logical properties move an icon to the other side of its label, but they do not flip the drawing.<sup>4</sup> So your team decides icon by icon which ones to flip, and writes it down where designers and developers can both find it.
 
 ***
 
@@ -120,4 +124,7 @@ So for a [design system](../../design-terms/design-system.md), supporting RTL is
 
 ## Cited sources
 
-1. "It is essential to support languages that use right-to-left scripts such as Adlam, Arabic, Hebrew, N'Ko, Syriac, and Thaana." ... "Even if the language declaration has a script subtag it won't affect the directionality of the text in the user agent. You must always declare the directionality using the dir attribute." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+1. "An RTL layout is the mirror image of an LTR layout" ... "Text fields icons are displayed on the opposite side of a field" ... "Navigation buttons are displayed in reverse order" ... "Icons that communicate direction, like arrows, are mirrored" ... "Text is usually aligned to the right" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
+2. Under "What NOT to mirror": "Checkmark icons" ... "Video/audio player controls" ... "Product logos" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
+3. "It is essential to support languages that use right-to-left scripts such as Adlam, Arabic, Hebrew, N'Ko, Syriac, and Thaana." ... "Even if the language declaration has a script subtag it won't affect the directionality of the text in the user agent. You must always declare the directionality using the dir attribute." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+4. "Icons that communicate direction, like arrows, are mirrored" ... "The most common way to mirror images is by flipping the X axis" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
