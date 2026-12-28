@@ -47,7 +47,7 @@ The cause may be pressure from outside, such as military, economic, religious, c
 
 Endangered does not mean finished. Many communities are working to keep their languages in use. It is the community, and not outsiders, that keeps a language going, but outsiders can help when the community asks.<sup>6</sup> [UNESCO](https://www.unesco.org/en)'s [endangerment scale](unesco-endangerment-scale.md) gives names to the levels of risk.
 
-A language can be endangered and still have strong digital support, as Irish has. And a language with little digital support is not always endangered. Taiwanese Hokkien is one example, and it has millions of speakers.<sup>7</sup>
+Being endangered and having little digital support are two different problems. Irish is endangered and has strong digital support. Taiwanese Hokkien has millions of speakers and little digital support.<sup>7</sup>
 
 Some endangered languages are the languages of Indigenous peoples. The [United Nations Declaration on the Rights of Indigenous Peoples](https://social.desa.un.org/issues/indigenous-peoples/united-nations-declaration-on-the-rights-of-indigenous-peoples) says that Indigenous peoples have the right to use their own [writing systems](../writing-systems-and-scripts/writing-system.md) and to keep their own names.<sup>8</sup>
 
@@ -62,8 +62,8 @@ For a name like this to work, each step in the table has to work. Your design sy
 | Step | What people need | What happens without it |
 | --- | --- | --- |
 | Spelling | The [orthography](../writing-systems-and-scripts/orthography.md), which is the rules for writing the language. Ask the community which [script](../writing-systems-and-scripts/script.md) and spelling it uses, and for the full list of [symbols](../writing-systems-and-scripts/symbol.md) and marks. | You do not know what to check in the other steps. |
-| Characters | A way to write each symbol with the [characters](../../programming-terms/text-in-software/character.md) in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list that software uses. | People may need a special font, and a keyboard made for that font. On a device without the font, the text can show as empty boxes, called [tofu](../../programming-terms/fonts/tofu.md), or as random characters.<sup>10</sup> |
-| Font | A font with a shape for every character, and with the instructions for putting each mark in the right place. The characters that a font has shapes for are its [font coverage](../../programming-terms/fonts/font-coverage.md). If yours has no shape for a mark, choose a [fallback font](../../programming-terms/fonts/fallback-font.md) that has the mark and the symbol it is added to.<sup>11</sup> Last, ask people who read the language whether real words look right. | The device looks for another font. If it finds no font with the shape, people see empty boxes. Or a mark sits in the wrong place. |
+| Characters | A way to write each symbol with the [characters](../../programming-terms/text-in-software/character.md) in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list that software uses. | People may need a special font, and a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) made for that font. On a device without the font, the text can show as empty boxes, called [tofu](../../programming-terms/fonts/tofu.md), or as random characters.<sup>10</sup> |
+| Font | A font with a shape for every character, and with the instructions for putting each mark in the right place. The characters that a font has shapes for are its [font coverage](../../programming-terms/fonts/font-coverage.md). If yours has no shape for a mark, choose a [fallback font](../../programming-terms/fonts/fallback-font.md) that has the mark and the symbol it is added to.<sup>11</sup> Last, ask people who read the language whether real words look right. | The device looks for another font. If it finds no font with the shape, people see empty boxes. Or a mark is [placed wrongly](../../programming-terms/text-shaping-and-layout/text-shaping.md), because of the font or the software. |
 | Keyboard | A [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) that lets people type every symbol and mark, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), which turns what people type into the characters they mean. | People may be able to read the language, but not type it. |
 | Form field | A component that accepts every symbol and mark, and software behind the form that can store a name and find that name again. A computer can store the same name in two ways, and people see no difference. So ask a developer about [normalization](../../programming-terms/text-in-software/normalization.md), which makes the two match when software compares them. | People have to spell their own name wrongly, or a search does not find it. |
 
@@ -85,7 +85,7 @@ Deciding from the number of speakers that a language is not worth supporting. UN
 
 ### Example
 
-The territory of the Heiltsuk (Haíɫzaqv) Nation is on the Central Coast of British Columbia, with Wáglísla (Bella Bella) at its heart.<sup>14</sup> Haíɫzaqvḷa, the language of the Nation, has had its own orthography since the 1970s.<sup>15</sup> But until September 2024, two capital letters that the language needs were missing from Unicode.<sup>16</sup> They are the capitals of `λ` and `ƛ`. Unicode calls them Latin capital letter lambda (U+A7DA) and Latin capital letter lambda with stroke (U+A7DC).<sup>17</sup>
+The territory of the Heiltsuk (Haíɫzaqv) Nation is on the Central Coast of British Columbia, with Wáglísla (Bella Bella) at its heart.<sup>14</sup> Haíɫzaqvḷa has had its own orthography since the 1970s.<sup>15</sup> But until September 2024, two capital letters that the language needs were missing from Unicode.<sup>16</sup> Unicode calls them Latin capital letter lambda (U+A7DA) and Latin capital letter lambda with stroke (U+A7DC). The second one is the capital of `ƛ`.<sup>17</sup>
 
 [Heiltsuk Revitalization](https://heiltsukrevitalization.com/), the [University of British Columbia](https://www.ubc.ca/) and the type design company [Typotheque](https://www.typotheque.com/) worked together to add them.<sup>18</sup> Now that the two letters are in Unicode, everybody can store and exchange them in the same way. To type and see them, people also need an updated keyboard and font.<sup>19</sup> In our test in Chrome 159 on a Mac (December 2026), both letters still showed as boxes, because the fonts on that Mac had no shapes for them.
 
@@ -111,10 +111,11 @@ So when the spelling is right and people still cannot see, type or save a symbol
 
 <details>
 
-<summary>To save a name and find it again: does every symbol and mark get through? (5)</summary>
+<summary>To save a name and find it again: does every symbol and mark get through? (6)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. What a reader counts as one unit of writing can be stored as one character, or as several, such as a Latin letter followed by marks, so check that a form accepts both, and that a search finds the name in both
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a name field. If it rejects a mark, every form that uses it rejects names with that mark, so change the rules in the component
+* [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. If its name field rejects a symbol or a mark, or its font has no shape for it, every product that uses the design system has the same fault, so test both with the characters the community needs
 * [Mark](../writing-systems-and-scripts/mark.md): a symbol that is added to another symbol. A form that rejects marks rejects people's names
 * [Normalization](../../programming-terms/text-in-software/normalization.md): rewriting text into one form, so that the same name matches when it was stored in two ways. Ask for it wherever people search for names
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that aims to give every character a number. Adding the characters of a language to it is only the start, because fonts and keyboards still have to follow
@@ -136,13 +137,13 @@ So when the spelling is right and people still cannot see, type or save a symbol
 
 <summary>To show the language on screen: does the font have a shape for every symbol and mark, are the marks in the right place, and is the spelling right? (8)</summary>
 
-* [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. If its name field rejects a symbol or a mark, or its font has no shape for it, every product that uses the design system has the same fault, so test both with the characters the community needs
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when the main one has no shape for a character. Name one that has the symbols and marks the language needs, or each device looks for a font of its own
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. When people cannot see, type or save a symbol or a mark, check Unicode first, then the font, then the keyboard, and then the form field and the software behind the form
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A new character in Unicode does not show until a font has a shape for it, so check your font again when Unicode adds one that the language needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Get the list of characters from the community, and check every one
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Never simplify the spelling so that it fits the font you have
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It can be in Unicode for years before good fonts and keyboards exist
 * [Symbol](../writing-systems-and-scripts/symbol.md): one visual element of a script, such as a letter. Get the full list from the community, and any capitals too, because two capital letters of Haíɫzaqvḷa were missing from Unicode until 2024
+* [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. When a mark sits in the wrong place, find out whether the font or the software is the cause
 * [Tofu](../../programming-terms/fonts/tofu.md): the empty box people see when no font on the device or in the product has the shape. The text itself is not damaged, so look for a font and do not ask people to type it again
 
 </details>

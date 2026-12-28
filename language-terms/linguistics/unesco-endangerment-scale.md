@@ -62,7 +62,7 @@ To look up the level a language was given in 2010, use the [UNESCO Atlas of the 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), the UNESCO endangerment scale is part of the research behind language support, and is related to the content and to the [components](../../design-terms/component.md) that show a level, such as a label, a map or a filter. It matters because, if your product shows a level, people can read what your product says about their own language. The word for that level may be old, or may not be the word that their community uses.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the UNESCO endangerment scale is part of the research behind language support, and is related to the content and to the [components](../../design-terms/component.md) that show a level, such as a label, a map or a filter. It matters because, if your product shows a level, people can read what your product says about their own language. The level may be out of date, or its name may not be the word that their community uses.
 
 Take pentl’ach, a language of the Qualicum First Nation in British Columbia, Canada. UNESCO's Atlas [lists it as extinct](unesco-atlas-of-the-worlds-languages-in-danger.md).<sup>7</sup> But the community never accepted that the language was gone, and in November 2023 it was announced as a living language in British Columbia.<sup>8</sup> A label that copies the Atlas would still say "extinct". So make sure that your team can change the text of the label, and ask the community which word to show.
 
@@ -110,7 +110,7 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 
 <summary>To show and store a level: will people understand it, where did it come from, and what does the community need? (6)</summary>
 
-* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires at Level A that colour is not the only sign. Words are a clear way to do that on a map
+* [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires at Level A that colour is not the only cue. Words are a clear way to do that on a map
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a status label. Ask the community which word to show for the status of its language, because people who are bringing their language back have objected to "extinct"
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. If it has a status label for languages, say there which scale the label uses
 * [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write the level, the name of the scale, the source and the year together
