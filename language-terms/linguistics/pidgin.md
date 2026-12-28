@@ -48,9 +48,9 @@ Linguists do not agree on where a pidgin ends and a [creole](creole.md) begins. 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support, and is related to the content, the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because many pidgins do not have a standard spelling yet.<sup>12</sup> Your team has to choose one, or people may see the same word spelled in two ways.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support, and is related to the content, the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because many pidgins do not have a standard spelling yet.<sup>12</sup> Your team has to choose one spelling for each word, or people may see the same word spelled in two ways.
 
-So before you put a pidgin on a button, choose how to spell each word, and use that spelling everywhere. This is important where people use a pidgin every day, as many do in Nigeria and Papua New Guinea.
+So before you put a pidgin on a button, choose, with speakers, how to spell each word, and use that spelling everywhere. This is important where people use a pidgin every day, as many do in Nigeria and Papua New Guinea.
 
 The BBC ran into this in 2017, when it started a news service in Pidgin for West and Central Africa. It said then that the language had no standardized written form.<sup>13</sup> The English word "thing", for example, is often written `thing` in Nigerian Pidgin, but `tin` is possible too.<sup>14</sup> So write down which one you use. Search is different. It has to find the other spellings too, because people may type them.
 
