@@ -41,9 +41,9 @@ The UNESCO Atlas of the World's Languages in Danger is a reference work that lis
 
 You open it to look up one [language](language.md) or one region. The third edition, from 2010, covers about 2,500 languages. Its online version added other names, countries, numbers of speakers, sources and the [ISO 639-3](iso-639.md) code, a standard three-letter code for each language.<sup>2</sup>
 
-The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level,<sup>3</sup> and almost all sign languages.<sup>4</sup> Being in the Atlas does not always mean a high risk. For Canada, the Atlas lists every Indigenous language, because it says that even the largest can be seen as potentially vulnerable.<sup>5</sup>
+The levels come from the [UNESCO endangerment scale](unesco-endangerment-scale.md), and that page explains what each one means. The Atlas leaves out languages at the "safe" level,<sup>3</sup> and almost all [sign languages](sign-language.md).<sup>4</sup> Being in the Atlas does not always mean a high risk. For Canada, the Atlas lists every Indigenous language, because it says that even the largest can be seen as potentially vulnerable.<sup>5</sup>
 
-Newer catalogues can use the Atlas as a source. [Glottolog](glottolog.md), for example, took many of its labels for endangered languages from the Atlas and two other catalogues.<sup>6</sup>
+Newer catalogues can use the Atlas as a source. [Glottolog](glottolog.md), for example, took many of its labels for [endangered languages](endangered-language.md) from the Atlas and two other catalogues.<sup>6</sup>
 
 The chapters on each region explain the history behind the entries. The maps do not show whether a language has a written form,<sup>7</sup> but the chapters often discuss it. Look elsewhere for the [characters](../../programming-terms/text-in-software/character.md) and the [fonts](../../programming-terms/fonts/font.md) that a written language needs. If you are adding a language to your product, start with the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -80,11 +80,12 @@ Check the name too. The Atlas writes "Pentlatch", and a search for that can miss
 
 <details>
 
-<summary>To read the levels it gives: what do they mean, and are they still true? (4)</summary>
+<summary>To read the levels it gives: what do they mean, and are they still true? (5)</summary>
 
 * [Ethnologue](ethnologue.md): a catalogue of living languages, with a new edition every year. Use it for newer facts about where a language is used and by how many people, and compare the numbers with a second source
 * [Glottolog](glottolog.md): a free catalogue of languages. The Atlas is one of the sources for its status labels, so a label there may repeat an old level from the Atlas
 * [Language](language.md): a system of words and grammar that a community uses. Ask the community before you call its language extinct. The Atlas lists the pentl’ach language as extinct. Its community never accepted that, and in 2023 the language was announced as living
+* [Sign language](sign-language.md): a language that uses the hands, arms, face and body instead of the voice. The Atlas leaves out almost all of them, so do not read "not listed" as "not at risk"
 * [UNESCO endangerment scale](unesco-endangerment-scale.md): six levels of risk, and the Atlas uses five of them. It does not list languages at the level "safe", so a language that is missing from it may be safe, may be a sign language, or may have been missed
 
 </details>

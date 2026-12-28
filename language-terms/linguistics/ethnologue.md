@@ -121,7 +121,7 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 <summary>To plan the work: what changes besides the content? (6)</summary>
 
 * [Arabic script](../writing-systems-and-scripts/arabic-script.md): used to write Arabic and many other languages, from right to left. Read it before you plan the work, because the font, the line height, and the component and page layouts can all change
-* [Component](../../design-terms/component.md): a reusable piece of a user interface. When a language runs in a different direction, check the layout of each one
+* [Component](../../design-terms/component.md): a reusable piece of a user interface. When a language is written in a different direction, check the layout of each one
 * [Joining](../writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. Test a real word, because a font can have every letter and still not join them
 * [Right-to-left](../writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic and Hebrew, often called RTL. Read it when you add an RTL language, because Ethnologue does not show that most layouts then have to be mirrored
 * [Text direction](../writing-systems-and-scripts/text-direction.md): the direction a script is read and written in. Check it before you plan the work, because a new direction changes component and page layouts too

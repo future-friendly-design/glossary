@@ -42,9 +42,9 @@ tags:
 
 SILICON is an initiative at Stanford University that aims to make more languages fully usable by their communities on digital devices.<sup>1</sup>
 
-The name is short for the [Stanford Initiative on Language Inclusion and Conservation in Old and New Media](https://silicon.stanford.edu/). SILICON aims to bring together the people who add [scripts](../writing-systems-and-scripts/script.md) to [Unicode](../../programming-terms/text-in-software/unicode.md) (the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses), the designers of [fonts](../../programming-terms/fonts/font.md) and keyboards, and language communities.<sup>2</sup> As of December 2026, it also supports projects on particular languages and scripts.<sup>3</sup> The projects announced for 2027 include [typefaces](../../programming-terms/fonts/typeface.md) for two scripts, a collection of the symbols of a third script, language data for software, and speech tools.<sup>4</sup>
+The name is short for the [Stanford Initiative on Language Inclusion and Conservation in Old and New Media](https://silicon.stanford.edu/). SILICON aims to bring together the people who add [scripts](../writing-systems-and-scripts/script.md) to [Unicode](../../programming-terms/text-in-software/unicode.md) (the shared list of [characters](../../programming-terms/text-in-software/character.md) that software uses), the designers of [fonts](../../programming-terms/fonts/font.md) and [keyboards](../../programming-terms/internationalization-and-localization/keyboard-layout.md), and [language](language.md) communities.<sup>2</sup> As of December 2026, it also supports projects on particular languages and scripts.<sup>3</sup> The projects announced for 2027 include [typefaces](../../programming-terms/fonts/typeface.md) for two scripts, a collection of the [symbols](../writing-systems-and-scripts/symbol.md) of a third script, language data for software, and speech tools.<sup>4</sup>
 
-SILICON's work is about digitally disadvantaged languages. A digitally disadvantaged [language](language.md) is one that common devices, operating systems, browsers and apps do not fully support. People at the Unicode Consortium, the organization that maintains Unicode, are credited with the term,<sup>5</sup> and researchers use it too. Some languages have a little support and others have almost none, so there is no exact line around the group.<sup>6</sup>
+SILICON's work is about digitally disadvantaged languages. A digitally disadvantaged language is one that common devices, operating systems, browsers and apps do not fully support. People at the Unicode Consortium, the organization that maintains Unicode, are credited with the term,<sup>5</sup> and researchers use it too. Some languages have a little support and others have almost none, so there is no exact line around the group.<sup>6</sup>
 
 Many [endangered languages](endangered-language.md), which are at risk of falling out of use, are also digitally disadvantaged,<sup>7</sup> but the two are not the same. Taiwanese Hokkien has millions of speakers and little digital support, while Irish is endangered and has strong digital support.<sup>8</sup>
 
@@ -58,12 +58,12 @@ These are four of the projects announced for 2027.<sup>4</sup> They are plans, a
 
 | Project | What it could mean for your product |
 | --- | --- |
-| A reviewed collection of Yi Ideographs (Classical Yi) | The Yi Ideographs are not yet in Unicode as a complete script. If they are added later, software will have a standard way to store text written in them. The modern Yi syllabary is already in Unicode. |
+| A reviewed collection of Yi Ideographs (Classical Yi) | The Yi Ideographs are not yet in Unicode as a complete script. If they are added later, software will have a standard way to store text written in them. The modern Yi [syllabary](../writing-systems-and-scripts/syllabary.md) is already in Unicode. |
 | A typeface for the [Wancho script](../writing-systems-and-scripts/wancho-script.md) | You could choose a font with better shapes. |
-| Data for 19 African languages in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), where software looks up things such as date formats and the names of languages | More platforms could let people choose these languages. Many platforms ask for this data first, but having it does not guarantee support.<sup>9</sup> |
+| Data for 19 African languages in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), where software looks up things such as date formats and the names of languages | More [platforms](../../design-terms/design-systems/platform.md) could let people choose these languages. Many platforms ask for this data first, but having it does not guarantee support.<sup>9</sup> |
 | Speech recognition and text to speech for Dagbani, a language of northern Ghana | You could offer a voice feature in Dagbani. |
 
-Say your team wants to add Wancho, a language of India. It is written in Devanagari, in Latin and in its own Wancho script,<sup>10</sup> so first ask people which script they read. The Wancho script was added to Unicode in 2019, so software that accepts every Unicode character can store the text. Then you open SILICON's project page, and see that a team plans to make a new typeface for Wancho. That team says that the existing fonts still have problems.<sup>11</sup> Before you use one of them, check that it has a shape for every character the language needs, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). Then ask people who read Wancho whether real words look right. When the new typeface is ready, you could use it for every label in the Wancho script.
+Say your team wants to add Wancho, a language of India. It is written in [Devanagari](../writing-systems-and-scripts/devanagari.md), in [Latin](../writing-systems-and-scripts/latin-script.md) and in its own Wancho script,<sup>10</sup> so first ask people which script they read. The Wancho script was added to Unicode in 2019, so software that accepts every Unicode character can store the text. Then you open SILICON's project page, and see that a team plans to make a new typeface for Wancho. That team says that the existing fonts still have problems.<sup>11</sup> Before you use one of them, check that it has a shape for every character the language needs, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). Then ask people who read Wancho whether real words look right. When the new typeface is ready, you could use it for every label in the Wancho script.
 
 People also need a way to type. A keyboard often comes many years after a script is added to Unicode,<sup>12</sup> so somebody may be able to read your product in their language and not be able to search it. The project page does not tell you everything that a language already has. The Wancho script, for example, already has a keyboard, made by the person who created the script.<sup>13</sup> Ask people how they type now, and which [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) they use if they have one. Then test your text fields the same way. For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -90,14 +90,26 @@ People also need a way to type. A keyboard often comes many years after a script
 
 <details>
 
-<summary>To check what a language still needs: are the characters, the keyboard and the data ready? (6)</summary>
+<summary>To check what a language still needs: are the characters, the keyboard and the data ready? (8)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. List every one the language uses, and check each of them in your font and in your text fields
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. Many platforms offer a language only when it has basic data here. Until then, your team may have to supply the date and number formats, with help from people who use the language
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Plan time for the font, the keyboard and the language data, because they often arrive after a script is added to Unicode
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when somebody presses a key. It often comes many years after a script is added to Unicode, so ask what people use now
+* [Platform](../../design-terms/design-systems/platform.md): what an app is built for and runs on, such as Android, iOS or the web. Each one supports its own list of languages, so check every platform that you build for
+* [Symbol](../writing-systems-and-scripts/symbol.md): one element of a script. Unicode can have some symbols of a script and not all of them, so ask the community for the full list
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. A script that is not in it yet has no characters for software to store, and one that is may still need a good font and a keyboard
 * [Writing system](../writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Check that Unicode has the characters for every symbol before you promise support. The Yi Ideographs, for example, are not yet in it as a complete script
+
+</details>
+
+<details>
+
+<summary>To know how the language is written: which script do people read? (3)</summary>
+
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): used to write Hindi and many other languages of South Asia, and Wancho too. A font for the Wancho script does not cover text in Devanagari
+* [Latin script](../writing-systems-and-scripts/latin-script.md): used to write languages all over the world, and Wancho too. Check your font for the marks that the language adds to its letters
+* [Syllabary](../writing-systems-and-scripts/syllabary.md): a script in which each symbol stands for a whole syllable, such as the modern Yi script. It can have hundreds of symbols, so check that the font has all of them
 
 </details>
 

@@ -41,7 +41,7 @@ Glottolog is a free online catalogue of the world's languages, dialects and lang
 
 Every entry has its own ID, called a glottocode. For example, English is `stan1293`,<sup>2</sup> and Canadian English has a code of its own, `cana1268`.<sup>3</sup> A glottocode is always four lower-case letters or digits, followed directly by four digits.<sup>4</sup> [ISO 639-3](iso-639.md), the standard set of three-letter language codes, has one code for English, `eng`, and no separate code for a [dialect](dialect.md).
 
-Glottolog arranges most of its entries in family trees, based on research into how languages are related.<sup>5</sup> Each [language family](language-family.md) has a glottocode too. Glottolog also lists works that describe a [language](language.md), such as grammars, dictionaries and word lists,<sup>6</sup> above all for lesser-known languages.<sup>7</sup> The [Max Planck Institute for Evolutionary Anthropology](https://www.eva.mpg.de/), a research institute in Germany, runs it.<sup>8</sup> Anyone can read it without paying, and its licence, Creative Commons Attribution 4.0, lets you reuse the data if you give credit.<sup>9</sup>
+Glottolog arranges most of its entries in family trees, based on research into how [languages](language.md) are related.<sup>5</sup> Each [language family](language-family.md) has a glottocode too. Glottolog also lists works that describe a language, such as grammars, dictionaries and word lists,<sup>6</sup> above all for lesser-known languages.<sup>7</sup> The [Max Planck Institute for Evolutionary Anthropology](https://www.eva.mpg.de/), a research institute in Germany, runs it.<sup>8</sup> Anyone can read it without paying, and its licence, Creative Commons Attribution 4.0, lets you reuse the data if you give credit.<sup>9</sup>
 
 It is often compared with [Ethnologue](ethnologue.md), which is where people look for the number of people who use a language.
 
@@ -51,9 +51,9 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your website has recorded stories, and your team wants people to be able to filter them by dialect. Each recording already has a [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code such as `en` for English. But ISO 639-3 has no separate code for a dialect,<sup>10</sup> and only some dialects have another code that fits in a language tag.<sup>11</sup> So your team adds a second field to each recording and puts the glottocode there. The filter [component](../../design-terms/component.md) can use that field, and people can find the stories told in their own dialect.
 
-Glottolog can also help when you need a font for a language that your team does not know. It tells you which grammars and dictionaries have been written, and then you look for the book. A book like that can show you the [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and which symbols and [marks](../writing-systems-and-scripts/mark.md) it uses. But some books use a spelling that only linguists use, so ask people who read the language to confirm what you find.
+Glottolog can also help when you need a font for a language that your team does not know. It tells you which grammars and dictionaries have been written, and then you look for the book. A book like that can show you the [orthography](../writing-systems-and-scripts/orthography.md), the rules for writing the language, and which [symbols](../writing-systems-and-scripts/symbol.md) and [marks](../writing-systems-and-scripts/mark.md) it uses. But some books use a spelling that only linguists use, so ask people who read the language to confirm what you find.
 
-Then check that your font has them all, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). If a symbol or mark is missing, people may see it in a different font, or see an empty box if the browser finds no font that has it.<sup>12</sup> Last, ask people who read the language to read real words in the font. The font can have every symbol, and some of them can still be joined or placed wrongly, because of the font or the software.
+Then check that your font has them all, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). If a symbol or mark is missing, people may see it in a [different font](../../programming-terms/fonts/fallback-font.md), or see an [empty box](../../programming-terms/fonts/tofu.md) if the browser finds no font that has it.<sup>12</sup> Last, ask people who read the language to read real words in the font. The font can have every symbol, and some of them can still be [joined](../writing-systems-and-scripts/joining.md) or placed wrongly, because of the font or the software.
 
 If you are adding a language to your product, the font is only one part. For the rest, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -109,13 +109,24 @@ If you are adding a language to your product, the font is only one part. For the
 
 <details>
 
-<summary>To plan the written text: how is the language written, and does the font have every symbol? (5)</summary>
+<summary>To plan the written text: how is the language written? (5)</summary>
 
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Glottolog does not say which one to use, so find out which symbols the language needs before you choose
-* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Use the grammars and dictionaries that Glottolog lists to find out which ones the language needs
+* [Joining](../writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. A font can have every symbol and still not join them, so test real words
 * [Mark](../writing-systems-and-scripts/mark.md): a symbol that goes with another symbol, and can change its sound or meaning. Look for the marks in a grammar or a dictionary too, and not only for the other symbols
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. A grammar or a dictionary listed in Glottolog can show them, but confirm the symbols with people who read the language
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. A glottocode does not say which one a text uses, so look it up separately
+* [Symbol](../writing-systems-and-scripts/symbol.md): one element of a script. Each script has its own name for its symbols, so ask for all of them, and not only for the letters
+
+</details>
+
+<details>
+
+<summary>To choose a font: does it have every symbol, and what happens if it does not? (4)</summary>
+
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when your main font has no shape for a character. Choose one yourself for a language that your font does not cover, or the device chooses
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Glottolog does not say which one to use, so find out which symbols the language needs before you choose
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Use the grammars and dictionaries that Glottolog lists to find out which ones the language needs
+* [Tofu](../../programming-terms/fonts/tofu.md): the empty box that people see when no font has the shape. Look for it on another device than your own, because yours may have a font that others do not
 
 </details>
 
