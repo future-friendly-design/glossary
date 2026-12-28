@@ -94,7 +94,7 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 
 <summary>To test and translate the text: what goes wrong when the words change their form? (2)</summary>
 
-* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Give translators the whole sentence, say what goes in any gap, and let them reword it. In Finnish the name of a city changes with its job in the sentence, such as when the sentence says that somebody travels there
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Give translators the whole sentence, say what goes in any gap, and let them reword it. In Finnish the name of a city can change its ending, such as when the sentence says that somebody travels there
 * [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md): a test that swaps your text for a fake translation. Add one very long word with no spaces, because several short words can still wrap
 
 </details>
