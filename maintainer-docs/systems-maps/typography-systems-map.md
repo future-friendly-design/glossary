@@ -179,7 +179,7 @@ On nearly every page the change starts in one of two places, and this is what ma
      | Text, tracking on | What the source expects | What happened in the run |
      | --- | --- | --- |
      | Arabic كتب محمد | "must not apply spacing" if the connections would break [CSS-text] | **Nothing inside the words,** in both browsers: كتب was 187.8 wide with and without it. The label did not break, and the style had no effect inside the words |
-     | Hindi नमस्ते | Space "after each syllable" [ilreq] | Both browsers broke the bar along the top. **Firefox kept स्ते together, Chrome split it into स् and ते** |
+     | Hindi नमस्ते | Space "after each syllable" [ilreq] | Both browsers broke the bar along the top. **Firefox kept स्ते together, at `0.12em` Chrome split it into स् and ते** (at `0.05em` it still looked whole in both) |
      | Thai อยู่ | Not looked up | Marks stayed with their consonant, in both browsers |
      | Latin, plain typeface | Letters stand apart | Space after every letter |
      | Latin, connected handwriting (Pacifico, `0.12em`) | Not found | **The connections broke,** Chrome |
@@ -187,7 +187,7 @@ On nearly every page the change starts in one of two places, and this is what ma
 
   2. More space > a wider label > the button has to grow. Run: SETTINGS at 14px in Inter: 69 pixels, 75 at `0.05em`, 83 at `0.12em`, the value a reader must be able to set (WCAG 2.2, 1.4.12, Level AA: a requirement).
 - **Matters when:** a value chosen for one script reaches text in another.
-- **Case:** a button label style with `0.05em`: English in capitals gets easier to read > the product adds Hindi > the same style breaks the bar, and in Chrome also a syllable > the theme sets zero for Hindi > the word is whole again. Hindi is the stronger case, because it can be seen in a browser.
+- **Case:** a button label style with `0.05em`: English in capitals gets easier to read > the product adds Hindi > the same style breaks the bar > the theme sets zero for Hindi > the word is whole again. Hindi is the stronger case, because it can be seen in a browser.
 - **Limits:** space did not break Arabic words in either browser. It may in other software: MDN warns that "Applying letter spacing may lead to the text looking broken" [MDN-ls]. Setting zero for joined scripts is still sound, because Figma, InDesign, Safari and phones were not tested.
 - **Readers:** designer: decide it for each language. Developer: zero for Arabic and Hindi, by theme or `:lang()`; test both browsers. Linguist: the unit is a syllable, a joined group or a letter, by script. AI agent: never copy a Latin value.
 - **Not true for:** "all the characters" is what the setting asks for; the software makes exceptions, as above.
@@ -226,7 +226,7 @@ On nearly every page the change starts in one of two places, and this is what ma
   3. The language: Ế in Inter reaches 110 where H reaches 73, per 100 of font size (run) > at 16px about 6 pixels stand outside the box > leave room, or do not trim.
 - **Matters when:** trim is switched on, the font changes, or the label is translated.
 - **Case:** line 1, from Open Sans to EB Garamond.
-- **Support, run:** Chrome refused `leading-trim`; the property is `text-box`. MDN does not list the CJK edges as valid, but Firefox 162 accepted `text-box: trim-both ideographic ideographic` and cut a Japanese label from 24 to 17 pixels. Chrome 159 did not. This is December 2026.
+- **Support, run:** Chrome refused `leading-trim`; the property is `text-box`. MDN does not list the CJK edges as valid, but Firefox 162 accepted `text-box: trim-both ideographic ideographic` and cut a Japanese label from 24 to 16.5 pixels. Chrome 159 did not. This is December 2026.
 - **Readers:** designer: note that the component is trimmed. Developer: `text-box`, not `leading-trim`. Linguist: marks above and below are outside the box. AI agent: do not compare padding of trimmed and untrimmed.
 - **Not true for:** capitals as an edge, in a script without them. Devanagari: the bottom baseline is not where its symbols line up.
 
@@ -260,7 +260,7 @@ On nearly every page the change starts in one of two places, and this is what ma
 - **Lines**
   1. **Its own line: the silent fake.** The text style asks for small caps > the font that arrives has none > the browser shrinks capitals > thinner strokes, and no warning > the acronym blends in badly.
   2. The font on the site is not always the whole font. **Case, run:** EB Garamond has real small caps in its file (`smcp` and `c2sc`). The copy that Google Fonts sent to the page in December 2026 did not, and both browsers faked them. With the whole file, the same CSS showed the real ones. Seen side by side, the fake UNICEF is lighter than the words around it.
-  3. Script without case > nothing to change > the meaning that the style carried is lost > another way to show it. Run: Arabic and Hindi labels were the same width with and without it.
+  3. Script without case > nothing to change > the meaning that the style carried is lost > another way to show it. Run: Arabic and Hindi labels were the same width with and without `small-caps`. With `all-small-caps`, Chrome 159 shrank them to 70% and Firefox 162 did not.
 - **Matters when:** the font changes, somebody serves another copy of it, or the label is translated.
 - **Readers:** designer: check the font on the site and not only in the design tool. Developer: `font-synthesis-small-caps: none` makes the gap visible. Linguist: only scripts with two cases. AI agent: do not add small caps to an Arabic or Hindi style.
 - **Not true for:** every script without letter case.
