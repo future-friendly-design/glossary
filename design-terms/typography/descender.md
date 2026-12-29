@@ -48,17 +48,17 @@ In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-scr
 
 In a font file, "descender" is also the name of a number, and it is usually written as a negative value.<sup>5</sup> It tells software how much room to leave below the baseline, and [CSS](../../programming-terms/css.md), the code that styles web pages, calls it the [descent](../../programming-terms/fonts/ascent-and-descent.md). It belongs to the whole font, so it does not have to match the descender of any one glyph.<sup>6</sup>
 
-A setting called [vertical trim](vertical-trim.md) can cut the text box at the baseline. Then the descenders hang below the box. On the web, this happens only when somebody turns it on.<sup>7</sup>
+A setting called [vertical trim](vertical-trim.md) can end the text box, the invisible box around the text, at the baseline. Then the descenders hang below the box. On the web, this happens only when somebody turns it on.<sup>7</sup>
 
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../design-system.md), descenders are part of typography, and are related to the padding in [components](../component.md), such as buttons, and to [vertical trim](vertical-trim.md). They matter because they hang down into the space under a label. So your team has to decide where that space starts, at the baseline or below the descenders, and how much of it there is. Then the tail of a p has room in a small button, and people can see the whole letter.
 
-Put the word `page` in a button, and `HELLO` in the one beside it. With a vertical trim, both text boxes end at the baseline, and the tails of the `p` and the `g` hang below. The padding is the same number in both buttons, and it looks tighter under `page`. So look at a word with descenders before you choose the padding.
+Put the word `page` in a button, and `HELLO` in the one beside it. With a vertical trim, both text boxes end at the baseline, and the tails of the `p` and the `g` hang below. The padding is the same number in both buttons, and it looks tighter under `page`. Without a trim, both boxes keep room for descenders, so there is more space under both words, and still less under `page` than under `HELLO`. We tested this in Chrome in December 2026. So look at both words before you choose the padding.
 
-In a paragraph, the tails of letters such as p and g reach towards the next line, and the [line height](line-height.md) keeps them apart from it. If you change to a [typeface](../../programming-terms/fonts/typeface.md) with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>8</sup> and the lines are harder to read. When your team raises it in the [text style](../design-systems/text-style.md), the rows and buttons that hold the text may need to grow.
+In a paragraph, the tails of letters such as p and g reach towards the next line, and the [line height](line-height.md) keeps them apart from it. If you change to a [typeface](../../programming-terms/fonts/typeface.md) with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>8</sup> and your team raises it in the [text style](../design-systems/text-style.md).
 
-A new [language](../../language-terms/linguistics/language.md) can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `gyp` above `ÉÀ` to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too.
+A new [language](../../language-terms/linguistics/language.md) can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `page` above `ÉÀ` to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too.
 
 ***
 
@@ -72,14 +72,14 @@ A new [language](../../language-terms/linguistics/language.md) can also use up t
 
 <summary>To give text enough room: what has to change when descenders are longer? (8)</summary>
 
-* [Component](../component.md): a reusable part of an interface, such as a button. When its text box is cut at the baseline, the padding looks tighter under a word with descenders
-* [CSS](../../programming-terms/css.md): the code that styles web pages. It can cut the text box at the baseline, and then descenders hang below the box
+* [Component](../component.md): a reusable part of an interface, such as a button. When its text box ends at the baseline, the padding looks tighter under a word with descenders
+* [CSS](../../programming-terms/css.md): the code that styles web pages. It can end the text box at the baseline, and then descenders hang below the box
 * [Design system](../design-system.md): saves the line height and the padding, and with them the room below a line of text. Look at both again when the typeface or the language changes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Its "descender" number tells software how much room to leave below the baseline
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, descenders can touch the next line, or be cut off by the edge of a box
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has longer descenders, check each text style again
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Some typefaces have longer descenders than others, so the old line height can be too tight
-* [Vertical trim](vertical-trim.md): can cut the text box at the baseline. Then the tail of a p hangs below the box, and the padding under it looks tighter
+* [Vertical trim](vertical-trim.md): can end the text box at the baseline. Then the tail of a p hangs below the box, and the padding under it looks tighter
 
 </details>
 
@@ -88,7 +88,7 @@ A new [language](../../language-terms/linguistics/language.md) can also use up t
 <summary>To add a language: what changes below the line? (5)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `gyp` above `ÉÀ`
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `page` above `ÉÀ`
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. It decides which letters and accents meet between two lines, so test the line height with real text in each language
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): consonants and marks can reach well below Latin descenders, so test the line height with real Thai words

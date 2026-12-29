@@ -48,7 +48,7 @@ The part of a letter such as h that rises above the x-height is its [ascender](a
 
 The font size is the height of an imaginary box that each [glyph](../../programming-terms/fonts/glyph.md), the shape of a [character](../../programming-terms/text-in-software/character.md) in a font, is designed in, and not of the glyph itself.<sup>5</sup> A typeface with a large x-height fills more of that box, so its text looks much bigger at the same size.<sup>6</sup> In small text, the size of the lowercase letters matters more for [legibility](legibility.md), how easily people can tell characters apart, than the size of the capitals.<sup>7</sup> But a very large x-height leaves less room for [accents](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>8</sup>
 
-Only a [script](../../language-terms/writing-systems-and-scripts/script.md) with lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md), has an x-height to measure.<sup>9</sup> Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text has no lowercase letters. On the web, every font still has a number for the x-height,<sup>10</sup> but it may not match the height of any symbol in such a script.
+A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of symbols used for writing. Only a script with lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md), has an x-height to measure.<sup>9</sup> Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text has no lowercase letters. On the web, every font still has a number for the x-height,<sup>10</sup> but it may not match the height of any symbol in such a script.
 
 ### Why it matters in design systems
 
@@ -62,8 +62,8 @@ Compare the typefaces again when you add a [language](../../language-terms/lingu
 
 | Do | Don't |
 | --- | --- |
-| When a typeface changes, compare the x-heights. Set the old and the new one side by side, and adjust the sizes until they look alike.<sup>11</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
-| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text to match your main font. This property of [CSS](../../programming-terms/css.md), the code that styles web pages, changes the size of a [fallback font](../../programming-terms/fonts/fallback-font.md), the one software uses when your main font is missing or has no shape for a character, until its x-height matches.<sup>12</sup> | Choose a fallback font by its name alone. At the same font size, its text can look like another size, and may be harder to read.<sup>13</sup> |
+| When a typeface changes, compare the x-heights. Set the old and the new one side by side, and adjust the sizes until they look alike.<sup>11</sup> If no step on your [scale](../design-tokens/scale.md), the range of sizes you choose from, fits, ask your team whether you can add a step in between. | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
+| In a script with lowercase letters, ask a developer to use `font-size-adjust`. This property of [CSS](../../programming-terms/css.md), the code that styles web pages, is meant for text shown in a [fallback font](../../programming-terms/fonts/fallback-font.md), the one software uses when your main font is missing or has no shape for a character. It changes the size of that text until its x-height matches the one of your main font.<sup>12</sup> | Choose a fallback font by its name alone. At the same font size, its text can look like another size, and may be harder to read.<sup>13</sup> |
 | When a text mixes scripts, ask somebody who reads each one to check it. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height,<sup>14</sup> so compare them with the Latin letters by eye instead. |
 
 ***
@@ -88,11 +88,12 @@ Compare the typefaces again when you add a [language](../../language-terms/lingu
 
 <details>
 
-<summary>To set the sizes in the design file and in the code: what do you check? (4)</summary>
+<summary>To set the sizes in the design file and in the code: what do you check? (5)</summary>
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Its property `font-size-adjust` can change the size of a fallback font until the x-heights match
 * [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because a new typeface can have a different x-height
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. If its x-height is different, that text can look like another size
+* [Scale](../design-tokens/scale.md): a range of values in order, such as text sizes from small to large. With a new typeface, there may be no step that looks like the old size, so ask your team whether you can add one in between
 * [Text style](../design-systems/text-style.md): saves the font, the size and the line height together. The typeface can change there while the size stays the same, so set a new size when the x-height is different
 
 </details>

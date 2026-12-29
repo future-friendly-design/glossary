@@ -45,15 +45,15 @@ Type designers record cap height as one of four vertical measurements of a [type
 
 In [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) text, people see the baseline and the top of the capitals as the edges of the text.<sup>6</sup> At the same font size, one typeface can have taller capitals than another.<sup>7</sup>
 
-Only a [script](../../language-terms/writing-systems-and-scripts/script.md) with capitals, such as Latin, [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) or [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), has a cap height to measure.<sup>8</sup> [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) has none.<sup>9</sup> On the web, every font still has a number for the cap height,<sup>10</sup> but in Hebrew that number may not match the height of any letter.
+A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of symbols used for writing. Only a script with capitals, such as Latin, [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) or [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), has a cap height to measure.<sup>8</sup> [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) has none.<sup>9</sup> On the web, every font still has a number for the cap height,<sup>10</sup> but in Hebrew that number may not match the height of any letter.
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), cap height is part of typography, and is related to the [components](../component.md) that put an icon beside text, such as a button, and to the [scripts](../../language-terms/writing-systems-and-scripts/script.md) and [typefaces](../../programming-terms/fonts/typeface.md) your product uses. It matters because an icon that is centred on the text box can still look too high or too low beside a label.<sup>11</sup> In a script with capitals, your team can centre the icon on the capitals instead. So your team has to decide what an icon lines up with in each script, and check it again when the typeface changes. Then the icon looks level with the words.
+If we zoom out to look at a [design system](../design-system.md), cap height is part of typography, and is related to the [components](../component.md) that put an icon beside text, such as a button, and to the [scripts](../../language-terms/writing-systems-and-scripts/script.md) and [typefaces](../../programming-terms/fonts/typeface.md) your product uses. It matters because an icon that is centred on the text box, the invisible box around the text, can still look too high or too low beside a label.<sup>11</sup> In a script with capitals, your team can centre the icon on the capitals instead. So your team has to decide what an icon lines up with in each script, and check it again when the typeface changes. Then the icon looks level with the words.
 
-Say your team puts an icon beside a heading of 40 pixels, at a set distance from the baseline, as some icon sets do.<sup>12</sup> The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. Somebody then moves the icon up by 1.5 pixels.
+Say your team puts an icon beside a heading of 40 pixels, at a set distance from the baseline, as some icon sets do.<sup>12</sup> The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. If your team keeps that distance in one component, somebody changes it there once, and the icon moves up by 1.5 pixels wherever the component is used.
 
-The size of a button can change too. [Vertical trim](vertical-trim.md) can cut the text box at the top of the capitals.<sup>13</sup> With taller capitals, that box gets taller, and the button may grow.
+The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>13</sup> With taller capitals, that box gets taller, and the button may grow.
 
 When you add a [language](../../language-terms/linguistics/language.md) in a script without capitals, such as Hebrew, ask somebody who reads the script what the icon should line up with.
 
@@ -73,7 +73,7 @@ When you add a [language](../../language-terms/linguistics/language.md) in a scr
 * [Design system](../design-system.md): a rule such as "centre the icon on the cap height" works for scripts with capitals, so a system that supports other scripts needs another rule for them
 * [Font](../../programming-terms/fonts/font.md): a font file can store its cap height, so a new font can move the line that an icon is centred on
 * [Typeface](../../programming-terms/fonts/typeface.md): capitals can be taller in one typeface than in another at the same font size, so check the icon beside a label again
-* [Vertical trim](vertical-trim.md): can cut the text box at the top of the capitals. When the font changes, the box can get taller or shorter, and the button with it
+* [Vertical trim](vertical-trim.md): can end the text box at the top of the capitals. When the font changes, the box can get taller or shorter, and the button with it
 
 </details>
 
