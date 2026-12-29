@@ -80,12 +80,11 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 
 Start with these words, and fill in the blanks:
 
-> If we zoom out to look at a design system, {topic} is part of {its larger system}, and is related to {one to three others}. It matters because {what changes for a person or a team}.
+> If we zoom out to look at a design system, {topic} is part of {its larger system}, and is related to {one to three others}. It matters because {what changes for a person, and what your team decides}. {What the team does about each part you named, and what a person can then do or notices}.
 
 Sam gave this template on 2026-12-28, and every page uses its words ([record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md)).
-"It matters because" is Claude's wording of her "and then describe why it matters in design systems".
+From "It matters because" on, the wording is Claude's, for her "and then describe why it matters in design systems".
 Her reason: "We are building teaching resources, its ok if the templates read as copies, that consistenty and repetition is what helps people learn."
-The same start in the same place also helps people and agents find where a term belongs.
 
 Then write:
 
@@ -95,37 +94,36 @@ Then write:
 **No new fact about the term comes in here.** Sam, 2026-12-28: "That section is about connecting the dots from the topic to the rest of the glossary and other not-yet documented parts of a design system."
 A fact about the term itself, such as that a resource has a free and a paid version, goes in the Definition. This section can then use it ([record 0041](../../adr-decisions/0041-facts-about-the-term-are-in-the-definition.md)).
 
-For example, for tracking (Claude's example, not yet on the page): "If we zoom out to look at a design system, tracking is part of typography, and is related to scripts, text styles and components. It matters because a team saves it once and uses it in many labels, and scripts differ in the space they need between symbols."
+For example, for tracking (Claude's example; the page has its own words): "If we zoom out to look at a design system, tracking is part of typography, and is related to text styles and scripts. It matters because your team chooses the tracking of a text style, and every label with that style gets it. A little space can make a small label in English easier to read. In Hindi, the symbols of a word are meant to touch, so your team sets the tracking to zero there, and the words stay whole."
 
 **These pages keep their own openings,** because Sam wrote or approved them: every page in Writing systems & scripts, such as Script, Writing system, Text direction and Symbol, and also Baseline, Line height, Autonym and Phoneme.
 
 ### Fill in the blanks
 
 - **{topic}** is the term. Add "the" or "a" where English needs it, and explain the term in a few words if the reader may not know it.
-- **{its larger system}** is a part of a design system that a designer knows, such as typography, components, content, tokens or code. Name two when both are true, as on Baseline: "typography and text rendering ad two parts of a system map" (Sam). When the term is outside the design system, as a catalogue of languages is, say so in this blank.
-- **{one to three others}** are the closest connections, each with a link. The rest go in the case, in a table or in the related terms.
-- **{what changes for a person or a team}** is something they can see, or have to decide or do. Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
+- **{its larger system}** is a part of a design system that a designer knows, such as typography, components, content, tokens or code. Name two when both are true, as on Baseline: "typography and text rendering ad two parts of a system map" (Sam). When the term is outside the design system, as a catalogue of languages is, say so in this blank. Explain a name that a beginner may not know: "language support (the work that lets people use a product in their own language)".
+- **{one to three others}** are the closest connections, each with a link. Name only parts that the opening then uses. The rest go in the case, in a table or in the related terms.
+- **The last two blanks** say why the term matters. A list of related parts does not: "I still don't know why it matters to a design system from this paragraph" (Sam). Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
 
 ### Keep it true and simple
 
 - **Each blank is a claim.** Check it against a page or a source, like any other fact.
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
   - A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
-  - If nothing supports a link, look for one that something does support, and never invent one. Write "may" or "often" where the source does.
-  - Say who acts, when a reader could miss it. "The token changes, so the button turns blue" leaves out the person who publishes the change.
+  - If nothing supports a link, find another, and never invent one. Write "may" or "often" where the source does.
 - **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A low grade alone does not make a text clear. A text that Sam called "pretty cryptic" measured 7.8.
 - **Be specific,** with the words a team would search for. Sam changed "show the name" to "show the name of a language to a user".
 - **Keep the map off the page.** A [systems map](../systems-maps/README.md) is for checking the connections afterwards. Its words, such as the names it gives to parts and lines, are not for readers.
 - **Use a table when the section gets long,** after the opening, as on [Line height](../../design-terms/typography/line-height.md). It needs no paragraph after it.
 - **Add `#### Examples` at the end only where they help.** Sam: "some entries they will be helpful, in others they will end up being overkill."
 - **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
-- **Move what does not fit, and do not lose it.** Advice goes in the [section for guidance](#guidance), a fact about the term in the Definition, and any other fact in the section it fits. A fact with no source comes out, and the pull request says so.
+- **Move what does not fit, and do not lose it.** Advice that the opening does not need goes in the [section for guidance](#guidance), a fact about the term in the Definition, and any other fact in the section it fits. A fact with no source comes out, and the pull request says so.
 
 ### Test it
 
 Give a new reader this section alone, without the page's title. The reader:
 
-1. says in their own words why the term matters
+1. says in their own words why the term matters, and after the opening alone can finish "So my team has to decide ..."
 2. then draws the map: the term, its larger system, what it is related to, and what changes what
 
 If the first answer is wrong or vague, write the section again, even when every fact in it is right.
@@ -275,8 +273,8 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: facts about the term are in the Definition, and "Why it matters" only connects; see record 0041. The same day: "Why it matters" starts with Sam's template, and every sentence is simple, and a connection may be on several pages; see record 0040. Older changes are in records 0036 to 0039 |
+| Last changed | 2026-12-28: the opening of "Why it matters" says what the team decides (Claude's proposal, in record 0040). The other changes are in records 0036 to 0041 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
-| No new facts in "Why it matters" | The older pages have not all been checked for this. Each one is checked when it is next reviewed |
+| To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |
