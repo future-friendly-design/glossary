@@ -40,11 +40,11 @@ Tofu is the nickname for the empty box that appears in place of a character when
 
 A [glyph](glyph.md) is the shape a [font](font.md) holds for a [character](../text-in-software/character.md), and the box shows that a glyph is missing.<sup>2</sup>
 
-For example, the Amharic greeting ሰላም ("selam", "peace") is written with three characters of [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). On a device with no font for Ethiopic, the same word appears as three empty boxes, as in the image below.
+For example, the Amharic greeting ሰላም ("selam", "peace") is written in [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). On a device with no font for Ethiopic, the three characters of this word appear as three empty boxes, as in the image below.
 
 <figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a font that has none, with no other font to use, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
 
-The text itself is not damaged. The software received the characters correctly, and then could not find a font with a glyph for them.<sup>3</sup> Nothing needs to be typed again. People can read the text wherever there is a font with the right glyphs, and software that [shapes](../text-shaping-and-layout/text-shaping.md) the [script](../../language-terms/writing-systems-and-scripts/script.md) correctly: the software picks the glyphs and places them.
+The text itself is not damaged. The software received the characters correctly, and then could not find a font with a glyph for them.<sup>3</sup> Nothing needs to be typed again. People can read the text wherever there is a font with the right glyphs, and software that [shapes](../text-shaping-and-layout/text-shaping.md) the script correctly: the software picks the glyphs and places them.
 
 Tofu is the last step of a longer search. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), and then usually other fonts on the device.<sup>4</sup> So the same page can show boxes on one device and readable text on another. Icons can come from a font too. A box in place of an icon can mean that this font did not load, or that it has no shape for the icon.<sup>5</sup>
 
@@ -60,7 +60,7 @@ Tofu is often confused with another failure:
 
 | What you see  | Example                  | What went wrong                                                                                                                                                          | What fixes it                                       |
 | ------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- |
-| Empty boxes   | □□□                      | No available font has a shape for these characters. This is tofu.                                                                                                        | A font that has glyphs for these characters. Look for one made for their script, a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md).                      |
+| Empty boxes   | □□□                      | No available font has a shape for these characters. This is tofu.                                                                                                        | A font that has glyphs for these characters. Look for one made for their script.                      |
 | Wrong characters | `Ã©` where `é` should be | Software stores text as numbers. Here, it used the wrong list to turn them back into characters. This is a [character encoding](../text-in-software/character-encoding.md) failure.<sup>12</sup> | A developer makes the software read the text with the encoding it was saved in. If the wrong characters were saved, the stored text needs repair. |
 
 A `?` or a `�` inside a word is usually not tofu. The page on character encoding explains both.
@@ -71,13 +71,13 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your shop lets people put a message on a gift card, and a customer types ሰላም. On the website the word looks right, because the customer's phone has a font for Ethiopic. The card is printed from a PDF, and the PDF is made on another computer, a server. That computer may have no font for Ethiopic.<sup>13</sup> Then the card arrives with three boxes on it. Your team tested only the website, so nobody saw them.
 
-To add the right font, your team first has to know the script. The boxes hide it, but the message stored with the order is still right. Somebody copies the message from there, and a developer looks up its characters in [Unicode](../text-in-software/unicode.md), which says what script a character belongs to.<sup>14</sup> The customer can tell you too. Do not copy from the PDF: when we tried, the characters behind the boxes did not come out right.<sup>15</sup>
+To add the right font, your team first has to know the script. The boxes hide it, but the message stored with the order is still right. Somebody copies the message from there, and a developer looks up its characters in [Unicode](../text-in-software/unicode.md), which says what script a character belongs to.<sup>14</sup> For [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), which Chinese, Japanese and Korean share, find out the language too, because readers of each language expect small differences in the shapes.<sup>15</sup> The customer can also tell you. Do not copy from the PDF: when we tried, the characters behind the boxes did not come out right.<sup>16</sup>
 
 Then the developer adds a font for that script on the server. The website loads it too, so that the result does not depend on each device. Before each release, the team now checks a gift card as well, with words in the languages that the shop supports and in others that customers write in.
 
 When your team looks for boxes:
 
-* **Check the finished product, and not only the design file.** When a font lacks a character, Figma shows that character in a [Noto font](noto-fonts.md),<sup>16</sup> so the design may have no boxes where the product has them.
+* **Check the finished product, and not only the design file.** When a font lacks a character, Figma shows that character in a [Noto font](noto-fonts.md),<sup>17</sup> so the design may have no boxes where the product has them.
 * **Look for gaps as well.** Open the page in Firefox too, on a computer. In our test Firefox always showed a box, also where Chrome showed a gap.
 * **Ask whether the font file was cut down,** if the text used to be right. This is called [font subsetting](font-subsetting.md), and it can remove the shapes that are now missing.
 
@@ -109,10 +109,11 @@ When your team looks for boxes:
 
 <details>
 
-<summary>To make the boxes go away: which font do you add? (8)</summary>
+<summary>To make the boxes go away: which font do you add? (9)</summary>
 
 * [Design system](../../design-terms/design-system.md): shares decisions across teams. Keep one list of fonts for each script there, so that a website and a PDF can use the same fonts
 * [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): the script of Amharic and other languages. When its text turns into boxes, a font such as Noto Sans Ethiopic has the shapes
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. When the boxes hide it, find out the language too, and add a font made for that language
 * [Language](../../language-terms/linguistics/language.md): people type names and messages in many languages. Find out which ones, and add a font for each script they use
 * [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts, split into families. Look for the family for your script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Find out which one the boxes belong to, and add a font for it
@@ -157,5 +158,6 @@ When your team looks for boxes:
 12. "Garbled or incorrectly rendered or processed characters, generally caused by using the wrong character encoding to interpret the bytes in a string or file" - Internationalization Glossary, W3C Group Note: Mojibake [https://www.w3.org/TR/i18n-glossary/#dfn-mojibake](https://www.w3.org/TR/i18n-glossary/#dfn-mojibake)
 13. The guide for Puppeteer, a tool that can make a PDF from a web page, installs extra fonts on the computer that runs it: "Install latest chrome dev package and fonts to support major charsets (Chinese, Japanese, Arabic, Hebrew, Thai and a few others)" - Troubleshooting, Puppeteer documentation [https://pptr.dev/troubleshooting](https://pptr.dev/troubleshooting)
 14. For example, "1200..1248 ; Ethiopic # Lo [73] ETHIOPIC SYLLABLE HA..ETHIOPIC SYLLABLE QWA" - Scripts.txt, Unicode Character Database, version 18.0 [https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt](https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt)
-15. Our own test, December 2026: a page with three characters that no font on our Mac has. Copied from the page in Chrome 159, all three were right. From a PDF that Chrome made of the page, two programs gave none of them back, and a third gave two
-16. "If a font doesn't support a character you input, Figma will render that specific character in a Noto font" - Add text in Chinese, Japanese, and Korean, Figma Learn [https://help.figma.com/hc/en-us/articles/360040449673](https://help.figma.com/hc/en-us/articles/360040449673)
+15. "text in Simplified Chinese, Traditional Chinese, Japanese, and Korean languages may share the same code point for an ideographic character, but speakers of these languages expect the glyphs used to vary in small details from language to language" - Why use the language attribute?, W3C Internationalization [https://www.w3.org/International/questions/qa-lang-why](https://www.w3.org/International/questions/qa-lang-why)
+16. Our own test, December 2026: a page with three characters that no font on our Mac has. Copied from the page in Chrome 159, all three were right. From a PDF that Chrome made of the page, two programs gave none of them back, and a third gave two
+17. "If a font doesn't support a character you input, Figma will render that specific character in a Noto font" - Add text in Chinese, Japanese, and Korean, Figma Learn [https://help.figma.com/hc/en-us/articles/360040449673](https://help.figma.com/hc/en-us/articles/360040449673)

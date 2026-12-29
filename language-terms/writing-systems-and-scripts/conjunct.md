@@ -96,11 +96,11 @@ So for a [design system](../../design-terms/design-system.md), a font that conta
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Conjunct</summary>
+<summary>Backlinks: 20 pages that link to Conjunct</summary>
 
 **Writing systems & script terms (13):** [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Devanagari script](devanagari.md) · [Matra](matra.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Virama](virama.md) · [Warang Citi script](warang-citi.md)
 
-**Font terms (3):** [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md)
+**Font terms (4):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md)
 
 **Text shaping & layout terms (2):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
