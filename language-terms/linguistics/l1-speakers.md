@@ -66,19 +66,19 @@ Speaker numbers do not all count the same people. Statistics Canada publishes on
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), asking L1 speakers (people who learned a language first) is part of testing your product in that language, and is related to the [fonts](../../programming-terms/fonts/font.md), the [components](../../design-terms/component.md) and the words in them. It matters because L1 speakers who read the language can see what somebody who does not read it may miss: a mark in the wrong place, a line that breaks in the middle of a word, or a label that nobody would say. So your team has to decide who tests each language on the finished screen. Look for people who learned the language first and also read it, because some people learned to read in another language.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), testing with L1 speakers (people who learned a language first) is part of checking that a language works in your product, and is related to the [fonts](../../programming-terms/fonts/font.md), the [components](../../design-terms/component.md) and the words in them. It matters because L1 speakers who read the language can see what somebody who does not read it may miss: a [mark](../writing-systems-and-scripts/mark.md), such as an accent, in the wrong place, a line that breaks where it should not, or a label that nobody would say. So your team has to decide who tests each language on the finished screen. Look for people who learned the language first and also read it.
 
 Take [Thai](../writing-systems-and-scripts/thai-script.md), which is written without spaces between words. Software can use a dictionary to find where a word ends,<sup>10</sup> and a line may still break in the wrong place. Somebody who does not read Thai may see nothing wrong. An L1 speaker who reads Thai can show you the word that was cut in two.
 
 Show people whole words in real components, and ask about three things:
 
-* **The font:** Is every part of each word there, and is each [mark](../writing-systems-and-scripts/mark.md), such as an accent, in the right place?
+* **The font:** Is every part of each word there, and is each mark in the right place?
 * **The component:** Does the text fit, and does each line break where it should?
 * **The words:** Would people really say this on a button or in an error message?
 
-When the problem is in a shared font or component, fix it there, so that every product can get the fix. To see what else a written language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
+When the problem is in a shared component, fix it there, so that every product can get the fix. When it is in the font, you may need to choose another font. To see what else a written language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
-A first language can also be a sign language. Then ask deaf people who grew up with that language to work on the video and to check the signing.<sup>11</sup>
+If the language is a sign language and your product has signed videos, ask deaf people who grew up with it to work on them with you and to check the signing.<sup>11</sup> If the language is not written, ask L1 speakers to listen to the audio.
 
 Some people have two first languages. If a form asks for a first language, as a census does, let people give more than one, and show the [names of the languages](exonym.md) in the language of the page.
 
