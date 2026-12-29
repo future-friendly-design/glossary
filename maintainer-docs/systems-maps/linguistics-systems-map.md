@@ -3,6 +3,7 @@
 AI drafted this map from sources.
 No linguist, and nobody who uses these languages, has reviewed it.
 It is working material for the pages of the [Language & linguistics cluster](../../language-terms/linguistics/README.md), and nothing in it is a decision.
+Later the same day the openings of ten pages changed, and the lines here were checked against them.
 
 Quotes from outside sources were matched by script against the raw page, except those listed in [part 4](#4-limits), which were read by hand or not reopened.
 Short names in square brackets, such as [SIL-rel], are in the [source list](#sources).
@@ -61,20 +62,20 @@ flowchart TD
 
 | Term | Part | Its own line, in short |
 | --- | --- | --- |
-| [Endangered language](../../language-terms/linguistics/endangered-language.md) | Language | Used in fewer places > a product is one of the places > can its text be written there? |
-| [L1 speakers](../../language-terms/linguistics/l1-speakers.md) | Language | A person can have two > the field and the stored data must hold several |
-| [L2 speakers](../../language-terms/linguistics/l2-speakers.md) | Language | Learned later > one unclear word > the answer or the action goes wrong |
-| [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md) | Language data | Which generation uses the language > level > the word, colour and filter |
+| [Endangered language](../../language-terms/linguistics/endangered-language.md) | Language | Few examples or templates to copy > the team researches the language, starting with its community > a font and text fields that work for it |
+| [L1 speakers (first language)](../../language-terms/linguistics/l1-speakers.md) | Language | Learned it first, and also read it > see what others may miss > test the font, the components and the words with them |
+| [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) | Language | Learned later > one unclear word > a wrong answer > clear words, real text and readable type |
+| [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md) | Language data | Which generations use the language > level > whom the team can ask, and which word a label shows |
 | [Creole](../../language-terms/linguistics/creole.md) | Language | Looks like its lexifier, and is a language of its own > own entry, tag, text |
 | [Pidgin](../../language-terms/linguistics/pidgin.md) | Language | May have no agreed spelling > the team chooses one > all labels and the font follow it |
-| [Lexifier](../../language-terms/linguistics/lexifier.md) | Language | Gave the words > is offered as fallback > a reader may not understand it |
-| [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) | Language | Grammar sits inside one long word > cutting, searching or filling a gap changes meaning |
-| [Sign language](../../language-terms/linguistics/sign-language.md) | Language | Usually no written form in use > content is video > the player changes, and fonts do not |
+| [Lexifier](../../language-terms/linguistics/lexifier.md) | Language | Gave the words > is offered as fallback > a reader may not understand it > the team chooses the fallback |
+| [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) | Language | Grammar sits at the end of one long word > a narrow component cuts it off > the meaning changes > the component grows, or the word wraps |
+| [Sign language](../../language-terms/linguistics/sign-language.md) | Language | Usually no written form in use > content is video > people have to find it, and nothing may cover the signer |
 | [ISO 639](../../language-terms/linguistics/iso-639.md) | Language data | The code > tag > theme and letter shapes |
 | [Ethnologue](../../language-terms/linguistics/ethnologue.md) | Language data | Number of users > which language is chosen > which text people get |
 | [Glottolog](../../language-terms/linguistics/glottolog.md) | Language data | IDs for dialects, and lists of grammars > what a two- or three-letter code cannot say |
 | [UNESCO Atlas](../../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) | Language data | A level from 2010 > copied into a newer catalogue > shown today |
-| [SILICON](../../language-terms/linguistics/silicon.md) | An organization outside the system | Supports projects that make missing pieces of writing, typography, code and content |
+| [SILICON](../../language-terms/linguistics/silicon.md) | An organization outside the system | A good font or a keyboard layout may not exist yet > its project pages can show who is working on it |
 
 ---
 
@@ -87,56 +88,61 @@ flowchart TD
 - **Why people pay attention:** loss to the community and to human knowledge ("Language loss entails an impoverishment of humanity in countless ways" [Atlas]); rights to one's own language, writing and names ([UNDRIP], article 13). None is called primary.
 - **When a team meets it:** a name, a place name or a message in the language arrives in a field, or a community asks for its language.
 - **Lines**
-  1. Language: endangered = used in fewer places (Definition) > texting, email, commerce and official business are among those places: "Loss of function performed digitally increasingly touches every functional area from day to day communication (texting, email) to commerce, official business, and so on" [Kornai] > if a product's fields refuse the characters, or its fonts have no shapes for them, the language cannot be used properly in writing there (Definition) > the person writes in another language, or spells the name wrongly. [White paper]: "Languages that cannot be written digitally are less likely to be written at all, further driving multilingual communities toward preferring dominant or colonial languages".
-  2. Writing > code > typography > component: a needed character or mark is refused by the field, or has no shape in the font > the name is refused, or shown with a box. This is true of any language with uncommon characters, so line 1 comes first and says why it weighs more here.
-- **Matters when:** text in the language has to be typed or shown.
+  1. Few examples or templates of how to work with the language > the team researches its characteristics, starting with the community > a font with every symbol and mark, and text fields that accept them > people can read it, and write their own name. This is the reason on the page, and it is Sam's (2026-12-28): "there may not be easy to find examples or templates about how to work with engandered languages". No outside source is cited for the first step, so it "may" be hard to find examples.
+  2. Language: endangered = used in fewer places (Definition) > texting, email, commerce and official business are among those places: "Loss of function performed digitally increasingly touches every functional area from day to day communication (texting, email) to commerce, official business, and so on" [Kornai] > if a product's fields refuse the characters, or its fonts have no shapes for them, the language cannot be used properly in writing there (Definition) > the person writes in another language, or spells the name wrongly. [White paper]: "Languages that cannot be written digitally are less likely to be written at all, further driving multilingual communities toward preferring dominant or colonial languages".
+  3. Writing > code > typography > component: a needed character or mark is refused by the field, or has no shape in the font > the name is refused, or shown with a box. This is true of any language with uncommon characters, so lines 1 and 2 come first and say why it weighs more here.
+- **Matters when:** the team has to support the language, and text in it has to be typed or shown.
 - **Case, all parts:** Haíɫzaqvḷa (language) > its orthography (writing) > "two capital letters needed to write Haíɫzaqvḷa remained absent" from Unicode until version 16.0, September 2024 (code) > font and keyboard have to be updated (typography, code) > in 2021 a person was told that ID systems "were unable to accommodate the representation of diacritic marks" (component, stored data) > the ID shows the anglicized name [UBC].
   The 2021 refusal was about marks, in the agencies' systems, and the 2024 change was two capital letters, so no line joins the two.
   Not found: that the ID was corrected.
 - **Readers:** designer: which characters to ask for, before the font is chosen. Developer: do not strip or refuse marks. Linguist: the page follows use and transmission, not numbers. AI agent: endangered does not mean unsupported (Irish), nor the reverse.
 
-### L1 speakers
+### L1 speakers (first language)
 
 - **Kind, part:** a group of people, defined by when they learned a language. Language.
 - **What it is:** people who learned it first. "A person has two or more mother tongues only if those languages were learned at the same time at home before the person started school, and are still understood" [StatCan]. Statistics Canada adds "still understands"; the UN definition does not.
 - **Why people use it:** to count languages (censuses); to see whether children still learn one (the UNESCO scale); ISO 639-3 lists a language as living "when there are people still living who learned it as a first language" [SIL-types]. None is called primary.
-- **When a team meets it:** a form asks for it; a report counts it; a text is checked by somebody who grew up with the language.
+- **When a team meets it:** text, audio or signing in the language has to be tested; a form asks for a first language; a report counts it.
 - **Lines**
-  1. A person can have more than one L1 [StatCan] > a field that takes one answer makes them leave one out (Definition) > the component accepts several, and the data holds a list > both languages are recorded. It is true of L1 and of no neighbouring term.
-  2. Language > a number that counts only L1 leaves out L2 (Definition) > the order of a list of languages can change > which translations are made can change. Shared with L2 speakers and Ethnologue.
-  3. L1 is not the reading language: "the speakers may possess literacy, but not in their own tongue" [Atlas] > setting the interface from "mother tongue" can give a page the person reads badly > ask separately.
-- **Matters when:** a form asks people about their languages, or a number is used to choose.
-- **Case:** Statistics Canada's own standard: a question about mother tongue, several answers allowed, and a "multiple responses" category in the data [StatCan]. Question, answer and data in one source.
-- **Readers:** designer: field type and label. Developer: a list, not one value. Linguist: which definition was used. AI agent: never infer the reading language from the L1.
+  1. L1 speakers who also read the language > can see what somebody who does not read it may miss: a mark in the wrong place, a line that breaks where it should not, a label that nobody would say > the team decides who tests each language on the finished screen > a fault in a shared component is fixed there, and one in the font may need another font > every product can get the fix. The page cites no source that compares L1 speakers with other good readers. When no L1 speaker can be found, other people who read the language well can test.
+  2. Signed or spoken content: "it is important for sign language work to be done with leadership of deaf native sign language users" [WFD] > deaf people who grew up with the language work on the video and check the signing. For audio, L1 speakers listen to it.
+  3. A person can have more than one L1 [StatCan] > a field that takes one answer makes them leave one out (Definition) > the component accepts several, and the data holds a list > both languages are recorded. Statistics Canada's own standard does this: several answers allowed, and a "multiple responses" category in the data [StatCan]. It is true of L1 and of no neighbouring term.
+  4. L1 is not the reading language: "the speakers may possess literacy, but not in their own tongue" [Atlas] > setting the interface from "mother tongue" can give a page the person reads badly > ask separately.
+  5. Last, and small: a number that counts only L1 leaves out L2 (Definition) > the product team, which chooses the languages, plans with the wrong number. Shared with L2 speakers and Ethnologue.
+- **Matters when:** a language is tested on the finished screen, or a form asks people about their languages.
+- **Case:** Thai, written without spaces between words. Software can find the end of a word by "using dictionaries of words for languages that do not use spaces, such as Thai" [UAX-14] > a line may still break inside a word > an L1 speaker who reads Thai can show which word was cut. An example, and not a test that was run.
+- **Readers:** designer: who tests, and what to ask them. Developer: in a form, a list and not one value. Linguist: which definition was used. AI agent: never infer the reading language from the L1.
 
-### L2 speakers
+### L2 speakers (second language)
 
 - **Kind, part:** a group of people, defined by when they learned a language. Language.
 - **What it is:** people who use a language learned after their first. It does not say how well.
 - **Why people use it:** to write and test services for them [Home Office]; to teach; to follow a language that is being brought back, where the L2 share can grow (Indigenous languages in Canada: 25.7% of speakers in 2016, 29.5% in 2021 [StatCan-daily]; a dated share).
-- **When a team meets it:** user research, support questions, voice features.
+- **When a team meets it:** user research, support questions, voice features, also when the product has only one language.
 - **Lines**
   1. Content: a word in a label has two meanings ("maintenance": money, or upkeep [Home Office]) > an L2 reader may know one of them > may take the wrong one (inference, so "may") > or copies the question into a translator, "problematic when there aren't direct translations" [Home Office] > a clearer word "will translate more accurately" > the person can answer the question that was asked.
-     Code: copying needs real text. Component: when the same wording sits in a shared component, one change reaches every place that uses it (Definition of component).
-  2. Spoken content: in a study of three speech recognizers for Swedish, "Word Error Rates increase (to almost the double rate) with L2 speakers for read sentences". In spontaneous speech two of the three did about equally badly for both groups [Swedish]. > the words on screen are wrong > the person has to correct them. Both halves of the result belong together.
+     Code: copying needs real text, and "Translation tools can use the language attributes to recognize pages or sections of text in a particular language" [W3C-lang], so the page needs the right language tag. Component: when the same wording sits in a shared component, one change reaches every place that uses it (Definition of component).
+  2. Typography: "long sentences and paragraphs can be even more confusing" [Home Office] > keep them short, and set longer text so that it is comfortable to read: size, line length, spacing. The source is about the sentences. The step to the type is the page's own.
+  3. Spoken content: in a study of three speech recognizers for Swedish, "Word Error Rates increase (to almost the double rate) with L2 speakers for read sentences". In spontaneous speech two of the three did about equally badly for both groups [Swedish]. > the words on screen are wrong > the person has to correct them. Both halves of the result belong together.
 - **Matters when:** people read or say something in an L2 and act on it.
 - **Case:** a UK passport service: "wear and tear" > "users thought the phrase didn’t apply to their passports as they weren’t torn" [Home Office]. Label, reader, wrong conclusion. The same source gives times of 4 and 15 minutes, and the team says "We can’t prove this".
 - **Limits:** WCAG 2.2, 3.1.5 (Level AAA, a requirement at that level) "helps people with reading disabilities" [WCAG-3.1.5]. It may help L2 readers too, and it is not a rule about them.
-- **Readers:** designer and writer: which words to test. Developer: real text, page language set. Linguist: L2 is about order of learning. AI agent: do not simplify in place of translating.
+- **Readers:** designer and writer: which words to use and test, and how to set longer text. Developer: real text, page language set. Linguist: L2 is about order of learning. AI agent: do not simplify in place of translating.
 
 ### UNESCO endangerment scale
 
 - **Kind, part:** a scale of six levels. Language data.
 - **What it is:** levels by which generation still uses the language, not by number of speakers [Atlas, LVE].
 - **Why people use it:** to compare languages in one set of words, for policy and for deciding on measures; and in the Atlas to plot languages in colours [Atlas]. None is called primary.
-- **When a team meets it:** a map, list or filter shows a status, or a plan quotes one.
+- **When a team meets it:** it researches a language, or a map, list or filter shows a status.
 - **Lines**
-  1. Language data: a level > stored in a field > content: becomes the word on a label > a community may use another word > the label has to be able to differ from the stored level. "our team has met with objections to the term 'extinct'" [Atlas].
-  2. Level > colour on a map ("colour-coded" [Atlas]) > a reader who cannot tell two colours apart loses the level > words beside the colour. WCAG 2.2, 1.4.1, Level A: a requirement.
-  3. Only this term: at "definitely endangered", children no longer learn the language at home as their mother tongue [Atlas] > children who use a product in that language are likely to be learning it as an L2 (Definition, with "likely") > the content may need words and audio for learners. No source joins this to design, so it is advice at most.
-- **Matters when:** a product shows, filters by or plans with a status.
-- **Case:** Wancho in Glottolog: label "threatened", from a source that says "Vulnerable (20 percent certain, based on the evidence available)" [Glottolog-wancho]. Two scales, one language; the label does not show the doubt. That source is another scale, ELCat's index, and not UNESCO's.
-- **Readers:** designer: word and colour. Developer: store level, scale, source, year. Linguist: one factor of nine. AI agent: never work out a level.
+  1. A level says that a language is endangered > there may be few examples to copy, so the team researches what it needs. The level also says which generations still speak it (Definition) > whom the team can ask > when only grandparents speak it, few people may be able to check the text. The level does not say what the language needs.
+  2. Language data: a level > stored in a field > content: becomes the word on a label > a community may use another word > the label has to be able to differ from the stored level. "our team has met with objections to the term 'extinct'" [Atlas].
+  3. Level > colour on a map ("colour-coded" [Atlas]) > a reader who cannot tell two colours apart loses the level > words beside the colour. WCAG 2.2, 1.4.1, Level A: a requirement.
+  4. Only this term: at "definitely endangered", children no longer learn the language at home as their mother tongue [Atlas] > children who use a product in that language are likely to be learning it as an L2 (Definition, with "likely") > the content may need words and audio for learners. No source joins this to design, so it is advice at most.
+- **Matters when:** a team researches an endangered language, or a product shows or filters by a status.
+- **Case:** pentl’ach: a label that copies the Atlas would still say "extinct" (see [UNESCO Atlas](#unesco-atlas-of-the-worlds-languages-in-danger)). And Wancho in Glottolog: label "threatened", from a source that says "Vulnerable (20 percent certain, based on the evidence available)" [Glottolog-wancho]. Two scales, one language; the label does not show the doubt. That source is another scale, ELCat's index, and not UNESCO's.
+- **Readers:** designer: whom to ask, and the word and colour. Developer: store level, scale, source, year. Linguist: one factor of nine. AI agent: never work out a level.
 
 ### Creole
 
@@ -273,7 +279,8 @@ flowchart TD
 - **Kind, part:** an initiative at Stanford University. Outside the system, beside language data. It makes nothing a team installs under its own name; it supports people who do.
 - **Why people pay attention:** it aims "to promote and sustain Digitally Disadvantaged Languages" [Unicode-blog]; it funds and trains practitioners and joined the Unicode Consortium as a supporting member in 2024.
 - **When a team meets it:** a language it needs has no good font, no keyboard or no data, and it asks who is working on that.
-- **Lines:** each project of 2027 works on one part [SILICON-2027]:
+- **Lines:** the writing system says which shapes the font needs and what people have to type > the font shows them in every label > the keyboard layout is outside the design system, and its text fields depend on it > without one, people may read a product and not be able to fill in a form.
+  Each project of 2027 works on one part [SILICON-2027]:
 
   | Project | Part it works on | What could change next |
   | --- | --- | --- |
@@ -299,8 +306,9 @@ The other pages may still say the connection from their own side; see [the READM
 | Haitian Creole: own entry, tag, spelling, dates | [Creole](../../language-terms/linguistics/creole.md) | Lexifier: uses it only for the fallback |
 | What shows when a translation is missing | [Lexifier](../../language-terms/linguistics/lexifier.md) | Creole and Pidgin: link |
 | Choosing a spelling; Nigerian Pidgin | [Pidgin](../../language-terms/linguistics/pidgin.md) | Creole says that Haitian Creole has an official one |
-| More than one first language; the form field | [L1 speakers](../../language-terms/linguistics/l1-speakers.md) | L2: link |
-| Wording of labels; speech recognition for learners | [L2 speakers](../../language-terms/linguistics/l2-speakers.md) | L1: link. [Dialect](../../language-terms/linguistics/dialect.md) has its own speech study, which is separate |
+| Who tests a language on the finished screen, and what to ask them | [L1 speakers (first language)](../../language-terms/linguistics/l1-speakers.md) | Others: "ask people who read the language", with a link where it helps |
+| More than one first language; the form field | [L1 speakers (first language)](../../language-terms/linguistics/l1-speakers.md) | L2: link |
+| Wording of labels; text that people can copy into a translator; speech recognition for learners | [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) | L1: link. [Dialect](../../language-terms/linguistics/dialect.md) has its own speech study, which is separate |
 | Who a number counts | L1 (definition), Ethnologue (numbers in use) | L2: Swahili, one line |
 | Speaking one language and reading another | [Ethnologue](../../language-terms/linguistics/ethnologue.md) (Egypt), L1 (one person) | [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) has the `arz` and `ar` codes: the pages agree with it |
 | Captions are not signing | [Sign language](../../language-terms/linguistics/sign-language.md) | L2: one line |
@@ -308,7 +316,7 @@ The other pages may still say the connection from their own side; see [the READM
 | Users and places | [Ethnologue](../../language-terms/linguistics/ethnologue.md) | ISO 639: one line |
 | Dialect IDs, grammars and dictionaries, family tree | [Glottolog](../../language-terms/linguistics/glottolog.md) | ISO 639, Dialect: one line |
 | What the levels mean; label, colour, filter | [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md) | Atlas, Endangered language: link |
-| An old level that lives on; pentl’ach | [UNESCO Atlas](../../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) | Scale: one line on the word "sleeping" |
+| An old level that lives on; pentl’ach | [UNESCO Atlas](../../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) | Scale: its own side, which word a label shows |
 | Characters, font, keyboard for a name | [Endangered language](../../language-terms/linguistics/endangered-language.md) | SILICON: who makes them |
 
 **In one line each**
@@ -382,13 +390,16 @@ The other pages may still say the connection from their own side; see [the READM
 | Swedish | https://arxiv.org/html/2405.13379v1 (2024) |
 | Turkish-IR | https://arxiv.org/pdf/1405.1740 |
 | UBC | https://magazine.alumni.ubc.ca/2025/arts-humanities/why-it-so-hard-type-indigenous-languages |
+| UAX-14 | https://www.unicode.org/reports/tr14/ |
 | UN-Haiti | https://haiti.un.org/ht |
 | UNDRIP | https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf |
 | Unicode-blog | https://blog.unicode.org/2024/05/silicon-joins-as-supporting-member-of.html |
 | W3C-choose | https://www.w3.org/International/questions/qa-choosing-language-tags |
+| W3C-lang | https://www.w3.org/International/questions/qa-lang-why |
 | WAI-sign | https://www.w3.org/WAI/media/av/sign-languages/ |
 | WALS | https://wals.info/chapter/20 |
 | WCAG-1.2.6, -3.1.5 | https://www.w3.org/WAI/WCAG22/Understanding/sign-language-prerecorded.html, https://www.w3.org/WAI/WCAG22/Understanding/reading-level.html |
+| WFD | [WFD and WASLI statement on avatars, 2018 (PDF)](https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf) |
 | White paper | https://hai.stanford.edu/assets/files/hai-silicon-white-paper-how-can-ai-support-language-digitization.pdf |
 
 ## The runs
