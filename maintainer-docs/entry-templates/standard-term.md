@@ -26,7 +26,7 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 
 - **Why it matters in design systems:** starts with [the template](every-page.md#why-it-matters-in-design-systems). A change here often reaches the typeface, font coverage, line height, text direction, tokens or components. Say what is still needed: a correct font may be necessary and not be enough.
 - **In practice** is about three bullets. Each opens with the action in bold, then the reason. See [every-page.md](every-page.md#guidance). When a bullet describes doing something in a tool, link a page that shows it.
-- **Depth is earned.** Most terms are `core`. Add the two `deep` sections only for a real mistake and for guidance that is worth a paragraph. When you review a `deep` page, check that no section repeats another; if nothing distinct is left, make the page `core` and move what is useful into "Why it matters", as a connection and not as an instruction.
+- **Depth is earned.** Most terms are `core`. Add the two `deep` sections only for a real mistake and for guidance that is worth a paragraph. When you review a `deep` page, check that no section repeats another; if nothing distinct is left, make the page `core` and move what is useful into "Why it matters", as a connection, such as what the team decides and why, and not as a list of instructions.
 
 ## State
 
