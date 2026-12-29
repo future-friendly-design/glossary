@@ -44,7 +44,7 @@ Look at the word `page`. The `a` and the `e` sit on the [baseline](baseline.md).
 
 In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French, the lowercase letters g, j, p, q and y are the most common ones with descenders.<sup>2</sup> In italic styles, the letter f often has one too.<sup>3</sup>
 
-The opposite of a descender is an [ascender](ascender.md), the part of a glyph that reaches higher than short [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) such as x, for example the top of a lowercase b.
+The opposite of a descender is an [ascender](ascender.md), the part of a glyph that reaches higher than short [symbols](../../language-terms/writing-systems-and-scripts/symbol.md), for example the top of a lowercase b beside an x.
 
 Other scripts can have descenders too. A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), descenders can reach much further below the baseline than in Latin.<sup>4</sup> Each [Chinese character](../../language-terms/writing-systems-and-scripts/han-characters.md) is usually designed in a square, and the bottom of that square is usually a little lower than the baseline.<sup>5</sup> So the whole character sits lower, and no part of it is called a descender.<sup>6</sup>
 
@@ -106,7 +106,7 @@ A new language can also use up the space between the lines. In French, a capital
 
 <summary>To name the parts of a glyph: which word is right? (7)</summary>
 
-* [Ascender](ascender.md): the opposite, the part of a glyph that reaches higher than short symbols such as x
+* [Ascender](ascender.md): the opposite, the part of a glyph that reaches higher than short symbols, for example the top of a lowercase b beside an x
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The descent is often called "descender" in a font file, so ask whether somebody means that number or the tail of a letter
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. In a letter such as p, the part below it is the descender
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase p is a character, and its shape in a font has a descender
