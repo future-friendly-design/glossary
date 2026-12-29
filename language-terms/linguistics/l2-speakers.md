@@ -74,7 +74,7 @@ The Home Office team saw some people copy questions from a form into a translati
 
 Keep sentences and paragraphs short too. Longer text also has to be comfortable to read, and the page on readability can help you choose the size, the [line length](../../design-terms/typography/measure.md) and the spacing.
 
-If your product is translated, test the translated words with people who read that language, L2 speakers too, because every word can be correct and the message can still be wrong, as the page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place, shows.
+If your product is translated, test the translated words with people who read that language, L2 speakers too. Every word can be correct and the message can still be wrong. The page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md), which is adapting a product to a language and a place, has an example.
 
 Think about speaking as well as reading. If people can speak to your product instead of typing, test that with L2 speakers, and let people correct the words that come out wrong.
 
