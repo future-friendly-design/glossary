@@ -11,7 +11,7 @@ related:
   - legibility
   - readability
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,9 +54,9 @@ In a design system, typography is a [composite design decision](../design-terms/
 
 Those decisions are made once and then used on every screen, which is why they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design.
 
-But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, to another. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again.
+But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md) to another. A script is a set of symbols used to write one or more languages. One example is the [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again.
 
-Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those components get their line height from a [design token](../design-terms/design-token.md), a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code.
+Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same Latin script with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those components get their line height from a [design token](../design-terms/design-token.md), a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code.
 
 ***
 
@@ -107,7 +107,7 @@ Two languages that share a script can need different values too. A line height t
 * [Language](../language-terms/linguistics/language.md): two languages can need different typography, even when they share a script
 * [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md): a lot of advice about typography is written for Latin letters. Check whether it holds for the script you are adding
 * [Mark](../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks can need more space between lines
-* [Script](../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Its rules decide which typography settings still make sense
+* [Script](../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Its rules decide which typography settings still make sense
 * [Symbol](../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Typography decides how the symbols look, not what they mean
 * [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Go through its parts one by one, and ask which typography setting each part affects
 

@@ -13,7 +13,7 @@ related:
   - tracking
   - typography
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -45,13 +45,13 @@ The word also has a second meaning, used in writing and content work. There, rea
 
 Two success criteria of WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, are about space in text. Some people change the spacing of text themselves, and the standard requires that nothing is lost when they do, up to set values (1.4.12, Level AA).<sup>6</sup> Where a [language](../../language-terms/linguistics/language.md) and its [script](../../language-terms/writing-systems-and-scripts/script.md) do not use one of these settings, only the others count for that text.<sup>7</sup>
 
-At the standard's strictest level, AAA, readers must also be able to get lines of no more than 80 characters, or 40 for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)), with at least space-and-a-half between them (1.4.8).<sup>8</sup> The W3C's explanation counts the space-and-a-half from the default spacing of the font,<sup>9</sup> and it lists a line height between 1.5 and 2 in [CSS](../../programming-terms/css.md), the code that styles web pages, as one way to meet it.<sup>10</sup> The browser can offer these settings, so a website does not have to build them.<sup>11</sup> One thing that your team can do is let the lines get shorter when the window does.<sup>12</sup>
+At the standard's strictest level, AAA, readers must also be able to get lines of no more than 80 characters, or 40 for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)), with at least space-and-a-half between them (1.4.8).<sup>8</sup> The W3C's explanation counts the space-and-a-half from the default spacing of the [font](../../programming-terms/fonts/font.md),<sup>9</sup> and it lists a line height between 1.5 and 2 in [CSS](../../programming-terms/css.md), the code that styles web pages, as one way to meet it.<sup>10</sup> The browser can offer these settings, so a website does not have to build them.<sup>11</sup> One thing that your team can do is let the lines get shorter when the window does.<sup>12</sup>
 
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../design-system.md), readability is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the [components](../component.md) that hold longer text, such as a card or a dialog. It matters because several settings work together, so a change to one of them can make a page tiring to read, even when every [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) is clear. So your team has to decide which size, line height and line length belong together for each kind of text, and check all three when the [typeface](../../programming-terms/fonts/typeface.md) changes or the product adds a language. Then people can read a long page in comfort.
 
-Say your help pages use Open Sans at 16 pixels, and your team changes the typeface to EB Garamond. The lowercase letters are now shorter, and each line holds more characters, although nobody changed a setting. So the team raises the size to 20 pixels. A line then holds about as many characters as before, and the letters are almost as tall. The line height is saved as 1.5 times the font size, so it grows from 24 to 30 pixels, and the page gets longer.<sup>13</sup> One new typeface, and three settings to look at.
+Say your help pages use Open Sans at `1rem` (16px), and your team changes the typeface to EB Garamond. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The lowercase letters are now shorter, and each line holds more characters, although nobody changed a setting. So the team raises the size to `1.25rem` (20px). A line then holds about as many characters as before, and the letters are almost as tall. The line height is saved as 1.5 times the font size, so it grows from 24 to 30 pixels, and the page gets longer.<sup>13</sup> One new typeface, and three settings to look at.
 
 These are the parts to look at:
 
@@ -61,7 +61,7 @@ These are the parts to look at:
 | [Line height](line-height.md) | When lines move closer together, some people find it difficult to track the text.<sup>15</sup> When they move too far apart, they no longer look like a paragraph.<sup>16</sup> |
 | Typeface | At the same font size, one typeface can look much bigger than another.<sup>17</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
 | [Legibility](legibility.md) | Symbols that are hard to tell apart make the whole text harder to read. Better line spacing does not fix that. |
-| Languages and scripts | A new language can bring a new script, which is a set of symbols used for writing. The comfortable length of a line can change with it, and so can the space between lines. Chinese, Japanese and Korean (CJK) characters are about twice as wide as others, so a line holds about half as many.<sup>18</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its consonants and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>19</sup> |
+| Languages and scripts | A new language can bring a new script, which is a set of symbols used to write one or more languages. The comfortable length of a line can change with it, and so can the space between lines. Chinese, Japanese and Korean (CJK) characters are about twice as wide as others, so a line holds about half as many.<sup>18</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its consonants and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>19</sup> |
 | Accessibility | Some people change the spacing of text themselves. So a box that holds text needs room to grow, also when your own spacing is comfortable. |
 | Components and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. Cards and table rows then need room to grow with their text. |
 
@@ -117,13 +117,14 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 <details>
 
-<summary>To add a language: which limits change with the script? (6)</summary>
+<summary>To add a language: which limits change with the script? (7)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a comfortable line holds about half as many
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. A new language may be shown in another font, and the default space between lines comes from the font, so check the line height again
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so set a real paragraph and ask somebody who reads that script if it is comfortable
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): one vowel can carry two marks in Vietnamese, so a line height that is comfortable in English can be too tight
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above and below the other symbols can need more space between lines
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The comfortable number of characters in a line, and the space between lines, can change with it
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The comfortable number of characters in a line, and the space between lines, can change with it
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): needs more space between lines than Latin text, because its consonants and marks reach further
 
 </details>
