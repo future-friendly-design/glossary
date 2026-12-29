@@ -1,10 +1,10 @@
 # 0040. "Why it matters" starts with Sam's template, in her words
 
-**Status:** Accepted, with the parts under "What Claude proposed" still proposed
+**Status:** Accepted, with the parts under "What Claude proposed" and "Added 2026-12-28" still proposed
 **Last updated:** 2026-12-28
 
 > Revision note (2026-12-28): the end of the template below has changed, and Sam's own words in it have not.
-> The opening now says what the team decides; see "Added 2026-12-28" under Implementation notes.
+> The opening now says what the team decides; the current words are in `every-page.md`, and the reason is in "Added 2026-12-28" under Implementation notes.
 
 ### What we learned:
 "Why it matters in design systems" starts with a template, and a writer fills in the blanks:
@@ -81,7 +81,7 @@ About "and the keyboards", offered instead, she said: "the keyboards? What does 
 And about Endangered language: "I still don't know why it matters to a design system from this paragraph ... What are we trying to say here?"
 She then read a new opening for each of the two pages, and was asked if they now say why each page matters.
 She answered: "yes this explaination is much better".
-So she approved those two openings. The general rule and its test are Claude's, drawn from them.
+So she approved those two openings, which go onto the pages in a separate change. The general rule and its test are Claude's, drawn from them.
 
 2026-12-28: [0041](0041-facts-about-the-term-are-in-the-definition.md) adds what this section leaves to the Definition.
 

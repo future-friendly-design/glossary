@@ -94,7 +94,7 @@ Then write:
 **No new fact about the term comes in here.** Sam, 2026-12-28: "That section is about connecting the dots from the topic to the rest of the glossary and other not-yet documented parts of a design system."
 A fact about the term itself, such as that a resource has a free and a paid version, goes in the Definition. This section can then use it ([record 0041](../../adr-decisions/0041-facts-about-the-term-are-in-the-definition.md)).
 
-For example, for tracking (Claude's example; the page has its own words): "If we zoom out to look at a design system, tracking is part of typography, and is related to text styles and scripts. It matters because your team chooses the tracking of a text style, and every label with that style gets it. A little space can make a small label in English easier to read. In Hindi, the symbols of a word are meant to touch, so your team sets the tracking to zero there, and the words stay whole."
+For example, for tracking (Claude's example; the page has its own words): "If we zoom out to look at a design system, tracking is part of typography, and is related to text styles and scripts. It matters because your team chooses the tracking of a text style, and every label with that style gets it. A little space can make a small label in English easier to read. Hindi is written in the Devanagari script, where the symbols of a word are meant to touch, so your team sets the tracking to zero for Hindi, and the words stay whole."
 
 **These pages keep their own openings,** because Sam wrote or approved them: every page in Writing systems & scripts, such as Script, Writing system, Text direction and Symbol, and also Baseline, Line height, Autonym and Phoneme.
 
@@ -123,7 +123,7 @@ For example, for tracking (Claude's example; the page has its own words): "If we
 
 Give a new reader this section alone, without the page's title. The reader:
 
-1. says in their own words why the term matters, and after the opening alone can finish "So my team has to decide ..."
+1. says in their own words why the term matters, and, given only the opening first (with its list, if it has one), can finish "So my team has to decide ..."
 2. then draws the map: the term, its larger system, what it is related to, and what changes what
 
 If the first answer is wrong or vague, write the section again, even when every fact in it is right.
