@@ -135,13 +135,13 @@ The third is to help test the translation before the product goes out. Show the 
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Localization (l10n)</summary>
+<summary>Backlinks: 15 pages that link to Localization (l10n)</summary>
 
 **Internationalization & localization terms (4):** [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Pseudolocalization](pseudolocalization.md)
 
 **Writing systems & script terms (1):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
 
-**Language & linguistic terms (8):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [L1 speakers (first language)](../../language-terms/linguistics/l1-speakers.md) · [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
+**Language & linguistic terms (9):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [L1 speakers (first language)](../../language-terms/linguistics/l1-speakers.md) · [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
 
