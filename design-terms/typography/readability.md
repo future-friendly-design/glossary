@@ -41,14 +41,16 @@ A block of text is a paragraph or more, which means several lines that follow on
 
 Readability is a different question from [legibility](legibility.md), which is how easily a reader can see and recognise [characters](../../programming-terms/text-in-software/character.md), and tell one from another. Text that is hard to make out is also harder to read. But every character in a paragraph can be clear, and the paragraph can still be tiring to read.
 
-Readability also depends on the person and on the words, and typography decides how the block is set. These are four things that a designer can change:
+Readability also depends on the person, on the words, and on how the block is set. A designer can change four things:
 
 * **The size of the type.**<sup>4</sup>
 * **The length of each line,** called the [measure](measure.md).<sup>5</sup>
-* **The space between the lines,** set with [line height](line-height.md). Its older name is [leading](leading.md).
+* **The space between the lines,** set with [line height](line-height.md). [Leading](leading.md) is an older word for it.
 * **The space between the characters,** called [letter spacing](letter-spacing.md). Changing it evenly is called [tracking](tracking.md). In a paragraph, start with the spacing that the [font](../../programming-terms/fonts/font.md) already has.
 
-Some people change the spacing of text themselves. WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, has two requirements about this, called success criteria. When people add space, up to the values in the standard, nothing may be lost (1.4.12, Level AA).<sup>6</sup> At the strictest level, AAA, people must also be able to get shorter lines, with more space between them (1.4.8).<sup>7</sup> The numbers come later on this page.
+The pages Line height and Measure have numbers to start with.
+
+Some people change the spacing of text themselves. WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, has many requirements, called success criteria. Two are about space in text. When a reader adds space, up to the values in the standard, the page must still show everything and still work (1.4.12, Level AA).<sup>6</sup> At the strictest level, AAA, there must be a way for the reader to get shorter lines, with more space between them (1.4.8).<sup>7</sup>
 
 The word also has a second meaning, used in writing and content work. There, readability is a measure of how complex the words and sentences are, and it is usually reported as a reading level.<sup>8</sup> Formulas such as Flesch-Kincaid give the score.<sup>9</sup> That meaning is about the wording. This entry is about how the text is set.
 
@@ -67,8 +69,8 @@ These are the parts to look at:
 | Typeface | At the same font size, one typeface can look much bigger than another.<sup>12</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
 | [Legibility](legibility.md) | Symbols that are hard to tell apart make the whole text harder to read. Better line spacing does not fix that. |
 | Languages and scripts | A new language can bring a new [script](../../language-terms/writing-systems-and-scripts/script.md), which is a set of symbols used to write one or more languages. The comfortable length of a line can change with it, and so can the space between lines. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>13</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its consonants and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>14</sup> |
-| Accessibility | Some people change the spacing of text themselves. So a box that holds text needs room to grow, also when your own spacing is comfortable. |
-| Components and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. Cards and table rows then need room to grow with their text. |
+| Accessibility | A box that holds text needs room to grow, because a reader can add space. |
+| Components and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. |
 
 ### Do and don't
 
@@ -85,7 +87,7 @@ These are the parts to look at:
 
 So a page can use comfortable spacing and still fail, because text inside a box that cannot grow can be cut off when a reader adds space. If the reader then has no way to see that text, it is a failure.<sup>18</sup> The numbers describe what a reader may need. Your layout has to survive them.
 
-For 1.4.8, a reader must be able to get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean, with at least space-and-a-half between them, counted from the default spacing of the font.<sup>19</sup> So 80 is an upper limit, and not a goal. A line height between 1.5 and 2 in [CSS](../../programming-terms/css.md), the code that styles web pages, is one way to meet the line spacing.<sup>20</sup> The browser can offer these settings, so a website does not have to build them.<sup>21</sup> Your team can let the lines get shorter when the window does.<sup>22</sup>
+For 1.4.8, a reader must be able to get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean, with at least space-and-a-half between them, counted from the default spacing of the font.<sup>19</sup> So 80 is an upper limit, and not a goal. If your line height in [CSS](../../programming-terms/css.md), the code that styles web pages, is between 1.5 and 2, that covers the line spacing, but not the rest of 1.4.8.<sup>20</sup> The browser can offer these settings, so your team does not have to build them.<sup>21</sup> But do not give the text a fixed width, so the lines get shorter in a narrower window.<sup>22</sup>
 
 ***
 
