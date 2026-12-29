@@ -69,8 +69,8 @@ Your team can find this before the customer does. Somebody compares the characte
 Now your team can choose between three things:
 
 * **Change to a font that covers Vietnamese.** The name is then in one font, and the look of the whole product changes.
-* **Use a second font only in the places that show names.** The name is then in one font, and it looks different from the text around it.
-* **Keep Poppins, and put a second font after it in the list of fonts.** This changes the least. But the browser takes only the missing letters from the second font,<sup>18</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice it less.
+* **Use a second font, one that covers Vietnamese, only in the places that show names.** The name is then in one font, and it looks different from the text around it.
+* **Keep Poppins, and put a second font that covers Vietnamese after it in the list of fonts.** This changes the least. But the browser takes only the missing letters from the second font,<sup>18</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice it less.
 
 With each of them, check the [line height](../../design-terms/typography/line-height.md) too, because an ễ has two marks above the letter and needs more room.
 
@@ -80,7 +80,7 @@ With each of them, check the [line height](../../design-terms/typography/line-he
 
 ### In practice
 
-* **Make the list first, then choose the fonts.** List the languages your product shows, and the ones people use for names, addresses and messages. For each one, start from its main list in CLDR, and add the capitals, digits and punctuation, because it leaves out nearly all of them.<sup>21</sup> Nobody can list every name in advance, so choose a font for each script on purpose, and ask a developer to load it, so that the device does not have to choose. Japanese, Korean, Simplified Chinese and Traditional Chinese need a font each, because they share characters that their readers expect to look different.<sup>22</sup> The [Noto fonts](noto-fonts.md) are a free collection built to fill these gaps.
+* **Make the list first, then choose the fonts.** List the languages your product shows, and the ones people use for names, addresses and messages. For each one, start from its main list in CLDR, and add the capitals, digits and punctuation, because it leaves out nearly all of them.<sup>21</sup> Nobody can list every name in advance, so choose a font for each script on purpose, and ask a developer to load it, so that the device does not have to choose. Japanese, Korean, Simplified Chinese and Traditional Chinese ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) need a font each, because they share characters that their readers expect to look different.<sup>22</sup> The [Noto fonts](noto-fonts.md) are a free collection built to fill these gaps.
 * **Test with a real word and a real reader.** A grid of single characters tests only the shapes. Type several real words in each language, in each tool your text passes through, and ask someone who reads it whether they look right. That checks the shapes, the instructions and the software together. A font can also list a character and draw it with the shape of another one. In our test on a Mac, the font Menlo drew [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) capitals with the shapes of the small letters, so nothing looked missing (December 2026).
 * **Find the cause before you change the font.** When every character is there and the word is still wrong, the cause can be the font, the software, or extra [letter spacing](../../design-terms/typography/letter-spacing.md) that pulls connected symbols apart.<sup>23</sup> The page on [shaping engines](../text-shaping-and-layout/shaping-engine.md) shows how to find out which.
 * **Check each [weight](font-weight.md) and style.** Bold and italic are usually separate font files, and they can cover less than the regular one. A family that mixes scripts will sometimes leave a script such as Arabic out of its italic.<sup>24</sup> The Arial on our Mac does this (December 2026).
@@ -116,8 +116,9 @@ With each of them, check the [line height](../../design-terms/typography/line-he
 
 <details>
 
-<summary>To find out why text looks wrong: is a shape missing, or an instruction? (6)</summary>
+<summary>To find out why text looks wrong: is a shape missing, or an instruction? (7)</summary>
 
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea, which share many characters. A font can cover a character and show the shape that readers of another language expect, so choose a font made for the language
 * [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. A word in another style is a sign that yours does not cover it
 * [Glyph](glyph.md): the shape a font holds for a character. When a font has no glyph for a character, no setting can add it
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): the space added between all the characters. Set it to zero before you blame the font, because in some tools extra space pulls connected symbols apart

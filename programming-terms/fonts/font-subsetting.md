@@ -54,7 +54,7 @@ No error message appears when a cut takes away too much. These are the things th
 | What can be lost | What a reader then sees |
 | --- | --- |
 | Characters that nobody put on the list | Those characters in another font, called a [fallback font](fallback-font.md),<sup>8</sup> or as empty boxes, called [tofu](tofu.md), when the device has no font for them |
-| Characters that nobody sees, such as the joiner, which tells software to join two [symbols](../../language-terms/writing-systems-and-scripts/symbol.md). They are easy to leave off the list | Symbols that should be joined and are not. When we left the joiner out of a cut, the Sinhala word ශ්‍රී ("Sri") lost its joined form<sup>9</sup> |
+| Characters that nobody sees, such as the joiner, which tells software how two [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) join. They are easy to leave off the list | Symbols that should be joined and are not. When we left the joiner out of a cut, the Sinhala word ශ්‍රී ("Sri", as in Sri Lanka) lost its joined form<sup>9</sup> |
 | The instructions a [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, needs. A subsetting tool has settings for which ones are kept<sup>10</sup> | Every character, and still a wrong word. In [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the letters kāf ك, tāʾ ت and bāʾ ب connect in the word كتب. When we cut the instructions out of three fonts, the letters stood apart<sup>11</sup> |
 | Extra designs, such as [small caps](../../design-terms/typography/small-caps.md) and digits of equal width, one of the [figure styles](../../design-terms/typography/figure-styles.md). One widely used tool removes both unless somebody asks for them<sup>12</sup> | Ordinary digits, and small caps that the browser usually makes by shrinking capitals |
 | The drawing of the empty box itself. The same tool removes it unless somebody asks for it<sup>13</sup> | In Chrome, there can be an empty space for a character that no font on the device has<sup>14</sup> |
@@ -73,7 +73,7 @@ So the designer and the developer write the list together, before the cut. They 
 
 Ask these questions before the smaller font goes out:
 
-* **Were the instructions for each script kept?** Ask someone who reads the script to check real words, shown in the smaller file.
+* **Were the instructions kept for every other script too?** Do the same check as for Arabic, with someone who reads the script.
 * **What happens to a character outside the subset?** Choose a fallback font for each script, on purpose, and one each for Japanese, Korean, Simplified Chinese and Traditional Chinese.
 * **Is it tested again when the release process changes?** A subset is made by a setting, and a setting can change without anyone looking at the text.
 
