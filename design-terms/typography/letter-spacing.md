@@ -19,7 +19,7 @@ related:
   - kerning
   - typography
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,7 +48,7 @@ In [typography](../../terms/typography.md), letter spacing is another name for [
 
 It is the name of the setting in Figma<sup>2</sup> and in [CSS](../../programming-terms/css.md), the code that styles web pages.<sup>3</sup> Some typographers use it as well. Butterick's Practical Typography, a style guide, writes it as one word, "letterspacing", and gives tracking as another name for it.<sup>4</sup>
 
-This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used for writing, where space between symbols can break the words. This page is about the numbers, because the two names often come with different units:
+This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the [scripts](../../language-terms/writing-systems-and-scripts/script.md) in which added space can break the words. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This page is about the numbers, because the two names often come with different units:
 
 | Where you meet it | How the same value is written |
 | --- | --- |
@@ -56,7 +56,7 @@ This glossary uses tracking as the main entry. See [Tracking](tracking.md) for w
 | `letter-spacing` in CSS, counted in em, which is equal to the font size<sup>6</sup> | `0.05em` |
 | Letter spacing in Figma, as a percentage<sup>7</sup> of the font size<sup>8</sup> | `5%` |
 
-A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>9</sup> So 50 becomes `0.05em`, and that is 0.8 pixels on 16 pixel text and 1.6 pixels on 32 pixel text. In most scripts, a positive value moves the characters apart, and a negative value moves them closer together.<sup>10</sup> In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters connect, and Chrome and Firefox added no space in our test of eleven fonts, and took none away.<sup>11</sup> Zero adds nothing.<sup>12</sup>
+A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>9</sup> So 50 becomes `0.05em`. On text of `1rem` (16px) that is 0.8 pixels, and on text of `2rem` (32px) it is 1.6 pixels. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. In most scripts, a positive value moves the [characters](../../programming-terms/text-in-software/character.md) apart, and a negative value moves them closer together.<sup>10</sup> In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters connect, and Chrome and Firefox added no space in our test of eleven [fonts](../../programming-terms/fonts/font.md), and took none away.<sup>11</sup> Zero adds nothing.<sup>12</sup>
 
 A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>13</sup> So check how each tool reads a [design token](../design-token.md) for letter spacing before you rely on it. In Figma, type the percentage into the [text style](../design-systems/text-style.md) instead.
 
@@ -75,11 +75,14 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <details>
 
-<summary>To choose a value: how much space, and in which script? (5)</summary>
+<summary>To choose a value: how much space, and in which script? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most letters in a word connect. Keep the value at zero, because some software may pull them apart
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Letter spacing changes the space between characters, and in some scripts they are meant to touch
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Some fonts look crowded at small sizes, so look at the letter spacing again when the font changes
 * [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. In Figma, the Letter spacing field changes only that pair when the cursor is between two characters
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. One value does not suit them all, so choose it again when a new language brings another script
+* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A value that suits English can break the words of a language in another script, so decide it for each language
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. One value does not suit them all, so choose it again when a new language brings another script
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts the symbols of a word are meant to touch, so keep the value at zero there
 * [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have symbols that must not be pulled apart
 

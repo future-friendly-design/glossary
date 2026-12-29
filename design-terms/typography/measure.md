@@ -10,7 +10,7 @@ depth: deep
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
 related: [line-height, typography]
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors: [sam-gordashko]
 further_reading:
   - title: "Line length (Butterick's Practical Typography)"
@@ -31,7 +31,7 @@ In [typography](../../terms/typography.md), measure is the length of a line of t
 
 "Line length" is the everyday name for the same thing, the distance from one edge of a block of text to the other.<sup>2</sup> It is counted in characters because a width in centimetres or pixels holds more characters when the type is small and fewer when it is large.<sup>3</sup> Measure works together with [line height](line-height.md), which is how much space each line takes up, because longer lines usually need more space between them.<sup>4</sup>
 
-How many characters suit a line changes with the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many as in other scripts.<sup>5</sup> In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) and some vowel [marks](../../language-terms/writing-systems-and-scripts/mark.md) sit above the consonants.<sup>6</sup> Software can count each one as a character, but the line gets no longer. In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column.
+How many characters suit a line changes with the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a good line holds about half as many as in other scripts.<sup>5</sup> In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) and some vowel [marks](../../language-terms/writing-systems-and-scripts/mark.md) sit above the consonants.<sup>6</sup> Software can count each one as a character, but the line gets no longer. In [vertical text](../../terms/vertical-text.md), a line runs from top to bottom, so the measure is the height of a column.
 
 These are some numbers that people quote. The first four are for the team that sets the text. The last one is a width that a reader must be able to get:
 
@@ -51,7 +51,7 @@ Picture an article on a wide screen, with text that runs from one edge to the ot
 
 A new typeface can fit more characters in each line, even when the column stays the same width. We set the same English text in the same column twice, at the same font size. In Open Sans, a line held about 79 characters on average. In EB Garamond, it held about 92,<sup>16</sup> which is more than any number in the table above. Chrome 159 and Firefox 162 gave the same numbers (December 2026). So check the width again when the typeface changes.
 
-When you add a [language](../../language-terms/linguistics/language.md) in another script, look for the number of characters that suits it, and set a width of its own. When the measure changes, look at the line height next.
+When you add a language in another script, look for the number of characters that suits it, and set a width of its own. When the measure changes, look at the line height next.
 
 ### Example
 
@@ -59,7 +59,7 @@ Here is a sentence of 78 characters, counting spaces.
 
 > Large text that's as dependable as your morning coffee, balanced and readable.
 
-Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. A sentence of a known length works as a ruler. Set it in the font and the size you use, because another font makes the same sentence wider or narrower.
+Set a paragraph of body text so that this sentence just fits on one line, and the measure is about 78 characters. A sentence of a known length works as a ruler. Set it in the [font](../../programming-terms/fonts/font.md) and the size you use, because another font makes the same sentence wider or narrower.
 
 ### Do and don't
 
@@ -71,7 +71,7 @@ Set a paragraph of body text so that this sentence just fits on one line, and th
 
 ### Common mistake
 
-**Reading `ch` as "characters".** In [CSS](../../programming-terms/css.md), the code that styles web pages, `1ch` is the width of the zero in the [font](../../programming-terms/fonts/font.md) being used.<sup>18</sup> In most fonts, most Latin letters in a sentence are narrower than that, so a box of `66ch` has room for more than 66 characters.<sup>19</sup> In our test in December 2026, in Chrome 159 and Firefox 162, it had room for about 80 to 100 characters of English, in ten fonts.<sup>20</sup> In a monospaced font, where every Latin character has the same width, the box has room for 66.<sup>21</sup>
+**Reading `ch` as "characters".** In [CSS](../../programming-terms/css.md), the code that styles web pages, `1ch` is the width of the zero in the font being used.<sup>18</sup> In most fonts, most Latin letters in a sentence are narrower than that, so a box of `66ch` has room for more than 66 characters.<sup>19</sup> In our test in December 2026, in Chrome 159 and Firefox 162, it had room for about 80 to 100 characters of English, in ten fonts.<sup>20</sup> In a monospaced font, where every Latin character has the same width, the box has room for 66.<sup>21</sup>
 
 Chinese, Japanese and Korean text is different, because its characters are usually about as wide as each other. The CSS unit `ic` stands for the typical width of one of them.<sup>22</sup>
 
@@ -121,7 +121,7 @@ Chinese, Japanese and Korean text is different, because its characters are usual
 * [Component](../component.md): a card or a dialog limits how wide its text can get. The same width holds more or fewer characters after a change of typeface or script
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, and then the comfortable number of characters in a line may be a different one
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the range of 45 to 90 characters is for Latin letters, so do not use it for every script
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Set a maximum measure for each script, and check it with real text
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Set a maximum measure for each script, and check it with real text
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some vowel marks sit above the consonants, so a line can hold more characters than its length suggests
 * [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower symbols, so the same column holds a different number of characters
 * [Vertical text](../../terms/vertical-text.md): each line runs from top to bottom, so the measure is the height of a column and not its width

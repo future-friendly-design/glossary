@@ -14,7 +14,7 @@ related:
   - baseline
   - typography
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -51,15 +51,15 @@ The same spelling has another meaning in [components](../component.md), where it
 
 If we zoom out to look at a [design system](../design-system.md), leading is part of typography, and is related to [line height](line-height.md) and to [handoff](../design-systems/handoff.md), when a design goes to the people who build it. It matters because people use this one word for two measurements, so the same number can give two different line heights. So your team has to decide which of the two a number means, and save it under one name, line height. Then the text on the website has the same space between its lines as in the design.
 
-A brand guideline may say "16 point type with 24 point leading". For a print designer today, that is usually the whole step, from one baseline to the next. Say the font sets aside 19 points for its symbols. Somebody who reads the 24 as extra space in the CSS meaning adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
+A brand guideline may say "16 point type with 24 point leading". For a print designer today, that is usually the whole step, from one baseline to the next. Say the [font](../../programming-terms/fonts/font.md) sets aside 19 points for its symbols. Somebody who reads the 24 as extra space in the CSS meaning adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
 
 So when a number arrives with the word leading, first ask which of the two measurements it is. If it is only the extra space, ask what it is added to. In print, that is the type size, so 16 point type with 4 points of extra space has a line height of 20 points.<sup>9</sup> In the CSS meaning, that is the height that the font sets aside at that text size, which is its [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) together. Save the result as line height. Check the value again when you add a [language](../../language-terms/linguistics/language.md) or change the [typeface](../../programming-terms/fonts/typeface.md).
 
 ### Example
 
-The guideline uses points, and a screen uses pixels. The ratio is the same in both: 24 divided by 16 is 1.5. So save `150%` in the Figma [text style](../design-systems/text-style.md), and `1.5` in the code and the [design token](../design-token.md), a named design decision that tools and code share. For 16px text, the line height is then 24px.
+The guideline uses points, and a screen uses pixels. The ratio is the same in both: 24 divided by 16 is 1.5. So save `150%` in the Figma [text style](../design-systems/text-style.md), and `1.5` in the code and the [design token](../design-token.md), a named design decision that tools and code share. Say the text is `1rem` (16px). A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The line height is then 24px.
 
-Now suppose the [font](../../programming-terms/fonts/font.md) sets aside 19px for its symbols. In the first meaning of the word, the leading is 24px. As extra space in print, it is 8px. In the CSS meaning it is 5px, with 2.5px placed above those 19px and 2.5px below.<sup>10</sup>
+Now suppose the font sets aside 19px for its symbols. In the first meaning of the word, the leading is 24px. As extra space in print, it is 8px. In the CSS meaning it is 5px, with 2.5px placed above those 19px and 2.5px below.<sup>10</sup>
 
 ***
 
