@@ -74,10 +74,10 @@ Say your team designs with Open Sans. To make the pages load faster, a developer
 
 So the designer and the developer decide together, before the cut, which characters stay. They start from the languages that the product supports and from people's names, and not from the words on the page today. [CLDR](../internationalization-and-localization/cldr.md), a free collection of data about languages, gives the team a start, and not a complete list:
 
-1. **Copy two lists for each language.** On the page for [Turkish](https://www.unicode.org/cldr/charts/49/summary/tr.html), for example, the lists are called "Main Letters" and "Others: auxiliary", in the column "Native". The second list holds characters that are used less often, such as the â in the name Kâmil, and the characters that nobody sees, if the language needs them.
+1. **Copy two lists for each language.** On the page for [Turkish](https://www.unicode.org/cldr/charts/49/summary/tr.html), for example, the lists are called "Main Letters" and "Others: auxiliary", in the column "Native". The second list holds characters that are used less often, such as the â in the name Kâmil, and the characters that nobody sees, if the language needs them. The page shows an unseen character as a code, such as `\u200D` for the joiner, so a developer turns each code into its character.
 2. **Add capitals, digits and punctuation.** Both lists leave out nearly all of them.<sup>19</sup>
 
-For Chinese and Japanese, keep every character of the font, and cut it into slices. A page then downloads only the slices that it needs. The two lists are too short for names: Japan has a table of 864 characters for use in names, and 821 of them, such as 翔, are on neither list.<sup>20</sup>
+For Chinese and Japanese on a website, keep every character of the font, and cut it into slices. A page then downloads only the slices that it needs. The two lists are too short for names: Japan has a table of 864 characters for use in names, and 821 of them, such as 翔, are on neither list.<sup>20</sup>
 
 If the product also has a font for Arabic, the developer keeps all of its instructions. Then somebody who reads Arabic checks several words in the new file, because one word can look right when others are wrong.<sup>21</sup>
 
