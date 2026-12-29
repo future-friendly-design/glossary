@@ -34,36 +34,29 @@ tags:
 
 In [typography](../../terms/typography.md), legibility is how easily a reader can see and recognise characters, and tell one from another.<sup>1</sup>
 
-A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter or a digit. Legibility is a question about shapes, seen up close. Can a lowercase "l" be mistaken for a capital "I" or the digit "1"? Can a capital "O" pass for a zero? The answer starts with the [typeface](../../programming-terms/fonts/typeface.md), which is the design that a set of letters and other [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) shares, and with the [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) file holds for each character. It also depends on how the text is shown. Tiny text is harder to make out,<sup>2</sup> and so is text that does not stand out from its background.<sup>3</sup> So are characters that stand too close together.<sup>4</sup> With too little [letter spacing](letter-spacing.md), an r and an n can look like an m in some fonts.<sup>5</sup>
-
-Legibility is a different question from [readability](readability.md), which is how comfortably a reader can move through a whole block of text. A typeface can keep every character distinct. A paragraph can still be tiring to read, because [line length](measure.md) and [line height](line-height.md) are separate decisions.
+A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter or a digit. Can a lowercase "l" be mistaken for a capital "I" or the digit "1"? Can a capital "O" pass for a zero? The answer starts with the [typeface](../../programming-terms/fonts/typeface.md), which is the design that a set of letters and other [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) shares, and with the [glyphs](../../programming-terms/fonts/glyph.md), the shapes a [font](../../programming-terms/fonts/font.md) file holds for each character. It also depends on how the text is shown. Tiny text is harder to make out,<sup>2</sup> and so is text that does not stand out from its background.<sup>3</sup> [Accessibility](../design-systems/accessibility.md) says how much contrast text needs. Characters that stand too close together are harder to make out too.<sup>4</sup> With too little [letter spacing](letter-spacing.md), an r and an n can look like an m in some fonts.<sup>5</sup>
 
 Typefaces with unusual shapes, such as ones that imitate handwriting, are usually less legible.<sup>6</sup> At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>7</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>8</sup> A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md).
 
-In a study of Latin letters on screens, a bolder [weight](../../programming-terms/fonts/font-weight.md) helped people to make out small text only at the thinnest stroke width in the test.<sup>9</sup>
+If the strokes of a small label are very thin, try a bolder [weight](../../programming-terms/fonts/font-weight.md). In a study of Latin letters on screens, bold helped only with the thinnest strokes.<sup>9</sup>
 
-A font can hold a second shape for the same character. Some fonts have a second zero with a diagonal stroke, which is easier to tell from a capital O.<sup>10</sup> In Open Sans, the normal capital I is a plain line, like the lowercase l, and a second one has short bars at both ends. Roboto has no second I or l.<sup>11</sup> An [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, swaps the second shape in. In [CSS](../../programming-terms/css.md), the code that styles web pages, `font-variant-numeric: slashed-zero` does this for the zero.<sup>12</sup>
+A font can hold a second shape for the same character. Some fonts have a second zero with a diagonal stroke, which is easier to tell from a capital O.<sup>10</sup> In Open Sans, the normal capital I is a plain line, like the lowercase l, and a second capital I has short bars at both ends. Roboto has no second I or l.<sup>11</sup> An [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, swaps the second shape in. In [CSS](../../programming-terms/css.md), the code that styles web pages, `font-variant-numeric: slashed-zero` does this for the zero.<sup>12</sup>
 
-The second shape is not always clearer. In Red Hat Mono, the normal zero has a line and the second one has none.<sup>13</sup> A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the second shapes. The copies that we tested from Google Fonts, a service that hosts fonts, had none for I, l, 1 or 0.<sup>14</sup>
+The second shape can also be less clear. In Raleway, the normal l has a small tail, and the second l is a plain line, like the capital I.<sup>13</sup> In Red Hat Mono, only the normal zero has a line.<sup>14</sup> A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the second shapes.<sup>15</sup>
+
+Legibility is a different question from [readability](readability.md), which is how comfortably a reader can move through a whole block of text. When every character is clear, a paragraph can still be tiring to read, because [line length](measure.md) and [line height](line-height.md) are separate decisions.
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), legibility is part of typography, and is related to your typefaces and to the [components](../component.md) that hold functional text, such as buttons and form fields. It matters because a typeface that suits a large heading can make two characters look alike in a small label. So your team has to decide which typeface each kind of text gets, and test it at the smallest size that the text will have. Then people can read a password or a booking reference, and copy it without a mistake.
+If we zoom out to look at a [design system](../design-system.md), legibility is part of typography, and is related to your typefaces and to the [components](../component.md) that hold functional text, such as buttons and form fields. It matters because a typeface that suits a large heading can make two characters look alike in a small label. So your team has to decide which typeface each kind of text gets, and test it at the smallest size that the text will have. Then people can read a password or a booking reference, and type it somewhere else without a mistake.
 
 Think of the last time you copied a parcel number from a screen and had to guess whether one shape was a letter or a digit. That is a legibility problem.
 
 Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a typeface that looks like handwriting, called a [script typeface](script-typeface.md), the design system needs a second typeface for its labels and form fields.
+So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a [typeface that looks like handwriting](script-typeface.md), the design system needs a second typeface for its labels and form fields.
 
-Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Or l and I look alike in your labels. Try this, in this order:
-
-1. **Look at the normal shapes first.** The zero may already have a line, and the I and the l may already look different.
-2. **Look for a second shape in the same font.** In Figma, a designer opens the Details tab of the Type menu.<sup>15</sup> A second I or l is often in a stylistic set, a group of other shapes. A set can change more letters, so look at whole words.
-3. **Ask a developer to turn the second shape on.** Then look at the finished page, in each of your languages, and not only at the design file. If nothing changed, the website may use a smaller copy of the font that has lost that shape. The developer can load a copy that still has it.
-4. **If the font has no clearer shape, choose another typeface for these labels.**
-
-When the font changes, start again at step 1.
+Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Then your team chooses between the shapes in the font too. The steps are under "When two characters look alike".
 
 ### Examples
 
@@ -77,15 +70,27 @@ turn tum
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 
-In the last line, the "rn" in "turn" sits beside the "m" in "tum", a word that is there only for its m.
+In the second line, `esa` and `eco` show whether small round letters still look different. In the last line, compare the "rn" in "turn" with the "m" in "tum". The groups do not have to be real words.
 
-If r and n look like an m, a little more letter spacing can keep them apart. If l, I and 1 look alike, more space cannot help, because their shapes stay the same. Go through the four steps above.
+Test real names too, such as Illia and Nguyễn. The font Poppins has no ễ, so a browser takes it from another font. [Font coverage](../../programming-terms/fonts/font-coverage.md) says what to do then.
 
-Test real names too, such as Illia and Nguyễn. The font Poppins has no ễ, so a browser takes that letter from another font. [Font coverage](../../programming-terms/fonts/font-coverage.md) says what to do then.
+Other scripts have other shapes that are easy to confuse. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>16</sup> Beh ب has a single dot below the shared shape. Teh ت has two dots above it,<sup>17</sup> so the dots must stay clear when the text is small.
 
-Other scripts have other shapes that are easy to confuse. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>16</sup> The letter beh ب has a single dot below the shared shape. The letter teh ت has two dots above it,<sup>17</sup> so the dots must stay clear when the text is small.
+Write a test string for each script in your product, with somebody who reads it.
 
-A string in Latin letters does not test any other script in your product. So write a test string for each script, with somebody who reads it.
+#### When two characters look alike
+
+**If r and n look like an m,** a little more letter spacing can keep them apart. It can break words whose symbols connect, as in Arabic and Hindi, so do not add it there.
+
+**If I, l and 1 look alike, or O and 0,** more space cannot help. Take these steps:
+
+1. **Look at the normal shapes first, at your smallest size.** If they are easy to tell apart, stop here. In Raleway, for example, the second shape of the l is less clear.
+2. **Look for a second shape in the same font.** In Figma, a designer opens the Details tab of the Type menu.<sup>18</sup> A second I or l is often in a stylistic set, a group of other shapes. The set may also change letters that you want to keep, so look at whole words.
+3. **Ask a developer to turn the second shape on.** For the I in Open Sans, the CSS is `font-feature-settings: "ss01"`. Other fonts can have another number. Look at the finished product, in each of your languages. If the characters are easy to tell apart, you are done.
+4. **If nothing changed, check the font file.** Google Fonts, a service that hosts fonts, leaves second shapes out of the copies it sends to websites, and keeps them in the files that you download.<sup>19</sup> So a developer loads the downloaded file, and no longer the copy from Google Fonts.<sup>20</sup>
+5. **If the font has no clearer shape, choose another typeface for these labels.**
+
+When the font changes, start again.
 
 ***
 
@@ -97,8 +102,9 @@ A string in Latin letters does not test any other script in your product. So wri
 
 <details>
 
-<summary>To choose a typeface: is it clear enough for what people have to read? (7)</summary>
+<summary>To choose a typeface: is it clear enough for what people have to read? (8)</summary>
 
+* [Accessibility](../design-systems/accessibility.md): whether people with disabilities can use what you make. Even a clear typeface is hard to read when the text has too little contrast with its background
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand picks a typeface that looks like handwriting, labels and form fields need a second one
 * [Component](../component.md): a reusable part of an interface, such as a button or a form field. Its text is often small, so test the typeface at that size
 * [Design system](../design-system.md): may need one typeface for headings and a clearer one for buttons, form fields and other functional text
@@ -175,10 +181,13 @@ A string in Latin letters does not test any other script in your product. So wri
 8. "For bicameral scripts such as Latin or Cyrillic that distinguish between upper and lowercase letters, the relative height of lowercase letters compared to their uppercase counterparts is a determining factor of legibility" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop)
 9. "Increased stroke width (bold) improved threshold legibility but only at the thinnest width tested" - Text legibility and the letter superiority effect, by Sheedy, Subbaram, Zimmerman and Hayes, Human Factors, 2005, summary [https://doi.org/10.1518/001872005775570998](https://doi.org/10.1518/001872005775570998)
 10. 'zero': "Some fonts contain both a default form of zero, and an alternative form which uses a diagonal slash through the counter. Especially in condensed designs, it can be difficult to distinguish between 0 and O (zero and capital O)" - Registered features, u-z, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz)
-11. Our own test, December 2026: I, l and 1 in the full files of 19 fonts from the [Google Fonts repository](https://github.com/google/fonts), in Chrome 159 and Firefox 162 on a Mac, with `font-feature-settings`. The normal I and l were both plain lines in Inter, Figtree, Montserrat, Open Sans, DM Sans, Lato, Poppins and Roboto. A stylistic set made them different in the first four, such as `"ss01"` in Open Sans. The last four have no second I or l. In Noto Sans, Nunito Sans, Public Sans, Raleway and Work Sans it was the other way round: the normal I and l were different, and a set made them alike. Some sets leave letters out, such as the Polish ł in Raleway and the Ukrainian І in Montserrat
+11. Our own test, December 2026: I, l and 1 in the full files of 19 fonts from the [Google Fonts repository](https://github.com/google/fonts), in Chrome 159 and Firefox 162 on a Mac, with `font-feature-settings`. The normal I and l were both plain lines in Inter, Figtree, Montserrat, Open Sans, DM Sans, Lato, Poppins and Roboto. A stylistic set made them different in the first four, such as `"ss01"` in Open Sans. The last four have no second I or l. Some sets leave letters out, such as the Polish ł in Raleway and the Ukrainian І in Montserrat
 12. "slashed-zero Enables display of slashed zeros (OpenType feature: zero)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop)
-13. Our own test, December 2026: the digit 0 with and without `font-variant-numeric: slashed-zero`, in Chrome 159 and Firefox 162 on a Mac. With the full files from the [Google Fonts repository](https://github.com/google/fonts), a line appeared in Inter, Source Sans 3, Source Code Pro, JetBrains Mono, IBM Plex Mono and Open Sans, the line went away in Red Hat Mono, and it became a dot in Fira Code. Nothing changed in Roboto Mono, DM Mono and Space Mono. With the copies that the Google Fonts service sent, nothing changed in any of the eleven
-14. Our own test, December 2026: the copies of the same 19 fonts that the Google Fonts service sent to Chrome for English text. None of the files held a second I, l, 1 or zero, and in Chrome 159 and Firefox 162 on a Mac nothing changed when we asked for one
-15. "Click to open the Type menu and select the Details tab" - Use OpenType features, Figma Learn [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
+13. Our own test, December 2026: the same 19 full files, in the same browsers. In Noto Sans, Nunito Sans, Public Sans, Raleway and Work Sans, the normal I and l were different, and a stylistic set made them alike, such as `"ss05"` in Raleway
+14. Our own test, December 2026: the digit 0 with and without `font-variant-numeric: slashed-zero`, in Chrome 159 and Firefox 162 on a Mac. With the full files from the [Google Fonts repository](https://github.com/google/fonts), a line appeared in Inter, Source Sans 3, Source Code Pro, JetBrains Mono, IBM Plex Mono and Open Sans, the line went away in Red Hat Mono, and it became a dot in Fira Code. Nothing changed in Roboto Mono, DM Mono and Space Mono. With the copies that the Google Fonts service sent, nothing changed in any of the eleven
+15. Our own test, December 2026: the copies of the same 19 fonts that the Google Fonts service sent to Chrome for English text. None of the files held a second I, l, 1 or zero, and in Chrome 159 and Firefox 162 on a Mac nothing changed when we asked for one
 16. "Many of the characters share a common base form, and are distinguished by the number and location of dots or other small diacritics, called i'jam" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
 17. "the BEH joining group applies not only to U+0628 ب ARABIC LETTER BEH, which has a single dot below the skeleton, but also to U+062A ت ARABIC LETTER TEH, which has two dots above the skeleton" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I, section 9.2.3 Arabic Joining Groups [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212)
+18. "Click to open the Type menu and select the Details tab" - Use OpenType features, Figma Learn [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
+19. "non-essential OpenType features aren’t included in web fonts served via Google Fonts’ API; however, the OpenType features are still present in the downloadable fonts" - OpenType features in practice, Google Fonts Knowledge [https://fonts.google.com/knowledge/introducing_type/open_type_features_in_practice](https://fonts.google.com/knowledge/introducing_type/open_type_features_in_practice)
+20. Our own test, December 2026: Open Sans and Inter, downloaded from the Google Fonts website and loaded with `@font-face`, in Chrome 159 and Firefox 162 on a Mac. With `"ss01"` and `"ss02"`, both browsers showed the second shapes. When the page also kept the link to Google Fonts for a font with the same name, Chrome went on showing the normal I. The package of Open Sans from Fontsource, which hosts copies of these fonts, had no second I either
