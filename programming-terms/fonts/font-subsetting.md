@@ -117,13 +117,13 @@ Both failures are easy for the team to miss. Its own text was on the list, and w
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Font subsetting</summary>
+<summary>Backlinks: 13 pages that link to Font subsetting</summary>
 
 **Font terms (6):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
 **Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md)
 
-**Typography (2):** [Figure styles](../../design-terms/typography/figure-styles.md) · [Small caps](../../design-terms/typography/small-caps.md)
+**Typography (3):** [Figure styles](../../design-terms/typography/figure-styles.md) · [Legibility](../../design-terms/typography/legibility.md) · [Small caps](../../design-terms/typography/small-caps.md)
 
 **Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
