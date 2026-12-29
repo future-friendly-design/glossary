@@ -46,9 +46,9 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say a writer numbers the steps in a help page, and types a `1` with an enclosing circle. In our test with ten fonts on a Mac (December 2026), Chrome 159 drew the circle around the `1` in only one of them, Inter. In eight fonts it showed an empty box, called [tofu](../fonts/tofu.md), or a gap beside the `1`. Firefox 162 drew the circle around the `1` in nine of the ten.<sup>6</sup> So the writer can see a circle in one browser, and a reader an empty box in another.
 
-Then the writer tries the keycap 1️⃣. It appears in both browsers. But in our test, the digit and the box came from Apple's emoji font, and neither turned red in a label that we made red. So when a designer changes the [design token](../../design-terms/design-token.md) for the colour of the label, the number may not change with it.
+Then the writer tries the keycap 1️⃣. It appears in both browsers. But in our test, the digit and the box came from Apple's emoji font, and neither turned red in a label that we made red.<sup>7</sup> So when a designer changes the [design token](../../design-terms/design-token.md) for the colour of the label, the number may not change with it.
 
-The ready-made `①` does better, and it is still not a good choice for steps. In our test it appeared with all ten fonts, and it turned red in a red label. But with eight of them, Chrome took it from another font. And when our code searched the page for `1`, Chrome found the `①` and Firefox did not.<sup>7</sup>
+The ready-made `①` does better, and it is still not a good choice for steps. In our test it appeared with all ten fonts, and it turned red in a red label. But with eight of them, Chrome took it from another font. And when our code searched the page for `1`, Chrome found the `①` and Firefox did not.<sup>8</sup>
 
 So the team gives this job to the component. The writer types an ordinary `1`. The designer decides the size and the colour of the circle, and a developer builds the component so that it draws the circle around the number.
 
@@ -79,7 +79,7 @@ This rule is for the steps that your team writes. When a customer types 1️⃣ 
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there who draws the circle around a number, so that every list of steps looks the same
 * [Design token](../../design-terms/design-token.md): a design decision saved under a name. A new colour for the label may not reach a keycap such as 1️⃣, because an emoji can bring its own colours
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The keycap can come from the emoji font of the device, so it can look different on another one
-* [Tofu](../fonts/tofu.md): the empty box that stands in for a character that no font has. It can appear beside a number when the font has no enclosing circle, so test the finished page in more than one browser
+* [Tofu](../fonts/tofu.md): the empty box that a browser can show in place of a character. It can appear beside a number when the font you chose has no enclosing circle, even if another font on the device has one, so test the finished page in more than one browser
 
 </details>
 
@@ -116,4 +116,5 @@ This rule is for the steps that your team writes. When a customer types 1️⃣ 
 4. "Such characters may be large enough to affect the placement of their base character relative to preceding and succeeding base characters" - The Unicode Standard, Version 18.0, Core Specification, Chapter 3, definition D53, which names the enclosing circle as an example [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/)
 5. Enclosing marks have the Grapheme\_Cluster\_Break value Extend, and the rule for that value begins "Do not break before extending characters", so an enclosing mark stays in the same grapheme cluster as its base - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)
 6. Our own test, December 2026, with a `1` followed by U+20DD in the fonts Arial, Open Sans, Noto Sans, Times New Roman, Georgia, Inter, Helvetica Neue, Menlo, Arial Unicode MS and Apple Symbols. In Arial Unicode MS, both browsers drew the circle beside the `1`
-7. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with the same ten fonts. Inter and Arial Unicode MS have a `①` of their own. The search was the function `window.find("1")`
+7. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: 1️⃣ in red text had no red in it in either browser. Chrome's developer tools name its font as Apple Color Emoji
+8. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with the same ten fonts. Inter and Arial Unicode MS have a `①` of their own. The search was the function `window.find("1")`

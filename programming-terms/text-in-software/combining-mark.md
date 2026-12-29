@@ -40,7 +40,7 @@ tags:
 
 A combining mark is a [character](character.md) that attaches to a character before it, such as an accent.
 
-For example, the letter `n` followed by a combining tilde, the wavy line on top, displays as ñ. Not every combining mark is an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). The vowel mark of कि, used in Hindi, is one too, and so is the box of the keycap 1️⃣, an emoji that looks like a key.
+For example, the letter `n` followed by a combining tilde, the wavy line on top, displays as ñ. Not every combining mark is an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). The vowel mark of कि, used in Hindi, is a combining mark too, and so is the box of the keycap 1️⃣, an emoji that looks like a key.
 
 A combining mark is not meant to stand on its own. The character that it attaches to is called the base, and one base can carry several marks. A base and its combining marks usually count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>1</sup>
 
@@ -66,7 +66,7 @@ Say your product adds Yoruba. Somebody who reads Yoruba lists the letters to tes
 | Rockwell | The letter ẹ and the combining accent | The accent stands too far to the right, beside the letter |
 | Superclarendon | The letter ẹ, and no combining accent | The whole letter in another font, called a [fallback font](../fonts/fallback-font.md)<sup>7</sup> |
 
-So a list of the characters in a font is not enough: Rockwell has every character, and the letter still looks wrong. The designer chooses a font that passes, such as Noto Sans. If the team wants to keep Superclarendon, the designer chooses a fallback font that looks right beside it, and a developer adds that font to the list of fonts in the code.
+So a list of the characters in a font is not enough: Rockwell has every character, and the letter still looks wrong. The designer chooses a font that passes, such as Noto Sans. If the team wants to keep Superclarendon, the designer chooses a fallback font that passes the same test and looks right beside it, and a developer adds that font to the list of fonts in the code.
 
 Then the designer checks the line height with ẹ́, because it has one mark above and one below. A button that was made for English may have to grow. At the end, somebody who reads Yoruba looks at whole words on the finished screen, and says whether each mark is where it belongs.
 

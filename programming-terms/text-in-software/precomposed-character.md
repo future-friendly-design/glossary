@@ -52,7 +52,7 @@ Say a writer has a photo with the name Québec on a Mac, and copies that name in
 
 So a developer adds a step to the tool where your team writes its content: when a text is saved, the tool turns it into NFC. No writer has to look for the right `é`. To test the step, the developer saves the title as `"Québec".normalize("NFD")`, which has 7 characters, and checks that the saved title has 6.
 
-This step is for the words of your own team. The name of a customer stays as that person typed it, and the search compares normalized copies, because people can type both ways. NFC also does not fit the text of every [language](../../language-terms/linguistics/language.md).<sup>10</sup> For example, it replaces some variants of [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) with the usual ones.<sup>11</sup> So before you turn the step on for Chinese or Japanese, ask somebody who writes the language whether a name in your content has such a variant.
+This step is for the words of your own team. The name of a customer stays as that person typed it, and the search compares normalized copies, because people can type both ways. NFC also does not fit the text of every [language](../../language-terms/linguistics/language.md).<sup>10</sup> For example, it replaces some variants of [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) with the usual ones.<sup>11</sup> So before you turn the step on for Chinese, Japanese or Korean,<sup>12</sup> ask somebody who writes the language whether a name in your content has such a variant.
 
 ***
 
@@ -82,7 +82,7 @@ This step is for the words of your own team. The name of a customer stays as tha
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A search component compares what a person types with your content, so its specification has to say that it finds both ways
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there that labels and help pages are saved in NFC, and let the tool do it, because a writer cannot see the difference
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. NFC replaces some variants of its characters, so ask a reader before a tool rewrites Chinese or Japanese text
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. NFC replaces some variants of its characters, so ask a reader before a tool rewrites Chinese, Japanese or Korean text
 * [Language](../../language-terms/linguistics/language.md): what a community speaks, signs or writes. NFC does not fit every text in every language, so ask somebody who writes it whether NFC would change a name in your content
 
 </details>
@@ -127,3 +127,4 @@ This step is for the words of your own team. The name of a customer stays as tha
 9. "the macOS Finder still decomposes file names" - Unicode FAQ: Normalization [https://www.unicode.org/faq/normalization.html](https://www.unicode.org/faq/normalization.html)
 10. "Note that NFC is not always appropriate to the content or even available to content authors in some languages" - Character Model for the World Wide Web: String Matching, W3C First Public Working Draft, 16 July 2026 [https://www.w3.org/TR/charmod-norm/](https://www.w3.org/TR/charmod-norm/)
 11. "CJK compatibility ideographs have canonical equivalence mappings to their corresponding CJK unified ideograph, which means that such distinctions are lost whenever Unicode normalization is applied" - The Unicode Standard, Version 18.0, Chapter 23, section 23.4 Variation Selectors [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-23/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-23/)
+12. "268 duplicate encodings of identical ideograph forms to denote alternative pronunciations", about a Korean standard - The Unicode Standard, Version 18.0, Core Specification, Chapter 18 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
