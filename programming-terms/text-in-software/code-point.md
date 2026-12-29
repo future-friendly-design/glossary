@@ -47,13 +47,13 @@ Two things surprise people. Not every code point is assigned to a character,<sup
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a code point is part of the specifications and content guidelines, the documents that tell people what to build and what to write, and is related to the fonts and to the [components](../../design-terms/component.md) that compare text, such as a search. It matters because two characters can look almost the same to a person, and software treats them as different. So your team has to decide which characters a guideline names by their code point, and not only by how they look. Then the writer, the designer and the developer all use the same one.
 
-Say your product shows the name Hawaiʻi. The character between the two letters `i` is the ʻokina, which stands for a sound in Hawaiian. Its code point is `U+02BB`.<sup>8</sup> The ʻokina looks a lot like the opening quotation mark ‘, which is `U+2018`. A writer puts the quotation mark into a label by mistake, and nobody sees the difference. Then somebody types the name with the ʻokina into your search. If the search compares the text character by character, it does not find the label.<sup>9</sup> Even [normalization](normalization.md), which rewrites text so that two ways of storing it match, does not help, because these are two different characters.
+Say your product shows the name Hawaiʻi. The character between the two letters `i` is the ʻokina, which stands for a sound in Hawaiian. Its code point is `U+02BB`.<sup>8</sup> The ʻokina looks a lot like the opening [quotation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) ‘, which is `U+2018`. A writer puts the quotation mark into a label by mistake, and nobody sees the difference. Then somebody types the name with the ʻokina into your search. If the search compares the text character by character, it does not find the label.<sup>9</sup> Even [normalization](normalization.md), which rewrites text so that two ways of storing it match, does not help, because these are two different characters.
 
 So the content guideline says: "Write Hawaiʻi with the ʻokina, `U+02BB`." A writer can copy the right character from it, and a developer can check which one is stored. People may also type the name with a straight apostrophe, or leave the ʻokina out, so the search has to accept those spellings too. Then a designer checks the font, because a font can have the quotation mark and not the ʻokina. In our test on a Mac, that was true of Verdana and Gill Sans.<sup>10</sup> The browser then has to take the ʻokina from another font, called a [fallback font](../fonts/fallback-font.md).
 
 A number does not say everything. For a Han character, the guideline names the [language](../../language-terms/linguistics/language.md) of the text as well, because the same number can be drawn in different ways.
 
-If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or a cursor step, do not rely on the code point. It can match what your reader counts in one name, and be wrong in the next, because of an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), a vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md), or an emoji. Grapheme clusters come closer.
+If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or a cursor step, do not rely on the code point. It can match what your reader counts in one name, and be wrong in the next, because of an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), a vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md), or an emoji. Grapheme clusters come closer to what your reader counts.
 
 ***
 
@@ -65,10 +65,11 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 
 <details>
 
-<summary>To report a character that looks wrong: what does the number tell you? (4)</summary>
+<summary>To report a character that looks wrong: what does the number tell you? (5)</summary>
 
 * [Character](character.md): the unit of text that the number stands for. Give a developer the numbers of the stored text as well as a picture, because two characters can look the same
 * [Character encoding](character-encoding.md): the way the number is written into a file. If software reads the file with another encoding, it gets other numbers, and a reader sees odd characters
+* [Fallback font](../fonts/fallback-font.md): the font that software uses when yours has no shape for a character. A font can have a quotation mark and not the ʻokina, so check which font shows it
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The number can be right and a box can still appear, because the font has no shape for the character
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. The number does not say how the character looks, so the same number can look different in two fonts
 
@@ -81,11 +82,11 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 * [Component](../../design-terms/component.md): a reusable part of an interface, such as a search. If it compares text character by character, it does not match two characters that only look alike, so test it with both
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): used to write Russian and other languages. Its `а` is `U+0430` and the Latin `a` is `U+0061`, so check the number when somebody pastes a letter from another text or types it on another keyboard
 * [Design system](../../design-terms/design-system.md): a set of related systems for the design decisions that teams, tools and technologies share. Name an easily confused character by its code point in the guidelines there, so that every team types the same one
-* [Fallback font](../fonts/fallback-font.md): the font that software uses when yours has no shape for a character. A font can have a quotation mark and not the ʻokina, so check which font shows it
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. One code point can be drawn differently for each language, so name the language of the text as well
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The same number can be drawn in different ways for Chinese and for Japanese, so a guideline for a Han character names the language too
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. One code point can be drawn differently for Chinese and for Japanese, so name the language of the text as well
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Ask a developer to mark the language of the text in the code as well, because readers of each language expect some Han characters to be drawn differently
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write English, French and many other languages. Some of its letters look like Greek or Cyrillic ones, and each has a number of its own
 * [Normalization](normalization.md): rewriting text into one consistent form. It matches two ways of storing `é`, and it does not match two characters that only look alike
+* [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol that structures written text and does not represent a sound. The ʻokina stands for a sound, so do not use a quotation mark in its place, even when the two look almost the same
 
 </details>
 

@@ -44,7 +44,7 @@ The word carries a second, older sense. Unicode records that _character_ is also
 When a Unicode specification or this glossary says "character" without qualification, it means the encoded unit, not that sense.
 {% endhint %}
 
-A character is not one particular shape.<sup>3</sup> A shape in a [font](../fonts/font.md) is called a [glyph](../fonts/glyph.md). Unicode also uses the word to mean an abstract character,<sup>4</sup> which is a unit of information used for organizing, controlling, or representing text.<sup>5</sup> In software, when you change the font used to visualize text in a particular [language](../../language-terms/linguistics/language.md), the glyphs will change but the characters they represent remain the same.
+A character is not one particular shape.<sup>3</sup> A shape in a [font](../fonts/font.md) is called a [glyph](../fonts/glyph.md). Unicode also uses the word "character" to mean an abstract character,<sup>4</sup> which is a unit of information used for organizing, controlling, or representing text.<sup>5</sup> In software, when you change the font used to visualize text in a particular [language](../../language-terms/linguistics/language.md), the glyphs will change but the characters they represent remain the same.
 
 A character is also not always what a reader counts as one. A [grapheme cluster](grapheme-cluster.md) is roughly what a reader counts as one character on screen. For languages with a writing system that combines [marks](../../language-terms/writing-systems-and-scripts/mark.md) and symbols, one cluster is often several characters combined.
 
@@ -60,7 +60,7 @@ Say somebody types the name दीपिका (Deepika) into a text field with 
 
 If the specification of the text field says "count grapheme clusters", a developer builds the counter that way once. Then every form that uses the component shows 3 for this name. Test the counter with names whose accents or vowel marks are characters of their own, such as दीपिका. A Hindi name such as नमन has none, so a counter that counts characters passes that test too.
 
-A database can limit the length of a name too, and it may count something else. Find out what it counts, and write that in the specification as well.
+A database, the place where a product keeps its saved data, can limit the length of a name, and it may count something else. Find out what it counts, and write that in the specification as well.
 
 ***
 

@@ -68,27 +68,27 @@ The second is about saving. Latin-1 simply has no number for `न`, so a product
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a character encoding is part of the code that stores text, and is related to the [components](../../design-terms/component.md) where people type, such as a form field. It matters because one older encoding, in any tool behind the form, can limit whose names the product can save. So your team has to decide which character encoding every tool and database has to use, and test the forms with names in more than one script. Then people see their names the way they typed them.
 
-Somebody types their name, नमन, into a form, and the next page shows `???`. Some software behind the form used a character encoding that has no numbers for these characters. Correcting the encoding afterwards does not bring the name back. If no other tool still has it, the person has to type it again.
+Somebody types their name, नमन, into a form, and the next page shows `???`. Some software behind the form used a character encoding that has no numbers for these characters, so it saved a `?` for each one. Correcting the encoding afterwards does not bring the name back. If no other tool still has it, the person has to type it again.
 
 A name such as Anna usually goes through, so the team may not notice. In its design system, a team can say that every tool and database uses UTF-8, and that each form is tested with नमन as well as Anna.
 
 ### Common mistake
 
-Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool has a default that is probably UTF-8 but might not be. The bug then hides, because plain English letters look right in almost every encoding that browsers can read.<sup>8</sup> It appears the first time somebody enters an accented name, a curly quotation mark, an emoji, or any script other than [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). By then the broken text is usually already saved, so you are repairing stored data, not changing code.
+Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool has a default that is probably UTF-8 but might not be. The bug then hides, because plain English letters look right in almost every encoding that browsers can read.<sup>8</sup> It appears the first time somebody enters an accented name, a curly [quotation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md), an emoji, or any script other than [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). By then the broken text is usually already saved, so you are repairing stored data, not changing code.
 
 ### In practice
 
 For files and the web, the answer is always UTF-8. The WHATWG, the group that writes the HTML standard, requires it for new formats.<sup>9</sup> What a design systems team can actually do about it:
 
 * **Ask what the whole chain uses.** Design tool, website or app, database, exports, and any spreadsheet a translator opens. One step disagreeing can corrupt everything after it, and the step that breaks it is rarely the one where anybody notices. To find it, follow one name from step to step. A designer can look at the form, an export or the spreadsheet, and a developer at the database.
-* **Ask for the exact setting.** In the database MySQL, `utf8` has been the name of an older setting that has no room for emoji, or for scripts such as Adlam. The setting to ask for is `utf8mb4`.<sup>10</sup>
-* **Test with text you cannot read.** Put a name in a script your team does not use, and an emoji, into every form. Save them, load them back, and compare them with what you put in. Plain English letters cannot find this class of bug.
-* **Learn to tell it apart from a [font](../fonts/font.md) problem.** They look equally broken on screen, and often go to different people to fix:
+* **Ask for the exact setting.** In the database MySQL, `utf8` has been the name of an older setting that has no room for most emoji, or for scripts such as Adlam. The setting to ask for is `utf8mb4`.<sup>10</sup>
+* **Test with text you cannot read.** Put a name in a script your team does not use, and an emoji such as 👍, into every form. Save them, load them back, and compare them with what you put in. Testing with plain English letters cannot find this class of bug.
+* **Learn to tell it apart from a [font](../fonts/font.md) problem.** The two problems look equally broken on screen, and often go to different people to fix:
 
 | What you see | What usually happened | What to do |
 | --- | --- | --- |
 | Odd characters, such as `Ã©` | The right characters were stored, then read with the wrong encoding | Ask a developer to read the text with the encoding it was saved in |
-| `�` | The software read something that it could not turn into a character:<sup>11</sup> the wrong encoding, or text that was cut in the middle of a character | Look at what is stored, because it may still be right |
+| `�` | The software read something that it could not turn into a character:<sup>11</sup> the wrong encoding, or text that was cut in the middle of a character | Ask a developer what is stored, because it may still be right |
 | A plain `?` inside a name | The character was lost when a step saved or exported the text | Look for an earlier step that still has the name |
 | A code such as `&#2344;` where `न` should be | A web form sent the code, because the encoding of its page cannot store the character<sup>12</sup> | Ask a developer to make the page use UTF-8, and to turn the code back into the character |
 | Empty boxes, called [tofu](../fonts/tofu.md) | A [font coverage](../fonts/font-coverage.md) problem: the characters arrived, but no available font has a glyph for them | Add a font that covers the script |
