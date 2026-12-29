@@ -22,7 +22,7 @@ related:
   - breakpoint
 child_of: style
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -58,7 +58,7 @@ It also helps to know what a text style leaves out, because that depends on the 
 | Font family, weight and size | Colour |
 | Line height and [letter spacing](../typography/letter-spacing.md) | Alignment |
 | Space between paragraphs, and indents | How the text box resizes |
-| Underlines and other decoration | |
+| Underlines and other decoration | [Fallback fonts](../../programming-terms/fonts/fallback-font.md) |
 | Letter case, such as all capitals, and lists | |
 | [OpenType features](../../programming-terms/fonts/opentype-features.md), instructions built into a font, some of them optional | |
 
