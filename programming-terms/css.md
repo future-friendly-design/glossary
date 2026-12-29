@@ -13,7 +13,7 @@ depth: core
 summary: CSS, short for Cascading Style Sheets, is the code that styles web pages, such as their colours, text, spacing and layout.
 related: [design-token, style-dictionary, theme, handoff, platform, design-system]
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors: [sam-gordashko]
 further_reading:
   - title: "What is CSS? (MDN)"

@@ -126,7 +126,7 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 * [Brand](../../design-terms/design-tokens/brand.md): a feature can work in the brand's font and be missing from the font for another script, so test both
 * [CSS](../css.md): the code that styles web pages. A new list of raw tags, such as `"tnum"`, replaces the old list, so a feature in the old one can be lost
 * [Design token](../../design-terms/design-token.md): a design decision with a name. A token can ask for a feature, and nothing warns you when the font does not have it
-* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It has features of its own, so digits may not line up there
+* [Fallback font](fallback-font.md): the font software uses when the main one is not available or has no shape for a character. It has features of its own, so digits may not line up there
 * [Font](font.md): the file that holds the shapes and the features. When the font does not have a feature, Figma shows its switch in grey
 * [Language](../../language-terms/linguistics/language.md): each language may be shown in another font, with another list of features. So test the tables and prices in each language
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that decides when to follow a feature. A tool that skips features can break Arabic text, even with a good font
