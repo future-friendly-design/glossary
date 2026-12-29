@@ -40,7 +40,7 @@ Legibility is a different question from [readability](readability.md), which is 
 
 Typefaces with unusual shapes, such as ones that imitate handwriting, are usually less legible.<sup>4</sup> At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of symbols used for writing, that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup>
 
-Some fonts hold a second zero with a diagonal stroke, which is easier to tell from a capital O,<sup>7</sup> and an [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, that swaps it in. In [CSS](../../programming-terms/css.md), the code that styles web pages, `font-variant-numeric: slashed-zero` turns the feature on.<sup>8</sup> It does nothing in a font without that zero. In a few fonts where the normal zero already has a line, such as Red Hat Mono, it takes the line away. A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the feature. The copies that Google Fonts sent to our test page did not react to the setting at all, although the full files of eight of the eleven fonts did.<sup>9</sup>
+Some fonts hold a second zero with a diagonal stroke, which is easier to tell from a capital O,<sup>7</sup> and an [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, that swaps it in. In [CSS](../../programming-terms/css.md), the code that styles web pages, `font-variant-numeric: slashed-zero` turns the feature on.<sup>8</sup> The setting does nothing in a font that has no second zero. In a few fonts, such as Red Hat Mono, it is the other way round: the normal zero has a line and the second one has none, so the setting takes the line away. A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the feature. In our test, the copies from Google Fonts, a service that hosts fonts, did not react to the setting in any of the eleven fonts, although the full files of eight of them did.<sup>9</sup>
 
 ### Why it matters in design systems
 
@@ -50,13 +50,13 @@ Think of the last time you copied a parcel number from a screen and had to guess
 
 Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to such a [script typeface](script-typeface.md), the design system needs a second typeface for its labels and form fields.
+So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a typeface that looks like handwriting, called a [script typeface](script-typeface.md), the design system needs a second typeface for its labels and form fields.
 
 The size of the text changes legibility again. A typeface that is clear in a heading has to be tested once more in a caption.
 
 Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Ask a developer to turn that zero on, and then look at the zeros on the finished page, and not only in the design file. The website may use a smaller copy of the font that has lost it. When the font changes, look at the zeros again.
 
-Legibility is a floor. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because [line length](measure.md) and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
+Legibility is the minimum that text needs. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because [line length](measure.md) and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
 
 ### Examples
 
@@ -68,7 +68,7 @@ Il1 S5 esa eco 0Oc
 turn tum
 ```
 
-The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line sets groups of characters that are easy to misread, the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum".
+The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line sets groups of characters that are easy to misread, the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum", a word that is there only for its m.
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 

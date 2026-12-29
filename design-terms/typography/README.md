@@ -12,7 +12,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Typography and its partner
 
-Typography is the parent of most terms in this section. Some are what it measures from, some are decisions about space, and two are the results it aims for. Typeface is its partner. Choosing a typeface is part of typography, and typeface is the parent of small caps, figure styles and script typefaces. A typeface is the design that typography works with, and it lives in Font terms.
+Typography is the parent of most terms in this section. Some are what it measures from, some are decisions about space, and two are the results it aims for. Typeface is its partner. Choosing a typeface is part of typography. Small caps and figure styles are designs that a typeface can include, and a script typeface is one kind of typeface. A typeface is the design that typography works with, and it lives in Font terms.
 
 [**Typography**](../../terms/typography.md)
 
@@ -106,7 +106,7 @@ In typography, readability is how comfortably a reader can move through a block 
 
 #### Styles a typeface can include
 
-Some typefaces come with extra designs for particular jobs, and one whole category of typeface shares a word with something unrelated.
+Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with something else. A script typeface looks like handwriting, and a script is also a set of symbols used for writing.
 
 [**Small caps**](small-caps.md)
 
