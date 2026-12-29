@@ -40,9 +40,9 @@ Typefaces with unusual shapes, such as ones that imitate handwriting, are usuall
 
 If the strokes of a small label are very thin, try a bolder [weight](../../programming-terms/fonts/font-weight.md). In a study of Latin letters on screens, bold helped only with the thinnest strokes.<sup>9</sup>
 
-A font can hold a second shape for the same character. Some fonts have a second zero with a diagonal stroke, which is easier to tell from a capital O.<sup>10</sup> In Open Sans, the normal capital I is a plain line, like the lowercase l, and a second capital I has short bars at both ends. Roboto has no second I or l.<sup>11</sup> An [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, swaps the second shape in. In [CSS](../../programming-terms/css.md), the code that styles web pages, `font-variant-numeric: slashed-zero` does this for the zero.<sup>12</sup>
+A font can hold a second shape for the same character. Some fonts have a second zero with a diagonal stroke, which is easier to tell from a capital O.<sup>10</sup> In Open Sans, the normal capital I is a plain line, like the lowercase l, and a second capital I has short bars at both ends. Roboto has no second I or l.<sup>11</sup> An [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, swaps the second shape in. In [CSS](../../programming-terms/css.md), the code that styles web pages, a setting asks for the second zero.<sup>12</sup>
 
-The second shape can also be less clear. In Raleway, the normal l has a small tail, and the second l is a plain line, like the capital I.<sup>13</sup> In Red Hat Mono, only the normal zero has a line.<sup>14</sup> A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the second shapes.<sup>15</sup>
+The second shape can also be less clear. In Raleway, the normal l has a small tail, and the second l is a plain line, like the capital I.<sup>13</sup> In Red Hat Mono, only the normal zero has a line through it.<sup>14</sup> A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the second shapes.<sup>15</sup>
 
 Legibility is a different question from [readability](readability.md), which is how comfortably a reader can move through a whole block of text. When every character is clear, a paragraph can still be tiring to read, because [line length](measure.md) and [line height](line-height.md) are separate decisions.
 
@@ -56,7 +56,7 @@ Not all text needs the same care. Decorative fonts and big sizes of fonts don't 
 
 So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a [typeface that looks like handwriting](script-typeface.md), the design system needs a second typeface for its labels and form fields.
 
-Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Then your team chooses between the shapes in the font too. The steps are under "When two characters look alike".
+Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Some fonts hold such a zero. The steps are under "When two characters look alike".
 
 ### Examples
 
@@ -80,17 +80,17 @@ Write a test string for each script in your product, with somebody who reads it.
 
 #### When two characters look alike
 
-**If r and n look like an m,** a little more letter spacing can keep them apart. It can break words whose symbols connect, as in Arabic and Hindi, so do not add it there.
+**If r and n look like an m,** a little more letter spacing can keep them apart. Letter spacing can break words whose symbols connect, as in Arabic and Hindi, so do not add it there.
 
 **If I, l and 1 look alike, or O and 0,** more space cannot help. Take these steps:
 
-1. **Look at the normal shapes first, at your smallest size.** If they are easy to tell apart, stop here. In Raleway, for example, the second shape of the l is less clear.
+1. **Test the normal shapes first, at your smallest size.** Ask somebody who has not seen the text to read and type `Il1O0`. If they get it right, stop here, because a second shape can be less clear, as in Raleway and Red Hat Mono.
 2. **Look for a second shape in the same font.** In Figma, a designer opens the Details tab of the Type menu.<sup>18</sup> A second I or l is often in a stylistic set, a group of other shapes. The set may also change letters that you want to keep, so look at whole words.
-3. **Ask a developer to turn the second shape on.** For the I in Open Sans, the CSS is `font-feature-settings: "ss01"`. Other fonts can have another number. Look at the finished product, in each of your languages. If the characters are easy to tell apart, you are done.
-4. **If nothing changed, check the font file.** Google Fonts, a service that hosts fonts, leaves second shapes out of the copies it sends to websites, and keeps them in the files that you download.<sup>19</sup> So a developer loads the downloaded file, and no longer the copy from Google Fonts.<sup>20</sup>
-5. **If the font has no clearer shape, choose another typeface for these labels.**
+3. **Ask a developer to turn the second shape on.** For the zero, the CSS is `font-variant-numeric: slashed-zero`. For the I in Open Sans, it is `font-feature-settings: "ss01"`. Other fonts can use another set, up to `ss20`, so look in the font's documentation, or try them. Then repeat step 1 on the finished product, in each of your languages.
+4. **If nothing changed, the font file may have lost the second shapes.** Google Fonts, a service that hosts fonts, leaves them out of the copies it sends to websites, and keeps them in the files that you download.<sup>19</sup> Ask the developer to load the downloaded file instead.<sup>20</sup>
+5. **If there is no second shape, or it is not clear enough, choose another typeface.**
 
-When the font changes, start again.
+When the typeface changes, start again.
 
 ***
 
