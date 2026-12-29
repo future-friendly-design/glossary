@@ -209,13 +209,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Han characters script</summary>
+<summary>Backlinks: 23 pages that link to Han characters script</summary>
 
 **Writing systems & script terms (8):** [CJK](cjk.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Syllabary](syllabary.md) · [Writing system](writing-system.md)
 
 **Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Phoneme](../linguistics/phoneme.md)
 
-**Typography (3):** [Baseline](../../design-terms/typography/baseline.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
+**Typography (5):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
 
 **Font terms (1):** [Tofu](../../programming-terms/fonts/tofu.md)
 

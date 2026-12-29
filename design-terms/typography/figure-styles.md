@@ -147,7 +147,7 @@ So check the digits each time the font changes, even when somebody only makes a 
 
 <summary>To match digits with the text around them: which heights and shapes fit? (5)</summary>
 
-* [Ascender](ascender.md): the part of a glyph that rises above the short letters. Some oldstyle digits have one, so they blend in with lowercase text
+* [Ascender](ascender.md): the part of a glyph that reaches higher than short symbols, for example the top of a lowercase b beside an x. Some oldstyle digits have one, so they blend in with lowercase text
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. Lining digits line up at the bottom, and some oldstyle digits drop below the baseline
 * [Cap height](cap-height.md): the height of the capital letters. Lining digits usually come closest to it, so use them beside words in capitals
 * [Descender](descender.md): the part of a glyph that drops below the baseline. Some oldstyle digits have one
