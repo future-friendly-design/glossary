@@ -54,7 +54,7 @@ So the job of the text decides which typeface can do it. A handwritten display f
 
 The size of the text changes legibility again. A typeface that is clear in a heading has to be tested once more in a caption.
 
-Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Ask a developer to turn that zero on, and then look at the zeros on the finished page, and not only in the design file. The website may use a smaller copy of the font that has lost it. When the font changes, look at the zeros again.
+Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Look at the normal zero first, because it may already have a line. If it has none, ask a developer to turn that zero on, and then look at the zeros on the finished page, and not only in the design file. The website may use a smaller copy of the font that has lost it. When the font changes, look at the zeros again.
 
 Legibility is the minimum that text needs. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because [line length](measure.md) and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
 

@@ -197,7 +197,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Thai script</summary>
+<summary>Backlinks: 23 pages that link to Thai script</summary>
 
 **Writing systems & script terms (4):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Mark](mark.md) · [Script rules](script-rules.md)
 
@@ -205,7 +205,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (8):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
-**Font terms (2):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (3):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 
