@@ -71,7 +71,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your shop lets people put a message on a gift card, and a customer types ሰላም. On the website the word looks right, because the customer's phone has a font for Ethiopic. The card is printed from a PDF, and the PDF is made on another computer, a server. That computer may have no font for Ethiopic.<sup>13</sup> Then the card arrives with three boxes on it. Your team tested only the website, so nobody saw them.
 
-To add the right font, your team first has to know the script. The boxes hide it, but the message stored with the order is still right. Somebody copies the message from there, and a developer looks up its characters in [Unicode](../text-in-software/unicode.md), which says what script a character belongs to.<sup>14</sup> For [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), which Chinese, Japanese and Korean share, find out the language too, because readers of each language expect small differences in the shapes.<sup>15</sup> The customer can also tell you. Do not copy from the PDF: when we tried, the characters behind the boxes did not come out right.<sup>16</sup>
+To add the right font, your team first has to know the script. The boxes hide it, but the message stored with the order is still right. Somebody copies the message from there, and a developer looks up its characters in [Unicode](../text-in-software/unicode.md), which says what script most characters belong to.<sup>14</sup> For [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), which Chinese, Japanese and Korean share, find out the language too, because readers of each language expect small differences in the shapes.<sup>15</sup> The customer can also tell you. Do not copy from the PDF: when we tried, the characters behind the boxes did not come out right.<sup>16</sup>
 
 Then the developer adds a font for that script on the server. The website loads it too, so that the result does not depend on each device. Before each release, the team now checks a gift card as well, with words in the languages that the shop supports and in others that customers write in.
 
@@ -95,7 +95,7 @@ When your team looks for boxes:
 
 <details>
 
-<summary>To find out what went wrong: is it the font or the text? (7)</summary>
+<summary>To find out what went wrong: is it the font or the text? (8)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Each box stands for one that was stored correctly, so nobody has to type it again
 * [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong characters, such as `Ã©` for `é`, point to this, and empty boxes point to a font
@@ -104,12 +104,13 @@ When your team looks for boxes:
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the font you want to add, before you ship it
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. If the text used to be right, the cut may have removed its shapes. It can remove the drawing of the box too, and then people may see only a gap
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks glyphs and places them. It cannot add a missing glyph, so look at the font first when you see a box
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also names the script of most characters, so a developer can look up what the boxes hide
 
 </details>
 
 <details>
 
-<summary>To make the boxes go away: which font do you add? (9)</summary>
+<summary>To make the boxes go away: which font do you add? (8)</summary>
 
 * [Design system](../../design-terms/design-system.md): shares decisions across teams. Keep one list of fonts for each script there, so that a website and a PDF can use the same fonts
 * [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): the script of Amharic and other languages. When its text turns into boxes, a font such as Noto Sans Ethiopic has the shapes
@@ -119,7 +120,6 @@ When your team looks for boxes:
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Find out which one the boxes belong to, and add a font for it
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A font made for one script may have no shapes for the symbols of another, so look for the script first
 * [Typography](../../terms/typography.md): the work of deciding how written text looks. When you choose a typeface, choose a font for each script too, or some text may show as boxes
-* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also names the script of a character, so you can look up what the boxes hide
 
 </details>
 

@@ -50,7 +50,7 @@ Coverage is the first of three things that have to be right before a word is sho
 
 | What has to be right | The question to ask | What you see when the answer is no |
 | --- | --- | --- |
-| 1. Shapes: this is the coverage | Does the font have a glyph for every character in the text? | Empty boxes, some characters shown in a different font, or [marks](../../language-terms/writing-systems-and-scripts/mark.md) that run into each other.<sup>7</sup> <sup>8</sup> |
+| 1. Shapes: this is the coverage | Does the font have a glyph for every character in the text? | Empty boxes, some characters shown in a different font, or [marks](../../language-terms/writing-systems-and-scripts/mark.md) in the wrong place.<sup>7</sup> <sup>8</sup> |
 | 2. Instructions inside the font | Does the font also tell software how to combine and place its glyphs? | Every character may appear, but the word is wrong. Symbols that should connect stand apart, or marks sit in the wrong place.<sup>9</sup> |
 | 3. Software | Does the software that picks and places the glyphs read those instructions and follow them? | The same wrong word. The font cannot fix this, because applying the instructions is the software's job.<sup>10</sup> |
 
@@ -62,7 +62,7 @@ An OpenType font keeps these instructions in two lists. [GSUB](gsub.md) says whi
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), font coverage is part of [typography](../../terms/typography.md), and is related to the languages you support and to the [components](../../design-terms/component.md) that show people's names and messages. It matters because your team does not write all the text in your product. People type their names too, and a character that the font does not cover may appear in another font, or as an empty box. So your team has to decide which characters a font must have before you choose it, including the characters in people's names. Then people can see their whole name in fonts that you chose.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), font coverage is part of [typography](../../terms/typography.md), and is related to the languages you support and to the [components](../../design-terms/component.md) that show people's names and messages. It matters because your team does not write all the text in your product. People type their names and messages too, and a character that the font does not cover may appear in another font, or as an empty box. So your team has to decide which characters a font must have before you choose it: those of the languages you support, and those in people's names. Then people can see their whole name in fonts that you chose.
 
 Say your product uses Poppins, and a customer types the name Nguyễn. The buttons and headings look right, because your team wrote them in English. But Poppins does not cover the ễ, so the browser takes that one letter from another font, called a [fallback font](fallback-font.md). In our test, the ễ had thinner strokes and small finishing lines that the letters beside it do not have. If the browser finds no font with an ễ, the customer may see a box in the middle of their name, called [tofu](tofu.md).
 
@@ -72,7 +72,7 @@ Now your team can choose between three things:
 
 * **Change to a font that covers Vietnamese.** The name is then in one font, and the look of the whole product changes.
 * **Use a second font, one that covers Vietnamese, only in the places that show names.** The name is then in one font, and it looks different from the text around it.
-* **Keep Poppins, and put a second font that covers Vietnamese after it in the list of fonts.** This changes the least. But the browser takes only the missing letters from the second font,<sup>17</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice the second font less.
+* **Keep Poppins, and put a second font that covers Vietnamese after it in the list of fonts.** This changes the least. But only the ễ comes from the second font,<sup>17</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice the second font less. If your font is not Poppins, look at the name in Chrome too: Chrome can ignore the second font and build the ễ itself, with the marks in the wrong place.
 
 With each choice, check the [line height](../../design-terms/typography/line-height.md) too, because an ễ has two marks above the letter and needs more room.
 
@@ -88,7 +88,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 * **Choose a font for each script that these languages use, and ask a developer to load it.** Otherwise the device chooses one. Japanese, Korean, Simplified Chinese and Traditional Chinese ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) usually need a font each. They share characters, and readers of each language expect small differences in the shapes.<sup>21</sup> The [Noto fonts](noto-fonts.md) are a free collection built to fill gaps.
 * **Find the cause before you change the font.** When every character is there and the word is still wrong, the cause can be the font, the software, or extra [letter spacing](../../design-terms/typography/letter-spacing.md) that pulls connected symbols apart.<sup>22</sup> The page on shaping engines shows how to find out which.
 * **Check each [weight](font-weight.md) and style.** Bold and italic are usually separate font files, and they can cover less than the regular one. When a [typeface](typeface.md) covers several scripts, its italic sometimes leaves one out, such as Arabic.<sup>23</sup> The Arial on our Mac does this (December 2026). So check each file.
-* **Check the file you ship, not the font you licensed.** A font file is often cut down to make it smaller, which is called [font subsetting](font-subsetting.md), and the cut can remove characters or instructions. Ask the developer for the smaller file as `.ttf` or `.otf`, and open it in the same checker.
+* **Check the file you ship, not the font you licensed.** A font file is often cut down to make it smaller, which is called [font subsetting](font-subsetting.md), and the cut can remove characters or instructions. Ask the developer for the smaller file as `.ttf` or `.otf`, and open it in the same checker. When a font is cut into several files, no single file has to cover a whole language, so test real words on the finished page instead.
 
 ***
 
@@ -104,14 +104,13 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>To make a list for your font: which characters does it need? (9)</summary>
+<summary>To make a list for your font: which characters does it need? (8)</summary>
 
 * [Autonym](../../language-terms/linguistics/autonym.md): the name of a language in that language. A language picker can show many scripts in one small menu, so check every name in it
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Coverage is counted in characters, so list the ones people can type as well as the ones in your design
-* [CLDR](../internationalization-and-localization/cldr.md): a free collection of data about languages. For many languages it lists the letters in common use, so look there when a checker does not have your language
+* [CLDR](../internationalization-and-localization/cldr.md): a free collection of data about languages. When a checker does not have your language, compare the font with two lists there, "Main Letters" and "Others: auxiliary"
 * [Component](../../design-terms/component.md): a form field or a profile card shows text that people typed. Look at those first, because your team did not write that text
 * [Language](../../language-terms/linguistics/language.md): make the list for each language. "Supports Latin" does not tell you whether the font covers Vietnamese
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): Unicode keeps the Latin characters that Vietnamese needs in at least four groups, and a font made for English may cover only the first
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. List every script your product has to show, and then choose a font for each one
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It lists more characters than one font can hold shapes for, so a product for every script needs several fonts
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A font that covers the script is not enough: the language can also need other quotation marks and a larger line height
@@ -134,16 +133,24 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>To test real words: does the whole word come out right? (11)</summary>
+<summary>To choose the words you test: what is easy to miss? (6)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font can cover every letter and still not connect them, so test a word and not single letters
-* [Complex text layout](../text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. In those scripts, a font that covers every character can still show a word wrongly
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that combine, with no vowel between them. Test a word that has one, because a font can cover each consonant and not have the instruction to combine them
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): some consonants combine, as न and द do. A font can cover both of those and not have the instruction to combine them
 * [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): a font can list the Georgian capitals and draw them as small letters, so compare the two and do not trust the list
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Test a whole word, because single letters do not show whether they connect
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. Test a name such as Nguyễn, because a font made for English may not have the ễ
+
+</details>
+
+<details>
+
+<summary>To fix a wrong word: is the problem in the font or in the software? (6)</summary>
+
+* [Complex text layout](../text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. In those scripts, a font that covers every character can still show a word wrongly
 * [GPOS](gpos.md): the part of a font that says where glyphs go. A font can cover the marks of a script and lack this part, so software cannot tell where to put them
 * [GSUB](gsub.md): the part of a font that lists which glyphs to swap. Without the swaps that a script needs, characters that the font covers can appear in the wrong form
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Test a whole word, because single letters do not show whether they connect
 * [OpenType](opentype.md): the most widely used format for font files. A font in this format can hold the instructions for a script, or leave them out
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that follows the instructions in a font. If the font has the instructions and the word is still wrong, look at the tool
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. It can go wrong although the font has a shape for every character
@@ -206,7 +213,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 14. GSUB "Contains information about glyph substitutions" GPOS "Contains information about X and Y positioning of glyphs" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
 15. "The Checker web app detects which languages a font supports" - Hyperglot, Rosetta Type/Research [https://hyperglot.rosettatype.com/](https://hyperglot.rosettatype.com/)
 16. Our own test, December 2026: Poppins Regular from Google Fonts in the checker of Hyperglot 0.8.2. It marked the missing characters too, ễ among them. It accepts `.ttf` and `.otf` files. By default, "Your fonts will be used locally, in the browser", and only an extra check of the instructions sends the file to its server [https://hyperglot.rosettatype.com/](https://hyperglot.rosettatype.com/)
-17. Our own test, December 2026: Nguyễn in Poppins, with Lora, Montserrat or Be Vietnam Pro after it in `font-family`, in Chrome 159 and Firefox 162 on a Mac. Each time only the ễ came from the second font
+17. Our own test, December 2026: Nguyễn in Poppins, with Lora, Montserrat or Be Vietnam Pro after it in `font-family`, in Chrome 159 and Firefox 162 on a Mac. Each time only the ễ came from the second font. In 46 other fonts, which have an ê and a separate tilde but no ễ, Firefox took the ễ from the second font, and Chrome built it from the parts. In Figtree the marks ran into each other, and in Satoshi and Mona Sans the tilde stood over the n
 18. "The Vietnamese vowels and other letters are found in the Basic Latin, Latin-1 Supplement, and Latin Extended-A blocks. Additional precomposed vowels and tone marks are found in the Latin Extended Additional block" - The Unicode Standard, Version 18.0, section 7.1 Latin [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
 19. Our own check, December 2026: the file that describes Poppins on Google Fonts names the subsets "devanagari", "latin" and "latin-ext" [https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb](https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb)
 20. Our own test, December 2026: a copy of the font Amiri without its OpenType features, in the checker of Hyperglot 0.8.2 with its default settings. It listed Standard Arabic as supported. In Chrome and Firefox, the letters of كتب stood apart in the same file
