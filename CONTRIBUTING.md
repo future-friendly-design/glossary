@@ -103,6 +103,7 @@ Sections run in this fixed order. Definition and everything from References down
 
 ## Definition
 One or two sentences. Neutral, self-contained, and quotable. The first matches `summary`.
+When the term has a parent, the second sentence names it. A typography term names it in the first.
 Then, on most pages, a short example that shows it (proposed). Then place the term among its neighbours, with links. The facts about the term go here.
 
 ### Why it matters in design systems

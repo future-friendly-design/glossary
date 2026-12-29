@@ -98,4 +98,4 @@ A few older pages still give choosing a language as a reason, such as Ethnologue
 **Open:** on design token, design system and systems thinking pages, whether the case keeps showing what goes wrong without the term.
 
 ### Documented in:
-`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems" and "What may repeat, and what may not"), and the other templates in that folder; `maintainer-docs/how-the-glossary-works.md`; `maintainer-docs/systems-maps/README.md`; [0019](0019-a-fact-lives-on-one-page.md); `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.
+`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems", "What may repeat, and what may not", and, for grade 7, "Two principles for the whole page"), and the other templates in that folder; `maintainer-docs/how-the-glossary-works.md`; `maintainer-docs/systems-maps/README.md`; [0019](0019-a-fact-lives-on-one-page.md); `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.

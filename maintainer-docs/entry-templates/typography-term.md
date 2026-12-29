@@ -3,7 +3,7 @@
 For every entry in `design-terms/typography/`.
 Read [every-page.md](every-page.md) for the parts that all pages share.
 
-**Page to copy:** [Line height](../../design-terms/typography/line-height.md), for the whole page. For a term with few connections, copy the length of [Ascender](../../design-terms/typography/ascender.md).
+**Page to copy:** [Line height](../../design-terms/typography/line-height.md), for the whole page. For a term with few connections, copy the length of [Ascender](../../design-terms/typography/ascender.md). For a term that is also the name of a setting, look at [Letter spacing](../../design-terms/typography/letter-spacing.md) too: it says what the term is first, and then what the setting does.
 
 ## Headings, in order
 
@@ -45,16 +45,20 @@ The gap is small, and the person counting knew which answer was which, so it is 
 
 Sam, about Line height: "So the ways I do things today based on the ADRs you've read, thats what you can put in the future friendly approach to line height! It is how I work today. I like the table approach as well."
 
-- Write it from her newest accepted decision records, never from one moment in a workshop. The first draft on Line height did that, and it said the opposite of how she works.
-- A reviewer compares every piece of advice on the page, not only this section, with those records.
-- Using the section on other typography pages is Claude's reading of her words, so show her each one.
+Other typography pages get the section too, where she has a way of her own to share. Sam, 2026-12-29: "We can add a section in the template for the Future friendlly approach to TOPICNAME and you can share some of my skill pro tips/rules of thumb. But that could be a pass across all the typography related terms done separately by an agent after we get the terms sorted."
+
+- **Not yet.** The pages get it in that one pass, and nobody adds it before. On 2026-12-26 she said "not right now" for Letter spacing and Measure, and that holds until then.
+- Write it from her newest accepted decision records, and from the tips and rules of thumb in her own working notes on typography, which are private. A note marked "to confirm" is not a decision, and where two differ, the newer one wins.
+- Never write it from one moment in a workshop. The first draft on Line height did that, and it said the opposite of how she works.
+- A reviewer compares every piece of advice on the page, not only this section, with those records and notes.
+- Show her each one before it is published, because the page gives it as her way (Claude's proposal).
 
 ## State
 
 | | |
 | --- | --- |
 | State | Still changing. The opening of the Definition, and what "Why it matters" holds, are settled |
-| Last changed | 2026-12-29: how script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. Baseline and Line height keep their own openings. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
-| In the current shape, apart from the new opening of "Why it matters" | All 17 pages, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md). Letter spacing is a [pointer](short-pages.md#a-pointer) |
-| Open | Whether every typography page with a matching decision record gets "Future friendly approach to ...". Sam plans to edit the pages by hand when she reads the whole group |
+| Last changed | 2026-12-29: "Future friendly approach to ..." is for other pages too, in a later pass. Letter spacing is a full page. How script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. Baseline and Line height keep their own openings. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
+| In the current shape, apart from the new opening of "Why it matters" | All 17 pages, Letter spacing included, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md) |
+| Open | Which pages get "Future friendly approach to ...", and what each one says, in the later pass. Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |
