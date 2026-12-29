@@ -45,7 +45,7 @@ Kerning is not [tracking](tracking.md), which changes the space between all the 
 | Who | What they do |
 | --- | --- |
 | The type designer | Finds the pairs that sit badly together, and stores how far to move each one. Most fonts hold hundreds of these pairs, and some hold thousands.<sup>6</sup> In an [OpenType](../../programming-terms/fonts/opentype.md) font, they are usually stored as a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>7</sup> An older font can keep them in a table that is also named `kern`.<sup>8</sup> |
-| Software | Uses the pairs, or ignores them. Some tools can work out the gaps by themselves instead, as Adobe InDesign does with its Optical setting.<sup>9</sup> In [CSS](../../programming-terms/css.md), the code that styles web pages, the property `font-kerning` turns the pairs in the `kern` feature on or off.<sup>10</sup> It changes nothing in a font that holds no kerning.<sup>11</sup> |
+| Software | Uses the pairs, or ignores them. Some tools can work out the gaps by themselves instead, as Adobe InDesign does with its Optical setting.<sup>9</sup> In [CSS](../../programming-terms/css.md), the code that styles web pages, the property `font-kerning` turns the pairs in the `kern` feature, or in the older `kern` table, on or off.<sup>10</sup> It changes nothing in a font that holds no kerning.<sup>11</sup> |
 | The designer | Chooses the font, and adjusts a pair by hand now and then in very large type. |
 
 The kerning in a font works only between its own glyphs. So in a browser, two letters that are shown in different fonts have no kerning between them.<sup>12</sup>
@@ -58,7 +58,7 @@ If we zoom out to look at a [design system](../design-system.md), kerning is par
 
 Think of a large headline on your home page, with the word "To" in it. Then your [brand](../design-tokens/brand.md) changes its typeface from Raleway to Open Sans. In Raleway, the "o" moves a little closer to the "T". The Open Sans that we tested, from Google Fonts, had no kerning in its file, so the "o" stayed where it was.<sup>18</sup> The words and the size are the same as before, but now there can be a gap that catches the eye.
 
-It can also happen in the middle of a word. When your font has no shape for a letter, software usually shows that letter in another font, called a [fallback font](../../programming-terms/fonts/fallback-font.md). In a browser, the gaps beside that letter then get no kerning. So also look at words with the letters that a font may not have, such as the `ế` in `Tiếng Việt` ("Vietnamese").
+It can also happen in the middle of a word. When your font has no shape for a letter, software usually shows that letter in another font, called a [fallback font](../../programming-terms/fonts/fallback-font.md). In a browser, there is then no kerning between that letter and a letter in your main font. So also look at words with the letters that a font may not have, such as the `ế` in `Tiếng Việt` ("Vietnamese").
 
 Look again when you add a language in another script. Good kerning in your [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters tells you nothing about the font that shows your Arabic text. You cannot fix the kerning later with a [design token](../design-token.md), because no token can add kerning to a font that has none.
 
@@ -67,12 +67,12 @@ Look again when you add a language in another script. Good kerning in your [Lati
 | Do | Don't |
 | --- | --- |
 | Look at the kerning before you choose a font. For a font with Latin letters, ask a developer to show a word with `font-kerning` set to `normal`, and then to `none`. If nothing moves, the font has no kerning for that word that this property can turn on. Do not use this test for every script: a Devanagari font can keep its kerning in another feature, `dist`, which stays on.<sup>19</sup> Set real words at the sizes you use, in every language the product supports, and ask somebody who reads that language. | Judge a font by its Latin letters alone. |
-| Keep kerning turned on. Butterick's Practical Typography, a style guide, says to always use it.<sup>20</sup> In CSS, `font-kerning: normal` applies the kerning in the font.<sup>21</sup> | Assume that it is on. With the `auto` setting the browser decides, and it may turn it off for small text.<sup>22</sup> |
-| After a change of font, look at your largest headlines again. Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>23</sup> To find an uneven gap, flip the text upside down,<sup>24</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that comes with most well-designed fonts is fine for smaller text,<sup>25</sup> and a change by hand is not saved in the font. |
+| Keep kerning turned on. Butterick's Practical Typography, a style guide, says to always use it.<sup>20</sup> In CSS, `font-kerning: normal` applies the kerning in the font.<sup>21</sup> In a column of numbers, turn it off, because in some fonts it moves digits out of line.<sup>22</sup> | Assume that it is on. With the `auto` setting the browser decides, and it may turn it off for small text.<sup>23</sup> |
+| After a change of font, look at your largest headlines again. Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>24</sup> To find an uneven gap, flip the text upside down,<sup>25</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that comes with most well-designed fonts is fine for smaller text,<sup>26</sup> and a change by hand is not saved in the font. |
 
 ### Common mistake
 
-**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>26</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, [Letter spacing](letter-spacing.md), does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two characters and then change the letter spacing.<sup>27</sup>
+**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>27</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, [Letter spacing](letter-spacing.md), does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two characters and then change the letter spacing.<sup>28</sup>
 
 ***
 
@@ -114,7 +114,7 @@ Look again when you add a language in another script. Good kerning in your [Lati
 <summary>To find it in a font or in code: what is it called there? (6)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Kerning moves the shapes on the screen, and the characters in the text stay the same
-* [CSS](../../programming-terms/css.md): the code that styles web pages. Its `font-kerning` property can turn the `kern` feature of a font on or off, and it cannot add any
+* [CSS](../../programming-terms/css.md): the code that styles web pages. Its `font-kerning` property can turn the kerning named `kern` in a font on or off, and it cannot add kerning to a font that has none
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Kerning is stored for pairs of glyphs
 * [GPOS](../../programming-terms/fonts/gpos.md): the part of a font that says where glyphs go. The kerning of an OpenType font can be kept there
 * [OpenType](../../programming-terms/fonts/opentype.md): a font file format. It names its kerning feature `kern`
@@ -133,9 +133,9 @@ Look again when you add a language in another script. Good kerning in your [Lati
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Kerning</summary>
+<summary>Backlinks: 20 pages that link to Kerning</summary>
 
-**Typography (2):** [Letter spacing](letter-spacing.md) · [Tracking](tracking.md)
+**Typography (3):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (11):** [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 
@@ -176,9 +176,10 @@ Look again when you add a language in another script. Good kerning in your [Lati
 19. "the feature ‘dist’ can be used in the same way as the ‘kern’ feature" and "it does not rely on the application to enable kerning" - Developing OpenType Fonts for Devanagari Script, Microsoft Learn [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
 20. "Always use kerning" - Kerning, Butterick's Practical Typography [https://practicaltypography.com/kerning.html](https://practicaltypography.com/kerning.html)
 21. "Font kerning information stored in the font must be applied" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
-22. "The browser determines whether font kerning should be used or not. For example, some browsers will disable kerning on small fonts" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
-23. "you should always check and, if necessary, kern manually when you’re setting type at large sizes (such as for posters, wordmarks, headlines etc)" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
-24. "Flip the text horizontally or vertically. This is a classic trick" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
-25. "Most well-designed typefaces (especially those from foundries that spend time on spacing, like Pangram Pangram) include kerning pairs that cover common scenarios, and should be completely fine for smaller copy sizes" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
-26. "Unlike kerning, which affects only designated pairs of letters, letterspacing affects every pair" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
-27. "To replicate kerning, place the cursor between two letters and adjust the letter spacing" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+22. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, at a font size of 16px. In Arial, `8,000.00` was 62px wide and `1,111.11` was 59px, with and without `font-variant-numeric: tabular-nums`. With `font-kerning: none`, both were 62px. In the font file, all ten digits have the same width. The two amounts behaved in the same way in Times New Roman and Palatino
+23. "The browser determines whether font kerning should be used or not. For example, some browsers will disable kerning on small fonts" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
+24. "you should always check and, if necessary, kern manually when you’re setting type at large sizes (such as for posters, wordmarks, headlines etc)" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
+25. "Flip the text horizontally or vertically. This is a classic trick" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
+26. "Most well-designed typefaces (especially those from foundries that spend time on spacing, like Pangram Pangram) include kerning pairs that cover common scenarios, and should be completely fine for smaller copy sizes" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
+27. "Unlike kerning, which affects only designated pairs of letters, letterspacing affects every pair" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
+28. "To replicate kerning, place the cursor between two letters and adjust the letter spacing" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
