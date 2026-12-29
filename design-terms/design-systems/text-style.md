@@ -58,11 +58,11 @@ It also helps to know what a text style leaves out, because that depends on the 
 | Font family, weight and size | Colour |
 | Line height and [letter spacing](../typography/letter-spacing.md) | Alignment |
 | Space between paragraphs, and indents | How the text box resizes |
-| Underlines and other decoration | [Fallback fonts](../../programming-terms/fonts/fallback-font.md) |
+| Underlines and other decoration | [Fallback fonts](../../programming-terms/fonts/fallback-font.md), because the style holds one font<sup>2</sup> |
 | Letter case, such as all capitals, and lists | |
 | [OpenType features](../../programming-terms/fonts/opentype-features.md), instructions built into a font, some of them optional | |
 
-In Figma, colour is a separate decision, so the same style can be dark on a page and white on a button. In Sketch, another design tool, you can choose whether to include the colour.<sup>2</sup>
+In Figma, colour is a separate decision, so the same style can be dark on a page and white on a button. In Sketch, another design tool, you can choose whether to include the colour.<sup>3</sup>
 
 ### How teams do it
 
@@ -70,10 +70,10 @@ These published design systems all have names for their text. They build the nam
 
 | Design system | How it names text | An example |
 | --- | --- | --- |
-| [Atlassian](https://atlassian.design/foundations/typography) | The kind of text, then a size in words | `font.heading.large`<sup>3</sup> |
-| [Primer](https://primer.style/product/primitives/typography/), by GitHub | The kind of text, then a size in words. `shorthand` means that all the settings come together<sup>4</sup> | `--text-title-shorthand-large`<sup>5</sup> |
-| [Carbon](https://carbondesignsystem.com/elements/typography/type-sets/), by IBM | The kind of text, then a number. `heading-01` is 14 pixels and `heading-07` is 54 pixels, so here a bigger number means bigger text | `heading-03`<sup>6</sup> |
-| [USWDS](https://designsystem.digital.gov/utilities/font-size-and-family/), the U.S. government's design system | It has small classes, which are names a developer adds to text on a web page to style it. One sets the font and the size, and another sets the weight | `.font-heading-lg`<sup>7</sup> and `.text-bold`<sup>8</sup> |
+| [Atlassian](https://atlassian.design/foundations/typography) | The kind of text, then a size in words | `font.heading.large`<sup>4</sup> |
+| [Primer](https://primer.style/product/primitives/typography/), by GitHub | The kind of text, then a size in words. `shorthand` means that all the settings come together<sup>5</sup> | `--text-title-shorthand-large`<sup>6</sup> |
+| [Carbon](https://carbondesignsystem.com/elements/typography/type-sets/), by IBM | The kind of text, then a number. `heading-01` is 14 pixels and `heading-07` is 54 pixels, so here a bigger number means bigger text | `heading-03`<sup>7</sup> |
+| [USWDS](https://designsystem.digital.gov/utilities/font-size-and-family/), the U.S. government's design system | It has small classes, which are names a developer adds to text on a web page to style it. One sets the font and the size, and another sets the weight | `.font-heading-lg`<sup>8</sup> and `.text-bold`<sup>9</sup> |
 
 ### Common mistake
 
@@ -138,8 +138,9 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>To use a text style in more languages and themes: what has to be checked again? (4)</summary>
+<summary>To use a text style in more languages and themes: what has to be checked again? (5)</summary>
 
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the one in the style is not available, or has no shape for a character. The style does not say which font that is, so look for the list in the code
 * [Figma variable](../figma-variable.md): a value saved under a name in Figma. It can hold another typeface for each language, so check which text styles use it
 * [Language](../../language-terms/linguistics/language.md): try each style with real text in every language you support
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols, marks and rules used to write one or more languages. A line height that suits English text can be too tight for the marks in another script
@@ -186,10 +187,11 @@ To try this with your own text styles, start here.
 ## Cited sources
 
 1. "Use the table below to see which properties are included in text styles." and "Color / fill" and "Horizontal and vertical alignment" and "Resizing behavior" - Create and apply text styles, Figma Learn [https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles](https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles)
-2. "you can choose whether to include color and alignment as part of the style." - Text Styles, Sketch [https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/)
-3. "font.heading.large" - Typography, Atlassian Design System [https://atlassian.design/foundations/typography](https://atlassian.design/foundations/typography)
-4. "Use the font declaration to set all font properties at once" - Typography, Primer (GitHub) [https://primer.style/product/primitives/typography/](https://primer.style/product/primitives/typography/)
-5. "--text-title-shorthand-large" - Typography, Primer (GitHub) [https://primer.style/product/primitives/typography/](https://primer.style/product/primitives/typography/)
-6. "heading-01 Type: IBM Plex Sans Size: 14px", "heading-03 Type: IBM Plex Sans Size: 20px" and "heading-07 Type: IBM Plex Sans Size: 54px" - Type sets, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/typography/type-sets/](https://carbondesignsystem.com/elements/typography/type-sets/)
-7. "Type-based size and family utilities" and ".font-heading-lg" - Font size and family, U.S. Web Design System [https://designsystem.digital.gov/utilities/font-size-and-family/](https://designsystem.digital.gov/utilities/font-size-and-family/)
-8. "CSS property: font-weight" and ".text-bold" - Text styles, U.S. Web Design System [https://designsystem.digital.gov/utilities/text-styles/](https://designsystem.digital.gov/utilities/text-styles/)
+2. "fontName: FontName" - TextStyle, Figma Plugin API [https://developers.figma.com/docs/plugins/api/TextStyle/](https://developers.figma.com/docs/plugins/api/TextStyle/) ; "readonly family: string" - FontName, Figma Plugin API [https://developers.figma.com/docs/plugins/api/FontName/](https://developers.figma.com/docs/plugins/api/FontName/)
+3. "you can choose whether to include color and alignment as part of the style." - Text Styles, Sketch [https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/)
+4. "font.heading.large" - Typography, Atlassian Design System [https://atlassian.design/foundations/typography](https://atlassian.design/foundations/typography)
+5. "Use the font declaration to set all font properties at once" - Typography, Primer (GitHub) [https://primer.style/product/primitives/typography/](https://primer.style/product/primitives/typography/)
+6. "--text-title-shorthand-large" - Typography, Primer (GitHub) [https://primer.style/product/primitives/typography/](https://primer.style/product/primitives/typography/)
+7. "heading-01 Type: IBM Plex Sans Size: 14px", "heading-03 Type: IBM Plex Sans Size: 20px" and "heading-07 Type: IBM Plex Sans Size: 54px" - Type sets, Carbon Design System (IBM) [https://carbondesignsystem.com/elements/typography/type-sets/](https://carbondesignsystem.com/elements/typography/type-sets/)
+8. "Type-based size and family utilities" and ".font-heading-lg" - Font size and family, U.S. Web Design System [https://designsystem.digital.gov/utilities/font-size-and-family/](https://designsystem.digital.gov/utilities/font-size-and-family/)
+9. "CSS property: font-weight" and ".text-bold" - Text styles, U.S. Web Design System [https://designsystem.digital.gov/utilities/text-styles/](https://designsystem.digital.gov/utilities/text-styles/)
