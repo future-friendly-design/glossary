@@ -137,13 +137,13 @@ To make the next handoff easier, try this. If another way suits your team, use i
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Handoff</summary>
+<summary>Backlinks: 13 pages that link to Handoff</summary>
 
 **Design systems (7):** [Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Interaction state](interaction-state.md) · [Sibling component](sibling-component.md)
 
 **Writing systems & script terms (1):** [Joining](../../language-terms/writing-systems-and-scripts/joining.md)
 
-**Typography (1):** [Vertical trim](../typography/vertical-trim.md)
+**Typography (2):** [Leading](../typography/leading.md) · [Vertical trim](../typography/vertical-trim.md)
 
 **Design tokens (1):** [Design token](../design-token.md)
 
