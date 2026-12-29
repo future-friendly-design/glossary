@@ -42,21 +42,21 @@ In typography, the x-height is the distance from the baseline to the top of shor
 
 [**Ascender**](ascender.md)
 
-In typography, an ascender is the part of a glyph that rises above the x-height, which is the height of short lowercase letters such as x.
+In typography, an ascender is the part of a glyph that reaches higher than short symbols.
 
 [**Descender**](descender.md)
 
-In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that letters such as x sit on.
+In typography, a descender is the part of a glyph that drops below the baseline, which is the invisible line that symbols such as x sit on.
 
 
 
 #### Space between characters
 
-Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount, and letter spacing is another name for it, used in Figma and CSS.
+Letter spacing is the space between characters, and the name of the setting for it in Figma and CSS. Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount.
 
 [**Kerning**](kerning.md)
 
-In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.
+In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that the gaps between them look even.
 
 [**Tracking**](tracking.md)
 
@@ -64,7 +64,7 @@ In typography, tracking is the adjustment of the space between all the character
 
 [**Letter spacing**](letter-spacing.md)
 
-In typography, letter spacing is another name for tracking, the adjustment of the space between all the characters in a piece of text by the same amount.
+In typography, letter spacing is the space between the characters in a piece of text.
 
 
 
@@ -106,7 +106,7 @@ In typography, readability is how comfortably a reader can move through a block 
 
 #### Styles a typeface can include
 
-Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with something else. A script typeface looks like handwriting, and a script is also a set of symbols used for writing.
+Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with something else. A script typeface looks like handwriting, and a script is also a set of symbols used to write one or more languages.
 
 [**Small caps**](small-caps.md)
 
@@ -124,7 +124,7 @@ In typography, a script typeface is a typeface drawn to look like handwriting.
 
 #### Terms from other sections
 
-These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface. The ascent and descent are two numbers in it, and font weight is one of the things that describes it. A text style saves the decisions about a kind of text together. The last two describe how a script sits on its lines and which way the lines run.
+These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface. The ascent and descent are two measurements in it, and font weight is one of the things that describes it. A text style saves the decisions about a kind of text together. The last two describe how a script sits on its lines and which way the lines run.
 
 [**Font**](../../programming-terms/fonts/font.md)
 

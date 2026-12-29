@@ -21,7 +21,7 @@ related:
   - leading
   - typography
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,15 +48,17 @@ A text box, the invisible box around the text, is normally taller than the symbo
 
 Vertical trim can remove both kinds of space.<sup>3</sup> It only cuts above the first line and below the last one,<sup>4</sup> so the lines in between stay the same distance apart. In CSS, a trimmed text box is shorter.<sup>5</sup> In CSS and in Figma, the [component](../component.md) around it can get shorter too.<sup>6</sup> In CSS, a developer can choose the edges. In Figma, the trim is on or off, and its top edge is the cap height.<sup>7</sup> A [text style](../design-systems/text-style.md) in Figma can hold the trim.<sup>8</sup>
 
+Trimming to the cap height only suits a [script](../../language-terms/writing-systems-and-scripts/script.md) that has capital letters, because the cap height is the height of those letters. A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md).
+
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), vertical trim is part of typography, and is related to the [components](../component.md) that hold text, such as a button, to the [spacing](../design-tokens/spacing.md) inside them, and to the [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of symbols used for writing, that your product uses. It matters because the padding of a button starts at the edge of the text box, and that box also holds empty space. So your team has to decide which text gets a trim, in which scripts, and how much padding the button then needs. Then a label can sit in the middle of its button.
+If we zoom out to look at a [design system](../design-system.md), vertical trim is part of typography, and is related to the [components](../component.md) that hold text, such as a button, to the [spacing](../design-tokens/spacing.md) inside them, and to the scripts your product uses. It matters because the padding of a button starts at the edge of the text box, and that box also holds empty space. So your team has to decide which text gets a trim, in which scripts, and how much padding the button then needs. Then a label can sit in the middle of its button.
 
 Put a short label in a button with the same padding above and below. The label can still sit a little too low or too high, because the empty space in its text box is not always the same on both sides. With a trim to the capitals and the baseline, that space is gone.<sup>9</sup> In all ten fonts that we tested, in Chrome 159 and Firefox 162 in December 2026, the capitals then had the same space above and below them.<sup>10</sup>
 
 The button also gets shorter when its height comes from its text, so choose the padding again. We tested a button that was 48 pixels tall, in ten fonts, in the same two browsers. With a trim on the label, it was 34.4 to 35.6 pixels tall. The numbers differ because the cap height can be different in each [typeface](../../programming-terms/fonts/typeface.md).<sup>11</sup> <sup>12</sup> So look again at the buttons with a trimmed label when the font changes.
 
-Then think about the [languages](../../language-terms/linguistics/language.md) you support. English and Vietnamese are both written in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md) above its letters, as in Tiếng Việt ("Vietnamese"). When the text box is trimmed to the capitals, those marks can stick out of the top, and they are more likely to overlap what is above.<sup>13</sup> So if a label will be translated, or shows a person's name, leave room for the marks, or do not trim.
+Then think about the languages you support. English and Vietnamese are both written in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md) above its letters, as in Tiếng Việt ("Vietnamese"). When the text box is trimmed to the capitals, those marks can stick out of the top, and they are more likely to overlap what is above.<sup>13</sup> So if a label will be translated, or shows a person's name, leave room for the marks, or do not trim.
 
 ### Example
 
@@ -135,14 +137,14 @@ The top of the capitals and the baseline do not fit every script, but Chrome 159
 * [Language](../../language-terms/linguistics/language.md): two languages can share a script and still need a different trim. Vietnamese stacks marks above its letters, and English does not
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capitals, so the cap height can be an edge. Accents above the capitals still end up outside the box
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Leave room for the marks outside the box, or do not trim
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The top of the capitals fits the text only in a script that has capitals
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The top of the capitals fits the text only in a script that has capitals
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): sits on a baseline, and it has no capitals. Its marks can end up outside a trimmed box, so check with real words
 
 </details>
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Vertical trim</summary>
+<summary>Backlinks: 14 pages that link to Vertical trim</summary>
 
 **Typography (6):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Line height](line-height.md)
 
@@ -151,6 +153,8 @@ The top of the capitals and the baseline do not fit every script, but Chrome 159
 **Design tokens (1):** [Spacing](../design-tokens/spacing.md)
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
+
+**Font terms (1):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

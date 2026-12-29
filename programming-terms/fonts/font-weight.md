@@ -142,7 +142,7 @@ For a design system, this means doing three things:
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Font weight</summary>
+<summary>Backlinks: 23 pages that link to Font weight</summary>
 
 **Font terms (8):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -150,7 +150,7 @@ For a design system, this means doing three things:
 
 **Language & linguistic terms (1):** [Creole](../../language-terms/linguistics/creole.md)
 
-**Typography (1):** [Tracking](../../design-terms/typography/tracking.md)
+**Typography (3):** [Legibility](../../design-terms/typography/legibility.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md)
 
 **Design tokens (3):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token type](../../design-terms/design-tokens/token-type.md)
 

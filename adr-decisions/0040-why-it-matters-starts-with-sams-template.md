@@ -1,7 +1,7 @@
 # 0040. "Why it matters" starts with Sam's template, in her words
 
 **Status:** Accepted, with the parts under "What Claude proposed" and "Added 2026-12-28" still proposed
-**Last updated:** 2026-12-28
+**Last updated:** 2026-12-29
 
 > Revision note (2026-12-28): the end of the template below has changed, and Sam's own words in it have not.
 > The opening now says what the team decides; the current words are in `every-page.md`, and the reason is in "Added 2026-12-28" under Implementation notes.
@@ -98,4 +98,4 @@ A few older pages still give choosing a language as a reason, such as Ethnologue
 **Open:** on design token, design system and systems thinking pages, whether the case keeps showing what goes wrong without the term.
 
 ### Documented in:
-`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems" and "What may repeat, and what may not"), and the other templates in that folder; `maintainer-docs/how-the-glossary-works.md`; `maintainer-docs/systems-maps/README.md`; [0019](0019-a-fact-lives-on-one-page.md); `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.
+`maintainer-docs/entry-templates/every-page.md` ("Why it matters in design systems", "What may repeat, and what may not", and, for grade 7, "Two principles for the whole page"), and the other templates in that folder; `maintainer-docs/how-the-glossary-works.md`; `maintainer-docs/systems-maps/README.md`; [0019](0019-a-fact-lives-on-one-page.md); `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`.
