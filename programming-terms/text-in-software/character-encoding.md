@@ -21,7 +21,7 @@ related:
   - characters-encoding
 child_of: characters-encoding
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,25 +42,17 @@ tags:
 
 A character encoding is the agreed way of turning [characters](character.md) into bytes, the small numbers a computer can store, and back again so they can be displayed as text in software.<sup>1</sup>
 
-### Why it matters in design systems
+A computer can only store numbers. Not letters, not shapes, only numbers. So to save the word "cat", something has to turn `c`, `a`, and `t` into numbers, and turn those numbers back into letters when the file is opened again.
 
-Every label in a [design system](../../design-terms/design-system.md), and every name saved from its forms, is stored with a character encoding. An older one, in any tool or database, can limit whose names the product can save.
+For that to work, both ends have to agree on which number means which character. That agreement is the character encoding. In its simplest form it is a list, with a number beside each character.
 
-Somebody types their name, नमन, into a form, and the next page shows `???`. Some of the software behind the form was using a character encoding that cannot store these characters, so it saved a plain `?` for each one.<sup>2</sup> The name is then gone from what was saved, and correcting the encoding afterwards does not bring it back.
+Early character encodings did two jobs at once: they listed the characters, and set the number for each one. Many had room for about 256 characters. Some covered English and some European [languages](../../language-terms/linguistics/language.md), and left no room for Hindi, Chinese, or Amharic, because the people who built them were not designing for those languages. Usually, two encodings could not be mixed in one page or one database, the place where a product keeps its saved data.<sup>2</sup>
 
-The form field is not broken, and a name such as Anna usually goes through, so the team may not notice. In its design system, a team can say that every tool and database uses a character encoding that can store the names of all its users, and test each form with नमन as well as Anna.
+[Unicode](unicode.md) split those two jobs. Unicode now owns the list, and aims to give every character a number of its own, called a [code point](code-point.md).<sup>3</sup> The character encoding owns the second half: the rule for writing those numbers into a file.<sup>4</sup>
 
-The reason is in how a computer stores text. A computer can only store numbers. Not letters, not shapes, only numbers. So to save the word "cat", something has to turn `c`, `a`, and `t` into numbers, and turn those numbers back into letters when the file is opened again.
+That is why [UTF-8](utf-8.md) is not an alternative to Unicode. It is one of Unicode's own encodings, and it can store every character Unicode has ever assigned, in one to four bytes.<sup>5</sup> Latin-1 is one of the older lists for character encoding, still sitting in older files and databases.
 
-For that to work, both ends have to agree on which number means which character. That agreement is the character encoding. In its simplest form it is a list, with a number beside each character. If the software that saves the text uses one character encoding and the software that opens it uses a different one, the text being shown as [glyphs](../fonts/glyph.md) on the page, the shapes you see, can be different from the characters being stored in the file to represent the text. This time, unlike the `???`, nothing in the file changed. The numbers are still there, they were just turned back into characters using the wrong list, which is why the original text can often be recovered.
-
-Early character encodings did two jobs at once: they listed the characters that software could store, and set the number that each one was saved as. Many had room for about 256 characters. Some of those encodings covered English and some European [languages](../../language-terms/linguistics/language.md), and left no room for Hindi, Chinese, or Amharic, because the people who built them were not designing for those languages. It is usually not possible to mix two character encodings in one page or one database, which made supporting more than a few languages difficult.<sup>3</sup>
-
-[Unicode](unicode.md) split those two jobs. Unicode now owns the list, aiming to give every character in every [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) its own number, called a [code point](code-point.md).<sup>4</sup> The character encoding owns the second half: the rule for writing those numbers into a file.<sup>5</sup>
-
-That is why [UTF-8](utf-8.md) is not an alternative to Unicode. UTF-8 is one of Unicode's own encodings, and it can store every character Unicode has ever assigned, using between one and four bytes per character.<sup>6</sup> Latin-1 is one of the older lists for character encoding, still sitting in older files and databases.
-
-Here is the same text stored under two different character encodings. The stored values are written in hexadecimal, a base-16 way of counting that developers use, so the number 65 appears as `41`:
+Here are three characters in two encodings. The last one, `न`, belongs to [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the [script](../../language-terms/writing-systems-and-scripts/script.md) that Hindi is written in. The stored values are in hexadecimal, a way of counting with sixteen digits that developers use, so 65 appears as `41`:
 
 | Character | Unicode's number | Stored by UTF-8 as | Stored by Latin-1 as   |
 | --------- | ---------------- | ------------------ | ---------------------- |
@@ -68,21 +60,38 @@ Here is the same text stored under two different character encodings. The stored
 | `é`       | 233              | `C3 A9`            | `E9`                   |
 | `न`       | 2344             | `E0 A4 A8`         | cannot store it at all |
 
-Two things fall out of that table. Text written by one encoding and read by the other can come out wrong: save `é` as UTF-8 and it is stored as `C3 A9`, but Latin-1 reads each number as a whole character, so you get `Ã` and `©` instead. That failure has a name, mojibake.<sup>7</sup> And Latin-1 simply has no number for `न`, so a product using it cannot store the `न` in a name at all. Not truncated, not garbled. Impossible.
+Two things can go wrong. The first is about reading. If the software that saves the text uses one character encoding and the software that opens it uses a different one, the text being shown as [glyphs](../fonts/glyph.md) on the page, the shapes you see, can be different from the characters being stored in the file to represent the text. Save `é` as UTF-8 and it is stored as `C3 A9`, but Latin-1 reads each number as a whole character, so you get `Ã` and `©` instead. That failure has a name, mojibake.<sup>6</sup> Nothing in the file changed, so the original text can often be recovered.
 
-What happens to that name then depends on the software. Some software stops with an error. Some saves a plain `?` for each character it cannot store, as in the form at the start. That is one way people's names turn into question marks. A web form can do something else: it can send a code in place of the character, `&#2344;` for `न`, and a reader may then see the code.<sup>8</sup>
+The second is about saving. Latin-1 simply has no number for `न`, so a product using it cannot store the `न` in a name at all. Not truncated, not garbled. Impossible. Some software then stops with an error, and some saves a plain `?` in its place.<sup>7</sup>
+
+### Why it matters in design systems
+
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a character encoding is part of the code that stores text, and is related to the [components](../../design-terms/component.md) where people type, such as a form field. It matters because one older encoding, in any tool behind the form, can limit whose names the product can save. So your team has to decide which character encoding every tool and database has to use, and test the forms with names in more than one script. Then people see their names the way they typed them.
+
+Somebody types their name, नमन, into a form, and the next page shows `???`. Some software behind the form used a character encoding that has no numbers for these characters. Correcting the encoding afterwards does not bring the name back. If no other tool still has it, the person has to type it again.
+
+A name such as Anna usually goes through, so the team may not notice. In its design system, a team can say that every tool and database uses UTF-8, and that each form is tested with नमन as well as Anna.
 
 ### Common mistake
 
-Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool in the chain has a default that is probably UTF-8 but might not be. The bug then hides through the entire build, because English text looks identical under almost every encoding. It appears the first time somebody enters an accented name, a curly quotation mark, an emoji, or any [script](../../language-terms/writing-systems-and-scripts/script.md) other than Latin. By then the broken text is usually already saved, which is what makes this expensive: you are repairing stored data, not changing code.
+Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool has a default that is probably UTF-8 but might not be. The bug then hides, because plain English letters look right in almost every encoding that browsers can read.<sup>8</sup> It appears the first time somebody enters an accented name, a curly quotation mark, an emoji, or any script other than [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). By then the broken text is usually already saved, so you are repairing stored data, not changing code.
 
 ### In practice
 
-For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard requires that new formats and protocols, and existing ones used in new contexts, use it exclusively.<sup>9</sup> What a design systems team can actually do about it:
+For files and the web, the answer is always UTF-8. The WHATWG, the group that writes the HTML standard, requires it for new formats.<sup>9</sup> What a design systems team can actually do about it:
 
-* **Ask what the whole chain uses.** Design tool, front end, database, API, exports, and any spreadsheet a translator opens. One step disagreeing can corrupt everything after it, and the step that breaks it is rarely the one where anybody notices. To find it, follow one name from step to step, and look for the first place where it is stored wrong. A designer can look at the steps that people can open, such as the form, an export or the spreadsheet. A developer can look up the same name in the database and in the data that one step sends to the next.
-* **Test with text you cannot read.** Put a name in a script your team does not use into every form, save it, load it back, and look at it. Testing in English cannot find this class of bug, which is exactly why it reaches real users.
-* **Learn to tell it apart from a [font](../fonts/font.md) problem.** Text turning into `Ã©`-style rubble is an encoding failure: the right characters were stored, then read with the wrong list. A `�` can be an encoding failure too, or text that some software cut in the middle of a character, for example to fit a limit: the software read something that it could not turn into a character,<sup>10</sup> and what is stored may still be right. A plain `?` inside a name usually means that the character was lost when a step saved or exported the text. If no earlier step still has the name, somebody has to enter it again. Empty boxes are a [font coverage](../fonts/font-coverage.md) failure: the right characters arrived, but no available font has a glyph to draw them. They all look equally broken on screen, and encoding and font problems go to completely different people to fix.
+* **Ask what the whole chain uses.** Design tool, website or app, database, exports, and any spreadsheet a translator opens. One step disagreeing can corrupt everything after it, and the step that breaks it is rarely the one where anybody notices. To find it, follow one name from step to step. A designer can look at the form, an export or the spreadsheet, and a developer at the database.
+* **Ask for the exact setting.** In the database MySQL, `utf8` has been the name of an older setting that has no room for emoji, or for scripts such as Adlam. The setting to ask for is `utf8mb4`.<sup>10</sup>
+* **Test with text you cannot read.** Put a name in a script your team does not use, and an emoji, into every form. Save them, load them back, and compare them with what you put in. Plain English letters cannot find this class of bug.
+* **Learn to tell it apart from a [font](../fonts/font.md) problem.** They look equally broken on screen, and often go to different people to fix:
+
+| What you see | What usually happened | What to do |
+| --- | --- | --- |
+| Odd characters, such as `Ã©` | The right characters were stored, then read with the wrong encoding | Ask a developer to read the text with the encoding it was saved in |
+| `�` | The software read something that it could not turn into a character:<sup>11</sup> the wrong encoding, or text that was cut in the middle of a character | Look at what is stored, because it may still be right |
+| A plain `?` inside a name | The character was lost when a step saved or exported the text | Look for an earlier step that still has the name |
+| A code such as `&#2344;` where `न` should be | A web form sent the code, because the encoding of its page cannot store the character<sup>12</sup> | Ask a developer to make the page use UTF-8, and to turn the code back into the character |
+| Empty boxes, called [tofu](../fonts/tofu.md) | A [font coverage](../fonts/font-coverage.md) problem: the characters arrived, but no available font has a glyph for them | Add a font that covers the script |
 
 ***
 
@@ -110,10 +119,11 @@ For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard 
 
 <details>
 
-<summary>To choose how text is stored: which encoding is it, and is it the same everywhere? (5)</summary>
+<summary>To choose how text is stored: which encoding is it, and is it the same everywhere? (6)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. It is the same in every Unicode encoding, and only the way it is written into the file changes
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that every tool and database stores text as UTF-8, and that forms are tested with names in several scripts
+* [Component](../../design-terms/component.md): a reusable part of an interface, such as a form field. The field can work, and the name can still be lost behind it, so test what comes back after saving
+* [Design system](../../design-terms/design-system.md): a set of related systems for the design decisions that teams, tools and technologies share. Say there that every tool and database stores text as UTF-8, and that forms are tested with names in several scripts
 * [Internationalization (i18n)](../internationalization-and-localization/internationalization.md): the work that prepares a product for other languages. Choose the encoding as part of it, before people start to save their names
 * [Unicode](unicode.md): the standard that gives every character a number. "We use Unicode" does not say which encoding a file has, so ask that as well
 * [UTF-8](utf-8.md): the encoding to use for files and the web. It takes one to four bytes for a character, so a database limit in bytes holds fewer Hindi characters than English ones
@@ -132,10 +142,11 @@ For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard 
 
 <details>
 
-<summary>To see whose names are at risk: which text did older encodings leave out? (4)</summary>
+<summary>To see whose names are at risk: which text did older encodings leave out? (5)</summary>
 
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Latin-1, an older encoding, has no number for `न`, so software that uses it cannot store that character in a name
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar. Many older encodings had room only for English and some European languages, so names in other languages may be lost in old files and databases
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write English, French and many other languages. Its plain letters look right in almost every encoding, and `é` may not, so test with accents too
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Test each form with a name in a script your team does not use, because English text can look right in the wrong encoding
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. An older encoding could not hold the characters of every one, so a list with names from many countries was hard to keep in one database
 
@@ -153,9 +164,9 @@ For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard 
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Character encoding</summary>
+<summary>Backlinks: 9 pages that link to Character encoding</summary>
 
-**Text encoding & character terms (5):** [Code point](code-point.md) · [Code unit](code-unit.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
+**Text encoding & character terms (6):** [Character](character.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
 
 **Font terms (1):** [Tofu](../fonts/tofu.md)
 
@@ -173,12 +184,14 @@ For files and the web, the answer is always UTF-8. The WHATWG Encoding Standard 
 ## Cited sources
 
 1. "The character encoding reflects the way the coded character set is mapped to bytes for manipulation in a computer" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
-2. "each non-ASCII character encodes as a question mark (?). If the application then decodes this data, the information is lost" - Character encoding in .NET, Microsoft Learn, on ASCII, an encoding with room for even fewer characters than Latin-1 [https://learn.microsoft.com/en-us/dotnet/standard/base-types/character-encoding](https://learn.microsoft.com/en-us/dotnet/standard/base-types/character-encoding)
-3. "it is usually impossible to combine different encodings on the same Web page or in a database, so it is usually very difficult to support multilingual pages using 'legacy' approaches to encoding" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
-4. "The Unicode Consortium provides a large, single character set that aims to include all the characters needed for any writing system in the world" ... "Units of a coded character set are known as code points" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
-5. "Mapping from a character set definition to the actual code units used to represent the data" - Unicode Glossary: Character Encoding Form [https://www.unicode.org/glossary/#character\_encoding\_form](https://www.unicode.org/glossary/#character_encoding_form)
-6. "The Unicode encoding form that assigns each Unicode scalar value to an unsigned byte sequence of one to four bytes in length" - Unicode Glossary: UTF-8 Encoding Form [https://www.unicode.org/glossary/#utf\_8\_encoding\_form](https://www.unicode.org/glossary/#utf_8_encoding_form)
-7. "Garbled or incorrectly rendered or processed characters, generally caused by using the wrong character encoding to interpret the bytes in a string or file" - Internationalization Glossary, W3C Group Note: Mojibake [https://www.w3.org/TR/i18n-glossary/#dfn-mojibake](https://www.w3.org/TR/i18n-glossary/#dfn-mojibake)
-8. "when a resource uses the windows-1252 encoding a server will not be able to distinguish between an end user entering “💩” and “`&#128169;`” into a form", on the encoding that browsers use when a page says Latin-1 - Encoding Standard, WHATWG, Security background [https://encoding.spec.whatwg.org/#security-background](https://encoding.spec.whatwg.org/#security-background)
+2. "it is usually impossible to combine different encodings on the same Web page or in a database, so it is usually very difficult to support multilingual pages using 'legacy' approaches to encoding" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
+3. "The Unicode Consortium provides a large, single character set that aims to include all the characters needed for any writing system in the world" ... "Units of a coded character set are known as code points" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
+4. "Mapping from a character set definition to the actual code units used to represent the data" - Unicode Glossary: Character Encoding Form [https://www.unicode.org/glossary/#character\_encoding\_form](https://www.unicode.org/glossary/#character_encoding_form)
+5. "The Unicode encoding form that assigns each Unicode scalar value to an unsigned byte sequence of one to four bytes in length" - Unicode Glossary: UTF-8 Encoding Form [https://www.unicode.org/glossary/#utf\_8\_encoding\_form](https://www.unicode.org/glossary/#utf_8_encoding_form)
+6. "Garbled or incorrectly rendered or processed characters, generally caused by using the wrong character encoding to interpret the bytes in a string or file" - Internationalization Glossary, W3C Group Note: Mojibake [https://www.w3.org/TR/i18n-glossary/#dfn-mojibake](https://www.w3.org/TR/i18n-glossary/#dfn-mojibake)
+7. "each non-ASCII character encodes as a question mark (?). If the application then decodes this data, the information is lost" - Character encoding in .NET, Microsoft Learn, on ASCII, an encoding with room for even fewer characters than Latin-1 [https://learn.microsoft.com/en-us/dotnet/standard/base-types/character-encoding](https://learn.microsoft.com/en-us/dotnet/standard/base-types/character-encoding); "Raise UnicodeError (or a subclass), this is the default" - Python documentation: codecs, on the setting "strict" [https://docs.python.org/3/library/codecs.html](https://docs.python.org/3/library/codecs.html)
+8. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: the letters, digits and signs of plain English (ASCII) read the same in 36 of the 38 encodings of the Encoding Standard that we tried. The two others were the two kinds of UTF-16
 9. "New protocols and formats, as well as existing formats deployed in new contexts, must use the UTF-8 encoding exclusively" - Encoding Standard, WHATWG, Names and labels [https://encoding.spec.whatwg.org/#names-and-labels](https://encoding.spec.whatwg.org/#names-and-labels)
-10. "On encoding, use ? (ASCII character). On decoding, use � (U+FFFD, the official REPLACEMENT CHARACTER)", for the setting "replace". Without a setting, the software stops: "The default error handler is 'strict'" - Python documentation: codecs [https://docs.python.org/3/library/codecs.html](https://docs.python.org/3/library/codecs.html)
+10. "alias for the utf8mb3 character set, but this usage is now deprecated" and "The recommended character set for MySQL is utf8mb4" - MySQL 8.4 Reference Manual, 12.9.3 The utf8 Character Set [https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8.html](https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8.html); "Supports BMP characters only (no support for supplementary characters)" - 12.9.2 The utf8mb3 Character Set [https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8mb3.html](https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8mb3.html)
+11. "On encoding, use ? (ASCII character). On decoding, use � (U+FFFD, the official REPLACEMENT CHARACTER)", for the setting "replace". Without a setting, the software stops: "The default error handler is 'strict'" - Python documentation: codecs [https://docs.python.org/3/library/codecs.html](https://docs.python.org/3/library/codecs.html)
+12. "when a resource uses the windows-1252 encoding a server will not be able to distinguish between an end user entering “💩” and “`&#128169;`” into a form", on the encoding that browsers use when a page says Latin-1 - Encoding Standard, WHATWG, Security background [https://encoding.spec.whatwg.org/#security-background](https://encoding.spec.whatwg.org/#security-background). Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: from a page in Latin-1, both sent `&#2344;` for `न`

@@ -181,7 +181,7 @@ To try this with your own components, start here.
 
 <details>
 
-<summary>Backlinks: 108 pages that link to Component</summary>
+<summary>Backlinks: 112 pages that link to Component</summary>
 
 **Design systems (33):** [Accessibility](design-systems/accessibility.md) · [Architecture decision record](architecture-decision-record.md) · [Breaking change](breaking-change.md) · [Child component](design-systems/child-component.md) · [Component anatomy](design-systems/component-anatomy.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Composed component](design-systems/composed-component.md) · [Condition](design-systems/condition.md) · [Deprecation](design-systems/deprecation.md) · [Design element](design-systems/design-element.md) · [Design system](design-system.md) · [Documentation](design-systems/documentation.md) · [Figma variable](figma-variable.md) · [Handoff](design-systems/handoff.md) · [Instance](design-systems/instance.md) · [Interaction state](design-systems/interaction-state.md) · [Main component](design-systems/main-component.md) · [Mode](design-systems/mode.md) · [Nested component](design-systems/nested-component.md) · [Parent component](design-systems/parent-component.md) · [Scoping](design-systems/scoping.md) · [Selection state](design-systems/selection-state.md) · [Sibling component](design-systems/sibling-component.md) · [Slot](design-systems/slot.md) · [Source of truth](source-of-truth.md) · [Theme](theme.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md) · [Variation](design-systems/variation.md) · [Versioning](design-systems/versioning.md) · [Wrapper](design-systems/wrapper.md)
 
@@ -199,7 +199,7 @@ To try this with your own components, start here.
 
 **Text shaping & layout terms (1):** [Text shaping](../programming-terms/text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (3):** [Enclosing mark](../programming-terms/text-in-software/enclosing-mark.md) · [Full-width](../programming-terms/text-in-software/full-width.md) · [Normalization](../programming-terms/text-in-software/normalization.md)
+**Text encoding & character terms (7):** [Character](../programming-terms/text-in-software/character.md) · [Character encoding](../programming-terms/text-in-software/character-encoding.md) · [Code point](../programming-terms/text-in-software/code-point.md) · [Enclosing mark](../programming-terms/text-in-software/enclosing-mark.md) · [Full-width](../programming-terms/text-in-software/full-width.md) · [Normalization](../programming-terms/text-in-software/normalization.md) · [Unicode](../programming-terms/text-in-software/unicode.md)
 
 **Browse by topic (1):** [Typography](../terms/typography.md)
 

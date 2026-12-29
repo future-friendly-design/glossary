@@ -323,7 +323,7 @@ Some languages are the example on another page:
 
 <details>
 
-<summary>Backlinks: 135 pages that link to Language</summary>
+<summary>Backlinks: 136 pages that link to Language</summary>
 
 **Language & linguistic terms (20):** [Agglutinative language](agglutinative-language.md) · [Autonym](autonym.md) · [Creole](creole.md) · [Dialect](dialect.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [Exonym](exonym.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [L1 speakers (first language)](l1-speakers.md) · [L2 speakers (second language)](l2-speakers.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
@@ -341,7 +341,7 @@ Some languages are the example on another page:
 
 **Text shaping & layout terms (3):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (10):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Code unit](../../programming-terms/text-in-software/code-unit.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Plane / Basic Multilingual Plane](../../programming-terms/text-in-software/plane-bmp.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-16](../../programming-terms/text-in-software/utf-16.md)
+**Text encoding & character terms (11):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Code unit](../../programming-terms/text-in-software/code-unit.md) · [Full-width](../../programming-terms/text-in-software/full-width.md) · [Grapheme](../../programming-terms/text-in-software/grapheme.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Plane / Basic Multilingual Plane](../../programming-terms/text-in-software/plane-bmp.md) · [Segmentation](../../programming-terms/text-in-software/segmentation.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-16](../../programming-terms/text-in-software/utf-16.md)
 
 **Browse by topic (3):** [Characters, encoding & text model](../../terms/characters-encoding.md) · [Reference sources](../../terms/reference-sources.md) · [Typography](../../terms/typography.md)
 
