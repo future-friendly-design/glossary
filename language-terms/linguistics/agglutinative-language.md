@@ -58,8 +58,8 @@ For the other things a new language needs, follow the steps in [Trace a language
 | Do | Don't |
 | --- | --- |
 | Test buttons, tabs and table headers with real text in an agglutinative language that you support, such as Turkish or Finnish. | Test only with the language the product was written in. |
-| Put one long word with no spaces in your [pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md), a test with fake translated text. | Add only extra short words, which can still wrap. |
-| Make the page reflow, so that people who enlarge it can read down without also scrolling sideways. WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires this at Level AA, except for content that has to be laid out both across and down, such as a map or a data table.<sup>13</sup> One way is to let text wrap, and to let a long word continue on the next line. | Set a fixed width that fits the words of one language, or cut off the end of a word, where the grammar may be. |
+| Put one long word with no spaces in your [pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md), a test with fake translated text. | Add only extra short words, which can still move to the next line. |
+| Let the page rearrange itself to fit the screen, which is called reflow, so that people who enlarge the page can read down without also scrolling sideways. WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires this at Level AA, except for content that has to be laid out both across and down, such as a map or a data table.<sup>13</sup> One way is to let text wrap, and to let a long word continue on the next line. | Set a fixed width that fits the words of one language, or cut off the end of a word, where the grammar may be. |
 
 ### Common mistake
 
