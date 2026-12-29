@@ -14,7 +14,7 @@ related:
   - script
   - locale
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -108,7 +108,7 @@ Start with one language and follow it through the glossary. Each step adds requi
 
 | Step | Where to look | What you find for Thai |
 | --- | --- | --- |
-| 1. Find the script. | The table of languages below | [Thai](../writing-systems-and-scripts/thai-script.md), written left to right |
+| 1. Find the script. | The table of languages below. If your language is not there, ask people who use it which script they read. | [Thai](../writing-systems-and-scripts/thai-script.md), written left to right |
 | 2. Read what the script needs. | On the script page, the table of rules and digital use considerations. Its last column says what each rule means for a design system. | Marks above and below the consonants need a larger line height. Words have no spaces between them, so software needs a dictionary to break a line. |
 | 3. Ask what the language needs. | [Orthography](../writing-systems-and-scripts/orthography.md) lists what to ask about: spelling, capital letters, punctuation and numbers. The glossary does not hold these rules for every language. | Several languages use the Thai script. Ask people who read Thai, and look the language up in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data. |
 | 4. Ask what the region needs. | [Locale](../../programming-terms/internationalization-and-localization/locale.md) explains the code for a language and a place, and what it changes: how dates, numbers and prices are written. CLDR has these details for many locales, so check that yours is there. | The code is `th-TH`, for Thai in Thailand. |

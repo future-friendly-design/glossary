@@ -5,10 +5,18 @@ aliases:
   - first-language speakers
   - native speakers
   - mother-tongue speakers
+  - L1
+  - first language
+  - mother tongue
+  - native language
 keywords:
   - first-language speakers
   - native speakers
   - mother-tongue speakers
+  - L1
+  - first language
+  - mother tongue
+  - native language
 level: foundational
 depth: deep
 summary: "The L1 speakers of a language are the people who learned it as a first language, usually in early childhood."
@@ -46,25 +54,27 @@ The L1 speakers of a language are the people who learned it as a first language,
 
 L1 is short for "first language". For example, someone raised speaking Spanish at home is an L1 speaker of Spanish, whatever other [languages](language.md) they learn later. A first language can also be a [sign language](sign-language.md).
 
-People often say "mother tongue" or "native language" for a first language, but a census can define "mother tongue" in its own way.<sup>2</sup>
+L1 speakers are also called native speakers. People often say "mother tongue" or "native language" for a first language, but a census can define "mother tongue" in its own way.<sup>2</sup>
 
 A person can have more than one L1. [Statistics Canada](https://www.statcan.gc.ca/en/start), for example, counts two or more mother tongues when a person learned the languages at the same time at home, before starting school, and still understands them.<sup>3</sup> People who learned a language after their first are its [L2 speakers](l2-speakers.md). One person can be an L1 speaker of one language and an L2 speaker of another.
 
-Speaker numbers do not all count the same people. Statistics Canada publishes one number for the people who have a language as their mother tongue. It publishes another number for everybody who says that they can hold a conversation in that language.<sup>4</sup> The second number includes L2 speakers. The number of L1 speakers and the number of all speakers can be far apart. Swahili, for example, has more L2 speakers than L1 speakers.<sup>5</sup>
+L1 says when somebody learned a language. It does not say that they can read it, because some people learned to read in another language.<sup>4</sup> For example, somebody in Egypt may grow up with Egyptian Arabic, which is not known to be taught in schools,<sup>5</sup> and read Standard Arabic, which is used for teaching.<sup>6</sup>
+
+Speaker numbers do not all count the same people. Statistics Canada publishes one number for the people who have a language as their mother tongue. It publishes another number for everybody who says that they can hold a conversation in that language.<sup>7</sup> The second number includes L2 speakers. [Ethnologue](ethnologue.md), a catalogue of living languages, gives the two groups separately when it has the data.<sup>8</sup> The number of L1 speakers and the number of all speakers can be far apart. Swahili, for example, has more L2 speakers than L1 speakers.<sup>9</sup>
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), planning for L1 speakers is part of language support (the work that lets people use a product in their own language), and is related to the [components](../../design-terms/component.md) that ask people about their languages, and to the speaker numbers that your team uses to choose which languages to support. It matters because some people grew up with two first languages. If a form has room for only one language, they have to leave the other language out.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), knowing who the L1 speakers of a language are, the people who have it as a first language, is part of language support (the work that lets people use a product in their own language), and is related to the speaker numbers that your team uses to choose which languages to support, and to the [components](../../design-terms/component.md) that ask people about their languages. It matters because the number of L1 speakers does not tell you how many people could use your product in a language, and the language that people learned first is not always the one they read. So before your team chooses a language, it has to find out who a number counts, and ask people which language they want to read, hear or watch.
 
-Start with the form. To let people give more than one first language, change three things together:
+Start with the speaker numbers. If you count only the L1 speakers of Swahili, you can miss most of the people who could use your product in Swahili. So before you use a number, look in its source, such as Ethnologue or a census, to find out who the number counts. The number also does not tell you what the language needs in your product. For that, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
-* The field, or component, accepts more than one answer.
+Then look at your forms. If your product asks people for their first language, as a census does, let them give more than one. Some people grew up with two, and a form with room for only one makes them leave the other language out. Change three things together:
+
+* The form field accepts more than one answer.
 * The label or the help text says that people can give more than one language.
-* The code saves a list, and not a single answer.
+* The software behind the form saves a list, and not a single answer.
 
-In the list of answers, show the names of the languages in the language of the page. This list is not a language picker, the menu that changes the language of the page. Here people answer a question, and do not choose what to read. The page on [exonyms](exonym.md) explains the difference.
-
-Then look at the speaker numbers that your team uses to choose which languages to support. If you count only the L1 speakers of Swahili, you can miss most of the people who could use your product in Swahili. So find out who a number counts before you use that number. When you have chosen a language, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
+In the list of answers, show the names of the languages in the language of the page. Many of these names are [exonyms](exonym.md), the names that outsiders use for a language. A language picker, the menu that changes the language of the page, is different, because there people choose what to read.
 
 ### Do and don't
 
@@ -76,7 +86,7 @@ Then look at the speaker numbers that your team uses to choose which languages t
 
 ### Common mistake
 
-Assuming that a person's first language is the one they want to read. Some people who speak a language at home learned to read in another language.<sup>6</sup> If a product sets its language from an answer about mother tongue, it can show somebody a page they cannot read well. Ask which language the person wants to read, hear or watch. In the language picker, show each language under the name its own speakers use, which is its [autonym](autonym.md), together with its name in the language of the page. Let people change the choice at any time.
+Assuming that people want to read their first language. If a product sets its language from an answer about mother tongue, it can show somebody a page they cannot read well. Ask which language the person wants to read, hear or watch. In the language picker, show each language under the name its own speakers use, which is its [autonym](autonym.md), together with its name in the language of the page. Let people change the choice at any time.
 
 ***
 
@@ -141,6 +151,9 @@ Assuming that a person's first language is the one they want to read. Some peopl
 1. "Mother tongue refers to the first language learned at home in childhood and still understood by the person at the time the data was collected" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
 2. "If the person no longer understands the first language learned, the mother tongue is the second language learned" and "however, the definitions differ" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
 3. "A person has two or more mother tongues only if those languages were learned at the same time at home before the person started school, and are still understood" - Mother tongue of person, Statistics Canada, standard approved April 14, 2026 [https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023](https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=34023)
-4. "Mother tongue refers to the first language learned in childhood that is still understood. Knowledge of a language refers to whether a person reported they could conduct a conversation in the language" - Indigenous language families in Canada: New reports from the 2021 Census of Population, The Daily, Statistics Canada, March 31, 2025 [https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm](https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm)
-5. "has more second-language speakers than native ones" - The story of how Kiswahili became Africa’s most spoken language, John M. Mugane, The Conversation, February 2022 [https://theconversation.com/the-story-of-how-swahili-became-africas-most-spoken-language-177259](https://theconversation.com/the-story-of-how-swahili-became-africas-most-spoken-language-177259)
-6. "the speakers may possess literacy, but not in their own tongue" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+4. "the speakers may possess literacy, but not in their own tongue" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+5. "It is not known to be taught in schools" - Egyptian Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arz/](https://www.ethnologue.com/language/arz/)
+6. "It is used as a language of instruction in education" - Standard Arabic, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/language/arb/](https://www.ethnologue.com/language/arb/)
+7. "Mother tongue refers to the first language learned in childhood that is still understood. Knowledge of a language refers to whether a person reported they could conduct a conversation in the language" - Indigenous language families in Canada: New reports from the 2021 Census of Population, The Daily, Statistics Canada, March 31, 2025 [https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm](https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm)
+8. "broken down into first and second language users when the data are available" - Methodology, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/methodology/](https://www.ethnologue.com/methodology/)
+9. "has more second-language speakers than native ones" - The story of how Kiswahili became Africa’s most spoken language, John M. Mugane, The Conversation, February 2022 [https://theconversation.com/the-story-of-how-swahili-became-africas-most-spoken-language-177259](https://theconversation.com/the-story-of-how-swahili-became-africas-most-spoken-language-177259)

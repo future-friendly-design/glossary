@@ -53,7 +53,9 @@ Some endangered languages are the languages of Indigenous peoples. The [United N
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), an endangered language is part of language support (the work that lets people use a product in their own language), and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the [fonts](../../programming-terms/fonts/font.md) and the [components](../../design-terms/component.md) that people type in, such as text fields. It matters because an endangered language may be losing places where people can use it, and your team decides whether your product is one of the places that are left. If the language is written, choose a font that has every [symbol](../writing-systems-and-scripts/symbol.md) it uses, including [marks](../writing-systems-and-scripts/mark.md) such as accents, so that people can read it on the screen. When the text fields accept those symbols too, people who have a keyboard for the language can write in it, starting with their own name.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), an endangered language is part of language support (the work that lets people use a product in their own language), and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the [fonts](../../programming-terms/fonts/font.md) and the [components](../../design-terms/component.md) that people type in, such as text fields. It matters because it may not be easy to find examples or templates of how to work with endangered languages in the tools, products and websites that a design system supports. That means the team needs to research the characteristics of the language carefully, and make the right design decisions to support the language, such as making sure that it is readable.
+
+Start that research with the community. If the language is written, also follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements). Choose a font that has every [symbol](../writing-systems-and-scripts/symbol.md) the language uses, such as letters, and [marks](../writing-systems-and-scripts/mark.md) such as accents, so that people can read it on the screen. When the text fields accept those symbols and marks too, people who have a keyboard for the language can write in it, starting with their own name.
 
 Even a name in an endangered language can be hard to get right. Haíɫzaqvḷa, the language of the [Heiltsuk (Haíɫzaqv) Nation](https://www.heiltsuk.ca/index.html), is endangered. In 2021, a member of the Nation asked government agencies in Canada to correct the spelling of their own name on their identity documents. Government agents had changed the name to look or sound English. The person was told that the software behind the documents could not handle the marks in the correct spelling.<sup>9</sup>
 
@@ -68,8 +70,6 @@ For a name like this to work, each step in the table has to work. Your design sy
 | Form field | A component that accepts every symbol and mark, and software behind the form that can store a name and find that name again. A computer can store the same name in two ways, and people see no difference. So ask a developer about [normalization](../../programming-terms/text-in-software/normalization.md), which makes the two match when software compares them. | People have to spell their own name wrongly, or a search does not find it. |
 
 The table is for languages that are written. For a signed language, plan for videos in which somebody signs the information. For a language that is not written, plan for audio or video.
-
-For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
 ### Do and don't
 
