@@ -8,9 +8,8 @@ keywords:
   - letterspacing
   - character spacing
 level: foundational
-depth: core
-entry_type: pointer
-summary: In typography, letter spacing is another name for tracking, the adjustment of the space between all the characters in a piece of text by the same amount.
+depth: deep
+summary: In typography, letter spacing is the space between the characters in a piece of text.
 tool_names:
   figma: Letter spacing
   css: letter-spacing
@@ -32,9 +31,10 @@ further_reading:
   - title: "Understanding SC 1.4.12: Text Spacing (WCAG 2.2, W3C)"
     url: https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html
     type: authority
-child_of: tracking
+child_of: typography
 contrasts_with:
   - kerning
+  - tracking
 license: CC-BY-4.0
 tags:
   - typography
@@ -44,47 +44,91 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), letter spacing is another name for [tracking](tracking.md), the adjustment of the space between all the characters in a piece of text by the same amount.<sup>1</sup>
+In [typography](../../terms/typography.md), letter spacing is the space between the characters in a piece of text.<sup>1</sup> A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter.
 
-It is the name of the setting in Figma<sup>2</sup> and in [CSS](../../programming-terms/css.md), the code that styles web pages.<sup>3</sup> Some typographers use it as well. Butterick's Practical Typography, a style guide, writes it as one word, "letterspacing", and gives tracking as another name for it.<sup>4</sup>
+For example, in some [fonts](../../programming-terms/fonts/font.md), too little space can make the word `turn` look like `tum`.<sup>2</sup>
 
-This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the [scripts](../../language-terms/writing-systems-and-scripts/script.md) in which added space can break the words. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This page is about the numbers, because the names tracking and letter spacing often come with different units:
+Letter spacing affects [legibility](legibility.md), how easily a reader can recognise characters. In a study, letters closer together than normal made words slower to recognise.<sup>3</sup> In other studies, a little more space helped skilled adult readers with single words,<sup>4</sup> but not reliably with whole stories.<sup>5</sup>
 
-| Where you meet it | How the same value is written |
+Every font comes with its own letter spacing, usually chosen by the type designer.<sup>6</sup> In Figma<sup>7</sup> and in [CSS](../../programming-terms/css.md), the code that styles web pages, letter spacing is also a setting that adds or removes space.<sup>8</sup> Zero keeps the font's own spacing.<sup>9</sup> Typographers call adding or removing space [tracking](tracking.md).<sup>10</sup> It changes every gap, and [kerning](kerning.md) only certain pairs, such as "To".<sup>11</sup>
+
+Write the value as a share of the font size, so the space grows with the text. For example, 1 percent is `1%` in Figma,<sup>12</sup> <sup>13</sup> `0.01em` in CSS, where `1em` is the font size,<sup>14</sup> and "tracking 10" in some [brand](../design-tokens/brand.md) guidelines.<sup>15</sup>
+
+How much space you can add depends on the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This glossary does not cover every script. Select a linked term to read more:
+
+| What to do | Script | Why |
+| --- | --- | --- |
+| Always zero | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), used for Arabic, Persian and Urdu | Most letters of a word connect ([joining](../../language-terms/writing-systems-and-scripts/joining.md)), and added space can break them apart.<sup>16</sup> |
+| Zero, except in a decorative banner | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), used for Hindi, and [Bengali-Assamese](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) | A line along the top joins most symbols of a word, and added space can break it.<sup>17</sup> <sup>18</sup> |
+| Normally zero | Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) | The characters normally get no extra space.<sup>19</sup> <sup>20</sup> <sup>21</sup> |
+| Zero, or a little more for crowded small text | [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), used for English | Letters usually stand apart. Use zero in a [typeface that looks like handwriting](script-typeface.md), where they can connect.<sup>22</sup> |
+
+### Why it matters in design systems
+
+If we zoom out to look at a [design system](../design-system.md), letter spacing is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the fonts they use. It matters because a text style sets the spacing of all its labels. So your team has to decide which text styles keep the font's own spacing, and which ones get a little more. Then a small label can be easier to read.
+
+Say your small form labels look crowded, so a designer adds a little letter spacing to their text style. Later the font changes, so the designer looks at the labels again.
+
+### Do and don't
+
+| Do | Don't |
 | --- | --- |
-| Tracking, for example in Adobe InDesign, counted in thousandths of the font size<sup>5</sup> | `50` |
-| `letter-spacing` in CSS, counted in em, which is equal to the font size<sup>6</sup> | `0.05em` |
-| Letter spacing in Figma, as a percentage<sup>7</sup> of the font size<sup>8</sup> | `5%` |
+| Start with zero, and keep it for paragraphs. If real labels at their real size look crowded, add space in small steps, and compare. | Look for one right number for small labels. No value suits every font.<sup>23</sup> At about 12 pixels, three published design systems add 0 to about 4 percent, each for its own typeface.<sup>24</sup> <sup>25</sup> <sup>26</sup> |
+| Give a language its own value. In CSS, `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }` sets labels to zero where the page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) for Arabic or Hindi.<sup>27</sup> Add `.label:lang(ur)` for Urdu. In Figma, make text styles for these languages, at `0%`. | Use the English value for every language. |
+| In Figma, type a percentage into the text style. | Save it in a [Figma variable](../figma-variable.md), a named value. Figma reads its number as fixed pixels.<sup>28</sup> |
 
-A [brand](../design-tokens/brand.md) guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>9</sup> So 50 becomes `0.05em`. On text of `1rem` (16px) that is 0.8 pixels, and on text of `2rem` (32px) it is 1.6 pixels. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. In most scripts, a positive value moves the [characters](../../programming-terms/text-in-software/character.md) apart, and a negative value moves them closer together.<sup>10</sup> In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters connect, and Chrome and Firefox added no space in our test of eleven [fonts](../../programming-terms/fonts/font.md), and took none away.<sup>11</sup> Zero adds nothing.<sup>12</sup>
+### Common mistake
 
-A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>13</sup> So check how each tool reads a [design token](../design-token.md) for letter spacing before you rely on it. In Figma, type the percentage into the [text style](../design-systems/text-style.md) instead.
+**Setting `em` on a box around the text.** The browser works out the `em` from the font size of the box. Larger text inside gets the same few pixels,<sup>29</sup> <sup>30</sup> which is less than you meant. Set the `em` on the text itself.
 
 ***
 
 ## References
 
-**Parent:** [Tracking](tracking.md)
+**Parent:** [Typography](../../terms/typography.md)
 
 **Also called:**
 
 * `letter-spacing`: the property in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing), the code that styles web pages
 * Letterspacing, or character spacing: in [Butterick's Practical Typography](https://practicaltypography.com/letterspacing.html), a style guide
+* Tracking: the word that [Google Fonts Knowledge](https://fonts.google.com/knowledge/glossary/tracking_letter_spacing) uses for the setting. It is always a change to the space, so it has [its own page](tracking.md)
 
 ### Related terms and mentions
 
 <details>
 
-<summary>To choose a value: how much space, and in which script? (8)</summary>
+<summary>To decide on more space: does the text need it? (5)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most letters in a word connect. Keep the value at zero, because some software may pull them apart
+* [Accessibility](../design-systems/accessibility.md): some people add space between characters themselves. The WCAG 2.2 standard requires that nothing gets lost when they do, up to 0.12 times the font size (Level AA). It does not require your team to add space
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Letter spacing changes the space between characters, and in some scripts they are meant to touch
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Some fonts look crowded at small sizes, so look at the letter spacing again when the font changes
-* [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. In Figma, the Letter spacing field changes only that pair when the cursor is between two characters
+* [Legibility](legibility.md): how easily a reader can recognise each character. Too little space can make an r and an n look like an m
+* [Readability](readability.md): how comfortably a reader moves through a block of text. In a paragraph, start with the space that the font already has
+
+</details>
+
+<details>
+
+<summary>To set it for a script: can the symbols stand apart? (7)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most letters in a word connect. Keep the value at zero, because some software may pull them apart
+* [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md): a line along the top joins the symbols, as in Devanagari. Keep the value at zero for ordinary words, because space can break that line
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their characters are normally placed with no extra space, so start with zero
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols of a word hang from a line along the top. It can stay whole in one font and break in another, so keep the value at zero for ordinary words
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that connects symbols. When a script has this rule, keep the value at zero
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters usually stand apart, so a little space is possible. A value that suits it can break the words of another script
+* [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. When its letters connect, added space can pull them apart, so keep the value at zero
+
+</details>
+
+<details>
+
+<summary>To plan for several languages: why can one value not serve them all? (4)</summary>
+
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A value that suits English can break the words of a language in another script, so decide it for each language
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `hi` for Hindi. CSS needs it on the page before it can give one language its own letter spacing. Check the result, because another rule can win
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. One value does not suit them all, so choose it again when a new language brings another script
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts the symbols of a word are meant to touch, so keep the value at zero there
-* [Tracking](tracking.md): the main page for this term. It says when to add space, and which scripts have symbols that must not be pulled apart
 
 </details>
 
@@ -93,19 +137,28 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 <summary>To save the value: what does each tool do with the number? (6)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give only a number, such as "tracking 50", so turn it into em or a percentage before you save it
-* [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em`, because a value in pixels stays the same when the text gets larger
+* [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em` on the text itself, because a value in pixels stays the same when the text gets larger
+* [Design system](../design-system.md): shares one text style across many labels, so one letter spacing value reaches all of them
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
 * [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size
 * [Text style](../design-systems/text-style.md): saves the letter spacing with the font, the size and the line height. In Figma, a percentage typed there follows the font size
-* [Typography](../../terms/typography.md): the work of deciding how text looks. Letter spacing is one of its settings
 
 </details>
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Letter spacing</summary>
+<summary>To name the change: all the characters, or one pair? (2)</summary>
 
-**Typography (3):** [Kerning](kerning.md) · [Readability](readability.md) · [Tracking](tracking.md)
+* [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. In Figma, the Letter spacing field changes only that pair when the cursor is between two characters
+* [Tracking](tracking.md): the change to letter spacing, often counted in thousandths of the font size. Its page has our tests of scripts, and advice for capitals and headlines
+
+</details>
+
+<details>
+
+<summary>Backlinks: 24 pages that link to Letter spacing</summary>
+
+**Typography (4):** [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (8):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 
@@ -133,16 +186,33 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 ## Cited sources
 
-1. "Tracking is the spacing between glyphs applied to an entire piece of text. In CSS, this is called letter-spacing" - Tracking, or letter-spacing, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/tracking_letter_spacing](https://fonts.google.com/knowledge/glossary/tracking_letter_spacing)
-2. "Letter spacing lets you define the space between characters in a word, line, or paragraph" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-3. "This property specifies additional spacing (commonly called tracking) between adjacent typographic character units" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, 7.2 Tracking: the letter-spacing property [https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property)
-4. "Letterspacing (also known as character spacing or tracking)" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
-5. "Kerning and tracking are measured in 1/1000 em, a unit relative to the current type size" - About kerning and tracking, Adobe InDesign help [https://helpx.adobe.com/indesign/desktop/format-and-style-text/tabs-indents-and-spacing/about-kerning-and-tracking.html](https://helpx.adobe.com/indesign/desktop/format-and-style-text/tabs-indents-and-spacing/about-kerning-and-tracking.html)
-6. "Equal to the computed value of the font-size property of the element on which it is used" - CSS Values and Units Module Level 4, W3C Working Draft, 6.1.1 Font-relative lengths: em [https://www.w3.org/TR/2024/WD-css-values-4-20240312/#em](https://www.w3.org/TR/2024/WD-css-values-4-20240312/#em)
-7. "An object representing a number with a unit. This is similar to how you can set either 100% or 100px in a lot of CSS properties" - LetterSpacing, Figma Developer Docs [https://developers.figma.com/docs/plugins/api/LetterSpacing/](https://developers.figma.com/docs/plugins/api/LetterSpacing/)
-8. Our own test, December 2026: a text layer in Figma at 12 pixels, with a letter spacing of `2%`. The CSS that Figma writes for it is `letter-spacing: 0.24px`, which is 2 percent of 12
-9. "You can use this formula to convert tracking to letter spacing: letter spacing = tracking/1000" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-10. "Positive values of letter-spacing spread characters further apart, while negative values of letter-spacing bring characters closer together" - letter-spacing, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
-11. Our own test, December 2026: كتب, دار, مرحبا and سلام in eleven fonts, in Chrome 159 and Firefox 162 on a Mac. Each word was as wide with `letter-spacing` at `0.05em`, `0.12em` and `-0.05em` as at `0`
-12. "No additional spacing is applied. Computes to zero" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, 7.2 Tracking: the letter-spacing property [https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property)
-13. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+1. "Letterspacing is the spacing between individual letterforms in a block of text" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)
+2. Our own test, December 2026: the letters rn in 14 fonts, in Chrome 159 and Firefox 162 on a Mac. With a letter spacing of `-0.05em`, the gap between them closed in Arial, Georgia, Lora and EB Garamond. It stayed open in Inter, Open Sans, Roboto, Lato, Montserrat, Source Sans 3, Raleway, Merriweather, Poppins and DM Sans
+3. "Identification in the decreased spacing condition was slower than identification of normally spaced strings" - The effect of decreased interletter spacing on orthographic processing, by Montani, Facoetti and Zorzi, Psychonomic Bulletin & Review, 2015, summary [https://doi.org/10.3758/s13423-014-0728-9](https://doi.org/10.3758/s13423-014-0728-9)
+4. "in skilled adult readers, a small increase in interletter spacing speeds up the process of visual word recognition relative to the default settings" - Does Extra Interletter Spacing Help Text Reading in Skilled Adult Readers?, by Perea, Giner, Marcet and Gomez, The Spanish Journal of Psychology, 2016, summary [https://doi.org/10.1017/sjp.2016.28](https://doi.org/10.1017/sjp.2016.28)
+5. "at least for skilled adult readers, interletter spacing does not seem to play a consistently facilitative role during text reading" - Does Extra Interletter Spacing Help Text Reading in Skilled Adult Readers?, by Perea, Giner, Marcet and Gomez, The Spanish Journal of Psychology, 2016, summary [https://doi.org/10.1017/sjp.2016.28](https://doi.org/10.1017/sjp.2016.28)
+6. "Typically, letterspacing is defined by the type designer" - Typography, U.S. Web Design System [https://designsystem.digital.gov/components/typography/](https://designsystem.digital.gov/components/typography/)
+7. "Letter spacing lets you define the space between characters in a word, line, or paragraph" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+8. "Positive values of letter-spacing spread characters further apart, while negative values of letter-spacing bring characters closer together" - letter-spacing, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
+9. "No additional spacing is applied. Computes to zero" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, 7.2 Tracking: the letter-spacing property [https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property)
+10. "This property specifies additional spacing (commonly called tracking) between adjacent typographic character units" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, 7.2 Tracking: the letter-spacing property [https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property)
+11. "Unlike kerning, which affects only designated pairs of letters, letterspacing affects every pair" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
+12. "An object representing a number with a unit. This is similar to how you can set either 100% or 100px in a lot of CSS properties" - LetterSpacing, Figma Developer Docs [https://developers.figma.com/docs/plugins/api/LetterSpacing/](https://developers.figma.com/docs/plugins/api/LetterSpacing/)
+13. Our own test, December 2026: a text layer in Figma at 12 pixels, with a letter spacing of `2%`. The CSS that Figma writes for it is `letter-spacing: 0.24px`, which is 2 percent of 12
+14. "Equal to the computed value of the font-size property of the element on which it is used" - CSS Values and Units Module Level 4, W3C Working Draft, 6.1.1 Font-relative lengths: em [https://www.w3.org/TR/2024/WD-css-values-4-20240312/#em](https://www.w3.org/TR/2024/WD-css-values-4-20240312/#em)
+15. "You can use this formula to convert tracking to letter spacing: letter spacing = tracking/1000" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+16. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
+17. "Inter-character spacing is sometimes applied to Hindi text, despite the fact that the top bar is usually joined up. When spacing is applied, the top bar appears broken. Such spacing may appear in decorative text in banners, newspapers, etc." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+18. Our own test, December 2026: বাংলা in Noto Sans Bengali, Noto Serif Bengali, Hind Siliguri and Tiro Bangla, in Chrome 159 and Firefox 162 on a Mac. With a letter spacing of `0.05em`, a new gap opened in the top line in the first three. With `0.12em`, it opened in all four
+19. "When composing a line with characters, in principle, no extra spacing appears between their character frames" - Requirements for Chinese Text Layout, W3C Group Note Draft, 6.3.1 Principles for arranging characters during Chinese composition [https://www.w3.org/TR/2026/DNOTE-clreq-20261104/](https://www.w3.org/TR/2026/DNOTE-clreq-20261104/)
+20. "no extra spacing appears between their character frame. This is called solid setting" - Requirements for Japanese Text Layout, W3C Working Group Note, 2.1.3 Principles of Arrangement of Kanji and Kana Characters [https://www.w3.org/TR/2020/NOTE-jlreq-20200811/#principles_of_arrangement_of_kanji_and_kana_characters](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/#principles_of_arrangement_of_kanji_and_kana_characters)
+21. "Characters like Hangul, Hanja, or Kana have zero space between characters by default" - Requirements for Hangul Text Layout and Typography, W3C Group Note Draft, 7.3.1 Inter-Character Spacing for Hangul, Hanja, Kana, etc [https://www.w3.org/TR/2026/DNOTE-klreq-20260321/](https://www.w3.org/TR/2026/DNOTE-klreq-20260321/)
+22. Our own test, December 2026: the word Welcome in ten fonts from Google Fonts that look like handwriting, in Chrome 159 and Firefox 162 on a Mac. With `letter-spacing: 0.12em` gaps opened or got wider in all ten. With `0.05em` the letters still touched in Pacifico and Lobster. The others were Dancing Script, Great Vibes, Sacramento, Allura, Satisfy, Yellowtail, Parisienne and Kaushan Script
+23. "There is no one value that can ensure all font families automatically maintain their legibility" - letter-spacing, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
+24. "12", "0", in the table for SF Pro on iOS: size in points, tracking in thousandths of an em - Typography, Apple Human Interface Guidelines, read 29 December 2026 [https://developer.apple.com/design/human-interface-guidelines/typography](https://developer.apple.com/design/human-interface-guidelines/typography)
+25. `label-01`: "Type: IBM Plex Sans", "Size: 12px / .75rem", "Letter spacing: .32px" - Type sets, Carbon Design System, read 29 December 2026 [https://carbondesignsystem.com/elements/typography/type-sets/](https://carbondesignsystem.com/elements/typography/type-sets/)
+26. `label-medium-size` is `0.75rem` and `label-medium-tracking` is `0.03125rem`, for Roboto - the code of Material Web, Google's Material 3 components, tokens version 0.192, read 29 December 2026 [https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-typescale.scss](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-typescale.scss)
+27. Our own test, December 2026: labels with a letter spacing of `0.05em` and the rule `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }`, in Chrome 159 and Firefox 162 on a Mac. The spacing was zero in Arabic and Hindi, and stayed in English. For Hindi, it also worked with `lang` on an element around the label. The shorter `:lang(ar, hi)` did nothing in Chrome 159
+28. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+29. "Percentages inherit intact, and are resolved against the used font-size of the current element (and thus represent a size relative to the size of the text to which they apply), unlike em units which are resolved against the computed font-size of the element from which they inherit, as an absolute length" - CSS Text Module Level 4, W3C Working Draft, the letter-spacing property [https://www.w3.org/TR/2026/WD-css-text-4-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/WD-css-text-4-20260814/#letter-spacing-property)
+30. Our own test, December 2026: text of 48 pixels inside a box with text of 16 pixels, in Chrome 159 and Firefox 162 on a Mac. With `letter-spacing: 0.05em` on the box, the large text got 0.8 pixels. With `0.05em` on the large text itself, it got 2.4 pixels. With `5%` on the box, the large text was as wide as with 2.4 pixels

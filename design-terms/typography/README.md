@@ -52,11 +52,11 @@ In typography, a descender is the part of a glyph that drops below the baseline,
 
 #### Space between characters
 
-Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount, and letter spacing is another name for it, used in Figma and CSS.
+Letter spacing is the space between characters, and the name of the setting for it in Figma and CSS. Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount.
 
 [**Kerning**](kerning.md)
 
-In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that they look evenly spaced.
+In typography, kerning is the adjustment of the space between specific glyphs, usually a pair, so that the gaps between them look even.
 
 [**Tracking**](tracking.md)
 
@@ -64,7 +64,7 @@ In typography, tracking is the adjustment of the space between all the character
 
 [**Letter spacing**](letter-spacing.md)
 
-In typography, letter spacing is another name for tracking, the adjustment of the space between all the characters in a piece of text by the same amount.
+In typography, letter spacing is the space between the characters in a piece of text.
 
 
 
