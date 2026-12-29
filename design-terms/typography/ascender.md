@@ -4,7 +4,7 @@ slug: ascender
 aliases: []
 level: foundational
 depth: core
-summary: In typography, an ascender is the part of a glyph that reaches higher than short symbols. In the Latin script, for example, compare a lowercase b with the letter x. The top of the b is the ascender.
+summary: In typography, an ascender is the part of a glyph that reaches higher than short symbols.
 related:
   - typography
   - descender

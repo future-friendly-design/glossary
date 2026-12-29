@@ -42,7 +42,7 @@ In typography, the x-height is the distance from the baseline to the top of shor
 
 [**Ascender**](ascender.md)
 
-In typography, an ascender is the part of a glyph that reaches higher than short symbols. In the Latin script, for example, compare a lowercase b with the letter x. The top of the b is the ascender.
+In typography, an ascender is the part of a glyph that reaches higher than short symbols.
 
 [**Descender**](descender.md)
 
