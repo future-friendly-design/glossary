@@ -48,7 +48,7 @@ A text box, the invisible box around the text, is normally taller than the symbo
 
 Vertical trim can remove both kinds of space.<sup>3</sup> It only cuts above the first line and below the last one,<sup>4</sup> so the lines in between stay the same distance apart. In CSS, a trimmed text box is shorter.<sup>5</sup> In CSS and in Figma, the [component](../component.md) around it can get shorter too.<sup>6</sup> In CSS, a developer can choose the edges. In Figma, the trim is on or off, and its top edge is the cap height.<sup>7</sup> A [text style](../design-systems/text-style.md) in Figma can hold the trim.<sup>8</sup>
 
-The cap height fits the text only in a [script](../../language-terms/writing-systems-and-scripts/script.md) that has capital letters. A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md).
+Trimming to the cap height only suits a [script](../../language-terms/writing-systems-and-scripts/script.md) that has capital letters, because the cap height is the height of those letters. A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md).
 
 ### Why it matters in design systems
 
