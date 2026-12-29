@@ -10,7 +10,7 @@ On the pages in Writing systems & scripts, the text above the `***` is Sam's own
 Sam asked on 2026-12-29 for both to be in the project guide. The words in quotation marks are hers, and the rest is Claude's proposal.
 
 - **Put the key information first:** "front loading the key information is actually a super helpful writing principle for technical documents I apply myself when I write manually."
-  - The page, each section and each paragraph start with what the reader needs most.
+  - The page, each section and each paragraph start with what the reader needs most. "Why it matters in design systems" keeps [Sam's opening](#why-it-matters-in-design-systems), which places the term first.
   - A Definition says what the thing is, then gives an example that shows it, and then the details. Sam said of one on Ascender that "it jumps around". See [Definition](#definition).
 - **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A text that Sam called "pretty cryptic" measured 7.8, so a low grade is not enough.
 
@@ -82,8 +82,8 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
 - **A page about a resource, a standard or an organization** says early who runs it, and links to the resource itself, as [ISO 639](../../language-terms/linguistics/iso-639.md) does. Here the first sentence can link who runs it. Two such pages were "missing the governing agency and a link to the actual resource" (Sam, 2026-12-28).
 - **The order** is what the thing is, an example, then the details (Claude's proposal, from Sam's principle above):
-  1. **What it is:** the first sentence, and straight after it only what the next points ask for, such as the parent or who runs it, and a few words on a term that the reader has just met.
-  2. **An example that shows it,** led in with "For example" where that fits. When the term is a type, name the things of that type and show them.
+  1. **What it is:** the first sentence, and straight after it only what the other points in this section ask for, such as the parent or who runs it, and a few words on a term that the reader has just met.
+  2. **An example that shows it,** led in with "For example" where that fits. Leave it out where the template for the kind of page keeps examples elsewhere, as [own-subject.md](own-subject.md) does, or where the page has an Example section. When the term is a type, name the things of that type and show them.
   3. **The details:** in one to four sentences, the term among its neighbours, with links. Then the facts that a reader needs later, such as other scripts, exceptions, and a second meaning of the word last.
 - **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". A typography term names its parent in the first sentence instead.
 - It is neutral, and agrees with what the section's landing page says about the term.
@@ -284,8 +284,8 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-29: two principles for the whole page, and the order of a Definition. 2026-12-28: a title explains itself (Claude's proposal, beyond L1 and L2). The reason in "Why it matters" is something a design system team decides or does (Claude's proposal, in record 0040). Others: records 0036 to 0041 |
+| Last changed | 2026-12-29: two principles for the whole page, and the order of a Definition (the order is Claude's proposal). 2026-12-28: a title explains itself (Claude's proposal, beyond L1 and L2). The reason in "Why it matters" is something a design system team decides or does (Claude's proposal, in record 0040). Others: records 0036 to 0041 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
-| To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides |
+| To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition; on a page that Sam wrote, only as a suggestion to her |
 | Open | Whether older titles that are only an abbreviation, such as CJK, get their meaning too. "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |
