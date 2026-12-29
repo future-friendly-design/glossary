@@ -86,7 +86,7 @@ So check the digits each time the font changes, even when somebody only makes a 
 
 ### Examples
 
-1. **A column of prices.** Use tabular lining figures. Line the amounts up on the right, with the same number of decimals. To check a font, turn kerning off, and type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>29</sup>
+1. **A column of prices.** Use tabular lining figures. Line the amounts up on the right, with the same number of decimals. To check a font, ask for tabular figures, turn kerning off, and type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>29</sup> Then turn kerning on again. If the lines are no longer the same length, keep it off in the column.
 2. **A date inside a sentence.** The default figures of the font are fine here, because they were put there to work across a range of contexts.<sup>30</sup> If you want "in 2019" to blend in with the words around it, try oldstyle proportional figures.
 3. **Numbers beside capitals.** In a heading such as "GATE 42", use lining figures. They come closest to the height of the capitals, the cap height.<sup>31</sup>
 

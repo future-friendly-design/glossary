@@ -12,7 +12,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Typography and its partner
 
-Typography is the parent of most terms in this section. Some are what it measures from, some are decisions about space, and two are the results it aims for. Typeface is its partner and not one of its parts, and it is the parent of small caps, figure styles and script typefaces. A typeface is the design that typography works with, and it lives in Font terms.
+Typography is the parent of most terms in this section. Some are what it measures from, some are decisions about space, and two are the results it aims for. Typeface is its partner. Choosing a typeface is part of typography. Small caps and figure styles are designs that a typeface can include, and a script typeface is one kind of typeface. A typeface is the design that typography works with, and it lives in Font terms.
 
 [**Typography**](../../terms/typography.md)
 
@@ -52,7 +52,7 @@ In typography, a descender is the part of a glyph that drops below the baseline,
 
 #### Space between characters
 
-Kerning adjusts the space between one pair of glyphs, the shapes in a font. Tracking adjusts the space between all the characters of a piece of text by the same amount, and letter spacing is another name for it, used in Figma and CSS.
+Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount, and letter spacing is another name for it, used in Figma and CSS.
 
 [**Kerning**](kerning.md)
 
@@ -92,7 +92,7 @@ In typography, measure is the length of a line of text, usually counted in chara
 
 #### How well text can be read
 
-These two are partners, and they are what the spacing and sizing decisions above are for. Legibility is about telling one character from another. Readability is about moving through whole lines and paragraphs.
+These two are partners, and they are what the decisions about typeface, size and spacing are for. Legibility is about telling one character from another. Readability is about moving through whole lines and paragraphs.
 
 [**Legibility**](legibility.md)
 
@@ -106,7 +106,7 @@ In typography, readability is how comfortably a reader can move through a block 
 
 #### Styles a typeface can include
 
-Some typefaces come with extra designs for particular jobs, and one whole category of typeface shares a word with something unrelated.
+Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with something else. A script typeface looks like handwriting, and a script is also a set of symbols used for writing.
 
 [**Small caps**](small-caps.md)
 
@@ -124,15 +124,23 @@ In typography, a script typeface is a typeface drawn to look like handwriting.
 
 #### Terms from other sections
 
-These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface, font weight is one of the things that describes a font, and the last two describe how a script sits on its lines and which way the lines run.
+These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface. The ascent and descent are two measurements in it, and font weight is one of the things that describes it. A text style saves the decisions about a kind of text together. The last two describe how a script sits on its lines and which way the lines run.
 
 [**Font**](../../programming-terms/fonts/font.md)
 
 A font is a file that holds the shapes software uses to show text.
 
+[**Ascent and descent**](../../programming-terms/fonts/ascent-and-descent.md)
+
+Ascent and descent are two measurements in a font that tell software how much room to leave above and below the baseline.
+
 [**Font weight**](../../programming-terms/fonts/font-weight.md)
 
 Font weight is how thick the strokes of a font are, from very thin to very heavy.
+
+[**Text style**](../design-systems/text-style.md)
+
+A text style combines a lot of different properties and attributes into one composite style for text.
 
 [**Hanging baseline**](../../language-terms/writing-systems-and-scripts/hanging-baseline.md)
 

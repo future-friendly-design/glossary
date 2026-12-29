@@ -38,21 +38,25 @@ A [character](../../programming-terms/text-in-software/character.md) is one unit
 
 Legibility is a different question from [readability](readability.md), which is how comfortably a reader can move through a whole block of text. Legibility is about the shapes. Readability is about how the lines are spaced and laid out.
 
+Typefaces with unusual shapes, such as ones that imitate handwriting, are usually less legible.<sup>4</sup> At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of symbols used for writing, that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup>
+
+Some fonts hold a second zero with a diagonal stroke, which is easier to tell from a capital O,<sup>7</sup> and an [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, that swaps it in. In [CSS](../../programming-terms/css.md), the code that styles web pages, `font-variant-numeric: slashed-zero` turns the feature on.<sup>8</sup> The setting does nothing in a font that has no second zero. In a few fonts, such as Red Hat Mono, it is the other way round: the normal zero has a line and the second one has none, so the setting takes the line away. A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the feature. In our test, the copies from Google Fonts, a service that hosts fonts, did not react to the setting in any of the eleven fonts, although the full files of eight of them did.<sup>9</sup>
+
 ### Why it matters in design systems
 
-Legibility is what a person gets from the [typeface](../../programming-terms/fonts/typeface.md), the size and the colours of a text together. It matters most when people have to read or copy something exactly, such as a password or a booking reference, and when the typeface changes.
+If we zoom out to look at a [design system](../design-system.md), legibility is part of typography, and is related to your typefaces and to the [components](../component.md) that hold functional text, such as buttons and form fields. It matters because a typeface that suits a large heading can make two characters look alike in a small label. So your team has to decide which typeface each kind of text gets, and test it at the smallest size that the text will have. Then people can read a password or a booking reference, and copy it without a mistake.
 
 Think of the last time you copied a parcel number from a screen and had to guess whether one shape was a letter or a digit. Nothing was wrong with the words. Two shapes were too alike, and that is a legibility problem.
 
 Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-So the job of the text decides which typeface can do it. Typefaces with unusual shapes, such as ones that imitate handwriting, are usually less legible.<sup>4</sup> A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to such a [script typeface](script-typeface.md), the [design system](../design-system.md) needs a second typeface for its labels and form fields.
+So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a typeface that looks like handwriting, called a [script typeface](script-typeface.md), the design system needs a second typeface for its labels and form fields.
 
-The size of the text changes legibility again. At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup> A typeface that is clear in a heading has to be tested once more in a caption.
+The size of the text changes legibility again. A typeface that is clear in a heading has to be tested once more in a caption.
 
-Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Some fonts hold a second zero with a diagonal stroke for this,<sup>7</sup> and an [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, that swaps it in. In CSS, the code that styles web pages, `font-variant-numeric: slashed-zero` turns the feature on.<sup>8</sup> It does nothing in a font without that zero. In a few fonts where the normal zero already has a line, it takes the line away, as we saw with Red Hat Mono in Chrome (December 2026). So when the font changes, look at the zeros again.
+Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Look at the normal zero first, because it may already have a line. If it has none, ask a developer to turn that zero on, and then look at the zeros on the finished page, and not only in the design file. The website may use a smaller copy of the font that has lost it. When the font changes, look at the zeros again.
 
-Legibility is a floor. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because [line length](measure.md) and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
+Legibility is the minimum that text needs. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because [line length](measure.md) and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
 
 ### Examples
 
@@ -64,11 +68,11 @@ Il1 S5 esa eco 0Oc
 turn tum
 ```
 
-The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line sets groups of characters that are easy to misread, the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum".
+The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The second line sets groups of characters that are easy to misread, the way they could appear in a code. It has capital I, lowercase l and the digit 1, then S and 5, then round lowercase letters, then 0, O and c. In the last line, the "rn" in "turn" sits beside the "m" in "tum", a word that is there only for its m.
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 
-That string tests a font in one script. Shapes that are easy to confuse exist in other scripts too, and they can be different shapes. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>9</sup> The letters beh ب and teh ت are one such pair. Beh has a single dot below the shared shape and teh has two dots above it,<sup>10</sup> so in Arabic text the dots are what must stay clear when the text is small.
+That string tests a font in one script. Shapes that are easy to confuse exist in other scripts too, and they can be different shapes. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>10</sup> The letters beh ب and teh ت are one such pair. Beh has a single dot below the shared shape and teh has two dots above it,<sup>11</sup> so in Arabic text the dots are what must stay clear when the text is small.
 
 A test string for another script has to be written with somebody who reads that script. A string in Latin letters is not a test of the text in any other script in the same product.
 
@@ -82,9 +86,10 @@ A test string for another script has to be written with somebody who reads that 
 
 <details>
 
-<summary>To choose a typeface: is it clear enough for what people have to read? (5)</summary>
+<summary>To choose a typeface: is it clear enough for what people have to read? (6)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand picks a typeface that looks like handwriting, labels and form fields need a second one
+* [Component](../component.md): a reusable part of an interface, such as a button or a form field. Its text is often small, so test the typeface at that size
 * [Design system](../design-system.md): may need one typeface for headings and a clearer one for buttons, form fields and other functional text
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is usually less legible, so keep it away from labels and passwords
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. It decides whether l, I and 1 look alike
@@ -94,10 +99,12 @@ A test string for another script has to be written with somebody who reads that 
 
 <details>
 
-<summary>To tell similar characters apart: what can you check in the font? (4)</summary>
+<summary>To tell similar characters apart: what can you check in the font? (6)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. Legibility asks whether a reader can tell one character from another
+* [CSS](../../programming-terms/css.md): the code that styles web pages. It can ask for the zero with a line, and nothing warns you when the font has none
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Not every font has a second zero with a line through it, so look at the zeros again when the font changes
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. The copy can lose the zero with a line, so look at the finished page
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Two characters are easy to mix up when their glyphs are too alike
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. One of them can put a line through the zero, and in a few fonts it takes the line away
 
@@ -150,5 +157,6 @@ A test string for another script has to be written with somebody who reads that 
 6. "For bicameral scripts such as Latin or Cyrillic that distinguish between upper and lowercase letters, the relative height of lowercase letters compared to their uppercase counterparts is a determining factor of legibility" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop)
 7. 'zero': "Some fonts contain both a default form of zero, and an alternative form which uses a diagonal slash through the counter. Especially in condensed designs, it can be difficult to distinguish between 0 and O (zero and capital O)" - Registered features, u-z, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_uz](https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz)
 8. "slashed-zero Enables display of slashed zeros (OpenType feature: zero)" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 6.7 Numerical formatting: the font-variant-numeric property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-variant-numeric-prop)
-9. "Many of the characters share a common base form, and are distinguished by the number and location of dots or other small diacritics, called i'jam" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
-10. "the BEH joining group applies not only to U+0628 ب ARABIC LETTER BEH, which has a single dot below the skeleton, but also to U+062A ت ARABIC LETTER TEH, which has two dots above the skeleton" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I, section 9.2.3 Arabic Joining Groups [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212)
+9. Our own test, December 2026: the digit 0 with and without `font-variant-numeric: slashed-zero`, in Chrome 159 and Firefox 162 on a Mac. With the full files from the [Google Fonts repository](https://github.com/google/fonts), a line appeared in Inter, Source Sans 3, Source Code Pro, JetBrains Mono, IBM Plex Mono and Open Sans, the line went away in Red Hat Mono, and it became a dot in Fira Code. Nothing changed in Roboto Mono, DM Mono and Space Mono. With the copies that the Google Fonts service sent, nothing changed in any of the eleven
+10. "Many of the characters share a common base form, and are distinguished by the number and location of dots or other small diacritics, called i'jam" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+11. "the BEH joining group applies not only to U+0628 ب ARABIC LETTER BEH, which has a single dot below the skeleton, but also to U+062A ت ARABIC LETTER TEH, which has two dots above the skeleton" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I, section 9.2.3 Arabic Joining Groups [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/#G28212)
