@@ -89,7 +89,7 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <summary>To tell it apart from similar terms: how did it start, and where do its words come from? (3)</summary>
 
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Creoles have them. Some may read another language more easily, so ask which language they want to read
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. Creoles have them. Some may read another language more easily, so ask which language they want to read
 * [Lexifier](lexifier.md): the language that most words of a creole come from. French is the lexifier of Haitian Creole, but text in French does not reach most people in Haiti
 * [Pidgin](pidgin.md): a language that starts with no native speakers. Linguists do not agree on where a pidgin ends and a creole begins, so do not decide from the word whether a language needs support
 
@@ -127,7 +127,7 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <summary>Backlinks: 4 pages that link to Creole</summary>
 
-**Language & linguistic terms (4):** [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Pidgin](pidgin.md)
+**Language & linguistic terms (4):** [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Pidgin](pidgin.md)
 
 </details>
 

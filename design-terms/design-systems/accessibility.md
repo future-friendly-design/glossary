@@ -186,7 +186,7 @@ To try this in your own system, start here.
 
 **Design systems (9):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Mode](mode.md) · [Selection state](selection-state.md) · [Style](style.md) · [Validation state](validation-state.md)
 
-**Language & linguistic terms (8):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md)
+**Language & linguistic terms (8):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md)
 
 **Typography (4):** [Line height](../typography/line-height.md) · [Measure](../typography/measure.md) · [Readability](../typography/readability.md) · [Tracking](../typography/tracking.md)
 

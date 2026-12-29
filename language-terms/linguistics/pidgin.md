@@ -100,8 +100,8 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 <summary>To understand who speaks it: is it a first or a second language for them? (3)</summary>
 
 * [Glottolog](glottolog.md): a catalogue of languages. It lists Nigerian Pidgin and Tok Pisin with the languages that people have as a first language, and not in its group for pidgins, so the word "Pidgin" in a name does not tell you how a language is used today
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Nigerian Pidgin and Tok Pisin have them, although many linguists say that a pidgin does not
-* [L2 speakers](l2-speakers.md): the people who learned a language after their first. At first, everybody who uses a pidgin is one of them
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. Nigerian Pidgin and Tok Pisin have them, although many linguists say that a pidgin does not
+* [L2 speakers (second language)](l2-speakers.md): the people who learned a language after their first. At first, everybody who uses a pidgin is one of them
 
 </details>
 
@@ -135,7 +135,7 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 <summary>Backlinks: 5 pages that link to Pidgin</summary>
 
-**Language & linguistic terms (5):** [Creole](creole.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Sign language](sign-language.md)
+**Language & linguistic terms (5):** [Creole](creole.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Sign language](sign-language.md)
 
 </details>
 

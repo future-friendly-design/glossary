@@ -90,8 +90,8 @@ Treating captions as sign language access. Captions are in a written language, w
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires captions at Level A for recorded video with sound, and signing only at Level AAA, so signing has to be your own decision
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a video player. Leave a place for the signer that captions, buttons and logos do not cover
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Plan the signer and the captions in its video player from the start, because some people want both together
-* [L1 speakers](l1-speakers.md): the people who learned a language first. For many deaf people that language is a sign language, so do not assume that the written language of the country is their first language
-* [L2 speakers](l2-speakers.md): the people who learned a language after their first. A written language is often the second one for people who sign, so captions do not replace signing
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first. For many deaf people that language is a sign language, so do not assume that the written language of the country is their first language
+* [L2 speakers (second language)](l2-speakers.md): the people who learned a language after their first. A written language is often the second one for people who sign, so captions do not replace signing
 
 </details>
 
@@ -129,7 +129,7 @@ Treating captions as sign language access. Captions are in a written language, w
 
 <summary>Backlinks: 12 pages that link to Sign language</summary>
 
-**Language & linguistic terms (10):** [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [ISO 639](iso-639.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (10):** [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [ISO 639](iso-639.md) · [L1 speakers (first language)](l1-speakers.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Design systems (1):** [Accessibility](../../design-terms/design-systems/accessibility.md)
 

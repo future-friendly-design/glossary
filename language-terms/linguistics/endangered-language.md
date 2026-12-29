@@ -103,7 +103,7 @@ So when the spelling is right and people still cannot see, type or save a symbol
 
 <summary>To understand the level of risk: are children still learning the language? (3)</summary>
 
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. When there are no new ones, the language is no longer passed on at home
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. When there are no new ones, the language is no longer passed on at home
 * [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work whose third edition, from 2010, gives about 2,500 languages a level of risk. Look for a newer source as well, because a language can have changed since then
 * [UNESCO endangerment scale](unesco-endangerment-scale.md): six named levels, from safe to extinct. A level says how far a language is still passed on, and not whether it deserves support
 
@@ -161,7 +161,7 @@ So when the spelling is right and people still cannot see, type or save a symbol
 
 <summary>Backlinks: 13 pages that link to Endangered language</summary>
 
-**Language & linguistic terms (7):** [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (7):** [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [L1 speakers (first language)](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Writing systems & script terms (6):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
 

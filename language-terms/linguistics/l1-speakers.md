@@ -1,7 +1,8 @@
 ---
-term: L1 speakers
+term: L1 speakers (first language)
 slug: l1-speakers
 aliases:
+  - L1 speakers
   - first-language speakers
   - native speakers
   - mother-tongue speakers
@@ -10,6 +11,7 @@ aliases:
   - mother tongue
   - native language
 keywords:
+  - L1 speakers
   - first-language speakers
   - native speakers
   - mother-tongue speakers
@@ -46,13 +48,13 @@ tags:
   - language-linguistics
 ---
 
-# L1 speakers
+# L1 speakers (first language)
 
 ## Definition
 
 The L1 speakers of a language are the people who learned it as a first language, usually in early childhood.<sup>1</sup>
 
-L1 is short for "first language". For example, someone raised speaking Spanish at home is an L1 speaker of Spanish, whatever other [languages](language.md) they learn later. A first language can also be a [sign language](sign-language.md).
+L1 is short for "first language". The L stands for "language", and the 1 for "first". For example, someone raised speaking Spanish at home is an L1 speaker of Spanish, whatever other [languages](language.md) they learn later. A first language can also be a [sign language](sign-language.md).
 
 L1 speakers are also called native speakers. People often say "mother tongue" or "native language" for a first language, but a census can define "mother tongue" in its own way.<sup>2</sup>
 
@@ -107,7 +109,7 @@ Assuming that people want to read their first language. If a product sets its la
 
 * [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write down whether a number counts L1 speakers, L2 speakers or both, with the source and the year
 * [Ethnologue](ethnologue.md): a catalogue of living languages, with speaker numbers. It gives L1 and L2 speakers separately when it has the data, so check which number you are reading. The free version gives only a wide range
-* [L2 speakers](l2-speakers.md): the people who learned a language after their first. A language can have few L1 speakers and many L2 speakers, so one number does not show who can use your product
+* [L2 speakers (second language)](l2-speakers.md): the people who learned a language after their first. A language can have few L1 speakers and many L2 speakers, so one number does not show who can use your product
 * [Macrolanguage](macrolanguage.md): a group of close languages with a code for the group, while each language keeps its own. Check whether a number for "Arabic" means the group or one language
 
 </details>
@@ -135,9 +137,9 @@ Assuming that people want to read their first language. If a product sets its la
 
 <details>
 
-<summary>Backlinks: 8 pages that link to L1 speakers</summary>
+<summary>Backlinks: 8 pages that link to L1 speakers (first language)</summary>
 
-**Language & linguistic terms (8):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (8):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 </details>
 

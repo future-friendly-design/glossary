@@ -107,7 +107,7 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 * [Accessibility](../design-systems/accessibility.md): some people change the spacing of text themselves. The WCAG 2.2 standard requires that nothing is lost when they do, up to set values
 * [Component](../component.md): a reusable part of an interface, such as a card. Let it grow with its text, or text may be cut off when a reader adds space
-* [L2 speakers](../../language-terms/linguistics/l2-speakers.md): people who read in a language they learned later. For them, choose plain words as well as comfortable type
+* [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md): people who read in a language they learned later. For them, choose plain words as well as comfortable type
 
 </details>
 
@@ -139,7 +139,7 @@ So a page can use comfortable spacing and still fail, because text inside a box 
 
 **Typography (4):** [Legibility](legibility.md) · [Line height](line-height.md) · [Measure](measure.md) · [Tracking](tracking.md)
 
-**Language & linguistic terms (1):** [L2 speakers](../../language-terms/linguistics/l2-speakers.md)
+**Language & linguistic terms (1):** [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md)
 
 **Design systems (1):** [Accessibility](../design-systems/accessibility.md)
 

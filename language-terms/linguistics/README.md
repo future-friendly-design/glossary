@@ -108,11 +108,11 @@ Who speaks a language, and whether it is being passed on to the next generation.
 
 An endangered language is a language at risk of falling out of use, as its community uses it in fewer parts of daily life or passes it on to fewer children.
 
-[**L1 speakers**](l1-speakers.md)
+[**L1 speakers (first language)**](l1-speakers.md)
 
 The L1 speakers of a language are the people who learned it as a first language, usually in early childhood.
 
-[**L2 speakers**](l2-speakers.md)
+[**L2 speakers (second language)**](l2-speakers.md)
 
 L2 speakers are people who use a language that they learned after their first language or languages.
 

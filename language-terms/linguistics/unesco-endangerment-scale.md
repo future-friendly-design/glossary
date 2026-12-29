@@ -109,7 +109,7 @@ Reading the scale as a ranking of which languages deserve support. The experts w
 <summary>To look up a level: what does it measure, and what does each source say? (5)</summary>
 
 * [Glottolog](glottolog.md): a free catalogue of languages. It uses words of its own, such as "shifting", so do not mix them with UNESCO's levels
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. The UNESCO scale looks at whether children still learn a language, and not at how many people speak it
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. The UNESCO scale looks at whether children still learn a language, and not at how many people speak it
 * [Language](language.md): what a community uses to communicate, by speaking or signing. A level does not tell you what a language needs in your product, so follow the steps on that page
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. The 2003 report behind the scale counts sign languages too, but the Atlas leaves out almost all of them
 * [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work that gives each language it lists a level of risk. The levels in the printed book are from 2010, so write the year beside them
@@ -133,7 +133,7 @@ Reading the scale as a ranking of which languages deserve support. The experts w
 
 <summary>Backlinks: 4 pages that link to UNESCO endangerment scale</summary>
 
-**Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+**Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers (first language)](l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 </details>
 

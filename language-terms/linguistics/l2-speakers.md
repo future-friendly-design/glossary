@@ -1,7 +1,8 @@
 ---
-term: L2 speakers
+term: L2 speakers (second language)
 slug: l2-speakers
 aliases:
+  - L2 speakers
   - second-language speakers
   - non-native speakers
   - L2
@@ -9,6 +10,7 @@ aliases:
   - non-native speaker
   - ESL
 keywords:
+  - L2 speakers
   - second-language speakers
   - non-native speakers
   - L2
@@ -46,13 +48,13 @@ tags:
   - language-linguistics
 ---
 
-# L2 speakers
+# L2 speakers (second language)
 
 ## Definition
 
 L2 speakers are people who use a language that they learned after their first language or languages.
 
-L2 is short for "second language". For example, many people have English as an L2, because they learned it later, at school or for work. The term covers any [language](language.md) that is not a person's first,<sup>1</sup> so a third or a fourth language counts too. For people who use a [sign language](sign-language.md), the written language around them is often a second language.<sup>2</sup> People who learned a language as a first language are its [L1 speakers](l1-speakers.md).
+L2 is short for "second language". The L stands for "language", and the 2 for "second", or later. For example, many people have English as an L2, because they learned it later, at school or for work. The term covers any [language](language.md) that is not a person's first,<sup>1</sup> so a third or a fourth language counts too. For people who use a [sign language](sign-language.md), the written language around them is often a second language.<sup>2</sup> People who learned a language as a first language are its [L1 speakers](l1-speakers.md).
 
 L2 says when somebody learned a language. It does not say how well they use it. In British Columbia, for example, many people have become highly proficient adult speakers of their First Nation's language after growing up with English as their mother tongue.<sup>3</sup>
 
@@ -125,7 +127,7 @@ Trusting a readability score, a number for how hard the words and sentences are.
 
 * [Creole](creole.md): a language that formed when groups came into contact, and that became a community's native language. People in Haiti grow up with Haitian Creole, and only a minority speak French, so a text in French is not enough
 * [Ethnologue](ethnologue.md): a catalogue of living languages, with speaker numbers. It gives L1 and L2 speakers separately when it has the data. If you use only the L1 number, you may miss many people who could use your product. The free version gives only a wide range
-* [L1 speakers](l1-speakers.md): the people who learned a language first. L1 and L2 say when somebody learned a language, and not how well they read it
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first. L1 and L2 say when somebody learned a language, and not how well they read it
 * [Pidgin](pidgin.md): a new language that forms between groups who share no language. At first, everybody who uses it is an L2 speaker
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. The written language in captions is often a second language for people who sign, so captions do not replace signed video
 
@@ -133,9 +135,9 @@ Trusting a readability score, a number for how hard the words and sentences are.
 
 <details>
 
-<summary>Backlinks: 6 pages that link to L2 speakers</summary>
+<summary>Backlinks: 6 pages that link to L2 speakers (second language)</summary>
 
-**Language & linguistic terms (5):** [Ethnologue](ethnologue.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md)
+**Language & linguistic terms (5):** [Ethnologue](ethnologue.md) · [L1 speakers (first language)](l1-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md)
 
 **Typography (1):** [Readability](../../design-terms/typography/readability.md)
 
