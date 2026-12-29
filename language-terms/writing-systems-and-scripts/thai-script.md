@@ -197,11 +197,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Thai script</summary>
+<summary>Backlinks: 22 pages that link to Thai script</summary>
 
 **Writing systems & script terms (4):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Mark](mark.md) · [Script rules](script-rules.md)
 
-**Language & linguistic terms (1):** [Language](../linguistics/language.md)
+**Language & linguistic terms (2):** [L1 speakers (first language)](../linguistics/l1-speakers.md) · [Language](../linguistics/language.md)
 
 **Typography (8):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
