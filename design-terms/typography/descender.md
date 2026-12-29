@@ -58,7 +58,7 @@ Put the word `page` in a button, and `HELLO` in the one beside it. With a vertic
 
 In a paragraph, the tails of letters such as p and g reach towards the next line, and the [line height](line-height.md) keeps them apart from it. If you change to a [typeface](../../programming-terms/fonts/typeface.md) with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>8</sup> and your team raises it in the [text style](../design-systems/text-style.md).
 
-A new [language](../../language-terms/linguistics/language.md) can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `page` above `ÉÀ` to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too.
+A new [language](../../language-terms/linguistics/language.md) can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `page` above `ÀÉÀÉ` to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too.
 
 ***
 
@@ -88,7 +88,7 @@ A new [language](../../language-terms/linguistics/language.md) can also use up t
 <summary>To add a language: what changes below the line? (5)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `page` above `ÉÀ`
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `page` above `ÀÉÀÉ`
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. It decides which letters and accents meet between two lines, so test the line height with real text in each language
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): consonants and marks can reach well below Latin descenders, so test the line height with real Thai words
