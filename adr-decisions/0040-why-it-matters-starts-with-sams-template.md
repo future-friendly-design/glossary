@@ -84,11 +84,12 @@ She answered: "yes this explaination is much better".
 So she approved those two openings, which go onto the pages in a separate change. The general rule and its test are Claude's, drawn from them.
 
 **Added 2026-12-28, whose decision the reason is about:** the reason is something that a design system team decides or does.
-The pages on L1 and L2 speakers said that a team needs them to choose a language.
+A draft of the page on L1 speakers said that a team needs them to choose a language.
 Sam asked: "but why is it about what language to add in the DS? I'm confused. What other terms are linked to these entries? That may tell us why they are in the DS glossary to begin with so we can get a better answer."
 The linked pages were mostly about who the readers are.
-So Claude proposed that both terms are about who reads what the design system makes, and who to test with. The product team chooses the languages, and the design system makes them work.
-Sam agreed about these two pages: "Yes, that's it".
+So Claude proposed that both terms are about who reads what the design system makes, and who to test with.
+Sam was asked if "who is reading, and who to test with" is the right reason for these two pages: "Yes, that's it".
+Claude also proposes that the product team chooses the languages, and the design system makes them work.
 Asking the same of every page, and reading the links in both directions before writing the reason, is Claude's proposal, drawn from her words.
 A few older pages still give choosing a language as a reason, such as Ethnologue. Whether they change is for Sam to decide.
 

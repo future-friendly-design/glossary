@@ -8,7 +8,7 @@ On the pages in Writing systems & scripts, the text above the `***` is Sam's own
 ## Headings
 
 - `# Term` is the title of the page, and matches `term` in the frontmatter. GitBook takes the page title from it. There is only one.
-- **A title explains itself.** An abbreviation has its meaning beside it, in `term`, the heading and `SUMMARY.md`: "L1 speakers (first language)". The `slug` stays short (`l1-speakers`), and "L1 speakers" goes in `aliases`. Sam decided this for the L1 and L2 pages ("I don't know what l1 or l2 speakers are"). For other pages it is Claude's proposal.
+- **A title explains itself.** An abbreviation has its meaning beside it, in `term`, the heading and `SUMMARY.md`: "L1 speakers (first language)". The `slug` stays short (`l1-speakers`), and "L1 speakers" goes in `aliases`. Sam decided the two titles ("yes, change both titles"). The rest, and using it on other pages, is Claude's proposal.
 - `## Definition`, `## References` and `## Cited sources` are the only `##` headings.
 - Every other section is `###`.
 - A line with `***` comes after the last teaching section, and nowhere else. It separates the teaching from the [References](#references).
@@ -104,7 +104,7 @@ For example, for tracking (Claude's example; the page has its own words): "If we
 - **{topic}** is the term. Add "the" or "a" where English needs it, and explain the term in a few words if the reader may not know it.
 - **{its larger system}** is a part of a design system that a designer knows, such as typography, components, content, tokens or code. Name two when both are true, as on Baseline: "typography and text rendering ad two parts of a system map" (Sam). When the term is outside the design system, as a catalogue of languages is, say so in this blank. Explain a name that a beginner may not know: "language support (the work that lets people use a product in their own language)".
 - **{one to three others}** are the closest connections, each with a link. Name only parts that the opening then uses. The rest go in the case, in a table or in the related terms.
-- **The last two blanks** say why the term matters. A list of related parts does not. Give something that a design system team decides or does. "Which language to add" is the product team's choice: "but why is it about what language to add in the DS? I'm confused." (Sam). To find the reason, first read the pages linked in and out of this one, and ask what they say together. Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
+- **The last two blanks** say why the term matters. A list of related parts does not. Give something that a design system team decides or does, and not which language to add, which is the product team's choice (Claude's proposal, after Sam asked: "but why is it about what language to add in the DS? I'm confused."). To find the reason, first read the pages linked in and out of this one, and ask what they say together. Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
 
 ### Keep it true and simple
 
@@ -274,7 +274,7 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: a title explains itself, and the reason in "Why it matters" is something a design system team decides or does (record 0040). Others: records 0036 to 0041 |
+| Last changed | 2026-12-28: a title explains itself (Claude's proposal, beyond L1 and L2). The reason in "Why it matters" is something a design system team decides or does (Claude's proposal, in record 0040). Others: records 0036 to 0041 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
 | To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides |
