@@ -107,14 +107,14 @@ For example, for tracking (Claude's example; the page has its own words): "If we
 
 ### Keep it true and simple
 
-- **Each blank is a claim.** Check it against a page or a source, like any other fact.
+- **Each blank is a claim.** Check it against a page or a source.
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
   - A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
   - If nothing supports a link, find another, and never invent one. Write "may" or "often" where the source does.
-- **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A low grade alone does not make a text clear. A text that Sam called "pretty cryptic" measured 7.8.
+- **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A text that Sam called "pretty cryptic" measured 7.8, so a low grade is not enough.
 - **Be specific,** with the words a team would search for. Sam changed "show the name" to "show the name of a language to a user".
-- **Keep the map off the page.** A [systems map](../systems-maps/README.md) is for checking the connections afterwards. Its words, such as the names it gives to parts and lines, are not for readers.
-- **Use a table when the section gets long,** after the opening, as on [Line height](../../design-terms/typography/line-height.md). It needs no paragraph after it.
+- **Keep the map off the page.** A [systems map](../systems-maps/README.md) is for checking the connections afterwards. Its words are not for readers.
+- **Use a table when the section gets long,** after the opening, as on [Line height](../../design-terms/typography/line-height.md).
 - **Add `#### Examples` at the end only where they help.** Sam: "some entries they will be helpful, in others they will end up being overkill."
 - **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
 - **Move what does not fit, and do not lose it.** Advice that the opening does not need goes in the [section for guidance](#guidance), a fact about the term in the Definition, and any other fact in the section it fits. A fact with no source comes out, and the pull request says so.
@@ -127,7 +127,7 @@ Give a new reader this section alone, without the page's title. The reader:
 2. then draws the map: the term, its larger system, what it is related to, and what changes what
 
 If the first answer is wrong or vague, write the section again, even when every fact in it is right.
-Then compare the drawing with the sources, or with the systems map if there is one. It shows a connection that is wrong or missing.
+Then compare the drawing with the sources, or with the systems map if there is one.
 
 ## What may repeat, and what may not
 
@@ -273,7 +273,7 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: the opening of "Why it matters" says what the team decides (Claude's proposal, in record 0040). The other changes are in records 0036 to 0041 |
+| Last changed | 2026-12-28: the opening of "Why it matters" says what the team decides (Claude's proposal, in record 0040). Others: records 0036 to 0041 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
 | To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides |
