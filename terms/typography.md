@@ -32,11 +32,11 @@ tags:
 
 Typography is the work of deciding how written text looks.<sup>1</sup>
 
-The same text can be shown in many ways, and typography is every choice about how it looks.<sup>2</sup> For example, take the word `Save` on a button. Somebody chooses its [typeface](../programming-terms/fonts/typeface.md), which is the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), and also its size, its colour<sup>3</sup> and its spacing. So a [font](../programming-terms/fonts/font.md), the file that holds the typeface, is only one part of typography.<sup>4</sup>
+The same text can be shown in many ways, and typography is every choice about how it looks.<sup>2</sup> For example, take the word `Save` on a button. Somebody chooses its [typeface](../programming-terms/fonts/typeface.md), which is the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), and also its size, its colour<sup>3</sup> and its spacing. So a [font](../programming-terms/fonts/font.md), a file that holds the typeface's shapes, is only one part of typography.<sup>4</sup>
 
 These choices have two main goals. [Legibility](../design-terms/typography/legibility.md) is whether a reader can see and recognise [characters](../programming-terms/text-in-software/character.md), and tell one from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
 
-To reach these goals, a designer works with these parts:
+These terms name more choices, and what people measure:
 
 * **Styles a typeface can include.** [Small caps](../design-terms/typography/small-caps.md) and [figure styles](../design-terms/typography/figure-styles.md) are extra designs inside a typeface. A [script typeface](../design-terms/typography/script-typeface.md) is a whole typeface that looks like handwriting.
 * **The space between characters.** [Letter spacing](../design-terms/typography/letter-spacing.md) is the space itself, and the name of the setting in Figma and in [CSS](../programming-terms/css.md), the code that styles web pages. [Tracking](../design-terms/typography/tracking.md) is changing that space by the same amount in a whole piece of text, with the same setting. [Kerning](../design-terms/typography/kerning.md) changes it only between specific [glyphs](../programming-terms/fonts/glyph.md), the shapes in a font, usually one pair.
