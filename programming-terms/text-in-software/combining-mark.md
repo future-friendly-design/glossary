@@ -22,7 +22,7 @@ related:
   - unicode
 child_of: mark
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,19 +40,35 @@ tags:
 
 A combining mark is a [character](character.md) that attaches to a character before it, such as an accent.
 
-For example, the letter `n` followed by a combining tilde displays as `ñ`.
+For example, the letter `n` followed by a combining tilde, the wavy line on top, displays as ñ. Not every combining mark is an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). The vowel mark of कि, used in Hindi, is one too, and so is the box of the keycap 1️⃣, an emoji that looks like a key.
+
+A combining mark is not meant to stand on its own. The character that it attaches to is called the base, and one base can carry several marks. A base and its combining marks usually count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>1</sup>
+
+[Unicode](unicode.md), the standard that aims to give every character a number, sorts combining marks into three kinds:<sup>2</sup>
+
+| Kind | Where it goes | Does it have a width of its own? | Example |
+| --- | --- | --- | --- |
+| Nonspacing mark | Above, below or through the base<sup>3</sup> | No | The tilde of ñ, when it is stored separately |
+| [Spacing combining mark](spacing-combining-mark.md) | Often beside the base | Yes | The vowel mark of का, used in Hindi |
+| [Enclosing mark](enclosing-mark.md) | Around the base | No | The box of 1️⃣ |
+
+"Combining mark" says how text is stored. What a reader sees is an accent or another [mark](../../language-terms/writing-systems-and-scripts/mark.md), and nobody can see on the screen how it is stored. Many accented letters can be stored in two ways: as a base and a combining mark, or as one [precomposed character](precomposed-character.md).<sup>4</sup> [Normalization](normalization.md) rewrites both in the same way, so that they match.<sup>5</sup> Other letters have no single character. One is the Yoruba letter ẹ́, which has a dot below, and above it an accent for the tone. At least one of these two marks is stored as a combining mark.<sup>6</sup>
 
 ### Why it matters in design systems
 
-Writing all over the world builds one written unit out of a base plus something added to it: the tilde over `ñ`, the accent over `é`, a vowel mark placed beside a consonant. A computer often has two ways to store a unit like that. It can treat the whole thing as a single character. Or it can store two characters, the base and the added piece, and rely on them being read together.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a combining mark is part of the text that your product shows, and is related to the [font](../fonts/font.md) and to [line height](../../design-terms/typography/line-height.md), the space that one line of text takes up. It matters because a font can have the letter and lack the mark, or have both and put the mark in the wrong place. So your team has to decide which letters with combining marks it tests a font with, before you choose the font. Then people see their words with every mark where it belongs.
 
-A combining mark is that second, added piece. It is a character that is not meant to stand on its own: it exists to attach to a character before it, called the base, and one base can carry several. What a reader sees as a [diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md), a [mark](../../language-terms/writing-systems-and-scripts/mark.md) added to a symbol, the computer may be holding as a base character followed by a combining mark.
+Say your product adds Yoruba. Somebody who reads Yoruba lists the letters to test, and ẹ́ is one of them. A designer compares three fonts, and types ẹ́ in each one, in a browser. This is what we saw in Chrome 159 on a Mac (December 2026):
 
-[Unicode](unicode.md) sorts these attaching characters into three kinds: nonspacing marks, which sit above, below, or on the base without a width of their own (most accents); [spacing combining marks](spacing-combining-mark.md), which do have one (many vowel marks in scripts such as Devanagari); and [enclosing marks](enclosing-mark.md), which wrap around the base.<sup>1</sup>
+| Font | What the font has | What the designer sees |
+| --- | --- | --- |
+| [Noto Sans](../fonts/noto-fonts.md) | The letter ẹ and the combining accent | The accent stands above the letter |
+| Rockwell | The letter ẹ and the combining accent | The accent stands too far to the right, beside the letter |
+| Superclarendon | The letter ẹ, and no combining accent | The whole letter in another font, called a [fallback font](../fonts/fallback-font.md)<sup>7</sup> |
 
-Many accented letters can be stored either way, as one [precomposed character](precomposed-character.md) or as a base letter plus a combining mark, so `ñ` can exist in two forms that look identical on screen and are not identical underneath.<sup>2</sup> A base plus its combining marks usually counts as one [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, even though it is several characters underneath.<sup>3</sup> [Normalization](normalization.md), rewriting text so that both storage forms come out the same way, is what makes them compare as equal.<sup>4</sup>
+So a list of the characters in a font is not enough: Rockwell has every character, and the letter still looks wrong. The designer chooses a font that passes, such as Noto Sans. If the team wants to keep Superclarendon, the designer chooses a fallback font that looks right beside it, and a developer adds that font to the list of fonts in the code.
 
-When a product adds Yoruba, its text can bring in ẹ́, the letter ẹ with an accent for its tone. No single character holds the letter with both marks, so at least one of them is stored as a combining mark.<sup>5</sup> The [font](../fonts/font.md) then has to support the letter and every combining mark stored with it. If it does not, a browser may look for another font that supports them all, called a [fallback font](../fonts/fallback-font.md).<sup>6</sup> In our test in Chrome 159 on a Mac (December 2026), the font Superclarendon had ẹ but not the combining accent, so the whole ẹ́ in the middle of a word was drawn in another font. So a designer chooses a fallback font that looks right beside the main one, or another main font, and then checks the [line height](../../design-terms/typography/line-height.md) with that letter, because it has one mark above and one below. A button that was made for English may have to grow.
+Then the designer checks the line height with ẹ́, because it has one mark above and one below. A button that was made for English may have to grow. At the end, somebody who reads Yoruba looks at whole words on the finished screen, and says whether each mark is where it belongs.
 
 ***
 
@@ -68,11 +84,13 @@ When a product adds Yoruba, its text can bring in ẹ́, the letter ẹ with an 
 
 <details>
 
-<summary>To add a language: can the font draw the letter with its marks? (3)</summary>
+<summary>To add a language: can the font draw the letter with its marks? (5)</summary>
 
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep the list of letters that you test a font with there. Somebody who reads each language makes it, and your team uses it again for the next font
 * [Fallback font](../fonts/fallback-font.md): the font software uses when yours has no shape for a character. It can take over the letter together with its mark, so one letter in a word can look different from the rest
-* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Test it with whole words, because it can have the letter é and still not have ẹ́
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Test it with whole words, because it can have a letter and its mark, and still put the mark in the wrong place
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A letter with a mark above and one below needs room on both sides, so test with real words in the new language
+* [Noto fonts](../fonts/noto-fonts.md): a free collection that aims to have a font for every script. Noto Sans passed our test with ẹ́, and each letter of your own languages still needs a test
 
 </details>
 
@@ -80,7 +98,7 @@ When a product adds Yoruba, its text can bring in ẹ́, the letter ẹ with an 
 
 <summary>To count, cut or search text: what can go wrong with an accent? (5)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. The mark is one too, so `ñ` can use up two places of a limit
+* [Character](character.md): the basic unit of text that software stores. A combining mark is a character too, so `ñ` can use up two places of a limit
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
@@ -92,9 +110,9 @@ When a product adds Yoruba, its text can bring in ẹ́, the letter ẹ with an 
 
 <summary>To make room for a mark: does it make the text wider? (3)</summary>
 
-* [Enclosing mark](enclosing-mark.md): is shown as a shape around the character it is attached to, such as the box of the keycap 1️⃣. The box can be wider than the digit alone, so test a label that has one
+* [Enclosing mark](enclosing-mark.md): a mark that goes around a character, such as the box of the keycap 1️⃣. Many fonts cannot draw such a shape around another character, so test a label that has one
 * [Spacing combining mark](spacing-combining-mark.md): sits beside its consonant and has a width of its own, as many vowel marks in Hindi do. Test with real words, because it makes a label longer
-* [Unicode](unicode.md): the standard that gives every character a number. It sorts these marks into three kinds. Most accents add no width, and the other two kinds can make text wider
+* [Unicode](unicode.md): the standard that gives every character a number. It sorts these marks into three kinds. Nonspacing marks, such as most accents, usually add no width. Spacing and enclosing marks can make text wider
 
 </details>
 
@@ -118,9 +136,10 @@ When a product adds Yoruba, its text can bring in ẹ́, the letter ẹ with an 
 
 ## Cited sources
 
-1. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
-2. "Canonical equivalence is a fundamental equivalency between characters or sequences of characters which represent the same abstract character, and which when correctly displayed should always have the same visual appearance and behavior" - Unicode Standard Annex #15: Unicode Normalization Forms, section 1.1 [https://www.unicode.org/reports/tr15/#Canon\_Compat\_Equivalence](https://www.unicode.org/reports/tr15/#Canon_Compat_Equivalence)
-3. "A legacy grapheme cluster is defined as a base (such as A or カ) followed by zero or more continuing characters" ... "The continuing characters include nonspacing marks" ... "Extended grapheme clusters add prepending and spacing marks" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)
-4. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
-5. "{ẹ́}", in the list of characters commonly used to write Yoruba (`exemplarCharacters`), where the braces hold a letter that is stored as more than one character - Unicode CLDR, release 49.1, language data for Yoruba [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml)
-6. "If all characters in the sequence b + c1 + c2 … are completely supported by the font, select this font for the sequence" - CSS Fonts Module Level 4, W3C, section 5.3 [https://www.w3.org/TR/css-fonts-4/#cluster-matching](https://www.w3.org/TR/css-fonts-4/#cluster-matching)
+1. "A legacy grapheme cluster is defined as a base (such as A or カ) followed by zero or more continuing characters" ... "The continuing characters include nonspacing marks" ... "Extended grapheme clusters add prepending and spacing marks" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundaries](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries)
+2. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
+3. "Enclosing marks are a subclass of nonspacing marks that surround a base character, rather than merely being placed over, under, or through it" - Unicode Glossary: Enclosing Mark [https://www.unicode.org/glossary/#enclosing\_mark](https://www.unicode.org/glossary/#enclosing_mark)
+4. "Canonical equivalence is a fundamental equivalency between characters or sequences of characters which represent the same abstract character, and which when correctly displayed should always have the same visual appearance and behavior" - Unicode Standard Annex #15: Unicode Normalization Forms, section 1.1 [https://www.unicode.org/reports/tr15/#Canon\_Compat\_Equivalence](https://www.unicode.org/reports/tr15/#Canon_Compat_Equivalence)
+5. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
+6. "{ẹ́}", in the list of characters commonly used to write Yoruba (`exemplarCharacters`), where the braces hold a letter that is stored as more than one character - Unicode CLDR, release 49.1, language data for Yoruba [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml)
+7. "If all characters in the sequence b + c1 + c2 … are completely supported by the font, select this font for the sequence" - CSS Fonts Module Level 4, W3C, section 5.3 [https://www.w3.org/TR/css-fonts-4/#cluster-matching](https://www.w3.org/TR/css-fonts-4/#cluster-matching)

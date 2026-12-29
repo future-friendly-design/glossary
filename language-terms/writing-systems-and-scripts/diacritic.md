@@ -99,7 +99,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <details>
 
-<summary>Backlinks: 33 pages that link to Diacritic</summary>
+<summary>Backlinks: 34 pages that link to Diacritic</summary>
 
 **Writing systems & script terms (12):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Harakat](harakat.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Punctuation mark](punctuation-mark.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md)
 
@@ -113,7 +113,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 **Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
 
-**Text encoding & character terms (7):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md)
+**Text encoding & character terms (8):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Enclosing mark](../../programming-terms/text-in-software/enclosing-mark.md) · [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 
