@@ -37,4 +37,4 @@ When this was written, 22 lines on 21 pages had such words, most in Language & l
 **Open:** whether a page may say that a rule from an outside source is only advice. Claude's reading is no: say what the source made the rule for.
 
 ### Documented in:
-`maintainer-docs/entry-templates/every-page.md` ("Every sentence", "Choose the form" and "Tables"); `scripts/words-to-avoid.txt`.
+`maintainer-docs/entry-templates/every-page.md` ("Every sentence", "Why it matters in design systems" and "Tables"); `scripts/words-to-avoid.txt`.

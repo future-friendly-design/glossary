@@ -21,8 +21,8 @@ Every other section is there only when it adds something, because "not every ent
 
 | Section | Its job | Leave it out when |
 | --- | --- | --- |
-| Definition | What the term is, with an example close to the start | Never |
-| Why it matters in design systems | When the term matters most, and how a change travels through it to other parts | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
+| Definition | What the term is, with the facts about it and an example close to the start | Never |
+| Why it matters in design systems | Where the term belongs in a design system, what it is related to, and why that matters. It brings no new fact about the term | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
 | How teams do it | Published design systems side by side, each linked to the page where it was checked | Teams do not really differ |
 | Example | One real case, or a few that build on each other | The Definition, or a table on the page, already shows it |
 | Do and don't | What to do about it and what to avoid, as a table | It would add nothing |
@@ -45,7 +45,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 
 - Say what to do first, and why second. What a tool cannot do is a reason, and never the advice itself.
 - Name the term, and start with the advice a designer needs most.
-- A row that belongs on another term's page goes there.
+- Write each row from the side of this page's term. Advice that is only about another term goes on that term's page.
 - In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
 - Try the advice literally, on an odd case and in the tool it is about. A draft for Autonym gave `English (English)`.
 - "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
@@ -53,8 +53,9 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 
 ## Every sentence
 
-In the text, the tables and the reasons beside related terms. Where Script, Autonym or Line height breaks a rule here, the page is right. Sam gave the first example and the last rule; the rest is Claude's wording.
+In the text, the tables and the reasons beside related terms. Where Script, Autonym or Line height breaks a rule here, the page is right. Sam gave the first rule, the example in the second and the last rule; the rest is Claude's wording.
 
+- **It is simple.** Sam, 2026-12-28: "The glossary should be simple to read and understand." About a page whose facts had been checked, she asked: "What even are we trying to say here?"
 - **It is literally true:** the right one acts, on the right thing. Sam found "Another language in the same script often needs little work on the fonts" on a page that had passed its reviews, and asked: "why is a language working on a font file?" (2026-12-26). The page now says "you can often keep the same font". A figure of speech that nobody can misread is fine, such as "the script rules will help you decide" on Script. So is a mistaken idea in quotation marks.
 - **Name the exact thing when a reader could take one for another:** the language, its script, its text or its speakers; a typeface, a font or a font file; a component, a token or the team.
 - **Name who does it only when a reader could picture the wrong one,** or miss that somebody has to do it.
@@ -69,6 +70,7 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 - It says what kind of thing the term is, not only what it looks like or does. A nukta is "a dot-shaped mark", not "a dot".
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
+- **A page about a resource, a standard or an organization** says early who runs it, and links to the resource itself, as [ISO 639](../../language-terms/linguistics/iso-639.md) does. Here the first sentence can link who runs it. Two such pages were "missing the governing agency and a link to the actual resource" (Sam, 2026-12-28).
 - The next one to four sentences place the term among its neighbours, with links. When the term is a type, name the things of that type and show them.
 - Lead into the example with "For example".
 - **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". A typography term names its parent in the first sentence instead.
@@ -76,84 +78,74 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 
 ## Why it matters in design systems
 
-The mental model is the title itself: "the content needs to positively address that" (Sam, 2026-12-26).
-The term is one part of a system, and this section shows how a change travels through that system.
-Sam approved it on Autonym, and the wording of these rules is Claude's ([record 0038](../../adr-decisions/0038-why-it-matters-shows-how-a-change-travels.md)).
+Start with these words, and fill in the blanks:
 
-Somebody who reads only this section can:
+> If we zoom out to look at a design system, {topic} is part of {its larger system}, and is related to {one to three others}. It matters because {what changes for a person or a team}.
 
-- name the term
-- retell how one change travels, in at least two steps: a product adds a language in another script, so the text may run the other way, so the layout of its components may have to change
-- say when to pay attention to the term
+Sam gave this template on 2026-12-28, and every page uses its words ([record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md)).
+"It matters because" is Claude's wording of her "and then describe why it matters in design systems".
+Her reason: "We are building teaching resources, its ok if the templates read as copies, that consistenty and repetition is what helps people learn."
+The same start in the same place also helps people and agents find where a term belongs.
 
-On design token, design system and systems thinking pages the same model applies, and [own-subject.md](own-subject.md) has the form, which is still an open question.
+Then write:
 
-**Pages to copy.** Where one of them breaks a rule here, the page is right:
+1. **One real case, told plainly:** who does what, what changes, and what changes next. Somebody in the case uses this page's term, and each paragraph says what the term does there. Sam asked about a case on Ethnologue: "How is any of this related to ethnolog or SIL Global?"
+2. **What to check,** if there is something.
 
-- [Script](../../language-terms/writing-systems-and-scripts/script.md), which Sam wrote
-- [Autonym](../../language-terms/linguistics/autonym.md), for a different kind of term, a name
-- [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), also by Sam, for a short section
-- [Line height](../../design-terms/typography/line-height.md), for a table
+**No new fact about the term comes in here.** Sam, 2026-12-28: "That section is about connecting the dots from the topic to the rest of the glossary and other not-yet documented parts of a design system."
+A fact about the term itself, such as that a resource has a free and a paid version, goes in the Definition. This section can then use it ([record 0041](../../adr-decisions/0041-facts-about-the-term-are-in-the-definition.md)).
 
-### Find the chain first
+For example, for tracking (Claude's example, not yet on the page): "If we zoom out to look at a design system, tracking is part of typography, and is related to scripts, text styles and components. It matters because a team saves it once and uses it in many labels, and scripts differ in the space they need between symbols."
 
-1. Look at what the page already has.
-2. Write down what changes what, with the page or source that says so beside each step. Start with what brings the term in or makes it change, such as a new language or a new font.
-3. Two effects of the same cause are not a chain. If you have only one step, read the pages the term links to, and never invent one. If there is still only one, a few sentences are enough. For a source, such as [Ethnologue](../../language-terms/linguistics/ethnologue.md), the chain starts when a team copies a fact out of it. With several causes, finish one chain before you start the next.
+**These pages keep their own openings,** because Sam wrote or approved them: every page in Writing systems & scripts, such as Script, Writing system, Text direction and Symbol, and also Baseline, Line height, Autonym and Phoneme.
 
-| The term is | Show | Such as |
-| --- | --- | --- |
-| Part of a chain | What makes it matter, what changes next, and what changes after that | Script, Autonym |
-| Made of requirements, such as a font, a keyboard and data | Take one part away at a time, in the order they are needed, and follow what fails | Endangered language, SILICON |
-| An outcome of many decisions | Which decisions change it, and at the end what a team then decides | Readability |
-| Mostly about words | Who can misunderstand it, and what then goes wrong, in place of the two steps | Symbol |
+### Fill in the blanks
 
-### Choose the form
+- **{topic}** is the term. Add "the" or "a" where English needs it, and explain the term in a few words if the reader may not know it.
+- **{its larger system}** is a part of a design system that a designer knows, such as typography, components, content, tokens or code. Name two when both are true, as on Baseline: "typography and text rendering ad two parts of a system map" (Sam). When the term is outside the design system, as a catalogue of languages is, say so in this blank.
+- **{one to three others}** are the closest connections, each with a link. The rest go in the case, in a table or in the related terms.
+- **{what changes for a person or a team}** is something they can see, or have to decide or do. Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
 
-- **Running text** when one part leads to the next, usually with one step in each paragraph.
-- **A table** when many parts sit side by side, or when the section gets long. A sentence above it says when to pay attention, and each row says what changes what. The table is enough: do not add a paragraph after it to make a chain. If a step is missing, put it in its row.
-- **Not bullets with one effect in each,** because they lose the links between the parts.
-- **`#### Examples`** at the end of the section, usually only when a second case changes the answer. On Script, Serbian keeps the layout and Punjabi changes it.
+### Keep it true and simple
 
-### Open with the whole, then go in
-
-Sam approved this opening for Baseline on 2026-12-27. The first sentence is hers, tidied, and the second is Claude's:
-
-> If we zoom out to look at the entire design system, the baseline is a part of the typography and text rendering parts of the system for horizontal text that runs left-to-right (LTR) or right-to-left (RTL). It helps decide whether a label looks right in a button, and whether it still does in another language.
-
-What to learn from it (Claude's proposal):
-
-1. **Zoom out.** Name the part or parts of the system map that the term belongs to, such as typography, text rendering, components, tokens or content. You can start from something a person knows or can see, if the first two sentences get there.
-2. **Say what it helps a team decide,** on something they know, such as a button.
-3. **Say when to pay attention to the term,** in those two sentences or right after.
-4. **Follow one real case, and only then zoom in to the technology.** The reason comes first, and a term is explained before it is used.
-
-Not like this, from Baseline before this opening: "At the script level of the design system, the position of symbols along its baseline is defined by the script rules". The reader meets a part before the whole.
-
-Use the move, and not the words.
-
-### Write it
-
-- **Open in the page's own words.** Usually say what the term is, in a few words. Read the openings of several pages side by side. If they all say "If we zoom out", or "X connects A to B", they read as copies. An opening that says how little a term matters is "easy to skip and ignore"; Symbol, which Sam wrote, is the one exception.
-- **Be specific:** Sam changed "show the name" to "show the name of a language to a user". Use the words a team would search for, such as "a voice assistant" or "a form field".
+- **Each blank is a claim.** Check it against a page or a source, like any other fact.
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
-  - Does a page or a source say that the first leads to the second? A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
-  - If nothing supports it, look for a link that something does support. Only then state the two facts without the "so". Never take out a true link to be safe.
-  - Does somebody have to do something in between that a reader could miss? "The token changes, so the button turns blue" leaves out the person who runs the tool and publishes the site.
-  - Write "may" or "often" where the source does, and link each part of the chain to its page.
-- **Use a mistaken idea only when teams really have it,** and correcting it shows the chain. Say it as a teammate would, then what is true in it, and why it is not enough, as on Script and Autonym. What breaks, and how to fix it, goes under Common mistake. If it fits both, Common mistake wins. Two kinds of term do show it here: one that is mostly about words, and one made of requirements.
-- **End running text on the last true step,** such as what a team decides. End on what a person can then do only when the steps above show it, as on Autonym. A bigger closing sentence about people is where drafts claimed too much.
-- **Move what is not part of the chain, and do not lose it.** Advice usually goes in the [section for guidance](#guidance), and a fact in the section it fits. An accessibility rule gets a sentence or a row of its own, as on Line height. A fact with no source comes out, and the pull request says so. A table of facts that the next step needs can stay, as on [Tracking](../../design-terms/typography/tracking.md). Check that no word loses its explanation, and no claim its source.
+  - A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
+  - If nothing supports a link, look for one that something does support, and never invent one. Write "may" or "often" where the source does.
+  - Say who acts, when a reader could miss it. "The token changes, so the button turns blue" leaves out the person who publishes the change.
+- **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A low grade alone does not make a text clear. A text that Sam called "pretty cryptic" measured 7.8.
+- **Be specific,** with the words a team would search for. Sam changed "show the name" to "show the name of a language to a user".
+- **Keep the map off the page.** A [systems map](../systems-maps/README.md) is for checking the connections afterwards. Its words, such as the names it gives to parts and lines, are not for readers.
+- **Use a table when the section gets long,** after the opening, as on [Line height](../../design-terms/typography/line-height.md). It needs no paragraph after it.
+- **Add `#### Examples` at the end only where they help.** Sam: "some entries they will be helpful, in others they will end up being overkill."
 - **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
+- **Move what does not fit, and do not lose it.** Advice goes in the [section for guidance](#guidance), a fact about the term in the Definition, and any other fact in the section it fits. A fact with no source comes out, and the pull request says so.
 
 ### Test it
 
-Give a fresh reader this section alone, without the page's title, and ask for the three things in the list at the top, with the words each came from. Ask too, after the first two sentences: where in a design system does this belong, and what does it help decide? For a term about words, ask who could misunderstand it and what then goes wrong.
+Give a new reader this section alone, without the page's title. The reader:
+
+1. says in their own words why the term matters
+2. then draws the map: the term, its larger system, what it is related to, and what changes what
+
+If the first answer is wrong or vague, write the section again, even when every fact in it is right.
+Then compare the drawing with the sources, or with the systems map if there is one. It shows a connection that is wrong or missing.
+
+## What may repeat, and what may not
+
+**The same connection may be on several pages,** each time from the side of that page's term, in a sentence or two, with a link to the page that has the detail.
+Line height says what a language does to it, Font says it from the font, and Dialect from the dialect.
+That is teaching, and not repetition to cut. Sam, 2026-12-28: "It also allows us to teach the same concept from multiple perspectives (systems thinking again here), you learn how working on multi-language designs systems need to consider so many different parts, like line height, which may have different requirements depending on the languages you support, and then you realize you may need different token values, or to look at a different font".
+
+**Two things are still cut:**
+
+- **The same point twice on one page.** Sam, about Language: "We already talk about multi-language before the table, why also below the table?"
+- **All the detail on every page.** Sam does not want to "bloat every term with all the information". The full explanation is on one page, and the others link to it ([record 0019](../../adr-decisions/0019-a-fact-lives-on-one-page.md)).
 
 ## Example
 
 An example is on almost every page, most often in the Definition.
-A section of its own is for a few examples that build on each other, or for one that needs more room. Examples of how a change travels go [inside "Why it matters"](#choose-the-form).
+A section of its own is for a few examples that build on each other, or for one that needs more room. Examples of why the term matters go [inside "Why it matters"](#keep-it-true-and-simple).
 
 A page about something people can see in a script has to show it, not only describe it.
 Copy the sample from a page that already has it, or from the source you cite. Never type it from memory.
@@ -283,6 +275,8 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-27: "Open with the whole, then go in" is new; see record 0038. Older changes are in records 0036 to 0039 |
+| Last changed | 2026-12-28: facts about the term are in the Definition, and "Why it matters" only connects; see record 0041. The same day: "Why it matters" starts with Sam's template, and every sentence is simple, and a connection may be on several pages; see record 0040. Older changes are in records 0036 to 0039 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
+| "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
+| No new facts in "Why it matters" | The older pages have not all been checked for this. Each one is checked when it is next reviewed |
 | Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |

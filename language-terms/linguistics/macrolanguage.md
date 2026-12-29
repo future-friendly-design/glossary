@@ -59,7 +59,7 @@ The [script](../writing-systems-and-scripts/script.md) and the font can depend o
 
 ### Common mistake
 
-Choosing a code by how exact it looks. A broad code stands for the whole group, such as `ara`, which language tags write as `ar`. A narrow code stands for one language in it, such as `arz`. Usually the narrow code is the better one,<sup>11</sup> such as `yue` for Cantonese.<sup>12</sup> A few languages, such as Standard Arabic, are exceptions, because software already expects the broad code. For Mandarin text, use `zh`, because the narrow code `cmn` can cause serious problems.<sup>13</sup> For Eastern Canadian Inuktitut, [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that software looks things up in, replaces the narrow code `ike` with `iu`, the two-letter code of the group.<sup>14</sup>
+Choosing a code by how exact it looks. A broad code stands for the whole group, such as `ara`, which language tags write as `ar`. A narrow code stands for one language in it, such as `arz`. Usually the narrow code is the better one,<sup>11</sup> such as `yue` for Cantonese.<sup>12</sup> Some languages, such as Standard Arabic, are exceptions, because software already expects the broad code. For Mandarin text, use `zh`, because the narrow code `cmn` can cause serious problems.<sup>13</sup> For Eastern Canadian Inuktitut, [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data that software looks things up in, replaces the narrow code `ike` with `iu`, the two-letter code of the group.<sup>14</sup>
 
 Written and spoken content can also need different codes. A team may choose `arz`, Egyptian Arabic, for a website in Egypt. But the text there is usually Standard Arabic, and the right code for that text is `ar`.<sup>15</sup>
 
@@ -99,7 +99,7 @@ First ask which language the content is in, and whether it is written or spoken.
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It replaces some codes for one language with the code of the group. For Eastern Canadian Inuktitut, `ike` becomes `iu`, so check what your software does
 * [ISO 639](iso-639.md): the standard for language codes. In the list of its three-letter set, ISO 639-3, the "Scope" column says whether a code stands for one language or for a macrolanguage
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): the code for the language of a text. The code for one language is often better, but keep the code of the group for some, such as `zh` for Mandarin text and `ar` for Standard Arabic text
-* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place. It can start with a broad code, so check which language its data describes
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language, and often a place. It can start with a broad code, so check which language its data describes
 
 </details>
 
@@ -117,9 +117,9 @@ First ask which language the content is in, and whether it is written or spoken.
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Macrolanguage</summary>
+<summary>Backlinks: 8 pages that link to Macrolanguage</summary>
 
-**Language & linguistic terms (5):** [Dialect](dialect.md) · [ISO 639](iso-639.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md)
+**Language & linguistic terms (6):** [Dialect](dialect.md) · [Ethnologue](ethnologue.md) · [ISO 639](iso-639.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [Language family](language-family.md)
 
 **Writing systems & script terms (2):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
 

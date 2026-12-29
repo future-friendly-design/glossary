@@ -85,6 +85,9 @@ Running a test question before and after is proposed.
 
 **The limit:** do not "bloat every term with all the information".
 Point to the path; do not copy the page.
+A page may still say a connection that another page also has, from the side of its own term, in a sentence or two with a link.
+"It also allows us to teach the same concept from multiple perspectives".
+[What may repeat, and what may not](entry-templates/every-page.md#what-may-repeat-and-what-may-not) has the difference.
 
 ## Page shapes
 
@@ -94,7 +97,7 @@ Open the template before you write a page, or a brief for somebody else, and cop
 
 Templates change as the sections shape each other, so expect it.
 Add a middle section only when it adds something, because "not every entry needs the full templates" (Sam, 2026-12-26).
-[every-page.md](entry-templates/every-page.md) has what all pages share, such as how "Why it matters in design systems" works and what the References below the line hold.
+[every-page.md](entry-templates/every-page.md) has what all pages share, such as the words that "Why it matters in design systems" starts with, and what the References below the line hold.
 
 ## A test question for each section
 
@@ -140,6 +143,7 @@ Still missing: a page that starts from "my text is cut off", an example of a lin
 
 ## Always true
 
+- **Keep it simple.** "The glossary should be simple to read and understand." A page can be right in every fact and still not be clear.
 - **Teach a beginner.** Explain each new word when it appears.
 - **No language is the default.** Say which script or direction a claim is true for.
 - **Name the level:** script, font, design tool or code.

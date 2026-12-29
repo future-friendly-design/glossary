@@ -202,11 +202,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 51 pages that link to Latin script</summary>
+<summary>Backlinks: 55 pages that link to Latin script</summary>
 
 **Writing systems & script terms (17):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Greek script](greek-script.md) · [Hanging baseline](hanging-baseline.md) · [Left-to-right](left-to-right.md) · [Mark](mark.md) · [Orthography](orthography.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Text direction](text-direction.md) · [Writing system](writing-system.md)
 
-**Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Macrolanguage](../linguistics/macrolanguage.md)
+**Language & linguistic terms (7):** [Agglutinative language](../linguistics/agglutinative-language.md) · [Creole](../linguistics/creole.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Macrolanguage](../linguistics/macrolanguage.md) · [Pidgin](../linguistics/pidgin.md) · [SILICON](../linguistics/silicon.md)
 
 **Typography (15):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 

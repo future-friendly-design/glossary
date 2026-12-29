@@ -13,7 +13,7 @@ tool_names:
   css: line-height
 related: [leading, vertical-trim, measure, typography, ascent-and-descent, design-token]
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors: [sam-gordashko]
 further_reading:
   - title: "line-height (MDN)"
@@ -66,7 +66,7 @@ For languages written with tall marks, start higher than you would for English. 
 
 ### Common mistake
 
-**Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader enlarges the text. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup> When a tool sends that token to Figma, look at the value that arrives. In our test with one such tool, `1.125` became 1.125 pixels in the text style (October 2026).
+**Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader sets a larger text size in the browser. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup> When a tool sends that token to Figma, look at the value that arrives. In our test with one such tool, `1.125` became 1.125 pixels in the text style (October 2026).
 
 **Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is often `overflow: hidden` in CSS,<sup>12</sup> or Clip content on a frame in Figma.<sup>13</sup> Check these, in this order:
 
@@ -155,7 +155,7 @@ If another way suits your team, use it.
 
 <summary>To choose or change a font: will the old line height still fit? (4)</summary>
 
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two numbers in a font file that say how much room the font needs
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two measurements in a font that say how much room the font needs
 * [Font](../../programming-terms/fonts/font.md): each file stores how much room it needs
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is a different thing from the scripts, such as Thai, that can need taller lines
 * [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height
@@ -187,9 +187,9 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 45 pages that link to Line height</summary>
+<summary>Backlinks: 46 pages that link to Line height</summary>
 
-**Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md)
+**Typography (8):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (15):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
 

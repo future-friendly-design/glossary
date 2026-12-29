@@ -28,7 +28,7 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 ## What is particular to this kind
 
 - **Definition:** the example is part of it, led in with "For example".
-- **Why it matters in design systems:** see [every-page.md](every-page.md#why-it-matters-in-design-systems).
+- **Why it matters in design systems:** starts with [the template](every-page.md#why-it-matters-in-design-systems). Autonym and Phoneme keep their own openings.
 - **Do and don't:** a short table with two columns, Do and Don't; see [every-page.md](every-page.md#guidance).
 - **Common mistake:** one, or two when each is real and different.
 - **Future friendly approach to ...:** follows the same rules as in [Sam's own subjects](own-subject.md) and [record 0028](../../adr-decisions/0028-our-own-approach-has-its-own-section.md). Here "Do and don't" and "Example" stay where they are.
@@ -41,9 +41,9 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | | |
 | --- | --- |
 | State | Still changing |
-| Last changed | 2026-12-26: all pages follow this template. The reasons are in records 0037 to 0039, and "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid |
+| Last changed | 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: all pages follow this template. The reasons are in records 0037 to 0039, and "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid |
 | Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
 | References layout | All 21 pages have it |
-| "Why it matters" in this shape | All 21 pages. On Language it is a table |
+| "Why it matters" from the template | 14 of the 21 pages, on 2026-12-28. The others get it when the section is next written or reviewed, unless they keep their own opening. On Language the section is a table, and it can stay one after the opening |
 | With an Example section | [Endangered language](../../language-terms/linguistics/endangered-language.md) |
 | Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. She approved the approach on Autonym (2026-12-26). The table and the order are Claude's proposals |

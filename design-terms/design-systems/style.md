@@ -151,13 +151,11 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Style</summary>
+<summary>Backlinks: 12 pages that link to Style</summary>
 
 **Design systems (5):** [Component library](component-library.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Variable collection](variable-collection.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
-
-**Typography (2):** [Figure styles](../typography/figure-styles.md) · [Small caps](../typography/small-caps.md)
 
 **Design tokens (3):** [Composite token](../design-tokens/composite-token.md) · [Design token](../design-token.md) · [Elevation](../design-tokens/elevation.md)
 

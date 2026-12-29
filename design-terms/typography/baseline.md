@@ -19,7 +19,7 @@ related:
   - script-rules
   - typography
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -50,7 +50,7 @@ However, not every [script](../../language-terms/writing-systems-and-scripts/scr
 | [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md)          | English, French, Vietnamese | Alphabetic baseline                                                                      | Symbols sit on the baseline, and descenders drop below it.<sup>1</sup>                                                                                         | page             |
 | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)       | Hindi, Marathi, Nepali      | [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) | Most symbols hang from a line near the top, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md).<sup>2</sup>                                    | नमस्ते (namaste) |
 | [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md)          | Tamil                       | Alphabetic baseline                                                                      | Related to Devanagari (both are [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md)), but its symbols sit on the baseline instead of hanging.<sup>3</sup> | தமிழ் (tamizh)   |
-| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) (Han, Hangul, Kana) | Chinese, Japanese, Korean   | Ideographic baseline: the bottom edge of the square that each symbol is designed in                                                                     | Each symbol is designed in a square of the same size. The bottom edge of that square is usually a little lower than the alphabetic baseline, the line that Latin letters sit on.<sup>4</sup>                                                                 | 你好 (nǐ hǎo)      |
+| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) (Han, Hangul, Kana) | Chinese, Japanese, Korean   | Ideographic baseline: the bottom edge of the square that each symbol is designed in                                                                     | Each symbol is usually designed in a square of the same size. The bottom edge of that square is usually a little lower than the alphabetic baseline, the line that Latin letters sit on.<sup>4</sup>                                                                 | 你好 (nǐ hǎo)      |
 
 ### Why it matters in design systems
 
@@ -94,9 +94,9 @@ The first four are shown here with Latin letters, and some other scripts use the
 <summary>To add a script: where do its symbols sit? (8)</summary>
 
 * [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md): a type of script in which marks change the vowel of a consonant. The type does not tell you the baseline: Devanagari hangs from a top line, and Tamil sits on a bottom one
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): usually rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
 * [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md): the family that Devanagari and Tamil both belong to. Related scripts do not all use the same baseline, so check the alignment for each script
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols are designed in a square, and its bottom edge is usually a little lower than the alphabetic baseline
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols are usually designed in a square, and its bottom edge is usually a little lower than the alphabetic baseline
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. Most symbols hang from a top line, so line up by that line as well as by the bottom baseline
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): rests on a baseline like Latin. It has no letter case, so there is no cap height or x-height to measure from the baseline
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters sit on the alphabetic baseline, and descenders drop below it. Other scripts can work differently
@@ -119,7 +119,7 @@ The first four are shown here with Latin letters, and some other scripts use the
 <summary>To measure type: what is measured from the baseline? (8)</summary>
 
 * [Ascender](ascender.md): the part of a glyph that rises above the short lowercase letters. How far it reaches is measured from the baseline
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers in a font file. They say how much room to leave above and below the baseline
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two measurements in a font. They say how much room to leave above and below the baseline
 * [Cap height](cap-height.md): the distance from the baseline to the top of flat capital letters, such as H
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a g
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Its letters are measured from the baseline
@@ -156,9 +156,9 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Baseline</summary>
+<summary>Backlinks: 18 pages that link to Baseline</summary>
 
-**Typography (7):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+**Typography (8):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Figure styles](figure-styles.md) · [Leading](leading.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (8):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
 

@@ -15,7 +15,7 @@ related:
   - descender
   - typography
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,35 +40,37 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that symbols are lined up on.
+In [typography](../../terms/typography.md), the x-height is the distance from the baseline to the top of short, flat-topped lowercase letters, such as x.<sup>1</sup> The [baseline](baseline.md) is the invisible line that [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) are lined up on.
 
-It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, can store it as a number.<sup>3</sup> Round letters such as o reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
+It is named after the lowercase x.<sup>2</sup> A [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes, can store it as a number.<sup>3</sup> Round letters such as o usually reach slightly above the x-height, so a flat letter is easier to measure.<sup>4</sup>
 
-A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for a character. An [ascender](ascender.md) is the part of a glyph, such as the top of an h, that rises above the x-height. A [descender](descender.md) is the part of a glyph, such as the tail of a p, that drops below the baseline. The [cap height](cap-height.md) is the matching measurement for capital letters.
+A [glyph](../../programming-terms/fonts/glyph.md) is the shape a font holds for a [character](../../programming-terms/text-in-software/character.md). An [ascender](ascender.md) is the part of a glyph, such as the top of an h, that rises above the x-height. A [descender](descender.md) is the part of a glyph, such as the tail of a p, that drops below the baseline. The [cap height](cap-height.md) is the matching measurement for capital letters.
 
 ### Why it matters in design systems
 
-The x-height changes how big a typeface looks, and how easily people can read a small label. Check it when the typeface changes, and when you choose one for captions, labels and other small text.
+If we zoom out to look at a [design system](../design-system.md), the x-height is part of typography, and is related to the sizes in your [text styles](../design-systems/text-style.md) and to [legibility](legibility.md), how easily people can tell characters apart. It matters because the size in a text style does not tell you how big the text will look to a reader. That also depends on the typeface.
 
-Set the same sentence in two typefaces at 16 pixels, and one will often look bigger than the other. A font size measures the imaginary box that each glyph is designed in, not the glyph you see.<sup>5</sup> Parts of a glyph can reach outside that box.<sup>6</sup> A typeface with a large x-height fills more of that box, so it looks much bigger at the same size.<sup>7</sup>
+The font size is the height of an imaginary box that each glyph is designed in, and not of the glyph itself.<sup>5</sup> A typeface with a large x-height fills more of that box, so its text looks much bigger at the same size.<sup>6</sup>
 
-So when the typeface changes, all the text can look bigger or smaller, although no size was changed. A team then has to choose the font sizes again. The line height and the number of characters in a line depend on the size, so they have to be checked too.
+You notice this most in small text, such as captions and labels. There, the size of the lowercase letters matters more for legibility than the size of the capitals.<sup>7</sup>
 
-The x-height also changes [legibility](legibility.md), how easily a reader can tell one character from another. At small sizes, the size of the lowercase letters matters more than the size of the capitals.<sup>8</sup> Taller is not always better. In text with [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), a very large x-height leaves less room for them above the letters.<sup>9</sup> A typeface that is easy to read in English can be harder to read in a language with many accents.
+Say your team changes its typeface from Open Sans to Georgia, which has a smaller x-height. A button label is still 16 pixels, but it looks smaller and can be harder to read. So the team raises the size to 18 pixels, and the lowercase letters are about as tall as before. The [line height](line-height.md) is saved as 1.5 times the font size, so it grows from 24 to 27 pixels. If the button grows with its text, it is now 3 pixels taller. We measured this in Chrome in December 2026.
 
-All of this holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) with uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>10</sup> A script without letter case has no lowercase x to measure. For Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text, CSS, the code that styles web pages, can match the sizes of two fonts by the space of one full [character](../../programming-terms/text-in-software/character.md) instead, 水 ("water").<sup>11</sup> When a product adds such a script, a team compares the two by eye, because one font size does not promise that they look the same size.
+Larger is not always better. A very large x-height leaves less room for [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), so a typeface that is easy to read in English can be harder to read in a [language](../../language-terms/linguistics/language.md) with many of them.<sup>8</sup>
+
+The x-height needs a [script](../../language-terms/writing-systems-and-scripts/script.md) with lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>9</sup> Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) text has none. For such a language, put its font beside your main one and compare the sizes by eye.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| When a typeface changes, compare the x-heights. Set the old and the new one side by side, and adjust the sizes until they look alike.<sup>12</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
-| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text, with your main typeface as the reference. This CSS property makes the lowercase letters of a fallback font match the height of your main one.<sup>13</sup> | Expect two fonts at 16px to look the same size. |
-| Check text that mixes scripts with a person who reads each one. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height.<sup>14</sup> |
+| When a typeface changes, compare the x-heights. Set the old and the new one side by side, and adjust the sizes until they look alike.<sup>10</sup> | Keep every size because the number in the [design token](../design-token.md) did not change. A token is a named design decision that tools and code share. |
+| In a script with lowercase letters, ask a developer to set `font-size-adjust` on the text to match your main font. This property of [CSS](../../programming-terms/css.md), the code that styles web pages, changes the size of a [fallback font](../../programming-terms/fonts/fallback-font.md) until its x-height matches.<sup>11</sup> A fallback font is the font software uses when your main font is missing, or has no shape for a character in the text. | Expect two fonts at 16px to look the same size. |
+| When a text mixes scripts, ask somebody who reads each one to check it. | Use an x-height rule in a script with no lowercase. [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters are commonly a little taller than the Latin x-height,<sup>12</sup> so compare them with the Latin letters by eye instead. |
 
 ### Common mistake
 
-**Choosing a fallback font by name alone.** A [fallback font](../../programming-terms/fonts/fallback-font.md) is the font software uses when your main font is missing, or has no shape for a character in the text. If its lowercase letters are a different share of the font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>15</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
+**Choosing a fallback font by name alone.** In a script with lowercase letters, if the x-height of a fallback font is taller or shorter at the same font size, the fallback text appears to be a different size and may be harder to read, even though no size value changed.<sup>13</sup> Compare each fallback font beside your main typeface at the sizes you use, the same way you would compare any two typefaces.
 
 ***
 
@@ -82,11 +84,22 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <summary>To change the typeface: will text of the same size look bigger or smaller? (5)</summary>
 
-* [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because a new typeface can have a different x-height
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. If its x-height is different, that text can look like another size
+* [Design system](../design-system.md): saves its text sizes as numbers. When its typeface changes, check every size again, because the new x-height can make the text look bigger or smaller
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of a typeface. It can store the x-height as a number
 * [Legibility](legibility.md): how easily a reader can tell characters apart. At small sizes, the x-height matters more than the height of the capitals
+* [Line height](line-height.md): how much space each line takes up. When it is saved as a multiple of the font size, a bigger size for a typeface with a small x-height makes each line taller too
 * [Typeface](../../programming-terms/fonts/typeface.md): one with a large x-height looks bigger than others at the same font size
+
+</details>
+
+<details>
+
+<summary>To set the sizes in the design file and in the code: what do you check? (4)</summary>
+
+* [CSS](../../programming-terms/css.md): the code that styles web pages. Its property `font-size-adjust` can change the size of a fallback font until the x-heights match
+* [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because a new typeface can have a different x-height
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. If its x-height is different, that text can look like another size
+* [Text style](../design-systems/text-style.md): saves the font, the size and the line height together. The typeface can change there while the size stays the same, so set a new size when the x-height is different
 
 </details>
 
@@ -94,11 +107,11 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <summary>To support another script or language: does the x-height still help you? (7)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. For Chinese, Japanese and Korean fonts, CSS can match sizes by the space of one full character, not by the x-height
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean text has no lowercase letters, so there is no x-height to compare
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has lowercase letters, so you can compare typefaces by their x-height
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as an accent. A very large x-height leaves less room for accents above the lowercase letters
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no lowercase letters. Its letters are commonly a little taller than the Latin x-height, so check text that mixes the two by eye
+* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. In one with many accents, a typeface with a very large x-height can be harder to read
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has lowercase letters, and the measurement is named after its x
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The x-height only means something in a script that has lowercase letters
 
@@ -106,14 +119,16 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 
 <details>
 
-<summary>To compare the heights of a typeface: which measurement is which? (6)</summary>
+<summary>To compare the heights of a typeface: which measurement is which? (8)</summary>
 
 * [Ascender](ascender.md): the part of a glyph that rises above the x-height, such as the top of an h
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. The x-height is measured up from it
 * [Cap height](cap-height.md): the matching measurement for capital letters, such as H
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. The x-height measures how tall the short lowercase ones are drawn in a font
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a p. The x-height does not include it
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A flat one, such as x, is easier to measure than a round one, such as o
 * [Small caps](small-caps.md): capitals in a smaller design. They are usually a little taller than the x-height
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The x-height is the height of one kind of symbol, the short lowercase letters
 
 </details>
 
@@ -142,13 +157,11 @@ All of this holds for [scripts](../../language-terms/writing-systems-and-scripts
 3. "This metric specifies the distance between the baseline and the approximate height of non-ascending lowercase letters measured in font design units" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
 4. "Because many glyphs have overshoots or rounded tops, the top of flat glyphs such as x, y, and z are easier to measure" - x-height, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/x_height](https://fonts.google.com/knowledge/glossary/x_height)
 5. "The point size of a typeface refers to the size of the body, the imaginary area that encompasses each character in a font" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
-6. "portions of glyphs may extend outside the em square" - TrueType fundamentals, OpenType specification, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/ttch01](https://learn.microsoft.com/en-us/typography/opentype/spec/ttch01)
-7. "A typeface with a large x-height looks much bigger than a typeface with a small x-height at the same size" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
-8. "Legibility of fonts, especially at small font sizes, is determined more by the size of lowercase letters than by the size of uppercase letters" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
-9. "For text which uses diacritics, too large an x-height will actually decrease legibility as the diacritics become cramped" - CSS Fonts Module Level 4, W3C Working Draft, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop)
-10. "for bicameral scripts such as Latin or Cyrillic that distinguish between upper and lowercase letters, the relative height of lowercase letters compared to their uppercase counterparts is a determining factor of legibility" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
-11. "Normalize the vertical wide pitch of the font, using the advance height of “水” (CJK water ideograph, U+6C34) divided by the font size" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
-12. "you need to let your eyes be the judge. Don’t just rely on the point size" - Point size, Butterick's Practical Typography [https://practicaltypography.com/point-size.html](https://practicaltypography.com/point-size.html)
-13. "The font-size-adjust CSS property adjusts the size of a font to match a chosen font metric, such as the height of lowercase letters, to a specified proportion of the font-size. This property is intended for adjusting fallback fonts to have similar metrics as the first-choice font" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
-14. "The Hebrew characters are commonly slightly taller than the Latin x-height" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
-15. "fallback fonts might not share the same ratios as the desired font family for key typographic metrics, and will thus appear to be a different size and possibly be less readable" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
+6. "A typeface with a large x-height looks much bigger than a typeface with a small x-height at the same size" - Typography terms and definitions, Monotype [https://www.monotype.com/resources/expertise/typography-terms-and-definitions](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
+7. "Legibility of fonts, especially at small font sizes, is determined more by the size of lowercase letters than by the size of uppercase letters" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
+8. "For text which uses diacritics, too large an x-height will actually decrease legibility as the diacritics become cramped" - CSS Fonts Module Level 4, W3C Working Draft, 2.6 Relative sizing: the font-size-adjust property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-size-adjust-prop)
+9. "for bicameral scripts such as Latin or Cyrillic that distinguish between upper and lowercase letters, the relative height of lowercase letters compared to their uppercase counterparts is a determining factor of legibility" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)
+10. "you need to let your eyes be the judge. Don’t just rely on the point size" - Point size, Butterick's Practical Typography [https://practicaltypography.com/point-size.html](https://practicaltypography.com/point-size.html)
+11. "The font-size-adjust CSS property adjusts the size of a font to match a chosen font metric, such as the height of lowercase letters, to a specified proportion of the font-size. This property is intended for adjusting fallback fonts to have similar metrics as the first-choice font" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
+12. "The Hebrew characters are commonly slightly taller than the Latin x-height" - Hebrew orthography notes, r12a [https://r12a.github.io/scripts/hebr/he.html](https://r12a.github.io/scripts/hebr/he.html)
+13. "fallback fonts might not share the same ratios as the desired font family for key typographic metrics, and will thus appear to be a different size and possibly be less readable" - CSS Fonts Module Level 5, W3C Working Draft, 17 December 2026 [https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/](https://www.w3.org/TR/2026/WD-css-fonts-5-20261217/)

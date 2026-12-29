@@ -13,7 +13,7 @@ related:
   - symbol
   - typography
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,7 +46,7 @@ Think of the last time you copied a parcel number from a screen and had to guess
 
 Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-So the job of the text decides which typeface can do it. Typefaces with unusual shapes, such as ones that imitate handwriting, are less legible.<sup>4</sup> A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to such a [script typeface](script-typeface.md), the [design system](../design-system.md) needs a second typeface for its labels and form fields.
+So the job of the text decides which typeface can do it. Typefaces with unusual shapes, such as ones that imitate handwriting, are usually less legible.<sup>4</sup> A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to such a [script typeface](script-typeface.md), the [design system](../design-system.md) needs a second typeface for its labels and form fields.
 
 The size of the text changes legibility again. At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup> A typeface that is clear in a heading has to be tested once more in a caption.
 
@@ -68,9 +68,9 @@ The first line sets i, I, l, L and 1 beside 0, o and O, and then 8 beside B. The
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 
-That string tests a font in one script. Shapes that are easy to confuse exist in other scripts too, and they are different shapes. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>9</sup> The letters beh ب and teh ت are one such pair. Beh has a single dot below the shared shape and teh has two dots above it,<sup>10</sup> so in Arabic text the dots are what must stay clear when the text is small.
+That string tests a font in one script. Shapes that are easy to confuse exist in other scripts too, and they can be different shapes. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>9</sup> The letters beh ب and teh ت are one such pair. Beh has a single dot below the shared shape and teh has two dots above it,<sup>10</sup> so in Arabic text the dots are what must stay clear when the text is small.
 
-A test string for another script has to be written with somebody who reads that script. A string in Latin letters tells you nothing about the text in any other script in the same product.
+A test string for another script has to be written with somebody who reads that script. A string in Latin letters is not a test of the text in any other script in the same product.
 
 ***
 
@@ -108,9 +108,9 @@ A test string for another script has to be written with somebody who reads that 
 <summary>To test it in every script: which shapes are easy to mix up? (5)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many letters share one base shape and differ only in their dots, so the dots have to stay clear in small text
-* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has uppercase and lowercase letters. A test string in Latin letters does not show which Cyrillic letters look alike
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters says nothing about another script
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The shapes that are easy to mix up are different in each script, so ask somebody who reads it to write the test
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has uppercase and lowercase letters. A test string in Latin letters does not show all the Cyrillic letters that look alike
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters is not a test of another script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The shapes that are easy to mix up can be different in each script, so ask somebody who reads it to write the test
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the symbols that look alike at the smallest size your text will have
 
 </details>

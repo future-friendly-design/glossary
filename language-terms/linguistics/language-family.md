@@ -47,7 +47,7 @@ The map shows history, and not how a language is written. Hindi and Urdu are bot
 
 The family can help with translation. Translation software for a language with little data can improve when it also learns from a similar language that has more.<sup>11</sup> The same family is a natural place to look for such a language. The text on the screen still needs a check by somebody who uses the language.
 
-The family can also help to group a long list. [Glottolog](glottolog.md), a free online catalogue of languages, places each language in a family tree, so an archive or a library site can let people who study languages filter by family. In a language picker, people look for their own language. Some lists put a shared name first, such as "Kurdish (Sorani)",<sup>12</sup> so that related languages sit together.<sup>13</sup>
+The family can also help to group a long list. [Glottolog](glottolog.md), a free online catalogue of languages, places most languages in a family tree, so an archive or a library site can let people who study languages filter by family. In a language picker, people look for their own language. Some lists put a shared name first, such as "Kurdish (Sorani)",<sup>12</sup> so that related languages sit together.<sup>13</sup>
 
 ### Do and don't
 
@@ -85,7 +85,7 @@ Look up the family and the script separately. The family tells you about the his
 
 <summary>To look up a family: where do the names and the codes come from? (2)</summary>
 
-* [Glottolog](glottolog.md): a free catalogue that places each language in a family tree. When you let people filter by family, take the names from it, and say which version you used
+* [Glottolog](glottolog.md): a free catalogue that places most languages in a family tree. When you let people filter by family, take the names from it, and say which version you used
 * [ISO 639](iso-639.md): the standard for language codes. Its largest set, ISO 639-3, has none for a family, so do not look for one there. Another set, ISO 639-5, has codes for families
 
 </details>
@@ -118,9 +118,9 @@ Look up the family and the script separately. The family tells you about the his
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Language family</summary>
+<summary>Backlinks: 13 pages that link to Language family</summary>
 
-**Language & linguistic terms (7):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
+**Language & linguistic terms (8):** [Agglutinative language](agglutinative-language.md) · [Dialect](dialect.md) · [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md)
 
 **Writing systems & script terms (5):** [Arabic script](../writing-systems-and-scripts/arabic-script.md) · [Cyrillic script](../writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../writing-systems-and-scripts/devanagari.md) · [Han characters script](../writing-systems-and-scripts/han-characters.md) · [Latin script](../writing-systems-and-scripts/latin-script.md)
 

@@ -72,9 +72,11 @@ Getting this right is both an accuracy and a respect issue when you write docume
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Ideographic</summary>
+<summary>Backlinks: 7 pages that link to Ideographic</summary>
 
 **Writing systems & script terms (5):** [Han characters script](han-characters.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Pictographic](pictographic.md) · [Script](script.md)
+
+**Language & linguistic terms (1):** [SILICON](../linguistics/silicon.md)
 
 **Text encoding & character terms (1):** [Character](../../programming-terms/text-in-software/character.md)
 
