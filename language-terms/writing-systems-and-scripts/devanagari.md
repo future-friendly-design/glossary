@@ -173,7 +173,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. For Devanagari, check the top line as well as the bottom baseline
 * [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Devanagari marks can reach slightly lower than Latin descenders
 * [Hanging baseline](hanging-baseline.md): an invisible line at the top that symbols hang from. When Devanagari and Latin share a line, their tops do not line up by default
-* [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Devanagari, adding space breaks the line that joins the top of a word
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Devanagari, adding space can break the line that joins the top of a word
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. A value that just fits English may be too tight for Devanagari vowel marks
 * [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Devanagari marks end up outside the text box
 

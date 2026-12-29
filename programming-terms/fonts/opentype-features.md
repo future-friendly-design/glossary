@@ -98,7 +98,7 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 <summary>To use a feature in a design: which does what? (4)</summary>
 
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. `tnum` makes every digit the same width, so prices line up in a column
-* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. The feature `kern` is usually on, but some browsers turn it off for small text
+* [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. The feature `kern` is usually on, but a browser may turn it off for small text
 * [Ligature](ligature.md): one glyph that stands for two or more characters. `liga` is for the standard ones, such as "fi", and you can switch it off
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters. `smcp` changes the lowercase letters, and capitals stay as they are
 

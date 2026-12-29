@@ -134,7 +134,7 @@ The first four are shown here with Latin letters, and some other scripts use the
 <summary>To set the space around lines of text: what depends on the baseline? (4)</summary>
 
 * [Component](../component.md): a reusable piece of a user interface, such as a button. A new font can move the text in a component up or down while a centred icon stays where it is, so check every component that puts text beside an icon
-* [Leading](leading.md): an older word for line height. In CSS it means something else, only the extra space, so do not read a CSS leading value as the distance between baselines
+* [Leading](leading.md): an older word for line height. It can also mean only the extra space, as it does in CSS, so do not read a CSS leading value as the distance between baselines
 * [Line height](line-height.md): usually measured from one baseline to the next. When symbols reach further from the baseline, the line height may have to go up
 * [Vertical trim](vertical-trim.md): a setting that can cut the text box at the baseline. Descenders then hang below the box
 
