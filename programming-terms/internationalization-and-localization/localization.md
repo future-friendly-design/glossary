@@ -15,7 +15,7 @@ related:
   - collation
   - l1-speakers
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -125,7 +125,7 @@ The third is to help test the translation before the product goes out. Show the 
 
 <details>
 
-<summary>To choose the language: what does a new one bring with it? (3)</summary>
+<summary>To add a language: what does a new one bring with it? (3)</summary>
 
 * [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. Show it in the language menu, so that readers can find the version you made for them
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. A new one can also bring another script, another direction and other fonts

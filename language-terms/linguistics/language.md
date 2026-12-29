@@ -14,7 +14,7 @@ related:
   - script
   - locale
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -187,7 +187,7 @@ Some languages are the example on another page:
 
 <details>
 
-<summary>To decide which languages to support: who uses each one, and where can you learn more? (6)</summary>
+<summary>To learn about a language you are adding: who uses it, and where can you find out more? (6)</summary>
 
 * [Endangered language](endangered-language.md): a language at risk of falling out of use. A small number of speakers is not a reason to leave it out, so ask the community what it wants to do in its language
 * [Ethnologue](ethnologue.md): a catalogue of living languages, with the number of speakers. Check who a number counts, and compare it with a second source
