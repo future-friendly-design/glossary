@@ -50,7 +50,7 @@ Coverage is the first of three things that have to be right before a word is sho
 
 | What has to be right | The question to ask | What you see when the answer is no |
 | --- | --- | --- |
-| 1. Shapes: this is the coverage | Does the font have a glyph for every character in the text? | Empty boxes, some characters shown in a different font, or [marks](../../language-terms/writing-systems-and-scripts/mark.md) in the wrong place.<sup>7</sup> <sup>8</sup> |
+| 1. Shapes: this is the coverage | Does the font have a glyph for every character in the text? | Empty boxes, some characters shown in a different font, or a letter that the browser put together from parts, with its [marks](../../language-terms/writing-systems-and-scripts/mark.md) in the wrong place.<sup>7</sup> <sup>8</sup> |
 | 2. Instructions inside the font | Does the font also tell software how to combine and place its glyphs? | Every character may appear, but the word is wrong. Symbols that should connect stand apart, or marks sit in the wrong place.<sup>9</sup> |
 | 3. Software | Does the software that picks and places the glyphs read those instructions and follow them? | The same wrong word. The font cannot fix this, because applying the instructions is the software's job.<sup>10</sup> |
 
