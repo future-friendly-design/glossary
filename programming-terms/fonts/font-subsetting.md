@@ -40,7 +40,7 @@ A [font](font.md) is a file that holds shapes, called [glyphs](glyph.md), for th
 
 A browser has to download a font that is not already on the reader's device, so a smaller file can help the text appear sooner. For example, we cut the font Open Sans down to the letters, digits and punctuation of basic English. The full web font was 262 kilobytes, and the copy was 47.<sup>3</sup> Fonts for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) can be too large to be practical on the web.<sup>4</sup>
 
-Cutting a font down can also take away too much, and no error message appears. Say a developer keeps the letters of the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) word كتب ("books"), and the cut removes the instructions that [connect](../../language-terms/writing-systems-and-scripts/joining.md) them. Before the cut, readers see كتب. After it, the letters can come apart: ك ت ب.<sup>5</sup> Other things can be lost too:
+Cutting a font down can also take away too much, and no error message appears. Say a developer keeps the letters of the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) word كتب ("books"), and the cut removes the instructions that [connect](../../language-terms/writing-systems-and-scripts/joining.md) them. Before the cut, readers see كتب. After it, the letters can come apart and look like ك ت ب instead.<sup>5</sup> Other things can be lost too:
 
 | What can be lost | What a reader then sees |
 | --- | --- |

@@ -14,7 +14,7 @@ related:
   - conjunct
 child_of: glyph
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,7 +41,7 @@ A ligature is a single [glyph](glyph.md), a shape in a font, that stands for two
 
 Ligatures are one of the results of [text shaping](../text-shaping-and-layout/text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that does it, swaps the separate shapes for the single one.<sup>2</sup>
 
-Some ligatures are a style choice, while others are part of how a [script](../../language-terms/writing-systems-and-scripts/script.md) is written, and a word looks wrong without them. For example, the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters lam (ل) and alef (ا) are written together as one shape, لا.<sup>3</sup>
+Some ligatures are a style choice, while others are part of how a [script](../../language-terms/writing-systems-and-scripts/script.md) is written, and a word looks wrong without them. For example, the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters lam (ل) and alef (ا) are written together as لا, which is one shape.<sup>3</sup>
 
 ### Why it matters in design systems
 
