@@ -18,7 +18,7 @@ related:
   - text-expansion
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -74,7 +74,7 @@ Pseudolocalization finds many of the problems that would get in the way of a tra
 * **Real scripts.** Accented Latin letters are still letters of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Some tools also mix in [characters](../text-in-software/character.md) from other [scripts](../../language-terms/writing-systems-and-scripts/script.md) to help reveal [font](../fonts/font.md) problems,<sup>15</sup> but scattered characters are not words. Only real text shows whether a script is displayed correctly.
 * **Right-to-left layout**, unless a mirrored version is used. Some platforms offer a second fake translation that turns the text [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so a team can check a mirrored layout without reading a language that is written right to left.<sup>16</sup> It works by reversing the original characters, so it is still not [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md).<sup>17</sup>
 * **Shorter and taller text.** A translation can be shorter than the original, which is hard to imitate and so is left out.<sup>18</sup> Accented Latin letters also do not show how much taller the text of another script can be.<sup>19</sup>
-* **Translation quality.** No real language is involved, so there is no translation to judge. Whether the words are right, natural, and respectful can only be checked by someone who knows the language.
+* **Translation quality.** No real language is involved, so there is no translation to judge. Whether the words are right, natural, and respectful can only be checked by someone who knows the language. That test comes later, with the real translation, and the page on [localization](localization.md) explains it.
 
 For a [design system](../../design-terms/design-system.md), this makes pseudolocalization a cheap habit to add to component review. Look at every component with the fake text switched on, and check it against the table above before it is released. A component that passes has not been proven in every language. A component that fails has a problem worth fixing while it is still one component, and not yet forty screens in six languages.
 
