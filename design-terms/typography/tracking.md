@@ -14,7 +14,7 @@ related:
   - letter-spacing
   - typography
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,7 +46,7 @@ Tracking is usually counted in thousandths of an em.<sup>5</sup> One em is as lo
 
 Words in capitals can look tighter than other words, because capitals are designed to sit beside lowercase letters.<sup>7</sup>
 
-How much space can go between the [characters](../../programming-terms/text-in-software/character.md) of a word depends on the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used for writing. This glossary does not cover every script. Select a linked term to read more:
+How much space can go between the [characters](../../programming-terms/text-in-software/character.md) of a word depends on the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This glossary does not cover every script. Select a linked term to read more:
 
 | Script | What it expects of the space between characters | Example |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ How much space can go between the [characters](../../programming-terms/text-in-s
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), tracking is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the scripts your [languages](../../language-terms/linguistics/language.md) are written in. It matters because the tracking in a text style reaches every label with that style, in every language. The same space can make a small label easier to read in English, and break up the words in a script whose characters are meant to touch. So your team has to decide how much tracking each text style gets, and which languages need another value. Then a small label is easier to read, and the words in every language stay whole.
+If we zoom out to look at a [design system](../design-system.md), tracking is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the scripts your languages are written in. It matters because the tracking in a text style reaches every label with that style, in every language. The same space can make a small label easier to read in English, and break up the words in a script whose characters are meant to touch. So your team has to decide how much tracking each text style gets, and which languages need another value. Then a small label is easier to read, and the words in every language stay whole.
 
 Take the small label on a button. Some fonts, especially at different sizes and when the [weights](../../programming-terms/fonts/font-weight.md) are a little bit thicker, start to look very smushy, and you may be tempted to add some spacing between those letters so that it's easier to read. So your team adds a tracking of 50 to the text style, and every button gets it. That may work if you're only working in English.
 
@@ -71,9 +71,9 @@ Check the tracking again when you change the [typeface](../../programming-terms/
 
 | Do | Don't |
 | --- | --- |
-| Decide the tracking for each language. Look for advice that was written for its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md),<sup>20</sup> and ask somebody who reads it. | Copy the tracking of an English label into every language. |
+| Decide the tracking for each language. Look for advice that was written for its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md),<sup>20</sup> and ask somebody who reads the language. | Copy the tracking of an English label into every language. |
 | Add a little tracking to words in capitals, in a script that has them. Butterick's Practical Typography, a style guide, suggests `0.05em` to `0.12em`.<sup>21</sup> | Spread the letters so far that another letter would fit in the gap.<sup>22</sup> |
-| Start with no tracking for lowercase text in paragraphs.<sup>23</sup> Typographers often add some below 9 point,<sup>24</sup> which is 12 pixels in CSS,<sup>25</sup> and take some away from headlines.<sup>26</sup> | Give every text style the same tracking. |
+| Start with no tracking for lowercase text in paragraphs.<sup>23</sup> Typographers often add some below 9 point,<sup>24</sup> which is 12 pixels in CSS,<sup>25</sup> or `0.75rem`, and take some away from headlines.<sup>26</sup> A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. | Give every text style the same tracking. |
 | Let buttons grow with their labels, because readers can add tracking too. WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, requires that no content is lost when somebody sets the tracking to 0.12 times the font size, together with [other text spacing](readability.md) (Level AA).<sup>27</sup> <sup>28</sup> Where a language and its script do not use one of these settings, only the others count for that text.<sup>29</sup> | Give a button a fixed width that only fits your own tracking. |
 
 ### Common mistake
@@ -114,7 +114,7 @@ Check the tracking again when you change the [typeface](../../programming-terms/
 
 * [Language](../../language-terms/linguistics/language.md): a new language can bring a script with connected symbols, so decide the tracking again
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters usually stand apart, so tracking works. Advice about capitals and small text may hold only for Latin letters
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Check what a script allows between its symbols before you choose a style
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Check what a script allows between its symbols before you choose a style
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts, the symbols of a word are meant to touch
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): marks sit above and below the consonants, so test any tracking with real Thai words
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Look for advice about spacing that was written for it, because advice for English may not fit

@@ -16,7 +16,7 @@ related:
   - font
   - script
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,7 +49,7 @@ A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set
 
 Connected letters are not a sign of handwriting in every script. In Latin they are, because printed letters usually stand apart. Arabic letters [join](../../language-terms/writing-systems-and-scripts/joining.md) in print as well.<sup>4</sup> Arabic has handwriting styles of its own. One of them, called Ruqʻah, is still common for everyday writing in part of the Middle East.<sup>5</sup> In [Chinese](../../language-terms/writing-systems-and-scripts/han-characters.md), a style with clear handwriting features, called Kai, is commonly used in official documents and textbooks.<sup>6</sup> So handwriting features do not always make a text feel festive, as they do on a wedding invitation.
 
-Typefaces that imitate handwriting are usually less [legible](legibility.md), which means that it is harder to tell their characters apart.<sup>7</sup> When their letters connect, [tracking](tracking.md), extra space between all the characters, can pull them apart.<sup>8</sup>
+Typefaces that imitate handwriting are usually less [legible](legibility.md), which means that it is harder to tell their [characters](../../programming-terms/text-in-software/character.md) apart.<sup>7</sup> When their letters connect, [tracking](tracking.md), extra space between all the characters, can pull them apart.<sup>8</sup>
 
 ### Why it matters in design systems
 
@@ -57,7 +57,7 @@ If we zoom out to look at a [design system](../design-system.md), a script typef
 
 Pacifico is a [font](../../programming-terms/fonts/font.md) that looks like handwriting, and it covers the Latin and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) scripts.<sup>9</sup> Say your team uses it for headings, and `Welcome` looks as if somebody wrote it with a brush. Then the heading is translated into Arabic and Hindi. Pacifico has no shapes for مرحبا or नमस्ते, so the browser goes on to another font,<sup>10</sup> called a [fallback font](../../programming-terms/fonts/fallback-font.md). In our test, both words appeared in a plain font from the computer.<sup>11</sup> The words are there, and the feeling is gone.
 
-Another font with connected letters may not bring it back, because printed Arabic normally has them. So for each new script, ask a designer who reads it which typeface carries the same feeling. It may not look like handwriting at all. Then a developer loads that font and names it in the code, so that the browser does not have to pick one.
+Another font with connected letters may not bring that feeling back, because printed Arabic normally has them. So for each new script, ask a designer who reads it which typeface carries the same feeling. It may not look like handwriting at all. Then a developer loads that font and names it in the code, so that the browser does not have to pick one.
 
 Keep a script typeface for text that sets a mood, such as a heading. Choose a plainer one for labels, form fields and passwords, because people have to read those exactly.
 
@@ -78,7 +78,7 @@ People can misunderstand the word "script" when you talk about this. So in your 
 
 <details>
 
-<summary>To say which script you mean: a style of typeface, or a set of symbols used for writing? (6)</summary>
+<summary>To say which script you mean: a style of typeface, or a set of symbols used to write languages? (6)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a script in the other meaning, a set of symbols. Its letters are connected in plain typefaces too
 * [Design token](../design-token.md): a named design decision that tools and code share. A token called `script` can be read both ways, so choose a clearer name
@@ -116,8 +116,9 @@ People can misunderstand the word "script" when you talk about this. So in your 
 
 <details>
 
-<summary>To explain what it is: which words come up? (2)</summary>
+<summary>To explain what it is: which words come up? (3)</summary>
 
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. In a typeface that looks like handwriting, characters are usually harder to tell apart
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A script typeface draws the marks in the same handwriting style as the other symbols
 * [Typography](../../terms/typography.md): the work of deciding how text looks. Choosing a handwriting style is one of those decisions
 

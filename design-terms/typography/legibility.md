@@ -13,7 +13,7 @@ related:
   - symbol
   - typography
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -38,7 +38,7 @@ A [character](../../programming-terms/text-in-software/character.md) is one unit
 
 Legibility is a different question from [readability](readability.md), which is how comfortably a reader can move through a whole block of text. Legibility is about the shapes. Readability is about how the lines are spaced and laid out.
 
-Typefaces with unusual shapes, such as ones that imitate handwriting, are usually less legible.<sup>4</sup> At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of symbols used for writing, that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup>
+Typefaces with unusual shapes, such as ones that imitate handwriting, are usually less legible.<sup>4</sup> At small sizes, the height of the lowercase letters, the [x-height](x-height.md), matters more than the height of the capitals.<sup>5</sup> That holds for [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md).<sup>6</sup> A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md).
 
 Some fonts hold a second zero with a diagonal stroke, which is easier to tell from a capital O,<sup>7</sup> and an [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named instruction in the font file, that swaps it in. In [CSS](../../programming-terms/css.md), the code that styles web pages, `font-variant-numeric: slashed-zero` turns the feature on.<sup>8</sup> The setting does nothing in a font that has no second zero. In a few fonts, such as Red Hat Mono, it is the other way round: the normal zero has a line and the second one has none, so the setting takes the line away. A smaller copy of a font file, made by [font subsetting](../../programming-terms/fonts/font-subsetting.md), can lose the feature. In our test, the copies from Google Fonts, a service that hosts fonts, did not react to the setting in any of the eleven fonts, although the full files of eight of them did.<sup>9</sup>
 
@@ -54,7 +54,7 @@ So the job of the text decides which typeface can do it. A handwritten display f
 
 The size of the text changes legibility again. A typeface that is clear in a heading has to be tested once more in a caption.
 
-Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Look at the normal zero first, because it may already have a line. If it has none, ask a developer to turn that zero on, and then look at the zeros on the finished page, and not only in the design file. The website may use a smaller copy of the font that has lost it. When the font changes, look at the zeros again.
+Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Look at the normal zero first, because it may already have a line. If it has none, ask a developer to turn on the zero with a line, and then look at the zeros on the finished page, and not only in the design file. The website may use a smaller copy of the font that has lost that zero. When the font changes, look at the zeros again.
 
 Legibility is the minimum that text needs. A typeface can keep every character distinct, and the paragraph can still be tiring to read, because [line length](measure.md) and spacing are separate decisions. Getting the shapes right is necessary, and it is not enough on its own.
 
@@ -112,12 +112,13 @@ A test string for another script has to be written with somebody who reads that 
 
 <details>
 
-<summary>To test it in every script: which shapes are easy to mix up? (5)</summary>
+<summary>To test it in every script: which shapes are easy to mix up? (6)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many letters share one base shape and differ only in their dots, so the dots have to stay clear in small text
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has uppercase and lowercase letters. A test string in Latin letters does not show all the Cyrillic letters that look alike
+* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A new language can bring another script, and then the old test string does not test its text
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters is not a test of another script
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The shapes that are easy to mix up can be different in each script, so ask somebody who reads it to write the test
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The shapes that are easy to mix up can be different in each script, so ask somebody who reads it to write the test
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the symbols that look alike at the smallest size your text will have
 
 </details>
