@@ -54,7 +54,7 @@ Speaker numbers do not all count the same people. Statistics Canada publishes on
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), planning for L1 speakers is part of language support, and is related to speaker numbers and to the [components](../../design-terms/component.md) that ask people about their languages. It matters because some people grew up with two first languages. If a form has room for only one language, they have to leave the other language out.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), planning for L1 speakers is part of language support (the work that lets people use a product in their own language), and is related to the [components](../../design-terms/component.md) that ask people about their languages, and to the speaker numbers that your team uses to choose which languages to support. It matters because some people grew up with two first languages. If a form has room for only one language, they have to leave the other language out.
 
 Start with the form. To let people give more than one first language, change three things together:
 

@@ -41,7 +41,7 @@ Other languages build words in other ways. In a fusional language, one ending ca
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), an agglutinative language is part of language support, and is related to the content, the [components](../../design-terms/component.md) and search. It matters because a meaning such as "my" can sit at the end of a word, and not in a word of its own. If a narrow tab cuts the end off, people read something else.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), an agglutinative language is part of language support (the work that lets people use a product in their own language), and is related to the content, the [components](../../design-terms/component.md) and search. It matters because a meaning such as "my" can sit at the end of a word, and not in a word of its own. If a narrow tab cuts the end off, people read something else. So your team has to decide what a tab, a button or a table header does when one word is too long for it.
 
 Text often needs more room after it is translated, which is called [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md). In a language such as Turkish or Finnish, the extra length can be inside one long word. Put `evlerim`, "my houses", in a tab that is too narrow for it. The end of the word may be cut off, which is called [truncation](../../programming-terms/internationalization-and-localization/truncation.md). When it is cut after `ev`, "my houses" becomes "house".
 

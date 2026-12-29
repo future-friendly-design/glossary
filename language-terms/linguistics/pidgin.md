@@ -52,7 +52,7 @@ A pidgin can also have more than one name. The name that people use for their ow
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support, and is related to the content, the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because your team may have to choose how each word is spelled. If every writer chooses their own spelling, people can see the same word spelled in two ways.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support (the work that lets people use a product in a language they understand), and is related to the content, the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because your team may have to choose how each word is spelled. If every writer chooses their own spelling, people can see the same word spelled in two ways.
 
 So before you write a button in a pidgin, choose a spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
 

@@ -45,7 +45,7 @@ You will see both "deaf" and "Deaf". Where people use both, the capital D stands
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a sign language is part of language support, and is related to the content, the [components](../../design-terms/component.md) and [accessibility](../../design-terms/design-systems/accessibility.md). It matters because you can translate every word on your site and still leave out people who need a video of somebody signing.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a sign language is part of language support (the work that lets people use a product in their own language), and is related to the content, the [components](../../design-terms/component.md) and [accessibility](../../design-terms/design-systems/accessibility.md). It matters because you can translate every word on your site and still leave out people who need a video of somebody signing. A design system can make room for that video, with an icon that helps people find it and a video player that leaves space for the signer.
 
 People have to find the video before they can watch it. The NHS, the health service in England, has [an icon for this](https://service-manual.nhs.uk/design-system/patterns/find-bsl-content) in its design system. The icon shows when information is available in British Sign Language (BSL), for example on a video.<sup>14</sup>
 
