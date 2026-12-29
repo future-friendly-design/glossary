@@ -103,7 +103,7 @@ Sections run in this fixed order. Definition and everything from References down
 
 ## Definition
 One or two sentences. Neutral, self-contained, and quotable. The first matches `summary`.
-Then, on most pages, a short example that shows it. Then place the term among its neighbours, with links. The facts about the term go here.
+Then, on most pages, a short example that shows it (proposed). Then place the term among its neighbours, with links. The facts about the term go here.
 
 ### Why it matters in design systems
 If we zoom out to look at a design system, {topic} is part of {its larger system}, and is
