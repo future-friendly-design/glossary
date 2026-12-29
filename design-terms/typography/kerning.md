@@ -67,12 +67,12 @@ Look again when you add a language in another script. Good kerning in your [Lati
 | Do | Don't |
 | --- | --- |
 | Look at the kerning before you choose a font. Set real words at the sizes you use, in every language the product supports, and ask somebody who reads that language. | Judge a font by its Latin letters alone. |
-| Keep kerning turned on. Butterick's Practical Typography, a style guide, says to always use it.<sup>18</sup> In CSS, `font-kerning: normal` applies the kerning in the font.<sup>19</sup> | Assume that it is on. With the `auto` setting the browser decides, and it may turn it off for small text.<sup>20</sup> |
-| After a change of font, look at your largest headlines again. Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>21</sup> To find an uneven gap, flip the text upside down,<sup>22</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that comes with most well-designed fonts is fine for smaller text,<sup>23</sup> and a change by hand is not saved in the font. |
+| Keep kerning turned on. Butterick's Practical Typography, a style guide, says to always use it.<sup>18</sup> In CSS, `font-kerning: normal` applies the kerning in the font.<sup>19</sup> In a column of numbers, turn it off when the digits do not line up.<sup>20</sup> | Assume that it is on. With the `auto` setting the browser decides, and it may turn it off for small text.<sup>21</sup> |
+| After a change of font, look at your largest headlines again. Adjust a pair by hand when type is very large, such as in a logo or on a poster.<sup>22</sup> To find an uneven gap, flip the text upside down,<sup>23</sup> so that you see shapes and not words. | Adjust paragraphs by hand. The kerning that comes with most well-designed fonts is fine for smaller text,<sup>24</sup> and a change by hand is not saved in the font. |
 
 ### Common mistake
 
-**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>24</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, [Letter spacing](letter-spacing.md), does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two characters and then change the letter spacing.<sup>25</sup>
+**Fixing one ugly gap with the whole word selected.** Tracking changes every pair by the same amount,<sup>25</sup> so you fix the one pair and wreck the rest of the word. In Figma one field, [Letter spacing](letter-spacing.md), does both jobs, and the selection decides which. To adjust one pair, place the cursor between the two characters and then change the letter spacing.<sup>26</sup>
 
 ***
 
@@ -133,9 +133,9 @@ Look again when you add a language in another script. Good kerning in your [Lati
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Kerning</summary>
+<summary>Backlinks: 20 pages that link to Kerning</summary>
 
-**Typography (2):** [Letter spacing](letter-spacing.md) · [Tracking](tracking.md)
+**Typography (3):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (11):** [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 
@@ -174,9 +174,10 @@ Look again when you add a language in another script. Good kerning in your [Lati
 17. Our own test, December 2026: the word To in Raleway and in Open Sans, both from Google Fonts, in Chrome 159 and Firefox 162 on a Mac. At 60px with `font-kerning: normal` and then `none`, Raleway was 65.6 and 72.3 pixels wide, and Open Sans was 69.1 both times. The Open Sans font file in the [Google Fonts repository](https://github.com/google/fonts/tree/main/ofl/opensans) has no `kern` feature and no `kern` table
 18. "Always use kerning" - Kerning, Butterick's Practical Typography [https://practicaltypography.com/kerning.html](https://practicaltypography.com/kerning.html)
 19. "Font kerning information stored in the font must be applied" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
-20. "The browser determines whether font kerning should be used or not. For example, some browsers will disable kerning on small fonts" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
-21. "you should always check and, if necessary, kern manually when you’re setting type at large sizes (such as for posters, wordmarks, headlines etc)" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
-22. "Flip the text horizontally or vertically. This is a classic trick" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
-23. "Most well-designed typefaces (especially those from foundries that spend time on spacing, like Pangram Pangram) include kerning pairs that cover common scenarios, and should be completely fine for smaller copy sizes" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
-24. "Unlike kerning, which affects only designated pairs of letters, letterspacing affects every pair" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
-25. "To replicate kerning, place the cursor between two letters and adjust the letter spacing" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+20. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, at a font size of 16px. In Arial, `8,000.00` was 62px wide and `1,111.11` was 59px, with and without `font-variant-numeric: tabular-nums`. With `font-kerning: none`, both were 62px. In the font file, all ten digits have the same width. The two amounts behaved in the same way in Times New Roman and Palatino
+21. "The browser determines whether font kerning should be used or not. For example, some browsers will disable kerning on small fonts" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
+22. "you should always check and, if necessary, kern manually when you’re setting type at large sizes (such as for posters, wordmarks, headlines etc)" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
+23. "Flip the text horizontally or vertically. This is a classic trick" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
+24. "Most well-designed typefaces (especially those from foundries that spend time on spacing, like Pangram Pangram) include kerning pairs that cover common scenarios, and should be completely fine for smaller copy sizes" - Kerning Basics, Pangram Pangram Foundry [https://pangrampangram.com/blogs/journal/kerning-basics](https://pangrampangram.com/blogs/journal/kerning-basics)
+25. "Unlike kerning, which affects only designated pairs of letters, letterspacing affects every pair" - Letterspacing, Butterick's Practical Typography [https://practicaltypography.com/letterspacing.html](https://practicaltypography.com/letterspacing.html)
+26. "To replicate kerning, place the cursor between two letters and adjust the letter spacing" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
