@@ -45,7 +45,7 @@ You will see both "deaf" and "Deaf". Where people use both, the capital D stands
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a sign language is part of language support, and is related to the content, the [components](../../design-terms/component.md) and [accessibility](../../design-terms/design-systems/accessibility.md). It matters because you can translate every word on your site and still leave out people who need a video of somebody signing.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a sign language is part of language support (the work that lets people use a product in their own language), and is related to the content, the [components](../../design-terms/component.md) and [accessibility](../../design-terms/design-systems/accessibility.md). It matters because you can translate every word on your site and still leave out people who need a video of somebody signing. So your team has to decide how people find that video, for example with an icon, and where the signer appears on the screen, so that nothing covers the signer.
 
 People have to find the video before they can watch it. The NHS, the health service in England, has [an icon for this](https://service-manual.nhs.uk/design-system/patterns/find-bsl-content) in its design system. The icon shows when information is available in British Sign Language (BSL), for example on a video.<sup>14</sup>
 
@@ -90,8 +90,8 @@ Treating captions as sign language access. Captions are in a written language, w
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. WCAG 2.2, the web accessibility standard, requires captions at Level A for recorded video with sound, and signing only at Level AAA, so signing has to be your own decision
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a video player. Leave a place for the signer that captions, buttons and logos do not cover
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Plan the signer and the captions in its video player from the start, because some people want both together
-* [L1 speakers](l1-speakers.md): the people who learned a language first. For many deaf people that language is a sign language, so do not assume that the written language of the country is their first language
-* [L2 speakers](l2-speakers.md): the people who learned a language after their first. A written language is often the second one for people who sign, so captions do not replace signing
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first. For many deaf people that language is a sign language, so do not assume that the written language of the country is their first language
+* [L2 speakers (second language)](l2-speakers.md): the people who learned a language after their first. A written language is often the second one for people who sign, so captions do not replace signing
 
 </details>
 
@@ -129,7 +129,7 @@ Treating captions as sign language access. Captions are in a written language, w
 
 <summary>Backlinks: 12 pages that link to Sign language</summary>
 
-**Language & linguistic terms (10):** [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [ISO 639](iso-639.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (10):** [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [ISO 639](iso-639.md) · [L1 speakers (first language)](l1-speakers.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Phoneme](phoneme.md) · [Pidgin](pidgin.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Design systems (1):** [Accessibility](../../design-terms/design-systems/accessibility.md)
 

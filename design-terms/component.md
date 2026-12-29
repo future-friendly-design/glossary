@@ -48,6 +48,8 @@ You press the same kind of button many times a day, and you expect it to look an
 
 Without components, each page gets its own button. One has a slightly different colour, and another doesn't work with a keyboard. When the team finds a problem, it has to be fixed on every page, one at a time. With a component, the team fixes it in one place, and the pages that use the component get the fix when they update.
 
+One component can often work in two directions too. When a product in English adds Arabic, which is written right to left, the icon and the label of a button change places. Once a developer sets the direction, the browser moves them, and the space between them, if the button is built with start and end instead of left and right.<sup>1</sup> Your team still has to flip an arrow that means next or back.<sup>2</sup> [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) shows what else changes sides, and what is not flipped.
+
 A component is also something people can talk about. In a [design system](design-system.md), the set of related systems that manage a team's design decisions, designers and developers can use the same name for the same thing, such as "button", and the same names for its settings, such as "small". If the design file says one thing and the code says another, someone has to translate every time.
 
 ### How teams do it
@@ -56,10 +58,10 @@ These teams, tools and guides all describe components. They draw the line in dif
 
 | Who | What counts as a component |
 | --- | --- |
-| [GOV.UK Design System](https://design-system.service.gov.uk/components/), by the UK government | A reusable part of an interface.<sup>1</sup> A solution for a whole task or page is a [pattern](https://design-system.service.gov.uk/patterns/) instead<sup>2</sup> |
-| [components.build](https://www.components.build/definitions), a published guide to building them | A piece that comes with styling.<sup>3</sup> It calls an unstyled piece a primitive<sup>4</sup> |
-| [Base UI](https://base-ui.com/react/overview/about), a library of code | Pieces with no styling at all. Each team adds its own<sup>5</sup> |
-| [Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma), a design tool | Almost anything you want to reuse, such as a button, an icon or a layout<sup>6</sup> |
+| [GOV.UK Design System](https://design-system.service.gov.uk/components/), by the UK government | A reusable part of an interface.<sup>3</sup> A solution for a whole task or page is a [pattern](https://design-system.service.gov.uk/patterns/) instead<sup>4</sup> |
+| [components.build](https://www.components.build/definitions), a published guide to building them | A piece that comes with styling.<sup>5</sup> It calls an unstyled piece a primitive<sup>6</sup> |
+| [Base UI](https://base-ui.com/react/overview/about), a library of code | Pieces with no styling at all. Each team adds its own<sup>7</sup> |
+| [Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma), a design tool | Almost anything you want to reuse, such as a button, an icon or a layout<sup>8</sup> |
 
 ### Common mistake
 
@@ -185,7 +187,7 @@ To try this with your own components, start here.
 
 **Writing systems & script terms (10):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Hebrew script](../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Vertical text](../terms/vertical-text.md)
 
-**Language & linguistic terms (16):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [Autonym](../language-terms/linguistics/autonym.md) · [Creole](../language-terms/linguistics/creole.md) · [Dialect](../language-terms/linguistics/dialect.md) · [Endangered language](../language-terms/linguistics/endangered-language.md) · [Ethnologue](../language-terms/linguistics/ethnologue.md) · [Exonym](../language-terms/linguistics/exonym.md) · [Glottolog](../language-terms/linguistics/glottolog.md) · [L1 speakers](../language-terms/linguistics/l1-speakers.md) · [L2 speakers](../language-terms/linguistics/l2-speakers.md) · [Language](../language-terms/linguistics/language.md) · [Macrolanguage](../language-terms/linguistics/macrolanguage.md) · [Phoneme](../language-terms/linguistics/phoneme.md) · [Pidgin](../language-terms/linguistics/pidgin.md) · [Sign language](../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md)
+**Language & linguistic terms (16):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [Autonym](../language-terms/linguistics/autonym.md) · [Creole](../language-terms/linguistics/creole.md) · [Dialect](../language-terms/linguistics/dialect.md) · [Endangered language](../language-terms/linguistics/endangered-language.md) · [Ethnologue](../language-terms/linguistics/ethnologue.md) · [Exonym](../language-terms/linguistics/exonym.md) · [Glottolog](../language-terms/linguistics/glottolog.md) · [L1 speakers (first language)](../language-terms/linguistics/l1-speakers.md) · [L2 speakers (second language)](../language-terms/linguistics/l2-speakers.md) · [Language](../language-terms/linguistics/language.md) · [Macrolanguage](../language-terms/linguistics/macrolanguage.md) · [Phoneme](../language-terms/linguistics/phoneme.md) · [Pidgin](../language-terms/linguistics/pidgin.md) · [Sign language](../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../language-terms/linguistics/unesco-endangerment-scale.md)
 
 **Typography (9):** [Ascender](typography/ascender.md) · [Baseline](typography/baseline.md) · [Cap height](typography/cap-height.md) · [Descender](typography/descender.md) · [Figure styles](typography/figure-styles.md) · [Line height](typography/line-height.md) · [Measure](typography/measure.md) · [Readability](typography/readability.md) · [Vertical trim](typography/vertical-trim.md)
 
@@ -210,9 +212,11 @@ To try this with your own components, start here.
 
 ## Cited sources
 
-1. "Components are reusable parts of a user interface." - Components, GOV.UK Design System [https://design-system.service.gov.uk/components/](https://design-system.service.gov.uk/components/)
-2. "Patterns are best practice design solutions for specific user-focused tasks and page types." - Patterns, GOV.UK Design System [https://design-system.service.gov.uk/patterns/](https://design-system.service.gov.uk/patterns/)
-3. "A component is a styled, reusable UI unit that adds visual design to primitives" - Definitions, components.build [https://www.components.build/definitions](https://www.components.build/definitions)
-4. "A primitive (or, unstyled component) is the lowest‑level building block that provides behavior and accessibility without any styling." - Definitions, components.build [https://www.components.build/definitions](https://www.components.build/definitions)
-5. "Base UI components are unstyled, don’t bundle CSS, and don’t prescribe a styling solution." - About Base UI [https://base-ui.com/react/overview/about](https://base-ui.com/react/overview/about)
-6. "These could be a whole range of things like buttons, icons, layouts, and more." - Guide to components in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)
+1. "If you write the style sheet correctly, CSS will automatically mirror the layout." - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+2. Under "What to mirror": "Icons or animations that imply directionality or motion like back/forward buttons or progress bars" ... "The most common way to mirror images is by flipping the X axis" - RTL Guidelines (Firefox Source Docs) [https://source.firefox.dev/docs/code-quality/coding-style/rtl\_guidelines.html](https://source.firefox.dev/docs/code-quality/coding-style/rtl_guidelines.html)
+3. "Components are reusable parts of a user interface." - Components, GOV.UK Design System [https://design-system.service.gov.uk/components/](https://design-system.service.gov.uk/components/)
+4. "Patterns are best practice design solutions for specific user-focused tasks and page types." - Patterns, GOV.UK Design System [https://design-system.service.gov.uk/patterns/](https://design-system.service.gov.uk/patterns/)
+5. "A component is a styled, reusable UI unit that adds visual design to primitives" - Definitions, components.build [https://www.components.build/definitions](https://www.components.build/definitions)
+6. "A primitive (or, unstyled component) is the lowest‑level building block that provides behavior and accessibility without any styling." - Definitions, components.build [https://www.components.build/definitions](https://www.components.build/definitions)
+7. "Base UI components are unstyled, don’t bundle CSS, and don’t prescribe a styling solution." - About Base UI [https://base-ui.com/react/overview/about](https://base-ui.com/react/overview/about)
+8. "These could be a whole range of things like buttons, icons, layouts, and more." - Guide to components in Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)

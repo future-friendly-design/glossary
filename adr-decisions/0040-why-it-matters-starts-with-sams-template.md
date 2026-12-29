@@ -1,7 +1,10 @@
 # 0040. "Why it matters" starts with Sam's template, in her words
 
-**Status:** Accepted, with the parts under "What Claude proposed" still proposed
+**Status:** Accepted, with the parts under "What Claude proposed" and "Added 2026-12-28" still proposed
 **Last updated:** 2026-12-28
+
+> Revision note (2026-12-28): the end of the template below has changed, and Sam's own words in it have not.
+> The opening now says what the team decides; the current words are in `every-page.md`, and the reason is in "Added 2026-12-28" under Implementation notes.
 
 ### What we learned:
 "Why it matters in design systems" starts with a template, and a writer fills in the blanks:
@@ -66,6 +69,19 @@ Each blank is a claim, and is checked like any other.
 Grade 7 is a guide. The text on Ethnologue that Sam called cryptic measured 7.8, so a low grade alone does not make a text clear.
 A page gets the template when its section is next written or reviewed.
 When Sam gives the words for a template, they go in as she gave them, and a limit that Claude would add is a question for her (Claude's proposal, in the README of the templates).
+
+**Added 2026-12-28, what the team decides (Claude's proposal):** the opening says what the team decides or does about each related part it names, and what a person can then do or notices.
+A part that the opening names and never uses goes out, or gets its few words.
+The name of a larger system that a beginner may not know is explained in a few words.
+The test: after the opening, a new reader can finish "So my team has to decide ...".
+
+Pages had filled in the blanks, and listed the related parts without saying what those parts do.
+Sam said about "related to ... the code", on SILICON: "Thats a bit of a stretch."
+About "and the keyboards", offered instead, she said: "the keyboards? What does that mean? WE will need to connect the dots there in a bit more detail. As someone new I have no idea what the connections are."
+And about Endangered language: "I still don't know why it matters to a design system from this paragraph ... What are we trying to say here?"
+She then read a new opening for each of the two pages, and was asked if they now say why each page matters.
+She answered: "yes this explaination is much better".
+So she approved those two openings, which go onto the pages in a separate change. The general rule and its test are Claude's, drawn from them.
 
 2026-12-28: [0041](0041-facts-about-the-term-are-in-the-definition.md) adds what this section leaves to the Definition.
 

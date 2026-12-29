@@ -89,8 +89,8 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 <summary>To read a number of speakers: who was counted, and can you trust it? (3)</summary>
 
 * [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write the edition and the year beside every number, because a new edition comes out each year
-* [L1 speakers](l1-speakers.md): the people who learned a language first. People may read and write in another language, so ask them which one
-* [L2 speakers](l2-speakers.md): the people who learned a language later. Check whether a number includes them before you compare two languages
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first. People may read and write in another language, so ask them which one
+* [L2 speakers (second language)](l2-speakers.md): the people who learned a language later. Check whether a number includes them before you compare two languages
 
 </details>
 
@@ -154,7 +154,7 @@ You can also use Ethnologue to check a language code. Two languages can share a 
 
 <summary>Backlinks: 8 pages that link to Ethnologue</summary>
 
-**Language & linguistic terms (6):** [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [L1 speakers](l1-speakers.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+**Language & linguistic terms (6):** [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [L1 speakers (first language)](l1-speakers.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 **Font terms (1):** [SIL fonts](../../programming-terms/fonts/sil.md)
 

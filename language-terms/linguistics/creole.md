@@ -54,13 +54,13 @@ Not every language that came from contact is a creole. Michif is the official la
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a creole is part of language support, and is related to the [components](../../design-terms/component.md), the [fonts](../../programming-terms/fonts/font.md) and the code of your product. It matters because people who read a creole may not be able to read its lexifier. Somebody who reads only Haitian Creole cannot use a page in French.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a creole is part of language support (the work that lets people use a product in their own language), and is related to the [components](../../design-terms/component.md), the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code, the short codes that say which language a text is in. It matters because people who read a creole may not be able to read the language that most of its words come from. Somebody who reads only Haitian Creole cannot use a page in French. So to reach these readers, your team has to add text in the creole, an option for the creole in the menu where people choose a language, and a language tag for the creole. The font also has to have every [symbol](../writing-systems-and-scripts/symbol.md) the creole uses, such as letters, and [marks](../writing-systems-and-scripts/mark.md) such as accents.
 
-When your site has to reach people in the language they grew up with, such as for a health service or an emergency alert, plan for the creole as a language of its own. The website of the [United Nations in Haiti](https://haiti.un.org/ht) does this. Its language picker, the component where people change the language of the site, lists `Français`, `English` and `Kreyòl` side by side.<sup>21</sup> `Kreyòl` is the autonym of Haitian Creole. Select `Kreyòl`, and a page in Haitian Creole opens. In the code, that page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `ht`,<sup>22</sup> <sup>23</sup> which tells a screen reader that the text is not French.
+When your site has to reach people in the language they grew up with, such as for a health service or an emergency alert, plan for the creole as a language of its own. The website of the [United Nations in Haiti](https://haiti.un.org/ht) does this. Its language picker, the component where people change the language of the site, lists `Français`, `English` and `Kreyòl` side by side.<sup>21</sup> `Kreyòl` is the autonym of Haitian Creole. Select `Kreyòl`, and a page in Haitian Creole opens. In the code, that page has the language tag `ht`,<sup>22</sup> <sup>23</sup> which tells a screen reader that the text is not French.
 
-When you add a creole to your own site, look at two more things:
+When you add a creole to your own site, check two things:
 
-* **The font:** Check that it has a shape for every [symbol](../writing-systems-and-scripts/symbol.md) and [mark](../writing-systems-and-scripts/mark.md) of the creole, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). A font that worked for French may not have the `ò` of Haitian Creole. Check every [weight](../../programming-terms/fonts/font-weight.md) you use. Then ask people who read the creole whether real words look right.
+* **The font:** Check that it has a shape for every symbol and mark of the creole, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). A font that worked for French may not have the `ò` of Haitian Creole. Check every [weight](../../programming-terms/fonts/font-weight.md) you use. Then ask people who read the creole whether real words look right.
 * **The dates:** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) is a shared collection of facts about languages, and software can take the names of months from it. Version 49.1 has no names of months for Haitian Creole.<sup>24</sup> In our test, we asked Chrome 159 and Firefox 162, both set to English, for a date in Haitian Creole. Both browsers wrote the date in English (on a Mac, December 2026). A developer may have to add the names of the months, with help from people who use the creole.
 
 For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
@@ -89,7 +89,7 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <summary>To tell it apart from similar terms: how did it start, and where do its words come from? (3)</summary>
 
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Creoles have them. Some may read another language more easily, so ask which language they want to read
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. Creoles have them. Some may read another language more easily, so ask which language they want to read
 * [Lexifier](lexifier.md): the language that most words of a creole come from. French is the lexifier of Haitian Creole, but text in French does not reach most people in Haiti
 * [Pidgin](pidgin.md): a language that starts with no native speakers. Linguists do not agree on where a pidgin ends and a creole begins, so do not decide from the word whether a language needs support
 
@@ -127,7 +127,7 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <summary>Backlinks: 4 pages that link to Creole</summary>
 
-**Language & linguistic terms (4):** [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Pidgin](pidgin.md)
+**Language & linguistic terms (4):** [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Pidgin](pidgin.md)
 
 </details>
 

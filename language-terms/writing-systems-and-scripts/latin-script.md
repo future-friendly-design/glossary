@@ -185,7 +185,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Latin text around it
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Latin runs in. It is the default on the web, so it is easy to build a layout that works in no other direction
-* [Right-to-left](right-to-left.md): the opposite direction to Latin. A product that adds a language with this direction has to mirror its whole layout, not only the text
+* [Right-to-left](right-to-left.md): the opposite direction to Latin. A product that adds a language with this direction has to mirror most of its layout, not only the text
 * [Text direction](text-direction.md): the script rule that says which way text runs. Adding a language that runs the same way as Latin is less work than adding one that does not
 
 </details>
