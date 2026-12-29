@@ -42,7 +42,7 @@ Localization is the second half of a pair. The first half is [internationalizati
 
 Supporting more than one [language](../../language-terms/linguistics/language.md) is not only about translating the words. It is also about testing the translated content with people who read the language, to make sure that it still makes sense.<sup>5</sup> <sup>6</sup> This matters even more when the text was translated automatically, because every word can be correct and the message can still be wrong.<sup>7</sup> <sup>8</sup>
 
-For example, in 2020 the ACLU of Texas, a civil rights organization, checked the voting information that counties in Texas give in Spanish. One county used a translation tool that changed "Party Chair", the title of a person who leads a political party, to `Presidente de Fiesta`.<sup>9</sup> `Fiesta` is a correct Spanish word for a party where people celebrate. A political party is a `partido`.<sup>10</sup>
+For example, in 2020 the ACLU of Texas, a civil rights organization, checked the voting information that counties in Texas give in Spanish. One county used a translation tool that changed "Party Chair", the title of a person who leads a political party, to `Presidente de Fiesta`.<sup>9</sup> `Fiesta` is a correct Spanish word for a party where people celebrate. A political party is a `partido`.<sup>10</sup> Somebody who reads Spanish can notice this when they see the finished page.
 
 People find more problems when they see the words in the product itself, on the real button or in the real error message, than when they read them in a list.<sup>11</sup> [L1 speakers](../../language-terms/linguistics/l1-speakers.md), the people who learned the language first, are good people to ask, if they also read it.
 
@@ -69,7 +69,7 @@ For a design system, localization is where earlier decisions are tested. A local
 
 That gives designers three jobs here, even though they are not the ones translating. The first is to build components that can take what a localizer hands back: longer and shorter text (see [text expansion](text-expansion.md)), taller text, text in the other direction. The second is to hand over text that can be translated well. Keep each message whole, because when a sentence is split into pieces a translator may not be able to tell where a message begins and ends.<sup>25</sup>
 
-The third is to help test the translation before the product goes out. Show the finished screens to people who read the language, and ask what each label, button and error message tells them. Then the team acts on the answers. A translator changes a word that says the wrong thing. A designer changes a component that has no room for the right word. When an English word has two meanings, as "party" does, write a note for the translator that says which one you mean, because a missing note can lead to a wrong translation.<sup>26</sup>
+The third is to help test the translation before the product goes out. Show the finished screens to people who read the language in the place you are adapting the product for, and ask what each label, button and error message tells them. Then the team acts on the answers. A translator changes a word that says the wrong thing. A designer changes a component that has no room for the right word. When an English word has two meanings, as "party" does, write a note for the translator that says which one you mean, because a missing note can lead to a wrong translation.<sup>26</sup>
 
 ***
 
