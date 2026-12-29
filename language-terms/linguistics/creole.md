@@ -18,7 +18,7 @@ related:
   - l1-speakers
   - language-family
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,7 +54,7 @@ Not every language that came from contact is a creole. Michif is the official la
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a creole is part of language support (the work that lets people use a product in their own language), and is related to the [components](../../design-terms/component.md), the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code, the short codes that say which language a text is in. It matters because a creole needs a name and a language tag of its own, and sometimes another font, even when your product already has the language that most of its words come from. For example, if text in Haitian Creole has the tag for French, a screen reader, software that reads a page aloud, may read it as if it were French.<sup>21</sup> If your font was chosen for French and has no shape for `ò`, that letter may appear in another font.<sup>22</sup> So when your product offers a creole, your team has to decide three things: which name people see in the menu where they choose a language, which language tag the text gets, and which font to use.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a creole is part of language support (the work that lets people use a product in their own language), and is related to the [components](../../design-terms/component.md), the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code, the short codes that say which language a text is in. It matters because a creole needs a name and a language tag of its own, and sometimes another font, even when your product already has the language that most of its words come from. For example, if text in Haitian Creole has the tag for French, a screen reader, software that reads a page aloud, may read it as if it were French.<sup>21</sup> If your font was chosen for French and has no shape for `ò`, that letter may appear in [another font](../../programming-terms/fonts/fallback-font.md).<sup>22</sup> So when your product offers a creole, your team has to decide three things: which name people see in the menu where they choose a language, which language tag the text gets, and which font to use.
 
 When your site offers a creole, treat the creole as a language of its own. The website of the [United Nations in Haiti](https://haiti.un.org/ht) does this. Its language picker, the component where people change the language of the site, lists `Français`, `English` and `Kreyòl` side by side.<sup>23</sup> `Kreyòl` is the autonym of Haitian Creole, so its speakers can find their language in the list. When they select it, a page in Haitian Creole opens. In the code, that page has the language tag `ht`,<sup>24</sup> <sup>25</sup> and not the tag for French. So a screen reader that has pronunciation rules for Haitian Creole can load them,<sup>26</sup> and people hear the page read as Haitian Creole.
 
@@ -110,16 +110,24 @@ Sending only French to Haiti and counting Haitian Creole as covered. Both are of
 
 <details>
 
-<summary>To write and show the text: which spelling will you use, and does the font fit it? (8)</summary>
+<summary>To write the text: which spelling and which symbols will you use? (4)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It lists the letters of Haitian Creole, so you can use it to check a font. Version 49.1 has no names of months for it, so check the dates too
+* [Latin script](../writing-systems-and-scripts/latin-script.md): the script of Haitian Creole, and of French. Sharing a script does not mean sharing every symbol, so look for `ò` in the font
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Haitian Creole has had an official one since 1979, so do not make up spellings from French
+* [Symbol](../writing-systems-and-scripts/symbol.md): an individual visual element that makes up a script. Two languages can share a script and use different symbols: Haitian Creole uses `ò`, and French normally does not
+
+</details>
+
+<details>
+
+<summary>To choose the fonts: do they have every symbol and mark? (5)</summary>
+
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): a font that software uses when your main font is not available, or has no shape for a character. Choose one that has `ò`, because a font that the device picks can look different from your main font
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Check every weight for the symbols and marks of the creole, such as `è` and `ò` in Haitian Creole
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font chosen for French may not have `ò`, so check it before you use the font for Haitian Creole
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Each weight is usually a font file of its own, so `ò` can be in the regular file and missing from the bold one
-* [Latin script](../writing-systems-and-scripts/latin-script.md): the script of Haitian Creole, and of French. Sharing a script does not mean sharing every symbol, so look for `ò` in the font
 * [Mark](../writing-systems-and-scripts/mark.md): a symbol that is added to another symbol, such as the accent on `ò`. A font can have `o` and not `ò`, so check each letter together with its mark
-* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. Haitian Creole has had an official one since 1979, so do not make up spellings from French
-* [Symbol](../writing-systems-and-scripts/symbol.md): an individual visual element that makes up a script. Two languages can share a script and use different symbols: Haitian Creole uses `ò`, and French normally does not
 
 </details>
 

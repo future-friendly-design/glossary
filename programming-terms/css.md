@@ -13,7 +13,7 @@ depth: core
 summary: CSS, short for Cascading Style Sheets, is the code that styles web pages, such as their colours, text, spacing and layout.
 related: [design-token, style-dictionary, theme, handoff, platform, design-system]
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors: [sam-gordashko]
 further_reading:
   - title: "What is CSS? (MDN)"
@@ -127,7 +127,7 @@ Many decisions in a design file are written in CSS as the value of a property, s
 <summary>To plan for every reader and screen: what else can change how a page looks? (4)</summary>
 
 * [Breakpoint](../design-terms/design-tokens/breakpoint.md): the width where the layout changes. The design and the code need the same number
-* [Fallback font](fonts/fallback-font.md): a developer lists the fonts in order in the CSS, and the browser tries the next one when the first has no shape for a character in the text
+* [Fallback font](fonts/fallback-font.md): a developer lists the fonts in order in the CSS, and the browser usually tries the next one when the first is not available or has no shape for a character in the text
 * [Interaction state](../design-terms/design-systems/interaction-state.md): if nobody designs a state, the page may show whatever the browser does by itself
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): decides which side "start" is on. Set it in the HTML, although CSS has a property for it too
 

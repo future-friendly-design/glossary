@@ -99,7 +99,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <details>
 
-<summary>Backlinks: 32 pages that link to Diacritic</summary>
+<summary>Backlinks: 33 pages that link to Diacritic</summary>
 
 **Writing systems & script terms (12):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Harakat](harakat.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Punctuation mark](punctuation-mark.md) · [Symbol](symbol.md) · [Tone mark](tone-mark.md)
 
@@ -107,7 +107,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 **Typography (4):** [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Line height](../../design-terms/typography/line-height.md) · [x-height](../../design-terms/typography/x-height.md)
 
-**Font terms (2):** [GPOS](../../programming-terms/fonts/gpos.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
+**Font terms (3):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Internationalization & localization terms (4):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md)
 

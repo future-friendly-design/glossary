@@ -155,7 +155,7 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 <details>
 
-<summary>Backlinks: 20 pages that link to Language tag</summary>
+<summary>Backlinks: 21 pages that link to Language tag</summary>
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
 
@@ -166,6 +166,8 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 **Typography (1):** [Letter spacing](../../design-terms/typography/letter-spacing.md)
 
 **Design systems (1):** [Accessibility](../../design-terms/design-systems/accessibility.md)
+
+**Font terms (1):** [Fallback font](../fonts/fallback-font.md)
 
 **Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 

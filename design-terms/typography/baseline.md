@@ -166,13 +166,13 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Baseline</summary>
+<summary>Backlinks: 19 pages that link to Baseline</summary>
 
 **Typography (8):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Figure styles](figure-styles.md) · [Leading](leading.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (8):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
 
-**Font terms (1):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md)
+**Font terms (2):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 
