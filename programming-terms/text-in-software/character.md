@@ -16,7 +16,7 @@ related:
   - characters-encoding
 child_of: characters-encoding
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -32,35 +32,35 @@ tags:
 
 ## Definition
 
-A character is the basic unit of text that software encodes and numbers.<sup>1</sup> [Unicode](unicode.md), the standard for representing the world's [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) in software, gives each character a unique identification number, known as a [code point](code-point.md). A [character encoding](character-encoding.md) is the rule for storing that number.
+A character is the basic unit of text that software encodes and numbers.<sup>1</sup> For example, the English letter `A`, the numeral digit `7`, and the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) `न` are each one character.
 
-For example, the English letter `A`, the numeral digit `7`, and the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) `न` are each one character.
+[Unicode](unicode.md), the standard for representing the world's [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) in software, gives each character a unique identification number, known as a [code point](code-point.md). A [character encoding](character-encoding.md) is the rule for storing that number.
+
+A character is not one particular shape.<sup>2</sup> A shape in a [font](../fonts/font.md) is called a [glyph](../fonts/glyph.md). In software, when you change the font used to visualize text in a particular [language](../../language-terms/linguistics/language.md), the glyphs will change but the characters they represent remain the same.
+
+A character is also not always what a reader counts as one. For example, `é` can be one character or two. A reader sees one either way, but stored as a single [precomposed character](precomposed-character.md) it is one, and stored as the letter `e` followed by a [combining acute accent mark](combining-mark.md) it is technically two.
+
+A [grapheme cluster](grapheme-cluster.md) is roughly what a reader counts as one character on screen. For languages with a writing system that combines [marks](../../language-terms/writing-systems-and-scripts/mark.md) and symbols, one cluster is often several characters combined.
 
 {% hint style="info" %}
 To avoid confusion when working with multi-language [design systems](../../design-terms/design-system.md), you should know:
 
-The word carries a second, older sense. Unicode records that _character_ is also the English name for the [ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md) written elements of Chinese origin,<sup>2</sup> the symbols this glossary covers under [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) and classifies as [logographic](../../language-terms/writing-systems-and-scripts/logographic.md).
+The word carries a second, older sense. Unicode records that _character_ is also the English name for the [ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md) written elements of Chinese origin,<sup>3</sup> the symbols this glossary covers under [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) and classifies as [logographic](../../language-terms/writing-systems-and-scripts/logographic.md).
 
 When a Unicode specification or this glossary says "character" without qualification, it means the encoded unit, not that sense.
 {% endhint %}
-
-A character is not one particular shape.<sup>3</sup> A shape in a [font](../fonts/font.md) is called a [glyph](../fonts/glyph.md). Unicode also uses the word "character" to mean an abstract character,<sup>4</sup> which is a unit of information used for organizing, controlling, or representing text.<sup>5</sup> In software, when you change the font used to visualize text in a particular [language](../../language-terms/linguistics/language.md), the glyphs will change but the characters they represent remain the same.
-
-A character is also not always what a reader counts as one. A [grapheme cluster](grapheme-cluster.md) is roughly what a reader counts as one character on screen. For languages with a writing system that combines [marks](../../language-terms/writing-systems-and-scripts/mark.md) and symbols, one cluster is often several characters combined.
-
-For example, `é` can be one character or two. A reader sees one either way, but stored as a single [precomposed character](precomposed-character.md) it is one, and stored as the letter `e` followed by a [combining acute accent mark](combining-mark.md) it is technically two.
 
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a character is part of content, the words that people read and type in your product, and is related to the [components](../../design-terms/component.md) that count what people type, such as a text field, and to grapheme clusters. It matters because people count what they see, and software can count something else. So your team has to decide what the character counter in a form counts. When it counts grapheme clusters, its number comes close to what the person counts.
 
-This matters in search indexing and when your design system has form inputs with character counters. You need to be sure the software is counting the grapheme cluster as a single character `é` to match the mental model of the person filling in the form. In search it's important to use [normalization](normalization.md) to ensure search results are accurate regardless of whether the same name was typed as a precomposed `é` or as `e` plus an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>6</sup>
+This matters in search indexing and when your design system has form inputs with character counters. You need to be sure the software is counting the grapheme cluster as a single character `é` to match the mental model of the person filling in the form. In search it's important to use [normalization](normalization.md) to ensure search results are accurate regardless of whether the same name was typed as a precomposed `é` or as `e` plus an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>4</sup>
 
-Say somebody types the name दीपिका (Deepika) into a text field with a counter. The name is written in Devanagari, and a reader sees three units: दी, पि and का. Each one is a consonant with a vowel mark, and each vowel mark is a character of its own. So a counter that counts characters shows 6, and one that counts grapheme clusters shows 3.<sup>7</sup>
+Say somebody types the name दीपिका (Deepika) into a text field with a counter. The name is written in Devanagari, and a reader sees three units: दी, पि and का. Each one is a consonant with a vowel mark, and each vowel mark is a character of its own. So a counter that counts characters shows 6, and one that counts grapheme clusters shows 3.<sup>5</sup>
 
-If the specification of the text field says "count grapheme clusters", a developer builds the counter that way once. Then every form that uses the component shows 3 for this name. Test the counter with names whose accents or vowel marks are characters of their own, such as दीपिका. A Hindi name such as नमन has none, so a counter that counts characters passes that test too.
+If the specification of the text field says "count grapheme clusters", a developer builds the counter that way once. Then every form that uses the component shows 3 for this name. Test the counter with names whose accents or vowel marks are characters of their own, such as दीपिका. A Hindi name such as नमन has none, so both ways of counting give 3, and the test shows nothing.
 
-A database, the place where a product keeps its saved data, can limit the length of a name, and it may count something else. Find out what it counts, and write that in the specification as well.
+Other limits can still stop a name. On a web page, a text field can have one of its own, called `maxlength`. It counts the stored pieces of the text, and this name has 6. So in our test, a `maxlength` of 3 cut दीपिका to दीप.<sup>6</sup> A database, the place where a product keeps its saved data, can have one too. Ask a developer to find both limits, and to raise them until the longest names that your counter accepts are saved whole. Test that with names in each language you support.
 
 ***
 
@@ -70,7 +70,7 @@ A database, the place where a product keeps its saved data, can limit the length
 
 **Also called:**
 
-* Abstract character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#abstract_character)
+* Abstract character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#abstract_character), where it means a unit of information and not a shape
 
 ### Related terms and mentions
 
@@ -102,7 +102,7 @@ A database, the place where a product keeps its saved data, can limit the length
 <summary>To find out why it looks wrong: is it the character or its shape? (4)</summary>
 
 * [Character encoding](character-encoding.md): the rule for storing the number of a character. If one tool saves with one rule and another reads with a different one, other characters appear, and a new font does not help
-* [Code point](code-point.md): the number Unicode gives a character. Copy the text from the product and give a developer every number in it, because `é` can be `U+00E9`, or `U+0065` with `U+0301`
+* [Code point](code-point.md): the number Unicode gives a character. Ask a developer for the numbers of the stored text, because `é` can be `U+00E9`, or `U+0065` with `U+0301`
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Another font changes how a character looks and not which one is stored, so it cannot repair a wrong character
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. When no available font has one, a reader may see an empty box, although the character is still stored
 
@@ -160,9 +160,8 @@ A database, the place where a product keeps its saved data, can limit the length
 ## Cited sources
 
 1. "The basic unit of encoding for the Unicode character encoding" - Unicode Glossary: Character, sense 3 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)
-2. "The English name for the ideographic written elements of Chinese origin" - Unicode Glossary: Character, sense 4 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)
-3. "refers to the abstract meaning and/or shape, rather than a specific shape" - Unicode Glossary: Character, sense 1 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)
-4. "Synonym for abstract character" - Unicode Glossary: Character, sense 2 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)
-5. "A unit of information used for the organization, control, or representation of textual data" - Unicode Glossary: Abstract Character [https://www.unicode.org/glossary/#abstract\_character](https://www.unicode.org/glossary/#abstract_character)
-6. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
-7. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: for दीपिका, `[..."दीपिका"].length` gives 6 characters, U+0926 U+0940 U+092A U+093F U+0915 U+093E, and `Intl.Segmenter` finds 3 grapheme clusters
+2. "refers to the abstract meaning and/or shape, rather than a specific shape" - Unicode Glossary: Character, sense 1 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)
+3. "The English name for the ideographic written elements of Chinese origin" - Unicode Glossary: Character, sense 4 [https://www.unicode.org/glossary/#character](https://www.unicode.org/glossary/#character)
+4. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
+5. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: for दीपिका, `[..."दीपिका"].length` gives 6 characters, U+0926 U+0940 U+092A U+093F U+0915 U+093E, and `Intl.Segmenter` finds 3 grapheme clusters
+6. "The length is measured in UTF-16 code units" - HTML attribute: maxlength, MDN [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength). Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: we put दीपिका into a text field with a `maxlength` of 3, with the browser's own command for typing text, and दीप was left. With 6 the whole name fitted

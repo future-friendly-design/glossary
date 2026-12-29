@@ -15,7 +15,7 @@ related:
   - plane-bmp
 child_of: unicode
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -31,29 +31,29 @@ tags:
 
 ## Definition
 
-A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. The code point is how the character (unit of text) is identified in computer programming.
+A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. Unicode is the standard that aims to give every character one. The code point is how the character (unit of text) is identified in computer programming. For example, the code point for the character `á` is 225.<sup>1</sup> Developers write that same number as `U+00E1`, as explained below.
 
-For example, the code point for the character `á` is 225 in decimal, or E1 in hexadecimal,<sup>1</sup> a way of counting with sixteen digits, 0 to 9 and A to F, that developers use. The code point is written `U+00E1`: `U+` followed by the hexadecimal digits, with zeros in front when there are fewer than four.<sup>2</sup>
+The code point is what makes text portable: the same number identifies the same character in every system that follows the [Unicode Standard](unicode-standard.md). It also tells apart two characters that look alike. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letter `a` is `U+0061`, and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letter `а` is `U+0430`.<sup>2</sup> One code point can also look different: [fonts](../fonts/font.md) for Chinese and for Japanese can draw the same [Han character](../../language-terms/writing-systems-and-scripts/han-characters.md) in different ways.<sup>3</sup>
 
-The numbers live in a fixed range. Unicode's codespace runs from 0 to 10FFFF, which is 1,114,112 possible code points, or roughly 1.1 million.<sup>3</sup> Every [script](../../language-terms/writing-systems-and-scripts/script.md) that Unicode has encoded, or will encode, has to fit in that range.
+After `U+` comes the number in hexadecimal, a way of counting with sixteen digits, 0 to 9 and A to F, that developers use. In hexadecimal, 225 is E1. Zeros go in front when there are fewer than four digits.<sup>4</sup>
 
-The code point is what makes text portable: the same number identifies the same character in every system that follows the [Unicode Standard](unicode-standard.md). It also tells apart two characters that look alike. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letter `a` is `U+0061`, and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letter `а` is `U+0430`.<sup>4</sup> The reverse happens too: one [Han character](../../language-terms/writing-systems-and-scripts/han-characters.md) has one code point, and [fonts](../fonts/font.md) for Chinese and for Japanese can draw it in different ways.<sup>5</sup>
+The numbers have a fixed range, called the codespace. It runs from 0 to 10FFFF in hexadecimal, which makes 1,114,112 possible code points.<sup>5</sup> Not every code point is assigned to a character.<sup>6</sup> Some are still free. Unicode calls them reserved, and keeps them for characters it has not added yet.<sup>7</sup>
 
 Storing a code point requires a [character encoding](character-encoding.md) to turn it into bytes, the data actually written to a file or a database. Visualizing the character in software requires a font that contains the correct [glyph](../fonts/glyph.md) to represent it.
 
-Two things surprise people. Not every code point is assigned to a character,<sup>6</sup> so a valid-looking number may be reserved, which means Unicode is keeping it for a character it has not added yet.<sup>7</sup> And one code point is not reliably one character on screen: an accented letter may be built from two, and an emoji from several, which is the difference between a code point and a [grapheme cluster](grapheme-cluster.md).
+One code point is not always one character on screen. The letter `á` has a code point of its own, and it can also be stored as two code points: the letter `a` and an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). An emoji can be built from several. What a reader counts as one character is, roughly, a [grapheme cluster](grapheme-cluster.md).
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a code point is part of the specifications and content guidelines, the documents that tell people what to build and what to write, and is related to the fonts and to the [components](../../design-terms/component.md) that compare text, such as a search. It matters because two characters can look almost the same to a person, and software treats them as different. So your team has to decide which characters a guideline names by their code point, and not only by how they look. Then the writer, the designer and the developer all use the same one.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a code point is part of the specifications and content guidelines, the documents that tell people what to build and what to write, and is related to the fonts and to the [components](../../design-terms/component.md) that compare text, such as a search. It matters because two characters can look almost the same to a person, and software treats them as different. So your team has to decide which characters a guideline names by their code point, and not only by how they look. Start with names and labels that have an apostrophe, a dash or a [quotation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) in them. Then the writer, the designer and the developer all use the same one.
 
-Say your product shows the name Hawaiʻi. The character between the two letters `i` is the ʻokina, which stands for a sound in Hawaiian. Its code point is `U+02BB`.<sup>8</sup> The ʻokina looks a lot like the opening [quotation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) ‘, which is `U+2018`. A writer puts the quotation mark into a label by mistake, and nobody sees the difference. Then somebody types the name with the ʻokina into your search. If the search compares the text character by character, it does not find the label.<sup>9</sup> Even [normalization](normalization.md), which rewrites text so that two ways of storing it match, does not help, because these are two different characters.
+Say your product shows the name Hawaiʻi. The character between the two letters `i` is the ʻokina, which stands for a sound in Hawaiian. Its code point is `U+02BB`.<sup>8</sup> The ʻokina looks a lot like the opening quotation mark ‘, which is `U+2018`. A writer puts the quotation mark into a label by mistake, and nobody sees the difference. Then somebody types the name with the ʻokina into your search. If the search compares the text character by character, it does not find the label.<sup>9</sup> Even [normalization](normalization.md), which rewrites text so that two ways of storing it match, does not help, because these are two different characters.
 
-So the content guideline says: "Write Hawaiʻi with the ʻokina, `U+02BB`." A writer can copy the right character from it, and a developer can check which one is stored. People may also type the name with a straight apostrophe, or leave the ʻokina out, so the search has to accept those spellings too. Then a designer checks the font, because a font can have the quotation mark and not the ʻokina. In our test on a Mac, that was true of Verdana and Gill Sans.<sup>10</sup> The browser then has to take the ʻokina from another font, called a [fallback font](../fonts/fallback-font.md).
+So the content guideline says: "Write Hawaiʻi with the ʻokina, `U+02BB`." A writer can copy the right character from it, and a developer can check which one is stored. People may also type the name with a straight apostrophe, or leave the ʻokina out, so the writer lists those spellings, and a developer makes the search find the label from each one. Then a designer checks the font together with a developer, in the browser's developer tools, because a font can have the quotation mark and not the ʻokina. In our test on a Mac, that was true of Verdana and Gill Sans.<sup>10</sup> The browser then takes the ʻokina from another font, called a [fallback font](../fonts/fallback-font.md), and the name can still look right.
 
-A number does not say everything. For a Han character, the guideline names the [language](../../language-terms/linguistics/language.md) of the text as well, because the same number can be drawn in different ways.
+A number does not say everything. For a Han character, the guideline names the [language](../../language-terms/linguistics/language.md) of the text as well, and for Chinese also Simplified or Traditional, because the same number can be drawn in different ways.
 
-If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or a cursor step, do not rely on the code point. It can match what your reader counts in one name, and be wrong in the next, because of an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), a vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md), or an emoji. Grapheme clusters come closer to what your reader counts.
+If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or to move the cursor by one place, do not rely on the code point. It can match what your reader counts in one name, and be wrong in the next, because of an accent, a vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md), or an emoji. Grapheme clusters come closer to what your reader counts.
 
 ***
 
@@ -106,7 +106,7 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 
 <summary>To support a new script: does it have numbers yet? (2)</summary>
 
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Not every script has numbers in Unicode, and without them other people's software cannot read the text
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Not every script has numbers in Unicode, and without them other people's software cannot read the text
 * [Unicode Standard](unicode-standard.md): the published specification with all the numbers. Look up which version added a character, because an older phone or font may not know it yet
 
 </details>
@@ -134,10 +134,10 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 ## Cited sources
 
 1. "For example, the code point for the letter á in the Unicode coded character set is 225 in decimal, or 0xE1 in hexadecimal notation" - Character encodings: Essential concepts, W3C Internationalization [https://www.w3.org/International/articles/definitions-characters/](https://www.w3.org/International/articles/definitions-characters/)
-2. "Leading zeros are omitted, unless the code point would have fewer than four hexadecimal digits" - The Unicode Standard, Version 18.0, Core Specification, Appendix A: Notational Conventions [https://www.unicode.org/versions/Unicode18.0.0/core-spec/appendix-a/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/appendix-a/)
-3. "the codespace consists of the integers from 0 to 10FFFF16, comprising 1,114,112 code points available for assigning the repertoire of abstract characters" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
-4. "0061 LATIN SMALL LETTER A" and "0430 CYRILLIC SMALL LETTER A" - The list of character names, Unicode 18.0.0 [https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt](https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt)
-5. "There may be a wide variation in the glyphs used in different countries and for different applications" - The Unicode Standard, Version 18.0, Core Specification, Chapter 18: East Asia, on Han characters [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
+2. "0061 LATIN SMALL LETTER A" and "0430 CYRILLIC SMALL LETTER A" - The list of character names, Unicode 18.0.0 [https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt](https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt)
+3. "There may be a wide variation in the glyphs used in different countries and for different applications" - The Unicode Standard, Version 18.0, Core Specification, Chapter 18: East Asia, on Han characters [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/)
+4. "Leading zeros are omitted, unless the code point would have fewer than four hexadecimal digits" - The Unicode Standard, Version 18.0, Core Specification, Appendix A: Notational Conventions [https://www.unicode.org/versions/Unicode18.0.0/core-spec/appendix-a/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/appendix-a/)
+5. "the codespace consists of the integers from 0 to 10FFFF16, comprising 1,114,112 code points available for assigning the repertoire of abstract characters" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 6. "Not all code points are assigned to encoded characters" - Unicode Glossary: Code Point [https://www.unicode.org/glossary/#code\_point](https://www.unicode.org/glossary/#code_point)
 7. "Any code point of the Unicode Standard that is reserved for future assignment" - Unicode Glossary: Reserved Code Point [https://www.unicode.org/glossary/#reserved\_code\_point](https://www.unicode.org/glossary/#reserved_code_point)
 8. "U+02BB ʻ MODIFIER LETTER TURNED COMMA is used to represent the ʻokina (glottal stop) in the orthography for Hawaiian" - The Unicode Standard, Version 18.0, Core Specification, Chapter 7 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)

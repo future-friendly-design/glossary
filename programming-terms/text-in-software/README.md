@@ -2,17 +2,19 @@
 
 ## How software stores text
 
-When a person writes, they produce visible [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) on a surface. When software stores that same writing, it becomes numbers, and those numbers become bytes.
+When a person writes, they produce visible [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) on a surface. When software stores that same writing, it becomes numbers, and each number is saved as bytes, the small numbers that a computer can store.
 
-That trip is not always one to one. What a reader counts as one [character](character.md) may be several numbers underneath, and the shape on screen comes from a [font](../fonts/font.md), which was never involved in the storing. Many text bugs come from treating one of those layers as if it were another.
+That trip is not always one to one. What a reader counts as one [character](character.md) may be several numbers underneath, and the shape on screen comes from a [font](../fonts/font.md), which was never involved in the storing. So text has several layers: what a reader sees, the numbers, the bytes, and the shapes in the font.
 
 ### Why it matters
 
-Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers: a name field that cuts the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, a search that misses a name because its accent is stored in another way, a character limit that counts one emoji as four. Knowing which layer you are standing on tells you which tool fixes the problem.
+Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a name field cuts the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because its accent is stored in another way, open [Normalization](normalization.md). If a name shows odd characters, open [Character encoding](character-encoding.md).
+
+If this is new to you, start with [Character](character.md).
 
 #### The layers, from writing to bytes
 
-Each row is a different answer to the question "how many characters is this?", using the accented letter é as the example.
+Here is one letter, é, counted at each layer.
 
 | Layer                                       | What it is                                  | é                                    |
 | ------------------------------------------- | ------------------------------------------- | ------------------------------------ |
@@ -23,7 +25,7 @@ Each row is a different answer to the question "how many characters is this?", u
 | [Glyph](../fonts/glyph.md)                  | the shape a font holds                      | one glyph, or two placed together    |
 | [Character encoding](character-encoding.md) | the rule for storing it as bytes            | in [UTF-8](utf-8.md), two bytes, or three        |
 
-The gap between the rows widens in [scripts](../../language-terms/writing-systems-and-scripts/script.md) that often combine symbols and marks. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader counting on their fingers will disagree.
+The gap between the rows widens in [scripts](../../language-terms/writing-systems-and-scripts/script.md) that often combine symbols and marks. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader will disagree.
 
 ***
 
@@ -135,6 +137,7 @@ A full-width character fills one full square cell, the same width as a typical C
 
 ### Where to go next
 
+* To add a language to your product, start with [Trace a language's requirements](../../language-terms/linguistics/language.md#trace-a-languages-requirements). It goes from the script to the fonts, the line height, and how dates and numbers are written.
 * The shapes these characters turn into are covered in [Text shaping & layout terms](../text-shaping-and-layout/) and [Font terms](../fonts/).
 * The [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) being represented are covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/).
 * Building a product for more than one [language](../../language-terms/linguistics/language.md) is covered in [Internationalization & localization terms](../internationalization-and-localization/).
