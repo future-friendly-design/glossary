@@ -17,7 +17,7 @@ related:
   - variable-font
 child_of: typeface
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,37 +42,40 @@ tags:
 
 A font is a file that holds the shapes software uses to show text.<sup>1</sup>
 
-Each shape in a font is called a [glyph](glyph.md): it is the [typeface](typeface.md)'s design for a [character](../text-in-software/character.md) of text. The font file also holds instructions that a [shaping engine](../text-shaping-and-layout/shaping-engine.md) reads to choose and place those shapes, usually in a format called [OpenType](opentype.md). The set of characters a font has glyphs for is called its [font coverage](font-coverage.md). When the text needs a character the font has no glyph for, software uses a [fallback font](fallback-font.md) or shows an empty box called [tofu](tofu.md).
+A font carries the design of a [typeface](typeface.md), and each shape in the font is called a [glyph](glyph.md). For example, Noto Sans Bold is a font. Its glyphs are the bold shapes of the typeface [Noto Sans](noto-fonts.md). The regular shapes are in another font, Noto Sans Regular.<sup>2</sup>
+
+A font is not the same thing as a typeface. The typeface is the design of each glyph which provides the visual identity to written content in a [design system](../../design-terms/design-system.md). The font is the file that delivers the typeface to a screen or a printer.<sup>3</sup> The two are easy to mix up, because tools often say "font" for both.
+
+Fonts are usually organized into families of files, where each file holds one [font weight](font-weight.md) (like regular or bold) in one style (like upright or italic).<sup>4</sup> This is important to remember in design systems because each font file has to be loaded by the product and they are often licensed and priced independently. A font licence is permission to use specific font files under specific conditions, so licences are written about fonts, not typefaces.<sup>5</sup> A [variable font](variable-font.md) is an exception, a single file that holds a range of styles. The most common format for font files is called [OpenType](opentype.md).
+
+A font has glyphs for some [characters](../text-in-software/character.md) and not for others. A character is one unit of text, such as a letter or a digit. The set of characters a font has glyphs for is called its [font coverage](font-coverage.md). When the text needs a character the font has no glyph for, software looks for one in another font, called a [fallback font](fallback-font.md). If no font has one, software usually shows an empty box called [tofu](tofu.md).
 
 <figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a font that has none, with no other font to use, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
 
-Alongside the glyphs, the font file holds a list called the character map. [Unicode](../text-in-software/unicode.md) gives every character a number, and the character map says which glyph in the font goes with each number.<sup>2</sup> Software uses that list to find the glyphs for a piece of text.<sup>3</sup>
+Fun fact: a single font can hold at most 65,535 shapes,<sup>6</sup> and [Unicode](../text-in-software/unicode.md), the standard list of the world's characters, lists 172,808 characters as of version 18.0.<sup>7</sup> So no single font has a shape for every character, and a product in many [languages](../../language-terms/linguistics/language.md) may need several fonts.
 
 ### Why it matters in design systems
 
-A font is not the same thing as a typeface. The typeface is the design of each glyph which provides the visual identity to written content in a [design system](../../design-terms/design-system.md). The font is the file that delivers the typeface to a screen or a printer.<sup>4</sup> A font licence is permission to use specific font files under specific conditions, so licences are written about fonts, not typefaces.<sup>5</sup>
+If we zoom out to look at a design system, a font is part of the code that shows your text, and is related to [typography](../../terms/typography.md) and to the languages you support. It matters because software can only show text with the fonts that it has. So your team has to decide which font files the product loads: which weights, which styles, and for which [scripts](../../language-terms/writing-systems-and-scripts/script.md). Then people see your words in the shapes that your team chose.
 
-It's important to remember that each [language](../../language-terms/linguistics/language.md) has different requirements for the [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) needs, even when two languages share the same [script](../../language-terms/writing-systems-and-scripts/script.md)! Vietnamese and English both use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese also needs [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) placed on top of other marks.<sup>6</sup>
+Say your design uses Noto Sans in regular and bold. The designer lists the two fonts, and a developer loads both files. Then the product adds Arabic. Noto Sans has no Arabic letters, so the designer chooses Noto Sans Arabic, in the same two weights. Now the list has four files, and one more weight can mean two more. So before adding a weight, the designer asks whether one on the list can do the job.
 
-Fun fact: a single font can hold at most 65,535 shapes,<sup>7</sup> and Unicode, the standard list of the world's characters, lists 172,808 characters as of version 18.0.<sup>8</sup>
+The person who gets the new files reads their licence: does it allow use on your website, or in your app?<sup>8</sup>
+
+It's important to remember that each language has different requirements for the [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) needs, even when two languages share the same script! Vietnamese and English both use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese also needs [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) placed on top of other marks, as in ễ.<sup>9</sup>
 
 So it's important to check that the font you are using supports all the languages required by your system, and you define fallback fonts as needed.
 
-Fonts are usually organized into families of files, where each file holds one [font weight](font-weight.md) (like regular or bold) in one style (like upright or italic).<sup>9</sup> This is important to remember in design systems because each font file has to be loaded by the product and they are often licensed and priced independently.
-
-A [variable font](variable-font.md) is an exception, a single file that holds a range of styles.
-
-
-
 ### Common mistake
 
-**Leaving out the bold or italic file.** When a design asks for a bold or an italic that the product never loaded, the browser often fakes it. It thickens the regular shapes, which is called [faux bold](faux-bold.md),<sup>10</sup> or slants them, which is called [faux italic](faux-italic.md).<sup>11</sup> The fake looks rougher than the real font,<sup>12</sup> and in some scripts it can make the text harder to read.<sup>13</sup> Load a font for every weight and style the design uses.
+**Leaving out the bold or italic file.** When a design asks for a bold or an italic that the product never loaded, the browser often fakes it. It thickens the regular shapes, which is called [faux bold](faux-bold.md),<sup>10</sup> or slants them, which is called [faux italic](faux-italic.md).<sup>11</sup> The fake usually does not look as good as the real font,<sup>12</sup> and in some scripts it can make the text harder to read.<sup>13</sup> So a developer loads a font for every weight and style that the design uses. Where a script has no italic, the team chooses another way to show emphasis.
 
 ### In practice
 
-* **Write down the files, not only the name.** A family name in a [token](../../design-terms/design-token.md) or a brand guide does not say which files ship. List each font file your product loads: which weight, which style, which scripts. That list is what a licence covers, what a page downloads, and what a developer needs from you.
-* **Choose a font for every script you ship.** List the scripts your languages are written in, pick a font for each one on purpose, and put them in order in the font list. If you do not choose, the device chooses for you. The [Noto fonts](noto-fonts.md) are one place to look for a script your main typeface was never drawn for.
-* **Test real words with someone who reads the script.** Holding a shape for every character is necessary, and it is not enough. Many scripts also need instructions inside the font for combining or stacking shapes (for most fonts, software does any [reordering](../text-shaping-and-layout/reordering.md)), and a font can hold the shapes and lack the instructions.<sup>14</sup> Following those instructions is called [text shaping](../text-shaping-and-layout/text-shaping.md), and only a reader of the script can tell you whether it came out right.
+* **Write down the files, not only the name.** The name of a typeface in a [token](../../design-terms/design-token.md) or a brand guide does not say which files ship. List each font file your product loads: which weight, which style, which scripts.
+* **Choose a font for every script you ship.** If you do not choose, the device chooses for you. On a website, a developer puts the fonts in order in the [CSS](../css.md), the code that styles web pages. Japanese, Korean, Simplified Chinese and Traditional Chinese each need their own list of fonts, because their readers can expect different shapes for the same character.
+* **Do not take Figma's font menu for the list of your product.** Figma, a design tool, comes with many fonts, such as those from Google Fonts, but the product loads only the files that a developer adds. Any other font has to be installed on each designer's computer, or uploaded to Figma.<sup>14</sup> Until then, a Figma file that uses the font shows a missing font icon in the left sidebar.<sup>15</sup>
+* **Test real words with someone who reads the script.** A font can have a glyph for every character of a word, and the word can still look wrong. Many scripts also need instructions inside the font, which tell software how to combine or stack the glyphs, and a font can lack them.<sup>16</sup> Following these instructions is called [text shaping](../text-shaping-and-layout/text-shaping.md), and only a reader of the script can tell you whether it came out right.
 
 ***
 
@@ -132,13 +135,15 @@ A [variable font](variable-font.md) is an exception, a single file that holds a 
 
 <details>
 
-<summary>To plan your font files: which ones does the product have to load? (6)</summary>
+<summary>To plan your font files: which ones does the product have to load? (8)</summary>
 
+* [CSS](../css.md): the code that styles web pages. It holds the list of fonts for each language, and the browser usually takes the first one that has a shape for the character
 * [Design system](../../design-terms/design-system.md): names the typeface, and also has to say which weights, styles and files the product needs
 * [Design token](../../design-terms/design-token.md): a design decision with a name. It can hold the name of a font family, and software then has to find a font file that matches the name
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file, so that a page can appear sooner. The copy can lack shapes that the full font has, so test it with real text
 * [Font weight](font-weight.md): how thick the strokes are. Each weight is usually a file of its own, so every weight in the design can be one more file to load
 * [Theme](../../design-terms/theme.md): can give one token another typeface for each language. The product then needs the font files of each typeface
+* [Typography](../../terms/typography.md): the work of deciding how written text looks. Every weight and style that the design uses can add a font file, so decide on a few
 * [Variable font](variable-font.md): one file that holds a range of styles, such as weights. It can take the place of several files, but it is larger than one ordinary font file
 
 </details>
@@ -189,16 +194,18 @@ A [variable font](variable-font.md) is an exception, a single file that holds a 
 ## Cited sources
 
 1. "A font provides a resource containing the visual representation of characters" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
-2. "This table defines the mapping of character codes to a default glyph index" - cmap: Character to Glyph Index Mapping Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/cmap](https://learn.microsoft.com/en-us/typography/opentype/spec/cmap)
-3. "To retrieve glyphs, the client uses information in the 'cmap' table of the font, which maps the client’s character codes to glyph indices" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
-4. "font refers to the physical embodiment (whether it’s a case of metal pieces or a computer file) while typeface refers to the design (the way it looks)" - Glossary: Font, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
+2. Our own check, December 2026: the files NotoSans-Regular.ttf and NotoSans-Bold.ttf, version 2.015, both have the family name "Noto Sans", and their full names are "Noto Sans Regular" and "Noto Sans Bold" [https://fonts.google.com/noto/specimen/Noto+Sans](https://fonts.google.com/noto/specimen/Noto+Sans)
+3. "font refers to the physical embodiment (whether it’s a case of metal pieces or a computer file) while typeface refers to the design (the way it looks)" - Glossary: Font, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
+4. "A font resource without variation-related tables provides data for a single font face" - OpenType Font Variations Overview, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview](https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview)
 5. "A font license (also known as EULA or end-user license agreement) is a legally binding document authorizing you to use font software under pre-defined conditions" - Glossary: Font license, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
-6. "A mark-to-mark attachment positions one mark relative to another, as when positioning tone marks with respect to vowel diacritical marks in Vietnamese" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
-7. "uint16 numGlyphs The number of glyphs in the font" - maxp: Maximum Profile, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/maxp](https://learn.microsoft.com/en-us/typography/opentype/spec/maxp) (a uint16 is a 16-bit number, and the largest 16-bit number is 65,535)
-8. "Unicode 18.0 adds 13,007 characters, for a total of 172,808 characters" - Unicode 18.0.0, The Unicode Consortium [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
-9. "A font resource without variation-related tables provides data for a single font face" - OpenType Font Variations Overview, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview](https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview)
+6. "uint16 numGlyphs The number of glyphs in the font" - maxp: Maximum Profile, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/maxp](https://learn.microsoft.com/en-us/typography/opentype/spec/maxp) (a uint16 is a 16-bit number, and the largest 16-bit number is 65,535)
+7. "Unicode 18.0 adds 13,007 characters, for a total of 172,808 characters" - Unicode 18.0.0, The Unicode Consortium [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
+8. "A production font is a font that is utilized for a purpose described by a license that you hold for the font. For example, this could be a font that is utilized under a desktop license, on a web page, or within a software application" - Glossary: Production font, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
+9. "A mark-to-mark attachment positions one mark relative to another, as when positioning tone marks with respect to vowel diacritical marks in Vietnamese" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
 10. "bold faces are often synthesized by user agents for faces that lack actual bold faces" - CSS Fonts Module Level 3, W3C Recommendation: 3.2. Font weight: the font-weight property [https://www.w3.org/TR/css-fonts-3/#font-weight-prop](https://www.w3.org/TR/css-fonts-3/#font-weight-prop)
 11. "If no italic or oblique face is available, oblique faces can be synthesized by rendering non-obliqued faces with an artificial obliquing operation" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
 12. "Synthesis is a fallback strategy because the end result, while perhaps better than nothing at all, does not meet the level of quality of a face designed for the purpose" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
 13. "Fonts used for Chinese, Japanese, Korean and other logographic scripts tend not to include these variants and synthesizing them might impede the legibility or change the meaning of the text" - font-synthesis, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
-14. "Some legacy fonts may include a given character in the character map but lack the shaping information" - CSS Fonts Module Level 3, W3C Recommendation: 5.2. Matching font styles [https://www.w3.org/TR/css-fonts-3/#font-style-matching](https://www.w3.org/TR/css-fonts-3/#font-style-matching)
+14. "By default, Figma includes Google fonts and Apple fonts in files. You can access additional fonts by installing them on your computer" "Uploading a font to your account makes them available in any file you view or edit" - Add a font to Figma, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956894-Add-a-font-to-Figma](https://help.figma.com/hc/en-us/articles/360039956894-Add-a-font-to-Figma)
+15. "A missing font icon appears in the left sidebar of a Figma Design file if you don’t have access to a font being used" - Missing font alert in Figma Design, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956994-Missing-font-alert-in-Figma-Design](https://help.figma.com/hc/en-us/articles/360039956994-Missing-font-alert-in-Figma-Design)
+16. "Some legacy fonts may include a given character in the character map but lack the shaping information" - CSS Fonts Module Level 3, W3C Recommendation: 5.2. Matching font styles [https://www.w3.org/TR/css-fonts-3/#font-style-matching](https://www.w3.org/TR/css-fonts-3/#font-style-matching)

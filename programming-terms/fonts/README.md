@@ -44,7 +44,7 @@ A font is a file that holds the shapes software uses to show text.
 
 [**Glyph**](glyph.md)
 
-A glyph is the specific visual shape a font holds for a character.
+A glyph is a visual shape that a font holds for one or more characters.
 
 [**Ascent and descent**](ascent-and-descent.md)
 

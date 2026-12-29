@@ -17,7 +17,7 @@ related:
   - typography
 child_of: typography
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,35 +42,50 @@ tags:
 
 A typeface is the design of symbols and marks that makes the script in a writing system look and feel cohesive.<sup>1</sup>
 
-Choosing a typeface is one part of [typography](../../terms/typography.md), the work of deciding how written text looks. The typeface provides the visual identity of written content, and its [fonts](font.md) are the files that carry a typeface into software.<sup>2</sup>
+Choosing a typeface is one part of [typography](../../terms/typography.md), the work of deciding how written text looks. A [script](../../language-terms/writing-systems-and-scripts/script.md) here is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md), such as letters, used to write one or more [languages](../../language-terms/linguistics/language.md). For example, the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) is used for English and Vietnamese.
 
-### Why it matters in design systems
+[Noto Sans](noto-fonts.md) and Noto Serif, for example, are two typefaces. The letters of Noto Serif have small finishing lines at the ends of their strokes, and those of Noto Sans have plain ends.<sup>2</sup>
 
-When someone admires a poster and asks "what font is that?", the thing they are admiring is a typeface. Monotype, a type foundry, puts the whole difference in one line: "A font is what you use, and a typeface is what you see."<sup>3</sup>
+The typeface provides the visual identity of written content, and its [fonts](font.md) are the files that carry a typeface into software.<sup>3</sup> Noto Sans Regular and Noto Sans Bold are two fonts of the typeface Noto Sans.<sup>4</sup>
 
 While it's tempting to use the terms font and typeface interchangeably, they are different things that work together.
 
-| Question                                                                                          | Typeface or fonts?                                                                               |
-| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| What should our product look like?                                                                | The typeface.                                                                                    |
-| What do we hold a licence for?                                                                    | The fonts. A licence is permission to use font software.<sup>4</sup>                             |
-| What does a page download?                                                                        | The font files.                                                                   |
-| What does a [design token](../../design-terms/design-token.md) such as `font-family-body` hold? | A typeface, by its family name. Software then has to match that name to a font file.<sup>5</sup> |
-| Which [languages](../../language-terms/linguistics/language.md) can we show text in?                                                                      | The fonts, because the shapes are held in the files.<sup>6</sup>                                 |
+| Question | Typeface or fonts? |
+| --- | --- |
+| What should our product look like? | The typeface. |
+| What do we hold a licence for? | The fonts. A licence is permission to use the font files.<sup>5</sup> |
+| What does a page download? | The font files. |
+| What does a [design token](../../design-terms/design-token.md) such as `font-family-body` hold? | The name of a typeface, or several names in order.<sup>6</sup> |
+| Where are the shapes for each language? | In the fonts.<sup>7</sup> |
 
-A typeface normally comes as a family, the same design in several weights, widths and slants.<sup>7</sup> Each member is delivered as its own font, unless the family is built as a [variable font](variable-font.md), where one file holds a range. So "we use this typeface" does not yet say which weights, which styles or which files, and a [design system](../../design-terms/design-system.md) has to say all three.
+Figma, a design tool, and [CSS](../css.md), the code that styles web pages, call a typeface a font family.<sup>8</sup>
 
-The web has its own words for this. [CSS](../css.md), the styling language of the web, calls the family a font family, so a designer who writes "typeface" in a specification should expect to find it as `font-family` in the code.<sup>8</sup>
+A typeface often comes in several [weights](font-weight.md), such as regular and bold, and in more than one style, such as upright and italic.<sup>9</sup> Each combination is usually a font of its own.
+
+A typeface is drawn for particular scripts. Noto Sans has letters for Latin, and none for the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md).<sup>10</sup> Even in a script that it was drawn for, a letter can be missing. Another typeface, Poppins, has every letter of English, but not the ễ that Vietnamese needs.<sup>11</sup>
+
+### Why it matters in design systems
+
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a typeface is part of typography, and is related to the scripts of the languages you support and to your [text styles](../../design-terms/design-systems/text-style.md). It matters because the typeface gives your words their look, and it may have no design for one of your scripts. So your team has to decide which typeface gives each script its look. Then people see a look that your team chose, in every language of your product.
+
+Say your [brand](../../design-terms/design-tokens/brand.md) uses Poppins, and your product adds Arabic. Poppins has no Arabic letters,<sup>12</sup> so a designer looks for a second typeface that sits well beside it. Somebody who reads Arabic looks at real words in it, and says whether they are easy to read and fit the brand.
+
+Then the designer gives a developer the name of the new typeface, with the weights that the design uses, and the developer adds its fonts to the product. The token `font-family-body` keeps its name. The designer adds a [theme](../../design-terms/theme.md) for Arabic, and in that theme the token holds the new typeface.
+
+Arabic letters often need more room than Latin ones, so the designer checks the [line height](../../design-terms/typography/line-height.md) of each text style. Arabic also runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so most of the layout of an Arabic page is mirrored.
 
 ### Common mistake
 
-Choosing a typeface in one script and assuming it will be there in the others. A typeface is drawn for particular scripts, and one drawn only for the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) has nothing to offer [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) or [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) text. Extending a design to another [script](../../language-terms/writing-systems-and-scripts/script.md) is new design work, and it needs someone who knows how that script is written and read.<sup>9</sup> Even the list of styles in a family does not carry across. Italic belongs to some traditions and not to others, and fonts for Chinese, Japanese and Korean almost always come without one,<sup>10</sup> so a rule such as "use italic for emphasis" usually has no real italic to use in those languages. A [brand](../../design-terms/design-tokens/brand.md) typeface is a decision for the scripts it was drawn for. Every other script the product uses needs a decision of its own.
+**Choosing a typeface for one language, and assuming that it works for the others.** A typeface drawn only for the Latin script has nothing to offer [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) or Arabic text. Your team does not have to draw the missing letters: that is work for a type designer who knows how the script is written and read.<sup>13</sup> Look for a typeface that has them.
+
+Italic can be missing too. Many scripts have no tradition of it, and fonts for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) almost always come without one.<sup>14</sup> So if your team uses italic for emphasis, choose another way to show emphasis in those languages.
 
 ### In practice
 
-* **Choose a companion typeface for each script.** For every script your languages are written in, pick a typeface that sits well beside the one you already have, in weight and in tone, and have someone who reads that script judge it. A person who cannot read the script can only compare shapes, not how the text reads.
-* **Name the tokens your designs use by role, not by typeface.** A token called `font-family-body` can stand for one typeface in Latin text and another in Arabic text. A token named after a single typeface cannot do that without becoming untrue.
-* **Look at the family before you rely on it.** In Figma you choose the font family first, then a weight or style from the field directly beneath it.<sup>11</sup> That second menu shows the styles Figma has for the family, and every family has its own selection.<sup>12</sup> Then check the font files your product loads, because the two can differ. Where a [weight](font-weight.md) or an italic has no file in the product, software may fake it instead (see [faux bold](faux-bold.md) and [faux italic](faux-italic.md)).
+* **Choose a typeface for each script.** When your main typeface does not have a script, look for a companion with strokes about as thick, symbols that look about as big, and the same feeling, such as friendly or serious. Have someone who reads the script judge it in real words, because a person who cannot read it can only compare shapes. Chinese, Japanese and Korean share characters, but their readers expect small differences in the shapes, so choose a typeface for each of these languages.
+* **Then check it for each language.** A typeface can have a script and still lack a letter, as Poppins does for Vietnamese. If a letter is missing, choose another typeface for that language, or one for the whole product that has every letter. [Font coverage](font-coverage.md) shows how to check.
+* **Name the tokens your designs use by role, such as body text, and not by typeface.** `font-family-body` can keep its name when a theme gives it another typeface, and `font-family-poppins` cannot.
+* **Check the weights and styles before you rely on them.** Every font family has its own,<sup>15</sup> and your product can have fewer than Figma shows. So ask a developer which font files it loads. Where a bold or an italic has no file, software may fake it (see [faux bold](faux-bold.md) and [faux italic](faux-italic.md)).
 
 ***
 
@@ -87,25 +102,27 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 <details>
 
-<summary>To say what you mean: is it the design or the file? (4)</summary>
+<summary>To say what you mean: is it the design or the file? (5)</summary>
 
 * [CSS](../css.md): the code that styles web pages. The code calls a typeface a font family, so look for the property `font-family`
 * [Font](font.md): the file that carries the typeface into software. A licence is for the font files, and the look of a product comes from the typeface
 * [Glyph](glyph.md): the shape a font holds for a character. The typeface is the design that these shapes share
 * [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. "Script" also means a set of symbols, such as Latin, so say which of the two you mean
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as the letter e. In this glossary, the word does not mean an icon or a logo. A typeface gives each symbol its look
 
 </details>
 
 <details>
 
-<summary>To add a language: which typeface goes beside the one you have? (7)</summary>
+<summary>To add a language: which typeface goes beside the one you have? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters connect, so ask somebody who reads it to judge a typeface by whole words
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. One character can need another shape in each language, so choose a typeface for each of the three
+* [Font coverage](font-coverage.md): the characters a font has shapes for. A typeface drawn for Latin can still lack letters that Vietnamese needs, so check each language
 * [Language](../../language-terms/linguistics/language.md): list the scripts that your languages are written in, and choose a typeface for each script
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a typeface drawn only for Latin has no shapes for Thai or Arabic text
 * [Noto fonts](noto-fonts.md): a free collection of fonts that are designed to look consistent across many scripts. Readers may still prefer another typeface for their script
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Adding one to a typeface is new design work, for somebody who knows how that script is written
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. When your typeface does not have one, look for a typeface that does. Drawing it is work for a type designer
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks can stack above the consonants, so check that a typeface for Thai still fits your line height
 
 </details>
@@ -125,12 +142,13 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 <details>
 
-<summary>To change the typeface: what do you look at again? (5)</summary>
+<summary>To change the typeface: what do you look at again? (6)</summary>
 
 * [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has numbers of its own, so a label that looked centred may not
 * [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for the new typeface
 * [Measure](../../design-terms/typography/measure.md): the length of a line. The shapes can be wider or narrower in the new typeface, so the same column holds a different number of characters
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic. When the new typeface is for one of them, most of the layout is mirrored too
 * [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. A typeface with a large one looks bigger at the same font size
 
 </details>
@@ -141,7 +159,7 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 
 * [Brand](../../design-terms/design-tokens/brand.md): can have a typeface of its own. That typeface is a choice for the scripts it was drawn for, so choose one for each other script
 * [Design system](../../design-terms/design-system.md): "we use this typeface" does not say which weights, styles and files, so write those down as well
-* [Design token](../../design-terms/design-token.md): a design decision with a name. A token called `font-family-body` can stand for one typeface in Latin text and another in Arabic text
+* [Design token](../../design-terms/design-token.md): a design decision with a name. A token called `font-family-body` can hold one typeface for English and another for Arabic, when a theme gives it a value for each
 * [Text style](../../design-terms/design-systems/text-style.md): saves the typeface with its weight, size and line height. When the typeface changes, check the other three
 * [Theme](../../design-terms/theme.md): can give one token another typeface for each language or brand
 
@@ -176,14 +194,17 @@ Choosing a typeface in one script and assuming it will be there in the others. A
 ## Cited sources
 
 1. "A typeface (or font family) is a design of letters, numbers and other symbols, to be used in printing or for electronic display" - Glossary: Font family/Family/Typeface, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
-2. "font refers to the physical embodiment (whether it’s a case of metal pieces or a computer file) while typeface refers to the design (the way it looks)" - Glossary: Font, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
-3. "A font is what you use, and a typeface is what you see" - Glossary: Font, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
-4. "A font license (also known as EULA or end-user license agreement) is a legally binding document authorizing you to use font software under pre-defined conditions" - Glossary: Font license, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
-5. "For a given range of text, CSS font properties are used to select a font family and a specific font face within that family to be used when rendering that text" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
-6. "At the simplest level it contains information that maps character codes to shapes (called glyphs) that represent these characters" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
-7. "Within a family, the shape displayed for a given character can vary by stroke weight, slant or relative width, among others" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
-8. "Fonts sharing a common design style are commonly grouped into font families classified by a set of standard font properties" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
-9. "Creating fonts that support multiple scripts is a difficult task; designers need to understand the cultural traditions surrounding the use of type in different scripts and come up with letterforms that somehow share a common theme" - CSS Fonts Module Level 3, W3C Recommendation: 2. Typography Background [https://www.w3.org/TR/css-fonts-3/#typography-background](https://www.w3.org/TR/css-fonts-3/#typography-background)
-10. "Many scripts lack the tradition of mixing a cursive form within text rendered with a normal face. Chinese, Japanese and Korean fonts almost always lack italic or oblique faces" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-11. "Adjust the font-weight using the field directly below the font family" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-12. "Every font family will come with its own selection of styles" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+2. "Noto Serif is a modulated (“serif”) design" - Noto Serif, description in the Google Fonts repository [https://github.com/google/fonts/blob/main/ofl/notoserif/DESCRIPTION.en_us.html](https://github.com/google/fonts/blob/main/ofl/notoserif/DESCRIPTION.en_us.html) ; "Noto Sans is an unmodulated (“sans serif”) design" - Noto Sans, description in the Google Fonts repository [https://github.com/google/fonts/blob/main/ofl/notosans/DESCRIPTION.en_us.html](https://github.com/google/fonts/blob/main/ofl/notosans/DESCRIPTION.en_us.html) ; "glyphs that have finishing strokes, flared or tapering ends, or have actual serifed endings", about serif fonts, and "have stroke endings that are plain", about sans-serif fonts - CSS Fonts Module Level 3, W3C Recommendation: 3.1.1. Generic font families [https://www.w3.org/TR/css-fonts-3/#generic-font-families](https://www.w3.org/TR/css-fonts-3/#generic-font-families)
+3. "font refers to the physical embodiment (whether it’s a case of metal pieces or a computer file) while typeface refers to the design (the way it looks)" - Glossary: Font, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
+4. Our own check, December 2026: the files NotoSans-Regular.ttf and NotoSans-Bold.ttf, version 2.015, both have the family name "Noto Sans", and their full names are "Noto Sans Regular" and "Noto Sans Bold" [https://fonts.google.com/noto/specimen/Noto+Sans](https://fonts.google.com/noto/specimen/Noto+Sans)
+5. "A font license (also known as EULA or end-user license agreement) is a legally binding document authorizing you to use font software under pre-defined conditions" - Glossary: Font license, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
+6. "Represents a font name or an array of font names (ordered from most to least preferred)" - Design Tokens Format Module 2025.10, Design Tokens Community Group [https://www.designtokens.org/tr/2025.10/format/](https://www.designtokens.org/tr/2025.10/format/)
+7. "At the simplest level it contains information that maps character codes to shapes (called glyphs) that represent these characters" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
+8. "A typeface (or font family) is a design of letters, numbers and other symbols" - Glossary: Font family/Family/Typeface, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary) ; "Select the font name to browse a list of web fonts, fonts installed on your computer, and shared fonts to find a typeface or font family" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+9. "Within a family, the shape displayed for a given character can vary by stroke weight, slant or relative width, among others" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
+10. Our own check, December 2026: the files NotoSans-Regular.ttf and NotoSans-Bold.ttf, version 2.015, have glyphs for the letters of English, and none for the 43 characters from U+0620 to U+064A, the basic Arabic letters and marks [https://fonts.google.com/noto/specimen/Noto+Sans](https://fonts.google.com/noto/specimen/Noto+Sans)
+11. Our own check, December 2026: the font file of Poppins Regular on Google Fonts has a glyph for A to Z and a to z, and none for ễ (U+1EC5) [https://github.com/google/fonts/tree/main/ofl/poppins](https://github.com/google/fonts/tree/main/ofl/poppins)
+12. Our own check, December 2026: the font files of Poppins on Google Fonts have no glyph from U+0620 to U+064A, the basic Arabic letters and marks, and the file that describes Poppins names only the subsets "devanagari", "latin" and "latin-ext" [https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb](https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb)
+13. "Creating fonts that support multiple scripts is a difficult task; designers need to understand the cultural traditions surrounding the use of type in different scripts and come up with letterforms that somehow share a common theme" - CSS Fonts Module Level 3, W3C Recommendation: 2. Typography Background [https://www.w3.org/TR/css-fonts-3/#typography-background](https://www.w3.org/TR/css-fonts-3/#typography-background)
+14. "Many scripts lack the tradition of mixing a cursive form within text rendered with a normal face. Chinese, Japanese and Korean fonts almost always lack italic or oblique faces" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
+15. "Every font family will come with its own selection of styles" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
