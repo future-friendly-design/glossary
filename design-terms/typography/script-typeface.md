@@ -126,9 +126,9 @@ People can misunderstand the word "script" when you talk about this. So in your 
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Script (typeface)</summary>
+<summary>Backlinks: 7 pages that link to Script (typeface)</summary>
 
-**Typography (3):** [Legibility](legibility.md) · [Line height](line-height.md) · [Tracking](tracking.md)
+**Typography (4):** [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (1):** [Script](../../language-terms/writing-systems-and-scripts/script.md)
 
