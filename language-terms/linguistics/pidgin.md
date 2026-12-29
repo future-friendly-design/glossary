@@ -54,7 +54,7 @@ A pidgin can also have more than one name. The name that people use for their ow
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support (the work that lets people use a product in their own language, or in another language they know), and is related to the content, the [fonts](../../programming-terms/fonts/font.md) that have to show its spelling, and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code, the short codes that say which language a text is in. It matters because your team may have to choose how each word is spelled. If every writer chooses their own spelling, people can see the same word spelled in two ways.
 
-So before you write a button in a pidgin, choose a spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
+So before your team writes the text of your product in a pidgin, such as the label text on a button, choose one spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
 
 In 2017, the BBC started a [news service in Pidgin](https://www.bbc.com/pidgin) for West and Central Africa. The BBC's own report said that the language had no standardized written form.<sup>21</sup> If the pidgin that you add has no standard spelling either, write down each spelling that you choose, such as `thing` or `tin`. But the search in your product should also find the other spellings, because people may type them.
 
@@ -71,11 +71,11 @@ For the other things a new language needs, follow the steps in [Trace a language
 | Do | Don't |
 | --- | --- |
 | Ask speakers of the pidgin which name to show in the picker, before you show any. They may use more than one autonym. | Take the name from a data file or a textbook without asking. |
-| Keep a list of the spellings you chose for the pidgin, and use those spellings in every button, label and help page. | Let each writer choose their own spelling. |
+| Keep a list of the spellings you chose for the pidgin, and use those spellings everywhere, such as on buttons, in labels and on help pages. | Let each writer choose their own spelling. |
 
 ### Common mistake
 
-Reading "pidgin" as "poor English" or "a broken version of another language", and leaving the language out for that reason. In a product for Nigeria, that can leave out a language many people speak every day. The word tells you how a language began, not how people use it now. An expanded pidgin can need the same support as any other language: a tag, a place in the picker, tested fonts and content written by its speakers. Look at who uses it and for what.
+Reading "pidgin" as "poor English" or "a broken version of another language", and leaving the language out for that reason. In a product for Nigeria, that can leave out a language many people speak every day. The word tells you how a language began, not how people use it now. An expanded pidgin can need the same support as any other language: a language tag, a place in the language picker, tested fonts and content written by its speakers. Look at who uses it and for what.
 
 ***
 

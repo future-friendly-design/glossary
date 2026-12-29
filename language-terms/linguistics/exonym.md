@@ -14,7 +14,7 @@ related:
   - iso-639
   - component
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -100,7 +100,7 @@ Ask what the person is choosing. If they are choosing the language they want to 
 <summary>To fit the names on the screen: how long is each one in another language? (2)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a language picker. Leave room for the exonym in brackets, as in `日本語 (Japanese)`, because the exonym changes with the language of the page
-* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): the growth in space that translated text needs. "German" is `allemand` in French, which is longer, so do not size a picker to fit only one language
+* [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md): the growth in space that translated text needs. "German" is `allemand` in French, which is longer, so do not make a language picker only as wide as the names in one language
 
 </details>
 
