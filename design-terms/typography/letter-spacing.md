@@ -56,9 +56,9 @@ This glossary uses tracking as the main entry. See [Tracking](tracking.md) for w
 | `letter-spacing` in CSS, counted in em, which is equal to the font size<sup>6</sup> | `0.05em` |
 | Letter spacing in Figma, as a percentage<sup>7</sup> of the font size<sup>8</sup> | `5%` |
 
-A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>9</sup> So 50 becomes `0.05em`, and that is 0.8 pixels on 16 pixel text and 1.6 pixels on 32 pixel text. In most scripts, a positive value moves the characters apart, and a negative value moves them closer together.<sup>10</sup> Zero adds nothing.<sup>11</sup>
+A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>9</sup> So 50 becomes `0.05em`, and that is 0.8 pixels on 16 pixel text and 1.6 pixels on 32 pixel text. In most scripts, a positive value moves the characters apart, and a negative value moves them closer together.<sup>10</sup> In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters connect, and Chrome and Firefox added no space in our test of eleven fonts, and took none away.<sup>11</sup> Zero adds nothing.<sup>12</sup>
 
-A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>12</sup> So check how each tool reads a [design token](../design-token.md) for letter spacing before you rely on it.
+A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>13</sup> So check how each tool reads a [design token](../design-token.md) for letter spacing before you rely on it. In Figma, type the percentage into the [text style](../design-systems/text-style.md) instead.
 
 ***
 
@@ -75,8 +75,9 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <details>
 
-<summary>To choose a value: how much space, and in which script? (4)</summary>
+<summary>To choose a value: how much space, and in which script? (5)</summary>
 
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most letters in a word connect. Keep the value at zero, because some software may pull them apart
 * [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. In Figma, the Letter spacing field changes only that pair when the cursor is between two characters
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. One value does not suit them all, so choose it again when a new language brings another script
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts the symbols of a word are meant to touch, so keep the value at zero there
@@ -86,11 +87,12 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <details>
 
-<summary>To save the value: what does each tool do with the number? (4)</summary>
+<summary>To save the value: what does each tool do with the number? (5)</summary>
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em`, because a value in pixels stays the same when the text gets larger
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
 * [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size
+* [Text style](../design-systems/text-style.md): saves the letter spacing with the font, the size and the line height. In Figma, a percentage typed there follows the font size
 * [Typography](../../terms/typography.md): the work of deciding how text looks. Letter spacing is one of its settings
 
 </details>
@@ -137,5 +139,6 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 8. Our own test, December 2026: a text layer in Figma at 12 pixels, with a letter spacing of `2%`. The CSS that Figma writes for it is `letter-spacing: 0.24px`, which is 2 percent of 12
 9. "You can use this formula to convert tracking to letter spacing: letter spacing = tracking/1000" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 10. "Positive values of letter-spacing spread characters further apart, while negative values of letter-spacing bring characters closer together" - letter-spacing, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
-11. "No additional spacing is applied. Computes to zero" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, 7.2 Tracking: the letter-spacing property [https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property)
-12. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+11. Our own test, December 2026: كتب, دار, مرحبا and سلام in eleven fonts, in Chrome 159 and Firefox 162 on a Mac. Each word was as wide with `letter-spacing` at `0.05em`, `0.12em` and `-0.05em` as at `0`
+12. "No additional spacing is applied. Computes to zero" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, 7.2 Tracking: the letter-spacing property [https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property)
+13. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
