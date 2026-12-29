@@ -48,7 +48,7 @@ Most of the world's [scripts](script.md) run left to right,<sup>1</sup> and on t
 
 So for a [design system](../../design-terms/design-system.md), the risk is building as if LTR is the only direction. A layout pinned to the left edge breaks the moment it meets a [right-to-left](right-to-left.md) script. Building the layout with logical CSS properties (such as `text-align: start` and `margin-inline`) lets the same layout serve both directions, so supporting LTR is necessary but not sufficient on its own.
 
-When you add a right-to-left script later and a developer sets the direction, the browser mirrors a layout built this way.<sup>3</sup> Your team still has to flip the icons that follow the reading direction, such as a "next" arrow,<sup>4</sup> so list them now. [Text direction](text-direction.md) shows what is not flipped.
+When you add a right-to-left script later and a developer sets the direction, the browser mirrors a layout built this way.<sup>3</sup> Your team still has to flip the icons that follow the reading direction, such as a "next" arrow,<sup>4</sup> so write down now which ones those are. [Text direction](text-direction.md) shows what is not flipped.
 
 ***
 

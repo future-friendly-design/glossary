@@ -46,7 +46,7 @@ For example, the [Arabic](arabic-script.md) and [Hebrew](hebrew-script.md) scrip
 
 When a page runs right to left, most of its layout is mirrored too. Text lines up on the right, navigation buttons run in the opposite order, and arrows that mean next or back are flipped.<sup>1</sup> Some drawings are not flipped, such as logos and checkmarks.<sup>2</sup>
 
-When a layout is built with logical CSS properties, which say start and end instead of left and right, the browser moves an icon to the other side of its label,<sup>3</sup> but it does not flip the drawing.<sup>4</sup> [Text direction](text-direction.md) shows what mirrors, what is not flipped, and who does the work.
+When a layout is built with logical CSS properties, which say start and end instead of left and right, and a developer has set the direction, the browser moves an icon to the other side of its label,<sup>3</sup> but it does not flip the drawing.<sup>4</sup> [Text direction](text-direction.md) shows what mirrors, what is not flipped, and who does the work.
 
 ### Why it matters in design systems
 
