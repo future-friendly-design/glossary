@@ -52,7 +52,7 @@ A pidgin can also have more than one name. The name that people use for their ow
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support, and is related to the content, the [fonts](../../programming-terms/fonts/font.md) and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code. It matters because your team may have to choose how each word is spelled. If every writer chooses their own spelling, people can see the same word spelled in two ways.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support (the work that lets people use a product in their own language, or in another language they know), and is related to the content, the [fonts](../../programming-terms/fonts/font.md) that have to show its spelling, and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code, the short codes that say which language a text is in. It matters because your team may have to choose how each word is spelled. If every writer chooses their own spelling, people can see the same word spelled in two ways.
 
 So before you write a button in a pidgin, choose a spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
 
@@ -100,8 +100,8 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 <summary>To understand who speaks it: is it a first or a second language for them? (3)</summary>
 
 * [Glottolog](glottolog.md): a catalogue of languages. It lists Nigerian Pidgin and Tok Pisin with the languages that people have as a first language, and not in its group for pidgins, so the word "Pidgin" in a name does not tell you how a language is used today
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. Nigerian Pidgin and Tok Pisin have them, although many linguists say that a pidgin does not
-* [L2 speakers](l2-speakers.md): the people who learned a language after their first. At first, everybody who uses a pidgin is one of them
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. Nigerian Pidgin and Tok Pisin have them, although many linguists say that a pidgin does not
+* [L2 speakers (second language)](l2-speakers.md): the people who learned a language after their first. At first, everybody who uses a pidgin is one of them
 
 </details>
 
@@ -135,7 +135,7 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 <summary>Backlinks: 5 pages that link to Pidgin</summary>
 
-**Language & linguistic terms (5):** [Creole](creole.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Sign language](sign-language.md)
+**Language & linguistic terms (5):** [Creole](creole.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Lexifier](lexifier.md) · [Sign language](sign-language.md)
 
 </details>
 

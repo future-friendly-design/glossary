@@ -108,7 +108,7 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 <summary>Backlinks: 3 pages that link to Exonym</summary>
 
-**Language & linguistic terms (3):** [Autonym](autonym.md) · [L1 speakers](l1-speakers.md) · [Language](language.md)
+**Language & linguistic terms (3):** [Autonym](autonym.md) · [L1 speakers (first language)](l1-speakers.md) · [Language](language.md)
 
 </details>
 
