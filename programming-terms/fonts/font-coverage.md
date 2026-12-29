@@ -108,7 +108,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 * [Autonym](../../language-terms/linguistics/autonym.md): the name of a language in that language. A language picker can show many scripts in one small menu, so check every name in it
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Coverage is counted in characters, so list the ones people can type as well as the ones in your design
-* [CLDR](../internationalization-and-localization/cldr.md): a free collection of data about languages. When a checker does not have your language, compare the font with two lists there, "Main Letters" and "Others: auxiliary"
+* [CLDR](../internationalization-and-localization/cldr.md): a free collection of data about languages. When a checker does not have your language, start from two lists there, "Main Letters" and "Others: auxiliary". They are not complete, so look for capitals, digits, punctuation and the characters in people's names too
 * [Component](../../design-terms/component.md): a form field or a profile card shows text that people typed. Look at those first, because your team did not write that text
 * [Language](../../language-terms/linguistics/language.md): make the list for each language. "Supports Latin" does not tell you whether the font covers Vietnamese
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. List every script your product has to show, and then choose a font for each one
