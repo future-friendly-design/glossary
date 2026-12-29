@@ -48,7 +48,7 @@ In [typography](../../terms/typography.md), letter spacing is another name for [
 
 It is the name of the setting in Figma<sup>2</sup> and in [CSS](../../programming-terms/css.md), the code that styles web pages.<sup>3</sup> Some typographers use it as well. Butterick's Practical Typography, a style guide, writes it as one word, "letterspacing", and gives tracking as another name for it.<sup>4</sup>
 
-This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the [scripts](../../language-terms/writing-systems-and-scripts/script.md) in which added space can break the words. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This page is about the numbers, because the two names often come with different units:
+This glossary uses tracking as the main entry. See [Tracking](tracking.md) for when to add space, and for the [scripts](../../language-terms/writing-systems-and-scripts/script.md) in which added space can break the words. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This page is about the numbers, because the names tracking and letter spacing often come with different units:
 
 | Where you meet it | How the same value is written |
 | --- | --- |
@@ -56,7 +56,7 @@ This glossary uses tracking as the main entry. See [Tracking](tracking.md) for w
 | `letter-spacing` in CSS, counted in em, which is equal to the font size<sup>6</sup> | `0.05em` |
 | Letter spacing in Figma, as a percentage<sup>7</sup> of the font size<sup>8</sup> | `5%` |
 
-A brand guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>9</sup> So 50 becomes `0.05em`. On text of `1rem` (16px) that is 0.8 pixels, and on text of `2rem` (32px) it is 1.6 pixels. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. In most scripts, a positive value moves the [characters](../../programming-terms/text-in-software/character.md) apart, and a negative value moves them closer together.<sup>10</sup> In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters connect, and Chrome and Firefox added no space in our test of eleven [fonts](../../programming-terms/fonts/font.md), and took none away.<sup>11</sup> Zero adds nothing.<sup>12</sup>
+A [brand](../design-tokens/brand.md) guideline may give only the number, such as "tracking 50". To turn it into em, divide it by 1000.<sup>9</sup> So 50 becomes `0.05em`. On text of `1rem` (16px) that is 0.8 pixels, and on text of `2rem` (32px) it is 1.6 pixels. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. In most scripts, a positive value moves the [characters](../../programming-terms/text-in-software/character.md) apart, and a negative value moves them closer together.<sup>10</sup> In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters connect, and Chrome and Firefox added no space in our test of eleven [fonts](../../programming-terms/fonts/font.md), and took none away.<sup>11</sup> Zero adds nothing.<sup>12</sup>
 
 A value in pixels does not follow the font size. `1px` is a lot on small text and almost nothing on a large heading. This matters for a [Figma variable](../figma-variable.md), a named value that you can use again: Figma reads a number variable on letter spacing as pixels, and not as a percentage.<sup>13</sup> So check how each tool reads a [design token](../design-token.md) for letter spacing before you rely on it. In Figma, type the percentage into the [text style](../design-systems/text-style.md) instead.
 
@@ -90,8 +90,9 @@ A value in pixels does not follow the font size. `1px` is a lot on small text an
 
 <details>
 
-<summary>To save the value: what does each tool do with the number? (5)</summary>
+<summary>To save the value: what does each tool do with the number? (6)</summary>
 
+* [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give only a number, such as "tracking 50", so turn it into em or a percentage before you save it
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em`, because a value in pixels stays the same when the text gets larger
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
 * [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size

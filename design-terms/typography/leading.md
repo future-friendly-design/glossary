@@ -51,7 +51,7 @@ The same spelling has another meaning in [components](../component.md), where it
 
 If we zoom out to look at a [design system](../design-system.md), leading is part of typography, and is related to [line height](line-height.md) and to [handoff](../design-systems/handoff.md), when a design goes to the people who build it. It matters because people use this one word for two measurements, so the same number can give two different line heights. So your team has to decide which of the two a number means, and save it under one name, line height. Then the text on the website has the same space between its lines as in the design.
 
-A brand guideline may say "16 point type with 24 point leading". For a print designer today, that is usually the whole step, from one baseline to the next. Say the [font](../../programming-terms/fonts/font.md) sets aside 19 points for its symbols. Somebody who reads the 24 as extra space in the CSS meaning adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
+A [brand](../design-tokens/brand.md) guideline may say "16 point type with 24 point leading". For a print designer today, that is usually the whole step, from one baseline to the next. Say the [font](../../programming-terms/fonts/font.md) sets aside 19 points for its symbols. Somebody who reads the 24 as extra space in the CSS meaning adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
 
 So when a number arrives with the word leading, first ask which of the two measurements it is. If it is only the extra space, ask what it is added to. In print, that is the type size, so 16 point type with 4 points of extra space has a line height of 20 points.<sup>9</sup> In the CSS meaning, that is the height that the font sets aside at that text size, which is its [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) together. Save the result as line height. Check the value again when you add a [language](../../language-terms/linguistics/language.md) or change the [typeface](../../programming-terms/fonts/typeface.md).
 
@@ -76,10 +76,11 @@ Now suppose the font sets aside 19px for its symbols. In the first meaning of th
 
 <details>
 
-<summary>To hand over a number: is it the whole step between lines, or only the extra space? (7)</summary>
+<summary>To hand over a number: is it the whole step between lines, or only the extra space? (8)</summary>
 
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the height that a font sets aside for its symbols. In the CSS meaning, leading is what is left of the line height after that height is taken away
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. In print, leading is usually the distance from one baseline to the next
+* [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give a leading in points, so ask which of the two measurements the number is
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese typesetting, the step between lines is usually measured from the centre of the frames around the characters, not from a baseline
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. If the number is leading in the CSS meaning, add the height that the font sets aside to get the line height
 * [Handoff](../design-systems/handoff.md): when a design goes to the people who build it. Write line height beside the number, and not leading
