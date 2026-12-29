@@ -17,7 +17,7 @@ related:
   - ligature
 child_of: opentype
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -78,8 +78,9 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 ### In practice
 
 * **Reach for the plain-named setting first.** The CSS rules ask authors to use the `font-variant` properties wherever they can and to keep `font-feature-settings` for special cases.<sup>23</sup> There is a practical reason as well. Each time you change one raw tag, you have to write out the whole list of tags again, so a feature set somewhere else is easy to drop without noticing.<sup>24</sup>
-* **Check the feature in every font, not only the [brand](../../design-terms/design-tokens/brand.md) font.** A [design token](../../design-terms/design-token.md) is a named design decision that tools and code share. A token for tabular figures works in the font it was tested with. In a [fallback font](fallback-font.md), the font that steps in for another script, it may do nothing, and nothing warns you. Test the tables and prices in each language you ship.
+* **Check the feature in every font, not only the [brand](../../design-terms/design-tokens/brand.md) font.** A [design token](../../design-terms/design-token.md) is a named design decision that tools and code share. A token for tabular figures works in the font it was tested with. In a [fallback font](fallback-font.md), the font that software uses when your main font is not available or has no shape for a character, the token may do nothing, and nothing warns you. Test the tables and prices in each language you ship.
 * **Know which scripts a feature is for.** Small caps exist for scripts that have capital and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md).<sup>25</sup> Arabic has no capital letters,<sup>26</sup> and neither does Devanagari,<sup>27</sup> so a "small caps" label style has nothing to work with there. Turn it off for those scripts. With the CSS value `all-small-caps`, Chrome 159 made Arabic and Hindi words smaller in our test, and Firefox 162 did not.<sup>28</sup> Then give such a style a second treatment for those scripts, and decide it on purpose.
+* **Look at the normal shapes before you turn a set on.** In some fonts, a stylistic set makes the capital I and the lowercase l look alike.<sup>29</sup> The page on [legibility](../../design-terms/typography/legibility.md) explains what to check.
 
 ***
 
@@ -95,10 +96,11 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 
 <details>
 
-<summary>To use a feature in a design: which does what? (4)</summary>
+<summary>To use a feature in a design: which does what? (5)</summary>
 
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. `tnum` makes every digit the same width, so prices line up in a column
 * [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. The feature `kern` is usually on, but a browser may turn it off for small text
+* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. A stylistic set can make the I and the l different in one font, and alike in another, so look at them first
 * [Ligature](ligature.md): one glyph that stands for two or more characters. `liga` is for the standard ones, such as "fi", and you can switch it off
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters. `smcp` changes the lowercase letters, and capitals stay as they are
 
@@ -126,7 +128,7 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 * [Brand](../../design-terms/design-tokens/brand.md): a feature can work in the brand's font and be missing from the font for another script, so test both
 * [CSS](../css.md): the code that styles web pages. A new list of raw tags, such as `"tnum"`, replaces the old list, so a feature in the old one can be lost
 * [Design token](../../design-terms/design-token.md): a design decision with a name. A token can ask for a feature, and nothing warns you when the font does not have it
-* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It has features of its own, so digits may not line up there
+* [Fallback font](fallback-font.md): the font software uses when the main one is not available or has no shape for a character. It has features of its own, so digits may not line up there
 * [Font](font.md): the file that holds the shapes and the features. When the font does not have a feature, Figma shows its switch in grey
 * [Language](../../language-terms/linguistics/language.md): each language may be shown in another font, with another list of features. So test the tables and prices in each language
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that decides when to follow a feature. A tool that skips features can break Arabic text, even with a good font
@@ -198,3 +200,4 @@ Treating every feature as a style choice. A guideline that says "OpenType featur
 26. "Arabic has no case distinction" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
 27. "There is no case distinction" - Hindi orthography notes (Devanagari), Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
 28. Our own test, December 2026, on a Mac. The Arabic word أخبار was 182.5px wide at a font size of 100px in Noto Sans Arabic. With `font-variant-caps: all-small-caps` it was 127.8px wide in Chrome 159 and still 182.5px in Firefox 162. The Hindi word समाचार in Noto Sans Devanagari shrank in the same way. A word in Hebrew, Thai, Chinese and Japanese gave the same result. With `font-synthesis-small-caps: none`, or with `small-caps` as the value, all the words kept their size
+29. Our own test, December 2026: the full files of 19 fonts from the [Google Fonts repository](https://github.com/google/fonts), in Chrome 159 and Firefox 162 on a Mac. In Noto Sans, Nunito Sans, Public Sans, Raleway and Work Sans, the normal I and l were different, and a stylistic set made them alike, such as `"ss05"` in Raleway

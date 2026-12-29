@@ -16,7 +16,7 @@ related:
   - lexifier
   - l2-speakers
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -58,7 +58,7 @@ So before your team writes the text of your product in a pidgin, such as the lab
 
 In 2017, the BBC started a [news service in Pidgin](https://www.bbc.com/pidgin) for West and Central Africa. The BBC's own report said that the language had no standardized written form.<sup>21</sup> If the pidgin that you add has no standard spelling either, write down each spelling that you choose, such as `thing` or `tin`. But the search in your product should also find the other spellings, because people may type them.
 
-Your spelling also tells you what the font needs. If your spelling uses ẹ́ or ọ́, check that both [marks](../writing-systems-and-scripts/mark.md) on the letter, the dot and the accent, show in your font. This is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md). If the font does not have the shapes for one of these letters and its marks, that letter may appear in another font,<sup>22</sup> and stand out from the rest of the word. Then ask people who read the pidgin whether real words look right, because a mark can sit in the wrong place.
+Your spelling also tells you what the font needs. If your spelling uses ẹ́ or ọ́, check that both [marks](../writing-systems-and-scripts/mark.md) on the letter, the dot and the accent, show in your font. This is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md). If the font does not have the shapes for one of these letters and its marks, that letter may appear in [another font](../../programming-terms/fonts/fallback-font.md),<sup>22</sup> and stand out from the rest of the word. Then ask people who read the pidgin whether real words look right, because a mark can sit in the wrong place.
 
 You also need a name for the language picker, the [component](../../design-terms/component.md) where people choose their language. Nigerian Pidgin has several names. The name in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, is `Naijíriá Píjin`.<sup>23</sup> Ask speakers which name to show.
 
@@ -120,9 +120,10 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 
 <details>
 
-<summary>To write and show the text: which spelling will you use, and does the font have shapes for the symbols and marks? (6)</summary>
+<summary>To write and show the text: which spelling will you use, and does the font have shapes for the symbols and marks? (7)</summary>
 
 * [Diacritic](../writing-systems-and-scripts/diacritic.md): a small mark added to a symbol. The dot and the accent in ẹ́ are two of them, so check that the font shows both
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): a font that software uses when your main font is not available, or has no shape for a character. Choose one that has the letters and marks of Nigerian Pidgin, such as ẹ́, because a font that the device picks can look different from your main font
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Test it with real words, because Nigerian Pidgin can be written with a dot below and an accent above some letters
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. For Nigerian Pidgin, check ẹ́ and ọ́, which a font made for English may not have
 * [Latin script](../writing-systems-and-scripts/latin-script.md): the script of Nigerian Pidgin, and of English. A font made for English may still lack ẹ́ and ọ́, so check both

@@ -22,7 +22,7 @@ related:
   - breakpoint
 child_of: style
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -127,12 +127,13 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>To fill in a text style: what does a text style hold? (4)</summary>
+<summary>To fill in a text style: what does a text style hold? (5)</summary>
 
 * [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between the characters in a text. In Figma, a percentage goes into the style itself, because a number variable is read as pixels
 * [Line height](../typography/line-height.md): how much space each line takes up. It is saved with the size, because the two only look right together
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): instructions built into a font, some of them optional. In Figma, a text style can save which of the optional ones are on, and a font that does not have one cannot show it
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. It is one of the settings, and it can come from a variable
+* [Vertical trim](../typography/vertical-trim.md): the setting that removes the extra space above and below the text in a text box. In Figma, a text style can hold it. A button with that style can then get shorter, so look at its padding again
 
 </details>
 
