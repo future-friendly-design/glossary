@@ -31,7 +31,7 @@ tags:
 
 ## Definition
 
-A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. Unicode is the standard that aims to give every character one. The code point is how the character (unit of text) is identified in computer programming. For example, the code point for the character `á` is 225.<sup>1</sup> Developers write that same number as `U+00E1`, as explained below.
+A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. Unicode is the standard that aims to give every character a number. The code point is how the character (unit of text) is identified in computer programming. For example, the code point for the character `á` is 225.<sup>1</sup> Developers write that number as `U+00E1`, as explained below.
 
 The code point is what makes text portable: the same number identifies the same character in every system that follows the [Unicode Standard](unicode-standard.md). It also tells apart two characters that look alike. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letter `a` is `U+0061`, and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letter `а` is `U+0430`.<sup>2</sup> One code point can also look different: [fonts](../fonts/font.md) for Chinese and for Japanese can draw the same [Han character](../../language-terms/writing-systems-and-scripts/han-characters.md) in different ways.<sup>3</sup>
 
@@ -70,7 +70,7 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 * [Character](character.md): the unit of text that the number stands for. Give a developer the numbers of the stored text as well as a picture, because two characters can look the same
 * [Character encoding](character-encoding.md): the way the number is written into a file. If software reads the file with another encoding, it gets other numbers, and a reader sees odd characters
 * [Fallback font](../fonts/fallback-font.md): the font that software uses when yours has no shape for a character. A font can have a quotation mark and not the ʻokina, so check which font shows it
-* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The number can be right and a box can still appear, because the font has no shape for the character
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The number can be right and a box can still appear, because no available font has a shape for the character
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. The number does not say how the character looks, so the same number can look different in two fonts
 
 </details>

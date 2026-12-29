@@ -70,7 +70,7 @@ Other limits can still stop a name. On a web page, a text field can have one of 
 
 **Also called:**
 
-* Abstract character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#abstract_character), where it means a unit of information and not a shape
+* Abstract character: a name in the [Unicode glossary](https://www.unicode.org/glossary/#abstract_character), where it means a unit of information
 
 ### Related terms and mentions
 

@@ -39,7 +39,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Unicode and its numbers
 
-Unicode is the shared list that aims to give every character a number of its own, so that the same number means the same character in every system that uses it. The terms below are the character itself, its number, the large slices that the numbers are divided into, and the document that defines all of this. A surrogate pair is how one encoding, UTF-16, stores the highest numbers.
+Unicode is the standard that aims to give every character a number of its own, so that the same number means the same character in every system that uses it. The terms below are the character itself, its number, the large slices that the numbers are divided into, and the document that defines all of this. A surrogate pair is how one encoding, UTF-16, stores the highest numbers.
 
 [**Character**](character.md)
 
