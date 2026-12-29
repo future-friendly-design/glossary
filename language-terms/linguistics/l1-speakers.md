@@ -68,7 +68,9 @@ Speaker numbers do not all count the same people. Statistics Canada publishes on
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), testing with L1 speakers (people who learned a language first) is part of checking that a language works in your product, and is related to the [fonts](../../programming-terms/fonts/font.md), the [components](../../design-terms/component.md) and the words in them. It matters because L1 speakers who read the language can see what somebody who does not read it may miss: a [mark](../writing-systems-and-scripts/mark.md), such as an accent, in the wrong place, a line that breaks where it should not, or a label that nobody would say. So your team has to decide who tests each language on the finished screen. Look for people who learned the language first and also read it.
 
-Take [Thai](../writing-systems-and-scripts/thai-script.md), which is written without spaces between words. Software can use a dictionary to find where a word ends,<sup>10</sup> and a line may still break in the wrong place. Somebody who does not read Thai may see nothing wrong. An L1 speaker who reads Thai can show you the word that was cut in two.
+Supporting more than one language is not only about translating the words. It is also about testing the translated content with people who read the language, to make sure that it still makes sense.<sup>10</sup> This matters even more when the text was translated automatically, because every word can be correct and the message can still be wrong.<sup>11</sup> The page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place, has a real example in Spanish.
+
+Take [Thai](../writing-systems-and-scripts/thai-script.md), which is written without spaces between words. Software can use a dictionary to find where a word ends,<sup>12</sup> and a line may still break in the wrong place. Somebody who does not read Thai may see nothing wrong. An L1 speaker who reads Thai can show you the word that was cut in two.
 
 Show people whole words in real components, and ask about three things:
 
@@ -78,7 +80,7 @@ Show people whole words in real components, and ask about three things:
 
 When the problem is in a shared component, fix it there, so that every product can get the fix. When it is in the font, you may need to choose another font. To see what else a written language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
-If the language is a sign language and your product has signed videos, ask deaf people who grew up with it to work on them with you and to check the signing.<sup>11</sup> If the language is not written and your product has audio in it, ask L1 speakers to listen to it.
+If the language is a sign language and your product has signed videos, ask deaf people who grew up with it to work on them with you and to check the signing.<sup>13</sup> If the language is not written and your product has audio in it, ask L1 speakers to listen to it.
 
 Some people have two first languages. If a form asks for a first language, as a census does, let people give more than one, and show the [names of the languages](exonym.md) in the language of the page.
 
@@ -111,12 +113,13 @@ Assuming that people want to read their first language. If a product sets its la
 
 <details>
 
-<summary>To test a language with people who know it: is it right on the finished screen? (7)</summary>
+<summary>To test a language with people who know it: is it right on the finished screen? (8)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Test it with real words in the language, because a line can break in the wrong place
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. A fault in its font or its labels reaches every product that uses it, so test before you publish
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. It can have every shape and still show a word wrongly, so ask somebody who reads the language to look at real words
 * [L2 speakers (second language)](l2-speakers.md): the people who learned a language after their first. Test with them too, because they can show you which words are hard to understand
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. An automatic translation can have correct words and a wrong message, so ask L1 speakers who read the language what each label tells them
 * [Mark](../writing-systems-and-scripts/mark.md): a symbol that is added to another symbol, such as an accent. It can sit in the wrong place, so ask people to look at whole words and not at single symbols
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. It can be somebody's first language, so ask deaf people who grew up with it to check a signed video
 * [Thai script](../writing-systems-and-scripts/thai-script.md): written without spaces between words, so a line can break inside a word. Ask somebody who reads Thai to check the lines
@@ -153,9 +156,11 @@ Assuming that people want to read their first language. If a product sets its la
 
 <details>
 
-<summary>Backlinks: 8 pages that link to L1 speakers (first language)</summary>
+<summary>Backlinks: 9 pages that link to L1 speakers (first language)</summary>
 
 **Language & linguistic terms (8):** [Creole](creole.md) · [Endangered language](endangered-language.md) · [Ethnologue](ethnologue.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Pidgin](pidgin.md) · [Sign language](sign-language.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+
+**Internationalization & localization terms (1):** [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
 
 </details>
 
@@ -175,5 +180,7 @@ Assuming that people want to read their first language. If a product sets its la
 7. "Mother tongue refers to the first language learned in childhood that is still understood. Knowledge of a language refers to whether a person reported they could conduct a conversation in the language" - Indigenous language families in Canada: New reports from the 2021 Census of Population, The Daily, Statistics Canada, March 31, 2025 [https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm](https://www150.statcan.gc.ca/n1/daily-quotidien/250331/dq250331a-eng.htm)
 8. "broken down into first and second language users when the data are available" - Methodology, Ethnologue, SIL Global, read December 28, 2026 [https://www.ethnologue.com/methodology/](https://www.ethnologue.com/methodology/)
 9. "has more second-language speakers than native ones" - The story of how Kiswahili became Africa’s most spoken language, John M. Mugane, The Conversation, February 2022 [https://theconversation.com/the-story-of-how-swahili-became-africas-most-spoken-language-177259](https://theconversation.com/the-story-of-how-swahili-became-africas-most-spoken-language-177259)
-10. "using dictionaries of words for languages that do not use spaces, such as Thai" - Unicode Standard Annex #14: Unicode Line Breaking Algorithm [https://www.unicode.org/reports/tr14/](https://www.unicode.org/reports/tr14/)
-11. "it is important for sign language work to be done with leadership of deaf native sign language users" - WFD and WASLI Statement on Use of Signing Avatars, 2018 [https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf](https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf)
+10. "Linguistic validation should be performed by native speakers of the language" - How to perform localization testing, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing](https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing)
+11. "Of all major adequacy errors, 30% were fully comprehensible, thus fully misleading the reader to accept the incorrect information" (an adequacy error is a wrong meaning; the study tested English reviews translated into Croatian and Serbian) - Relations between comprehensibility and adequacy errors in machine translation output, Maja Popović, CoNLL 2020 [https://aclanthology.org/2020.conll-1.19.pdf](https://aclanthology.org/2020.conll-1.19.pdf)
+12. "using dictionaries of words for languages that do not use spaces, such as Thai" - Unicode Standard Annex #14: Unicode Line Breaking Algorithm [https://www.unicode.org/reports/tr14/](https://www.unicode.org/reports/tr14/)
+13. "it is important for sign language work to be done with leadership of deaf native sign language users" - WFD and WASLI Statement on Use of Signing Avatars, 2018 [https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf](https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf)

@@ -69,7 +69,7 @@ Supporting several languages is not as simple as choosing a new [typeface](../..
 | The language picker | Serbian can appear twice, once for Cyrillic and once for Latin.<sup>11</sup> | [Autonym](autonym.md), [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) |
 | Sound and video | In place of text, a [sign language](sign-language.md) may need video, and a spoken language that is not usually written may need audio or video. | [Accessibility](../../design-terms/design-systems/accessibility.md) |
 
-The work that prepares a product for all of this is called [internationalization](../../programming-terms/internationalization-and-localization/internationalization.md), and that page explains how to do it. To see what one language needs, follow the steps in [Trace a language's requirements](#trace-a-languages-requirements).
+The work that prepares a product for all of this is called [internationalization](../../programming-terms/internationalization-and-localization/internationalization.md), and that page explains how to do it. When the words are translated, test them with people who read the language, because every word can be correct and the message can still be wrong, as the page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) shows. To see what one language needs, follow the steps in [Trace a language's requirements](#trace-a-languages-requirements).
 
 #### One language, several regions
 
@@ -306,7 +306,7 @@ Some languages are the example on another page:
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Say in the code which language each page is in, because WCAG 2.2, the web accessibility standard, requires it at Level A
 * [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md): the design and development work that lets a product hold other languages. Do it before the second language is asked for, because reworking a finished product is harder and slower
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when somebody presses a key. For most of the world's languages, keyboards are missing or do not meet people's needs. Ask the people who write the language how they type, and test every text field that way
-* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to one language and place, once it is ready for that. It is more than translation, because dates, sorting, pictures and money can change too
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to one language and place, once it is ready for that. It is more than translation, because dates, sorting, pictures and money can change too, and people who read the language have to test the result
 * [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md): a test that swaps your text for a fake translation. It helps you find labels that may be cut off, but it does not show whether text in a real script fits or looks right
 
 </details>
