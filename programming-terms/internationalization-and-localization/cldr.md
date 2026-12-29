@@ -34,7 +34,7 @@ The letters stand for Common Locale Data Repository in the project's specificati
 
 CLDR sits beside [Unicode](../text-in-software/unicode.md), the standard that gives every [character](../text-in-software/character.md) a number. Unicode covers the characters themselves, and CLDR covers the languages that use them and how each language differs from one place to another.<sup>5</sup>
 
-For many languages, CLDR also lists the characters that the language uses: the main ones, others that are used less often, digits and punctuation. The lists are at the top of the page for each language. In [the charts of CLDR](https://www.unicode.org/cldr/charts/49/summary/root.html), choose the language first, because the link opens "Root", which is not a language. A team can start from the lists to choose what stays in a smaller copy of a font file, which is called [font subsetting](../fonts/font-subsetting.md). The lists are not complete.<sup>6</sup> The page on font subsetting says what to add, and what to do for Chinese and Japanese.
+For many languages, CLDR also lists the characters that the language uses: the main ones, others that are used less often, digits and punctuation. The lists are at the top of the page for each language. In [the charts of CLDR](https://www.unicode.org/cldr/charts/49/summary/root.html), choose the language first, because the link opens "Root", which is not a language. A team can use the lists to choose what stays in a smaller copy of a font file, which is called [font subsetting](../fonts/font-subsetting.md). The lists are not complete.<sup>6</sup> The page on font subsetting says what to add, and what to do for Chinese and Japanese.
 
 ### Why it matters in design systems
 
