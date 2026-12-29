@@ -110,7 +110,7 @@ A new language can show that the two numbers do not leave enough room for its ma
 
 <summary>To name what you measure: is it the whole font or one glyph? (7)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of one glyph that rises above the short letters, such as the top of an h. The ascent is about the whole font
+* [Ascender](../../design-terms/typography/ascender.md): the part of one glyph that reaches higher than short symbols such as x, for example the top of an h. The ascent is about the whole font
 * [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. The ascent is measured up from it, and the descent down
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean. In fonts made for vertical and horizontal text, one pair of numbers normally marks the box each glyph is designed in, not how far the symbols reach
 * [Descender](../../design-terms/typography/descender.md): the part of one glyph that drops below the baseline, such as the tail of a p. The descent is about the whole font

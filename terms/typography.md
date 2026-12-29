@@ -38,7 +38,7 @@ Typography works with type, which is a set of ready-made shapes that can be used
 
 The other terms in this section are the pieces of typography, and what it aims for:
 
-* **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line that heights are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. A [glyph](../programming-terms/fonts/glyph.md) is the shape a font holds for a [character](../programming-terms/text-in-software/character.md). An [ascender](../design-terms/typography/ascender.md) is the part of a glyph that rises above the x-height, and a [descender](../design-terms/typography/descender.md) is the part that drops below the baseline.
+* **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line that heights are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. A [glyph](../programming-terms/fonts/glyph.md) is the shape a font holds for a [character](../programming-terms/text-in-software/character.md). An [ascender](../design-terms/typography/ascender.md) is the part of a glyph that reaches higher than short symbols such as x, and a [descender](../design-terms/typography/descender.md) is the part that drops below the baseline.
 * **The space between characters.** [Kerning](../design-terms/typography/kerning.md) adjusts the space between specific glyphs, the shapes in a font, usually one pair. [Tracking](../design-terms/typography/tracking.md) adjusts the space between all the characters of a piece of text by the same amount. [Letter spacing](../design-terms/typography/letter-spacing.md) is another name for it, used in Figma and in [CSS](../programming-terms/css.md), the code that styles web pages.
 * **The space between lines, and how long a line runs.** [Line height](../design-terms/typography/line-height.md) is how much space each line takes up, including the text. [Leading](../design-terms/typography/leading.md) is an older word for it. [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below the text in a text box. [Measure](../design-terms/typography/measure.md) is the length of a line.
 * **What all of it is for.** [Legibility](../design-terms/typography/legibility.md) is whether a reader can see and recognise characters, and tell one from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
@@ -132,7 +132,7 @@ Two languages that share a script can need different values too. A line height t
 
 <summary>To measure type: which line or height does somebody mean? (6)</summary>
 
-* [Ascender](../design-terms/typography/ascender.md): the part of a glyph that rises above the short letters, such as the top of a b
+* [Ascender](../design-terms/typography/ascender.md): the part of a glyph that reaches higher than short symbols such as x, for example the top of a b
 * [Baseline](../design-terms/typography/baseline.md): the line that the other heights are measured from
 * [Cap height](../design-terms/typography/cap-height.md): the height of the capital letters. A team can line up an icon with it
 * [Descender](../design-terms/typography/descender.md): the part of a glyph that drops below the baseline, such as the tail of a p

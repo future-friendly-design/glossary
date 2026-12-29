@@ -127,7 +127,7 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <summary>To measure type: what is measured from the baseline? (8)</summary>
 
-* [Ascender](ascender.md): the part of a glyph that rises above the short lowercase letters. How far it reaches is measured from the baseline
+* [Ascender](ascender.md): the part of a glyph that reaches higher than short symbols such as x. How far it reaches is measured from the baseline
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two measurements in a font. They say how much room to leave above and below the baseline
 * [Cap height](cap-height.md): the distance from the baseline to the top of flat capital letters, such as H
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a g
