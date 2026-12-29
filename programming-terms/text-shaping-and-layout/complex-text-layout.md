@@ -22,7 +22,7 @@ related:
   - matra
 child_of: text-shaping
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,8 +52,8 @@ Many scripts do not work this way, because what appears on screen depends on the
 
 | What happens                                                                                                    | Example                                                                                  | Glossary term                                                            |
 | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| Letters take a joined form                                                                                      | The Arabic letters kāf ك, tāʾ ت and bāʾ ب appear as كتب<sup>5</sup>                      | [Joining](../../language-terms/writing-systems-and-scripts/joining.md)   |
-| Two letters become one shape                                                                                    | The Arabic letters lam (ل) and alef (ا) appear as لا<sup>6</sup>                         | [Ligature](../fonts/ligature.md)                                         |
+| Letters take a joined form                                                                                      | The Arabic letters kāf ك, tāʾ ت and bāʾ ب appear as كتب in a word<sup>5</sup>            | [Joining](../../language-terms/writing-systems-and-scripts/joining.md)   |
+| Two letters become one shape                                                                                    | The Arabic letters lam (ل) and alef (ا) appear as لا when written together<sup>6</sup>   | [Ligature](../fonts/ligature.md)                                         |
 | Consonants merge                                                                                                | The Devanagari consonants क and ष, with no vowel between them, appear as क्ष<sup>7</sup> | [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) |
 | A [mark](../../language-terms/writing-systems-and-scripts/mark.md) stored after its consonant appears before it | In the Devanagari कि, the vowel mark is stored after क and shown to its left<sup>8</sup> | [Reordering](reordering.md)                                              |
 
