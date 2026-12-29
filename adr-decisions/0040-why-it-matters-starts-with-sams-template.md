@@ -1,7 +1,7 @@
 # 0040. "Why it matters" starts with Sam's template, in her words
 
 **Status:** Accepted, with the parts under "What Claude proposed" and "Added 2026-12-28" still proposed
-**Last updated:** 2026-12-28
+**Last updated:** 2026-12-29
 
 > Revision note (2026-12-28): the end of the template below has changed, and Sam's own words in it have not.
 > The opening now says what the team decides; the current words are in `every-page.md`, and the reason is in "Added 2026-12-28" under Implementation notes.

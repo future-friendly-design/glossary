@@ -1,7 +1,7 @@
 # 0028. Our own approach has its own section, apart from the definition
 
 **Status:** Accepted
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-29
 
 ### What we learned:
 Design teams name and organize things in different ways, and the first versions of the naming entries showed only one way: Sam Gordashko's.
@@ -14,6 +14,9 @@ The alternative was one voice through the whole entry, which reads well but hide
 
 On 2026-12-26 it reached the language and linguistics entries, where she has a way of her own to share.
 Reading the advice on Dialect, she said: "That last part is really back to the future friendly approach to ----- the pro tips to consider based on my experience."
+
+On 2026-12-29 she said the same for typography, where only Line height had the section: "We can add a section in the template for the Future friendlly approach to TOPICNAME and you can share some of my skill pro tips/rules of thumb. But that could be a pass across all the typography related terms done separately by an agent after we get the terms sorted."
+So other typography pages can get it in a later pass.
 
 ### Why it matters:
 A reader whose team works another way can still trust the definition.
@@ -33,4 +36,4 @@ Each section has to make sense to someone who reads only that section, and shoul
 Claude tests this by giving a small AI model one section and asking it to explain why the term matters.
 
 ### Documented in:
-`maintainer-docs/entry-templates/own-subject.md` and `maintainer-docs/entry-templates/linguistics-term.md` (moved from `CONTRIBUTING.md` on 2026-12-26, [0035](0035-one-folder-holds-the-entry-templates.md)); AGENTS.md (the table of page sections); the design token, design system and systems thinking entries, such as `design-terms/design-tokens/naming-convention.md`; `language-terms/linguistics/dialect.md`.
+`maintainer-docs/entry-templates/own-subject.md`, `maintainer-docs/entry-templates/linguistics-term.md` and `maintainer-docs/entry-templates/typography-term.md` (moved from `CONTRIBUTING.md` on 2026-12-26, [0035](0035-one-folder-holds-the-entry-templates.md)); AGENTS.md (the table of page sections); the design token, design system and systems thinking entries, such as `design-terms/design-tokens/naming-convention.md`; `language-terms/linguistics/dialect.md`.

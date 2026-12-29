@@ -101,7 +101,7 @@ On nearly every page the change starts in one of two places, and this is what ma
 | [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) | Font | Two numbers in the file > place the text in its line, even when nothing is drawn there |
 | [Kerning](../../design-terms/typography/kerning.md) | Typeface's design, carried in the font | Comes with the font and only works inside one font > nobody can set it with a token |
 | [Tracking](../../design-terms/typography/tracking.md) | Text setting | One value added everywhere > pulls apart what a script keeps together |
-| [Letter spacing](../../design-terms/typography/letter-spacing.md) | The space between the characters, and the name of the setting in tools | The team changes it for one text style > every label with that style changes |
+| [Letter spacing](../../design-terms/typography/letter-spacing.md) | The space between the characters, and the name of the setting in tools | One decision, three ways to write it: `50`, `0.05em` or `5%` > design and code differ when somebody copies the number |
 | [Line height](../../design-terms/typography/line-height.md) | Text setting | How much room each line gets |
 | [Leading](../../design-terms/typography/leading.md) | A word for a text setting | One word, two amounts > the design and the code differ |
 | [Vertical trim](../../design-terms/typography/vertical-trim.md) | Text setting | Cuts the box to the letters > now the font sets the height of the button |
