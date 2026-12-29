@@ -107,7 +107,7 @@ In your guidelines, write "script typeface" in full, and keep "script" for the s
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): some handwriting fonts, such as Pacifico, cover it as well as Latin. Check this for each font before you choose it
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi. A handwriting font made for Latin may have no shapes for it, and then the heading appears in another font
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese. Kai, a style with clear handwriting features, is common in official documents and textbooks
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. It holds in every typeface, so joined Arabic letters are no sign of a handwriting style
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): a script rule that connects letters, as in Arabic. It holds in print too, so joined Arabic letters are no sign of a handwriting style
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): printed Latin letters usually stand apart, so connected letters look like handwriting
 
 </details>

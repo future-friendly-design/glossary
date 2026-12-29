@@ -96,13 +96,13 @@ This glossary does not cover every script. Select a linked term to read more:
 <summary>To set it for a language: do the symbols stand apart? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most letters in a word connect. Set tracking to zero, because some software may pull them apart, even if your browser does not
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols hang from a line that breaks wherever space is added, so do not space out ordinary words
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols hang from a line that can break where space is added, so do not space out ordinary words
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): in Japanese text, the characters are normally placed with no extra space between them
 * [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): used beside Han characters in Japanese text. Extra space is kept for particular jobs, such as a short heading
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that connects symbols. Keep tracking at zero in a script with this rule, because space can break the joins
 * [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md): used for some of the words in Japanese text. Like the other Japanese characters, it is normally set with no extra space
 * [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md): its letters connect, so CSS gives it the same rule for tracking as Arabic
-* [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. It breaks wherever space is added
+* [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. It can break where space is added
 
 </details>
 
@@ -141,8 +141,8 @@ This glossary does not cover every script. Select a linked term to read more:
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Letters can start to look crowded in a thicker weight, so look at the tracking again when you change it
 * [Ligature](../../programming-terms/fonts/ligature.md): two or more letters drawn as one shape, such as the ffi in office. Tracking takes an optional one apart, so the word can look different
 * [Readability](readability.md): how comfortably a reader moves through a block of text. Lowercase text at reading sizes does not usually need tracking
-* [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. When its letters connect, tracking pulls them apart, so keep it at zero
-* [Small caps](small-caps.md): capitals in a smaller design. They need extra tracking, like words in capitals
+* [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. When its letters connect, tracking can pull them apart, so keep it at zero
+* [Small caps](small-caps.md): capitals in a smaller design. They usually need extra tracking, like words in capitals
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. The tracking that suited the old one may not suit a new one, so look at your small labels again
 
 </details>

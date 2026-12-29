@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Introduction](README.md)
+* [Origin story](origin-story.md)
 * [Contributing](CONTRIBUTING.md)
 * [Changelog](CHANGELOG.md)
 

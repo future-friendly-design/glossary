@@ -58,7 +58,7 @@ A dialect is a variety, or form, of a language that one group of people uses, su
 
 [**ISO 639**](iso-639.md)
 
-ISO 639 is an international standard of short codes for languages and groups of languages.
+ISO 639 is an international standard of short codes for languages and groups of languages, published by ISO, the International Organization for Standardization.
 
 [**Language family**](language-family.md)
 
@@ -106,7 +106,7 @@ Who speaks a language, and whether it is being passed on to the next generation.
 
 [**Endangered language**](endangered-language.md)
 
-An endangered language is a language at risk of falling out of use, as its community uses it in fewer places or passes it on to fewer children.
+An endangered language is a language at risk of falling out of use, as its community uses it in fewer parts of daily life or passes it on to fewer children.
 
 [**L1 speakers**](l1-speakers.md)
 
@@ -130,7 +130,7 @@ Ethnologue is a reference work, published by SIL Global, that catalogues the liv
 
 [**Glottolog**](glottolog.md)
 
-Glottolog is a free online catalogue of the world's languages, dialects and language families.
+Glottolog is a free online catalogue of the world's languages, dialects and language families, run by the Max Planck Institute for Evolutionary Anthropology, a research institute in Germany.
 
 [**SILICON**](silicon.md)
 
@@ -138,4 +138,4 @@ SILICON is an initiative at Stanford University that aims to make more languages
 
 [**UNESCO Atlas of the World's Languages in Danger**](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
-The UNESCO Atlas of the World's Languages in Danger is a reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk.
+The UNESCO Atlas of the World's Languages in Danger is an older reference work that lists endangered languages and languages it considers recently extinct, maps where they are or were spoken, and gives each one a level of risk.
