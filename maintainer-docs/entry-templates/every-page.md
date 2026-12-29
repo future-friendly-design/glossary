@@ -5,9 +5,19 @@ The template for each kind says which sections it has and in what order; [the li
 
 On the pages in Writing systems & scripts, the text above the `***` is Sam's own writing, and agents add only the part below it. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
 
+## Two principles for the whole page
+
+Sam asked on 2026-12-29 for both to be in the project guide. The words in quotation marks are hers, and the rest is Claude's proposal.
+
+- **Put the key information first:** "front loading the key information is actually a super helpful writing principle for technical documents I apply myself when I write manually."
+  - The page, each section and each paragraph start with what the reader needs most. "Why it matters in design systems" keeps [Sam's opening](#why-it-matters-in-design-systems), which places the term first.
+  - A Definition usually says what the thing is, then gives an example that shows it, and then the details. Sam said of one on Ascender that "it jumps around". See [Definition](#definition).
+- **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A text that Sam called "pretty cryptic" measured 7.8, so a low grade is not enough.
+
 ## Headings
 
 - `# Term` is the title of the page, and matches `term` in the frontmatter. GitBook takes the page title from it. There is only one.
+- **A title explains itself.** An abbreviation has its meaning beside it, in `term`, the heading and `SUMMARY.md`: "L1 speakers (first language)". The `slug` stays short (`l1-speakers`), and "L1 speakers" goes in `aliases`. Sam decided the two titles ("yes, change both titles"). The rest, and using it on other pages, is Claude's proposal.
 - `## Definition`, `## References` and `## Cited sources` are the only `##` headings.
 - Every other section is `###`.
 - A line with `***` comes after the last teaching section, and nowhere else. It separates the teaching from the [References](#references).
@@ -71,9 +81,12 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
 - **A page about a resource, a standard or an organization** says early who runs it, and links to the resource itself, as [ISO 639](../../language-terms/linguistics/iso-639.md) does. Here the first sentence can link who runs it. Two such pages were "missing the governing agency and a link to the actual resource" (Sam, 2026-12-28).
-- The next one to four sentences place the term among its neighbours, with links. When the term is a type, name the things of that type and show them.
-- Lead into the example with "For example".
-- **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". A typography term names its parent in the first sentence instead.
+- **The usual order** is what the thing is, an example, then the details (Claude's proposal, from Sam's principle above):
+  1. **What it is:** the first sentence, and straight after it only what the other points in this section ask for, such as the parent or who runs it, and a few words on a term that the reader has just met.
+  2. **An example that shows it,** led in with "For example" where that fits. Leave it out where the template for the kind of page keeps examples elsewhere, as [own-subject.md](own-subject.md) does. When the term is a type, name the things of that type and show them.
+  3. **The details:** in one to four sentences, the term among its neighbours, with links. Then the facts that a reader needs later, such as other scripts, exceptions, and a second meaning of the word last.
+- **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". When the parent is Typography, the first sentence names it instead.
+- **Two terms that people mix up: both pages say how they differ,** each from its own side, above the `***`. A reason under Related terms alone comes too late. Copy [Ascender](../../design-terms/typography/ascender.md) and [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md). These are the terms in `contrasts_with`. Sam, about those pages: "we mention ascender and decender on the ascent and decent page but not the other way around" (2026-12-29). Using it for every such pair is Claude's proposal.
 - It is neutral, and agrees with what the section's landing page says about the term.
 
 ## Why it matters in design systems
@@ -103,7 +116,7 @@ For example, for tracking (Claude's example; the page has its own words): "If we
 - **{topic}** is the term. Add "the" or "a" where English needs it, and explain the term in a few words if the reader may not know it.
 - **{its larger system}** is a part of a design system that a designer knows, such as typography, components, content, tokens or code. Name two when both are true, as on Baseline: "typography and text rendering ad two parts of a system map" (Sam). When the term is outside the design system, as a catalogue of languages is, say so in this blank. Explain a name that a beginner may not know: "language support (the work that lets people use a product in their own language)".
 - **{one to three others}** are the closest connections, each with a link. Name only parts that the opening then uses. The rest go in the case, in a table or in the related terms.
-- **The last two blanks** say why the term matters. A list of related parts does not: "I still don't know why it matters to a design system from this paragraph" (Sam). Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
+- **The last two blanks** say why the term matters. A list of related parts does not. Give something that a design system team decides or does, and not which language to add, which is the product team's choice (Claude's proposal, after Sam asked: "but why is it about what language to add in the DS? I'm confused."). To find the reason, first read the pages linked in and out of this one, and ask what they say together. Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
 
 ### Keep it true and simple
 
@@ -111,7 +124,6 @@ For example, for tracking (Claude's example; the page has its own words): "If we
 - **Check every "so" by itself,** and every "because", "decides" and "has to". Two facts can each have a source while the link between them has none.
   - A step that follows from the definition or from arithmetic needs no source: taller lines, so the button may need to grow.
   - If nothing supports a link, find another, and never invent one. Write "may" or "often" where the source does.
-- **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A text that Sam called "pretty cryptic" measured 7.8, so a low grade is not enough.
 - **Be specific,** with the words a team would search for. Sam changed "show the name" to "show the name of a language to a user".
 - **Keep the map off the page.** A [systems map](../systems-maps/README.md) is for checking the connections afterwards. Its words are not for readers.
 - **Use a table when the section gets long,** after the opening, as on [Line height](../../design-terms/typography/line-height.md).
@@ -273,8 +285,8 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: the opening of "Why it matters" says what the team decides (Claude's proposal, in record 0040). Others: records 0036 to 0041 |
+| Last changed | 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). 2026-12-28: a title explains itself (Claude's proposal, beyond L1 and L2). The reason in "Why it matters" is something a design system team decides or does (Claude's proposal, in record 0040). Others: records 0036 to 0041 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
-| To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides |
-| Open | "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |
+| To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
+| Open | Whether older titles that are only an abbreviation, such as CJK, get their meaning too. "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |

@@ -101,7 +101,7 @@ On nearly every page the change starts in one of two places, and this is what ma
 | [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) | Font | Two numbers in the file > place the text in its line, even when nothing is drawn there |
 | [Kerning](../../design-terms/typography/kerning.md) | Typeface's design, carried in the font | Comes with the font and only works inside one font > nobody can set it with a token |
 | [Tracking](../../design-terms/typography/tracking.md) | Text setting | One value added everywhere > pulls apart what a script keeps together |
-| [Letter spacing](../../design-terms/typography/letter-spacing.md) | Text setting, its name in tools | The same value is `50`, `0.05em` or `5%` |
+| [Letter spacing](../../design-terms/typography/letter-spacing.md) | The space between the characters, and the name of the setting in tools | One decision, three ways to write it: `50`, `0.05em` or `5%` > design and code differ when somebody copies the number |
 | [Line height](../../design-terms/typography/line-height.md) | Text setting | How much room each line gets |
 | [Leading](../../design-terms/typography/leading.md) | A word for a text setting | One word, two amounts > the design and the code differ |
 | [Vertical trim](../../design-terms/typography/vertical-trim.md) | Text setting | Cuts the box to the letters > now the font sets the height of the button |
@@ -194,9 +194,9 @@ On nearly every page the change starts in one of two places, and this is what ma
 
 ### Letter spacing
 
-- A **pointer** page to Tracking.
+- **Kind, part:** the space between the characters. Every font comes with its own, so it starts in the typeface's design. It is also the name of the text setting in Figma and CSS that adds or removes space, which typographers call tracking. A full page since 2026-12-29, and a pointer to Tracking before.
 - **Its line:** a guideline says 50 > `0.05em` in CSS > `5%` in Figma > a Figma variable reads the number as pixels > the same decision comes out differently in design and code.
-- **Readers:** designer: which box takes which unit. Developer: em, so that it follows the text size. Linguist: go to Tracking. AI agent: convert, do not copy the number.
+- **Readers:** designer: which box takes which unit. Developer: em, so that it follows the text size. Linguist: how much space can be added depends on the script. AI agent: convert, do not copy the number.
 
 ### Leading
 
@@ -277,7 +277,7 @@ On nearly every page the change starts in one of two places, and this is what ma
 - **Matters when:** numbers stand in a column or change, and the font changes.
 - **Case, run in both browsers:** a price table at 16px moves from Open Sans to DM Sans, and the style asks for `tabular-nums` in both. Open Sans: `1,111.11` and `8,000.00` are both 63 pixels wide. DM Sans: 36 and 69. The DM Sans file on Google Fonts has no `tnum` feature. The decimal points and digits no longer stand under each other.
 - **Limits:** the OpenType specification says "Tabular widths will generally, but not always, be the default" [OpenType]. Of 18 families from Google Fonts that were tried (not a sample), 10 had digits of different widths by default, Inter, Montserrat and Lora among them. So in some fonts all digits have the same width to begin with, and in others they do not.
-- **Readers:** designer: test with a line of zeros above a line of ones. Developer: `tabular-nums` does nothing without the feature. Linguist: other digits are other characters, not a style. AI agent: check the font before promising aligned columns.
+- **Readers:** designer: test with kerning off, and with a line of each of the ten digits, because in some fonts only one digit has another width. Developer: `tabular-nums` does nothing without the feature. Linguist: other digits are other characters, not a style. AI agent: check the font before promising aligned columns.
 - **Not true for:** a monospaced font has only one width.
 
 ### Script (typeface)
@@ -328,8 +328,8 @@ The other pages may still say the connection from their own side; see [the READM
 
 | Question | Home | The others |
 | --- | --- | --- |
-| Space between all characters; what a script does with it | [Tracking](../../design-terms/typography/tracking.md) | Letter spacing: link. Script typeface: one line on connected letters |
-| The number in InDesign, CSS and Figma; pixels in a variable | [Letter spacing](../../design-terms/typography/letter-spacing.md) | Tracking: link |
+| Adding or removing space between all characters; what each script expects | [Tracking](../../design-terms/typography/tracking.md) | Letter spacing: what to set for each script, in a short table. Script typeface: one line on connected letters |
+| The space that a font comes with; the value in Figma and CSS; pixels in a variable | [Letter spacing](../../design-terms/typography/letter-spacing.md) | Tracking: how to convert its number |
 | Space between two glyphs; what is in the font | [Kerning](../../design-terms/typography/kerning.md) | Tracking: "adds to it", one line |
 | "Kerning" said for tracking | [Tracking](../../design-terms/typography/tracking.md), Common mistake | Kerning: the Figma field |
 | How much room a line gets; which value | [Line height](../../design-terms/typography/line-height.md) | All others: link, no values |
@@ -349,7 +349,7 @@ The other pages may still say the connection from their own side; see [the READM
 
 **In one line each**
 
-- **Kerning, tracking, letter spacing:** one pair, from the font. All characters, from the team. The same as tracking, by its name in Figma and CSS.
+- **Kerning, tracking, letter spacing:** one pair, from the font. All characters, changed by the team. The space itself, and the name of the setting in Figma and CSS.
 - **Line height, leading, vertical trim:** the room for a line. An older word for it, or only the extra part. Taking the extra away at the first and last line.
 - **Ascender, ascent:** a part of one glyph. A number for the whole font.
 - **Cap height, x-height:** to the top of the capitals. To the top of the short lowercase letters. Neither exists for a script without case.

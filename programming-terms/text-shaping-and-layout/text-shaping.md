@@ -168,7 +168,7 @@ Working out how much room text needs by counting its characters. A character lim
 
 <details>
 
-<summary>Backlinks: 52 pages that link to Text shaping</summary>
+<summary>Backlinks: 53 pages that link to Text shaping</summary>
 
 **Text shaping & layout terms (3):** [Complex text layout](complex-text-layout.md) · [Reordering](reordering.md) · [Shaping engine](shaping-engine.md)
 
@@ -176,7 +176,7 @@ Working out how much room text needs by counting its characters. A character lim
 
 **Language & linguistic terms (6):** [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639](../../language-terms/linguistics/iso-639.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md)
 
-**Font terms (8):** [Fallback font](../fonts/fallback-font.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [OpenType](../fonts/opentype.md)
+**Font terms (9):** [Fallback font](../fonts/fallback-font.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [OpenType](../fonts/opentype.md) · [Tofu](../fonts/tofu.md)
 
 **Text encoding & character terms (1):** [Unicode](../text-in-software/unicode.md)
 

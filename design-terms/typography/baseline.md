@@ -19,7 +19,7 @@ related:
   - script-rules
   - typography
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,26 +43,26 @@ tags:
 
 In [typography](../../terms/typography.md), the baseline refers to an invisible line that aligns glyphs that are placed together in a line of text. For example, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the bottoms of the letters "x," "n," and "m" rest on top of the alphabetic baseline, while the tail of "g" (known as the [descender](descender.md)) drops below it. The alphabetic baseline is the name of the line that Latin letters sit on.
 
-However, not every [script](../../language-terms/writing-systems-and-scripts/script.md), the set of symbols, marks and rules used to write one or more languages, sits its [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) on top of a baseline. The line a script aligns to depends on the script, and there are several baseline types. While this glossary doesn't cover every script, here are some you may want to explore. Select a linked term to open its glossary page:
+However, not every [script](../../language-terms/writing-systems-and-scripts/script.md), the set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md), [marks](../../language-terms/writing-systems-and-scripts/mark.md) and [rules](../../language-terms/writing-systems-and-scripts/script-rules.md) used to write one or more [languages](../../language-terms/linguistics/language.md), sits its symbols on top of a baseline. The line a script aligns to depends on the script, and there are several baseline types. While this glossary doesn't cover every script, here are some you may want to explore. Select a linked term to open its glossary page:
 
 | Script                                                                             | Example languages           | Baseline                                                                                 | How symbols sit                                                                                                                                                | Example          |
 | ---------------------------------------------------------------------------------- | --------------------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
 | [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md)          | English, French, Vietnamese | Alphabetic baseline                                                                      | Symbols sit on the baseline, and descenders drop below it.<sup>1</sup>                                                                                         | page             |
 | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)       | Hindi, Marathi, Nepali      | [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) | Most symbols hang from a line near the top, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md).<sup>2</sup>                                    | नमस्ते (namaste) |
 | [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md)          | Tamil                       | Alphabetic baseline                                                                      | Related to Devanagari (both are [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md)), but its symbols sit on the baseline instead of hanging.<sup>3</sup> | தமிழ் (tamizh)   |
-| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) (Han, Hangul, Kana) | Chinese, Japanese, Korean   | Ideographic baseline: the bottom edge of the square that each symbol is designed in                                                                     | Each symbol is usually designed in a square of the same size. The bottom edge of that square is usually a little lower than the alphabetic baseline, the line that Latin letters sit on.<sup>4</sup>                                                                 | 你好 (nǐ hǎo)      |
+| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) ([Han](../../language-terms/writing-systems-and-scripts/han-characters.md), [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md), Kana) | Chinese, Japanese, Korean   | Ideographic baseline: the bottom edge of the square that each symbol is designed in                                                                     | Each symbol is usually designed in a square of the same size. The bottom edge of that square is usually a little lower than the alphabetic baseline, the line that Latin letters sit on.<sup>4</sup>                                                                 | 你好 (nǐ hǎo)      |
 
 ### Why it matters in design systems
 
 If we zoom out to look at the entire [design system](../design-system.md), the baseline is a part of the typography and text rendering parts of the system for horizontal text that runs [left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md) (LTR) or [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) (RTL).
 
-The job of the baseline in the design system is to keep a line of text level, even when it mixes sizes or fonts. An icon beside the text is often placed in another way: it is centred. So when the baseline moves up or down, the text moves with it, and the icon does not.
+The job of the baseline in the design system is to keep a line of text level, even when it mixes sizes or [fonts](../../programming-terms/fonts/font.md). An icon beside the text is often placed in another way: it is centred. So when the baseline moves up or down, the text moves with it, and the icon does not.
 
-Take a button with an icon and the word Save. The icon is centred in the button. The word sits on the baseline, and the [font](../../programming-terms/fonts/font.md) decides how high that line is inside the [line height](line-height.md), the space that one line of text takes up.<sup>5</sup> So when a team changes the font, and keeps the text size and the line height, the word can move a little higher or lower. The icon has not moved, so it may no longer look centred beside the word.<sup>6</sup>
+Take a button with an icon and the word Save. The icon is centred in the button. The word sits on the baseline, and the font decides how high that line is inside the [line height](line-height.md), the space that one line of text takes up.<sup>5</sup> So when a team changes the font, and keeps the text size and the line height, the word can move a little higher or lower. The icon has not moved, so it may no longer look centred beside the word.<sup>6</sup>
 
 <figure><img src="../../.gitbook/assets/baseline-two-fonts.png" alt="The same button in two fonts, with an icon and the word Save. The icon is at the same height in both. The word is higher in Newsreader than in Open Sans."><figcaption><p>The same button in two fonts, Open Sans and Newsreader, with the same text size, line height and padding. Drawn in Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-So a new font can shift the text in every [component](../component.md) that uses it, such as buttons, menus and tabs. The same thing can happen when the product adds a [language](../../language-terms/linguistics/language.md) and the team chooses another font for it. Then look at the places where text sits beside an icon, and move the icon up or down where it no longer looks centred beside the text.
+So a new font can shift the text in every [component](../component.md) that uses it, such as buttons, menus and tabs. The same thing can happen when the product adds a language and the team chooses another font for it. Then look at the places where text sits beside an icon, and move the icon up or down where it no longer looks centred beside the text.
 
 Thinking about a multi-language design system, it's important to remember that the alphabetic baseline is one way of aligning text, it is not universal. Calculating typography design decisions using the baseline of one script (most commonly Latin for English language support) will not scale across all languages. Line height, [vertical trim](vertical-trim.md) and any text alignment pinned to a bottom baseline may need to be rebuilt when adding support for new languages in your design system.
 
@@ -91,16 +91,25 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>To add a script: where do its symbols sit? (8)</summary>
+<summary>To add a script: where do its symbols sit? (7)</summary>
 
 * [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md): a type of script in which marks change the vowel of a consonant. The type does not tell you the baseline: Devanagari hangs from a top line, and Tamil sits on a bottom one
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): usually rests on a baseline, and its ascenders and descenders tend to reach further from the baseline than Latin ones
 * [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md): the family that Devanagari and Tamil both belong to. Related scripts do not all use the same baseline, so check the alignment for each script
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols are usually designed in a square, and its bottom edge is usually a little lower than the alphabetic baseline
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. Most symbols hang from a top line, so line up by that line as well as by the bottom baseline
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): rests on a baseline like Latin. It has no letter case, so there is no cap height or x-height to measure from the baseline
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the letters sit on the alphabetic baseline, and descenders drop below it. Other scripts can work differently
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): the symbols sit on a bottom baseline, so a line that mixes Tamil and Latin shares one
+
+</details>
+
+<details>
+
+<summary>To set Chinese, Japanese or Korean text: what do the symbols line up on? (3)</summary>
+
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols are usually designed in a square, and its bottom edge is usually a little lower than the alphabetic baseline
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. When a line mixes them with Latin letters, check that the two look level
+* [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md): used to write Korean. Its symbols are usually designed in a square too, so check them beside Latin letters in the same line
 
 </details>
 
@@ -118,7 +127,7 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <summary>To measure type: what is measured from the baseline? (8)</summary>
 
-* [Ascender](ascender.md): the part of a glyph that rises above the short lowercase letters. How far it reaches is measured from the baseline
+* [Ascender](ascender.md): the part of a glyph that reaches higher than short symbols, for example the top of a lowercase b beside an x. How far it reaches is measured from the baseline
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two measurements in a font. They say how much room to leave above and below the baseline
 * [Cap height](cap-height.md): the distance from the baseline to the top of flat capital letters, such as H
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a g
@@ -134,7 +143,7 @@ The first four are shown here with Latin letters, and some other scripts use the
 <summary>To set the space around lines of text: what depends on the baseline? (4)</summary>
 
 * [Component](../component.md): a reusable piece of a user interface, such as a button. A new font can move the text in a component up or down while a centred icon stays where it is, so check every component that puts text beside an icon
-* [Leading](leading.md): an older word for line height. In CSS it means something else, only the extra space, so do not read a CSS leading value as the distance between baselines
+* [Leading](leading.md): an older word for line height. It can also mean only the extra space, as it does in CSS, so do not read a CSS leading value as the distance between baselines
 * [Line height](line-height.md): usually measured from one baseline to the next. When symbols reach further from the baseline, the line height may have to go up
 * [Vertical trim](vertical-trim.md): a setting that can cut the text box at the baseline. Descenders then hang below the box
 
@@ -142,13 +151,14 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>To plan for several languages: what decides where symbols line up? (7)</summary>
+<summary>To plan for several languages: what decides where symbols line up? (8)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text. In Japanese text, the distance between lines is usually measured from the centre of the characters, not from a baseline
 * [Design system](../design-system.md): alignment worked out from the baseline of one script does not work for every language that the system supports
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The baseline is the line that glyphs are placed along
 * [Language](../../language-terms/linguistics/language.md): a new language can bring another script, so check everything that lines up with the bottom baseline
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. The line that text aligns to depends on the script
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks can sit far above or below the baseline, so leave room for them
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The line that text aligns to depends on the script
 * [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md): say whether the symbols of a script sit on a baseline or hang from a top line, so read them first
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Not every script sits its symbols on a baseline
 

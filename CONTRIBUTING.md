@@ -58,7 +58,7 @@ An entry has two parts: machine-readable frontmatter at the top, then the human-
 
 ```yaml
 ---
-term: Line height            # canonical display name
+term: Line height            # canonical display name; on a new entry, put the meaning beside an abbreviation (proposed)
 slug: line-height            # equals the filename, lowercase and hyphenated
 aliases: []                  # other names for the same thing; [] if none
                              # `python3 scripts/keywords.py` copies these and `tool_names` to `keywords`, which the site's search reads
@@ -103,7 +103,8 @@ Sections run in this fixed order. Definition and everything from References down
 
 ## Definition
 One or two sentences. Neutral, self-contained, and quotable. The first matches `summary`.
-Then place the term among its neighbours, with links. The facts about the term go here.
+When the term has a parent, the second sentence names it. When the parent is Typography, the first sentence names it instead.
+Then, on most pages, a short example that shows it (proposed). Then place the term among its neighbours, with links. The facts about the term go here.
 
 ### Why it matters in design systems
 If we zoom out to look at a design system, {topic} is part of {its larger system}, and is

@@ -135,17 +135,17 @@ Many decisions in a design file are written in CSS as the value of a property, s
 
 <details>
 
-<summary>Backlinks: 41 pages that link to CSS</summary>
+<summary>Backlinks: 47 pages that link to CSS</summary>
 
 **Language & linguistic terms (2):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [ISO 639](../language-terms/linguistics/iso-639.md)
 
-**Typography (9):** [Ascender](../design-terms/typography/ascender.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Kerning](../design-terms/typography/kerning.md) · [Measure](../design-terms/typography/measure.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
+**Typography (14):** [Ascender](../design-terms/typography/ascender.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
 
 **Design tokens (11):** [Breakpoint](../design-terms/design-tokens/breakpoint.md) · [Casing](../design-terms/design-tokens/casing.md) · [Controlled vocabulary](../design-terms/design-tokens/controlled-vocabulary.md) · [Design token](../design-terms/design-token.md) · [Elevation](../design-terms/design-tokens/elevation.md) · [Naming pattern](../design-terms/design-tokens/naming-pattern.md) · [Separator](../design-terms/design-tokens/separator.md) · [Spacing](../design-terms/design-tokens/spacing.md) · [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) · [Token flattening](../design-terms/design-tokens/token-flattening.md) · [Token name](../design-terms/design-tokens/token-name.md)
 
 **Design systems (6):** [Figma variable](../design-terms/figma-variable.md) · [Interaction state](../design-terms/design-systems/interaction-state.md) · [Mode](../design-terms/design-systems/mode.md) · [Scoping](../design-terms/design-systems/scoping.md) · [Selection state](../design-terms/design-systems/selection-state.md) · [Style](../design-terms/design-systems/style.md)
 
-**Font terms (8):** [Fallback font](fonts/fallback-font.md) · [Faux bold](fonts/faux-bold.md) · [Faux italic](fonts/faux-italic.md) · [Font subsetting](fonts/font-subsetting.md) · [Font weight](fonts/font-weight.md) · [Ligature](fonts/ligature.md) · [OpenType features](fonts/opentype-features.md) · [Typeface](fonts/typeface.md)
+**Font terms (9):** [Ascent and descent](fonts/ascent-and-descent.md) · [Fallback font](fonts/fallback-font.md) · [Faux bold](fonts/faux-bold.md) · [Faux italic](fonts/faux-italic.md) · [Font subsetting](fonts/font-subsetting.md) · [Font weight](fonts/font-weight.md) · [Ligature](fonts/ligature.md) · [OpenType features](fonts/opentype-features.md) · [Typeface](fonts/typeface.md)
 
 **Internationalization & localization terms (3):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Truncation](internationalization-and-localization/truncation.md)
 

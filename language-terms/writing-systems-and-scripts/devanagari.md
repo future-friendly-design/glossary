@@ -173,7 +173,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Baseline](../../design-terms/typography/baseline.md): the invisible line that symbols are lined up on. For Devanagari, check the top line as well as the bottom baseline
 * [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Devanagari marks can reach slightly lower than Latin descenders
 * [Hanging baseline](hanging-baseline.md): an invisible line at the top that symbols hang from. When Devanagari and Latin share a line, their tops do not line up by default
-* [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Devanagari, adding space breaks the line that joins the top of a word
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Devanagari, adding space can break the line that joins the top of a word
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. A value that just fits English may be too tight for Devanagari vowel marks
 * [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Devanagari marks end up outside the text box
 
@@ -204,13 +204,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 43 pages that link to Devanagari script</summary>
+<summary>Backlinks: 47 pages that link to Devanagari script</summary>
 
 **Writing systems & script terms (17):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (4):** [Autonym](../linguistics/autonym.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [SILICON](../linguistics/silicon.md)
 
-**Typography (7):** [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
+**Typography (9):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
 **Font terms (7):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
@@ -218,7 +218,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Text shaping & layout terms (4):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (3):** [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
+**Text encoding & character terms (5):** [Character](../../programming-terms/text-in-software/character.md) · [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md) · [UTF-8](../../programming-terms/text-in-software/utf-8.md)
 
 </details>
 

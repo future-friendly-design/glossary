@@ -52,7 +52,7 @@ The language that a site shows when a translation is missing is called the fallb
 
 Text in the lexifier can mislead people on paper too. In Haiti, the labels on medicine are generally written in French. The linguist Michel DeGraff tells of a woman who misread a label in French. The label told her to take two `cuillères à café`, which means two teaspoons. She understood "two spoons of coffee".<sup>12</sup>
 
-The list in CLDR does not always pick the lexifier. For Mauritian Creole, which has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `mfe`, it gives English,<sup>13</sup> and not French. So find out which language your site shows when a translation is missing, and ask speakers whether they can read it. If they cannot, ask a developer to set another fallback language for the [locale](../../programming-terms/internationalization-and-localization/locale.md) of the pidgin or creole. How to do that depends on the software. In i18next, for example, which is ready-made code for translations, the setting is called `fallbackLng`.<sup>14</sup> Text in the fallback language also needs the language tag of that language, so that a screen reader can load the right pronunciation rules.<sup>15</sup>
+The list in CLDR does not always pick the lexifier. For Mauritian Creole, which has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `mfe`, it gives English,<sup>13</sup> and not French. So find out which language your site shows when a translation is missing, and ask speakers whether they can read it. If they cannot, ask a developer to set another fallback language for the [locale](../../programming-terms/internationalization-and-localization/locale.md), the code that stands for the pidgin or creole in the software. How to do that depends on the software. In i18next, for example, which is ready-made code for translations, the setting is called `fallbackLng`.<sup>14</sup> Text in the fallback language also needs the language tag of that language, so that a screen reader can load the right pronunciation rules.<sup>15</sup> If you use an automatic translation in place of a fallback, first test it with people who read the pidgin or creole. The page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place, explains why.
 
 To add any language to your product, including a pidgin or a creole, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -93,12 +93,13 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 
 <details>
 
-<summary>To choose what to show when a translation is missing: is the lexifier the right choice? (4)</summary>
+<summary>To choose what to show when a translation is missing: is the lexifier the right choice? (5)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of language data. It has a list of which language to try next, and that is not always the lexifier: the words of Mauritian Creole mostly come from French, and CLDR gives English
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Decide there which language people see when theirs is missing, after you have asked them
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. When a page shows text in the fallback language, give that text the tag of the fallback language, and not the tag of the pidgin or creole
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code that names a language and often a place. Your team can choose a different fallback language from the one in the shared data
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. An automatic translation can have every word right and still say the wrong thing, so test it with people who read the pidgin or creole before you use it in place of a fallback
 
 </details>
 

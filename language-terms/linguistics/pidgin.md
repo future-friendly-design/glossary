@@ -54,15 +54,15 @@ A pidgin can also have more than one name. The name that people use for their ow
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a pidgin is part of language support (the work that lets people use a product in their own language, or in another language they know), and is related to the content, the [fonts](../../programming-terms/fonts/font.md) that have to show its spelling, and the [language tags](../../programming-terms/internationalization-and-localization/language-tag.md) in the code, the short codes that say which language a text is in. It matters because your team may have to choose how each word is spelled. If every writer chooses their own spelling, people can see the same word spelled in two ways.
 
-So before you write a button in a pidgin, choose a spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
+So before your team writes the text of your product in a pidgin, such as the label text on a button, choose one spelling for each word, together with people who read and write the pidgin. Then use that spelling everywhere. This matters most for a pidgin that people use every day, as many do in Nigeria and Papua New Guinea.
 
 In 2017, the BBC started a [news service in Pidgin](https://www.bbc.com/pidgin) for West and Central Africa. The BBC's own report said that the language had no standardized written form.<sup>21</sup> If the pidgin that you add has no standard spelling either, write down each spelling that you choose, such as `thing` or `tin`. But the search in your product should also find the other spellings, because people may type them.
 
-Your spelling also tells you what the font needs. If your spelling uses ẹ́ or ọ́, check that the font has both [marks](../writing-systems-and-scripts/mark.md), which is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md). Then ask people who read the pidgin whether real words look right, because a mark can sit in the wrong place.
+Your spelling also tells you what the font needs. If your spelling uses ẹ́ or ọ́, check that both [marks](../writing-systems-and-scripts/mark.md) on the letter, the dot and the accent, show in your font. This is part of checking its [font coverage](../../programming-terms/fonts/font-coverage.md). If the font does not have the shapes for one of these letters and its marks, that letter may appear in another font,<sup>22</sup> and stand out from the rest of the word. Then ask people who read the pidgin whether real words look right, because a mark can sit in the wrong place.
 
-You also need a name for the language picker, the [component](../../design-terms/component.md) where people choose their language. Nigerian Pidgin has several names. The name in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, is `Naijíriá Píjin`.<sup>22</sup> Ask speakers which name to show.
+You also need a name for the language picker, the [component](../../design-terms/component.md) where people choose their language. Nigerian Pidgin has several names. The name in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of facts about languages, is `Naijíriá Píjin`.<sup>23</sup> Ask speakers which name to show.
 
-In the code, Nigerian Pidgin has its own language tag, `pcm`,<sup>23</sup> so do not label the text as English. Test the dates too. In our test, Firefox 162 wrote a date in Nigerian Pidgin, but Chrome 159 wrote it in English (both browsers set to English, on a Mac, December 2026). If a browser that you support writes English, a developer can add the names of the months. CLDR has them for Nigerian Pidgin.<sup>24</sup>
+In the code, Nigerian Pidgin has its own language tag, `pcm`,<sup>24</sup> so do not label the text as English. Test the dates too. In our test, Firefox 162 wrote a date in Nigerian Pidgin, but Chrome 159 wrote it in English (both browsers set to English, on a Mac, December 2026). If a browser that you support writes English, a developer can add the names of the months. CLDR has them for Nigerian Pidgin.<sup>25</sup>
 
 For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
@@ -71,11 +71,11 @@ For the other things a new language needs, follow the steps in [Trace a language
 | Do | Don't |
 | --- | --- |
 | Ask speakers of the pidgin which name to show in the picker, before you show any. They may use more than one autonym. | Take the name from a data file or a textbook without asking. |
-| Keep a list of the spellings you chose for the pidgin, and use those spellings in every button, label and help page. | Let each writer choose their own spelling. |
+| Keep a list of the spellings you chose for the pidgin, and use those spellings everywhere, such as on buttons, in labels and on help pages. | Let each writer choose their own spelling. |
 
 ### Common mistake
 
-Reading "pidgin" as "poor English" or "a broken version of another language", and leaving the language out for that reason. In a product for Nigeria, that can leave out a language many people speak every day. The word tells you how a language began, not how people use it now. An expanded pidgin can need the same support as any other language: a tag, a place in the picker, tested fonts and content written by its speakers. Look at who uses it and for what.
+Reading "pidgin" as "poor English" or "a broken version of another language", and leaving the language out for that reason. In a product for Nigeria, that can leave out a language many people speak every day. The word tells you how a language began, not how people use it now. An expanded pidgin can need the same support as any other language: a language tag, a place in the language picker, tested fonts and content written by its speakers. Look at who uses it and for what.
 
 ***
 
@@ -167,6 +167,7 @@ Reading "pidgin" as "poor English" or "a broken version of another language", an
 19. "Autoglossonyms: Broken, Pidgin" - Structure dataset 17: Nigerian Pidgin, Atlas of Pidgin and Creole Language Structures Online, 2013 [https://apics-online.info/contributions/17](https://apics-online.info/contributions/17)
 20. "the Naijá Langwej Akedemi (NLA) proposed a harmonized orthography for writing the language and adopted Naijá as the name for the language that was hitherto known as Nigerian Pidgin" - Naijá, Language Varieties, Charlene Junko Sato Center, University of Hawaiʻi [https://hawaii.edu/satocenter/langnet/definitions/naija.html](https://hawaii.edu/satocenter/langnet/definitions/naija.html)
 21. "A new language service for digital platforms in English-based Pidgin for West and Central Africa" and "it does not currently have a standardised written form" - BBC starts Pidgin digital service for West Africa audiences, BBC News, 21 August 2017 [https://www.bbc.com/news/world-africa-40975399](https://www.bbc.com/news/world-africa-40975399)
-22. "Naijíriá Píjin" - Nigerian Pidgin locale data (`pcm.xml`), Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
-23. "Subtag: pcm Description: Nigerian Pidgin" - Language Subtag Registry, IANA [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
-24. `<month type="1">Jénúári</month>` - Nigerian Pidgin locale data (`pcm.xml`), names of months, Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
+22. "a user agent may use a system font fallback procedure to locate an appropriate font that does" - CSS Fonts Module Level 3, W3C Recommendation [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+23. "Naijíriá Píjin" - Nigerian Pidgin locale data (`pcm.xml`), Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)
+24. "Subtag: pcm Description: Nigerian Pidgin" - Language Subtag Registry, IANA [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+25. `<month type="1">Jénúári</month>` - Nigerian Pidgin locale data (`pcm.xml`), names of months, Unicode CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/pcm.xml)

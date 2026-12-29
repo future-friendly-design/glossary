@@ -11,7 +11,7 @@ related:
   - legibility
   - readability
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -32,31 +32,32 @@ tags:
 
 Typography is the work of deciding how written text looks.<sup>1</sup>
 
-The same words stay the same text however they are shown, and typography is every choice about how they appear.<sup>2</sup> Choosing a [typeface](../programming-terms/fonts/typeface.md), the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), is one of those choices, and the [font](../programming-terms/fonts/font.md) that carries it is only one part of typography.<sup>3</sup>
+The same text can be shown in many ways, and typography is every choice about how it looks.<sup>2</sup> For example, take the word `Save` on a button. Somebody chooses its [typeface](../programming-terms/fonts/typeface.md), which is the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), and also its size, its colour<sup>3</sup> and its spacing. So a [font](../programming-terms/fonts/font.md), a file that holds the typeface's shapes, is only one part of typography.<sup>4</sup>
 
-Typography works with type, which is a set of ready-made shapes that can be used again and again. A word that somebody draws by hand for one logo or one poster is called lettering, and that is a different craft.<sup>4</sup>
+These choices have two main goals. [Legibility](../design-terms/typography/legibility.md) is whether a reader can see and recognise [characters](../programming-terms/text-in-software/character.md), and tell one from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
 
-The other terms in this section are the pieces of typography, and what it aims for:
+These terms name more choices, and what people measure:
 
-* **What type is measured from.** The [baseline](../design-terms/typography/baseline.md) is the line that heights are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. A [glyph](../programming-terms/fonts/glyph.md) is the shape a font holds for a character. An [ascender](../design-terms/typography/ascender.md) is the part of a glyph that rises above the x-height, and a [descender](../design-terms/typography/descender.md) is the part that drops below the baseline.
-* **The space between characters.** [Kerning](../design-terms/typography/kerning.md) adjusts the space between one pair of glyphs, the shapes in a font. [Tracking](../design-terms/typography/tracking.md) adjusts the space between all the characters of a piece of text by the same amount. [Letter spacing](../design-terms/typography/letter-spacing.md) is another name for it, used in Figma and in [CSS](../programming-terms/css.md), the code that styles web pages.
-* **The space between lines, and how long a line runs.** [Line height](../design-terms/typography/line-height.md) is how much space each line takes up, including the text. [Leading](../design-terms/typography/leading.md) is an older word for it. [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below the text in a text box. [Measure](../design-terms/typography/measure.md) is the length of a line.
-* **What all of it is for.** [Legibility](../design-terms/typography/legibility.md) is whether a reader can see and recognise [characters](../programming-terms/text-in-software/character.md), and tell one from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
 * **Styles a typeface can include.** [Small caps](../design-terms/typography/small-caps.md) and [figure styles](../design-terms/typography/figure-styles.md) are extra designs inside a typeface. A [script typeface](../design-terms/typography/script-typeface.md) is a whole typeface that looks like handwriting.
+* **The space between characters.** [Letter spacing](../design-terms/typography/letter-spacing.md) is the space itself, and the name of the setting in Figma and in [CSS](../programming-terms/css.md), the code that styles web pages. [Tracking](../design-terms/typography/tracking.md) is changing that space by the same amount in a whole piece of text, with the same setting. [Kerning](../design-terms/typography/kerning.md) changes it only between specific [glyphs](../programming-terms/fonts/glyph.md), the shapes in a font, usually one pair.
+* **The space between lines, and how long a line runs.** [Line height](../design-terms/typography/line-height.md) is how much space each line takes up, including the text. [Leading](../design-terms/typography/leading.md) is an older word for it. [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below the text in a text box. [Measure](../design-terms/typography/measure.md) is the length of a line.
+* **Lines and heights.** The [baseline](../design-terms/typography/baseline.md) is the line that heights are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. An [ascender](../design-terms/typography/ascender.md) is the part of a glyph that reaches higher than short symbols, for example the top of a lowercase b beside an x, and a [descender](../design-terms/typography/descender.md) is the part that drops below the baseline.
+
+Typography works with type, which is a set of ready-made shapes that can be used again and again. A word that somebody draws by hand for one logo or one poster is called lettering, and that is a different craft.<sup>5</sup>
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-terms/design-system.md), typography is part of every [component](../design-terms/component.md) that holds text, and is related to the [languages](../language-terms/linguistics/language.md) you support and the code that shows the text. It matters because it helps decide how easily people can read your product.
+If we zoom out to look at a [design system](../design-terms/design-system.md), typography is part of every [component](../design-terms/component.md) that holds text, and is related to the [languages](../language-terms/linguistics/language.md) you support and the code that shows the text. It matters because it helps decide how easily people can read your product. So your team has to decide which choices about text to make once, for every screen, such as which [text styles](../design-terms/design-systems/text-style.md) the product has, and which ones to make again for another language, such as the line height. Then the same kind of text looks the same on every page, and people can read it in each language.
 
 Open almost any screen of a product and a lot of what you see is text. Somebody decided how that text looks, or nobody did and the defaults decided for them.
 
-In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text [style](../design-terms/design-systems/style.md) is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A [text style](../design-terms/design-systems/text-style.md) is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again.
+In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text [style](../design-terms/design-systems/style.md) is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again.
 
-Those decisions are made once and then used on every screen, which is why they are worth making on purpose. They only reach the screen when the code uses the same font and the same values.
+Those decisions are made once and then used on every screen, which is why they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design.
 
-But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, to another. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again.
+But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md) to another. A script is a set of symbols used to write one or more languages. One example is the [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again.
 
-Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md) with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those components get their line height from a [design token](../design-terms/design-token.md), a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code.
+Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same Latin script with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those components get their line height from a [design token](../design-terms/design-token.md), a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code.
 
 ***
 
@@ -81,7 +82,7 @@ Two languages that share a script can need different values too. A line height t
 
 * [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of glyphs. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
-* [Letter spacing](../design-terms/typography/letter-spacing.md): the name for tracking in Figma and CSS
+* [Letter spacing](../design-terms/typography/letter-spacing.md): the space between characters, and the setting for it in Figma and CSS. Start with zero, and choose it again for a new font or script
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It may have to change when you add a language
 * [Measure](../design-terms/typography/measure.md): the length of a line. Lines that are too long make the next one hard to find
 * [Tracking](../design-terms/typography/tracking.md): a change to the space between all the characters of a text, by the same amount. In a script with connected letters, some software may pull them apart
@@ -107,7 +108,7 @@ Two languages that share a script can need different values too. A line height t
 * [Language](../language-terms/linguistics/language.md): two languages can need different typography, even when they share a script
 * [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md): a lot of advice about typography is written for Latin letters. Check whether it holds for the script you are adding
 * [Mark](../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks can need more space between lines
-* [Script](../language-terms/writing-systems-and-scripts/script.md): a set of symbols used for writing. Its rules decide which typography settings still make sense
+* [Script](../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Its rules decide which typography settings still make sense
 * [Symbol](../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Typography decides how the symbols look, not what they mean
 * [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Go through its parts one by one, and ask which typography setting each part affects
 
@@ -132,7 +133,7 @@ Two languages that share a script can need different values too. A line height t
 
 <summary>To measure type: which line or height does somebody mean? (6)</summary>
 
-* [Ascender](../design-terms/typography/ascender.md): the part of a glyph that rises above the short letters, such as the top of a b
+* [Ascender](../design-terms/typography/ascender.md): the part of a glyph that reaches higher than short symbols, for example the top of a lowercase b beside an x
 * [Baseline](../design-terms/typography/baseline.md): the line that the other heights are measured from
 * [Cap height](../design-terms/typography/cap-height.md): the height of the capital letters. A team can line up an icon with it
 * [Descender](../design-terms/typography/descender.md): the part of a glyph that drops below the baseline, such as the tail of a p
@@ -146,13 +147,13 @@ Two languages that share a script can need different values too. A line height t
 <summary>To use the extra designs in a typeface: does the font hold them? (2)</summary>
 
 * [Figure styles](../design-terms/typography/figure-styles.md): different designs for digits. The tabular ones line up in a column of prices
-* [Small caps](../design-terms/typography/small-caps.md): capitals in a smaller design. They only work in a script that has capital letters
+* [Small caps](../design-terms/typography/small-caps.md): shapes like capital letters, but shorter. They only work in a script that has capital letters
 
 </details>
 
 <details>
 
-<summary>Backlinks: 38 pages that link to Typography</summary>
+<summary>Backlinks: 41 pages that link to Typography</summary>
 
 **Writing systems & script terms (9):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md)
 
@@ -162,7 +163,7 @@ Two languages that share a script can need different values too. A line height t
 
 **Design systems (3):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md)
 
-**Font terms (3):** [Fallback font](../programming-terms/fonts/fallback-font.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
+**Font terms (6):** [Ascent and descent](../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../programming-terms/fonts/fallback-font.md) · [Font coverage](../programming-terms/fonts/font-coverage.md) · [Tofu](../programming-terms/fonts/tofu.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
 
 </details>
 
@@ -175,5 +176,6 @@ Two languages that share a script can need different values too. A line height t
 
 1. "Typography is the visual component of the written word", and it "encompasses all the considerations about the visual appearance of type" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
 2. "A text stays the same no matter how it's rendered" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
-3. "Fonts are one part of that" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
-4. "Lettering is the art of drawing letters rather than writing them, and is therefore distinct from handwriting, calligraphy, and typography" and "“true” lettering is created for a specific use case; i.e., a drawing of a particular word or phrase" - Lettering, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/lettering](https://fonts.google.com/knowledge/glossary/lettering)
+3. "In typography, color is a term with two meanings", and "The second meaning is the usual one" - Color, Butterick's Practical Typography [https://practicaltypography.com/color.html](https://practicaltypography.com/color.html)
+4. "Fonts are one part of that" - What is typography?, Butterick's Practical Typography [https://practicaltypography.com/what-is-typography.html](https://practicaltypography.com/what-is-typography.html)
+5. "Lettering is the art of drawing letters rather than writing them, and is therefore distinct from handwriting, calligraphy, and typography" and "“true” lettering is created for a specific use case; i.e., a drawing of a particular word or phrase" - Lettering, Google Fonts Knowledge [https://fonts.google.com/knowledge/glossary/lettering](https://fonts.google.com/knowledge/glossary/lettering)

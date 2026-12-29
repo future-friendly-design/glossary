@@ -161,17 +161,17 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Text style</summary>
+<summary>Backlinks: 25 pages that link to Text style</summary>
 
 **Design systems (2):** [Figma variable](../figma-variable.md) · [Style](style.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 
-**Typography (8):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Line height](../typography/line-height.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
+**Typography (11):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Readability](../typography/readability.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
 
 **Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
 
-**Font terms (4):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (5):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

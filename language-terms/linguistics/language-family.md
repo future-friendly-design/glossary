@@ -12,7 +12,7 @@ related:
   - dialect
   - glottolog
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,11 +41,11 @@ Some languages have no known relatives. They are called isolates,<sup>4</sup> an
 
 ### Why it matters in design systems
 
-A language family is like a map of how languages are related. The map is most useful to a [design system](../../design-terms/design-system.md) when a team works with many languages at once, such as a long list of languages, a set of translations or a plan for which languages to support next.
+A language family is like a map of how languages are related. The map is most useful to a [design system](../../design-terms/design-system.md) when a team works with many languages at once, such as a long list of languages or a set of translations.
 
 The map shows history, and not how a language is written. Hindi and Urdu are both in the Indo-European family,<sup>6</sup> so a team that supports Hindi may expect Urdu to be a small step. But Hindi is written in [Devanagari](../writing-systems-and-scripts/devanagari.md),<sup>7</sup> and Urdu in the [Arabic script](../writing-systems-and-scripts/arabic-script.md),<sup>8</sup> so a [font](../../programming-terms/fonts/font.md) chosen for Hindi may not work for Urdu. The Arabic script runs from right to left,<sup>9</sup> so most of the page has to be mirrored, and its components have to work in both directions. English and Spanish, two more languages of the family, use the [Latin script](../writing-systems-and-scripts/latin-script.md) and may be able to share a font, while a font for Russian has to cover [Cyrillic](../writing-systems-and-scripts/cyrillic.md).<sup>10</sup> One family can use many [scripts](../writing-systems-and-scripts/script.md), so the script has to be looked up for each language.
 
-The family can help with translation. Translation software for a language with little data can improve when it also learns from a similar language that has more.<sup>11</sup> The same family is a natural place to look for such a language. The text on the screen still needs a check by somebody who uses the language.
+The family can help with translation. Translation software for a language with little data can improve when it also learns from a similar language that has more.<sup>11</sup> The same family is a natural place to look for such a language. The text on the screen still needs a check by somebody who reads the language, because every word can be correct and the message can still be wrong, as the page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) shows.
 
 The family can also help to group a long list. [Glottolog](glottolog.md), a free online catalogue of languages, places most languages in a family tree, so an archive or a library site can let people who study languages filter by family. In a language picker, people look for their own language. Some lists put a shared name first, such as "Kurdish (Sorani)",<sup>12</sup> so that related languages sit together.<sup>13</sup>
 
@@ -105,11 +105,12 @@ Look up the family and the script separately. The family tells you about the his
 
 <details>
 
-<summary>To plan each language: what goes in your list for it? (6)</summary>
+<summary>To plan each language: what goes in your list for it? (7)</summary>
 
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Plan each language on its own, because one family can need several fonts and both text directions
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Choose it by script and language, and not by language family
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each language, even when two of them are closely related
+* [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to one language and place. Translation software may do better when it learns from a related language, and people still have to test the result
 * [Text direction](../writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Text can run in different directions in two languages of one family
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Text in Hindi and Urdu needs much more of it than text in English, so test with real words
 * [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Give each writing system its own row in your list of supported languages, because a language can have more than one

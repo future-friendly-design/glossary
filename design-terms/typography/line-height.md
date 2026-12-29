@@ -13,7 +13,7 @@ tool_names:
   css: line-height
 related: [leading, vertical-trim, measure, typography, ascent-and-descent, design-token]
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors: [sam-gordashko]
 further_reading:
   - title: "line-height (MDN)"
@@ -43,19 +43,19 @@ An older word is [leading](leading.md), from the strips of lead that printers pu
 
 ### Why it matters in design systems
 
-Line height decides how much room text gets, and text is in almost every part of a product. In a [design system](../design-system.md), pay the most attention to it when the system supports multiple languages, when the typeface or the font changes, and when people have a lot to read.
+Line height decides how much room text gets, and text is in almost every part of a product. In a [design system](../design-system.md), pay the most attention to it when the system supports multiple [languages](../../language-terms/linguistics/language.md), when the [typeface](../../programming-terms/fonts/typeface.md) or the [font](../../programming-terms/fonts/font.md) changes, and when people have a lot to read.
 
 | Connected to | How they are connected |
 | --- | --- |
 | [Readability](readability.md) | Lines that are too close together are hard to read. Lines that are too far apart stop looking like one paragraph.<sup>5</sup> |
 | [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, together with other text spacing (Level AA).<sup>6</sup> |
-| Multiple [languages](../../language-terms/linguistics/language.md) | Two languages can need different values, even when both are written in Latin letters. Vietnamese can stack two [marks](../../language-terms/writing-systems-and-scripts/mark.md) on one letter,<sup>7</sup> so it can need taller lines than French. |
-| [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of symbols used for writing, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>8</sup> <sup>9</sup> |
+| Multiple [languages](../../language-terms/linguistics/language.md) | Two languages can need different values, even when both are written in [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters. Vietnamese can stack two [marks](../../language-terms/writing-systems-and-scripts/mark.md) on one letter,<sup>7</sup> so it can need taller lines than French. |
+| [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in Latin.<sup>8</sup> <sup>9</sup> |
 | [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font file stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md). A new typeface, or a different font file, may no longer fit the old line height. |
 | [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
 | [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, with no unit, line height is changed in one place, and it still follows the font size on every screen. A theme can change it for a language. |
 
-For languages written with tall marks, start higher than you would for English. Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses about `1.69` on 16px text for Arabic, Hindi, Thai and Vietnamese.<sup>10</sup> Some fonts need more. When we measured the traditional looped style of Thai, in the font Noto Sans Thai Looped, it needed `1.85`, and Arabic with many marks can need more still.
+For languages written with tall marks, start higher than you would for English. Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses about `1.69` on 16px text for Arabic, Hindi, Thai and Vietnamese.<sup>10</sup> Some fonts need more. When we measured the traditional looped style of Thai, in the font [Noto Sans Thai Looped](../../programming-terms/fonts/noto-fonts.md), it needed `1.85`, and Arabic with many marks can need more still.
 
 ### Do and don't
 
@@ -68,7 +68,7 @@ For languages written with tall marks, start higher than you would for English. 
 
 **Saving line height as a fixed number of pixels.** The font size changes on a smaller screen, and the line height stays the same. Developers may copy the pixels into the code, and then the lines do not grow when a reader sets a larger text size in the browser. Save a percentage in the Figma [text style](../design-systems/text-style.md), such as `150%`, and a number with no unit in the token and the code, such as `1.5`.<sup>11</sup> When a tool sends that token to Figma, look at the value that arrives. In our test with one such tool, `1.125` became 1.125 pixels in the text style (October 2026).
 
-**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is often `overflow: hidden` in CSS,<sup>12</sup> or Clip content on a frame in Figma.<sup>13</sup> Check these, in this order:
+**Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is often `overflow: hidden` in [CSS](../../programming-terms/css.md),<sup>12</sup> or Clip content on a frame in Figma.<sup>13</sup> Check these, in this order:
 
 1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is marked as Thai.<sup>14</sup> For Vietnamese, write `:lang(vi)`. Another rule on the same text can override it, so check the result. In a Figma text style, a typed percentage stays the same in every theme, so another percentage needs another text style.
 2. **The box.** Give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.
@@ -88,7 +88,7 @@ These values do not cover text with taller marks, such as Vietnamese, Thai or Ar
 | `label`, such as a button | Font size plus 4px | 14px text, 18px line | `128.58%` | It is one or two lines, so it needs less space than a paragraph |
 | `body`, in the interface | About 1.33 times the font size, rounded up to an even pixel | 16px text, 22px line | `137.5%` | Short text, such as a note or a message, reads well with less space |
 | `body`, for long reading | 1.5 times the font size | 16px text, 24px line | `150%` | An article may need more space between lines |
-| `statement`, a heading | Font size plus 8px, and at least 120% of the font size | 24px text, 32px line | `133.34%` | Below 120%, accents can touch the line above |
+| `statement`, a heading | Font size plus 8px, and at least 120% of the font size | 24px text, 32px line | `133.34%` | Below 120%, [accents](../../language-terms/writing-systems-and-scripts/diacritic.md) can touch the line above |
 | `display`, very large text | At least 120% of the font size, and more if the font's accents need it | 88px text, 110px line | `125%` | Accents reach high, and large headlines go onto a second line on small screens |
 
 To work out your own:
@@ -139,7 +139,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To see what reaches past the line: how far up and down does text go, and from where? (7)</summary>
+<summary>To see what reaches past the line: how far up and down does text go, and from where? (8)</summary>
 
 * [Ascender](ascender.md): reaches up, towards the line above
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. Line height is usually measured from one to the next
@@ -147,16 +147,18 @@ If another way suits your team, use it.
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that can add height above or below a symbol, and can be cut off
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): two can stack on one symbol, so the line needs more room
 * [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): puts symbols above and below each other, so the tallest stack sets the room you need
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts, symbols reach further up and down, so the line needs more room
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): can sit on top of another mark, as in Vietnamese
 
 </details>
 
 <details>
 
-<summary>To choose or change a font: will the old line height still fit? (4)</summary>
+<summary>To choose or change a font: will the old line height still fit? (5)</summary>
 
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two measurements in a font that say how much room the font needs
 * [Font](../../programming-terms/fonts/font.md): each file stores how much room it needs
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a collection of free fonts for many scripts. Two Noto fonts for one script can leave different room, so test the one you use
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is a different thing from the scripts, such as Thai, that can need taller lines
 * [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height
 
@@ -164,10 +166,11 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To save it and use it again: where does the value live, and what uses it? (6)</summary>
+<summary>To save it and use it again: where does the value live, and what uses it? (7)</summary>
 
 * [Component](../component.md): a button, a field or a row may need to grow taller when line height goes up
 * [Composite token](../design-tokens/composite-token.md): holds line height together with the other text settings
+* [CSS](../../programming-terms/css.md): the code that styles web pages. Write the line height there as a number with no unit, so that it follows the font size
 * [Design system](../design-system.md): text is in almost every part of a product, so one decision about line height reaches far
 * [Design token](../design-token.md): saves line height once, for design tools and code to share
 * [Text style](../design-systems/text-style.md): saves line height in Figma, with the font and the size. Choose a percentage, not pixels
@@ -187,9 +190,9 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 46 pages that link to Line height</summary>
+<summary>Backlinks: 49 pages that link to Line height</summary>
 
-**Typography (8):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+**Typography (9):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (15):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
 
@@ -203,11 +206,11 @@ If another way suits your team, use it.
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 
-**Font terms (4):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (5):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
 
-**Text encoding & character terms (1):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md)
+**Text encoding & character terms (2):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

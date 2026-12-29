@@ -121,9 +121,9 @@ For a limit that people see, count [grapheme clusters](grapheme-cluster.md) inst
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Normalization</summary>
+<summary>Backlinks: 15 pages that link to Normalization</summary>
 
-**Text encoding & character terms (7):** [Character](character.md) · [Character encoding](character-encoding.md) · [Combining mark](combining-mark.md) · [Full-width](full-width.md) · [Grapheme cluster](grapheme-cluster.md) · [Precomposed character](precomposed-character.md) · [Unicode Standard](unicode-standard.md)
+**Text encoding & character terms (8):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Combining mark](combining-mark.md) · [Full-width](full-width.md) · [Grapheme cluster](grapheme-cluster.md) · [Precomposed character](precomposed-character.md) · [Unicode Standard](unicode-standard.md)
 
 **Writing systems & script terms (5):** [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md)
 

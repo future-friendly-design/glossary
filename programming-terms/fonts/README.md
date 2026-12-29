@@ -132,7 +132,7 @@ SIL fonts are a collection of free fonts from SIL Global, many of them made for 
 
 [**Font subsetting**](font-subsetting.md)
 
-Font subsetting is the practice of making a smaller copy of a font file by keeping only the glyphs and instructions needed for the characters a product expects to use.
+Font subsetting is the practice of making a smaller copy of a font file by keeping only the glyphs and instructions needed for a chosen set of characters.
 
 ***
 
