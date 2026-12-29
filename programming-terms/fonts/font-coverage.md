@@ -19,7 +19,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,39 +40,42 @@ tags:
 
 Font coverage is the set of characters that a font file has glyphs for.<sup>1</sup>
 
-[Fonts](font.md), the files that hold the shapes software uses to show text, differ in which characters they cover.<sup>2</sup>
+A [font](font.md) is the file that holds the shapes software uses to show text, and each shape is called a [glyph](glyph.md). A [character](../text-in-software/character.md) is one unit of text, such as a letter or a digit. Fonts differ in which characters they cover.<sup>2</sup> For example, the font Poppins has a glyph for every letter of English, and none for the ễ in the Vietnamese family name Nguyễn.<sup>3</sup>
 
-When someone says a font "covers" or "supports" a [script](../../language-terms/writing-systems-and-scripts/script.md), this is the first thing they mean: the font has [glyphs](glyph.md) for [characters](../text-in-software/character.md) of that script. It may not have one for every character.
+When someone says a font "covers" or "supports" a [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used for writing, this is the first thing they mean: the font has glyphs for characters of that script. It may not have one for every character.
+
+No single font can have a glyph of its own for every character. [Unicode](../text-in-software/unicode.md), the standard that aims to give every character in every script a number, lists 172,808 characters in version 18.0.<sup>4</sup> A font in the [OpenType](opentype.md) format can hold at most 65,535 glyphs.<sup>5</sup> <sup>6</sup> So a product that has to show every script needs several fonts.
+
+Coverage is the first of three things that have to be right before a word is shown correctly:
+
+| What has to be right | The question to ask | What you see when the answer is no |
+| --- | --- | --- |
+| 1. Shapes, which is the coverage | Does the font have a glyph for every character in the text? | Empty boxes, or some characters shown in a different font.<sup>7</sup> <sup>8</sup> |
+| 2. Instructions | Does the font also hold the instructions this script needs for combining and placing its glyphs? | Every character may appear, but the word is wrong. Symbols that should connect stand apart, or [marks](../../language-terms/writing-systems-and-scripts/mark.md) sit in the wrong place.<sup>9</sup> |
+| 3. Software | Does the software that picks and places the glyphs read those instructions and follow them? | The same wrong word. The font cannot fix this, because applying the instructions is the software's job.<sup>10</sup> |
+
+The second one is easy to miss, because no character is missing. In [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the letters kāf ك, tāʾ ت and bāʾ ب each have a shape for standing alone, but in the word كتب they connect. When we took the instructions out of three fonts, the letters stood apart.<sup>11</sup> In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the consonants न and द join as न्द, as in the word हिन्दी ("Hindi"). Some fonts have one combined shape for the two, and others have a shorter form of न that sits against द.<sup>12</sup> When we took the instructions out of three fonts, the न kept its full shape, with a small mark under it.<sup>13</sup> Unicode names that as the form to show when a font has no joined form.<sup>14</sup>
+
+An OpenType font keeps these instructions in two lists. [GSUB](gsub.md) says which glyphs to swap for others, and [GPOS](gpos.md) says where to place them.<sup>15</sup> Following them is called [text shaping](../text-shaping-and-layout/text-shaping.md), and the software that does it is a [shaping engine](../text-shaping-and-layout/shaping-engine.md).
 
 ### Why it matters in design systems
 
-You paste a person's name into a design and part of it turns into empty boxes. Or the name does appear, but in a style that is plainly not the one you chose. Both have the same cause. The text asked for characters your font holds no shape for, so the software either borrowed a shape from some other font, called a [fallback font](fallback-font.md), or found nothing at all and showed a placeholder box, called [tofu](tofu.md).<sup>3</sup>
+If we zoom out to look at a [design system](../../design-terms/design-system.md), font coverage is part of [typography](../../terms/typography.md), and is related to the [languages](../../language-terms/linguistics/language.md) you support and to the [components](../../design-terms/component.md) that show people's names and messages. It matters because your team does not write all the text in your product. People type their names too, and a character that the font does not cover may appear in another font, or as an empty box. So your team has to decide which characters a font must have before you choose it, including the characters in people's names. Then people can see their whole name in fonts that you chose.
 
-Every font runs out somewhere, and that is a matter of arithmetic, not of effort. [Unicode](../text-in-software/unicode.md), the standard that aims to give every character in every [script](../../language-terms/writing-systems-and-scripts/script.md) its own number, lists 172,808 characters in version 18.0.<sup>4</sup> A font in the [OpenType](opentype.md) format records how many shapes it holds in a slot of a fixed size.<sup>5</sup> The largest number that slot can hold is 65,535.<sup>6</sup> So one font cannot give every character a shape of its own. It has room for well under half of them. A product that has to show every script needs several fonts working together, and choosing which fonts is a design decision.
+Say your product uses Poppins, and a customer types the name Nguyễn. The buttons and headings look right, because your team wrote them in English. But Poppins does not cover the ễ, so the browser takes that one letter from another font, called a [fallback font](fallback-font.md). In our test, it had thinner strokes and small finishing lines that the letters beside it do not have. If the browser finds no font with an ễ, the customer may see a box in the middle of their name, called [tofu](tofu.md).
 
-Holding the shapes is also only the first of three levels of coverage, and a font can pass one level and fail the next.
-
-| Level           | The question to ask                                                                              | What you see when the answer is no                                                                                                    |
-| --------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. Shapes       | Does the font hold a shape for every character in the text?                                      | Empty boxes, or some characters shown in a different font.<sup>7</sup> <sup>8</sup>                                                                |
-| 2. Instructions | Does the font also hold the instructions this script needs for combining and placing its shapes? | Every character may appear, but the word is wrong. [Symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that should connect stand apart, or [marks](../../language-terms/writing-systems-and-scripts/mark.md) sit in the wrong place.<sup>9</sup> |
-| 3. Software     | Does the software that picks and places the shapes read those instructions and follow them?      | The same wrong word. The font cannot fix this, because applying the instructions is the software's job.<sup>10</sup>                   |
-
-Level 2 is the one people miss, because nothing looks missing. In many scripts, it is not enough to set one shape after the next. In [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the letters kāf ك, tāʾ ت and bāʾ ب each have a shape for standing alone, but in the word كتب they connect. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the consonants न and द join as न्द, as in the word हिन्दी ("Hindi"). Some fonts have one combined shape for the two, and others have a shorter form of न, called a half form, that sits against द.<sup>11</sup> These behaviours are required for the text to be correct, and the instructions for them have to be in the font.<sup>12</sup> When a font has a glyph for every one of those characters but none of the instructions, software may show them side by side, unconnected and unjoined. All the characters show up, and the word is still wrong to anyone who can read it.
-
-The instructions are kept in two lists inside the font. [GSUB](gsub.md) says which glyphs to swap for others, and [GPOS](gpos.md) says where to place them.<sup>13</sup> The work of following them is called [text shaping](../text-shaping-and-layout/text-shaping.md), the software that does it is a [shaping engine](../text-shaping-and-layout/shaping-engine.md), and writing that needs a lot of this work is said to need [complex text layout](../text-shaping-and-layout/complex-text-layout.md). To find out whether the font or the software is the cause, first set the letter spacing, the space added between all the characters, to zero, because in some tools extra space pulls connected symbols apart.<sup>14</sup> If the word is now right, the spacing was the cause. If not, show it in the same tool with another font made for that script. If it now comes out right, the cause is in your font. If it is still wrong, the cause may be the software.
-
-Coverage is counted in characters, so a label such as "supports Latin" does not tell you much either. Vietnamese is written in [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and the phrase Tiếng Việt ("Vietnamese") uses the letters ế and ệ, which each carry two marks at once. Unicode lists the characters Vietnamese needs in at least four separate groups of Latin characters,<sup>15</sup> and a font drawn with English in mind may hold only the first. So check coverage against the [languages](../../language-terms/linguistics/language.md) you support, one by one, and not against the name of a script. For many languages, [CLDR](../internationalization-and-localization/cldr.md), a free collection of data about languages, lists the characters that are commonly used.<sup>16</sup>
+Your team can find this before the customer does. Somebody compares the characters in the font with a list of the letters that Vietnamese uses. [CLDR](../internationalization-and-localization/cldr.md), a free collection of data about languages, has such a list for many languages.<sup>16</sup> When we compared them, Poppins had no glyph for 44 of the 89 lowercase letters on the Vietnamese list.<sup>17</sup> So your team can choose another font, or keep Poppins and name a second font for Vietnamese. Then check the [line height](../../design-terms/typography/line-height.md) too, because an ễ has two marks above the letter and needs more room.
 
 ### Common mistake
 
-Checking the font against your own text and stopping there. The labels, buttons and headings in a product are written by the team, so they are easy to check. The text that breaks coverage is written by other people: names, addresses, messages and search terms, in whatever script those people write. Nobody can list it in advance. A font that covers every word in the design file can still lack glyphs for a customer's name, which can show as boxes on the first day, and the person who sees the boxes is the person whose name it is.
+**Trusting a label such as "supports Latin".** Coverage is counted in characters, and a script is shared by many languages that need different ones. Vietnamese is written in [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and Unicode lists the characters it needs in at least four separate groups of Latin characters.<sup>18</sup> A font made for English may cover only the first. Google Fonts offers Poppins for "latin" and "latin-ext", which means extended Latin, and it still has no ễ.<sup>19</sup> So check the font for each language you support, one by one, and not for the name of a script.
 
 ### In practice
 
-* **Decide the scripts first, then choose the fonts.** List every script the product must display, including the text people type in. Name a font for each one on purpose, so the choice is not left to whatever the device happens to have. The [Noto fonts](noto-fonts.md) are a free collection built to fill these gaps.
-* **Test with a real word and a real reader.** A grid of single characters only tests level 1. Type a real word in the script, and ask someone who reads it whether it looks right. That check touches all three levels, but only for the characters in that word and the software you ran it in. So test several words in each language, and repeat it in each tool your text passes through. A font can also list a character and draw it with the shape of another one. In our test on a Mac, Menlo drew Georgian capitals with the shapes of the small letters, so nothing looked missing (December 2026).
-* **Check each [weight](font-weight.md) and style.** Bold and italic are usually separate font files, and they can cover less than the regular one. A family that mixes scripts will sometimes leave a script such as Arabic out of its italic.<sup>17</sup>
+* **Make the list first, then choose the fonts.** List the languages your product shows, and the ones people use for names, addresses and messages. Nobody can list every name in advance, so name a font for each script on purpose, and do not leave the choice to the device. The [Noto fonts](noto-fonts.md) are a free collection built to fill these gaps.
+* **Test with a real word and a real reader.** A grid of single characters tests only the shapes. Type several real words in each language, in each tool your text passes through, and ask someone who reads it whether they look right. That checks the shapes, the instructions and the software together. A font can also list a character and draw it with the shape of another one. In our test on a Mac, the font Menlo drew [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) capitals with the shapes of the small letters, so nothing looked missing (December 2026).
+* **Find the cause before you change the font.** When every character is there and the word is still wrong, the cause can be the font, the software, or extra [letter spacing](../../design-terms/typography/letter-spacing.md) that pulls connected symbols apart.<sup>20</sup> The page on [shaping engines](../text-shaping-and-layout/shaping-engine.md) shows how to find out which.
+* **Check each [weight](font-weight.md) and style.** Bold and italic are usually separate font files, and they can cover less than the regular one. A family that mixes scripts will sometimes leave a script such as Arabic out of its italic.<sup>21</sup> The Arial on our Mac does this (December 2026).
 * **Check the file you ship, not the font you licensed.** Font files are often cut down to make them smaller, which is called [font subsetting](font-subsetting.md), and the cut can remove characters or instructions that the full font had.
 
 ***
@@ -89,11 +92,12 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 <details>
 
-<summary>To make a list for your font: which characters does it need? (8)</summary>
+<summary>To make a list for your font: which characters does it need? (9)</summary>
 
 * [Autonym](../../language-terms/linguistics/autonym.md): the name of a language in that language. A language picker can show many scripts in one small menu, so check every name in it
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Coverage is counted in characters, so list the ones people can type as well as the ones in your design
 * [CLDR](../internationalization-and-localization/cldr.md): a free collection of data about languages. For many languages it lists the characters in common use, so start your list from there
+* [Component](../../design-terms/component.md): a form field or a profile card shows text that people typed. Look at those first, because your team did not write that text
 * [Language](../../language-terms/linguistics/language.md): make the list for each language. "Supports Latin" does not tell you whether the font covers Vietnamese
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): Unicode keeps the Latin characters that Vietnamese needs in at least four groups, and a font made for English may cover only the first
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. List every script your product has to show, and then choose a font for each one
@@ -104,10 +108,11 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 <details>
 
-<summary>To find out why text looks wrong: is a shape missing, or an instruction? (5)</summary>
+<summary>To find out why text looks wrong: is a shape missing, or an instruction? (6)</summary>
 
 * [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. A word in another style is a sign that yours does not cover it
 * [Glyph](glyph.md): the shape a font holds for a character. When a font has no glyph for a character, no setting can add it
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): the space added between all the characters. Set it to zero before you blame the font, because in some tools extra space pulls connected symbols apart
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. A font can have the mark and lack the instructions for placing it, so the mark sits in the wrong place
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. When symbols that should connect stand apart, the shapes are there and the instructions may be missing
 * [Tofu](tofu.md): the empty box people see when no available font covers a character
@@ -116,11 +121,12 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 <details>
 
-<summary>To test real words: does the whole word come out right? (8)</summary>
+<summary>To test real words: does the whole word come out right? (9)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font can cover every letter and still not connect them, so test a word and not single letters
 * [Complex text layout](../text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. In those scripts, a font that covers every character can still show a word wrongly
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): some consonants join, as न and द do. A font can cover both of those and not have the instruction to join them
+* [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): a font can list the Georgian capitals and draw them as small letters, so compare the two and do not trust the list
 * [GPOS](gpos.md): the part of a font that says where glyphs go. A font can cover the marks of a script and lack this part, so software cannot tell where to put them
 * [GSUB](gsub.md): the part of a font that lists which glyphs to swap. Without the swaps that a script needs, characters that the font covers can appear in the wrong form
 * [OpenType](opentype.md): the most widely used format for font files. A font in this format can hold the instructions for a script, or leave them out
@@ -131,13 +137,16 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 <details>
 
-<summary>To choose the files you ship: what does each one cover? (5)</summary>
+<summary>To choose the files you ship: what does each one cover? (8)</summary>
 
+* [Design system](../../design-terms/design-system.md): shares decisions across teams. Write down what a font has to cover, so that each team does not have to work it out again
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. The copy can cover less than the font you tested
 * [Font weight](font-weight.md): how thick the strokes are. A bold file can cover fewer characters than the regular one, so check each file
+* [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. When you choose a font for a language with taller marks, the old line height may be too small
 * [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Use it to fill a gap, and check that the family for your script has every character you need
 * [SIL fonts](sil.md): free fonts from SIL Global. Look here for symbols that many other fonts leave out
 * [Typeface](typeface.md): the design that a font carries. It is drawn for particular scripts, so its name does not tell you which languages the files cover
+* [Typography](../../terms/typography.md): the work of deciding how written text looks. A character that the font does not cover may appear in another font, and then it does not get the look you chose
 
 </details>
 
@@ -168,7 +177,7 @@ Checking the font against your own text and stopping there. The labels, buttons 
 
 1. "The character map of a font defines the mapping of characters to glyphs for that font" - CSS Fonts Module Level 3, W3C Recommendation, section 2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 2. "This allows for differences in available fonts across platforms and for differences in the range of characters supported by individual fonts" - CSS Fonts Module Level 3, W3C Recommendation, section 3.1 [https://www.w3.org/TR/css-fonts-3/#font-family-prop](https://www.w3.org/TR/css-fonts-3/#font-family-prop)
-3. "If a document contains characters not supported by the character maps of the fonts contained in a font family list, a user agent may use a system font fallback procedure to locate an appropriate font that does. If no appropriate font can be found, some form of "missing glyph" character will be rendered by the user agent" - CSS Fonts Module Level 3, W3C Recommendation, section 2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+3. Our own test, December 2026: the font file of Poppins Regular on Google Fonts has a glyph for A to Z and a to z, and none for ễ (U+1EC5). On a web page, in Chrome 159 and Firefox 162 on a Mac, the ễ in the name Nguyễn came from another font, in regular and in bold. The file is at [https://github.com/google/fonts/tree/main/ofl/poppins](https://github.com/google/fonts/tree/main/ofl/poppins)
 4. "Unicode 18.0 adds 13,007 characters, for a total of 172,808 characters" - Unicode 18.0.0, The Unicode Consortium [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
 5. "uint16 numGlyphs The number of glyphs in the font" - maxp: Maximum Profile, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/maxp](https://learn.microsoft.com/en-us/typography/opentype/spec/maxp)
 6. "uint16 16-bit unsigned integer" - OpenType Font File, Data types, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otff](https://learn.microsoft.com/en-us/typography/opentype/spec/otff)
@@ -176,10 +185,14 @@ Checking the font against your own text and stopping there. The labels, buttons 
 8. "If no matching face exists or the matched face does not contain a glyph for the character to be rendered, the next family name is selected and the previous three steps repeated" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 9. "Some legacy fonts may include a given character in the character map but lack the shaping information (e.g. OpenType layout tables or Graphite tables) necessary for correctly rendering text runs containing that character" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 10. "In all cases, the text-processing client is responsible for applying, combining, and arbitrating among features and rendering the result" - Registered features, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags](https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags)
-11. "If the coded character sequence would normally render with a full conjunct, but such a conjunct is not available, the fallback rendering is to use half-forms" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
-12. "many other features are used to activate capabilities that are required for correct display of text; for example, required ligatures for Arabic script, or positioning of mark glyphs" - OpenType specification overview (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
-13. GSUB "Contains information about glyph substitutions" GPOS "Contains information about X and Y positioning of glyphs" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
-14. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
-15. "The Vietnamese vowels and other letters are found in the Basic Latin, Latin-1 Supplement, and Latin Extended-A blocks. Additional precomposed vowels and tone marks are found in the Latin Extended Additional block" - The Unicode Standard, Version 18.0, section 7.1 Latin [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+11. Our own test, December 2026: كتب in Noto Sans Arabic, Cairo and Amiri, in Chrome 159 and Firefox 162 on a Mac. Each font was shown with its OpenType features and without them. Without them, the letters of كتب stood apart, in every font and in both browsers
+12. "If the coded character sequence would normally render with a full conjunct, but such a conjunct is not available, the fallback rendering is to use half-forms" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
+13. Our own test, December 2026: हिन्दी in Noto Sans Devanagari, Hind and Poppins, in Chrome 159 and Firefox 162 on a Mac. Each font was shown with its OpenType features and without them. Without them, the न in हिन्दी had its full shape with a visible virama, in every font and in both browsers
+14. "If those are not available, the fallback rendering should use an explicit (visible) virama" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
+15. GSUB "Contains information about glyph substitutions" GPOS "Contains information about X and Y positioning of glyphs" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
 16. "The exemplar character sets contain the commonly used letters for a given modern form of a language" - Exemplar Characters, Unicode CLDR Project [https://cldr.unicode.org/translation/core-data/exemplars](https://cldr.unicode.org/translation/core-data/exemplars)
-17. "Fonts that support a mixture of scripts will sometimes omit specific scripts such as Arabic from the set of glyphs supported in the italic face" - CSS Fonts Module Level 3, W3C Recommendation, section 3.4 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+17. Our own count, December 2026: the main exemplar characters for Vietnamese in CLDR, compared with the character map of Poppins Regular. The list is at [https://github.com/unicode-org/cldr/blob/main/common/main/vi.xml](https://github.com/unicode-org/cldr/blob/main/common/main/vi.xml)
+18. "The Vietnamese vowels and other letters are found in the Basic Latin, Latin-1 Supplement, and Latin Extended-A blocks. Additional precomposed vowels and tone marks are found in the Latin Extended Additional block" - The Unicode Standard, Version 18.0, section 7.1 Latin [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+19. Our own check, December 2026: the file that describes Poppins on Google Fonts names the subsets "devanagari", "latin" and "latin-ext" [https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb](https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb)
+20. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
+21. "Fonts that support a mixture of scripts will sometimes omit specific scripts such as Arabic from the set of glyphs supported in the italic face" - CSS Fonts Module Level 3, W3C Recommendation, section 3.4 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
