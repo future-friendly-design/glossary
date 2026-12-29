@@ -53,7 +53,7 @@ If we zoom out to look at a [design system](../design-system.md), leading is par
 
 A brand guideline may say "16 point type with 24 point leading". For a print designer, that is the whole step, from one baseline to the next. Say the font sets aside 19 points for its symbols. Somebody who reads the 24 as extra space adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
 
-So when a number arrives with the word leading, first ask which of the two measurements it is. If it is only the extra space, add the font's [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md), the two numbers in the font file for the height it sets aside, and save the result as line height. Check the value again when you add a [language](../../language-terms/linguistics/language.md) or change the [typeface](../../programming-terms/fonts/typeface.md).
+So when a number arrives with the word leading, first ask which of the two measurements it is. If it is only the extra space, add the height that the font sets aside at that text size, which is its [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) together, and save the result as line height. Check the value again when you add a [language](../../language-terms/linguistics/language.md) or change the [typeface](../../programming-terms/fonts/typeface.md).
 
 ### Example
 
