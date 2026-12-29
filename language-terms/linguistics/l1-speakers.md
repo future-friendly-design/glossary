@@ -78,7 +78,7 @@ Show people whole words in real components, and ask about three things:
 
 When the problem is in a shared component, fix it there, so that every product can get the fix. When it is in the font, you may need to choose another font. To see what else a written language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
-If the language is a sign language and your product has signed videos, ask deaf people who grew up with it to work on them with you and to check the signing.<sup>11</sup> If the language is not written, ask L1 speakers to listen to the audio.
+If the language is a sign language and your product has signed videos, ask deaf people who grew up with it to work on them with you and to check the signing.<sup>11</sup> If the language is not written and your product has audio in it, ask L1 speakers to listen to it.
 
 Some people have two first languages. If a form asks for a first language, as a census does, let people give more than one, and show the [names of the languages](exonym.md) in the language of the page.
 

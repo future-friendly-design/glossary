@@ -60,7 +60,7 @@ L2 says when somebody learned a language. It does not say how well they use it. 
 
 A language can have more L2 speakers than L1 speakers, as Swahili does.<sup>4</sup> So a number that counts only L1 speakers can leave out most of the people who use a language.
 
-When people read, long sentences and paragraphs can be even more confusing for L2 speakers than for others.<sup>5</sup> When people speak, software that turns speech into text can make more errors for L2 speakers than for L1 speakers. A study from 2021 tested three such tools in Swedish. When people read sentences aloud to the tools, all three made more errors for L2 speakers. In conversation, only one of the three was clearly worse for them.<sup>6</sup>
+When people read, long sentences and paragraphs can be even more confusing for L2 speakers than for others.<sup>5</sup> When people speak, software that turns speech into text can make more errors for L2 speakers than for L1 speakers. A study from 2021 tested three such tools on recordings in Swedish. When people read sentences aloud, all three made more errors for L2 speakers. In conversation, only one of the three was clearly worse for them.<sup>6</sup>
 
 ### Why it matters in design systems
 
