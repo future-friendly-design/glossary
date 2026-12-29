@@ -82,9 +82,9 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 
 ### In practice
 
-* **Choose a typeface for each script.** When your main typeface does not have a script, look for a companion with strokes about as thick, symbols that look about as big, and the same feeling, such as friendly or serious. Have someone who reads the script judge it in real words, because a person who cannot read it can only compare shapes. Chinese, Japanese and Korean share characters, but their readers expect small differences in the shapes, so choose a typeface for each of these languages.
-* **Then check it for each language.** A typeface can have a script and still lack a letter, as Poppins does for Vietnamese. If a letter is missing, choose another typeface for that language, or one for the whole product that has every letter. [Font coverage](font-coverage.md) shows how to check.
-* **Name the tokens your designs use by role, such as body text, and not by typeface.** `font-family-body` can keep its name when a theme gives it another typeface, and `font-family-poppins` cannot.
+* **Choose a typeface for each script.** When your main typeface does not have a script, look for a companion with strokes about as thick, symbols that look about as big, and the same feeling, such as friendly or serious. Have someone who reads the language judge it in real words, because a person who cannot read it can only compare shapes. Simplified Chinese, Traditional Chinese, Japanese and Korean share characters, but their readers expect small differences in the shapes, so choose a typeface for each of the four.
+* **Then check it for each language.** A typeface can have a script and still lack a letter, as Poppins does for Vietnamese. If a letter is missing, choose another typeface for that language, or one for the whole product that has every letter. [Font coverage](font-coverage.md) shows how to check, and what to do for single names.
+* **Name the tokens your designs use by role, such as body text, and not by typeface.** `font-family-body` can keep its name when a theme gives it another typeface. The name `font-family-poppins` would then be wrong.
 * **Check the weights and styles before you rely on them.** Every font family has its own,<sup>15</sup> and your product can have fewer than Figma shows. So ask a developer which font files it loads. Where a bold or an italic has no file, software may fake it (see [faux bold](faux-bold.md) and [faux italic](faux-italic.md)).
 
 ***
@@ -117,7 +117,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 <summary>To add a language: which typeface goes beside the one you have? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters connect, so ask somebody who reads it to judge a typeface by whole words
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. One character can need another shape in each language, so choose a typeface for each of the three
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. One character can need another shape in Simplified Chinese, Traditional Chinese, Japanese and Korean, so choose a typeface for each of the four
 * [Font coverage](font-coverage.md): the characters a font has shapes for. A typeface drawn for Latin can still lack letters that Vietnamese needs, so check each language
 * [Language](../../language-terms/linguistics/language.md): list the scripts that your languages are written in, and choose a typeface for each script
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a typeface drawn only for Latin has no shapes for Thai or Arabic text
