@@ -53,9 +53,17 @@ If we zoom out to look at a [design system](../design-system.md), cap height is 
 
 Say your team puts an icon beside a heading of `2.5rem` (40px), at a set distance from the baseline, as some icon sets do.<sup>13</sup> A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. If your team keeps that distance in one component, somebody changes it there once, and the icon moves up by 1.5 pixels wherever the component is used.
 
-The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>14</sup> With taller capitals, that box gets taller, and the button may grow.
+The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>14</sup> With taller capitals, that box gets taller, and the button may grow, so check the padding. Without a trim, the button's height usually depends on the [line height](line-height.md).<sup>15</sup>
 
-When you add a language in a script without capitals, such as Hebrew, ask somebody who reads the script what the icon should line up with.
+When you add a language in a script without capitals, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>16</sup> or Hebrew, ask somebody who reads the script what the icon should line up with.
+
+### Do and don't
+
+| Do | Don't |
+| --- | --- |
+| In one Figma text layer, type a large `Hx` in the old and new font.<sup>17</sup> Compare their heights. | Compare only font sizes. |
+| Choose a label size that keeps the x about the same height. Lowercase letters matter more in small text.<sup>18</sup> For labels in capitals, compare the H. Then check the icon. | Match only the H. The new x can be much shorter than the old.<sup>19</sup> |
+| Test labels in the product, with your languages' accents, such as É (French) and Ế (Vietnamese). For cut-off accents, see the page Line height. | Use `overflow: hidden` with a trim. This can hide accents, so Ế looks like E.<sup>20</sup> |
 
 ***
 
@@ -67,11 +75,12 @@ When you add a language in a script without capitals, such as Hebrew, ask somebo
 
 <details>
 
-<summary>To line up a label with an icon or a button: what changes when the font does? (5)</summary>
+<summary>To line up a label with an icon or a button: what changes when the font does? (6)</summary>
 
 * [Component](../component.md): a reusable part of an interface, such as a button. If it puts an icon beside a label, check the two together when the cap height changes
 * [Design system](../design-system.md): a rule such as "centre the icon on the cap height" works for scripts with capitals, so a system that supports other scripts needs another rule for them
 * [Font](../../programming-terms/fonts/font.md): a font file can store its cap height, so a new font can move the line that an icon is centred on
+* [Line height](line-height.md): how much space each line of text takes up. When it is small, the accent on a capital such as É can be cut off
 * [Typeface](../../programming-terms/fonts/typeface.md): capitals can be taller in one typeface than in another at the same font size, so check the icon beside a label again
 * [Vertical trim](vertical-trim.md): can end the text box at the top of the capitals. When the font changes, the box can get taller or shorter, and the button with it
 
@@ -81,26 +90,27 @@ When you add a language in a script without capitals, such as Hebrew, ask somebo
 
 <summary>To add a language: does the script have capitals, and do they carry accents? (8)</summary>
 
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has no capitals, so there is no cap height to line an icon up with. Ask somebody who reads it where the icon should sit
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital letters, so a Cyrillic font has a cap height to line up with
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark such as the accent on É. The cap height leaves it out, so it sits outside a box that is trimmed to the capitals
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital letters, so a rule about cap height can work for Greek text
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no capitals. On the web, every font still has a cap height, but the number may not match the height of any Hebrew letter
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. If it is written without capitals, a rule about cap height does not help its text
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital letters. The ones with an accent on top reach above the cap height, so test a label with a letter such as É
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A capital can carry one or more, and the cap height stays the same
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. If it has no capitals, ask somebody who reads it what an icon should line up with
 
 </details>
 
 <details>
 
-<summary>To compare the heights of a typeface: which measurement is which? (7)</summary>
+<summary>To compare the heights of a typeface: which measurement is which? (8)</summary>
 
 * [Ascender](ascender.md): the part of a letter such as h that reaches above the x-height. Its top can be higher than the capitals, so it is measured separately from the cap height
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): how much room a font asks for above and below the baseline. The ascent is another measurement than the cap height
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. The cap height is measured up from it
 * [Descender](descender.md): the part of a glyph that drops below the baseline, such as the tail of a p. The cap height does not include it
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Lining digits are usually as tall as the capitals, so they suit a heading in capitals
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A capital can carry one or more, and the cap height stays the same
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The cap height is the height of one kind of symbol, the flat-topped capitals
 * [x-height](x-height.md): the matching measurement for short lowercase letters, such as x
 
@@ -138,3 +148,9 @@ When you add a language in a script without capitals, such as Hebrew, ask somebo
 12. "It’s easy to vertically center the text container to an icon" "this often doesn’t yield the intended visual effect" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024, section 6 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 13. "vertical-align: -.125em" - Bootstrap Icons 1.13.2, bootstrap-icons.css [https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css](https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css)
 14. "Use the cap-height baseline as the over edge" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+15. Our own test, December 2026: a button with the label Save, 16px text, a 24px line height and 12px of padding, in 23 fonts, in Chrome 159 and Firefox 162 on a Mac. Without a trim, it was 48 pixels tall in every font. With the line height left to the font (`normal`), it was 40 to 48 pixels. With `text-box: trim-both cap alphabetic` on the label, it was 34 to 36.2 pixels. With an icon of 20 pixels beside the trimmed label, it was 44 pixels tall in every font, because the icon was taller than the capitals
+16. "There is no case distinction" - Arabic orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+17. "Many text properties can be set on individual characters" - Working with Text, Figma Developer Docs, Plugin API [https://developers.figma.com/docs/plugins/working-with-text/](https://developers.figma.com/docs/plugins/working-with-text/)
+18. "Legibility of fonts, especially at small font sizes, is determined more by the size of lowercase letters than by the size of uppercase letters" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
+19. Our own test, December 2026: the H and the x of both fonts from Google Fonts, at the same font size, in Chrome 159 and Firefox 162 on a Mac. As a share of the font size, the H was 71.4 percent in Open Sans and 72.3 percent in Josefin Sans. The x was 53.5 and 41.4 percent. With the H equally tall, the x of Josefin Sans is 24 percent shorter
+20. Our own test, December 2026: ẾÉH in Open Sans and Inter, with 32px text and a 48px line height, in Chrome 159 and Firefox 162 on a Mac. With `text-box: trim-both cap alphabetic` and `overflow: hidden` on the label, both accents were gone. Without the trim, both were whole
