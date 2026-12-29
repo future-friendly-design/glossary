@@ -15,7 +15,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,46 +36,52 @@ tags:
 
 Font subsetting is the practice of making a smaller copy of a font file by keeping only the glyphs and instructions needed for the characters a product expects to use.<sup>1</sup>
 
-A [font](font.md) is a file that holds one or more shapes, called [glyphs](glyph.md), for each [character](../text-in-software/character.md) it covers, together with instructions for swapping and placing those glyphs. A subset is a smaller part taken from a whole set, so the smaller copy made from a font is called a subset font, or just a subset.<sup>2</sup>
+A [font](font.md) is a file that holds one or more shapes, called [glyphs](glyph.md), for each [character](../text-in-software/character.md) it covers, together with instructions for swapping and placing those glyphs. The letters of an [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) word connect because of such instructions. A subset is a smaller part taken from a whole set, so the smaller copy made from a font is called a subset font, or just a subset.<sup>2</sup>
 
 A font that is not already on a reader's device has to be downloaded before a page can use it, so a smaller file can help the text appear sooner. For example, we made a copy of the font Open Sans with only the letters, digits and punctuation of basic English. The full web font was 262 kilobytes, and the copy was 47.<sup>3</sup> Fonts for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) can be too large to be practical on the web.<sup>4</sup>
 
-There are two common ways to do it:
+There are two common ways to make a subset:
 
-| Way | How it works | Who decides what a reader gets |
+| Way | How it works | What a reader gets |
 | --- | --- | --- |
-| Cut it once | One smaller file is made in advance from a list of characters. Everything not on the list is removed. | Whoever wrote the list. |
-| Cut it into slices | The font is split into several files, each labelled with the characters it holds. The browser downloads a slice only when the page uses a character from it.<sup>5</sup> | The text on the page, each time. |
+| Cut it once | One smaller file is made in advance from a list of characters. Everything not on the list is removed. | The same file on every page, with what somebody put on the list. |
+| Cut it into slices | The font is split into several files, each labelled with the characters it holds. The browser downloads a slice only when the page uses a character from it.<sup>5</sup> | Only the slices that the text on the page needs. |
 
-On the web, the label on a slice is written in [CSS](../css.md), the language that sets how web pages look, with a setting called `unicode-range`. A browser is not allowed to use a slice for any character outside its label.<sup>6</sup> Google Fonts, a service that sends fonts to websites, uses slices extensively.<sup>7</sup>
+On the web, the label on a slice is written in [CSS](../css.md), the language that sets how web pages look, with a setting called `unicode-range`. A browser uses a slice only for the characters on its label.<sup>6</sup> Google Fonts, a service that sends fonts to websites, uses slices extensively.<sup>7</sup>
 
-No error message appears when a cut takes away too much. These are the things that can be lost:
+No error message appears when a cut takes away too much. These things can be lost:
 
 | What can be lost | What a reader then sees |
 | --- | --- |
-| Characters that nobody put on the list | Those characters in another font, called a [fallback font](fallback-font.md),<sup>8</sup> or as empty boxes, called [tofu](tofu.md), when the device has no font for them |
-| Characters that nobody sees, such as the joiner, which tells software how two [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) join. They are easy to leave off the list | Symbols that should be joined and are not. When we left the joiner out of a cut, the Sinhala word ශ්‍රී ("Sri", as in Sri Lanka) lost its joined form<sup>9</sup> |
-| The instructions a [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used for writing, needs. A subsetting tool has settings for which ones are kept<sup>10</sup> | Every character, and still a wrong word. In [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), the letters kāf ك, tāʾ ت and bāʾ ب connect in the word كتب. When we cut the instructions out of three fonts, the letters stood apart<sup>11</sup> |
-| Extra designs, such as [small caps](../../design-terms/typography/small-caps.md) and digits of equal width, one of the [figure styles](../../design-terms/typography/figure-styles.md). One widely used tool removes both unless somebody asks for them<sup>12</sup> | Ordinary digits, and small caps that the browser usually makes by shrinking capitals |
-| The drawing of the empty box itself. The same tool removes it unless somebody asks for it<sup>13</sup> | In Chrome, there can be an empty space for a character that no font on the device has<sup>14</sup> |
+| Characters that are not on the list | Those characters in another font, called a [fallback font](fallback-font.md),<sup>8</sup> or empty boxes, called [tofu](tofu.md) |
+| Characters that nobody sees, such as the joiner, which tells software how two [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) join | Symbols that no longer join. Without the joiner, the Sinhala word ශ්‍රී ("Sri", as in Sri Lanka) lost its joined form<sup>9</sup> |
+| Instructions | Every character, in a word that is still wrong. The letters of the Arabic word كتب ("books") can stand apart<sup>10</sup> |
+| [Small caps](../../design-terms/typography/small-caps.md), which are small capital letters | Capitals that the browser usually makes smaller by itself |
+| Digits of equal width, one of the [figure styles](../../design-terms/typography/figure-styles.md) | Digits that may no longer line up in a table |
+| The drawing of the empty box | In Chrome, sometimes a gap where the box should be<sup>11</sup> |
 
-Slices can lose instructions too, when an instruction links a character in one slice to a character in another.<sup>15</sup> A report from 2020 by a working group at W3C, the body that sets web standards, gives an example from the scripts of India. Some of them share characters. When one font for two such scripts is sliced by script, the shared characters come from only one slice, and the report says that the text becomes unreadable.<sup>16</sup>
+fontTools, a widely used tool for cutting fonts, removes small caps, digits of equal width<sup>12</sup> and the drawing of the box<sup>13</sup> unless somebody asks for them. It also has settings for which instructions stay.<sup>14</sup>
+
+Slices can lose instructions too. An instruction can link two characters, and it can be lost when they are in different slices.<sup>15</sup> In India, some [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of symbols used to write one or more [languages](../../language-terms/linguistics/language.md), share characters. Say one font covers two of these scripts, and is cut into a slice for each. The shared characters then come from only one of the slices. The text becomes unreadable, says a report from 2020 by a working group of W3C, the body that sets web standards.<sup>16</sup>
 
 A licence can have a rule about the cut as well. Under the SIL Open Font License, which many free fonts use, a cut counts as a change to the font, so the smaller copy may need another name.<sup>17</sup> The page on [SIL fonts](sil.md) explains the licence.
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), font subsetting is part of the code that brings your fonts to a page, and is related to [font coverage](font-coverage.md), the set of characters a font has glyphs for, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because the font that readers receive may no longer be the font your team chose and tested. A step in the code can cut it, or the service that sends the fonts can, and a designer may never see that happen. So your team has to decide what may be cut out of a font to make it smaller, and what has to stay: which characters, which instructions and which extra designs. Then pages can load faster, and people still see their words in the font you chose.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), font subsetting is part of the code that brings your fonts to a web page, and is related to [font coverage](font-coverage.md), the set of characters a font has glyphs for, and to the languages you support. It matters because the font that readers receive may no longer be the font your team chose and tested. A step in the code can cut it, or the service that sends the fonts can, and a designer may never see that happen. So your team has to decide what may be cut out of a font to make it smaller, and what has to stay: which characters, which instructions for joining and placing them, and which extra shapes, such as small caps. Then pages can load faster, and people still see their words in the font you chose.
 
 Say your team designs with Open Sans. To make the pages load faster, a developer cuts the font down to the characters of basic English. The design tool still has the full font, so every design looks right. Then a customer with the Turkish name Doğan signs in. The smaller file has no ğ, so the browser takes that one letter from another font, and the name is shown in two fonts. We saw this in Chrome and in Firefox.<sup>18</sup>
 
-So the designer and the developer write the list together, before the cut. They start from the languages the product supports and the names that people type, and not from the words on the page today. [CLDR](../internationalization-and-localization/cldr.md), a free collection of data about languages, lists the letters that many languages use. Its main lists are only a start, because they leave out nearly all capitals, digits and punctuation, and the characters that nobody sees.<sup>19</sup> So the designer and the developer add those too. If the product also has a font for Arabic, they ask for all of its instructions to be kept, and somebody who reads Arabic checks several words in the new file, because one word can look right when others are wrong.<sup>20</sup>
+So the designer and the developer write the list together, before the cut. They start from the languages that the product supports and the names that people type, and not from the words on the page today. [CLDR](../internationalization-and-localization/cldr.md), a free collection of data about languages, lists the letters of many languages, such as [Turkish](https://www.unicode.org/cldr/charts/49/summary/tr.html), under "Main Letters". That list leaves out nearly all capitals, digits and punctuation, and the characters that nobody sees,<sup>19</sup> so they add those.
+
+If the product also has a font for Arabic, the developer keeps all of its instructions. Then somebody who reads Arabic checks several words in the new file, because one word can look right when others are wrong.<sup>20</sup>
 
 Ask these questions before the smaller font goes out:
 
+* **Does the new file still cover each language?** The page on font coverage shows a way to check.
 * **Were the instructions kept for every other script too?** Do the same check as for Arabic, with someone who reads the script.
-* **What happens to a character outside the subset?** Choose a fallback font for each script, on purpose, and one each for Japanese, Korean, Simplified Chinese and Traditional Chinese.
-* **Is it tested again when the release process changes?** A subset is made by a setting, and a setting can change without anyone looking at the text.
+* **What happens to a character outside the subset?** Choose a fallback font for each script. Japanese, Korean, Simplified Chinese and Traditional Chinese need one each.
+* **Is the subset tested again when the release process changes?** A subset is made by a setting, and a setting can change without anyone looking at the text.
 
 ***
 
@@ -159,11 +165,11 @@ Ask these questions before the smaller font goes out:
 7. "For example, a font which supports Latin, Greek, and Cyrillic can be split into three subsets; typically only one will be downloaded. Google Fonts uses this approach extensively" - Progressive Font Enrichment: Evaluation Report, W3C Working Group Note, section 2.5 [https://www.w3.org/TR/PFE-evaluation/](https://www.w3.org/TR/PFE-evaluation/)
 8. "If no matching face exists or the matched face does not contain a glyph for the character to be rendered, the next family name is selected and the previous three steps repeated" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
 9. Our own test, December 2026: ශ්‍රී in Noto Sans Sinhala, in Chrome 159 and Firefox 162 on a Mac, in copies cut to the main list of Sinhala in CLDR. Without U+200D the word showed two separate symbols and a visible mark. With it, the word was the same as in the full font. दर्‍या, in Noto Sans Devanagari and with the main list of Marathi, also lost its form
-10. "Specify (=), add to (+=) or exclude from (-=) the comma-separated set of OpenType layout feature tags that will be preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
-11. Our own test, December 2026: كتب in copies of Noto Sans Arabic, Cairo and Amiri, made with fontTools, in Chrome 159 and Firefox 162 on a Mac. With the default settings the letters connected. With a setting that keeps no features, they stood apart in all three fonts and both browsers
+10. Our own test, December 2026: كتب in copies of Noto Sans Arabic, Cairo and Amiri, made with fontTools, in Chrome 159 and Firefox 162 on a Mac. With the default settings the letters connected. With a setting that keeps no features, they stood apart in all three fonts and both browsers
+11. Our own test, December 2026: characters that no font on our Mac has, in copies of 26 fonts that fontTools cut down with its default settings. Chrome 159 showed an empty space in all of them. In three, we also asked fontTools to keep the drawing, and Chrome showed a box. In the other 23, we also gave the copy a `unicode-range` in the CSS, and Chrome showed a box from another font. Firefox 162 showed a box of its own each time
 12. "By default, 'calt', 'ccmp', 'clig', 'curs', 'dnom', 'frac', 'kern', 'liga', 'locl', 'mark', 'mkmk', 'numr', 'rclt', 'rlig', 'rvrn', and all features required for script shaping are preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
 13. "When including a '.notdef' glyph, remove its outline. This saves a few bytes. [default]" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
-14. Our own test, December 2026: characters that no font on our Mac has, in copies of 26 fonts that fontTools cut down with its default settings. Chrome 159 showed an empty space in all of them. In three, we also asked fontTools to keep the drawing, and Chrome showed a box. In the other 23, we also gave the copy a `unicode-range` in the CSS, and Chrome showed a box from another font. Firefox 162 showed a box of its own each time
+14. "Specify (=), add to (+=) or exclude from (-=) the comma-separated set of OpenType layout feature tags that will be preserved" - subset, fontTools documentation [https://fonttools.readthedocs.io/en/latest/subset/index.html](https://fonttools.readthedocs.io/en/latest/subset/index.html)
 15. "Unlike traditional font subsetting approaches Incremental Font Transfer retains the encoding of layout rules between segments" - Incremental Font Transfer, W3C Candidate Recommendation Draft, section 1 [https://www.w3.org/TR/IFT/](https://www.w3.org/TR/IFT/)
 16. "the shared characters will be rendered from only one of the subsets based on the priority of the unicode range declarations. As a result syllable clustering and glyph shaping doesn't work correctly; the text doesn't just look less beautiful, it becomes unreadable" - Progressive Font Enrichment: Evaluation Report, W3C Working Group Note, section 2.8 [https://www.w3.org/TR/PFE-evaluation/#fail-subset](https://www.w3.org/TR/PFE-evaluation/#fail-subset)
 17. "Removing any parts of the font when delivering a webfont to a browser, including unused glyphs and smart font code, is considered modification. This is permitted by the OFL but would not normally allow the use of RFNs" - OFL-FAQ, question 2.6, SIL Open Font License. RFNs are names that the makers of a font have reserved [https://openfontlicense.org/ofl-faq/](https://openfontlicense.org/ofl-faq/)
