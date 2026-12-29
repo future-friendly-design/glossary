@@ -165,7 +165,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that a user types (set it apart in the code), so that it cannot change the order of the Syloti Nagri text around it
 * [Hebrew script](hebrew-script.md): runs right to left. Test Syloti Nagri text with a Hebrew name and punctuation in it, because the punctuation can land in the wrong place
 * [Left-to-right](left-to-right.md): the direction Syloti Nagri runs in, so Syloti Nagri text is aligned to the left by default
-* [Right-to-left](right-to-left.md): the opposite direction to Syloti Nagri. If you add a language that runs this way, the whole layout has to be mirrored, not only the text
+* [Right-to-left](right-to-left.md): the opposite direction to Syloti Nagri. If you add a language written this way, most of the layout has to be mirrored, not only the text
 * [Text direction](text-direction.md): the script rule that says which way text runs. Sylheti can be written in Syloti Nagri, Bengali-Assamese or Latin, and all three run left to right
 
 </details>

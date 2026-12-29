@@ -165,7 +165,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Korean around it
 * [Hebrew script](hebrew-script.md): runs right to left, as Arabic does. A team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Hangul runs in, so Korean text is aligned to the left by default
-* [Right-to-left](right-to-left.md): the opposite direction to horizontal Hangul. A product that adds a language with this direction has to mirror its whole layout, not only the text
+* [Right-to-left](right-to-left.md): the opposite direction to horizontal Hangul. A product that adds a language with this direction has to mirror most of its layout, not only the text
 * [Text direction](text-direction.md): the script rule that says which way text runs. For Hangul, it is left to right, and traditionally also top to bottom in columns
 * [Vertical text](../../terms/vertical-text.md): text set in columns that run from top to bottom. Hangul could traditionally be set this way, so support it only if your text needs it
 

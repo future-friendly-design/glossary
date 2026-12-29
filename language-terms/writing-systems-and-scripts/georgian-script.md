@@ -171,7 +171,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Georgian text around it
 * [Hebrew script](hebrew-script.md): another script that runs right to left, so a team that plans only for Arabic names can miss Hebrew ones
 * [Left-to-right](left-to-right.md): the direction Georgian runs in, so Georgian text is aligned to the left by default
-* [Right-to-left](right-to-left.md): the opposite direction to Georgian. A product that adds a language with this direction has to mirror its whole layout, not only the text
+* [Right-to-left](right-to-left.md): the opposite direction to Georgian. A product that adds a language with this direction has to mirror most of its layout, not only the text
 * [Text direction](text-direction.md): the script rule that says which way text runs. Georgian runs the same way as Latin, so adding it is less work than adding a right-to-left script
 
 </details>
