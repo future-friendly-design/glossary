@@ -34,7 +34,7 @@ The letters stand for Common Locale Data Repository in the project's specificati
 
 CLDR sits beside [Unicode](../text-in-software/unicode.md), the standard that gives every [character](../text-in-software/character.md) a number. Unicode covers the characters themselves, and CLDR covers the languages that use them and how each language differs from one place to another.<sup>5</sup>
 
-For many languages, CLDR also lists the characters that the language uses, in two lists called "Main Letters" and "Others: auxiliary". They are at the top of the page for each language, in [the charts of CLDR](https://www.unicode.org/cldr/charts/49/summary/root.html). A team can start from them to choose what stays in a smaller copy of a font file, which is called [font subsetting](../fonts/font-subsetting.md). The lists are not complete: they leave out nearly all capitals, digits and punctuation.<sup>6</sup>
+For many languages, CLDR also lists the characters that the language uses, in two lists called "Main Letters" and "Others: auxiliary". They are at the top of the page for each language. In [the charts of CLDR](https://www.unicode.org/cldr/charts/49/summary/root.html), choose the language first, because the link opens "Root", which is not a language. A team can start from them to choose what stays in a smaller copy of a font file, which is called [font subsetting](../fonts/font-subsetting.md). The lists are not complete: they leave out nearly all capitals, digits and punctuation.<sup>6</sup>
 
 ### Why it matters in design systems
 
@@ -92,7 +92,7 @@ For design work, two habits follow. When a date, a number or a plural looks wron
 <summary>To see if a language is ready: does CLDR have it? (4)</summary>
 
 * [Autonym](../../language-terms/linguistics/autonym.md): the name people use for their own language. CLDR has it for many languages, so look there before you type one into a language picker
-* [Font subsetting](../fonts/font-subsetting.md): making a smaller copy of a font file. CLDR lists the characters of many languages, so start there, and add capitals, digits and punctuation
+* [Font subsetting](../fonts/font-subsetting.md): making a smaller copy of a font file. CLDR lists the characters of many languages, so start there, and add capitals, digits, punctuation, the space and currency symbols
 * [ISO 639](../../language-terms/linguistics/iso-639.md): the standard for language codes. A language with a code can have no name in CLDR, and then software may show the code where its name should be
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. When one is not in CLDR, each product has to supply its formats itself. People who speak it can propose the data
 
