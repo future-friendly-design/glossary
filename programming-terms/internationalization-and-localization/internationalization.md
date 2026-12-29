@@ -14,7 +14,7 @@ related:
   - text-expansion
   - pseudolocalization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-28
 contributors:
   - sam-gordashko
 further_reading:
@@ -81,7 +81,7 @@ A design system carries this work in three places:
 * **Name component [children](../../design-terms/design-systems/child-component.md) based on logical property names.** CSS, the language that styles web pages, can describe spacing and position by the start and end of a line instead of its left and right: `padding-inline-start` instead of `padding-left`.<sup>32</sup> Use the same start and end words for a component's child layers, and for its properties and [tokens](../../design-terms/design-token.md) too: a [property](../../design-terms/design-systems/component-property.md) for an icon called `icon-start`, not `icon-left`. The start of a line is not always its left side,<sup>33</sup> and a name built on start and end still makes sense when the layout is mirrored for a language written right to left. Where the code uses these CSS properties, spacing and position follow the direction that is set for the text.<sup>34</sup>
 * **In content guidelines, ask for whole sentences.** Write "You have {count} new messages" as one message with a named gap. A translator has to be able to move that gap anywhere in the sentence, because the number may belong at the beginning or the end in their language.<sup>35</sup>
 
-Then check the work. Pseudolocalization swaps a product's text for a fake translation, and it can be used from the earliest stage of a project.<sup>36</sup> A problem that it shows in a component can then be fixed before any real translation exists.
+Then check the work. Pseudolocalization swaps a product's text for a fake translation, and it can be used from the earliest stage of a project.<sup>36</sup> A problem that it shows in a component can then be fixed before any real translation exists. When the real translation is ready, test it with people who read the language, because a fake translation cannot show whether the words make sense. The page on [localization](localization.md) explains that test.
 
 ***
 
