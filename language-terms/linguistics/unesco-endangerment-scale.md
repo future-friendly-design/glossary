@@ -4,9 +4,15 @@ slug: unesco-endangerment-scale
 aliases:
   - degree of endangerment
   - UNESCO language vitality scale
+  - endangerment levels
+  - levels of endangerment
+  - vulnerable language
 keywords:
   - degree of endangerment
   - UNESCO language vitality scale
+  - endangerment levels
+  - levels of endangerment
+  - vulnerable language
 level: intermediate
 depth: deep
 summary: "The UNESCO endangerment scale is a set of six named levels that describe how far a language is still being passed on from one generation to the next."
@@ -47,44 +53,44 @@ A group of experts made the scale for [UNESCO](https://www.unesco.org/en), the U
 | --- | --- |
 | Safe | All generations speak it, and it is passed on without a break. |
 | Vulnerable | Most children or families, but not all, speak it as their [first language](l1-speakers.md), sometimes only in some settings, such as at home. |
-| Definitely endangered | Children no longer learn it at home as their mother tongue. The youngest speakers are in the generation of the children's parents. |
+| Definitely endangered | Children no longer learn it at home as their first language. The youngest speakers are in the generation of the children's parents. |
 | Severely endangered | Only grandparents and older generations speak it. The parents may understand it. |
 | Critically endangered | The youngest speakers are of the great-grandparents' generation, and they do not use it every day. |
 | Extinct | Nobody can speak or remember it. |
 
 You may meet two of these levels under older names. The 2003 report calls vulnerable "unsafe" and definitely endangered "definitively endangered". The report and the Atlas also describe a step just below safe, "stable yet threatened". The levels say "speak", but the report counts [sign languages](sign-language.md) as languages too.<sup>3</sup>
 
-People do not all accept the word "extinct". The editors of the Atlas wrote in 2010 that people who are bringing their languages back had objected to the word, and that the word does not reflect the true situation of some languages.<sup>4</sup> The [First Peoples' Cultural Council](https://fpcc.ca/) in British Columbia, for example, uses "sleeping" for a language with no active speakers.<sup>5</sup>
+The levels describe one thing, whether the language is passed on. That is one of nine factors in the report. Others are where people use the language, whether they use it in new media, and what the community feels about it.<sup>4</sup> A level does not count speakers, and it does not say what the language needs in a product, such as a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md).
 
-Not every source uses this scale. [Glottolog](glottolog.md), a free catalogue, has labels of its own, such as "threatened" and "shifting".<sup>6</sup>
+People do not all accept the word "extinct". The editors of the Atlas wrote in 2010 that people who are bringing their languages back had objected to the word, and that the word does not reflect the true situation of some languages.<sup>5</sup> The [First Peoples' Cultural Council](https://fpcc.ca/) in British Columbia, for example, uses "sleeping" for a language with no active speakers.<sup>6</sup>
+
+Not every source uses this scale. [Glottolog](glottolog.md), a free catalogue, uses words of its own, such as "threatened" and "shifting".<sup>7</sup>
 
 To look up the level a language was given in 2010, use the [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md).
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), the UNESCO endangerment scale is part of the research behind language support, and is related to the content and to the [components](../../design-terms/component.md) that show a level, such as a label, a map or a filter. It matters because, if your product shows a level, people can read what your product says about their own language. The level may be out of date, or its name may not be the word that their community uses.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the UNESCO endangerment scale is part of the research behind language support (the work that lets people use a product in their own language), and is related to the [components](../../design-terms/component.md) that show a level of the scale, such as "vulnerable", in a label or a filter. It matters because a level can tell your team that a language is endangered. Then there may be few examples or templates to copy, so your team has to research what the language needs. The level tells you which generations still speak the language, and so whom you can ask. When only grandparents speak it, few people may be able to check your text. So your team has to decide whom to ask and, if a label shows the level, which word to use.
 
-Take pentl’ach, a language of the Qualicum First Nation in British Columbia, Canada. UNESCO's Atlas [lists it as extinct](unesco-atlas-of-the-worlds-languages-in-danger.md).<sup>7</sup> But the community never accepted that the language was gone, and in November 2023 it was announced as a living language in British Columbia.<sup>8</sup> A label that copies the Atlas would still say "extinct". So make sure that your team can change the text of the label, and ask the community which word to show.
+The level does not do the research for you. To find out what a written language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
-On a map, each level is often a colour, as it is in the Atlas.<sup>9</sup> Some people cannot tell all of the colours apart, so show the level in words as well.
+If your product also shows the level, as a website about languages may do, people read it about their own language. The level may be out of date, or its name may be a word that their community does not use. Take pentl’ach, a language of the Qualicum First Nation in British Columbia, Canada. UNESCO's Atlas [lists it as extinct](unesco-atlas-of-the-worlds-languages-in-danger.md).<sup>8</sup> But the community never accepted that the language was gone, and in November 2023 it was announced as a living language in British Columbia.<sup>9</sup> A label that copies the Atlas would still say "extinct". So make sure that your team can change the text of the label, and ask the community which word to show.
 
-A filter needs care too. If you mix Glottolog's labels with UNESCO's levels in one filter, you can group languages that were not measured in the same way. So use labels from only one source in each filter.
+A filter needs care too. If you mix Glottolog's words with UNESCO's levels in one filter, people cannot tell how the two compare, because "threatened" is not one of the six UNESCO levels. So use the words of only one source in each filter.
 
-A label can also hide a doubt. Glottolog calls Wancho, a language of India, "threatened". The source behind that label calls the language "vulnerable", but is only "20 percent certain".<sup>10</sup> "Vulnerable" is also the name of a UNESCO level, and this source is not UNESCO. So a label alone does not tell people which scale it comes from, or how certain its source was.
-
-So store the name of the scale, the source and the year beside each level, in your [source of truth](../../design-terms/source-of-truth.md), the place your team trusts for its facts.
+The Catalogue of Endangered Languages also uses the word "vulnerable", but it measures the risk in its own way.<sup>10</sup> So store the name of the scale, the source and the year beside each level, in your [source of truth](../../design-terms/source-of-truth.md), the place your team trusts for its facts.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
 | In your [documentation](../../design-terms/design-systems/documentation.md), write the level, the name of the scale, the source and the year together, such as "vulnerable, UNESCO endangerment scale, UNESCO Atlas, 2010". | Write "endangered" with no source, or work out a level yourself. |
-| Show the level in words as well as colour. WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires at Level A, the first of its three levels, that colour is not the only cue.<sup>11</sup> | Use a scale from green to red with no text. |
+| Show the level in words as well as colour, for example on a map. WCAG 2.2, the web [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires at Level A, the minimum level, that colour is not the only cue.<sup>11</sup> | Use a scale from green to red with no text. |
 | Ask the community how it describes its own language, and show that word in your product. | Correct a community with a level from a database. |
 
 ### Common mistake
 
-Reading the scale as a ranking of which languages deserve support. A level describes one thing, whether the language is passed on. The experts who made the scale listed nine factors to look at together, among them where people use the language, whether they use it in new media, and what the community feels about it. They warned that none of the factors should be used alone.<sup>12</sup> A language called "vulnerable" may need a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) more urgently than its label suggests, and a "critically endangered" language may have a class full of new learners. Use the level to understand a situation, then ask the community what would help.
+Reading the scale as a ranking of which languages deserve support. The experts who made the scale warned that none of the nine factors should be used alone.<sup>12</sup> A language called "vulnerable" may have no keyboard layout, so people cannot type it well. A "critically endangered" language may have a class full of new learners. The level tells you neither. Use the level to understand a situation, then ask the community what would help.
 
 ***
 
@@ -98,8 +104,8 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 
 <summary>To look up a level: what does it measure, and what does each source say? (5)</summary>
 
-* [Glottolog](glottolog.md): a free catalogue of languages. It has labels of its own, such as "shifting", so do not mix them with UNESCO's levels
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. The UNESCO scale looks at whether children still learn a language, and not at how many people speak it
+* [Glottolog](glottolog.md): a free catalogue of languages. It uses words of its own, such as "shifting", so do not mix them with UNESCO's levels
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. The UNESCO scale looks at whether children still learn a language, and not at how many people speak it
 * [Language](language.md): what a community uses to communicate, by speaking or signing. A level does not tell you what a language needs in your product, so follow the steps on that page
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. The 2003 report behind the scale counts sign languages too, but the Atlas leaves out almost all of them
 * [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work that gives each language it lists a level of risk. The levels in the printed book are from 2010, so write the year beside them
@@ -123,7 +129,7 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 
 <summary>Backlinks: 4 pages that link to UNESCO endangerment scale</summary>
 
-**Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
+**Language & linguistic terms (4):** [Endangered language](endangered-language.md) · [Glottolog](glottolog.md) · [L1 speakers (first language)](l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md)
 
 </details>
 
@@ -137,12 +143,12 @@ Reading the scale as a ranking of which languages deserve support. A level descr
 1. "Six degrees of endangerment may be distinguished with regards to Intergenerational Language Transmission" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
 2. "The language is spoken by all generations", "Stable yet threatened (5-)", "Most, but not all, children or families of a particular community speak their parental language", "The youngest speakers are in the great-grandparental generation, and the language is not used for everyday interactions" and "There is no one who can speak or remember the language" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
 3. "Unsafe (4): Most but not all children or families of a particular community speak their language as their first language" and "Definitively endangered (3): The language is no longer being learned as the mother tongue by children in the home" and "Stable yet threatened (5-)" and "Throughout this document, the term language include sign language" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
-4. "our team has met with objections to the term 'extinct'" and "the bald term 'extinct' does not reflect the true situation for some languages" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
-5. "pentl’ach was listed as a “sleeping” language, a language with no active speakers" - pentl’ach Language Reawakening, First Peoples' Cultural Council, November 30, 2023 [https://fpcc.ca/stories/pentlach-language/](https://fpcc.ca/stories/pentlach-language/)
-6. The page's table lists "threatened", "shifting", "moribund" and "nearly extinct" - GlottoScope, Glottolog 5.4, read December 28, 2026 [https://glottolog.org/langdoc/status](https://glottolog.org/langdoc/status)
-7. "two languages listed here are known to have become extinct within living memory: Pentlatch (1940) and Tsetsaut (c. 1930)" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
-8. "The community never accepted the language was gone" and "On November 17, 2023, pentl’ach was officially announced as a living language in B.C." - pentl’ach Language Reawakening, First Peoples' Cultural Council, November 30, 2023 [https://fpcc.ca/stories/pentlach-language/](https://fpcc.ca/stories/pentlach-language/)
-9. "languages are plotted using a colour-coded system showing the degree of endangerment" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
-10. "AES status: threatened", "Source: Campbell, Lyle and Lee, Nala Huiying and Okura, Eve and Simpson, Sean and Ueki, Kaori 2022" and "Vulnerable (20 percent certain, based on the evidence available)" - Wancho Naga, Glottolog 5.4, read December 28, 2026 [https://glottolog.org/resource/languoid/id/wanc1238](https://glottolog.org/resource/languoid/id/wanc1238). Glottolog gives the title of that source as "The Catalogue of Endangered Languages (ElCat)" [https://glottolog.org/resource/reference/id/569683](https://glottolog.org/resource/reference/id/569683)
+4. "Taken together, these nine factors are especially useful for characterizing a language’s overall sociolinguistic situation" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+5. "our team has met with objections to the term 'extinct'" and "the bald term 'extinct' does not reflect the true situation for some languages" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+6. "pentl’ach was listed as a “sleeping” language, a language with no active speakers" - pentl’ach Language Reawakening, First Peoples' Cultural Council, November 30, 2023 [https://fpcc.ca/stories/pentlach-language/](https://fpcc.ca/stories/pentlach-language/)
+7. The page's table lists "threatened", "shifting", "moribund" and "nearly extinct" - GlottoScope, Glottolog 5.4, read December 28, 2026 [https://glottolog.org/langdoc/status](https://glottolog.org/langdoc/status)
+8. "two languages listed here are known to have become extinct within living memory: Pentlatch (1940) and Tsetsaut (c. 1930)" - Atlas of the World's Languages in Danger, third edition, UNESCO Publishing, 2010 (copy on Wikimedia Commons) [https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf](https://upload.wikimedia.org/wikipedia/commons/2/25/ISBN_9789231040962_UNESCO_Atlas_of_the_world%27s_languages_in_danger_-_Third_edition_2010_-_187026eng.pdf)
+9. "The community never accepted the language was gone" and "On November 17, 2023, pentl’ach was officially announced as a living language in B.C." - pentl’ach Language Reawakening, First Peoples' Cultural Council, November 30, 2023 [https://fpcc.ca/stories/pentlach-language/](https://fpcc.ca/stories/pentlach-language/)
+10. "Source: Campbell, Lyle and Lee, Nala Huiying and Okura, Eve and Simpson, Sean and Ueki, Kaori 2022" and "Vulnerable" - Wancho Naga, Glottolog 5.4, read December 28, 2026 [https://glottolog.org/resource/languoid/id/wanc1238](https://glottolog.org/resource/languoid/id/wanc1238). Glottolog gives the title of that source as "The Catalogue of Endangered Languages (ElCat)" [https://glottolog.org/resource/reference/id/569683](https://glottolog.org/resource/reference/id/569683). "Based on four factors (intergenerational transmission, absolute number of speakers, speaker number trends, and domains of use), this index is different from other methods of assessment in several ways" - Assessing levels of endangerment in the Catalogue of Endangered Languages (ELCat) using the Language Endangerment Index (LEI), Nala Huiying Lee and John Van Way, Language in Society, abstract [https://doi.org/10.1017/s0047404515000962](https://doi.org/10.1017/s0047404515000962)
 11. "Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element" - Success Criterion 1.4.1 Use of Color (Level A), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#use-of-color](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#use-of-color)
-12. "Taken together, these nine factors are especially useful for characterizing a language’s overall sociolinguistic situation" and "none of these factors should be used alone. A language that is ranked highly according to one criterion may deserve immediate and urgent attention due to other factors" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)
+12. "none of these factors should be used alone. A language that is ranked highly according to one criterion may deserve immediate and urgent attention due to other factors" - Language Vitality and Endangerment, UNESCO Ad Hoc Expert Group on Endangered Languages, 2003 [https://ich.unesco.org/doc/src/00120-EN.pdf](https://ich.unesco.org/doc/src/00120-EN.pdf)

@@ -53,23 +53,23 @@ Some endangered languages are the languages of Indigenous peoples. The [United N
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), an endangered language is part of language support, and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the [fonts](../../programming-terms/fonts/font.md) and the [components](../../design-terms/component.md) that people type in. It matters because your product can be one of the places where people use their language, or one more place where they cannot.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), an endangered language is part of language support (the work that lets people use a product in their own language), and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the [fonts](../../programming-terms/fonts/font.md) and the [components](../../design-terms/component.md) that people type in, such as text fields. It matters because it may not be easy to find examples or templates of how to work with endangered languages in the tools, products and websites that a design system supports. That means the team needs to research the characteristics of the language carefully, and make the right design decisions to support the language, such as making sure that it is readable.
 
-Even a name in an endangered language can be hard to get right. Haíɫzaqvḷa, the language of the [Heiltsuk (Haíɫzaqv) Nation](https://www.heiltsuk.ca/index.html), is endangered. In 2021, a member of the Nation asked government agencies in Canada to correct the spelling of their own name on their identity documents. Government agents had changed the name to look or sound English. The person was told that the software behind the documents could not handle the [marks](../writing-systems-and-scripts/mark.md) in the correct spelling.<sup>9</sup>
+Start that research with the community. If the language is written, also follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements). Choose a font that has every [symbol](../writing-systems-and-scripts/symbol.md) the language is written with, such as letters, and [marks](../writing-systems-and-scripts/mark.md) such as accents, so that people can read it on the screen. When the text fields accept those symbols and marks too, people who have a keyboard for the language can write in it, starting with their own name.
+
+Even a name in an endangered language can be hard to get right. Haíɫzaqvḷa, the language of the [Heiltsuk (Haíɫzaqv) Nation](https://www.heiltsuk.ca/index.html), is endangered. In 2021, a member of the Nation asked government agencies in Canada to correct the spelling of their own name on their identity documents. Government agents had changed the name to look or sound English. The person was told that the software behind the documents could not handle the marks in the correct spelling.<sup>9</sup>
 
 For a name like this to work, each step in the table has to work. Your design system looks after some of them, such as the font and the form field. Check the steps in this order:
 
 | Step | What people need | What happens without it |
 | --- | --- | --- |
-| Spelling | The [orthography](../writing-systems-and-scripts/orthography.md), which is the rules for writing the language. Ask the community which [script](../writing-systems-and-scripts/script.md) and spelling it uses, and for the full list of [symbols](../writing-systems-and-scripts/symbol.md) and marks. | You do not know what to check in the other steps. |
-| Characters | A way to write each symbol with the [characters](../../programming-terms/text-in-software/character.md) in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list that software uses. | People may need a special font, and a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) made for that font. On a device without the font, the text can show as empty boxes, called [tofu](../../programming-terms/fonts/tofu.md), or as random characters.<sup>10</sup> |
+| Spelling | The [orthography](../writing-systems-and-scripts/orthography.md), which is the rules for writing the language. Ask the community which [script](../writing-systems-and-scripts/script.md) and spelling it uses, and for the full list of symbols and marks. | You do not know what to check in the other steps. |
+| Characters | A way to write each symbol with the [characters](../../programming-terms/text-in-software/character.md) in [Unicode](../../programming-terms/text-in-software/unicode.md), the shared list that software uses. | People need a special font made for their language, and a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) made for that font. On a device without the font, the text can show as empty boxes, called [tofu](../../programming-terms/fonts/tofu.md), or as random characters.<sup>10</sup> |
 | Font | A font with a shape for every character, and with the instructions for putting each mark in the right place. The characters that a font has shapes for are its [font coverage](../../programming-terms/fonts/font-coverage.md). If yours has no shape for a mark, choose a [fallback font](../../programming-terms/fonts/fallback-font.md) that has the mark and the symbol it is added to.<sup>11</sup> Last, ask people who read the language whether real words look right. | The device looks for another font. If it finds no font with the shape, people see empty boxes. Or a mark is [placed wrongly](../../programming-terms/text-shaping-and-layout/text-shaping.md), because of the font or the software. |
 | Keyboard | A [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) that lets people type every symbol and mark, or an [input method editor](../../programming-terms/internationalization-and-localization/input-method-editor.md), which turns what people type into the characters they mean. | People may be able to read the language, but not type it. |
 | Form field | A component that accepts every symbol and mark, and software behind the form that can store a name and find that name again. A computer can store the same name in two ways, and people see no difference. So ask a developer about [normalization](../../programming-terms/text-in-software/normalization.md), which makes the two match when software compares them. | People have to spell their own name wrongly, or a search does not find it. |
 
 The table is for languages that are written. For a signed language, plan for videos in which somebody signs the information. For a language that is not written, plan for audio or video.
-
-For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
 ### Do and don't
 
@@ -103,7 +103,7 @@ So when the spelling is right and people still cannot see, type or save a symbol
 
 <summary>To understand the level of risk: are children still learning the language? (3)</summary>
 
-* [L1 speakers](l1-speakers.md): the people who learned a language first, as children. When there are no new ones, the language is no longer passed on at home
+* [L1 speakers (first language)](l1-speakers.md): the people who learned a language first, as children. When there are no new ones, the language is no longer passed on at home
 * [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md): a reference work whose third edition, from 2010, gives about 2,500 languages a level of risk. Look for a newer source as well, because a language can have changed since then
 * [UNESCO endangerment scale](unesco-endangerment-scale.md): six named levels, from safe to extinct. A level says how far a language is still passed on, and not whether it deserves support
 
@@ -161,7 +161,7 @@ So when the spelling is right and people still cannot see, type or save a symbol
 
 <summary>Backlinks: 13 pages that link to Endangered language</summary>
 
-**Language & linguistic terms (7):** [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [L1 speakers](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
+**Language & linguistic terms (7):** [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [L1 speakers (first language)](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Writing systems & script terms (6):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
 

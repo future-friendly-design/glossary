@@ -162,7 +162,7 @@ If another way suits your team, use it. What helps with any of them is that the 
 
 <summary>Backlinks: 11 pages that link to Dialect</summary>
 
-**Language & linguistic terms (9):** [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [L2 speakers](l2-speakers.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md)
+**Language & linguistic terms (9):** [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [ISO 639](iso-639.md) · [L2 speakers (second language)](l2-speakers.md) · [Language](language.md) · [Language family](language-family.md) · [Lexifier](lexifier.md) · [Macrolanguage](macrolanguage.md) · [Phoneme](phoneme.md)
 
 **Writing systems & script terms (2):** [Ol Chiki script](../writing-systems-and-scripts/ol-chiki.md) · [Orthography](../writing-systems-and-scripts/orthography.md)
 

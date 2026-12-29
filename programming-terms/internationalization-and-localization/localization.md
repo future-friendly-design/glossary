@@ -121,7 +121,7 @@ That gives designers two jobs here, even though they are not the ones translatin
 
 **Writing systems & script terms (1):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
 
-**Language & linguistic terms (6):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [L2 speakers](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
+**Language & linguistic terms (6):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Design tokens (1):** [Spacing](../../design-terms/design-tokens/spacing.md)
 

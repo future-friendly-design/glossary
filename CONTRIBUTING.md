@@ -107,7 +107,9 @@ Then place the term among its neighbours, with links. The facts about the term g
 
 ### Why it matters in design systems
 If we zoom out to look at a design system, {topic} is part of {its larger system}, and is
-related to {one to three others}. It matters because {what changes for a person or a team}.
+related to {one to three others}. It matters because {what changes for a person,
+and what your team decides}. {What the team does about each part you named, and what a
+person can then do or notices}.
 Then one real case, told plainly, in which somebody uses the term, and what to check,
 if there is something. No new facts about the term here.
 

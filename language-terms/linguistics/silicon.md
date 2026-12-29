@@ -58,7 +58,13 @@ SILICON is not part of SIL Global, the organization that makes [SIL fonts](../..
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), the work of SILICON is part of language support, and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the fonts and the code. It matters because your team may be ready to add a language, but a good font, a keyboard or a date format for it may not exist yet. SILICON supports people who make pieces like these, so its [project pages](https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/) can show you who is working on a language and what may come next.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), SILICON is part of the work behind language support (the work that lets people use a product in their own language), and is related to the [writing system](../writing-systems-and-scripts/writing-system.md), the [fonts](../../programming-terms/fonts/font.md) that show the text, and the [keyboard layouts](../../programming-terms/internationalization-and-localization/keyboard-layout.md) that people type with. It matters because your team may be ready to add a language, but a good font or a keyboard layout for it may not exist yet. Here is how each one connects to your design system:
+
+* **Writing system:** the symbols and rules for writing the language. It tells you which shapes your font needs, and what people have to be able to type.
+* **Font:** holds the shapes of those symbols, for every label, button and menu. If no font has a shape for a symbol, people may see an empty box instead.
+* **Keyboard layout:** the setting on a phone or computer that decides what each key types. It is not part of your design system, but your text fields depend on it. Without a layout for their language, people may be able to read your product, but not search it or fill in a form in that language.
+
+SILICON aims to bring together the people who add [scripts](../writing-systems-and-scripts/script.md) to Unicode, and the people who design fonts and keyboards. So when one of these pieces is missing, SILICON's [project pages](https://silicon.stanford.edu/2027-dr-chan-yeh-practitioners/) can show you who is working on it.
 
 These are four of the projects announced for 2027.<sup>9</sup> They are plans, and not finished work.
 
@@ -71,7 +77,7 @@ These are four of the projects announced for 2027.<sup>9</sup> They are plans, a
 
 Say your team wants to add Wancho, a language of India. It is written in [Devanagari](../writing-systems-and-scripts/devanagari.md), in [Latin](../writing-systems-and-scripts/latin-script.md) and in its own Wancho script,<sup>11</sup> so first ask people which script they read. The Wancho script was added to Unicode in 2019, so software that accepts every Unicode character can store the text. Then you open SILICON's project page, and see that a team plans to make a new typeface for Wancho. That team says that the existing fonts still have problems.<sup>12</sup> Before you use one of them, check that it has a shape for every character the language needs, which is called checking its [font coverage](../../programming-terms/fonts/font-coverage.md). Then ask people who read Wancho whether real words look right. When the new typeface is ready, you could use it for every label in the Wancho script.
 
-People also need a way to type. A keyboard often comes many years after a script is added to Unicode,<sup>13</sup> so somebody may be able to read your product in their language and not be able to search it. The project page does not tell you everything that a language already has. The Wancho script, for example, already has a keyboard, made by the person who created the script.<sup>14</sup> Ask people how they type now, and which [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) they use if they have one. Then test your text fields the same way. For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
+Then find out how people type the language. A keyboard layout often comes many years after a script is added to Unicode.<sup>13</sup> But the project page does not tell you everything that a language already has. The Wancho script, for example, already has a keyboard, made by the person who created the script.<sup>14</sup> Ask people how they type now, and which keyboard layout they use if they have one. Then test your text fields the same way. For the other things a new language needs, follow the steps in [Trace a language's requirements](language.md#trace-a-languages-requirements).
 
 ***
 
