@@ -76,17 +76,17 @@ Two other features are easy to mix up with figure styles. A slashed zero helps t
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), figure styles are part of typography, and are related to the font files in the code and to [components](../component.md) that show numbers, such as a table of prices or a timer. They matter because people compare amounts by looking down a column, and that is easier when every digit sits right under another digit. So your team has to decide which kinds of text get digits of equal width, and check that the font can show them in every script you support. Then the prices line up, and the numbers of a running timer do not jump from side to side.
+If we zoom out to look at a [design system](../design-system.md), figure styles are part of typography, and are related to the font files in the code and to [components](../component.md) that show numbers, such as a table of prices or a timer. They matter because people compare amounts by looking down a column, and that is easier when every digit sits right under another digit. So your team has to decide which kinds of text get digits of equal width, and check the font with the digits that each of your languages uses. Then the prices line up, and the numbers of a running timer do not jump from side to side.
 
-Your team can save that choice in the [text style](../design-systems/text-style.md) for tables, prices and timers, or in a [design token](../design-token.md). The style or the token can only ask for tabular figures. The font has to hold them.
+Your team can save that choice in the [text style](../design-systems/text-style.md) for tables, prices and timers, or in a [design token](../design-token.md). The style or the token can ask for tabular figures, but the font has to hold them.
 
 Say your price table asks for tabular figures, and the font is Open Sans. The amounts `1,111.11` and `8,000.00` are equally wide, so their digits line up. Then your team changes the font to DM Sans. The file on Google Fonts has no tabular figures, and `8,000.00` is now almost twice as wide as `1,111.11`.<sup>27</sup> The digits no longer sit under each other, so the prices are harder to compare.
 
-So check the digits each time the font changes, even when somebody only makes a smaller copy of the font file. Making such a copy is called [font subsetting](../../programming-terms/fonts/font-subsetting.md), and one widely used tool for it leaves the feature for tabular figures out unless you ask for it.<sup>28</sup> Check again when you add a language that has digits of its own, such as Thai. If the digits do not line up, although you ask for tabular figures, ask a developer to turn kerning off for the numbers, and look again. If that does not help, the table needs another font, or a copy of the font file that still holds the feature.
+So check the digits each time the font changes, even when somebody only makes a smaller copy of the font file. Making such a copy is called [font subsetting](../../programming-terms/fonts/font-subsetting.md), and one widely used tool for it leaves the feature for tabular figures out unless you ask for it.<sup>28</sup> Check again when you add a language that has digits of its own, such as Thai. If the digits do not line up, although you ask for tabular figures, ask a developer to turn kerning off for the numbers with `font-kerning: none`, and look again. If that does not help, the table needs another font, or a copy of the font file that still holds the feature.
 
 ### Examples
 
-1. **A column of prices.** Use tabular lining figures. Line the amounts up on the right, with the same number of decimals. To check a font, type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>29</sup>
+1. **A column of prices.** Use tabular lining figures. Line the amounts up on the right, with the same number of decimals. To check a font, turn kerning off, and type a line of zeros above a line of ones. If the two lines are the same length, the figures are tabular.<sup>29</sup>
 2. **A date inside a sentence.** The default figures of the font are fine here, because they were put there to work across a range of contexts.<sup>30</sup> If you want "in 2019" to blend in with the words around it, try oldstyle proportional figures.
 3. **Numbers beside capitals.** In a heading such as "GATE 42", use lining figures. They come closest to the height of the capitals, the cap height.<sup>31</sup>
 
@@ -151,7 +151,7 @@ So check the digits each time the font changes, even when somebody only makes a 
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. Lining digits line up at the bottom, and some oldstyle digits drop below the baseline
 * [Cap height](cap-height.md): the height of the capital letters. Lining digits usually come closest to it, so use them beside words in capitals
 * [Descender](descender.md): the part of a glyph that drops below the baseline. Some oldstyle digits have one
-* [Small caps](small-caps.md): capitals in a smaller design. Some fonts have digits that are made to sit beside them
+* [Small caps](small-caps.md): shapes like capital letters, but shorter. Some fonts have digits that are made to sit beside them
 
 </details>
 

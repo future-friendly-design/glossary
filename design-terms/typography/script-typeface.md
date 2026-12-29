@@ -47,7 +47,7 @@ A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set
 | "A script typeface", "a script font", "set the headline in a script" | A style of typeface that looks like handwriting | Snell Roundhand, Zapfino, Mistral<sup>3</sup> |
 | "The Arabic script", "the font supports three scripts", "[right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) scripts" | A set of symbols used to write languages | Latin, Arabic, Devanagari |
 
-Connected letters are not a sign of handwriting in every script. In Latin they are, because printed letters usually stand apart. Arabic letters [join](../../language-terms/writing-systems-and-scripts/joining.md) in print as well.<sup>4</sup> Arabic has handwriting styles of its own. One of them, called Ruqʻah, is still common for everyday writing in part of the Middle East.<sup>5</sup> In [Chinese](../../language-terms/writing-systems-and-scripts/han-characters.md), a style with clear handwriting features, called Kai, is commonly used in official documents and textbooks.<sup>6</sup>
+Connected letters are not a sign of handwriting in every script. In Latin they are, because printed letters usually stand apart. Arabic letters [join](../../language-terms/writing-systems-and-scripts/joining.md) in print as well.<sup>4</sup> Arabic has handwriting styles of its own. One of them, called Ruqʻah, is still common for everyday writing in part of the Middle East.<sup>5</sup> In [Chinese](../../language-terms/writing-systems-and-scripts/han-characters.md), a style with clear handwriting features, called Kai, is commonly used in official documents and textbooks.<sup>6</sup> So handwriting features do not always make a text feel festive, as they do on a wedding invitation.
 
 Typefaces that imitate handwriting are usually less [legible](legibility.md), which means that it is harder to tell their characters apart.<sup>7</sup> When their letters connect, [tracking](tracking.md), extra space between all the characters, can pull them apart.<sup>8</sup>
 
@@ -61,7 +61,7 @@ Another font with connected letters may not bring it back, because printed Arabi
 
 Keep a script typeface for text that sets a mood, such as a heading. Choose a plainer one for labels, form fields and passwords, because people have to read those exactly.
 
-People can misunderstand the word "script" when you talk about this. So in your guidelines, write "script typeface" in full, and keep "script" for the symbols a language is written with. A [design token](../design-token.md) called `script` can be read both ways, so choose a clearer name.
+People can misunderstand the word "script" when you talk about this. So in your guidelines, write "script typeface" in full, and keep "script" for the symbols a language is written with. A [design token](../design-token.md) called `script` can be read both ways, so choose a name that says what the text is for, such as `display-expressive`.
 
 ***
 
