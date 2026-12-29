@@ -190,7 +190,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 46 pages that link to Line height</summary>
+<summary>Backlinks: 47 pages that link to Line height</summary>
 
 **Typography (8):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Descender](descender.md) · [Leading](leading.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
@@ -206,7 +206,7 @@ If another way suits your team, use it.
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 
-**Font terms (4):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (5):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
 
