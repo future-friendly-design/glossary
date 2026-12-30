@@ -23,7 +23,7 @@ related:
   - orthography
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -143,7 +143,7 @@ Changing the case of the text that is stored, on the assumption that it can be c
 * [CSS](../css.md): the code that styles web pages. Its uppercase setting follows the rules of a language only when the page says which language the text is in
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Before you release its styles for capitals, ask a developer to try `istanbul`, marked as Turkish in the code. The result should be `İSTANBUL`
 * [Design token](../../design-terms/design-token.md): a design decision saved under a name. If yours includes capitals, decide what it does in a script that has none
-* [Style](../../design-terms/design-systems/style.md): a set of properties saved under one name in Figma. The setting for capitals sits beside the size and the weight, so it is easy to miss that it changes which characters are shown
+* [Style](../../design-terms/design-systems/style.md): a set of properties saved under one name in Figma. The setting for capitals is in the type settings, and not beside the size and the weight, so it is easy to miss. It changes which characters are shown
 * [Text style](../../design-terms/design-systems/text-style.md): saves the settings for a kind of text together. When capitals are one of them, everybody who uses the style gets that setting in every language, even where it changes nothing
 * [Token description](../../design-terms/design-tokens/token-description.md): a short note stored with a token. Use it to say what replaces the capitals in Arabic, Hindi, Chinese and Korean
 

@@ -21,7 +21,7 @@ related:
   - leading
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -82,7 +82,7 @@ The top of the capitals and the baseline do not fit every script, but Chrome 159
 
 ### Common mistake
 
-**Copying the CSS that Figma shows for a trimmed layer.** Figma Learn says that Dev Mode, the view developers use to inspect a design, shows `leading-trim: both;` for a layer with vertical trim turned on.<sup>23</sup> That is the name from the earlier draft,<sup>24</sup> and when we tested it in December 2026, Chrome 159 and Firefox 162 did not trim the text.<sup>25</sup> So the component can come out taller than the design. Write the current properties, `text-box-trim` and `text-box-edge`, by hand.
+**Copying the CSS that Figma shows for a trimmed layer.** Figma Learn says that Dev Mode, the view developers use to inspect a design, shows two properties for a layer with vertical trim turned on, `leading-trim` and `text-edge`, and that web browsers do not widely support them.<sup>23</sup> Those are the names from the earlier draft,<sup>24</sup> and when we tested `leading-trim: both` in December 2026, Chrome 159 and Firefox 162 did not trim the text.<sup>25</sup> So the component can come out taller than the design. Write the current properties, `text-box-trim` and `text-box-edge`, by hand.
 
 ***
 
@@ -191,7 +191,7 @@ The top of the capitals and the baseline do not fit every script, but Chrome 159
 20. The values ideographic and ideographic-ink are defined as "Use the ideographic-over baseline/ideographic-under baseline as the over/under edge" and "Use the ideographic-ink-over baseline/ideographic-ink-under baseline as the over/under edge", and the ideographic-under baseline "Corresponds to the line-under design edge of CJK (Han/Hangul/Kana) text" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 21. Our own test, December 2026: a Japanese label, 保存 ("save"), at 16px with a 24px line height and `text-box: trim-both ideographic ideographic`. In Firefox 162 the box went from 24 to 16.5 pixels. In Chrome 159 it stayed at 24
 22. "Since August 2026, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers" - text-box-trim, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box-trim)
-23. "If vertical trim is enabled on a text layer, you'll see leading-trim: both; in the Typography section in Dev Mode" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+23. "Vertical trim translates to two CSS properties in Dev Mode: leading-trim and text-edge. It’s worth noting that both of these properties are draft features that aren’t widely supported by web browsers" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 24. "Renamed text-edge to text-box-edge and leading-trim to text-box-trim, and also renamed their initial values" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 25. Our own test, December 2026: the word Save at 16px with a 24px line height, in Chrome 159 and Firefox 162 on a Mac. With `leading-trim: both` the box stayed 24 pixels tall, and both browsers reported that they do not support that property. With `text-box: trim-both cap alphabetic` it got shorter
 26. "The text-box CSS shorthand property corresponds to the text-box-trim and text-box-edge properties" - text-box, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/text-box](https://developer.mozilla.org/en-US/docs/Web/CSS/text-box)
