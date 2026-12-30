@@ -56,7 +56,7 @@ People find more problems when they see the words in the product itself, on the 
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), localization (adapting a product to one language and place) is part of content, the words, pictures and formats in your product, and is related to the [components](../../design-terms/component.md) that hold them and to the people who read the language. It matters because somebody can open your product in their own language and find a label that is cut off, or one that says something you did not mean. So your team has to decide who reads the translated words on the finished screen, and who changes what they find. Then people can trust each label.
 
-Say your shop is in English, and it adds Arabic. The components have passed the tests on the page about internationalization. The team then takes these steps, for each language:
+Say your shop in English adds Arabic. The components have passed the tests of internationalization. The team then takes these steps, for each language:
 
 1. **Find two people who read Arabic.** The designer looks among customers and colleagues, or asks the company that translates. One person translates, and the other one reads the finished screens.<sup>17</sup> If you find only one person, let them do both. For a small language, start with its community ([endangered languages](../../language-terms/linguistics/endangered-language.md)). Agree on the time and the pay first.
 2. **Decide what people see when a translation is missing.** The person who decides on the release chooses, such as a product manager. In a small team, the designer and the developer choose together:
@@ -67,7 +67,7 @@ Say your shop is in English, and it adds Arabic. The components have passed the 
    | Show another language | People can use the screen without this text | They may not be able to read it. Ask them which language to show |
    | Leave the part out, or link to it and name its language | It is an extra, such as news | People miss something, and do not know it. USAGov writes "en inglés" (in English) behind such links on its Spanish site<sup>18</sup> |
 
-   To show another language, the developer looks for "fallback" in the documentation of your translation tool. The text needs the [language tag](language-tag.md) of the language that people really see, here `lang="en"`. The accessibility standard WCAG 2.2 requires this at Level AA, with a few exceptions.<sup>19</sup> On an Arabic page, it also needs the direction `dir="ltr"`. The code sets both from the language that was used for this text. Typed into the component, they stay when the translation arrives. To test that, list the tags as the page on language tag shows: the English text stands there with `en`. Then add the translation, and list them again. The Arabic text has to start on the right, and not stand there with `en`.
+   To show another language, the developer looks for "fallback" in the documentation of your translation tool. The text needs the [language tag](language-tag.md) of the language that people really see, here `lang="en"`. The accessibility standard WCAG 2.2 requires this at Level AA, with a few exceptions.<sup>19</sup> On an Arabic page, it also needs `dir="ltr"`. The code sets both from the language that was used for this text. To test that, list the tags as the page on language tag shows: the English text stands there with `en` and `ltr`. Then add the translation, and list them again: no `en` stands beside the Arabic text, and it starts on the right.
 
    <figure><img src="../../.gitbook/assets/localization-missing-translation.png" alt="Two copies of a box with an Arabic title and two Arabic buttons. The question between them is still in English. With nothing set, it says ?Delete 3 files, with the question mark at the beginning. With its own language and direction, it stands at the left and says Delete 3 files? with the question mark at the end."><figcaption><p>An English text in an Arabic box. The second box is right: the question mark is at the end, and the line starts on the left, as English does. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
@@ -77,10 +77,10 @@ Say your shop is in English, and it adds Arabic. The components have passed the 
    | You can see | The page with the test | Only a reader can say |
    | --- | --- | --- |
    | Is a label cut off? | [Text expansion](text-expansion.md), [Truncation](truncation.md) | Is the line broken in a good place? |
-   | Are dates and prices written for this locale? | The page on locale | Which digits do people expect? |
-   | Does the list of texts have a version for each form that a number needs? | [ICU](icu.md) | Is each sentence right? |
+   | Are all forms of a message with a number in the list? | [ICU](icu.md) | Is each sentence right? |
    | In an Arabic list, do Arabic names stand before "Anna"?<sup>22</sup> | The page on collation | Do people find a name where they look? |
    | Do text fields and shortcuts work? | [Input method editor](input-method-editor.md), [Keyboard layout](keyboard-layout.md) | Can people type as they do every day? |
+   | Do the text, pictures and arrows stand as on the Arabic card? | Internationalization | Is a line with two languages in order? |
    | Is there an empty box? | [Tofu](../fonts/tofu.md) | Do the letters look right? |
 
 5. **Let the reader use the product.** The designer writes a few tasks, such as "buy a cup", and sits beside the reader.<sup>23</sup> Ask what each label, button and error message tells them, and whether people would say it like this.
@@ -97,7 +97,7 @@ The language is ready when the reader can do every task, and nothing is left tha
 
 ### Common mistake
 
-**Taking every English word on the screen for a missing translation.** Software writes dates, numbers and times such as "2 hours ago", so nobody translates those: the page on locale has the causes. Other words may have been typed into the code, and no translator will ever get them. So the developer searches the list of texts. If the word is there, the translator translates it. If not, the developer adds it first. [Pseudolocalization](pseudolocalization.md), a test with fake text, finds such words before the translation starts. Names of brands and people can stay.
+**Taking every English word on the screen for a missing translation.** The developer looks first. For a date, a number or a time such as "2 hours ago", start on the page about locale, because software writes them. For other words, search the list of texts. A word without a translation goes to the translator. A word that is not in the list has to be added first. [Pseudolocalization](pseudolocalization.md), a test with fake text, finds many such words before the translation starts. Names of brands and people can stay.
 
 ***
 

@@ -85,6 +85,8 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
    | Swedish | Anna, de Vries, Zlatan, Åsa, Ärla, Örjan, Иван, 青木, 佐藤, 東海林 |
    | Japanese | Anna, Ärla, Åsa, de Vries, Örjan, Zlatan, 青木, 佐藤, 東海林, Иван |
 
+   The developer finds the cause of a difference. These are the usual ones:
+
    * Åsa is near Anna in the Swedish list: the code that sorts did not get the language.
    * De Vries is after Zlatan: the list is sorted by the numbers that the computer stores for each [character](../text-in-software/character.md), and no language does that.<sup>18</sup>
    * 佐藤 is before 青木: the list is sorted by the usual characters, and not by the reading.

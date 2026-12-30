@@ -80,12 +80,11 @@ The team takes these steps:
 3. **Draw two settings, one for the language and one for the region.** A person can read English and live in Egypt. The developer joins the two into one locale, here `en-EG`. Look at what comes out: `en-EG` gave `4/3/2026`, and somebody in Egypt can read that as 4 March. So use the long form, with the month as a word: "April 3, 2026".<sup>17</sup>
 4. **Ask people who read Arabic which digits they expect.** `ar-EG` gave ١٢٣. Plain `ar`, and `ar-AE` for the United Arab Emirates, gave 123. If your readers in Egypt prefer 123, the developer writes `ar-EG-u-nu-latn`.<sup>18</sup> The [font](../fonts/font.md) needs the digits that you choose.
 5. **Mark every date, number and price as a value.** The designer writes "date, long form" in the specification, and not "April 3, 2026". The component leaves room for the longest one, and software writes the value.
-6. **Test it.** The developer shows a date and the price of 1,234.50 Canadian dollars in each locale. The designer compares the price with the three on this page, and asks somebody who reads Arabic whether the one for `ar-EG` is right:
-   * All are right: good. A new version of the software can change a detail, so ask somebody who reads the language before you call it a mistake.
+6. **Test it.** The developer shows a date and the price of 1,234.50 Canadian dollars in each locale. The designer compares the price with the three on this page, and asks somebody who reads Arabic whether the one for `ar-EG` is right. A new version of the software can change a detail, so ask somebody who reads the language before you call it a mistake. The developer finds the cause of a difference. These are the usual ones:
    * The price looks the same in `en-CA` and `fr-CA`: somebody typed the price as text, or the software did not get the locale.
    * `en-CA` shows `CA$1,234.50`: the place is missing.
    * The price has another currency: see the mistake below.
-   * The price is right, and the month, or a time such as "2 hours ago", is in another language than the page: somebody typed the date as text, or the software that writes it did not get the locale.
+   * The price is right, and the month, or a time such as "2 hours ago", is in another language than the page: somebody typed the date as text, the software did not get the locale, or the browser has no data for the language. The page on [CLDR](cldr.md) says what to do then.
 
    Then change the region, close the product and open it again. Your choice has to be there.
 
