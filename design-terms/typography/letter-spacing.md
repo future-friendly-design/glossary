@@ -69,6 +69,8 @@ If we zoom out to look at a [design system](../design-system.md), letter spacing
 
 Say your small form labels look crowded, so a designer adds a little letter spacing to their text style. Later the font changes, so the designer looks at the labels again.
 
+Then the product adds Arabic, where the value has to be zero. That is a signal: letter spacing may need to live in the part of your [design tokens](../design-token.md) that changes with the active language, the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). In the code, most languages then keep the space that your brand chose, and the theme for Arabic overrides it with zero. In Figma, Arabic gets a text style of its own.
+
 ### Do and don't
 
 | Do | Don't |
@@ -134,7 +136,7 @@ Say your small form labels look crowded, so a designer adds a little letter spac
 
 <details>
 
-<summary>To save the value: what does each tool do with the number? (6)</summary>
+<summary>To save the value: what does each tool do with the number? (7)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give only a number, such as "tracking 50", so turn it into em or a percentage before you save it
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em` on the text itself, because a value in pixels stays the same when the text gets larger
@@ -142,6 +144,7 @@ Say your small form labels look crowded, so a designer adds a little letter spac
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
 * [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size
 * [Text style](../design-systems/text-style.md): saves the letter spacing with the font, the size and the line height. In Figma, a percentage typed there follows the font size
+* [Theme](../theme.md): the styling decisions for one context, such as a language. In the code, the theme for Arabic can set the space to zero, and the other languages keep the value of the brand
 
 </details>
 
@@ -156,7 +159,7 @@ Say your small form labels look crowded, so a designer adds a little letter spac
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Letter spacing</summary>
+<summary>Backlinks: 27 pages that link to Letter spacing</summary>
 
 **Typography (4):** [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Tracking](tracking.md)
 
@@ -164,7 +167,7 @@ Say your small form labels look crowded, so a designer adds a little letter spac
 
 **Design tokens (2):** [Composite token](../design-tokens/composite-token.md) · [Density](../design-tokens/density.md)
 
-**Design systems (3):** [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
+**Design systems (4):** [Figma variable](../figma-variable.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
 
 **Systems thinking (1):** [System](../systems-thinking/system.md)
 

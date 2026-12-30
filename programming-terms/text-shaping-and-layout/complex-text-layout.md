@@ -98,7 +98,7 @@ Then the team takes three steps:
 
 ### In practice
 
-* **Keep letter spacing at zero for scripts that connect.** Extra space can pull connected letters apart, depending on the tool.<sup>24</sup> If your design system has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), named design decisions, give them the value zero in the [theme](../../design-terms/theme.md) for these languages. A theme is the styling for one context. Do the same for Devanagari, because the space can break the bar along the top of a word.<sup>25</sup> The page on letter spacing has one exception, for decorative banners.
+* **Keep letter spacing at zero for scripts that connect.** Extra space can pull connected letters apart, depending on the tool.<sup>24</sup> If your design system has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), named design decisions, give them the value zero in the [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) for these languages. A theme is the styling for one context. In Figma, make a text style with zero for them. Do the same for Devanagari, because the space can break the bar along the top of a word.<sup>25</sup> The page on letter spacing has one exception, for decorative banners.
 
 ***
 

@@ -13,7 +13,7 @@ related:
   - tracking
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -70,7 +70,7 @@ These are the parts to look at:
 | [Legibility](legibility.md) | Symbols that are hard to tell apart make the whole text harder to read. Better line spacing does not fix that. |
 | Languages and scripts | A new language can bring a new [script](../../language-terms/writing-systems-and-scripts/script.md), which is a set of symbols used to write one or more languages. The comfortable length of a line can change with it, and so can the space between lines. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>13</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its consonants and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>14</sup> |
 | Accessibility | A box that holds text needs room to grow, because a reader can add space. |
-| Components and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. |
+| Components and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. When a new language needs another value, that is a signal: the token may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the part of your tokens that changes with the active language. |
 
 ### Do and don't
 
@@ -128,7 +128,7 @@ Space-and-a-half is between single and double spacing. The W3C's explanation cou
 
 <details>
 
-<summary>To add a language: which limits change with the script? (7)</summary>
+<summary>To add a language: which limits change with the script? (8)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): Chinese, Japanese and Korean characters are about twice as wide as others, so a comfortable line holds about half as many
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. A new language may be shown in another font, and the default space between lines comes from the font, so check the line height again
@@ -137,6 +137,7 @@ Space-and-a-half is between single and double spacing. The W3C's explanation cou
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks above and below the other symbols can need more space between lines
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The comfortable number of characters in a line, and the space between lines, can change with it
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): needs more space between lines than Latin text, because its consonants and marks reach further
+* [Theme](../theme.md): the styling decisions for one context, such as a language. A theme for Thai can hold a higher line height, and the English text stays as it is
 
 </details>
 

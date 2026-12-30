@@ -70,9 +70,9 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your [brand](../../design-terms/design-tokens/brand.md) uses Poppins, and your product adds Arabic. Poppins has no Arabic letters,<sup>12</sup> so a designer looks for a second typeface that sits well beside it. Somebody who reads Arabic looks at real words in it, and says whether they are easy to read and fit the brand.
 
-Then the designer gives a developer the name of the new typeface, with the weights that the design uses, and the developer adds its fonts to the product. The token `font-family-body` keeps its name. The designer adds a [theme](../../design-terms/theme.md) for Arabic, and in that theme the token holds the new typeface.
+Then the designer gives a developer the name of the new typeface, with the weights that the design uses, and the developer adds its fonts to the product. The token `font-family-body` keeps its name. The designer adds a [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) for Arabic, and in that theme the token holds the new typeface.
 
-Arabic letters often need more room than Latin ones, so the designer checks the [line height](../../design-terms/typography/line-height.md) of each text style. Arabic also runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so most of the layout of an Arabic page is mirrored.
+Arabic letters often need more room than Latin ones, so the designer checks the [line height](../../design-terms/typography/line-height.md) of each text style. If Arabic needs another value, that is a signal that line height may need to live in the theme for Arabic too. Arabic also runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so most of the layout of an Arabic page is mirrored.
 
 ### Common mistake
 

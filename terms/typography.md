@@ -11,7 +11,7 @@ related:
   - legibility
   - readability
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -57,7 +57,7 @@ Those decisions are made once and then used on every screen, which is why they a
 
 But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md) to another. A script is a set of symbols used to write one or more languages. One example is the [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again.
 
-Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same Latin script with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. When those components get their line height from a [design token](../design-terms/design-token.md), a [theme](../design-terms/theme.md) can give that token another value for Vietnamese in the code.
+Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same Latin script with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. That is also a signal: line height may need to live in the part of your [design tokens](../design-terms/design-token.md) that changes with the active language, the language [theme](../design-terms/theme.md#when-one-setting-does-not-suit-every-language). Then the theme gives Vietnamese another value in the code. In Figma, Vietnamese gets a text style of its own.
 
 ***
 
@@ -153,7 +153,7 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>Backlinks: 46 pages that link to Typography</summary>
+<summary>Backlinks: 47 pages that link to Typography</summary>
 
 **Writing systems & script terms (9):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md)
 
@@ -161,7 +161,7 @@ Two languages that share a script can need different values too. A line height t
 
 **Design tokens (6):** [Brand](../design-terms/design-tokens/brand.md) · [Composite token](../design-terms/design-tokens/composite-token.md) · [Density](../design-terms/design-tokens/density.md) · [Scale](../design-terms/design-tokens/scale.md) · [Token type](../design-terms/design-tokens/token-type.md) · [White-label](../design-terms/design-tokens/white-label.md)
 
-**Design systems (3):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md)
+**Design systems (4):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md) · [Theme](../design-terms/theme.md)
 
 **Font terms (11):** [Ascent and descent](../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../programming-terms/fonts/fallback-font.md) · [Font](../programming-terms/fonts/font.md) · [Font coverage](../programming-terms/fonts/font-coverage.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Glyph](../programming-terms/fonts/glyph.md) · [Ligature](../programming-terms/fonts/ligature.md) · [OpenType features](../programming-terms/fonts/opentype-features.md) · [Tofu](../programming-terms/fonts/tofu.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
 

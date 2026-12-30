@@ -20,7 +20,7 @@ related:
   - variable-collection
 child_of: theme
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -78,7 +78,7 @@ Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit 
 | Colour mode | `light-mode`, `dark-mode` | Which colours are used for each job |
 | Screen size | `mobile`, `desktop` | The size of headings, among other things |
 | [Density](density.md) | `classic` | [Spacing](spacing.md). There is one option so far, so there is nothing to switch yet |
-| Language | `en`, `fr`, `de`, `nl`, `uk` | The typeface a language needs, among other things. These are the codes for English, French, German, Dutch and Ukrainian |
+| Language | `en`, `fr`, `de`, `nl`, `uk` | The typeface and the weights a language needs, among other things. These are the codes for English, French, German, Dutch and Ukrainian |
 
 Multiply the options, 2 × 2 × 2 × 1 × 5, and you get 40 combinations. Nobody designed 40 versions. The design system holds the 12 options, and the software puts them together.
 

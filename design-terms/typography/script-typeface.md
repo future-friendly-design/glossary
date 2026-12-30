@@ -16,7 +16,7 @@ related:
   - font
   - script
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -61,7 +61,7 @@ Another font with connected letters may not bring that feeling back, because pri
 
 Keep a script typeface for text that sets a mood, such as a heading. Choose a plainer one for labels, form fields and passwords, because people have to read those exactly.
 
-People can misunderstand the word "script" when you talk about this. So in your guidelines, write "script typeface" in full, and keep "script" for the symbols a language is written with. A [design token](../design-token.md) called `script` can be read both ways, so choose a name that says what the text is for, such as `display-expressive`.
+People can misunderstand the word "script" when you talk about this. So in your guidelines, write "script typeface" in full, and keep "script" for the symbols a language is written with. A [design token](../design-token.md) called `script` can be read both ways, so choose a name that says what the text is for, such as `display-expressive`. That name can stay the same when a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language, gives it another typeface in Arabic.
 
 ***
 
@@ -91,13 +91,14 @@ People can misunderstand the word "script" when you talk about this. So in your 
 
 <details>
 
-<summary>To use one for a brand: where does it work, and where does it not? (6)</summary>
+<summary>To use one for a brand: where does it work, and where does it not? (7)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand uses a handwriting style, choose again for each new script
 * [Design system](../design-system.md): when it adds a script that the handwriting font does not cover, headings in that script lose the look, so choose a typeface for it too
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that is used when yours has no shape for a character. It can replace a handwriting font with a plain one, and nothing looks broken
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Check which languages a handwriting font can show before a brand depends on it
 * [Legibility](legibility.md): how easily a reader can tell characters apart. Handwriting styles are usually less legible, so use another typeface for labels and passwords
+* [Theme](../theme.md): the styling decisions for one context, such as a language. Under one token name, it can hold a typeface with the same feeling for each language
 * [Tracking](tracking.md): an even change to the space between characters. When the letters of a handwriting style connect, tracking can pull them apart, so keep it at zero
 
 </details>

@@ -19,7 +19,7 @@ related:
   - script-rules
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -64,7 +64,7 @@ Take a button with an icon and the word Save. The icon is centred in the button.
 
 So a new font can shift the text in every [component](../component.md) that uses it, such as buttons, menus and tabs. The same thing can happen when the product adds a language and the team chooses another font for it. Then look at the places where text sits beside an icon, and move the icon up or down where it no longer looks centred beside the text.
 
-Thinking about a multi-language design system, it's important to remember that the alphabetic baseline is one way of aligning text, it is not universal. Calculating typography design decisions using the baseline of one script (most commonly Latin for English language support) will not scale across all languages. Line height, [vertical trim](vertical-trim.md) and any text alignment pinned to a bottom baseline may need to be rebuilt when adding support for new languages in your design system.
+Thinking about a multi-language design system, it's important to remember that the alphabetic baseline is one way of aligning text, it is not universal. Calculating typography design decisions using the baseline of one script (most commonly Latin for English language support) will not scale across all languages. Line height, [vertical trim](vertical-trim.md) and any text alignment pinned to a bottom baseline may need to be rebuilt when adding support for new languages in your design system. That is also a signal: some of these decisions may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language.
 
 ### What is measured from the baseline
 
@@ -140,11 +140,12 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>To set the space around lines of text: what depends on the baseline? (4)</summary>
+<summary>To set the space around lines of text: what depends on the baseline? (5)</summary>
 
 * [Component](../component.md): a reusable piece of a user interface, such as a button. A new font can move the text in a component up or down while a centred icon stays where it is, so check every component that puts text beside an icon
 * [Leading](leading.md): an older word for line height. It can also mean only the extra space, as it does in CSS, so do not read a CSS leading value as the distance between baselines
 * [Line height](line-height.md): usually measured from one baseline to the next. When symbols reach further from the baseline, the line height may have to go up
+* [Theme](../theme.md): the styling decisions for one context, such as a language. When a script sits on another line, its theme can hold another line height
 * [Vertical trim](vertical-trim.md): a setting that can cut the text box at the baseline. Descenders then hang below the box
 
 </details>

@@ -19,7 +19,7 @@ related:
   - conjunct
 child_of: abugida
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -207,7 +207,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions, such as which typeface to use for Devanagari
 * [Design token](../../design-terms/design-token.md): saves one design decision for design tools and code to share. Devanagari may need its own line height, because the one for English may be too tight
-* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Devanagari can bring its own typeface and line height, so you do not need a second set of components
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in Devanagari can bring its own typeface and line height, and set the letter spacing to zero, so you do not need a second set of components
 
 </details>
 

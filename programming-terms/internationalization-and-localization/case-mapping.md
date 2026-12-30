@@ -80,7 +80,7 @@ Say your buttons are in capitals, and the product adds Turkish, Greek, German, G
 | Azerbaijani, Greek, Turkish | Yes, with the language tag | The developer checks that each text has its tag, such as `lang="tr"` |
 | German | Yes, for words that your team writes | The designer leaves room for the longer word ([text expansion](text-expansion.md)). If your translator prefers ẞ, the writer types the whole word, STRAẞE |
 | Georgian | Not on a button. For a heading, ask your translator | Mtavruli is used only sometimes, for titles and emphasis.<sup>17</sup> The developer turns the setting off, as below |
-| Arabic, Chinese, Hindi, Japanese, Korean | They change only Latin letters, as in `iPhone` | A label that stood out by its capitals does not stand out here. The designer chooses something else. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take their place. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
+| Arabic, Chinese, Hindi, Japanese, Korean | They change only Latin letters, as in `iPhone` | A label that stood out by its capitals does not stand out here. The designer chooses something else, and that is a signal: the choice may need to live in a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take their place. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
 
 Is your language not here? Ask somebody who reads it, and add a row.
 
@@ -168,7 +168,7 @@ Only a reader can say whether capitals suit the text.
 
 <details>
 
-<summary>To save capitals in a design: where does the setting live, and who needs to know? (8)</summary>
+<summary>To save capitals in a design: where does the setting live, and who needs to know? (9)</summary>
 
 * [Casing](../../design-terms/design-tokens/casing.md): how names in files and code use capitals, as in `backgroundColor`. That is a rule for your team, and not for the words that people read
 * [Component](../../design-terms/component.md): a reusable piece of an interface. If it shows the names of people, say in its specification that they are never in capitals, also when the text around them is
@@ -177,6 +177,7 @@ Only a reader can say whether capitals suit the text.
 * [Design token](../../design-terms/design-token.md): a design decision saved under a name. If yours includes capitals, decide what it does in a script that has none
 * [Style](../../design-terms/design-systems/style.md): a set of properties saved under one name in Figma. The setting for capitals is in the type settings, and not beside the size and the weight, so it is easy to miss. It changes which characters are shown
 * [Text style](../../design-terms/design-systems/text-style.md): saves the settings for a kind of text together. When capitals are one of them, everybody who uses the style gets that setting in every language, even where it changes nothing
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. A theme for Hindi can hold a heavier weight, where English shows the same thing with capitals
 * [Token description](../../design-terms/design-tokens/token-description.md): a short note stored with a token. Use it to say what replaces the capitals in Arabic, Hindi, Chinese and Korean
 
 </details>
