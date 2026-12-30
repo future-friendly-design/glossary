@@ -110,11 +110,11 @@ Of the settings of a text style, the language theme of Future Friendly UI holds 
 
 Which tokens belong in it is different for each project, because it depends on the languages. To find yours:
 
-1. **List the settings of a text style:** typeface, weight, size, line height and letter spacing.
+1. **List the settings of a text style:** typeface, weight, line height and letter spacing.
 2. **Try each setting in each language,** with real text, together with somebody who reads the language.
 3. **When a language needs another value, give that setting a token in the language theme.** For the other languages, the token can point to the value of the brand.
 
-**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the font size. Future Friendly UI saves line height and letter spacing as percentages. So in Figma, a language that needs another percentage needs another text style. In the code, the theme can switch both.
+**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the font size. The Figma text styles of Future Friendly UI save line height and letter spacing as percentages. So in Figma, a language that needs another percentage needs another text style. In the code, the theme can switch both.
 
 ***
 
