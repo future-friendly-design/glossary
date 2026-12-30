@@ -126,7 +126,7 @@ For Hindi titles, we found only a guide for subtitles. A shop may do it in anoth
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the script of Hindi. Italic is not a tradition there, and sources differ on bold, so ask a reader what to use
 * [Language](../../language-terms/linguistics/language.md): italic can mark a title or stress in English. Ask people who read the other language how they mark those
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a real italic for it usually has shapes of its own, so it is a better choice than letters that software slants
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have no tradition of italic
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have no tradition of putting italic words into upright text
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): italic exists here, for captions and quoted speech. Emphasis is bold, so an English italic does not become a Thai italic
 
 </details>
