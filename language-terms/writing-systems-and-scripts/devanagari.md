@@ -152,6 +152,15 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
+<summary>To make words stand out: do bold and italic work in this script? (2)</summary>
+
+* [Faux bold](../../programming-terms/fonts/faux-bold.md): an imitation of bold that software makes when there is no bold font. Sources differ on how traditional bold is in Hindi, so ask a reader
+* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation of italic that software makes by slanting the shapes. Italic is not a tradition in Devanagari. One guide puts Hindi titles in quotation marks
+
+</details>
+
+<details>
+
 <summary>To store and show the text: how is it saved, and what happens before it appears? (8)</summary>
 
 * [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. Devanagari has neither, so an uppercase setting does nothing to it. If an English label stands out only because of its capitals, choose weight, size or colour to do that job in Hindi and other languages written in Devanagari
@@ -204,7 +213,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 50 pages that link to Devanagari script</summary>
+<summary>Backlinks: 51 pages that link to Devanagari script</summary>
 
 **Writing systems & script terms (17):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
@@ -212,7 +221,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (9):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
-**Font terms (7):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
+**Font terms (8):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 

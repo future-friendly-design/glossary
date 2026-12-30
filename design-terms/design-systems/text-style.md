@@ -162,7 +162,7 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 25 pages that link to Text style</summary>
+<summary>Backlinks: 28 pages that link to Text style</summary>
 
 **Design systems (2):** [Figma variable](../figma-variable.md) · [Style](style.md)
 
@@ -172,7 +172,7 @@ To try this with your own text styles, start here.
 
 **Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
 
-**Font terms (5):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (8):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable font](../../programming-terms/fonts/variable-font.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

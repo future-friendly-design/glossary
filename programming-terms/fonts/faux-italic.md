@@ -21,7 +21,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,38 +43,54 @@ tags:
 
 Faux italic is an imitation of italic text that software makes by slanting the shapes of a regular font, because it has no italic font to use.<sup>1</sup> <sup>2</sup>
 
-Faux italic is made from the regular shapes in a [font](font.md), the file that holds the shapes software uses to show text.
+For example, here are an English word, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and the Russian word тигр ("tiger"), in [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md):
 
-"Faux" is French for false, and the same thing is called fake italic or synthetic oblique. The software leans each upright shape to one side, and no type designer is involved.<sup>3</sup> Its partner, [faux bold](faux-bold.md), is made by thickening the shapes instead of leaning them.
+<figure><img src="../../.gitbook/assets/faux-italic-latin-cyrillic.png" alt="The words fan and тигр, three times each. Upright, then faux italic, where the same shapes lean to the right, then the real italic, where f, a, т, и and г have other shapes."><figcaption><p>Upright, faux italic and real italic, in Noto Serif. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+
+In the faux italic, the upright shapes lean over.<sup>3</sup> In the real italic, a type designer drew new shapes, usually closer to handwriting.<sup>4</sup> In Russian, the т of the real italic looks like an m. So slanting may not suit Cyrillic.<sup>5</sup>
+
+"Faux" is French for false, and the same thing is called fake italic or synthetic oblique. An oblique is a style whose shapes are only slanted. A type designer can make a real oblique. When the browser slants the shapes, the result is a faux italic.
+
+A real italic is usually a [font](font.md) of its own, a file with the shapes that software uses to show text. The web's font specification says that it is always better than a faked one.<sup>6</sup> A [variable font](variable-font.md), one file with a range of styles, may have no italic. Then the browser slants its upright shapes.<sup>7</sup>
+
+Figma, a design tool, does not make a faux italic, its support team said in January 2025.<sup>8</sup> Browsers do. So a slant can appear in the product that no design shows.
+
+Its partner is [faux bold](faux-bold.md), where the software thickens the shapes.
 
 ### Why it matters in design systems
 
-In an English sentence, a slanted word carries a message. It can mean stress, the title of a book, or a phrase borrowed from another [language](../../language-terms/linguistics/language.md).<sup>4</sup> Readers of English learn this so early that italic feels like a basic part of text, something every font and every language must have.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), faux italic is part of the code that shows your text, and is related to [emphasis](../../design-terms/design-tokens/emphasis.md), what makes one part stand out, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because italic has a meaning in English, and many [scripts](../../language-terms/writing-systems-and-scripts/script.md) have no tradition of italic.<sup>9</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages. So your team has to decide what takes the place of italic in a script that has none. Then people can see in their own language which words are a title, and which words matter.
 
-That is not true. Start with the font. In Latin type, a real italic is usually not the regular letters leaning over. It is a second set of shapes, closer to handwriting, that the type designer drew.<sup>5</sup> When the font with those shapes is missing, software can lean the regular shapes over and present the result as italic.<sup>6</sup> The slant is there. The different shapes are not, and the result is of lower quality than a font designed for the purpose.<sup>7</sup>
+Say your product sells books, and it shows each title in italic. In English, italic can mean three things: emphasis, a title, or a phrase from another language.<sup>10</sup> Then the product adds Japanese and Hindi. The fonts for them have no italic, so the browser slants the titles. In Japanese, the slant can make the text harder to read.<sup>11</sup> And readers of Japanese and Hindi may expect another sign for a title. Here is what we found for five languages:
 
-Then the script. Italic belongs to particular [scripts](../../language-terms/writing-systems-and-scripts/script.md), the sets of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and rules that languages are written with. Many scripts have no tradition of mixing a handwriting-like form into upright text at all.<sup>8</sup> Here is what the web's font standard says, case by case:
+| Language | A title | Emphasis |
+| --- | --- | --- |
+| Arabic | No source found. One guide for subtitles says not to use italic at all<sup>12</sup> | Sometimes the writer makes the connecting lines in a word longer<sup>13</sup> |
+| Chinese, in mainland China | Between 《 and 》<sup>14</sup> | Dots under the characters,<sup>15</sup> or thicker strokes<sup>16</sup> |
+| Hindi | In quotation marks, in one guide for subtitles<sup>17</sup> | Quotation marks, in Microsoft's guide for Hindi.<sup>18</sup> Bold is used in print, and sources differ on it (see Faux bold). Italic is not a tradition<sup>19</sup> |
+| Japanese | Between 『 and 』<sup>20</sup> | Often another typeface, or brackets. Dots beside the characters are traditional, and less common<sup>21</sup> |
+| Thai | No source found. Names of things are often bold<sup>22</sup> | Bold. Italic is used for other things, such as captions and quoted speech<sup>23</sup> |
 
-| Script or languages          | What happens when italic is asked for                                                                                                                                           |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Latin                        | If the font family has a real italic, it is used. If it does not, the regular letters may be slanted, and the standard says a real italic is always the better choice.<sup>9</sup> |
-| Cyrillic                     | The italic forms are very different in shape from the upright ones, so slanting the upright letters can give shapes that italic Cyrillic does not use.<sup>10</sup>              |
-| Chinese, Japanese and Korean | Fonts almost always have no italic, so slanted text on screen was almost always made by the software.<sup>11</sup>                                                                           |
-| [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)                       | A font that covers several scripts sometimes leaves Arabic out of its italic. The standard's own example switches the faked slant off for Arabic.<sup>12</sup>                   |
+The two guides for subtitles are the only sources that we found for Hindi titles and for italic in Arabic. A shop may do it in another way. So show the table to somebody who reads the language, such as your translator, before you use it.
 
-For a script with no italic tradition, a slant is not a weaker version of something the reader expects. It is something software did to the text, and for Chinese, Japanese and Korean it can make the text harder to read or even change what it says.<sup>13</sup>
-
-A [design system](../../design-terms/design-system.md) can write the English habit down as a rule. A [token](../../design-terms/design-token.md) named "emphasis" with the value "italic" assumes a script that has italics and a font that has an italic file. A token is a named design decision that tools and code share. Keep the name, because it says what the text is for, and let the value change with the script. Japanese text, for example, may mark emphasis with small dots beside each character,<sup>14</sup> and set a title inside corner brackets.<sup>15</sup> Which treatment suits a language is a question for people who read it, and the token is the place to record their answer.
+**Is your language not here,** such as Bengali? The designer asks a reader two questions, with a page of the product on the screen: how do you write the title of a book, and how do you make one word stand out? Then the designer writes both answers in the specification, and the developer adds a rule for that language, as under "In practice".
 
 ### Common mistake
 
-Thinking italic and slanted are the same thing. Type has two words for leaning text. Italic is usually the redrawn, handwriting-like style, and oblique is usually the regular shapes sloped.<sup>16</sup> A faux italic is always an oblique, whatever the menu calls it. This matters when choosing a [typeface](typeface.md). Some families have a real italic, some have a drawn oblique, and some have neither. A browser can still show an "italic" for a family with neither, made by the software, and nothing on screen says so. Check the list of font files, not the preview.
+**Thinking that italic and slanted are the same thing.** Some [typefaces](typeface.md) have a real italic, some have a drawn oblique, and some have neither. A browser can show an "italic" for all three, and does not say which one you see. So a slanted word on the screen does not prove that the font has an italic. The designer asks a developer which font files the product loads.
 
 ### In practice
 
-* **Decide what should happen when the italic is missing.** On the web, this is set in [CSS](../css.md), the code that styles web pages, with a setting called `font-synthesis-style`. The value `none` forbids the faked slant.<sup>17</sup> The value `oblique-only` allows it when a style asks for oblique but not when it asks for italic.<sup>18</sup> With either one, text that asks for italic stays upright unless the font family has a drawn oblique,<sup>19</sup> so a missing italic is easier to notice.
-* **Switch the slant off by language, not for the whole product.** The setting can be applied to one language, so Latin text can still fall back on the faked slant while Arabic or Japanese text never gets it. Then give those languages their own emphasis style, or the emphasis disappears.
-* **Mark the meaning, not the look.** Ask writers and developers to mark a phrase as emphasis, a title or a foreign term, and not simply as italic. A translator or a style for another script can then give each of the three its own treatment. If all three were marked only as italic, they can no longer be told apart.<sup>20</sup>
+* **Mark the meaning, and not the look.** In the code, a developer marks a title as a title (`<cite>`) and emphasis as emphasis (`<em>`). In the design, the designer names a [text style](../../design-terms/design-systems/text-style.md) for its job, such as `title`, and not `italic`. Then each language can show the two in its own way.<sup>24</sup>
+* **Let the translator type the brackets or quotation marks.** They are part of the text, like a comma. A [design token](../../design-terms/design-token.md) for a style cannot hold them. For गोदान, the title of a Hindi novel, the translator types “गोदान”.<sup>25</sup>
+* **Then write a rule for each language.** The developer takes the italic away and puts in what the reader chose. This is in the [CSS](../css.md), the code that styles web pages:<sup>26</sup>
+  * Titles stand upright: `cite:lang(ja), cite:lang(hi) { font-style: normal; }`.
+  * Emphasis with dots in Japanese: `em:lang(ja) { font-style: normal; text-emphasis: dot; }`.
+  * Emphasis in Hindi, with quotation marks that the translator types: `em:lang(hi) { font-style: normal; }`. If the reader chose bold instead, the developer adds `font-weight: 700;` to this rule, and loads a real bold.
+
+  The rules work only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ja` or `hi`.
+* **Forbid the faked slant as well,** in case somebody forgets a rule: `:lang(ar), :lang(hi), :lang(ja) { font-synthesis-style: none; }`.<sup>27</sup> Do this after the step above. If it is the only thing you do, titles and emphasis look like the text around them.<sup>28</sup>
+* **Look for faked slants, and ask a reader.** Under "In practice", the page on faux bold has one test for both, faked bold and faked italic, with who does each step. Then the designer shows the finished screen to somebody who reads the language, and asks: which words are a title, and which words are stressed?
 
 ***
 
@@ -93,8 +109,8 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 <summary>To find out whether an italic is real: where do you look? (4)</summary>
 
-* [Faux bold](faux-bold.md): the same kind of imitation for bold, made by thickening the regular shapes. Check both, because bold and italic are usually separate font files
-* [Font](font.md): the file that holds the shapes. A real italic is usually a file of its own, so look at the list of files and not at the preview
+* [Faux bold](faux-bold.md): the same kind of imitation for bold, made by thickening the regular shapes. Its page has one test that finds both
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In a real italic, some letters have another shape, such as f and a in many fonts, so look at those first
 * [Typeface](typeface.md): the design that a font carries. Some families have a real italic, some have a drawn slant, and some have neither
 * [Variable font](variable-font.md): one file that holds a range of styles. It can have an axis for italic or for slant, so check for one before you call its italic faux
 
@@ -102,34 +118,39 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 <details>
 
-<summary>To add a language: what happens to italic there? (7)</summary>
+<summary>To add a language: what happens to italic there? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font for several scripts sometimes leaves Arabic out of its italic, so Arabic text may be slanted by the software
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their fonts almost never have an italic, so slanted text there was almost always made by the software
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): many of its italic letters have other shapes than the upright ones, so slanting the upright letters gives the wrong shapes for those
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the script of Hindi. Italic is not a tradition there, and sources differ on bold, so ask a reader what to use
 * [Language](../../language-terms/linguistics/language.md): italic can mark a title or stress in English. Ask people who read the other language how they mark those
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): a real italic for it usually has shapes of its own, so it is a better choice than letters that software slants
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have no tradition of italic
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In Chinese, Japanese and Korean, slanted characters can be harder to read
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): italic exists here, for captions and quoted speech. Emphasis is bold, so an English italic does not become a Thai italic
 
 </details>
 
 <details>
 
-<summary>To set a rule for the system: what should happen when there is no italic? (4)</summary>
+<summary>To set a rule for the system: what should happen when there is no italic? (6)</summary>
 
 * [CSS](../css.md): the code that styles web pages. `font-synthesis-style: none` keeps text upright when there is no italic and no drawn oblique, and you can set it for one language only
 * [Design system](../../design-terms/design-system.md): where you switch faux italic off, decide on another way to show emphasis, or the emphasis is lost
-* [Design token](../../design-terms/design-token.md): a design decision with a name. One named emphasis can keep its name, and have another value for each script
+* [Design token](../../design-terms/design-token.md): a design decision with a name. It can hold a weight or a colour for emphasis, and not the brackets around a title, because those are part of the text
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Mark the meaning in the text, and not only the slant, so each language can show it in its own way
+* [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ja`. The browser needs it to use the rule for that language
+* [Text style](../../design-terms/design-systems/text-style.md): a set of text settings with a name. Name it for its job, such as title, because in another language a title may not be italic
 
 </details>
 
 <details>
 
-<summary>Backlinks: 4 pages that link to Faux italic</summary>
+<summary>Backlinks: 9 pages that link to Faux italic</summary>
 
-**Font terms (3):** [Faux bold](faux-bold.md) · [Font](font.md) · [Typeface](typeface.md)
+**Font terms (4):** [Faux bold](faux-bold.md) · [Font](font.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
+
+**Writing systems & script terms (4):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 
 **Design tokens (1):** [Emphasis](../../design-terms/design-tokens/emphasis.md)
 
@@ -142,23 +163,31 @@ Thinking italic and slanted are the same thing. Type has two words for leaning t
 
 ## Cited sources
 
-1. "If no italic or oblique face is available, oblique faces can be synthesized by rendering non-obliqued faces with an artificial obliquing operation" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-2. "Synthetic font faces are a fallback strategy to provide an approximation to the requested font when a font family lacks a suitable face" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
-3. "synthesize an oblique face by geometrical shearing of each glyph" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
-4. "An English document may use italicization for emphasis, document titles and idiomatic phrases in a foreign language" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
-5. "Italic font faces are generally cursive in nature, usually using less horizontal space than their unstyled counterparts, while oblique faces are usually just sloped versions of the regular face" - font-style, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-style](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-style)
-6. "Oblique faces can be simulated by artificially sloping the glyphs of the regular face" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-7. "Synthesis is a fallback strategy because the end result, while perhaps better than nothing at all, does not meet the level of quality of a face designed for the purpose" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
-8. "Many scripts lack the tradition of mixing a cursive form within text rendered with a normal face" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-9. "It is always better to use an actual italic font rather than rely on a synthetic version" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-10. "synthesized approaches may not be suitable for scripts like Cyrillic, where italic forms are very different in shape" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-11. "Chinese, Japanese and Korean fonts almost always lack italic or oblique faces" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-12. "Fonts that support a mixture of scripts will sometimes omit specific scripts such as Arabic from the set of glyphs supported in the italic face", and, in 3.8, "The style rule below disables the use of synthetically obliqued Arabic" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-13. "Fonts used for Chinese, Japanese, Korean and other logographic scripts tend not to include these variants and synthesizing them might impede the legibility or change the meaning of the text" - font-synthesis, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
-14. "Emphasis dots (also known as bouten or side dots) are symbols placed alongside a run of ideographic character (cl-19) or hiragana (cl-15) characters to emphasize the text" - Requirements for Japanese Text Layout (JLREQ), W3C Working Group Note, 3.3.9 Composition of Emphasis Dots [https://www.w3.org/TR/jlreq/#composition\_of\_emphasis\_dots](https://www.w3.org/TR/jlreq/#composition_of_emphasis_dots)
-15. "the Japanese person may find that the content communicates better if they use wakiten (boten marks) for emphasis, corner brackets for 『document names』" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
-16. "Italic forms are generally cursive in nature while oblique faces are typically sloped versions of the regular face" - CSS Fonts Module Level 3, W3C Recommendation, 3.4 Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
-17. font-synthesis-style: "none Synthesis of oblique faces is not allowed" - CSS Fonts Module Level 4, W3C Working Draft, 2.8.2 Controlling synthesized oblique: The font-synthesis-style property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-style](https://www.w3.org/TR/css-fonts-4/#font-synthesis-style)
-18. font-synthesis-style: "oblique-only Synthesis of oblique faces is allowed, but they must not be used as fallback if italic is specified" - CSS Fonts Module Level 4, W3C Working Draft, 2.8.2 Controlling synthesized oblique: The font-synthesis-style property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-style](https://www.w3.org/TR/css-fonts-4/#font-synthesis-style)
-19. "If no match is found, oblique values greater than or equal to 11deg are checked" (when a style asks for italic) - CSS Fonts Module Level 4, W3C Working Draft, 5.2 Matching font styles [https://www.w3.org/TR/css-fonts-4/#font-style-matching](https://www.w3.org/TR/css-fonts-4/#font-style-matching)
-20. "If, however, you had used i without distinguishing the different semantics, you’d have to hunt through every page for relevant i tags and change them individually" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
+1. "If no italic or oblique face is available, oblique faces can be synthesized by rendering non-obliqued faces with an artificial obliquing operation" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
+2. "Synthetic font faces are a fallback strategy to provide an approximation to the requested font when a font family lacks a suitable face" - CSS Fonts Module Level 4, W3C Working Draft: 2.8. Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
+3. "synthesize an oblique face by geometrical shearing of each glyph" - CSS Fonts Module Level 4, W3C Working Draft: 2.8. Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
+4. "Italic forms are generally cursive in nature while oblique faces are typically sloped versions of the regular face" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
+5. "synthesized approaches may not be suitable for scripts like Cyrillic, where italic forms are very different in shape" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
+6. "It is always better to use an actual italic font rather than rely on a synthetic version" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
+7. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: the variable fonts Public Sans (Latin), Noto Sans Arabic, Noto Sans Thai, Noto Sans Devanagari and Noto Sans JP, which hold no italic and no slant. Both browsers slanted the text
+8. "this is not a bug but rather a feature that Figma doesn’t currently support" (about faux italic) - Figma Community Support, Figma Forum, 17 January 2025 [https://forum.figma.com/suggest-a-feature-11/be-able-to-set-to-italic-with-the-blinker-font-8093/index2.html](https://forum.figma.com/suggest-a-feature-11/be-able-to-set-to-italic-with-the-blinker-font-8093/index2.html)
+9. "Many scripts lack the tradition of mixing a cursive form within text rendered with a normal face" - CSS Fonts Module Level 3, W3C Recommendation: 3.4. Font style: the font-style property [https://www.w3.org/TR/css-fonts-3/#font-style-prop](https://www.w3.org/TR/css-fonts-3/#font-style-prop)
+10. "An English document may use italicization for emphasis, document titles and idiomatic phrases in a foreign language" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
+11. "Fonts used for Chinese, Japanese, Korean and other logographic scripts tend not to include these variants and synthesizing them might impede the legibility or change the meaning of the text" - font-synthesis, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
+12. "Do not use italics at all in Arabic." - Arabic Timed Text Style Guide, Netflix [https://backlothelp.netflix.com/hc/en-us/articles/215517947](https://backlothelp.netflix.com/hc/en-us/articles/215517947)
+13. "Emphasis can sometimes be expressed by stretching the baseline of one or more words." - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+14. "the names of books as well as chapters should be quoted using double angle brackets" - Requirements for Chinese Text Layout (CLREQ), W3C [https://www.w3.org/TR/clreq/](https://www.w3.org/TR/clreq/)
+15. "For horizontal writing mode, emphasis marks are placed under the characters" - Requirements for Chinese Text Layout (CLREQ), W3C [https://www.w3.org/TR/clreq/](https://www.w3.org/TR/clreq/)
+16. "In body text, characters in Hei style with thicker strokes typically indicate emphasis." - Requirements for Chinese Text Layout (CLREQ), W3C [https://www.w3.org/TR/clreq/](https://www.w3.org/TR/clreq/)
+17. "Use quotes instead for album, book, film and program titles." - Hindi Timed Text Style Guide, Netflix [https://backlothelp.netflix.com/hc/en-us/articles/115003196707](https://backlothelp.netflix.com/hc/en-us/articles/115003196707)
+18. "Quotation marks are used when you want to emphasize something." - Hindi Style Guide, Microsoft (PDF), read in December 2026 [https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf](https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf)
+19. "Italicisation and bolding are not traditionally used for highlighting text in Devanagari." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+20. "the Japanese person may find that the content communicates better if they use wakiten (boten marks) for emphasis, corner brackets for 『document names』" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
+21. "Selecting a different typeface and enclosing text within brackets are generally used and popular emphasis methods. Attaching emphasis dots is not very common but one of the long-established and traditional methods" - Requirements for Japanese Text Layout (JLREQ), W3C Working Group Note, 3.3.9 Composition of Emphasis Dots [https://www.w3.org/TR/jlreq/#composition\_of\_emphasis\_dots](https://www.w3.org/TR/jlreq/#composition_of_emphasis_dots)
+22. "It’s common to see bold (or sometimes bold italic) used this way for inline emphasis and names of things" - Thai italics part 1: Usage, Ben Mitchell, Fontpad [https://www.fontpad.co.uk/thai-italics-1/](https://www.fontpad.co.uk/thai-italics-1/)
+23. "Thai italics are used for meta-text and to convey the ‘about’ voice. They are not for emphasis or names of things, which use bold instead." - Thai italics part 1: Usage, Ben Mitchell, Fontpad [https://www.fontpad.co.uk/thai-italics-1/](https://www.fontpad.co.uk/thai-italics-1/)
+24. "If, however, you had used i without distinguishing the different semantics, you’d have to hunt through every page for relevant i tags and change them individually" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
+25. "The default quote marks for Hindi are “ at the start, and ” at the end." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+26. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: with these lines, titles in Japanese and Hindi stood upright, Japanese emphasis stood upright with dots, and Hindi emphasis stood upright in the real bold. Without the language tag, all of them were slanted
+27. "none Synthesis of oblique faces is not allowed" - CSS Fonts Module Level 4, W3C Working Draft: 2.8.2. Controlling synthesized oblique: The font-synthesis-style property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-style](https://www.w3.org/TR/css-fonts-4/#font-synthesis-style)
+28. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: emphasis and titles in Arabic, Hindi, Japanese and English, in fonts without an italic. With only this line, they looked the same as the text around them

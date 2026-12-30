@@ -170,7 +170,7 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 67 pages that link to Theme</summary>
+<summary>Backlinks: 69 pages that link to Theme</summary>
 
 **Design systems (15):** [Accessibility](design-systems/accessibility.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Mode](design-systems/mode.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md)
 
@@ -186,7 +186,7 @@ To try this in your own system, start here.
 
 **Programming Terms (1):** [CSS](../programming-terms/css.md)
 
-**Font terms (2):** [Font](../programming-terms/fonts/font.md) · [Typeface](../programming-terms/fonts/typeface.md)
+**Font terms (4):** [Faux bold](../programming-terms/fonts/faux-bold.md) · [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Typeface](../programming-terms/fonts/typeface.md)
 
 **Browse by topic (1):** [Typography](../terms/typography.md)
 

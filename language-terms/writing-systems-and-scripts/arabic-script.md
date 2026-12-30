@@ -152,6 +152,15 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
+<summary>To make words stand out: do bold and italic work in this script? (2)</summary>
+
+* [Faux bold](../../programming-terms/fonts/faux-bold.md): an imitation of bold that software makes when there is no bold font. In Arabic, it can make the dots of a letter run together, so load a real bold
+* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation of italic that software makes by slanting the shapes. One guide for subtitles says not to use italic in Arabic, so ask a reader how to show a title
+
+</details>
+
+<details>
+
 <summary>To space the text well: will one value work for every language? (5)</summary>
 
 * [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. In Arabic, these parts can reach much further up than in Latin, and vowel marks add more height

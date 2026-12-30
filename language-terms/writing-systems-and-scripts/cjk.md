@@ -135,6 +135,15 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 
 <details>
 
+<summary>To make words stand out: do bold and italic work in this script? (2)</summary>
+
+* [Faux bold](../../programming-terms/fonts/faux-bold.md): an imitation of bold that software makes when there is no bold font. In Chinese, Japanese and Korean it can make text harder to read, so load a real bold
+* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation of italic that software makes by slanting the shapes. CJK fonts almost never have an italic, and Chinese and Japanese put titles in brackets
+
+</details>
+
+<details>
+
 <summary>To store and show the text: how is it saved, and what happens before it appears? (4)</summary>
 
 * [Code point](../../programming-terms/text-in-software/code-point.md): the number Unicode gives to a character. Chinese, Japanese and Korean can share one number for a Han character, so the number does not say which shape to show
