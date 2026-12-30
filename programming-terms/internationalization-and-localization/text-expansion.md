@@ -158,9 +158,9 @@ Room to grow also helps people who read your product in English. The [accessibil
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Text expansion</summary>
+<summary>Backlinks: 10 pages that link to Text expansion</summary>
 
-**Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Truncation](truncation.md)
+**Internationalization & localization terms (5):** [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Truncation](truncation.md)
 
 **Language & linguistic terms (3):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Language](../../language-terms/linguistics/language.md)
 
