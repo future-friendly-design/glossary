@@ -58,7 +58,7 @@ Which capital is right can depend on the [language](../../language-terms/linguis
 | Turkish `istanbul` | `İSTANBUL` | Turkish has an i with a dot and an ı without one, and each keeps its own capital.<sup>7</sup> Azerbaijani does the same.<sup>8</sup> By English rules it is `ISTANBUL`, with the capital of the other letter |
 | German `straße` | `STRASSE` | One letter became two, so the word is longer. The official German rules allow STRASSE and also STRAẞE, with a capital ẞ.<sup>9</sup> The browsers write SS |
 | Greek `άσπρος` ("white") | `ΑΣΠΡΟΣ` | A vowel usually loses its accent.<sup>10</sup> By English rules it is `ΆΣΠΡΟΣ`, with the accent |
-| Georgian აკაკი (a name) | ᲐᲙᲐᲙᲘ | [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) has a second set of letters, Mtavruli, for headlines and emphasis.<sup>11</sup> [Unicode](../text-in-software/unicode.md), the shared list of characters, treats them as capitals |
+| Georgian ადამიანი ("person") | ᲐᲓᲐᲛᲘᲐᲜᲘ | [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) has a second set of letters, Mtavruli, for headlines and emphasis.<sup>11</sup> [Unicode](../text-in-software/unicode.md), the shared list of characters, treats them as capitals |
 | Hindi `नमस्ते` ("hello") | `नमस्ते` | Nothing. Devanagari has no case |
 
 For Turkish and Greek, the browser needs to know the language of the text. It learns that from the [language tag](language-tag.md), a short code such as `tr` that a developer writes beside the text.<sup>12</sup> So capitals follow the text. A sorted list is different: it follows the person who reads it, by their [locale](locale.md). The Turkish city `istanbul` on an English page still needs Turkish capitals. In our test, German and Georgian came out the same without a tag.
@@ -90,11 +90,11 @@ The team then takes these steps:
 
 1. **Write the table in the specification** of each style with capitals. The designer does this, and adds that names are never in capitals.
 2. **Turn the setting off where the table says no.** In Figma, a text style holds the letter case, so the designer makes a second style without capitals. In the code, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian. A name inside a label in capitals, as in "Message to Weiß", needs an element of its own, with `text-transform: none`.
-3. **Test the style.** The developer puts these words into it, each with its tag: `istanbul` (`tr`), `άσπρος` (`el`), `straße` (`de`), აკაკი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
+3. **Test the style.** The developer puts these words into it, each with its tag: `istanbul` (`tr`), `άσπρος` (`el`), `straße` (`de`), ადამიანი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
    * `İSTANBUL` has a dot on the first letter, and `ΑΣΠΡΟΣ` has no accent. If not, the tag is missing or wrong.
    * `STRASSE` fits into the button.
    * The Georgian word, the Hindi word and the name in "Message to Weiß" look as they were typed.
-4. **If a Georgian heading keeps its capitals, look at the shapes.** The designer puts the word there twice, with and without the setting. The capitals are all equally high and stand on the line.<sup>18</sup> The small letter კ reaches below the line:
+4. **If a Georgian heading keeps its capitals, look at the shapes.** The designer puts აკაკი there twice, with and without the setting. The capitals are all equally high and stand on the line.<sup>18</sup> The small letter კ reaches below the line:
 
 <figure><img src="../../.gitbook/assets/case-mapping-georgian.png" alt="The Georgian word აკაკი three times. As typed, two of its letters reach below the line. In capitals in Noto Sans Georgian, all letters are taller and stand on the line. In capitals in Menlo, two letters still reach below the line."><figcaption><p>In Menlo, the capitals have the same shapes as the small letters. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
