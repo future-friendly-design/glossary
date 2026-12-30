@@ -66,13 +66,18 @@ Say your product has a list of contacts, with a heading for each letter, and it 
 | Chovanec | C, for the second time | CH |
 | Ivanov | I | I |
 
-The designer sees two headings with the same letter, and asks somebody who reads Slovak which graphemes need a heading of their own. That can be the person who translates your product. The designer writes the answer in the specification of the list.
+The designer sees two headings with the same letter. So the team takes these steps:
 
-The developer then changes where the headings come from. [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I.<sup>3</sup> [ICU](../internationalization-and-localization/icu.md), ready-made code that many products use, can build a list with these headings.<sup>8</sup> If CLDR and the person who reads Slovak do not agree, follow the person. At the end, that person looks for Chovanec and a few other names in the finished list.
+1. **Take the headings from the language that the person has chosen in your product.** The language of each name does not matter. [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I.<sup>3</sup> A developer can use [ICU](../internationalization-and-localization/icu.md), ready-made code that can build a list with these headings.<sup>8</sup> The same language has to decide the order of the names, as [collation](../internationalization-and-localization/collation.md) explains.
+2. **Show the headings to somebody who reads Slovak,** and ask which graphemes need a heading of their own. That can be the person who translates your product. If this person and CLDR do not agree, follow the person. If CLDR does not have the language, the person writes the headings down.
+3. **Write the answer in the specification of the list.** The designer also decides where a name goes that fits no heading, such as Андрей in a Slovak list.
+4. **Test it with the four names and Андрей.** In Slovak, Chovanec has to stand under CH, after Horváth, and no heading may come twice. Then change the language of the product to English: Chovanec now has to stand under C.
+5. **Ask the person who reads Slovak** to look for ten names in the finished list.
 
-Do the same for each language you add. The headings follow the language that somebody has chosen in your product, and not the language of each name. So does the order of the names, which [collation](../internationalization-and-localization/collation.md) explains.
+Do the same for each language you add, because each one can have other headings.
 
 For a limit on the length of a name, or a place to cut it ([truncation](../internationalization-and-localization/truncation.md)), use grapheme clusters. They are the closest that software comes to what a reader counts.
+
 ***
 
 ## References
@@ -144,5 +149,5 @@ For a limit on the length of a name, or a place to cut it ([truncation](../inter
 4. "For example, “ch” may be considered a grapheme cluster in Slovak, for processes such as collation", about rules made for one language, and not the default ones - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/). In our own test, December 2026, `Intl.Segmenter` found two in Chrome 159 and Firefox 162, also when the language was set to Slovak
 5. ""grapheme" (default) Split the input into segments at grapheme cluster (user-perceived character) boundaries, as determined by the locale" - Intl.Segmenter() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Segmenter/Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter/Segmenter)
 6. "What a user thinks of as a character" - Unicode Glossary: Grapheme, sense 2 [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)
-7. Our own test, December 2026, in Chrome 159 and Firefox 162: the four names sorted with `new Intl.Collator("sk").compare` come out as Cibula, Horváth, Chovanec, Ivanov. With `"en"`, Chovanec comes first
+7. Our own test, December 2026, in Chrome 159 and Firefox 162: the four names sorted with `new Intl.Collator("sk").compare` come out as Cibula, Horváth, Chovanec, Ivanov. With `"en"`, Chovanec comes first. Андрей comes after Ivanov in Slovak and in English
 8. The class AlphabeticIndex, with "buckets" that each have a label - ICU, API documentation [https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu\_1\_1AlphabeticIndex.html](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu_1_1AlphabeticIndex.html)

@@ -49,7 +49,7 @@ For example, the `é` in the name José can be stored in two ways that look the 
 
 * **NFC** puts the pieces together where it can. The letter `e` and a separate accent become one [precomposed character](precomposed-character.md), `é`. This is the usual form for comparing names.<sup>3</sup>
 * **NFD** takes the pieces apart. `é` becomes the letter `e` and a [combining mark](combining-mark.md), a character that attaches to a character before it.
-* **NFKC** and **NFKD**, the compatibility forms, also replace some characters with plainer ones. A [full-width](full-width.md) `Ａ` becomes an ordinary `A`, and `ﬁ`, two letters joined in one character (a [ligature](../fonts/ligature.md)), becomes `f` and `i`. This can help a search, but the text no longer shows what the person typed,<sup>4</sup> so use these two only on a copy.
+* **NFKC** and **NFKD**, the compatibility forms, also replace some characters with plainer ones. A [full-width](full-width.md) `Ａ` becomes an ordinary `A`, and `ﬁ`, two letters joined in one character (a [ligature](../fonts/ligature.md)), becomes `f` and `i`. This can help a search, but the text no longer shows what the person typed,<sup>4</sup> so use these two only on a copy. A number is another case: the page on full-width characters says what to save for a postcode.
 
 All four also put [marks](../../language-terms/writing-systems-and-scripts/mark.md) in a fixed order. A letter can have one mark above it and one below it, and a person can type either one first. After normalization, both match.<sup>5</sup> This is not only about accents. The Korean syllable `한` can be stored as one character, or as its three letters,<sup>6</sup> and these two match as well.
 

@@ -79,9 +79,15 @@ Say your avatar is a circle, and it shows the start of the person's name when th
 
 With the first cluster, É keeps its accent and दी its vowel mark. But for ไพลิน, nothing changes. The vowel ไ is written before the consonant พ, and the avatar shows it alone. In printed Thai, a large first letter can be such a vowel alone,<sup>8</sup> and a reader may still want ไพ in an avatar.
 
-So the designer writes in the specification: "The avatar shows the first grapheme cluster of the name, in the scripts that a reader has checked. For every other name it shows a picture of a person." A developer can find the script of a name from its first character. Then somebody who reads Thai looks at the avatar, and chooses: ไ, ไพ, or the picture. The designer adds the answer to the specification.
+So the team takes these steps:
 
-A script is not a language, so this does not solve everything. Chovanec, the Slovak name, gets a C. Nothing in the name tells the software that it is Slovak.
+1. **Ask a reader for each script that your product supports.** Show a few names with their first cluster. For Thai, the reader chooses: ไ, ไพ, or a picture of a person.
+2. **Write the answers in the specification.** For example: "Latin and Devanagari: the first grapheme cluster of the name. Every other name: a picture of a person." Thai comes into the list when a reader has answered.
+3. **Build it once, in the component.** A developer finds the script from the first character of the name. A bracket, a digit or an emoji belongs to no script, so such a name gets the picture.
+4. **Test it with five names:** Émile with a separate accent has to show É, and दीपिका has to show दी. Адам, (Anna) and 👍🏽 have to show the picture, as long as nobody has checked Cyrillic.<sup>2</sup> To store the accent separately, a developer writes `"Émile".normalize("NFD")`. NFD is the form of [normalization](normalization.md) that takes accents apart.
+5. **Ask the same readers to look at the finished avatars.** A cluster can be wide, such as श्रे in the name श्रेया, so it also has to fit in the circle.
+
+A script is not a language, so one thing stays open. Chovanec, the Slovak name, gets a C. Nothing in the name tells the software that it is Slovak.
 
 ### Common mistake
 
@@ -90,9 +96,11 @@ Taking the `length` that a programming language gives for the number of characte
 ### In practice
 
 * **Write the unit beside each limit.** A designer writes "20 grapheme clusters" in the specification, and not "20 characters". Then the counter on the screen and every check behind it count the same thing. If they do not, one part can accept a name that another part refuses. A rule for cutting text short ([truncation](../internationalization-and-localization/truncation.md)) needs the same unit.
-* **Ask a developer to count and cut by grapheme cluster.** On the web, `Intl.Segmenter` does this.<sup>10</sup> For another programming language, the developer looks for code that follows [Unicode Standard](unicode-standard.md) Annex #29, the document with the rules. The document has two versions of the rules. Ask for "extended grapheme clusters", because the older version, called "legacy", can separate a Hindi consonant from its vowel mark.<sup>11</sup>
+* **Ask a developer to count and cut by grapheme cluster,** and to take away a `maxlength` that stops people before your own limit does. On the web, `Intl.Segmenter` does this.<sup>10</sup> For another programming language, the developer looks for code that follows [Unicode Standard](unicode-standard.md) Annex #29, the document with the rules. The document has two versions of the rules. Ask for "extended grapheme clusters", because the older version, called "legacy", can separate a Hindi consonant from its vowel mark.<sup>11</sup>
 * **Ask what happens when a text is too long to save.** The database, the place where a product keeps its saved data, can have a limit in another unit. One is bytes, the small numbers that a computer stores. दीपिका has fewer clusters than Deepika, and needs more bytes: 18, and not 7.<sup>2</sup> So ask a developer to set that limit well above the one on the screen, and to save the longest names you test with in each language. A longer text is always possible, because a grapheme cluster has no greatest size.<sup>12</sup> So the form also needs a message that says a text is too long.
-* **Test with texts from the first table.** Paste दीपिका, กัญญา and the two emoji into the field, and compare the counter with the second column. If a number is higher, ask a developer what the software counts, or how old its rules are. The Korean name gives 3 in every column, so it does not show a wrong count. To get a name with a separate accent, a developer writes `"Émile".normalize("NFD")`. NFD is the form of [normalization](normalization.md) that takes accents apart.
+* **Test the counter first.** Paste दीपिका, กัญญา and the two emoji into the field, and compare the counter with the second column of the first table. Then put in Émile with a separate accent: the counter has to show 5.<sup>2</sup> If a number is higher, ask a developer what the software counts, or how old its rules are.
+* **Then test the limit.** For a limit of 20, paste 👨‍👩‍👧 20 times and save. Open the text again: all 20 have to be there, or the form has to say that the text is too long. With 21, the form has to say so too. In both cases, nothing may be cut without a message.
+
 ***
 
 ## References
@@ -172,7 +180,7 @@ Taking the `length` that a programming language gives for the number of characte
 ## Cited sources
 
 1. "it can be useful to speak of a user-perceived character" ... "They are a best-effort approximation that can be determined programmatically and unambiguously" ... "it may not cover all potential types of user-perceived characters" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
-2. Our own test, December 2026, in Chrome 159 and Firefox 162, on a Mac. Clusters: `Intl.Segmenter` with `granularity: "grapheme"`. Both browsers gave the same numbers. The bytes are those of the text in UTF-8
+2. Our own test, December 2026, in Chrome 159 and Firefox 162, on a Mac. Clusters: `Intl.Segmenter` with `granularity: "grapheme"`. Both browsers gave the same numbers. The bytes are those of the text in UTF-8. Émile in NFD: 5 clusters. The family emoji 20 times: 20 clusters. The avatar: our own code, with the first cluster and `\p{Script=...}`, gave the results in the text for the five names
 3. "would normally produce the full conjunct form क्ष" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
 4. "Reissued for Unicode 15.1.0", dated 2023-08-16, is the first version with rule GB9c: "Do not break within certain combinations with Indic\_Conjunct\_Break (InCB)=Linker" - Unicode Standard Annex #29, Revision 43 [https://www.unicode.org/reports/tr29/tr29-43.html](https://www.unicode.org/reports/tr29/tr29-43.html). Revision 41, for Unicode 15.0, does not have it [https://www.unicode.org/reports/tr29/tr29-41.html](https://www.unicode.org/reports/tr29/tr29-41.html)
 5. "The conjuncts kssa and shrii are traditionally displayed by conjunct ligatures, as illustrated for kssa in Figure 12-15, but nowadays tend to be displayed using an explicit puḷḷi as well" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)

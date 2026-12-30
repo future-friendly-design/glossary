@@ -72,7 +72,21 @@ Say your product lists museums in Japan, and somebody types 京都 (Kyoto) into 
 
 But whole words have a cost too. Somebody who types 美術 ("art") no longer finds 美術館 ("art museum"), because that is one word. A search anywhere in the text finds more that nobody asked for, and a search for whole words misses more.<sup>7</sup> So a team can use both: the titles with the whole word come first, and the other titles come below them.
 
-The designer writes that order in the specification of the search. A developer builds it, often on the server, the computer that the search field sends the typed text to. The team can do a first test without reading Japanese: 京都 has to show the Kyoto title first, and the Tokyo title below it. Then somebody who reads Japanese types ten words from your product, and says what is missing and what should not be there.
+The team takes these steps:
+
+1. **Write the order in the specification of the search.** The designer does this. Also say that a space divides the typed text, so that each part is searched by itself.
+2. **Build it where the search runs.** That is often the server, the computer that the search field sends the typed text to. The developer adds a segmenter there.
+3. **Put three titles in a test list:** the two in the table and รองเท้าผู้หญิง ("women's shoes"). The table below says what to type. Nobody has to read Japanese or Thai for this.
+4. **Ask somebody who reads each language** to type ten words from your product, and to say what is missing and what should not be there.
+
+This is the test of step 3:<sup>6</sup>
+
+| Type this | What has to come up |
+| --- | --- |
+| 京都 | The Kyoto title first, then the Tokyo title |
+| 美術 | Both museum titles |
+| 京都　美術館, with a wide space | The Kyoto title first, then the Tokyo title |
+| รองเท้า ("shoes") | The Thai title |
 
 ### Common mistake
 
@@ -81,12 +95,13 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 ### In practice
 
 * **Ask a developer for a segmenter.** On the web, `Intl.Segmenter` does this, with the setting `granularity: "word"` for words. It works in Thai, Lao, Chinese and Japanese too.<sup>8</sup> [ICU](../internationalization-and-localization/icu.md), ready-made code for other programming languages, has dictionaries for the same four, and for Khmer and Burmese.<sup>9</sup>
-* **Do not search by whole words alone.** The same tool can divide a word in one way when a person types it, and in another way inside a title. In our test, Firefox kept รองเท้า whole when it was typed alone, and cut it in two in the title "women's shoes". So a search for whole words missed that title.<sup>5</sup> A second search, for the typed text anywhere in the title, finds it.
-* **Test a search with one word.** A search can miss a word that somebody types alone. `Intl.Segmenter` marks which parts of a text are words, and developers often drop every part without this mark (`isWordLike`). In our test, Firefox did not mark รองเท้า, 京都 or くつ when each stood alone. If the search drops them, it finds nothing.<sup>5</sup>
-* **In Japanese, ask for the other spellings too.** くつ, クツ and 靴 can all mean "shoes". A person who types one may expect to find the others.<sup>10</sup> A segmenter does not do this. Ask the developer whether the search software does, and if not, somebody who reads Japanese lists the other spellings of your most important words.
-* **For a reading time in Chinese or Japanese, ask for a count of characters.** Some tools count each character there as one word.<sup>11</sup>
-* **Do not take the first sentence of a Thai text as its preview.** Thai usually has a space where English has a comma or a period,<sup>2</sup> so software can take several sentences for one. Ask the developer to cut the text at the end of a word, which a segmenter finds ([truncation](../internationalization-and-localization/truncation.md)).
-* **Ask somebody who reads the language whether the results are right.** If words are missing, a developer can add them to the dictionary of the search software, where it allows that,<sup>12</sup> or try another segmenter.
+* **Do not search by whole words alone.** The same tool can divide a word in one way when a person types it, and in another way inside a title. In our test, Firefox kept รองเท้า whole when it was typed alone, and cut it in two in the title "women's shoes". So a search for whole words missed that title.<sup>5</sup> The search for the typed text anywhere finds it.
+* **Do not drop the parts that a tool does not call a word.** `Intl.Segmenter` marks which parts of a text are words, with `isWordLike`. In our test, Firefox did not mark รองเท้า, 京都 or くつ when each stood alone. A search that drops them finds nothing.<sup>5</sup> So ask a developer to drop only spaces and punctuation.
+* **In Japanese, ask for the other spellings too.** くつ, クツ and 靴 can all mean "shoes". A person who types one may expect to find the others.<sup>10</sup> A segmenter does not do this. Ask the developer whether the search software does, and if not, somebody who reads Japanese lists the other spellings of your most important words. To test it, type each spelling: all three have to find the same titles.
+* **For a reading time in Chinese or Japanese, ask for a count of characters.** Some tools count each character there as one word.<sup>11</sup> Then ask somebody to read one article, and compare the time.
+* **Do not take the first sentence of a Thai text as its preview.** Thai usually has a space where English has a comma or a period,<sup>2</sup> so software can take several sentences for one. Ask the developer to cut the text at the end of a word, which a segmenter finds ([truncation](../internationalization-and-localization/truncation.md)). Somebody who reads Thai then looks at a few previews, and says whether the last word is whole.
+* **If the reader misses a word,** a developer can add it to the dictionary of the search software, where it allows that,<sup>12</sup> or try another segmenter. Then do the whole test again, because the change can divide other titles in a new way.
+
 ***
 
 ## References
@@ -113,9 +128,9 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 
 * [Character](character.md): the basic unit of text that software stores. Several can make up what a reader counts as one, so do not use them as the unit for a limit
 * [Component](../../design-terms/component.md): a reusable piece of an interface. The specification of a search field has to say whether it finds whole words only, because in Japanese the two ways give different results
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component uses, such as words for a search and grapheme clusters for a limit
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component uses, such as grapheme clusters for a limit
 * [Full-width](full-width.md): a wide form of a letter or a digit, common in Japanese text. A segmenter does not make `Ａ` and `A` the same, so a search also has to normalize the text
-* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use this unit to limit or cut text, and use words for a search
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use this unit to limit or cut text. A search needs words, and the typed text anywhere as well
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes two ways of storing a word match, and segmentation finds the word, so a search can need both
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. To cut after a whole word, software has to find the end of that word first
 
@@ -158,7 +173,7 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 3. "This annex describes guidelines for determining default segmentation boundaries between certain significant text elements: grapheme clusters ("user-perceived characters"), words, and sentences" - Unicode Standard Annex #29: Unicode Text Segmentation [https://unicode.org/reports/tr29/](https://unicode.org/reports/tr29/)
 4. "reliable detection of word boundaries in languages such as Thai, Lao, Chinese, or Japanese requires the use of dictionary lookup or other mechanisms, analogous to English hyphenation" - Unicode Standard Annex #29: Unicode Text Segmentation, section 2 Conformance [https://unicode.org/reports/tr29/#Conformance](https://unicode.org/reports/tr29/#Conformance)
 5. Our own test, December 2026, in Chrome 159 and Firefox 162, with `Intl.Segmenter` and `granularity: "word"`. รองเท้าผู้หญิง: Chrome gives รองเท้า, ผู้ and หญิง, and Firefox gives รอง, เท้า, ผู้ and หญิง. 赤い靴を買いました: six parts in both browsers, with one difference in where the last word is cut. With one word alone, Firefox gives `isWordLike: false` for รองเท้า, 京都 and くつ, and `true` for 靴. Chrome gives `true` for all four
-6. Our own test, December 2026, in Chrome 159 and Firefox 162, with `includes()` for the first way, and with `Intl.Segmenter` for the second. Both browsers divide the titles into 京都, の, 美術館 and 東京, 都, の, 美術館
+6. Our own test, December 2026, in Chrome 159 and Firefox 162, with `includes()` for the first way, and with `Intl.Segmenter` for the second. Both browsers divide the titles into 京都, の, 美術館 and 東京, 都, の, 美術館. The table of tests: our own code, which turns the text into NFKC, divides it at the spaces, and shows titles with the whole word first. It gave these results in both browsers. Without the division at the space, 京都　美術館 finds no title
 7. "Fewer search omissions when using n-gram analysis" and "Less search noise when using morphological analysis". N-gram analysis compares short pieces of a text, and morphological analysis divides it into words with a dictionary - How to implement Japanese full-text search in Elasticsearch, Elastic [https://www.elastic.co/blog/how-to-implement-japanese-full-text-search-in-elasticsearch](https://www.elastic.co/blog/how-to-implement-japanese-full-text-search-in-elasticsearch)
 8. "if the locale of the text does not use whitespaces between words (which is the case for Japanese, Chinese, Thai, Lao, Khmer, Myanmar, etc.)", followed by a Japanese example - Intl.Segmenter, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter). The same general rules are its starting point: "Boundary determination is implementation-dependent, but general default algorithms are specified in Unicode Standard Annex #29" - ECMAScript Internationalization API Specification (ECMA-402), Abstract Operations for Segmenter Objects [https://tc39.es/ecma402/](https://tc39.es/ecma402/)
 9. "ICU provides dictionary support for word boundaries in Chinese, Japanese, Thai, Lao, Khmer and Burmese" - ICU User Guide: Boundary Analysis [https://unicode-org.github.io/icu/userguide/boundaryanalysis/](https://unicode-org.github.io/icu/userguide/boundaryanalysis/)
