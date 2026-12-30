@@ -18,7 +18,7 @@ related:
   - variable-font
 child_of: font-weight
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,37 +40,69 @@ tags:
 
 Faux bold is an imitation of bold text that software makes by thickening the shapes of a regular font, because it has no bold font to use.<sup>1</sup> <sup>2</sup>
 
-Faux bold imitates a [font weight](font-weight.md), which is how thick the strokes of a [font](font.md) are. A font is the file that holds the shapes software uses to show text.
+For example, here is a word in the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), مستشفى ("hospital"), three times:
 
-"Faux" is French for false, and the same thing is called fake bold or synthetic bold. A real bold is usually a separate font that a type designer drew. Faux bold is not drawn by anyone. The software may, for example, take each regular shape and add a thin extra outline around it.<sup>3</sup> Its partner, [faux italic](faux-italic.md), is made by leaning the shapes over instead of thickening them.
+<figure><img src="../../.gitbook/assets/faux-bold-arabic.png" alt="The Arabic word مستشفى three times. In regular, the three dots above the letter ش stand apart. In faux bold, the strokes are thicker and the three dots touch. In the real bold, the strokes are thicker still and the dots stand apart."><figcaption><p>The same word in regular, faux bold and real bold, in Noto Sans Arabic. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+
+Look at the letter with three dots, ش. In the faux bold, its dots run together. In the real bold, they stand apart. In Arabic, dots tell many letters apart.<sup>3</sup>
+
+"Faux" is French for false, and the same thing is called fake bold or synthetic bold. A real bold is usually a separate [font](font.md), the file that holds the shapes software uses to show text. Faux bold is not drawn by anyone. The software may, for example, add a thin line around each regular shape.<sup>4</sup>
+
+What you get depends on the [font weights](font-weight.md) that the product loads. A weight is how thick the strokes are:
+
+| What is asked for | What the browser has | What the reader gets |
+| --- | --- | --- |
+| Bold | A bold font in the same family | Real bold |
+| Bold | Only the regular font | Usually faux bold<sup>5</sup> |
+| Bold, with faking switched off | Only the regular font | Regular, with no bold at all<sup>6</sup> |
+| Medium | Only the regular font | Regular. In our test, browsers never faked a medium<sup>7</sup> |
+
+Faux bold has only one thickness. In our test, 600, 700, 800 and 900 all looked the same, and usually lighter than the real bold.<sup>8</sup>
+
+The web's font specification says that a faked style may be better than nothing, but is not as good as a font made for the purpose.<sup>9</sup> In Chinese, Japanese and Korean, a faked style can make text harder to read, or even change the meaning of the text.<sup>10</sup>
+
+Figma, a design tool, does not make a faux bold, its support team said in January 2025.<sup>11</sup> Browsers do. So the design can look right, and the product can still have a fake in it.
+
+A bold from a [variable font](variable-font.md), one file with a range of weights, is real when 700 is in its range, unless the CSS rules that load the font name only weights below 600.<sup>12</sup> [Faux italic](faux-italic.md) is the same kind of imitation. There, the software slants the shapes.
 
 ### Why it matters in design systems
 
-Press the bold button and the text gets heavier. It feels like one action with one result. What happens next depends on which font files are there to use:
+If we zoom out to look at a [design system](../../design-terms/design-system.md), faux bold is part of the code that shows your text, and is related to font weight and to [emphasis](../../design-terms/design-tokens/emphasis.md), what makes one part stand out. It matters because the browser fakes a bold without telling anybody, and in some [scripts](../../language-terms/writing-systems-and-scripts/script.md) the fake can be hard to read. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). So your team has to decide whether the browser may fake a bold, and what shows importance when it may not. Then people can read the words that matter most.
 
-| What is asked for              | What the software has          | What the reader gets                                                 |
-| ------------------------------ | ------------------------------ | -------------------------------------------------------------------- |
-| Bold                           | A bold font in the same family | Real bold, the shapes a type designer drew for that [weight](font-weight.md)           |
-| Bold                           | Only the regular font          | In a browser, often faux bold: the regular shapes, thickened by the software<sup>4</sup> |
-| Bold, with faking switched off | Only the regular font          | The regular font, with no bold at all<sup>5</sup>                    |
+Say your product shows a warning in bold, and it adds Arabic. The developer loads only the regular font for Arabic. So the browser fakes the bold, and the dots in the warning run together. The team works in English, where the bold is real, so nobody sees it.
 
-The second row is the one nobody chooses. Nothing announces it, and at a glance the text does look bolder. The web's font specification calls it a fallback, perhaps better than nothing but below the quality of a font designed for the purpose.<sup>6</sup> It works like a [fallback font](fallback-font.md), something software uses when the thing it wanted is missing.
+Bold is also not used in the same way in every language. Here are four examples:
 
-In English text the cost is appearance. The faked bold looks rougher than a drawn one. In Chinese, Japanese and Korean the cost can be the text itself: a faked style can make it harder to read, or even change what it says.<sup>7</sup> A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and rules used to write one or more [languages](../../language-terms/linguistics/language.md), and bold does not suit every script's shapes equally. Japanese authors may avoid both bold and italic, because characters such as 漢字 ("kanji", the Han characters used in Japanese) are too complicated to look good at small sizes with those effects.<sup>8</sup>
+| Language | Bold |
+| --- | --- |
+| Chinese | Often used for headings<sup>13</sup> |
+| Hindi | People disagree. In a discussion at W3C, a group wanted to discourage it, and others answered that it has long been used in print.<sup>14</sup> One guide to the script says that it is not a traditional way to make words stand out<sup>15</sup> |
+| Japanese | Writers may avoid it at small sizes, because the [characters](../text-in-software/character.md) are complicated<sup>16</sup> |
+| Thai | In newspapers and magazines, common for emphasis and for names of things<sup>17</sup> |
 
-That points at an assumption worth noticing. Bold as the way to mark something important is a habit of some writing traditions, and it is not the preferred one everywhere.<sup>9</sup> East Asian documents traditionally mark emphasis with small dots or other symbols placed beside each character.<sup>10</sup>
-
-A [design system](../../design-terms/design-system.md) can write this assumption down without meaning to. A [token](../../design-terms/design-token.md) called "strong" with the value "bold" says two things at once: that every font family the product uses has a bold, and that bold is how every script shows importance. A token is a named design decision that tools and code share. For a product in one language with one [font family](typeface.md), both may be true. For a product in several scripts, check the first and ask the second. Name the token for what it means, such as strong or [emphasis](../../design-terms/design-tokens/emphasis.md), and let its value differ by script. Use a real bold where the font family has one and the script uses it, and a different treatment where it does not.
+Is your language not here? Ask somebody who reads it, and do not take the answer from another language with the same script.
 
 ### Common mistake
 
-Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) font. A product in several scripts often shows each one in a different font, because a font has shapes only for the scripts it was drawn for, and the font that steps in is chosen [character](../text-in-software/character.md) by character.<sup>11</sup> The brand family may have six weights. The font that appears for [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) or [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) text may have one. So the same "bold" style gives real bold in one script and faux bold in the next, on the same screen, and a review done in English never sees it.
+**Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) font.** Software chooses a font for each character,<sup>18</sup> so another script is often shown in another font. The brand font may have six weights, and the font for [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) only one. So one bold [text style](../../design-terms/design-systems/text-style.md) can be real in English and faked in Thai.
 
 ### In practice
 
-* **Supply a real bold for every script you ship.** List the fonts the product uses for each script, and check each one has the weights your [styles](../../design-terms/design-systems/style.md) ask for. A bold inside the range of a [variable font](variable-font.md), one file that can hold a range of weights, is real as well: it is worked out from the type designer's own drawings, and the CSS specification does not count it as faked.<sup>12</sup>
-* **Switch faking off where it does harm.** On the web, this is set in [CSS](../css.md), the code that styles web pages: `font-synthesis-weight: none` tells the browser not to fake bold.<sup>13</sup> It can be set for one language only, so Arabic text, for example, never gets a faked bold.<sup>14</sup> Remember what the third row of the table shows: the text then appears in the regular font, so the emphasis needs another way to be seen.
-* **Look for it at a large size.** Set one word in the bold style, as large as the screen allows, beside the same word in a font you know has a real bold. Side by side, the difference between drawn and faked is much easier to see than it is in running text. Do this once for each script, in the browser and in each design tool your team uses.
+* **Find the fakes, bold and italic.** This test is for web pages. We did not try it in phone apps.
+  1. A developer makes a test page with the product's own [CSS](../css.md), the code that styles web pages. It shows each text style that is bold or italic, with a sentence in each language. The developer copies the sentences from the product together with their language tags. Two more words are there as a check, one in bold and one in italic, in a font that the page loads only in regular. Any font file that has only a regular weight, and no italic, will do. The developer gives both words `style="font-synthesis: weight style"`, so that an ordinary rule in your CSS does not stop the faking.
+  2. The developer makes a second copy of the page, with this line added: `* { font-synthesis: none !important; }`. It stops the browser from faking.
+  3. The designer opens the two pages side by side, in Chrome and in Firefox, on a computer that does not have the product's fonts installed.
+  4. The designer looks at the two check words first. For each word, there are three possible results:
+     * **It changes.** The bold word is thinner on the second page, or the leaning word stands upright there. The test works for this style.
+     * **It is plain on both pages:** not bold, or not leaning. The developer looks in your CSS for a rule with `!important` that forbids this fake. If there is one, the browser does not fake this style where the rule works. If the rule is only for the language of the check word, put the word in another language, and look again. If there is no such rule, the developer repairs the test page.
+     * **It is bold or leans on both pages.** Either the line from step 2 does not work yet, or the word is in a font that has a real bold or italic. The developer repairs the test.
+  5. If a rule forbids both fakes for all text, there is nothing to find, and the test ends here. Otherwise the designer compares the other text, for each style whose check word changed. Bold that is thinner on the second page was faked. Text that leans on the first page and stands upright on the second was faked too.<sup>19</sup>
+
+  If nothing else changes, the test found no fake in these texts on this computer. Text in a font that the device chose can still be faked on another device. The test also does not show a medium that became regular. The page on font weight has a test for that.
+* **Then look for a real bold.** The designer looks for a bold in the font family of each script, and the developer loads that file. If the family has no bold, the designer looks for another font, with somebody who reads the language.
+* **If there is no good bold, switch faking off for that language.** For Arabic, the developer writes `:lang(ar) { font-synthesis-weight: none; }`.<sup>20</sup> The rule works only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ar`.
+* **Then show importance in another way.** With faking off, the warning looks like ordinary text. So the designer chooses something else for that language, such as a colour, a larger size or an icon, together with somebody who reads it. Keep the name of the style, such as `strong`, because it says what the text is for. In a [theme](../../design-terms/theme.md) for Arabic, its [tokens](../../design-terms/design-token.md) for weight and colour can hold other values.
+* **Look at the finished screen,** in Chrome and in Firefox, with somebody who reads the language. The designer asks two questions: can you read every word, and can you see which words matter most?
 
 ***
 
@@ -87,13 +119,13 @@ Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) fon
 
 <details>
 
-<summary>To find out why bold looks rough: is it a real one? (7)</summary>
+<summary>To find out why bold looks wrong: is it a real one? (7)</summary>
 
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It may have no bold, although your main font does
 * [Faux italic](faux-italic.md): the same kind of imitation for italic, made by slanting the regular shapes. A family with no bold file may have no italic file, so check both
 * [Font](font.md): the file that holds the shapes. A real bold is usually a file of its own, so check that the product loads it
 * [Font coverage](font-coverage.md): the characters a font has shapes for. A real bold file can cover fewer characters than the regular one, so part of a bold word can appear in a different font, although the rest is a real bold. Check the bold file too
-* [Style](../../design-terms/design-systems/style.md): a set of design settings that is saved and used again. One bold text style can show real bold in one script and faux bold in another
+* [Text style](../../design-terms/design-systems/text-style.md): a set of text settings that is saved and used again. One bold text style can show real bold in one script and faux bold in another
 * [Typeface](typeface.md): the design that a font carries. A family may have a real bold for one script and not cover another at all, so check its scripts as well as its weights
 * [Variable font](variable-font.md): one file that can hold a range of weights. A bold inside that range is real, because it comes from the type designer's drawings
 
@@ -103,10 +135,10 @@ Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) fon
 
 <summary>To use bold in every language: what can go wrong? (8)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): CSS can switch faux bold off for Arabic text only. That text then needs another way to show importance
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): faux bold can make the dots of a letter run together, and dots tell letters apart. CSS can switch it off for Arabic text only
 * [Brand](../../design-terms/design-tokens/brand.md): a brand's font may have six weights, and the font for another script only one, so do not check bold only in the brand font
 * [Character](../text-in-software/character.md): software chooses a font for each character, so one line can have real bold and faux bold
-* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Some characters are too detailed for bold at small sizes, and dots beside them can show emphasis instead
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Some characters are too detailed for bold at small sizes, so test bold at the size that people will see
 * [Language](../../language-terms/linguistics/language.md): bold is not the usual way to show importance in every language, so ask somebody who reads it
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Bold does not suit every script equally well
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. One with many strokes may not look good in bold at a small size, so test bold with real text
@@ -116,22 +148,24 @@ Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) fon
 
 <details>
 
-<summary>To set a rule for the system: what should happen when there is no bold? (4)</summary>
+<summary>To set a rule for the system: what should happen when there is no bold? (6)</summary>
 
-* [CSS](../css.md): the code that styles web pages. `font-synthesis-weight: none` stops a browser from imitating bold, so text whose font has no bold stays regular
+* [CSS](../css.md): the code that styles web pages. `font-synthesis-weight: none` stops a browser from imitating bold, so text whose font has no bold stays lighter
 * [Design system](../../design-terms/design-system.md): list the font for each script, and check that it has the weights your styles use
 * [Design token](../../design-terms/design-token.md): a design decision with a name. Name it for its meaning, such as strong, and its value can be different for each script
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Without a real bold, it can come from something else, such as colour or size
+* [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ar`. A rule that switches faux bold off for one language works only where the tag is right
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can give your strong text another colour in a language that has no good bold
 
 </details>
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Faux bold</summary>
+<summary>Backlinks: 12 pages that link to Faux bold</summary>
 
 **Font terms (6):** [Fallback font](fallback-font.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font weight](font-weight.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
-**Writing systems & script terms (1):** [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
+**Writing systems & script terms (5):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 
 **Typography (1):** [Small caps](../../design-terms/typography/small-caps.md)
 
@@ -144,17 +178,23 @@ Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) fon
 
 ## Cited sources
 
-1. "bold faces are often synthesized by user agents for faces that lack actual bold faces" - CSS Fonts Module Level 3, W3C Recommendation, 3.2 Font weight: the font-weight property [https://www.w3.org/TR/css-fonts-3/#font-weight-prop](https://www.w3.org/TR/css-fonts-3/#font-weight-prop)
-2. "Synthetic font faces are a fallback strategy to provide an approximation to the requested font when a font family lacks a suitable face" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
-3. "synthesize a bold face by drawing a thin stroke around each glyph" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
-4. "This property controls whether user agents are allowed to synthesize bold or oblique font faces when a font family lacks bold or italic faces" - CSS Fonts Module Level 3, W3C Recommendation, 3.8 Controlling synthetic faces: the font-synthesis property [https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop](https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop)
-5. "If ‘weight’ is not specified, user agents must not synthesize bold faces" - CSS Fonts Module Level 3, W3C Recommendation, 3.8 Controlling synthetic faces: the font-synthesis property [https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop](https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop)
-6. "Synthesis is a fallback strategy because the end result, while perhaps better than nothing at all, does not meet the level of quality of a face designed for the purpose" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
-7. "Fonts used for Chinese, Japanese, Korean and other logographic scripts tend not to include these variants and synthesizing them might impede the legibility or change the meaning of the text" - font-synthesis, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
-8. "Japanese authors may want to avoid both italicization and bolding, since their characters are too complicated to look good in small sizes with these effects" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
-9. "You should also bear in mind that bold and italic may not be the preferred style for content in certain languages" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
-10. "East Asian documents traditionally use small symbols next to each glyph to emphasize a run of text" - CSS Text Decoration Module Level 3, W3C Candidate Recommendation Draft, 3 Emphasis Marks [https://www.w3.org/TR/css-text-decor-3/#emphasis-marks](https://www.w3.org/TR/css-text-decor-3/#emphasis-marks)
-11. "For each character in the run a font family is chosen and a particular font face is selected containing a glyph for that character" - CSS Fonts Module Level 3, W3C Recommendation, 5 Font Matching Algorithm [https://www.w3.org/TR/css-fonts-3/#font-matching-algorithm](https://www.w3.org/TR/css-fonts-3/#font-matching-algorithm)
-12. "Variable fonts, where the font designer has provided one or more axes of variation do not count as font synthesis and their use is not affected by the font-synthesis property" - CSS Fonts Module Level 4, W3C Working Draft, 2.8 Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
-13. font-synthesis-weight: "none Synthesis of bold faces is not allowed" - CSS Fonts Module Level 4, W3C Working Draft, 2.8.1 Controlling synthesized bold: The font-synthesis-weight property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-weight](https://www.w3.org/TR/css-fonts-4/#font-synthesis-weight)
-14. "using the :lang() pseudo-class, you can disable the browser from synthesizing bold and oblique characters for a language, in this case Arabic" - font-synthesis, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
+1. "bold faces are often synthesized by user agents for faces that lack actual bold faces" - CSS Fonts Module Level 3, W3C Recommendation: 3.2. Font weight: the font-weight property [https://www.w3.org/TR/css-fonts-3/#font-weight-prop](https://www.w3.org/TR/css-fonts-3/#font-weight-prop)
+2. "Synthetic font faces are a fallback strategy to provide an approximation to the requested font when a font family lacks a suitable face" - CSS Fonts Module Level 4, W3C Working Draft: 2.8. Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
+3. "Many of the characters share a common base form, and are distinguished by the number and location of dots or other small diacritics, called i'jam" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html). Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: in Noto Sans Arabic, Noto Naskh Arabic and SF Arabic, the dots of ش touched in faux bold, all three of them in Chrome and at least two in Firefox. They stood apart in the real bold of Noto Sans Arabic
+4. "synthesize a bold face by drawing a thin stroke around each glyph" - CSS Fonts Module Level 4, W3C Working Draft: 2.8. Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
+5. "This property controls whether user agents are allowed to synthesize bold or oblique font faces when a font family lacks bold or italic faces" - CSS Fonts Module Level 3, W3C Recommendation: 3.8. Controlling synthetic faces: the font-synthesis property [https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop](https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop)
+6. "If ‘weight’ is not specified, user agents must not synthesize bold faces" - CSS Fonts Module Level 3, W3C Recommendation: 3.8. Controlling synthetic faces: the font-synthesis property [https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop](https://www.w3.org/TR/css-fonts-3/#font-synthesis-prop)
+7. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: a family with one file, in each of Public Sans (Latin), Noto Sans Arabic, Noto Sans Thai, Noto Sans Devanagari and Noto Sans JP. With 500, the regular font was shown. With 600, 700, 800 and 900, a bold was faked, the same one each time
+8. Our own test, as in the source above, counting the dark pixels. The faux bold had 16 to 28 percent more than the regular, and the real bold 42 to 70 percent more. In one other font, Noto Naskh Arabic, large faux bold in Chrome was as dark as the real bold
+9. "Synthesis is a fallback strategy because the end result, while perhaps better than nothing at all, does not meet the level of quality of a face designed for the purpose" - CSS Fonts Module Level 4, W3C Working Draft: 2.8. Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro)
+10. "Fonts used for Chinese, Japanese, Korean and other logographic scripts tend not to include these variants and synthesizing them might impede the legibility or change the meaning of the text" - font-synthesis, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
+11. "At present, Figma does not support faux font weights." - Figma Community Support, Figma Forum, 17 January 2025 [https://forum.figma.com/suggest-a-feature-11/be-able-to-set-to-italic-with-the-blinker-font-8093/index2.html](https://forum.figma.com/suggest-a-feature-11/be-able-to-set-to-italic-with-the-blinker-font-8093/index2.html)
+12. "Variable fonts, where the font designer has provided one or more axes of variation do not count as font synthesis and their use is not affected by the font-synthesis property" - CSS Fonts Module Level 4, W3C Working Draft: 2.8. Controlling synthetic faces [https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro](https://www.w3.org/TR/css-fonts-4/#font-synthesis-intro). Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: five variable fonts gave a faked bold when their `@font-face` rules named only 400, or only 400 and 500
+13. "Both Hei or bold Song are usually used." (about typefaces for headings) - Requirements for Chinese Text Layout (CLREQ), W3C [https://www.w3.org/TR/clreq/](https://www.w3.org/TR/clreq/)
+14. "Discourage bold, italic for Devanagari as a font style" (notes of a meeting), and two answers: "Use of bold types, especially in titling, is a feature of the typography of Indian scripts dating back to the 19th Century" and "Bold has always been in use in printed text" - a discussion in W3C's project on Indic languages, October 2018. The people who answered are known to us only by their user names [https://github.com/w3c/iip/issues/27](https://github.com/w3c/iip/issues/27)
+15. "Italicisation and bolding are not traditionally used for highlighting text in Devanagari." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+16. "Japanese authors may want to avoid both italicization and bolding, since their characters are too complicated to look good in small sizes with these effects" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
+17. "It’s common to see bold (or sometimes bold italic) used this way for inline emphasis and names of things" - Thai italics part 1: Usage, Ben Mitchell, Fontpad [https://www.fontpad.co.uk/thai-italics-1/](https://www.fontpad.co.uk/thai-italics-1/)
+18. "For each character in the run a font family is chosen and a particular font face is selected containing a glyph for that character" - CSS Fonts Module Level 3, W3C Recommendation: 5. Font Matching Algorithm [https://www.w3.org/TR/css-fonts-3/#font-matching-algorithm](https://www.w3.org/TR/css-fonts-3/#font-matching-algorithm)
+19. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: with this line, every faked bold and every faked slant went back to the shapes of the font, in five scripts, and no real bold or italic changed. By the CSS specification, the line also stops imitated small caps
+20. "using the :lang() pseudo-class, you can disable the browser from synthesizing bold and oblique characters for a language, in this case Arabic" - font-synthesis, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-synthesis)
