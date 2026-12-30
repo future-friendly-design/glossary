@@ -135,7 +135,7 @@ Many decisions in a design file are written in CSS as the value of a property, s
 
 <details>
 
-<summary>Backlinks: 51 pages that link to CSS</summary>
+<summary>Backlinks: 52 pages that link to CSS</summary>
 
 **Language & linguistic terms (2):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [ISO 639](../language-terms/linguistics/iso-639.md)
 
@@ -147,7 +147,7 @@ Many decisions in a design file are written in CSS as the value of a property, s
 
 **Font terms (13):** [Ascent and descent](fonts/ascent-and-descent.md) · [Fallback font](fonts/fallback-font.md) · [Faux bold](fonts/faux-bold.md) · [Faux italic](fonts/faux-italic.md) · [Font](fonts/font.md) · [Font subsetting](fonts/font-subsetting.md) · [Font weight](fonts/font-weight.md) · [Ligature](fonts/ligature.md) · [Noto fonts](fonts/noto-fonts.md) · [OpenType features](fonts/opentype-features.md) · [SIL fonts](fonts/sil.md) · [Typeface](fonts/typeface.md) · [Variable font](fonts/variable-font.md)
 
-**Internationalization & localization terms (3):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Truncation](internationalization-and-localization/truncation.md)
+**Internationalization & localization terms (4):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Text expansion](internationalization-and-localization/text-expansion.md) · [Truncation](internationalization-and-localization/truncation.md)
 
 **Text encoding & character terms (1):** [Full-width](text-in-software/full-width.md)
 

@@ -110,11 +110,11 @@ Give translators the whole sentence, say what goes in the gap, and let them choo
 
 <details>
 
-<summary>Backlinks: 3 pages that link to Agglutinative language</summary>
+<summary>Backlinks: 4 pages that link to Agglutinative language</summary>
 
 **Language & linguistic terms (2):** [Language](language.md) · [Language family](language-family.md)
 
-**Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+**Internationalization & localization terms (2):** [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
 
 </details>
 

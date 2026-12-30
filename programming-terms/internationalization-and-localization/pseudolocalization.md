@@ -8,7 +8,7 @@ keywords:
   - pseudo-localization
   - pseudo-loc
 level: intermediate
-depth: core
+depth: deep
 summary: >-
   Pseudolocalization is a testing technique that swaps a product's text for a
   fake translation, to show whether the product is ready for a real one.
@@ -18,7 +18,7 @@ related:
   - text-expansion
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,43 +40,77 @@ tags:
 
 Pseudolocalization is a testing technique that swaps a product's text for a fake translation, to show whether the product is ready for a real one.<sup>1</sup>
 
-Pseudolocalization is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.<sup>2</sup>
+For example, here is one card in English, and with fake text:
 
-The fake translation is made by software, not by a translator. It changes the letters and makes the text longer, but the result can still be read, so a team can keep using the product while they test it.<sup>3</sup> For example, the English label "Settings" might be shown as "\[Šéţţîñĝš one two]": [accents](../../language-terms/writing-systems-and-scripts/diacritic.md) on the letters, extra words to add length, and a bracket at each end.<sup>4</sup>
+<figure><img src="../../.gitbook/assets/pseudolocalization-card.png" alt="Two versions of one card. In English it says Settings, You have 3 new messages, and Save on a button. With fake text, the title has accents and extra words, and ends in three dots with no closing bracket. The message is in two separate pairs of brackets with the number 3 between them. The button still says Save."><figcaption><p>The fake text shows three problems that the English card hides. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-The name borrows from [localization](localization.md), which is adapting a product to one particular language and place, with "pseudo" meaning fake. What it actually tests is the internationalization that came before.
+Software makes the fake text, and not a translator. "Settings" became "\[Šéţţîñĝš one two three four]". People who read English can still read it, so they can use the product while they test it.<sup>2</sup> Each change is there for a reason:
+
+| Change | What it shows |
+| --- | --- |
+| [Accents](../../language-terms/writing-systems-and-scripts/diacritic.md) on the letters | Text that still has no accents did not come from the list of texts to translate<sup>3</sup> |
+| Extra words | Where a longer translation would not fit<sup>4</sup> |
+| A bracket at each end | Where the text was cut, because a bracket is missing<sup>5</sup> |
+
+So a person can read the screen like a checklist:
+
+| What you see | What it means | Who repairs it |
+| --- | --- | --- |
+| Plain text, like "Save" in the picture | Somebody typed the text into the code, and no translator will get it<sup>6</sup> | The developer |
+| No closing bracket, like the title | The text was cut, which is called [truncation](truncation.md) | The designer decides what the component does, and the developer builds it |
+| One sentence in two pairs of brackets, like the message | The sentence was put together from pieces. A translator cannot change their order, and another [language](../../language-terms/linguistics/language.md) may need another one<sup>7</sup> | The developer and the writer make it one message |
+| Text that covers its neighbour or leaves its box | There is no room for [text expansion](text-expansion.md), the growth of translated text<sup>8</sup> | The designer and the developer |
+
+Not every sign is a mistake. A brand name, or a name that a person typed, stays plain. Two separate labels beside each other have a pair each.
+
+The test does not replace a test of the real translation.<sup>9</sup> It cannot show these things:
+
+* **Another [script](../../language-terms/writing-systems-and-scripts/script.md),** a set of symbols used to write one or more languages. The accented letters are still [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). They do not show whether [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters join, whether your [font](../fonts/font.md) has Thai, or whether taller text fits.
+* **The layout from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md).** Some tools have a second fake language for this. That language runs the page from right to left and shows the English text backwards,<sup>10</sup> but it is not real Arabic or [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md).
+* **Text that gets shorter.** The test leaves this out.<sup>11</sup>
+* **Whether the words are right.** Only people who read the language can say that. The page on [localization](localization.md) explains their test.
+
+Pseudolocalization is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places. "Pseudo" means fake.
 
 ### Why it matters in design systems
 
-A product built in one language looks finished in that language. Every label fits its button and every sentence reads well, and nothing on the screen shows what will happen when the words change. Waiting for a real translation to find out means finding out late. Pseudolocalization needs no translator, so it can start with the first screens of a project and carry on all the way through it.<sup>5</sup>
+If we zoom out to look at a [design system](../../design-terms/design-system.md), pseudolocalization is part of how your team tests [components](../../design-terms/component.md), and is related to text expansion and truncation. It matters because the team can see a label that breaks before anybody has translated a word, while it is still one component and not forty screens. So your team has to decide which of the problems in fake text stop a release, and who looks for them. Then people who read another language get a product with room for their words.
 
-The fake text is built up in steps, and each step is there to expose a different problem:
+Say your team has built the card from the picture, and German comes next year. In English, the card looks finished. With the fake text, the designer sees three problems, and nobody had to wait for a translator.
 
-| Step                           | Before           | After               | What it is for                                                                        |
-| ------------------------------ | ---------------- | ------------------- | ------------------------------------------------------------------------------------- |
-| Swap letters for accented ones | Settings         | Šéţţîñĝš            | Text that was never passed through the swap stays plain, so it stands out<sup>6</sup> |
-| Make the text longer           | Šéţţîñĝš         | Šéţţîñĝš one two    | Shows where a longer translation would not fit<sup>7</sup>                            |
-| Put a marker at each end       | Šéţţîñĝš one two | \[Šéţţîñĝš one two] | If a marker is missing, the text was cut off<sup>8</sup>                              |
+The team takes these steps:
 
-With that in place, a pseudolocalized screen can be read like a checklist:
+1. **Decide what stops a release, and write it down.** For example: a cut in a text that may never be cut, plain text, and a sentence in pieces stop it, because people lose words, or a translator cannot change them. A label that wraps onto two lines and looks less good does not. The page on truncation helps with the list of text that may never be cut.
+2. **Try it in the design file first.** This needs no developer. The designer copies the component and pastes these texts into it, one after the other. Both have more than 25 characters, enough for a label of up to 10:
+   * `[Šéţţîñĝš one two three four]` has spaces, so it can wrap, which means that it continues on the next line.
+   * `[Šéţţîñĝšéţţîñĝšéţţîñĝšéţţîñĝš]` is one long word, like those in German or Finnish.
 
-| What you see                                             | What it tells you                                                                                                                                                                                            |
-| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| A label still in plain, unaccented text                  | The text was typed directly into the code, which is called hard-coding. A translator will never be sent it<sup>9</sup>                                                                                       |
-| An opening bracket with no closing bracket               | The text was cut off, which is called [truncation](truncation.md). The [component](../../design-terms/component.md) did not have room for it                                                                                                    |
-| One sentence shown as two or more bracketed pieces       | The sentence was glued together from separate pieces, which is called concatenation.<sup>10</sup> A translator cannot change the order of the pieces, and many languages need a different order<sup>11</sup> |
-| Text overlapping its neighbours or pushed out of its box | The layout has no room for [text expansion](text-expansion.md), the growth in space that translated text often needs<sup>12</sup>                                                                            |
+   For a longer label, the first step on the page about text expansion gives the length.
 
-How much longer should the fake text be? One published rule of thumb, when the original text is English, is to add 40 percent. That figure is a guide for testing, not a measurement of any language, and in extreme cases a real translation can turn out 200 or even 400 percent longer. Text of one or two words, such as a button label, often grows by a larger share than a longer text does.<sup>13</sup>
+3. **Switch it on in the product.** The developer does this in a test version, and never in the one that customers get. "In practice" shows how.
+4. **Look at every component that shows text, before each release.** The designer opens each one with the fake text, at the width of a small phone, and compares it with the checklist. Start with buttons, tabs and table headings, because short labels grow the most.<sup>12</sup> The people in the last column of the checklist repair what stops the release, and the designer looks again.
+5. **Test the real translation too,** when it is ready, with people who read the language. Look then at everything that the fake text cannot show, such as Arabic letters that join.
 
-Pseudolocalization finds many of the problems that would get in the way of a translation. It does not replace testing the real translated product,<sup>14</sup> and it leaves these things unchecked:
+A long fake word may break onto the next line without a hyphen. That is right too.
 
-* **Real scripts.** Accented Latin letters are still letters of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Some tools also mix in [characters](../text-in-software/character.md) from other [scripts](../../language-terms/writing-systems-and-scripts/script.md) to help reveal [font](../fonts/font.md) problems,<sup>15</sup> but scattered characters are not words. Only real text shows whether a script is displayed correctly.
-* **Right-to-left layout**, unless a mirrored version is used. Some platforms offer a second fake translation that turns the text [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so a team can check a mirrored layout without reading a language that is written right to left.<sup>16</sup> It works by reversing the original characters, so it is still not [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md).<sup>17</sup>
-* **Shorter and taller text.** A translation can be shorter than the original, which is hard to imitate and so is left out.<sup>18</sup> Accented Latin letters also do not show how much taller the text of another script can be.<sup>19</sup>
-* **Translation quality.** No real language is involved, so there is no translation to judge. Whether the words are right, natural, and respectful can only be checked by someone who knows the language. That test comes later, with the real translation, and the page on [localization](localization.md) explains it.
+### Common mistake
 
-For a [design system](../../design-terms/design-system.md), this makes pseudolocalization a cheap habit to add to component review. Look at every component with the fake text switched on, and check it against the table above before it is released. A component that passes has not been proven in every language. A component that fails has a problem worth fixing while it is still one component, and not yet forty screens in six languages.
+**Testing short labels with 40% more text.** Microsoft suggests this number for English text. The same page says that a real translation can be "200% or even 400% longer", which is 3 or 5 times as long.<sup>13</sup> So "Save" can pass this test, and its translation can still be cut. Use the rule from text expansion: at least 25 characters for a label of up to 10.
+
+### In practice
+
+* **On any web page, in a minute.** The developer opens a test page and the browser's console, a place to run code, and pastes this:
+
+  ```js
+  const texts = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (texts.nextNode()) {
+    const node = texts.currentNode, t = node.data.trim();
+    if (t && !node.parentElement.closest("script, style")) node.data = `[${t} ${t.repeat(Math.ceil(21 / t.length))}]`;
+  }
+  ```
+
+  "Save" becomes "\[Save SaveSaveSaveSaveSaveSave]", 31 characters with one long word. Load the page again, and it is gone. This worked in Chrome 159 and Firefox 162.<sup>14</sup> It shows only where there is no room. It changes text that was typed into the code too, so it cannot find that. And a sentence with one bold word gets several pairs of brackets, which is not a mistake here.
+* **For the whole test, use a tool that swaps the list of texts.** The developer looks for "pseudo" in the documentation of the tool that your product uses for translations. FormatJS, a set of code for web pages, has it.<sup>15</sup> Android and Apple's Xcode have fake languages for apps, also one that runs from right to left.<sup>16</sup> <sup>17</sup> We did not try these three. If the tool makes short labels shorter than 25 characters, test those with the two texts from step 2.
 
 ***
 
@@ -88,12 +122,13 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 
 <details>
 
-<summary>To use the test: when do you run it, and what does the screen tell you? (5)</summary>
+<summary>To use the test: when do you run it, and what does the screen tell you? (6)</summary>
 
+* [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md): a language that builds words from many small parts, such as Finnish. Its words can be very long, so put one long word with no spaces in the test
 * [Component](../../design-terms/component.md): a reusable piece of an interface. If one sentence in it has two pairs of brackets, it was built from pieces, and a translator cannot change their order
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Make this test part of how a component is reviewed there, because one component is quicker to repair than forty screens
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. The test adds them to every text it can reach, so a label without any was probably typed into the code
-* [Text expansion](text-expansion.md): the growth in space that translated text often needs. The test makes every label longer. A real translation of a very short label can grow more than the test does
+* [Text expansion](text-expansion.md): the growth in space that translated text often needs. The test makes every label longer. A very short label can grow more than many tools add, so test it at 3 times its length
 * [Truncation](truncation.md): cutting text short to fit. When a label has an opening bracket and no closing one, its end was cut off
 
 </details>
@@ -139,21 +174,19 @@ For a [design system](../../design-terms/design-system.md), this makes pseudoloc
 ## Cited sources
 
 1. "With pseudolocalization, you can verify that your product is localizable without actually localizing into a real language" and "Pseudotranslation is an automated transformation of source text" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-2. "Many potential issues in localization can be discovered independently from actual translation" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-3. "Pseudotranslation is an automated transformation of source text. It simulates common effects of translation that commonly cause issues with a product. The transformation is readable enough that the product can still be used and tested without knowing a foreign language" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-4. "adds Latin accents to the base English UI text, expands the original text by adding non-accented text, and brackets each message unit to expose potential issues from expanded text" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-5. "The pseudolocalization strategy can be applied in the earliest phases of development before translation begins. The strategy is sustained throughout the development cycle for continual testing and validation" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-6. "Resources that haven't been exposed to localization are readily apparent because they won't be pseudo-translated" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-7. "Expand the string to simulate the longer strings that can result from translation. Expanded strings reveal layout and truncation issues" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-8. "Wrapping a string instantly reveals truncations in the product user interface because the delimiter is missing" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-9. "Hardcoded strings, which can't be sent to translation, display as unaccented text in the pseudolocale to make them noticeable" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-10. "String concatenation, which displays as one message split across two or more brackets" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-11. "String concatenation can also make correct translation impossible, because different languages might require a different order of parts or a completely different sentence structure" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-12. "UI layout issues caused by text expansion, showing where the UI can break due to text length" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-13. "When the source language is English, a good heuristic is to lengthen the text by 40%. In practice, there can be extreme cases where a string may be 200% or even 400% longer when translated into a real language. Strings that are one or two words commonly grow proportionally longer than strings with more words" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-14. "While pseudotranslation can help discover many potential issues with localization, it isn't a complete replacement for validating the translated application" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-15. "Pad text to the expansion length using characters from other scripts, such as Greek, Cyrillic, Asian, and Indic scripts. Adding text from other scripts helps reveal clipping and font-handling issues" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-16. "Pseudolocales can help you make an RTL version of your app, even if you don't write or speak any RTL languages" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-17. "sets the text direction of the original left-to-right messages to the right-to-left direction, which reverses the order of the characters in the original message" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-18. "Translations can also be shorter than the source text. Shrinkage generally causes fewer issues than growth and is challenging to simulate, so isn't used with pseudo" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-19. "It is very common for non-Latin text to have much taller characters than Latin text" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)
+2. "The transformation is readable enough that the product can still be used and tested without knowing a foreign language" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+3. "Resources that haven't been exposed to localization are readily apparent because they won't be pseudo-translated" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+4. "Expand the string to simulate the longer strings that can result from translation. Expanded strings reveal layout and truncation issues" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+5. "Wrapping a string instantly reveals truncations in the product user interface because the delimiter is missing" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+6. "Hardcoded strings, which can't be sent to translation, display as unaccented text in the pseudolocale to make them noticeable" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
+7. "String concatenation can also make correct translation impossible, because different languages might require a different order of parts or a completely different sentence structure" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
+8. "UI layout issues caused by text expansion, showing where the UI can break due to text length" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
+9. "While pseudotranslation can help discover many potential issues with localization, it isn't a complete replacement for validating the translated application" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+10. "sets the text direction of the original left-to-right messages to the right-to-left direction, which reverses the order of the characters in the original message" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
+11. "Translations can also be shorter than the source text. Shrinkage generally causes fewer issues than growth and is challenging to simulate, so isn't used with pseudo" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+12. "Strings that are one or two words commonly grow proportionally longer than strings with more words" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+13. "When the source language is English, a good heuristic is to lengthen the text by 40%. In practice, there can be extreme cases where a string may be 200% or even 400% longer when translated into a real language" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+14. Our test, December 2026, on a page with a heading, a sentence and four buttons. The code found a button with a fixed width and one that cannot break a long word. It does not change the text inside a form field or the description of an image
+15. "Whether we should compile messages into pseudo locales instead", with `en-XA` as one of them, and "Requires --ast" - CLI, FormatJS, read 30 December 2026 [https://formatjs.github.io/docs/tooling/cli](https://formatjs.github.io/docs/tooling/cli)
+16. "adds Latin accents to the base English UI text, expands the original text by adding non-accented text, and brackets each message unit to expose potential issues from expanded text" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
+17. "Double-Length Pseudolanguage: Doubles the length of localizable strings", "Accented Pseudolanguage: Adds accents to the localizable strings" and "Right-to-Left Pseudolanguage: Runs the app as if the language has right-to-left writing direction" - Test localizations, Xcode Help, Apple, read 30 December 2026 [https://help.apple.com/xcode/mac/current/en.lproj/dev499a9529e.html](https://help.apple.com/xcode/mac/current/en.lproj/dev499a9529e.html)
