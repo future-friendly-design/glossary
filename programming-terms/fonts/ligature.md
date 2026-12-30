@@ -51,7 +51,7 @@ These are the kinds that you meet most often. The short names are [OpenType feat
 
 | Kind | Example | Before you change anything | Can you change it? |
 | --- | --- | --- | --- |
-| Required, `rlig` | ل and ا become لا | On | Leave it on. Tools are told not to offer a switch<sup>6</sup> |
+| Required, `rlig` | The letters ل and ا become لا | On | Leave it on. Tools are told not to offer a switch<sup>6</sup> |
 | Standard, `liga` | f and i become one "fi" | On, in a font that has it | You can switch it off<sup>7</sup> |
 | Discretionary, `dlig`, which means that you choose | c and t become one "ct" | Off | You can switch it on<sup>8</sup> |
 | Code signs, in fonts for code | `!=` becomes one sign | On in some fonts, off in others<sup>9</sup> | You can switch it off. It can be in `liga`, or in `calt`, contextual alternates: shapes that change because of their neighbours |

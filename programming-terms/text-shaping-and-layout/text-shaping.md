@@ -47,10 +47,10 @@ A [mark](../../language-terms/writing-systems-and-scripts/mark.md) is a symbol t
 
 | Word | What shaping did |
 | --- | --- |
-| سلام, in the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) | Chose the form of each letter that connects to its neighbours, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md).<sup>2</sup> Shaping also made one shape from ل and ا<sup>3</sup> |
-| हिन्दी, in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) | Moved the tall mark to the start. It is stored after the first letter. This is called [reordering](reordering.md).<sup>4</sup> Shaping also joined two consonants, so there is no small mark below |
-| ที่นี่, in the [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) | Placed the upper mark on top of the lower one<sup>5</sup> |
-| བོད་སྐད, in the [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) | Set one consonant under another, which is called [stacking](../../language-terms/writing-systems-and-scripts/stacking-script.md).<sup>6</sup> It also put the curved mark on the first letter |
+| [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): سلام | Chose the form of each letter that connects to its neighbours, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md).<sup>2</sup> Shaping also made one shape from ل and ا<sup>3</sup> |
+| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md): हिन्दी | Moved the tall mark to the start. It is stored after the first letter. This is called [reordering](reordering.md).<sup>4</sup> Shaping also joined two consonants, so there is no small mark below |
+| [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): ที่นี่ | Placed the upper mark on top of the lower one<sup>5</sup> |
+| [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད | Set one consonant under another, which is called [stacking](../../language-terms/writing-systems-and-scripts/stacking-script.md).<sup>6</sup> It also put the curved mark on the first letter |
 
 A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). Text in every script is shaped, English too.<sup>7</sup> But in English there is often little to do.
 
