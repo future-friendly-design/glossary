@@ -95,7 +95,7 @@ Is your language not here? Ask somebody who reads it, and do not take the answer
   4. The designer looks at the two check words first. For each word, there are three possible results:
      * **It changes.** The bold word is thinner on the second page, or the leaning word stands upright there. The test works for this style.
      * **It is plain on both pages:** not bold, or not leaning. The developer looks in your CSS for a rule with `!important` that forbids this fake. If there is one, the browser does not fake this style where the rule works. If the rule is only for the language of the check word, put the word in another language, and look again. If there is no such rule, the developer repairs the test page.
-     * **It is bold or leans on both pages.** The line from step 2 does not work yet, so the developer repairs the second page.
+     * **It is bold or leans on both pages.** Either the line from step 2 does not work yet, or the word is in a font that has a real bold or italic. The developer repairs the test.
   5. If a rule forbids both fakes for all text, there is nothing to find, and the test ends here. Otherwise the designer compares the other text, for each style whose check word changed. Bold that is thinner on the second page was faked. Text that leans on the first page and stands upright on the second was faked too.<sup>19</sup>
 
   If nothing else changes, the test found no fake in these texts on this computer. Text in a font that the device chose can still be faked on another device. The test also does not show a medium that became regular. The page on font weight has a test for that.
