@@ -25,7 +25,7 @@ related:
   - design-system
 child_of: design-system
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -116,12 +116,13 @@ To make the next handoff easier, try this. If another way suits your team, use i
 
 <details>
 
-<summary>To show what a still picture cannot: what will the developer have to ask? (4)</summary>
+<summary>To show what a still picture cannot: what will the developer have to ask? (5)</summary>
 
 * [Accessibility](accessibility.md): whether people with disabilities can use what you make. Notes can say what a screen reader should read aloud, because the picture does not
 * [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision, so "why is it not blue?" has an answer after the meeting is forgotten
 * [Documentation](documentation.md): shows people how to use a part. It can say what happens when the text is long or when something fails
 * [Interaction state](interaction-state.md): how a component looks while somebody uses it. If the loading button is not drawn, the question can come two weeks later
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ar` for Arabic. A developer may not recognize the language of a text, so write its tag beside it, and "right to left" if it runs that way
 
 </details>
 
