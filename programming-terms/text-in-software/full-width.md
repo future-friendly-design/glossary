@@ -81,7 +81,7 @@ To test the field, copy each of these into it, and send the form once with the E
 | `１００－０００１` | `1000001` is saved |
 | `０６０ー０００１` | `0600001` is saved |
 | `100-0001` | `1000001` is saved |
-| `１００－０００` | The form says that a digit is missing |
+| `１００－０００` | The form says that the postcode does not have seven digits |
 
 This shows whether the steps work for a Japanese postcode, and not for another country. Then somebody types one with a real Japanese input method, on a computer and on a phone.
 
