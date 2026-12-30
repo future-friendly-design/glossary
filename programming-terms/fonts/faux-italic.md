@@ -61,13 +61,13 @@ Its partner is [faux bold](faux-bold.md), where the software thickens the shapes
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), faux italic is part of the code that shows your text, and is related to [emphasis](../../design-terms/design-tokens/emphasis.md), what makes one part stand out, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because italic has a meaning in English, and many [scripts](../../language-terms/writing-systems-and-scripts/script.md) have no tradition of italic.<sup>9</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages. So your team has to decide what takes the place of italic in a script that has none. Then people can see in their own language which words are a title, and which words matter.
 
-Say your product sells books, and it shows each title in italic. In English, italic can mean three things: emphasis, a title, or a phrase from another language.<sup>10</sup> Then the product adds Japanese and Hindi. The fonts for them have no italic, so the browser slants the titles. In Japanese, the slant can make the text harder to read.<sup>11</sup> And readers of Japanese and Hindi may expect another sign for a title. Here is what we found for five languages:
+Say your product sells books, and it shows each title in italic. In English, italic can mean three things: emphasis, a title, or a phrase from another language.<sup>10</sup> Then the product adds Japanese and Hindi. The fonts for them have no italic, so the browser slants the titles. In Japanese, the slant can make the text harder to read.<sup>11</sup> And readers of Japanese and Hindi may expect a title to be marked in another way. Here is what we found for five languages:
 
 | Language | A title | Emphasis |
 | --- | --- | --- |
 | Arabic | No source found. One guide for subtitles says not to use italic at all<sup>12</sup> | Sometimes the writer makes the connecting lines in a word longer<sup>13</sup> |
 | Chinese, in mainland China | Between 《 and 》<sup>14</sup> | Dots under the characters,<sup>15</sup> or thicker strokes<sup>16</sup> |
-| Hindi | In quotation marks, in one guide for subtitles<sup>17</sup> | Quotation marks, in Microsoft's guide for Hindi.<sup>18</sup> Bold is used in print, and sources differ on it (see Faux bold). Italic is not a tradition<sup>19</sup> |
+| Hindi | In quotation marks, in one guide for subtitles<sup>17</sup> | Quotation marks, in Microsoft's guide for Hindi.<sup>18</sup> Italic is not a tradition,<sup>19</sup> and people disagree on bold |
 | Japanese | Between 『 and 』<sup>20</sup> | Often another typeface, or brackets. Dots beside the characters are traditional, and less common<sup>21</sup> |
 | Thai | No source found. Names of things are often bold<sup>22</sup> | Bold. Italic is used for other things, such as captions and quoted speech<sup>23</sup> |
 
@@ -86,11 +86,11 @@ The two guides for subtitles are the only sources that we found for Hindi titles
 * **Then write a rule for each language.** The developer takes the italic away and puts in what the reader chose. This is in the [CSS](../css.md), the code that styles web pages:<sup>26</sup>
   * Titles stand upright: `cite:lang(ja), cite:lang(hi) { font-style: normal; }`.
   * Emphasis with dots in Japanese: `em:lang(ja) { font-style: normal; text-emphasis: dot; }`.
-  * Emphasis in Hindi, with quotation marks that the translator types: `em:lang(hi) { font-style: normal; }`. If the reader chose bold instead, the developer adds `font-weight: 700;` to this rule, and loads a real bold.
+  * Emphasis in Hindi, with quotation marks that the translator types: `em:lang(hi) { font-style: normal; }`. Titles and emphasis then have the same marks. If the reader wants to tell them apart, use bold for emphasis: the developer adds `font-weight: 700;` to this rule, and loads a real bold. It does not show in text that is already bold.
 
-  The rules work only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ja` or `hi`.
+  The rules work only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ja` or `hi`. They also reach longer tags, such as `hi-Latn`, Hindi in Latin letters. Ask the reader about such text too.
 * **Forbid the faked slant as well,** in case somebody forgets a rule: `:lang(ar), :lang(hi), :lang(ja) { font-synthesis-style: none; }`.<sup>27</sup> Do this after the step above. If it is the only thing you do, titles and emphasis look like the text around them.<sup>28</sup>
-* **Look for faked slants, and ask a reader.** Under "In practice", the page on faux bold has one test for both, faked bold and faked italic, with who does each step. Then the designer shows the finished screen to somebody who reads the language, and asks: which words are a title, and which words are stressed?
+* **Look for faked slants, and ask a reader.** Under "In practice", the page on faux bold has one test for both, faked bold and faked italic, with who does each step. Then the designer shows the finished screen to somebody who reads the language, points at a title and at a stressed word, and asks about each one: is it clear why this stands out?
 
 ***
 
@@ -188,6 +188,6 @@ The two guides for subtitles are the only sources that we found for Hindi titles
 23. "Thai italics are used for meta-text and to convey the ‘about’ voice. They are not for emphasis or names of things, which use bold instead." - Thai italics part 1: Usage, Ben Mitchell, Fontpad [https://www.fontpad.co.uk/thai-italics-1/](https://www.fontpad.co.uk/thai-italics-1/)
 24. "If, however, you had used i without distinguishing the different semantics, you’d have to hunt through every page for relevant i tags and change them individually" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
 25. "The default quote marks for Hindi are “ at the start, and ” at the end." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
-26. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: with these lines, titles in Japanese and Hindi stood upright, Japanese emphasis stood upright with dots, and Hindi emphasis stood upright in the real bold. Without the language tag, all of them were slanted
+26. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: with these lines, titles in Japanese and Hindi stood upright, Japanese emphasis stood upright with dots, and Hindi emphasis stood upright in the real bold. Without the language tag, all of them were slanted. The rules for `hi` and `ja` also worked with `hi-IN`, `hi-Latn`, `ja-JP` and `ja-Latn`
 27. "none Synthesis of oblique faces is not allowed" - CSS Fonts Module Level 4, W3C Working Draft: 2.8.2. Controlling synthesized oblique: The font-synthesis-style property [https://www.w3.org/TR/css-fonts-4/#font-synthesis-style](https://www.w3.org/TR/css-fonts-4/#font-synthesis-style)
 28. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: emphasis and titles in Arabic, Hindi, Japanese and English, in fonts without an italic. With only this line, they looked the same as the text around them
