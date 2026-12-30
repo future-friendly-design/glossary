@@ -77,7 +77,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    | What people see | What the developer does |
    | --- | --- |
    | The month as a word, in their language | Saves the twelve names, the order of day, month and year, and the words for times such as "2 hours ago", with your translations. The community supplies them all |
-   | Only digits, as in 2026-04-03 | Writes this form for every reader of the language. W3C says that it cannot be misread, and that it is less friendly<sup>18</sup> |
+   | Only digits, as in 2026-04-03 | Writes this form for every reader of the language. W3C says that it cannot be misread, and that it is less friendly.<sup>18</sup> The words for times such as "2 hours ago" still come from your translations |
    | The date in another language that they read, such as French | Gives the software a list: `["crk", "fr-CA"]`. It takes the first one that it has.<sup>19</sup> The date then needs the [language tag](language-tag.md) of the language that was used, which can differ between browsers. The developer reads it with `resolvedOptions().locale` |
 
 5. **Look at the finished screen.** The designer does this in each browser, with somebody who reads the language. No code stands in the place of a name, and each date is the one that you chose. If the developer writes a test in code, it does not expect one exact text from CLDR, because the data changes with new versions.
