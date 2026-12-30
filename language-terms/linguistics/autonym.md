@@ -17,7 +17,7 @@ related:
   - component
   - localization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -47,7 +47,7 @@ An autonym is also called an endonym. A United Nations glossary uses that word f
 
 ### Why it matters in design systems
 
-An autonym, the name that people use for their own language, is a small part of a product that is offered in many languages. Zoom out, and it is connected to everything in a [design system](../../design-terms/design-system.md) that has to show the name of a language to a user, sort it or read it aloud. This matters most when a product adds a language, and wherever the autonyms of several languages meet in one place, such as the language picker, the menu that changes the language of a website or an app.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), an autonym is part of content, what people read, hear or watch in your product, and is related to the languages you support and, when the name is written, to its script. An autonym, the name that people use for their own language, is a small part of a product that is offered in many languages. Zoom out, and it is connected to everything in a design system that has to show the name of a language to a user, sort it or read it aloud. This matters most when a product adds a language, and wherever the autonyms of several languages meet in one place, such as the language picker, the menu that changes the language of a website or an app.
 
 Somebody on a team might say, "The language picker is already built, so adding Japanese is just one more word in the list!"
 

@@ -11,7 +11,7 @@ related:
   - language-family
   - dialect
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,7 +41,7 @@ A macrolanguage sits between a single language and a [language family](language-
 
 ### Why it matters in design systems
 
-A code or a menu option can look like one language and stand for several. A macrolanguage, a group of close languages that also counts as one for some uses, matters most to a [design system](../../design-terms/design-system.md) when a broad name such as "Arabic" or "Chinese" appears in a menu, in a language code or on a recording, and somebody needs to know which language it means.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a macrolanguage is part of language support (the work that lets people use a product in their own language), and is related to the names of languages that people see in your product and to the codes behind those names. A code or a menu option can look like one language and stand for several. A macrolanguage, a group of close languages that also counts as one for some uses, matters most to a design system when a broad name such as "Arabic" or "Chinese" appears in a menu, in a language code or on a recording, and somebody needs to know which language it means.
 
 A broad name can be right for the text and wrong for the sound. Several Chinese languages share a written form,<sup>4</sup> so for text, the first choice in a language picker is often between Simplified and Traditional characters (`zh-Hans` and `zh-Hant`). But "Chinese" on a video does not say whether people will hear Mandarin or Cantonese, so the picker [component](../../design-terms/component.md) may need other names for video than for text. Arabic is similar. Standard Arabic is used in business and media across communities that speak several different Arabic languages.<sup>5</sup> So one written version may serve many readers, while a voice assistant has to understand the Arabic that each person speaks.
 
