@@ -16,7 +16,7 @@ related:
   - writing-system
 child_of: writing-system
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,18 +36,43 @@ tags:
 
 A grapheme is the smallest unit of writing that a particular [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) treats as different from any other.<sup>1</sup>
 
-[Unicode](unicode.md)'s own example: `b` and `d` are distinct graphemes in English writing because there are distinct words like "big" and "dig", while a slanted `a` and an upright `a` are not, because no word is distinguished by that difference.<sup>2</sup>
+For example, `b` and `d` are two graphemes in English writing, because "big" and "dig" are different words. An upright `a` and a slanted `a` are the same grapheme, because no word changes with the slant.<sup>2</sup>
+
+A grapheme belongs to writing, and not to software. The people who write a [language](../../language-terms/linguistics/language.md) decide over time which differences between shapes count. In speech, the matching unit is the [phoneme](../../language-terms/linguistics/phoneme.md), the smallest unit of sound that can change one word into another.
+
+Sometimes a language treats two letters as one unit. In the Slovak [alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md), `ch` has a place of its own, after `h`.<sup>3</sup> Software does not know this by itself. Here is how each term sees the Slovak `ch`:
+
+| Term | What it is | The Slovak `ch` |
+| --- | --- | --- |
+| Grapheme | A unit of writing. The people who write the language decide what counts as one | Can count as one |
+| [Grapheme cluster](grapheme-cluster.md) | Roughly what a reader counts as one character. Software finds it with general rules | Two: `c` and `h`<sup>4</sup> |
+| [Character](character.md) | The unit of text that software stores. Each one has a number, its [code point](code-point.md) | Two, with two numbers |
+| [Glyph](../fonts/glyph.md) | A shape in a [font](../fonts/font.md) | Usually two shapes |
+
+The work of dividing a text into units, such as grapheme clusters or words, is called [segmentation](segmentation.md).
+
+The first two are easy to mix up, because software people often say "grapheme" when they mean a grapheme cluster. In JavaScript, the setting that finds grapheme clusters is called `"grapheme"`.<sup>5</sup> The glossary of [Unicode](unicode.md), the standard that aims to give every character a number, has both meanings.<sup>6</sup> So when you mean the unit that software counts, write "grapheme cluster" in your specification. When a developer says "grapheme", ask which of the two they mean.
 
 ### Why it matters in design systems
 
-Every community that writes has settled, over time, on which shapes count as genuinely different from one another and which differences it simply ignores. A grapheme is one item on that list. It is the written counterpart of what a [phoneme](../../language-terms/linguistics/phoneme.md) is in speech, a unit of sound that can turn one word into another. And it belongs to the writing system, not to software: a community decides what counts as a distinct unit of its writing.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a grapheme is part of content, the words that people read and type in your product, and is related to the writing system of each language and to the [components](../../design-terms/component.md) that sort names, such as a list of contacts. It matters because software can divide a name in another way than the people who read it. So your team has to decide who it asks, in each language, what counts as one unit of writing. That has to be somebody who reads the language, because the general rules of the software do not know. Then people find a name where they look for it.
 
-Software's unit is another one: the [character](character.md). The two do not always line up one to one.<sup>3</sup> The same visible unit may be one character or two, depending on how it was typed or stored. That is why the two words are worth keeping apart. "Grapheme" also has a second sense in Unicode's glossary: "what a user thinks of as a character".<sup>4</sup>
+Say your product has a list of contacts, with a heading for each letter, and it adds Slovak. A developer sorts the names by Slovak rules, so Chovanec comes after Horváth. But the component still takes each heading from the first character of the name. So the headings are now C, H, C and I:<sup>7</sup>
 
-For a [design system](../../design-terms/design-system.md), the practical form of this is that "how many characters is this?" has more than one correct answer, and the one your readers use is the writing system's, not your database's. When a person from a [language](../../language-terms/linguistics/language.md) community tells you their name is five letters long, they are counting graphemes. When your form says it is seven, it is counting characters, or the smaller pieces that characters are stored in. Neither is wrong, and the gap between them is where names can get [truncated](../internationalization-and-localization/truncation.md), rejected, or mangled. The unit that gets closest to the reader's count in software is the [grapheme cluster](grapheme-cluster.md), which is what to reach for when a limit or a cursor has to behave the way a person expects. The two are not the same: a grapheme is a unit of a writing system, and Unicode uses the word "cluster" to show that a grapheme cluster is something different.<sup>5</sup> In Slovak, for example, `ch` can count as one unit when text is sorted,<sup>6</sup> and software finds two grapheme clusters in it by default.
+| Name | Heading from the first character | Heading in Slovak |
+| --- | --- | --- |
+| Cibula | C | C |
+| Horváth | H | H |
+| Chovanec | C, for the second time | CH |
+| Ivanov | I | I |
 
-Keep grapheme, [glyph](../fonts/glyph.md), and [code point](code-point.md) distinct and most of the confusion dissolves: the grapheme is the unit of writing, the glyph is a drawn shape, and the code point is a stored number.
+The designer sees two headings with the same letter, and asks somebody who reads Slovak which graphemes need a heading of their own. That can be the person who translates your product. The designer writes the answer in the specification of the list.
 
+The developer then changes where the headings come from. [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I.<sup>3</sup> [ICU](../internationalization-and-localization/icu.md), ready-made code that many products use, can build a list with these headings.<sup>8</sup> If CLDR and the person who reads Slovak do not agree, follow the person. At the end, that person looks for Chovanec and a few other names in the finished list.
+
+Do the same for each language you add. The headings follow the language that somebody has chosen in your product, and not the language of each name. So does the order of the names, which [collation](../internationalization-and-localization/collation.md) explains.
+
+For a limit on the length of a name, or a place to cut it ([truncation](../internationalization-and-localization/truncation.md)), use grapheme clusters. They are the closest that software comes to what a reader counts.
 ***
 
 ## References
@@ -58,36 +83,52 @@ Keep grapheme, [glyph](../fonts/glyph.md), and [code point](code-point.md) disti
 
 <details>
 
-<summary>To count text as a reader does: which unit do you use? (5)</summary>
+<summary>To sort or list names: who says what counts as one unit? (7)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. A form can count seven of them in a name whose owner counts five units, and then refuse the name
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that a limit follows what the reader counts, and that the database needs room for more characters than that
-* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character, worked out by software. It is the closest that software comes to a grapheme, so use it for limits
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Ask the people who write it what counts as one unit, because the answer is theirs and not the software's
+* [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with letters for consonants and vowels. Two languages can share its letters and count the units in another way, as Slovak does with `ch`, so ask for each language
+* [CLDR](../internationalization-and-localization/cldr.md): a public collection of data about languages. For many of them it lists the headings of a sorted list, so a developer does not have to take the first character of each name
+* [Collation](../internationalization-and-localization/collation.md): the rules for putting text in order. With Slovak rules, `ch` comes after `h`, so the headings of the list have to follow the same rules
+* [Component](../../design-terms/component.md): a reusable piece of an interface. A list that takes its headings from the first character can show the same letter twice, so write in its specification where the headings come from
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there who was asked about each language, so that the next team does not have to guess
+* [ICU](../internationalization-and-localization/icu.md): ready-made code for many languages. It can build a sorted list with the headings of a language, so ask a developer about it before somebody types the headings by hand
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Ask people who read it what counts as one unit, because two languages can give two answers for the same letters
+
+</details>
+
+<details>
+
+<summary>To count or cut text: what does the software use? (4)</summary>
+
+* [Character](character.md): the basic unit of text that software stores. One grapheme can be stored as several, so a form that counts characters can refuse a name that is short for its owner
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character, found by software. It is the closest that software comes to a grapheme, so use it for limits
+* [Segmentation](segmentation.md): dividing text into units. Its general rules do not know that `ch` can be one unit in Slovak, so a language can need rules of its own
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut that counts characters can stop in the middle of a grapheme, and then a name looks misspelled
 
 </details>
 
 <details>
 
-<summary>To choose the right word: is it writing, sound, shape or number? (4)</summary>
+<summary>To choose the right word: is it writing, sound, shape or number? (5)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. One grapheme can have one number or several, so do not use the two words for the same thing
+* [Font](../fonts/font.md): a file with the shapes of text. A new font changes the shapes, and the graphemes stay the same, so a reader still reads the same word
 * [Glyph](../fonts/glyph.md): the shape a font holds. An upright `a` and a slanted `a` are two glyphs and one grapheme in English
 * [Phoneme](../../language-terms/linguistics/phoneme.md): the smallest unit of sound that can change one word into another. Sounds and graphemes do not always match: "read" is spelled in one way and said in two
-* [Unicode](unicode.md): the standard that gives every character a number. Its glossary gives "grapheme" two meanings, so write "grapheme cluster" when you mean what a reader sees as one character
+* [Unicode](unicode.md): the standard that gives every character a number. Its glossary gives "grapheme" two meanings, so a developer who has read it can mean the other one
 
 </details>
 
 <details>
 
-<summary>Backlinks: 4 pages that link to Grapheme</summary>
+<summary>Backlinks: 5 pages that link to Grapheme</summary>
 
 **Text encoding & character terms (1):** [Grapheme cluster](grapheme-cluster.md)
 
 **Writing systems & script terms (2):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md)
 
 **Language & linguistic terms (1):** [Phoneme](../../language-terms/linguistics/phoneme.md)
+
+**Internationalization & localization terms (1):** [CLDR](../internationalization-and-localization/cldr.md)
 
 </details>
 
@@ -99,7 +140,9 @@ Keep grapheme, [glyph](../fonts/glyph.md), and [code point](code-point.md) disti
 
 1. "A minimally distinctive unit of writing in the context of a particular writing system" - Unicode Glossary: Grapheme, sense 1 [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)
 2. "‹b› and ‹d› are distinct graphemes in English writing systems because there exist distinct words like big and dig. Conversely, a lowercase italiform letter a and a lowercase Roman letter a are not distinct graphemes because no word is distinguished on the basis of these two different forms" - Unicode Glossary: Grapheme [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)
-3. "there are a number of other cases where a user would not count "characters" the same way as a programmer would" - Unicode FAQ: Characters and Combining Marks [https://www.unicode.org/faq/char\_combmark.html](https://www.unicode.org/faq/char_combmark.html)
-4. "What a user thinks of as a character" - Unicode Glossary: Grapheme, sense 2 [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)
-5. "The term cluster is used to emphasize that the term grapheme is used differently in linguistics" - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
-6. "For example, "ch" may be considered a grapheme cluster in Slovak, for processes such as collation" - Unicode Standard Annex #29: Unicode Text Segmentation, on rules made for one language [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/)
+3. The list of headings for Slovak has "G H {CH} I J" - Unicode CLDR, release 49.1, language data for Slovak, the characters of the type "index" [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/sk.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/sk.xml). The sorting rules for Slovak have `&H<ch<<<cH<<<Ch<<<CH`, which puts `ch` after `h` [https://github.com/unicode-org/cldr/blob/release-49-1/common/collation/sk.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/collation/sk.xml)
+4. "For example, “ch” may be considered a grapheme cluster in Slovak, for processes such as collation", about rules made for one language, and not the default ones - Unicode Standard Annex #29: Unicode Text Segmentation [https://www.unicode.org/reports/tr29/](https://www.unicode.org/reports/tr29/). In our own test, December 2026, `Intl.Segmenter` found two in Chrome 159 and Firefox 162, also when the language was set to Slovak
+5. ""grapheme" (default) Split the input into segments at grapheme cluster (user-perceived character) boundaries, as determined by the locale" - Intl.Segmenter() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Segmenter/Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter/Segmenter)
+6. "What a user thinks of as a character" - Unicode Glossary: Grapheme, sense 2 [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)
+7. Our own test, December 2026, in Chrome 159 and Firefox 162: the four names sorted with `new Intl.Collator("sk").compare` come out as Cibula, Horváth, Chovanec, Ivanov. With `"en"`, Chovanec comes first
+8. The class AlphabeticIndex, with "buckets" that each have a label - ICU, API documentation [https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu\_1\_1AlphabeticIndex.html](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu_1_1AlphabeticIndex.html)

@@ -19,7 +19,7 @@ related:
   - grapheme-cluster
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,26 +41,52 @@ tags:
 
 Segmentation is the process of dividing text into meaningful units, such as sentences, words, or the units that a reader counts as one character.
 
-For example, the Thai text `คนไทย` ("Thai people") is two words, `คน` ("people") and `ไทย` ("Thai"), with no space between them.<sup>1</sup>
+For example, the Thai text `คนไทย` ("Thai people") is two words, `คน` ("people") and `ไทย` ("Thai"), with no space between them.<sup>1</sup> A person who reads Thai sees two words. Software that looks for spaces sees one.
+
+Each unit has its own use:
+
+| Unit | What software uses it for |
+| --- | --- |
+| [Grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one [character](character.md) | To count or cut a text |
+| Word | To search a text, or count its words |
+| Sentence | To show the first sentence of a longer text |
+
+Words are the hard part. [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), Lao, Chinese and Japanese are written with no spaces between words. Thai and Lao do have spaces, but between phrases.<sup>2</sup>
+
+[Unicode](unicode.md), the standard that aims to give every character a number, also publishes general rules for finding all three units.<sup>3</sup> For words, those rules are not enough in [languages](../../language-terms/linguistics/language.md) such as these four. There, software also needs a dictionary or another method.<sup>4</sup> So two programs can divide the same text in two ways. In our test, Chrome 159 found three words in รองเท้าผู้หญิง ("women's shoes"), and Firefox 162 found four, because it cut รองเท้า ("shoes") in two (December 2026).<sup>5</sup>
+
+Segmentation is the work, and a grapheme cluster is one of the units that it finds. It does not change the text. It only says where one unit ends and the next begins.
 
 ### Why it matters in design systems
 
-Finding where one word ends and the next begins looks easy if you have only ever read English: split the text at the spaces. That rule does not work for every [language](../../language-terms/linguistics/language.md). [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), Lao, Chinese, and Japanese are written with no spaces between words. Thai and Lao do have spaces, but between phrases.<sup>2</sup> Even the smaller job, finding where one "character" ends, stops being obvious once a single written unit can be built out of several pieces.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), segmentation is part of the code behind your components, and is related to the [components](../../design-terms/component.md) that search text, such as a search field, and to the languages you support. It matters because, in a language without spaces, a search cannot see where a word ends. It can then find one word inside another. So your team has to decide how a search finds a word in each language: anywhere inside a longer text, or only as a whole word. Then people find what they typed, and fewer things that they did not mean.
 
-So what counts as a "character", word, or sentence boundary differs by [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md), and segmentation cannot rely on a simple rule like splitting on spaces. [Unicode](unicode.md) Standard Annex #29 has default rules for finding the edges of [grapheme clusters](grapheme-cluster.md) (roughly, the units a reader counts as one character), of words, and of sentences.<sup>3</sup> For words, the rules that fit one [script](../../language-terms/writing-systems-and-scripts/script.md) are not enough for another: in languages such as Thai, Lao, Chinese, or Japanese, software also needs a dictionary or another method.<sup>4</sup>
+Say your product lists museums in Japan, and somebody types 京都 (Kyoto) into the search. The simplest search looks for these two characters anywhere in a title. That needs no spaces, and it finds the museums in Kyoto. It also finds the wrong city:<sup>6</sup>
 
-For a [design system](../../design-terms/design-system.md), this decides whether a component that counts, cuts, or searches text works in each language. A reading time that splits a Japanese article at the spaces finds only a few very long "words", so it comes out far too short. And a counter that counts stored [characters](character.md) can give a higher number than a reader does.
+| Title | Found anywhere in the text? | Found as a whole word? |
+| --- | --- | --- |
+| 京都の美術館 ("art museums in Kyoto") | Yes | Yes |
+| 東京都の美術館 ("art museums in Tokyo") | Yes, by mistake | No |
+
+東京都 is the full name of Tokyo, and its last two characters are the same as the name of Kyoto. A tool that divides text into words, called a segmenter, finds 東京 and 都 there, so 京都 is not one of the words.
+
+But whole words have a cost too. Somebody who types 美術 ("art") no longer finds 美術館 ("art museum"), because that is one word. A search anywhere in the text finds more that nobody asked for, and a search for whole words misses more.<sup>7</sup> So a team can use both: the titles with the whole word come first, and the other titles come below them.
+
+The designer writes that order in the specification of the search. A developer builds it, often on the server, the computer that the search field sends the typed text to. The team can do a first test without reading Japanese: 京都 has to show the Kyoto title first, and the Tokyo title below it. Then somebody who reads Japanese types ten words from your product, and says what is missing and what should not be there.
 
 ### Common mistake
 
-Splitting text at the spaces to count words, cut text, or prepare it for a search. In text with no spaces between words, a whole phrase or sentence comes out as one "word", and no error appears. So a search for one word can miss the text that has it.
+Splitting text at the spaces to count words or to prepare it for a search. The Japanese sentence 赤い靴を買いました ("I bought red shoes") then comes out as one long word. In our test, a segmenter found six words in it.<sup>5</sup> No error appears, so a team that only reads English does not notice.
 
 ### In practice
 
-* **Use a segmenter,** which is code that knows these rules: in JavaScript, `Intl.Segmenter` with `granularity: "word"` (or `"sentence"`, `"grapheme"`) builds on the default rules of UAX #29.<sup>5</sup> It can also find words in text without spaces, such as Japanese.<sup>6</sup> [ICU](../internationalization-and-localization/icu.md) is ready-made code for other programming languages. It finds words with a dictionary in Thai and, among the [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) languages, in Chinese and Japanese.<sup>7</sup> See [Intl.Segmenter (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter).
-* **Match the unit to the task:** count and truncate by grapheme cluster for "characters," segment by word for word counts and search, by sentence for snippets. Each is a different boundary.
-* **Test each language:** software does not find words equally well in all of them, so test with real text, and ask somebody who reads the language whether the words are right.
-
+* **Ask a developer for a segmenter.** On the web, `Intl.Segmenter` does this, with the setting `granularity: "word"` for words. It works in Thai, Lao, Chinese and Japanese too.<sup>8</sup> [ICU](../internationalization-and-localization/icu.md), ready-made code for other programming languages, has dictionaries for the same four, and for Khmer and Burmese.<sup>9</sup>
+* **Do not search by whole words alone.** The same tool can divide a word in one way when a person types it, and in another way inside a title. In our test, Firefox kept รองเท้า whole when it was typed alone, and cut it in two in the title "women's shoes". So a search for whole words missed that title.<sup>5</sup> A second search, for the typed text anywhere in the title, finds it.
+* **Test a search with one word.** A search can miss a word that somebody types alone. `Intl.Segmenter` marks which parts of a text are words, and developers often drop every part without this mark (`isWordLike`). In our test, Firefox did not mark รองเท้า, 京都 or くつ when each stood alone. If the search drops them, it finds nothing.<sup>5</sup>
+* **In Japanese, ask for the other spellings too.** くつ, クツ and 靴 can all mean "shoes". A person who types one may expect to find the others.<sup>10</sup> A segmenter does not do this. Ask the developer whether the search software does, and if not, somebody who reads Japanese lists the other spellings of your most important words.
+* **For a reading time in Chinese or Japanese, ask for a count of characters.** Some tools count each character there as one word.<sup>11</sup>
+* **Do not take the first sentence of a Thai text as its preview.** Thai usually has a space where English has a comma or a period,<sup>2</sup> so software can take several sentences for one. Ask the developer to cut the text at the end of a word, which a segmenter finds ([truncation](../internationalization-and-localization/truncation.md)).
+* **Ask somebody who reads the language whether the results are right.** If words are missing, a developer can add them to the dictionary of the search software, where it allows that,<sup>12</sup> or try another segmenter.
 ***
 
 ## References
@@ -83,11 +109,14 @@ Splitting text at the spaces to count words, cut text, or prepare it for a searc
 
 <details>
 
-<summary>To count or cut text: which unit fits the task? (4)</summary>
+<summary>To search, count or cut text: which unit fits the task? (7)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. Several can make up what a reader counts as one, so do not use them as the unit for a limit
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component counts, such as words for a reading time and grapheme clusters for a limit
+* [Component](../../design-terms/component.md): a reusable piece of an interface. The specification of a search field has to say whether it finds whole words only, because in Japanese the two ways give different results
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component uses, such as words for a search and grapheme clusters for a limit
+* [Full-width](full-width.md): a wide form of a letter or a digit, common in Japanese text. A segmenter does not make `Ａ` and `A` the same, so a search also has to normalize the text
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use this unit to limit or cut text, and use words for a search
+* [Normalization](normalization.md): rewriting text into one consistent form. It makes two ways of storing a word match, and segmentation finds the word, so a search can need both
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. To cut after a whole word, software has to find the end of that word first
 
 </details>
@@ -97,15 +126,15 @@ Splitting text at the spaces to count words, cut text, or prepare it for a searc
 <summary>To build it: who has solved this already? (2)</summary>
 
 * [ICU](../internationalization-and-localization/icu.md): ready-made code for many languages. It finds words in Thai, Chinese and Japanese with a dictionary, so your developers do not have to write that
-* [Unicode](unicode.md): the standard that gives every character a number. It also has default rules for dividing text, and says that they are not enough for a script without spaces
+* [Unicode](unicode.md): the standard that gives every character a number. It also has default rules for dividing text, and says that they are not enough for words in a language without spaces
 
 </details>
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Segmentation</summary>
+<summary>Backlinks: 15 pages that link to Segmentation</summary>
 
-**Text encoding & character terms (2):** [Grapheme cluster](grapheme-cluster.md) · [Unicode Standard](unicode-standard.md)
+**Text encoding & character terms (3):** [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Unicode Standard](unicode-standard.md)
 
 **Writing systems & script terms (7):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tsheg](../../language-terms/writing-systems-and-scripts/tsheg.md)
 
@@ -128,6 +157,11 @@ Splitting text at the spaces to count words, cut text, or prepare it for a searc
 2. "Thai words are not separated by spaces. Instead, text is laid out with spaces introduced at text segments where Western typography would typically make use of commas or periods" ... "Lao words are not separated by spaces. Use of spaces and Latin-based punctuation is very similar to that of Thai" - The Unicode Standard, Version 18.0, Core Specification, Chapter 16 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-16/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-16/)
 3. "This annex describes guidelines for determining default segmentation boundaries between certain significant text elements: grapheme clusters ("user-perceived characters"), words, and sentences" - Unicode Standard Annex #29: Unicode Text Segmentation [https://unicode.org/reports/tr29/](https://unicode.org/reports/tr29/)
 4. "reliable detection of word boundaries in languages such as Thai, Lao, Chinese, or Japanese requires the use of dictionary lookup or other mechanisms, analogous to English hyphenation" - Unicode Standard Annex #29: Unicode Text Segmentation, section 2 Conformance [https://unicode.org/reports/tr29/#Conformance](https://unicode.org/reports/tr29/#Conformance)
-5. "Boundary determination is implementation-dependent, but general default algorithms are specified in Unicode Standard Annex #29" - ECMAScript Internationalization API Specification (ECMA-402), Abstract Operations for Segmenter Objects [https://tc39.es/ecma402/](https://tc39.es/ecma402/)
-6. "if the locale of the text does not use whitespaces between words (which is the case for Japanese, Chinese, Thai, Lao, Khmer, Myanmar, etc.)", followed by a Japanese example - Intl.Segmenter, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter)
-7. "ICU provides dictionary support for word boundaries in Chinese, Japanese, Thai, Lao, Khmer and Burmese" - ICU User Guide: Boundary Analysis [https://unicode-org.github.io/icu/userguide/boundaryanalysis/](https://unicode-org.github.io/icu/userguide/boundaryanalysis/)
+5. Our own test, December 2026, in Chrome 159 and Firefox 162, with `Intl.Segmenter` and `granularity: "word"`. รองเท้าผู้หญิง: Chrome gives รองเท้า, ผู้ and หญิง, and Firefox gives รอง, เท้า, ผู้ and หญิง. 赤い靴を買いました: six parts in both browsers, with one difference in where the last word is cut. With one word alone, Firefox gives `isWordLike: false` for รองเท้า, 京都 and くつ, and `true` for 靴. Chrome gives `true` for all four
+6. Our own test, December 2026, in Chrome 159 and Firefox 162, with `includes()` for the first way, and with `Intl.Segmenter` for the second. Both browsers divide the titles into 京都, の, 美術館 and 東京, 都, の, 美術館
+7. "Fewer search omissions when using n-gram analysis" and "Less search noise when using morphological analysis". N-gram analysis compares short pieces of a text, and morphological analysis divides it into words with a dictionary - How to implement Japanese full-text search in Elasticsearch, Elastic [https://www.elastic.co/blog/how-to-implement-japanese-full-text-search-in-elasticsearch](https://www.elastic.co/blog/how-to-implement-japanese-full-text-search-in-elasticsearch)
+8. "if the locale of the text does not use whitespaces between words (which is the case for Japanese, Chinese, Thai, Lao, Khmer, Myanmar, etc.)", followed by a Japanese example - Intl.Segmenter, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter). The same general rules are its starting point: "Boundary determination is implementation-dependent, but general default algorithms are specified in Unicode Standard Annex #29" - ECMAScript Internationalization API Specification (ECMA-402), Abstract Operations for Segmenter Objects [https://tc39.es/ecma402/](https://tc39.es/ecma402/)
+9. "ICU provides dictionary support for word boundaries in Chinese, Japanese, Thai, Lao, Khmer and Burmese" - ICU User Guide: Boundary Analysis [https://unicode-org.github.io/icu/userguide/boundaryanalysis/](https://unicode-org.github.io/icu/userguide/boundaryanalysis/)
+10. "the user might expect that typing in a search term in hiragana would find the exact same word spelled out in katakana", with the note "this word is usually represented by kanji", about the word for "Japanese" - String Searching, W3C Group Note Draft, 20 November 2026 [https://www.w3.org/TR/string-search/](https://www.w3.org/TR/string-search/)
+11. The code of reading-time, a free tool, has a list of characters, Chinese characters and hiragana among them, "where each character should be standalone words" [https://github.com/ngryman/reading-time/blob/master/src/reading-time.ts](https://github.com/ngryman/reading-time/blob/master/src/reading-time.ts)
+12. The setting `user_dictionary_rules` of the Japanese segmenter in Elasticsearch, a search tool for servers - kuromoji_tokenizer, Elastic [https://www.elastic.co/docs/reference/elasticsearch/plugins/analysis-kuromoji-tokenizer](https://www.elastic.co/docs/reference/elasticsearch/plugins/analysis-kuromoji-tokenizer)

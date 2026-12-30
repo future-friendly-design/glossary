@@ -14,7 +14,7 @@ related:
   - segmentation
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -61,7 +61,7 @@ Chinese and Japanese are the well-known cases, but composition is not limited to
 
 An input method editor is not a [keyboard layout](keyboard-layout.md). A layout is a set of fixed rules, so the same keys always give the same character. An IME is a second way in, built for characters that the keys do not offer,<sup>11</sup> and it usually works by asking the person to choose. A product has to work with both.
 
-Adding Chinese, Japanese or Korean to a product therefore reaches its text field [component](../../design-terms/component.md). More people will now type in it with an input method editor, so the component has to allow for text that is not confirmed yet, and so does everything the team has built with it, such as a search or a chat.
+Adding Chinese, Japanese or Korean to a product therefore reaches its text field [component](../../design-terms/component.md). More people will now type in it with an input method editor, so the component has to allow for text that is not confirmed yet, and so does everything the team has built with it, such as a search or a chat. The digits that people type this way can be [full-width](../text-in-software/full-width.md) ones, such as `０`, and a field that accepts only 0 to 9 refuses them.
 
 ### Common mistake
 
@@ -85,11 +85,12 @@ For each of those mistakes the fix is the same: let the composition finish befor
 
 <details>
 
-<summary>To design a text field: when is the text finished? (5)</summary>
+<summary>To design a text field: when is the text finished? (6)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a counter should wait until they confirm
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A text field is one, and a search or a chat is often built with it, so say in its specification what it does until the person confirms the text
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press `^` and then `e` to write `ê`, so text that is not finished yet can happen in French too
+* [Full-width](../text-in-software/full-width.md): a wide form of a digit or a letter. Turn wide digits into ordinary ones when the person leaves the field, and not while they are still typing
 * [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. Its symbols can appear in the field first and then be replaced, so wait to search or to show an error until the person confirms
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
 
