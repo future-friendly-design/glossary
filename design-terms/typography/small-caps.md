@@ -160,11 +160,13 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Small caps</summary>
+<summary>Backlinks: 9 pages that link to Small caps</summary>
 
 **Typography (3):** [Figure styles](figure-styles.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Font terms (4):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

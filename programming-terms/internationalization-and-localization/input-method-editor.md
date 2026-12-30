@@ -13,8 +13,10 @@ related:
   - internationalization
   - segmentation
 child_of: internationalization
+contrasts_with:
+  - keyboard-layout
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -35,45 +37,69 @@ tags:
 
 An input method editor (IME) is software that turns what a person types into the characters they mean, usually by offering a list of choices to pick from.<sup>1</sup>
 
-Input method editors are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>2</sup> Internationalization is the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.
+For example, somebody types the Japanese word for city, which is said "shi", on a keyboard with Latin letters:
 
-People use an IME to type Chinese, Japanese, or Korean on a keyboard of Latin letters, and in several other situations where the keys in front of them do not match the text they want to write.<sup>3</sup>
+| What the person does | What the text field shows |
+| --- | --- |
+| Presses `s` | s |
+| Presses `i` | し, the [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) for the sound "shi" |
+| Presses the space bar | 詩, a character that means poem and is also said "shi" |
+| Presses the space bar again | 市, the character that means city |
+| Presses Enter | 市, now part of the text |
+
+Five key presses made one [character](../text-in-software/character.md), and the field showed four different things on the way.<sup>2</sup> Typing `shi` gives the same し as `si`.<sup>3</sup> The time from the first key to the last one is called a composition. It ends when the person accepts the text, or cancels it.<sup>4</sup>
+
+<figure><img src="../../.gitbook/assets/ime-search-field.png" alt="A search field with the character 市, underlined. Below it is a large list with the rows of the product. A small list with 詩 and 市 covers the left part of the first two rows, and 市 is selected."><figcaption><p>A drawing of a search field during a composition. The small list comes from the IME, and it covers the list of the product.</p></figcaption></figure>
+
+**An IME is easy to mix up with a [keyboard layout](keyboard-layout.md).** A layout is a fixed rule: with the French layout, one key gives `é`, every time. An IME asks the person to choose: `shi` gives し, and then 詩 or 市. People often use both at once, because the keys that they press for the IME come from a layout.
+
+People use an IME to type Chinese, Japanese and Korean.<sup>5</sup> Other people can have text in a field that is not finished yet too:
+
+* Somebody writes by hand on a touch screen.<sup>6</sup>
+* A phone suggests the rest of a word.<sup>7</sup>
+* On some keyboard layouts, people press `^` and then `e` to write `ê`, a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). This needs no IME, but the browser reports a composition here too.<sup>8</sup>
+
+Input method editors are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>9</sup> That is the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.
 
 ### Why it matters in design systems
 
-When you type English on a laptop, each key press puts one finished letter into the text field. It is easy to design every text field as if typing always worked that way. With an input method editor it does not. The person presses a few keys, watches a first attempt appear in the field, steps through suggestions until the right one shows, and only then confirms it.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), an input method editor is part of how people type into your [components](../../design-terms/component.md), and is related to the text field and to everything that is built with it, such as a search or a chat. It matters because the text in the field is not finished while the person is still choosing. So your team has to decide when a text field may react: at each key, or only when the person has confirmed the text. Then people can finish a word before the product does something with it.
 
-Here is a person typing the Japanese word for city, which is pronounced "shi":
+Say your product has a search field with a list of suggestions, and it opens in Japan. In English, everything works. In Japanese, people say that the list jumps, and closes. The IME and your component can both react to the same keys:
 
-| What the person does | What the text field shows |
-| -------------------- | ------------------------- |
-| Presses `s` | s |
-| Presses `i` | し, the [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) for the sound "shi" |
-| Presses the convert key, which can be the space bar | 詩, a character that means poem and is also pronounced "shi" |
-| Presses the convert key again | 市, the character that means city |
-| Presses the accept key, which can be Enter | 市, now part of the text |
+| Key | What the person wants from the IME<sup>10</sup> | What your component can do with it |
+| --- | --- | --- |
+| A letter | し in the field | It searches for `s`, and then for し. The list jumps |
+| Arrow down | The next character in the small list | It moves down in its own list too |
+| Escape | Back to the symbols that they typed | It closes the list |
+| Enter | "Use this one" | It opens the row that is selected, and closes the list. In a chat, it sends half a message |
 
-Five key presses made one [character](../text-in-software/character.md), and the field showed four different things on the way.<sup>4</sup> The two characters sound the same, so the software cannot be sure which one is meant, and the person has to choose.<sup>5</sup>
+This happens in real products. In 2026, people reported a chat that sent the message at this Enter, and a list that took the wrong row.<sup>11</sup>
 
-This whole stretch, from the first key to the confirmation, is called a composition. On the web, the browser tells the code when a composition starts, each time it changes, and when it ends.<sup>6</sup> It can end with the text accepted, or with the person cancelling it.<sup>7</sup>
+The team takes these steps:
 
-Chinese and Japanese are the well-known cases, but composition is not limited to them. Writing by hand on a touch screen can work this way, and so can typing words on a number pad.<sup>8</sup> So can the word suggestions on a phone keyboard.<sup>9</sup> Even an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) can be a short composition: on a keyboard with a key that adds an accent to the next letter, pressing `^` and then `e` to get `ê` counts as one.<sup>10</sup>
+1. **Write in the specification when the field reacts.** The designer does this for each text field:
 
-An input method editor is not a [keyboard layout](keyboard-layout.md). A layout is a set of fixed rules, so the same keys always give the same character. An IME is a second way in, built for characters that the keys do not offer,<sup>11</sup> and it usually works by asking the person to choose. A product has to work with both.
+   | At each key | Only when the text is confirmed |
+   | --- | --- |
+   | The field grows with the text. The placeholder, the example text in an empty field, goes away | Searching, sending, choosing a row, showing an error, stopping at a limit |
 
-Adding Chinese, Japanese or Korean to a product therefore reaches its text field [component](../../design-terms/component.md). More people will now type in it with an input method editor, so the component has to allow for text that is not confirmed yet, and so does everything the team has built with it, such as a search or a chat. The digits that people type this way can be [full-width](../text-in-software/full-width.md) ones, such as `０`, and a field that accepts only 0 to 9 refuses them.
+   Your team can decide otherwise for a search. Microsoft describes one that shows results already for し, before the person has chosen 市.<sup>12</sup> Do this only if your search finds the right things for し. Ask people who type Japanese to try both ways, and which one they want.
+
+2. **Build it.** The browser tells the code when a composition starts (`compositionstart`) and ends (`compositionend`).<sup>13</sup> While it runs, the component ignores the arrows, Escape and Enter. For the Enter that accepts the text, see "Common mistake".
+3. **Draw the field with text that is not finished.** The underline and the small list come from the IME, so nobody designs them. But the small list can cover your suggestions or an error message. The designer draws it on top, as in the picture. If it hides something that people need at this moment, move your own list or message, for example above the field. You cannot move the small list. Microsoft asks for this check too.<sup>14</sup>
+4. **Test it, also when nobody on the team reads Japanese.** On a Mac, open System Settings, Keyboard. Under Text Input, choose Edit, add "Japanese - Romaji", and choose it in the Input menu at the top of the screen.<sup>15</sup> For Windows, Microsoft has [a page](https://support.microsoft.com/en-us/windows/microsoft-japanese-ime-da40471d-6b91-4042-ae8b-713a96476916). Then click into the search field and type `shi`. Press the space bar twice, the arrow down once, and Enter once:
+   * Before Enter: your own list has not changed, moved or closed, unless your specification allows a search here.
+   * After the first Enter: the characters stay in the field. In a search, the results for them appear now. No row was opened. In a chat, nothing was sent.
+   * After a second Enter: a search opens the selected row, and a chat sends the message.
+
+   Do the same in Chrome, Firefox and Safari, and in every field: chat, tags, and fields with a limit. After the test, remove the IME, and also Japanese from the list of languages, where the Mac has put it. We took the steps from Apple's pages, and have not tried them with a real IME. In Chrome 159, code that acted like an IME gave these results.<sup>16</sup> If you see something else, type the same in a plain text field on another website first, to learn what the IME itself does.
+
+5. **Then ask people who type Chinese, Japanese or Korean every day** to use the fields, on a computer and on a phone. They also type things that your test does not have, such as [full-width](../text-in-software/full-width.md) digits like `０`.
 
 ### Common mistake
 
-Treating every key press as finished text. A search box that searches on each key press runs a search for `s`, then for し, then for 詩, all before the person has reached 市. A character counter counts symbols that are about to be replaced. A form that checks its input while it is typed shows an error for a word that is only half made. And a message field that sends when Enter is pressed sends too early, because Enter is also a key people press to accept a suggestion.<sup>12</sup> None of this shows up when the product is tested by typing English on a laptop, which is how it reaches the people who type this way every day.
-
-### In practice
-
-For each of those mistakes the fix is the same: let the composition finish before the product reacts.
-
-* **Wait for the end of the composition.** Searching, counting, checking, and sending can all wait until the person has confirmed the text. Write that into the specification of every text field. It is possible to build: on the web, the browser announces the start of a composition with an event named `compositionstart`,<sup>13</sup> and the end with one named `compositionend`, and code can check whether a key press happened in between.<sup>14</sup> For the last key press, such as the Enter that accepts the text, that answer can be wrong, so ask the developer to test that one.<sup>15</sup>
-* **Design around the suggestion window.** The IME opens its own window of suggestions,<sup>16</sup> and that window is not part of your design. Check what your own dropdowns, tooltips, and error messages do while it is open, because they are likely to want the same space next to the text.
-* **Test by typing with a real IME.** Add a Japanese or Chinese input method in the settings of the operating system, then type into every field: search, tags, chat, and anything with a length limit. You do not need to read the language to see a search fire too early or a message send itself.
+**Checking only `isComposing`.** This is a value that tells the code whether a composition is running. The composition can end just before the last Enter arrives. Then `isComposing` is false, and that Enter opens a row or sends the message.<sup>17</sup> The developer also checks whether `keyCode` is 229, a number that marks a key that the IME has used. In our test, a field that checked only the first value reacted to such an Enter, and a field that checked both did not.<sup>18</sup>
 
 ***
 
@@ -87,20 +113,21 @@ For each of those mistakes the fix is the same: let the composition finish befor
 
 <summary>To design a text field: when is the text finished? (6)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a counter should wait until they confirm
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a limit on the length should wait until they confirm
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A text field is one, and a search or a chat is often built with it, so say in its specification what it does until the person confirms the text
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for text that is not finished once, for the text field, so that each search and each chat does not need its own
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press `^` and then `e` to write `ê`, so text that is not finished yet can happen in French too
 * [Full-width](../text-in-software/full-width.md): a wide form of a digit or a letter. Turn wide digits into ordinary ones when the person sends the form, and not while they are still typing
-* [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. Its symbols can appear in the field first and then be replaced, so wait to search or to show an error until the person confirms
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
 
 </details>
 
 <details>
 
-<summary>To know who types this way: which languages, and on which keyboards? (3)</summary>
+<summary>To know who types this way: which languages, and on which keyboards? (4)</summary>
 
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. It has far more characters than a keyboard has keys, so people often type a sound and then choose
+* [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md): one of the scripts used to write Japanese. Its symbols can appear in the field first and then be replaced, so wait to search or to show an error until the person confirms
 * [Keyboard layout](keyboard-layout.md): the setting that decides which character each key gives. It always gives the same one, while an input method editor usually lets the person choose, so test with both
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Chinese, Japanese and Korean are the best-known cases, and word suggestions on a phone can work the same way in others
 
@@ -128,18 +155,20 @@ For each of those mistakes the fix is the same: let the composition finish befor
 ## Cited sources
 
 1. "An input method editor (IME), also known as a front end processor, is an application that performs the conversion between keystrokes and ideographs or other characters, usually by user-guided dictionary lookup" - UI Events, W3C Working Draft, Glossary [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-2. "Many writing systems have far too many characters to fit on a keyboard and must rely on more complex input methods, which transform keystroke sequences into character sequences" - Internationalization Best Practices for Spec Developers, W3C Group Note, Text input [https://www.w3.org/TR/international-specs/#char_keystroke](https://www.w3.org/TR/international-specs/#char_keystroke)
-3. "Input method editors are used in many situations: To enter Chinese, Japanese, or Korean text using a Latin keyboard" - MDN Web Docs Glossary: Input method editor [https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor](https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor)
-4. "The following example describes a possible sequence of keys to generate the Unicode character "市" (Kanji character, part of CJK Unified Ideographs) using Japanese input methods", followed by a table of the key presses and of the text shown after each - UI Events, W3C Working Draft, section 4.3.3 Input Method Editors [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-5. ""詩" (poem) and "市" (city) are homophones, both pronounced し (shi/si), so the user needs to use the Convert key to select the proper option" - UI Events, W3C Working Draft, section 4.3.3 Input Method Editors [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-6. "a composition session consists of one compositionstart event, one or more compositionupdate events, and one compositionend event" - UI Events, W3C Working Draft, section 3.6 Composition Events [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-7. "The compositionend event is fired when a text composition system such as an input method editor completes or cancels the current composition session" - MDN Web Docs, Element: compositionend event [https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionend_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionend_event)
-8. "To enter Latin text using a numeric keypad. To enter text on a touch screen using handwriting recognition" - MDN Web Docs Glossary: Input method editor [https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor](https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor)
-9. "An IME MAY also be used for dictionary-based word completion, such as on mobile devices" - UI Events, W3C Working Draft, Glossary [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-10. "In response to any dead key press, composition events must be dispatched by the user agent" - UI Events, W3C Working Draft, section 4.3.2 Dead keys [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-11. "Composition Events provide a means for inputing text in a supplementary or alternate manner than by Keyboard Events, in order to allow the use of characters that might not be commonly available on keyboard" - UI Events, W3C Working Draft, section 3.6 Composition Events [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-12. "The keys Convert and Accept MAY be replaced by others depending on the input device in use and the configuration of the IME, e.g., it can be respectively U+0020 (Space key) and Enter" - UI Events, W3C Working Draft, section 4.3.3 Input Method Editors [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-13. "The compositionstart event is fired when a text composition system such as an input method editor starts a new composition session" - MDN Web Docs, Element: compositionstart event [https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionstart_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionstart_event)
-14. "returns a boolean value indicating if the event is fired within a composition session, i.e., after compositionstart and before compositionend" - MDN Web Docs, KeyboardEvent: isComposing property [https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/isComposing](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/isComposing)
-15. "compositionend may fire before keydown when typing the last character that closes the IME. In these cases, isComposing is false even when the event is part of composition" - Element: keydown event, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event)
-16. Default action of the compositionstart event: "Show a text composition system candidate window" - UI Events, W3C Working Draft, section 3.1 List of Event Types [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
+2. "The following example describes a possible sequence of keys to generate the Unicode character "市" (Kanji character, part of CJK Unified Ideographs) using Japanese input methods", followed by a table of the key presses and of the text shown after each. The two last keys are called Convert and Accept there, and "it can be respectively U+0020 (Space key) and Enter" - UI Events, W3C Working Draft, section 4.3.3 Input Method Editors [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
+3. The row for し has "si, shi" - Roman characters and corresponding kana, Apple Support [https://support.apple.com/guide/japanese-input-method/roman-characters-and-corresponding-kana-jpim10277/mac](https://support.apple.com/guide/japanese-input-method/roman-characters-and-corresponding-kana-jpim10277/mac)
+4. "The compositionend event is fired when a text composition system such as an input method editor completes or cancels the current composition session" - MDN Web Docs, Element: compositionend event [https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionend_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/compositionend_event)
+5. "Input method editors are used in many situations: To enter Chinese, Japanese, or Korean text using a Latin keyboard" - MDN Web Docs Glossary: Input method editor [https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor](https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor)
+6. "To enter text on a touch screen using handwriting recognition" - MDN Web Docs Glossary: Input method editor [https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor](https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor)
+7. "An IME MAY also be used for dictionary-based word completion, such as on mobile devices" - UI Events, W3C Working Draft, Glossary [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
+8. "In response to any dead key press, composition events must be dispatched by the user agent" - UI Events, W3C Working Draft, section 4.3.2 Dead keys [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
+9. "Many writing systems have far too many characters to fit on a keyboard and must rely on more complex input methods, which transform keystroke sequences into character sequences" - Internationalization Best Practices for Spec Developers, W3C Group Note, Text input [https://www.w3.org/TR/international-specs/#char_keystroke](https://www.w3.org/TR/international-specs/#char_keystroke)
+10. "Use the Down and Up Arrow keys, or the Space bar and Shift-Space bar to move to the next or previous candidate" - Use the candidate window with a Japanese input source on Mac, Apple Support [https://support.apple.com/guide/japanese-input-method/use-the-candidate-window-jpim10262/mac](https://support.apple.com/guide/japanese-input-method/use-the-candidate-window-jpim10262/mac). "To confirm the candidate, press the Return key" and "Press the Escape key to recover the hiragana characters you typed" - Enter Japanese text using a Japanese input source on Mac, Apple Support [https://support.apple.com/guide/japanese-input-method/enter-japanese-text-jpim10265/mac](https://support.apple.com/guide/japanese-input-method/enter-japanese-text-jpim10265/mac)
+11. "pressing `Enter` to confirm an IME composition sends the chat message immediately" - Chat input sends message when confirming Japanese IME composition with Enter, a report on GitHub, June 2026 [https://github.com/omnigent-ai/omnigent/issues/433](https://github.com/omnigent-ai/omnigent/issues/433). "the open dropdown selects its active option on that same Enter" - Combobox: the Enter that commits an IME composition selects the active option, a report on GitHub, November 2026, found by reading the code [https://github.com/ng-primitives/ng-primitives/issues/1117](https://github.com/ng-primitives/ng-primitives/issues/1117)
+12. "Users find and select the result they want without converting, just by typing in phonetic" - Input Method Editor (IME) requirements, Microsoft Learn [https://learn.microsoft.com/en-us/windows/apps/design/input/input-method-editor-requirements](https://learn.microsoft.com/en-us/windows/apps/design/input/input-method-editor-requirements)
+13. "a composition session consists of one compositionstart event, one or more compositionupdate events, and one compositionend event" - UI Events, W3C Working Draft, section 3.6 Composition Events [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
+14. "adjusting your UI so it isn't occluded by the touch keyboard or IME candidate window" - Input Method Editor (IME), Microsoft Learn [https://learn.microsoft.com/en-us/windows/apps/design/input/input-method-editors](https://learn.microsoft.com/en-us/windows/apps/design/input/input-method-editors)
+15. "Go to Text Input, then click Edit" - Set up a Japanese input source on Mac, Apple Support, for macOS 27, read 30 December 2026 [https://support.apple.com/guide/japanese-input-method/set-up-the-japanese-input-source-jpim10267/mac](https://support.apple.com/guide/japanese-input-method/set-up-the-japanese-input-source-jpim10267/mac). Choose it in the Input menu: Write in another language on Mac, Apple Support, which says that the new language is also added to your list of preferred languages [https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac](https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac)
+16. Our test, December 2026, in Chrome 159 on a Mac without a real IME. Code sent the steps of the table to three fields. The field that reacted at each key searched for s, し, 詩 and 市, and acted on Escape, on the arrow and on both Enters. The two fields that waited searched once, for 市, and acted only on the second Enter
+17. "compositionend may fire before keydown when typing the last character that closes the IME. In these cases, isComposing is false even when the event is part of composition. However, KeyboardEvent.keyCode is still 229 in these cases" - Element: keydown event, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event)
+18. Our test, December 2026, in Chrome 159 on a Mac. Code sent the last Enter after the end of the composition, with `isComposing` false and `keyCode` 229. We did not try it in Safari or Firefox

@@ -150,9 +150,9 @@ If a form is missing, ICU uses `other`, and no error appears. In our test, an Ar
 
 <details>
 
-<summary>Backlinks: 9 pages that link to ICU</summary>
+<summary>Backlinks: 10 pages that link to ICU</summary>
 
-**Internationalization & localization terms (4):** [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
+**Internationalization & localization terms (5):** [CLDR](cldr.md) · [Collation](collation.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
 
 **Writing systems & script terms (2):** [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 

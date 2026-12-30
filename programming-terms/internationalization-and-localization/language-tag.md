@@ -187,9 +187,9 @@ The test does not find a text that nobody wrote down. So for each component, the
 
 <details>
 
-<summary>Backlinks: 28 pages that link to Language tag</summary>
+<summary>Backlinks: 29 pages that link to Language tag</summary>
 
-**Internationalization & localization terms (4):** [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Text expansion](text-expansion.md)
+**Internationalization & localization terms (5):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Text expansion](text-expansion.md)
 
 **Writing systems & script terms (2):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
 
