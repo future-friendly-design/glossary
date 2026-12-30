@@ -60,19 +60,18 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product has a heading that appears letter by letter. The developer's code takes the heading apart with `split("")`, which cuts after every code unit,<sup>7</sup> and moves each piece by itself. "Welcome" looks right. Then the product opens in Hong Kong, and a heading has the word 𨋢 in it. That one character becomes two `�` in Chrome, and two small boxes in Firefox. The team looks for another font, which does not help.
 
-So the designer writes in the specification: "The heading appears one [grapheme cluster](grapheme-cluster.md) at a time. In the scripts [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), Adlam and [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md), it appears word by word." A grapheme cluster is roughly what a reader counts as one character. The designer adds these texts, and what has to happen with each one:
+So the designer writes in the specification: "The heading appears one [grapheme cluster](grapheme-cluster.md) at a time. A heading with text in [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md), or in a script that connects its letters or runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and Adlam, appears as a whole." A grapheme cluster is roughly what a reader counts as one character. The designer adds these texts, and what has to happen with each one:
 
 | Text | What has to happen |
 | --- | --- |
-| 👍 and 𨋢 | Each one appears whole, in one step |
+| Welcome to our shop 👍 𨋢 | 👍 and 𨋢 each appear whole, in one step. In a narrow window, no word is cut at the end of a line |
 | स्वागत ("welcome"), in Hindi | It appears in three steps, स्वा, ग and त. The vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md) comes with its consonants |
-| مرحبا بكم ("welcome"), in Arabic, and اردو زبان ("Urdu language"), in Urdu | Each one appears in two steps, first the word on the right. No letters come apart |
-| லக்ஷ்மி (Lakshmi), a Tamil name | It appears in one step |
-| 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam script<sup>8</sup> | It appears in one step, and its letters connect |
+| Google Maps میں خوش آمدید ("welcome to Google Maps"), in Urdu, in the Arabic script | It appears in one step, with Google Maps on the right |
+| லக்ஷ்மி (Lakshmi), a Tamil name, and 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam script<sup>8</sup> | Each one appears in one step |
 
-To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in a line below it that does not move, with the same font, size and weight. The designer compares the two in Chrome and in Firefox. When the heading has finished, every shape and the order of the words have to be the same as in that line, with no `�` and no box. Neither of them may appear on the way there. If that line has a box too, a font is missing, so repair that first.
+To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in a line below it that does not move, with the same font, size and weight. The designer compares the two in Chrome and in Firefox. When the heading has finished, the two have to look the same. No `�` and no box may appear, also not on the way there. If that line has a box too, a font is missing, so repair that first.
 
-Why word by word? In Arabic and Adlam, the shape of a letter depends on the letters beside it ([joining](../../language-terms/writing-systems-and-scripts/joining.md)). In our test, those letters came apart when each cluster moved by itself. In Tamil, க்ஷ is one shape and two clusters, and it came apart too. The letters of Hindi also touch, along the line at the top. But they keep their shapes.<sup>6</sup> For any other script, make the same comparison with real words: if a shape changes, show the text word by word. Arabic and Adlam also run from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so the developer sets that direction for the heading. Without it, the words of Adlam stood in the wrong order in our test.
+Why as a whole? In Arabic and Adlam, the shape of a letter depends on the letters beside it ([joining](../../language-terms/writing-systems-and-scripts/joining.md)). In our test, those letters came apart when each cluster moved by itself. In Tamil, க்ஷ is one shape and two clusters, and it came apart too. The letters of Hindi touch too, but they keep their shapes.<sup>6</sup> And when each word of the Urdu text moved by itself, Google Maps became Maps Google. The developer still sets the direction of the heading. For any other script, make the same comparison with real words: if the two differ, show the heading as a whole.
 
 In a preview that shortens a message, cut between two grapheme clusters. The page on UTF-16 shows how to see a wrong cut.
 
@@ -106,7 +105,7 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 * [Character](character.md): the basic unit of text that software stores. A pair holds one, and half of a pair is not a character at all
 * [Code point](code-point.md): the number Unicode gives a character. Code that goes through a text one number at a time never splits a pair
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Cut only between these, and both a pair and an accent stay whole
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Moving one cluster at a time takes them apart, so show such a script word by word
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Moving one cluster at a time takes them apart, so show such a text as a whole
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Keeping pairs whole does not protect it, because it can be stored as a character of its own, after the one it changes
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): used to write Tamil and Badaga. The shape க்ஷ is two clusters, so a cut between clusters can still take it apart
 
@@ -120,7 +119,7 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep the list of test texts there, so that each component that takes a text apart is tested with the same ones
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. Most common characters have no pair, so ask for one that has, such as 𨋢
 * [Plane / Basic Multilingual Plane](plane-bmp.md): one part of the range of Unicode's numbers. Every character outside the first part needs a pair in UTF-16, and that includes most emoji
-* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): writing that starts on the right, as Adlam and Arabic do. When code puts each word in a box of its own, set the direction, or the words can stand in the wrong order
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): writing that starts on the right, as Adlam and Arabic do. When code moves each word by itself, Google Maps can become Maps Google, so do not take such a text apart
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Some, such as Adlam, need a pair for each letter, so test with a word and not only with an emoji
 * [UTF-8](utf-8.md): another encoding, with no pairs in it. A file in UTF-8 can be right, and the code that reads it can still split the text in UTF-16
 
