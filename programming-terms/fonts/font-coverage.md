@@ -66,7 +66,7 @@ Now your team can choose between three things:
 
 * **Change to a font that covers Vietnamese.** The name is then in one font, and the look of the whole product changes.
 * **Use a second font, one that covers Vietnamese, only in the places that show names.** The name is then in one font, and it looks different from the text around it.
-* **Keep Poppins, and put a second font that covers Vietnamese after it in the list of fonts.** This changes the least. But only the ễ comes from the second font,<sup>16</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice the second font less. Poppins has no separate tilde that can go on top of a letter.<sup>17</sup> If your font has one, Chrome can ignore the second font and build the ễ itself, with the marks in the wrong place. So look at the name in Chrome too, and if it looks wrong, take one of the first two choices.
+* **Keep Poppins, and put a second font that covers Vietnamese after it in the list of fonts.** This changes the least. But only the ễ comes from the second font,<sup>16</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice the second font less. Poppins has no separate tilde that can go on top of a letter.<sup>17</sup> If your font has one, Chrome can ignore the second font and build the ễ itself, with the marks in the wrong place. If your font has a letter such as ẹ but no separate accent, Firefox can keep that ẹ and take only the accent of the Yoruba letter ẹ́ from the second font, also in the wrong place.<sup>17</sup> So look at the name in Chrome and in Firefox, and if it looks wrong, take one of the first two choices.
 
 With each choice, check the [line height](../../design-terms/typography/line-height.md) too, because an ễ has two marks above the letter. With too little room, they can touch the line above or be cut off.
 
@@ -128,7 +128,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>To choose the words you test: what is easy to miss? (6)</summary>
+<summary>To choose the words you test: what is easy to miss? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font can cover every letter and still not connect them, so test a word and not single letters
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that combine, with no vowel between them. Test a word that has one, because a font can cover each consonant and not have the instruction to combine them
@@ -136,6 +136,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 * [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): a font can list the Georgian capitals and draw them as small letters, so compare the two and do not trust the list
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Test a whole word, because single letters do not show whether they connect
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. Test a name such as Nguyễn, because a font made for English may not have the ễ
+* [Plane / Basic Multilingual Plane](../text-in-software/plane-bmp.md): one part of the range of Unicode's numbers. A font for Chinese can have the common characters and lack 𨋢, a word that people in Hong Kong use, because its number is outside the first part. That page compares three fonts for it
 
 </details>
 
@@ -169,7 +170,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>Backlinks: 62 pages that link to Font coverage</summary>
+<summary>Backlinks: 63 pages that link to Font coverage</summary>
 
 **Font terms (12):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
 
@@ -183,7 +184,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 **Text shaping & layout terms (3):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (2):** [Character encoding](../text-in-software/character-encoding.md) · [Combining mark](../text-in-software/combining-mark.md)
+**Text encoding & character terms (3):** [Character encoding](../text-in-software/character-encoding.md) · [Combining mark](../text-in-software/combining-mark.md) · [Plane / Basic Multilingual Plane](../text-in-software/plane-bmp.md)
 
 </details>
 
@@ -210,7 +211,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 14. "The Checker web app detects which languages a font supports" - Hyperglot, Rosetta Type/Research [https://hyperglot.rosettatype.com/](https://hyperglot.rosettatype.com/)
 15. Our own test, December 2026: Poppins Regular from Google Fonts in the checker of Hyperglot 0.8.2. It marked the missing characters too, ễ among them. It accepts `.ttf` and `.otf` files. By default, "Your fonts will be used locally, in the browser", and only an extra check of the instructions sends the file to its server [https://hyperglot.rosettatype.com/](https://hyperglot.rosettatype.com/)
 16. Our own test, December 2026: Nguyễn in Poppins, with Lora, Montserrat or Be Vietnam Pro after it in `font-family`, in Chrome 159 and Firefox 162 on a Mac. Each time only the ễ came from the second font. In 46 other fonts, which have an ê and a separate tilde but no ễ, Firefox took the ễ from the second font, and Chrome built it from the parts. In Figtree the marks ran into each other, and in Satoshi and Mona Sans the tilde stood over the n
-17. Our own check, December 2026: the font file of Poppins Regular on Google Fonts has no glyph for U+0303, the tilde that software can place on another letter. The file is at [https://github.com/google/fonts/tree/main/ofl/poppins](https://github.com/google/fonts/tree/main/ofl/poppins)
+17. Our own check, December 2026: the font file of Poppins Regular on Google Fonts has no glyph for U+0303, the tilde that software can place on another letter. The file is at [https://github.com/google/fonts/tree/main/ofl/poppins](https://github.com/google/fonts/tree/main/ofl/poppins). The Yoruba letter is our own test, December 2026, in Firefox 162 on a Mac, with Superclarendon first, which has ẹ and no separate accent, and Georgia or Arial second. Chrome 159 took the whole letter from the second font
 18. "The Vietnamese vowels and other letters are found in the Basic Latin, Latin-1 Supplement, and Latin Extended-A blocks. Additional precomposed vowels and tone marks are found in the Latin Extended Additional block" - The Unicode Standard, Version 18.0, section 7.1 Latin [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
 19. Our own check, December 2026: the file that describes Poppins on Google Fonts names the subsets "devanagari", "latin" and "latin-ext" [https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb](https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb)
 20. "Specify which character sets to check against. Options are 'base, auxiliary, punctuation, numerals, currency, all', or a comma-separated combination of these. (Default: 'base')" - the documentation of the Hyperglot command-line tool, Rosetta Type [https://github.com/rosettatype/hyperglot](https://github.com/rosettatype/hyperglot). We did not test which sets the checker on the website uses

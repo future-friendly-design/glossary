@@ -39,7 +39,7 @@ After `U+` comes the number in hexadecimal, a way of counting with sixteen digit
 
 The numbers have a fixed range, called the codespace. It runs from 0 to 10FFFF in hexadecimal, which makes 1,114,112 possible code points.<sup>5</sup> Not every code point is assigned to a character.<sup>6</sup> Some are still free. Unicode calls them reserved, and keeps them for characters it has not added yet.<sup>7</sup>
 
-Storing a code point requires a [character encoding](character-encoding.md) to turn it into bytes, the data actually written to a file or a database. Visualizing the character in software requires a font that contains the correct [glyph](../fonts/glyph.md) to represent it.
+Storing a code point requires a [character encoding](character-encoding.md) to turn it into bytes, the data actually written to a file or a database. The pieces that it is stored in are called [code units](code-unit.md). In short, a code point says which character it is, and code units are the room that it takes. Visualizing the character in software requires a font that contains the correct [glyph](../fonts/glyph.md) to represent it.
 
 One code point is not always one character on screen. The letter `á` has a code point of its own, and it can also be stored as two code points: the letter `a` and an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). An emoji can be built from several. What a reader counts as one character is, roughly, a [grapheme cluster](grapheme-cluster.md).
 
@@ -92,8 +92,9 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 
 <details>
 
-<summary>To limit, cut or count text: does one number stand for what a reader counts as one? (5)</summary>
+<summary>To limit, cut or count text: does one number stand for what a reader counts as one? (6)</summary>
 
+* [Code unit](code-unit.md): the smallest piece of storage an encoding uses. The size that code gives for a text is often a count of these, so one code point can count as two
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. It can have a number of its own, so `á` can be one number in one name and two in the next
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. An emoji can have several numbers, so count these instead when people see the limit
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. The vowel marks of Hindi have numbers of their own, so a word can have more numbers than a reader counts units

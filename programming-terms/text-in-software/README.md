@@ -8,7 +8,9 @@ That trip is not always one to one. What a reader counts as one [character](char
 
 ### Why it matters
 
-Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a name field cuts the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because of its accent, open [Normalization](normalization.md). If it misses words in Thai or Japanese, open [Segmentation](segmentation.md). If a form refuses the digits that somebody types, such as `０１２` or `٠١٢`, open [Full-width](full-width.md). If a name shows odd characters, open [Character encoding](character-encoding.md).
+Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a name field cuts the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because of its accent, open [Normalization](normalization.md). If it misses words in Thai or Japanese, open [Segmentation](segmentation.md). If a form refuses the digits that somebody types, such as `０１２` or `٠١٢`, open [Full-width](full-width.md). If a name shows odd characters, open [Character encoding](character-encoding.md). If that happens in a spreadsheet, or if a database refuses a name that the form accepted, open [UTF-8](utf-8.md).
+
+If an emoji breaks when a component cuts a text or shows it letter by letter, open [Surrogate pair](surrogate-pair.md). If a specification says "255", and not 255 of what, open [Code unit](code-unit.md). If a developer counts text with `length`, open [UTF-16](utf-16.md). If your product supports a script that is new in Unicode, open [Unicode Standard](unicode-standard.md). To choose a font for a language or a place, open [Font coverage](../fonts/font-coverage.md).
 
 If this is new to you, start with [Character](character.md).
 
@@ -39,7 +41,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Unicode and its numbers
 
-Unicode is the standard that aims to give every character a number of its own, so that the same number means the same character in every system that uses it. The terms below are the character itself, its number, the large slices that the numbers are divided into, and the document that defines all of this. A surrogate pair is how one encoding, UTF-16, stores the highest numbers.
+Unicode is the standard that aims to give every character a number of its own, so that the same number means the same character in every system that uses it. The terms below are the character itself, its number, the large slices that the numbers are divided into, and the document that defines all of this. A surrogate pair is how one encoding, UTF-16, stores the numbers above 65,535.
 
 [**Character**](character.md)
 

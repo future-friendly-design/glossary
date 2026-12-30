@@ -85,7 +85,7 @@ For files and the web, the answer is always UTF-8. The WHATWG, the group that wr
 
 | What you see | What usually happened | What to do |
 | --- | --- | --- |
-| Odd characters, such as `Ã©` | The right characters were stored, then read with the wrong encoding | Ask a developer to set the software to the encoding that the text was saved in, for `Ã©` usually UTF-8. If `Ã©` itself is saved, ask them to turn it back |
+| Odd characters, such as `Ã©` | The right characters were stored, then read with the wrong encoding | Ask a developer to set the software to the encoding that the text was saved in, for `Ã©` usually UTF-8. If `Ã©` itself is saved, ask them to turn it back. For a CSV file in a spreadsheet, the page on UTF-8 says how to open it again |
 | `�` | The software read something that it could not turn into a character:<sup>13</sup> the wrong encoding, or text that was cut in the middle of a character | Ask a developer what is stored, because it may still be right |
 | A plain `?` inside a name | The character was lost when a step saved or exported the text | Look for an earlier step that still has the name |
 | A code such as `&#2344;` where `न` should be | A web form sent the code, because the encoding of its page cannot store the character<sup>14</sup> | Ask a developer to make the page use UTF-8, and to turn the code back into the character |
@@ -110,7 +110,7 @@ For files and the web, the answer is always UTF-8. The WHATWG, the group that wr
 * [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. When only some characters of a name are boxes, or look like another font, check this and not the encoding
 * [Normalization](normalization.md): rewriting text into one consistent form. A name such as José can look right and still not be found, because `é` can be stored in two ways in the same encoding
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or an apostrophe. In English text, a curly apostrophe or quotation mark that turns into odd characters can be the first sign of a wrong encoding
-* [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character, such as an emoji. When software cuts the text between the two, a reader can see `�`. A wrong encoding can show `�` too, so check both
+* [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character, such as an emoji. When software cuts the text between the two, a reader can see `�`, or a small box in Firefox. A wrong encoding can show `�` too, so check both
 * [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. It can have a question mark or an X inside. The name is still stored correctly, so add a font that has its characters. A plain `?` with no box around it is something else: that character was probably lost
 
 </details>
