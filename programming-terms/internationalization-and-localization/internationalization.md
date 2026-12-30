@@ -70,27 +70,33 @@ Say your product has this card, only in English. The team takes these steps befo
 
    | Part | What is fixed | What can change |
    | --- | --- | --- |
-   | Picture | Its size and the drawing. It is never mirrored, which means turned as in a mirror | Its side. The team can swap the file, so it has no words in it |
+   | Picture | Its size and the drawing. It is never mirrored, which means turned as in a mirror | Its side, and the file. It has no words in it, because a translator cannot reach them |
    | Title | All of it can be read | The number of lines. The card gets taller |
    | Price | The amount and the currency | The digits, the comma, the side of the €. Software writes them |
    | Button | Its smallest height | Its width and its number of lines |
    | Arrow | Its size, its place after the label, and the space between them | The side, and the way it points |
 
-2. **Build it.** The developer takes each text from the list, gives the button a minimum height and no fixed width, lets its label wrap, and uses start and end in the code. The arrow follows the direction of the text, and not the language.
-3. **Test the room.** The developer puts fake text into the card, as the page on [pseudolocalization](pseudolocalization.md) shows. The designer looks: can you read the title and the label from the first character to the last, and does all of it stay inside the button and the card? After a repair, look at the English card again.
-4. **Test the sides.** The developer opens a test page and the browser's console, a place to run code, and pastes `document.documentElement.dir = "rtl"`. The words stay in English, and the rest has to look like the Arabic card. The designer compares:
+2. **Build it.** The developer takes each text from the list, gives the button a minimum height and no fixed width, lets its label wrap, and uses start and end in the code. The arrow follows the direction that the code sets, and not the language.
+3. **Test the room.** The developer puts fake text into the card ([pseudolocalization](pseudolocalization.md)). The designer looks: can you read all of the title and the label, do both stay inside the button and the card, and does the arrow keep its size? After a repair, look at the English card again.
+4. **Test the sides.** The developer loads the test page again, opens the browser's console, a place to run code, and pastes this line. It turns the page and each text:
+
+   ```js
+   document.querySelectorAll("html, [lang][dir], [dir=auto]").forEach(e => e.dir = "rtl");
+   ```
+
+   The words stay in English, and the rest has to look like the Arabic card:
 
    | What you see | What is wrong |
    | --- | --- |
    | The text still starts on the left | The code says left, and not start |
-   | The arrow touches the label | The space is set on the left or right, and not on the start or end |
-   | The arrow stands left of the label, and points right | Nobody flipped it, or the code flips it only for one language |
+   | The arrow touches the label | The code sets the space on the left or right |
+   | The arrow stands left of the label, and points right | Nobody flipped it, or only for one language |
    | The handle of the cup is on the left | The picture was mirrored |
-   | Nothing moves | Look for another `dir` in the code. It can set the direction of a box inside |
+   | The picture stays on the left | Somebody typed a `dir` on the card, or the CSS sets a direction |
 
-5. **Test the price.** On the test page, the developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. If one is different, somebody typed a part of it, the software did not get the whole locale, or the code takes the currency from the place.
+5. **Test the price.** On the test page, the developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. If one is different, that page has the causes. With a `$` in front, a French price was typed in part. Then try euros: the price has to show €.
 
-The component is ready when it passes these three tests, and all its texts are in the list. These tests do not show whether taller text fits, or whether the words are right. The page on localization has the test for that.
+The component is ready when it passes these three tests, and all its texts are in the list. These tests do not show whether taller text fits, or the words are right. For that, see localization.
 
 ### Common mistake
 
