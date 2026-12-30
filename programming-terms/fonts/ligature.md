@@ -150,7 +150,7 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Ligature</summary>
+<summary>Backlinks: 19 pages that link to Ligature</summary>
 
 **Font terms (3):** [Glyph](glyph.md) · [GSUB](gsub.md) · [OpenType features](opentype-features.md)
 
@@ -160,7 +160,7 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
 **Text shaping & layout terms (2):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (1):** [Normalization](../text-in-software/normalization.md)
+**Text encoding & character terms (2):** [Normalization](../text-in-software/normalization.md) · [Surrogate pair](../text-in-software/surrogate-pair.md)
 
 </details>
 
