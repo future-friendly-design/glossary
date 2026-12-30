@@ -64,11 +64,11 @@ data:text/html;charset=utf-8,<style>p{font:120px 'Verdana',cursive}</style><p st
 
 1. Copy the line into the address bar of the browser.
 2. Change `Verdana` to the name of your font, keep the quotes, and press Enter. For its bold, write `700 120px`. You can change the words `To AVATAR` too, in both places.
-3. First check that you see your own font. If the letters look like handwriting, the browser does not use your font, so check the name. Your font may also lack these letters: for an Arabic font, put an Arabic word in both places. Firefox can hide installed fonts to protect your privacy, so also try Chrome. Then compare the two lines. Kerning is on in the first, and off in the second. If the gaps differ, the font has kerning for these letters. If nothing differs, it has none for them, except in some fonts for scripts such as Devanagari, Bengali and Khmer (see "Do and don't").<sup>17</sup>
+3. First check that you see your own font. If the letters look like handwriting, the browser does not use your font, so check the name. Your font may also lack these letters: for an Arabic font, put an Arabic word in both places. Firefox can hide installed fonts to protect your privacy, so also try Chrome. Then compare the two lines. Kerning is on in the first, and off in the second. If the gaps differ, the font has kerning for these letters. If nothing differs, it has none for them, except in some fonts for scripts such as [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) and Khmer (see "Do and don't").<sup>17</sup>
 
 In an [OpenType](../../programming-terms/fonts/opentype.md) font, kerning is usually a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>18</sup>
 
-A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md), such as the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). A font can hold kerning for many scripts, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>19</sup> [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)<sup>20</sup> and those of Japanese.<sup>21</sup>
+A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md), such as the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). A font can hold kerning for many scripts, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md),<sup>19</sup> Devanagari<sup>20</sup> and those of Japanese.<sup>21</sup>
 
 ### Why it matters in design systems
 
@@ -126,9 +126,10 @@ The website can still load a file of the font without its kerning. So ask the de
 
 <details>
 
-<summary>To add a language: is there kerning for its script? (7)</summary>
+<summary>To add a language: is there kerning for its script? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): fonts can hold kerning for Arabic. Look at real Arabic words, because good kerning in Latin letters says nothing about them
+* [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md): a font for it can keep its kerning in the feature `dist`, which stays on. So a test that switches kerning off can show no difference
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): fonts can use kerning to set the distance between a base symbol and the parts before or after it
 * [Language](../../language-terms/linguistics/language.md): text in a new language may be shown in another font, with other kerning
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): letters usually stand apart, so an uneven gap in a pair such as To is easy to see

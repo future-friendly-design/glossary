@@ -105,7 +105,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
 
 * [Collation](collation.md): the rules for putting text in order. CLDR can hold more than one set for a language, as it does for Spanish, so check which set your product asks for
 * [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. In Slovak, `ch` can be one, so the headings in CLDR have CH, and a list that takes the first character of each name shows C
-* [ICU](icu.md): ready-made code that reads CLDR. A wrong month name is a question about the data in CLDR. A product that ignores the reader's language is a question about the code
+* [ICU](icu.md): ready-made code that reads CLDR. When the locale is right, a wrong month name is a question about the data in CLDR. A product that ignores the reader's language is a question about the code
 * [Locale](locale.md): a code for a language, and often a place, such as `en-US`. Check which one the product asked for, because the right format for the wrong place looks like a mistake in the data
 
 </details>

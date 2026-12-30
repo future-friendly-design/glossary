@@ -80,7 +80,7 @@ Say your team has built the card from the picture, and German comes next year. I
 
 The team takes these steps:
 
-1. **Decide what stops a release, and write it down.** For example: a cut in a text that may never be cut, plain text, and a sentence in pieces stop it, because people lose words, or a translator cannot change them. A label that wraps onto two lines and looks less good does not. The page on truncation helps with the list of text that may never be cut.
+1. **Decide what stops a release, and write it down.** For example: a cut in a text that may never be cut, text that was typed into the code, and a sentence in pieces stop it, because people lose words, or a translator cannot change them. A label that wraps onto two lines and looks less good does not. The page on truncation helps with the list of text that may never be cut.
 2. **Try it in the design file first.** This needs no developer. The designer copies the component and pastes these texts into it, one after the other. Both have more than 30 characters, enough for a label of up to 15:
    * `[Šéţţîñĝš one two three four five]` has spaces, so it can wrap, which means that it continues on the next line.
    * `[Šéţţîñĝšéţţîñĝšéţţîñĝšéţţîñĝš]` is one long word, like those in German or Finnish.

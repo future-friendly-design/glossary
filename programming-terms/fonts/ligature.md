@@ -121,7 +121,7 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 * [Font](font.md): the file that holds the shapes. It needs the merged shape and an instruction for when to use it, so a new font can lose a ligature
 * [GSUB](gsub.md): the part of a font that lists which glyphs to swap. If the swap is not listed there, the font is the cause
 * [OpenType](opentype.md): the most widely used format for font files. It has a place for ligatures, and a font has only the ones its maker put in
-* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that makes the swap. If the font has a required ligature and it does not appear, try another tool
+* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that makes the swap. If the font has a required ligature and it does not appear, look for a line of CSS that switches it off, and then try another tool
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. A tool that skips it shows lam and alef as two shapes
 * [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that removes a vowel. Between two consonants of Devanagari it asks software to merge them, so check that it is in the text
 
