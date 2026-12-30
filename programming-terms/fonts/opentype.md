@@ -64,7 +64,7 @@ The word "can" is important. The format can support every character in [Unicode]
 
 People also say "OpenType" when they mean [OpenType features](opentype-features.md).<sup>13</sup> Those are named groups of instructions in the font, such as the one that makes all digits equally wide. Design tools show some of them as settings.
 
-A font is a file, so it does nothing by itself. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), a part of the software, reads the font and follows its instructions.<sup>14</sup> Two more jobs are done by software, and by no font:
+A font is a file, so it does nothing by itself. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), a part of the software, reads the font and follows its instructions.<sup>14</sup> Two more jobs belong to the software:
 
 * **Changing the order of symbols.** In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, one [vowel mark](../../language-terms/writing-systems-and-scripts/matra.md) is stored after its consonant and shown before it. The shaping engine does this, and people who make fonts are told to leave it out.<sup>15</sup>
 * **Working out the direction of a line.** Another part of the software does this. It follows rules that Unicode publishes, for text that runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), and for a line that [mixes two directions](../../language-terms/writing-systems-and-scripts/bidirectional-text.md).<sup>16</sup>
@@ -73,7 +73,7 @@ A font is a file, so it does nothing by itself. A [shaping engine](../text-shapi
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), OpenType is part of the font files that your product loads, and is related to the fonts you choose and to the scripts of your languages. It matters because most fonts are OpenType fonts, and the name does not say what a font can do. So your team has to decide which questions to ask about a font before you choose it. Then people can read their language in the font that your team chose.
 
-Say your product is in English, in Open Sans, and it adds Arabic. Somebody on the team says: "Open Sans is an OpenType font, and OpenType works for Arabic. So Open Sans works for Arabic." The first sentence is true. The second is wrong, because Open Sans has no Arabic letters. The browser would show the Arabic text in another font, a [fallback font](fallback-font.md) that nobody chose. The designer can find out what a font lacks before anybody builds the page, with these questions:
+Say your product is in English, in Open Sans, and it adds Arabic. Somebody on the team says: "Open Sans is an OpenType font, and OpenType works for Arabic. So Open Sans works for Arabic." The first sentence is true. The second is wrong, because Open Sans has no Arabic letters. The browser would usually show the Arabic text in another font, a [fallback font](fallback-font.md) that nobody chose. The designer can find out what a font lacks before anybody builds the page, with these questions:
 
 | Question | Who finds out, and how | Read more |
 | --- | --- | --- |
@@ -88,7 +88,7 @@ Ask all six. A font can have every Arabic letter, for example, and still show th
 
 Then the designer and the developer put the test words into each place that shows your text, such as the design tool, the website and the app. A good font is not enough when the software does not follow its instructions. The page on GSUB shows how to find the cause of a wrong word.
 
-**Do not forget images, PDF files and charts.** Say your product makes a certificate with a person's name on it. A server often draws it, and that computer has its own fonts and its own software. So the developer makes certificates with the test words and a few real names, in the same way as the product does. Somebody who reads the language looks at the finished certificate, and asks: do the letters connect, is every mark in its place, are the words in the right order, and is there an empty box ([tofu](tofu.md)) in place of a letter?
+**Do not forget images, PDF files and charts.** Say your product makes a certificate with a person's name on it. A server often draws it, and that computer has its own fonts and its own software. So the developer makes certificates with the test words and a few real names, in the same way as the product does. Somebody who reads the language looks at the finished certificate, and asks: do the letters connect, is every mark in its place, are the words in the right order, and is there an empty box ([tofu](tofu.md)) in place of a letter? The designer compares the letters with the design, because a server that does not have your font can use another one.
 
 ***
 

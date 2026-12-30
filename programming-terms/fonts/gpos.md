@@ -44,7 +44,7 @@ Without GPOS, the browser had to guess where the [marks](../../language-terms/wr
 
 The name is short for Glyph Positioning. GPOS is one of the parts of a font in the [OpenType](opentype.md) format.
 
-Often, placing is simple: place a glyph, move along by its width, and place the next one.<sup>3</sup> GPOS is for the cases where that is not enough:
+In a horizontal line, placing is often simple: place a glyph, move along by its width, and place the next one.<sup>3</sup> GPOS is for the cases where that is not enough:
 
 | What needs placing | Example | When it goes wrong |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ So test the font before it goes into the text style. These words are a start:
 Then take four steps:
 
 1. **Finish the list.** Somebody who reads the language, such as your translator, adds words. Use whole words, and not only single letters: an Arabic letter has another shape at the start, in the middle and at the end of a word, and a mark needs a place on each shape. Include a mark above, a mark below, and two marks on one letter.
-2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app.
+2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font, and its marks can look right. The page on combining marks says how.
 3. **Look at the words in large type,** such as `4rem` (64 pixels). The designer looks for marks that hang beside their letter, touch it, or touch each other. The exact place can differ from font to font: in Arabic, the mark for "i" can stand below the letter, or above it under a second mark.<sup>14</sup> So the person who reads the language decides whether each word is right. Then look at the real size. If a mark is cut off, the [line height](../../design-terms/typography/line-height.md) may be too small.
 4. **Decide.** The text style gets the font when every word passes. If a word fails, find the cause with the three questions in step 4 of the page on GSUB: is it the same file, is it the font, or is it the software? Use the same weight for the comparison, such as bold beside bold. If it is the font, keep the old font for that language until you find one that passes.
 
