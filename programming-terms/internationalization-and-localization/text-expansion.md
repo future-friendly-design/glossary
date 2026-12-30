@@ -38,7 +38,7 @@ For example, a link that says "FAQ" in English says "Häufig gestellte Fragen" (
 
 <figure><img src="../../.gitbook/assets/text-expansion-three-buttons.png" alt="Four blue buttons. In English, the button says FAQ. In German with the same fixed width, only the start of the label is visible, and it is cut in the middle of a letter. In the third, the button is wide enough for the whole German label. In the fourth, the German label is on two lines and the button is taller."><figcaption><p>One label in English and in German, in Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-Short texts grow the most.<sup>3</sup> These are average lengths for text translated from English into European [languages](../../language-terms/linguistics/language.md). The W3C, a group that makes web standards, quotes them from a guide by IBM:<sup>4</sup>
+Short texts grow the most.<sup>3</sup> These are average lengths for text translated from English into European [languages](../../language-terms/linguistics/language.md). W3C, a group for web standards, quotes them from IBM:<sup>4</sup>
 
 | Characters in the English text | Average length of the translation |
 | --- | --- |
@@ -67,37 +67,36 @@ Text expansion is one of the things [internationalization (i18n)](internationali
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), text expansion is part of content, the words in your product, and is related to the [components](../../design-terms/component.md) that hold them and to the languages you support. It matters because a label that fits its button in English can stick out of the button, or lose its end, in German. So your team has to decide how long a label may get in each component, and what the component does then: wrap or grow. Then people can read the whole label in their own language.
 
-Say your product has a button for "FAQ", and it adds German. The button has a fixed width, for three characters, so the German label is cut off. The team looks at the English screens, so nobody notices.
+Say your product has a button for "FAQ", and it adds German. The button has a fixed width, so the German label is cut off. The team looks at the English screens, and does not notice.
 
-The team can plan for this before there is a translation:
+Before there is a translation, the team takes these steps:
 
-1. **Find a length to draw.** The designer takes the longest English label of each component, and counts its characters with the spaces. The first table says how much longer to draw it: take the higher number in its row. A label of 28 characters becomes about 50. For a label of up to 10 characters, draw at least 25, because very short labels can grow far more than the average: "FAQ" would get 9, and the German label has 23. At this length, the component has to look good. It is not a limit, and a longer label must still be readable.
+1. **Find a length to draw.** The designer takes the longest English label of each component, and counts its characters with the spaces. The first table says how much longer to draw it: take the higher number in its row. A label of 28 characters becomes about 50. Never draw less than 25, because very short labels can grow far more than the average: "FAQ" would get 9, and the German label has 23. At this length, the component has to look good. A longer label must still be readable.
 2. **Choose what the component does, and write it in its specification.** For example:
    * A button or a link grows. When it is as wide as the space around it, its text wraps.
    * A row of buttons continues on a second line.
    * A menu gets as wide as its longest item. When it reaches the edge of the screen, the item wraps.
    * The heading of a table column wraps, and the whole heading row gets taller.
-   * The label of a form field stands above the field, where it has the whole width.
 
-   Cutting the label short is the last choice. The page on [truncation](truncation.md) says which text may be cut.
+   Cutting is the last choice. The page on [truncation](truncation.md) says which text may be cut.
 
 3. **Draw both lengths.** The designer shows the component with the English label, and with a text of the length from step 1. The page on [pseudolocalization](pseudolocalization.md) has texts to copy.
 4. **Build it.** The developer gives the button a minimum height, no fixed width or height, and lets it get as wide as the space around it. For long words, the developer adds the two settings under "In practice".
-5. **Look at the finished screen,** at the width of a small phone. The designer first uses the fake text, and later the real translation, together with somebody who reads the language. The component passes when people can read every label from the first character to the last, unless your specification allows a cut there. Nothing may cover its neighbour.
+5. **Look at the finished screen,** at the width of a small phone. The designer first uses the fake text, and later the real translation, together with somebody who reads the language. The component passes when people can read every label to its end, unless your specification allows a cut there, and nothing covers its neighbour.
 
 Room to grow also helps people who read your product in English. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires, at Level AA, that people can make text twice as large and lose nothing.<sup>11</sup>
 
 ### Common mistake
 
-**Adding the same percentage to every label,** such as 40%. Microsoft suggests this number for making fake test text.<sup>12</sup> It does not measure any language. A short label gets far too little room, and a long paragraph more than it needs. Start from the length of the English text, as in step 1.
+**Adding the same percentage to every label,** such as 40%. Microsoft suggests this number for making fake test text.<sup>12</sup> A short label gets far too little room, and a long paragraph more than it needs. Start as in step 1.
 
 ### In practice
 
-* **Let long words break in the right place.** [CSS](../css.md), the code that styles web pages, has two settings for this. The developer uses both:
+* **Let long words break in the right place.** [CSS](../css.md), the code that styles web pages, has two settings for this, and the developer uses both:
   * `hyphens: auto` breaks a word by the rules of its language, and adds a hyphen. It needs the right [language tag](language-tag.md) on the text, and a browser that has the rules.<sup>13</sup> In our test, Chrome 159 and Firefox 162 did this for German and Finnish, and only Firefox for Hindi.<sup>14</sup>
-  * `overflow-wrap: break-word` is for a word that still does not fit. It can break the word at any point, with no hyphen.<sup>15</sup> It does not work in the column of a table, and the point on tables below says what does.<sup>16</sup>
-* **Do not break Arabic words.** Arabic text wraps between words,<sup>17</sup> and `overflow-wrap` can break a word in the middle.<sup>18</sup> So the developer switches it off for Arabic. For a label with the class name `label`, this is `.label:lang(ar) { overflow-wrap: normal; }`. To test it, the developer puts الاستخدامات ("the uses") into a label that is much too narrow. The word has to stay in one piece and stick out. If it breaks, the language tag is missing, or a stronger rule wins.<sup>19</sup> The real box has to be as wide as its longest word.
-* **When a long word makes a table too wide,** in Arabic or in a language for which the browser adds no hyphens, the developer puts the table in a box of its own that scrolls sideways. WCAG 2.2 allows that for data tables,<sup>20</sup> and each column can then be as wide as its longest word.<sup>21</sup> Or the designer asks the translator for a shorter word.
+  * `overflow-wrap: break-word` is for a word that still does not fit. It can break the word at any point, with no hyphen.<sup>15</sup> In a row made with flexbox, such as an icon and a label, the label needs `min-width: 0` too.<sup>16</sup>
+* **Do not break words in the Arabic script.** Arabic text wraps between words,<sup>17</sup> and `overflow-wrap` can break a word in the middle.<sup>18</sup> So the developer switches it off for all text that runs from right to left, such as Urdu too. For a label with the class name `label`, this is `.label:dir(rtl) { overflow-wrap: normal; }`. To test it, the developer puts الاستخدامات ("the uses") into a label that is much too narrow. The word has to stay in one piece and stick out. If it breaks, the direction is not set, or a stronger rule wins.<sup>19</sup> The real box has to be as wide as its longest word.
+* **When a long word makes a table too wide,** the developer puts the table in a box of its own that scrolls sideways. A column is usually at least as wide as its longest word, also with `break-word`. WCAG 2.2 allows such scrolling for data tables.<sup>20</sup> In our test, all words then stayed whole.<sup>21</sup> Or the designer asks the translator for a shorter word.
 * **Keep words out of pictures,** where a translation has no room.<sup>22</sup> And do not shorten English words to make them fit, because another language may have no short form.<sup>23</sup>
 
 ***
@@ -126,7 +125,7 @@ Room to grow also helps people who read your product in English. The [accessibil
 
 <summary>To break a long word: where may the line end? (2)</summary>
 
-* [CSS](../css.md): the code that styles web pages. `overflow-wrap` can break a word at any point, so switch it off for Arabic, where a break in a word separates letters that connect
+* [CSS](../css.md): the code that styles web pages. `overflow-wrap` can break a word at any point, so switch it off for text from right to left, because a break in an Arabic word separates letters that connect
 * [Language tag](language-tag.md): a short code that says which language a text is in. Without it, the browser does not know how to break a German word, and the word sticks out of its box
 
 </details>
@@ -191,10 +190,10 @@ Room to grow also helps people who read your product in English. The [accessibil
 13. "Browsers will only hyphenate if this attribute is present and the appropriate hyphenation dictionary is available" - hyphens, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/hyphens](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/hyphens)
 14. Our test, on a Mac, December 2026: narrow boxes with Eingabeverarbeitungsfunktionen and Datenschutzerklärung (German), tietosuojakäytäntö and käyttöoikeussopimus (Finnish), and अंतर्राष्ट्रीयकरण (Hindi). Without a language tag, no word was broken
 15. "an otherwise unbreakable string of characters — like a long word or URL — may be broken at any point if there are no otherwise-acceptable break points in the line. No hyphenation character is inserted at the break point" - overflow-wrap, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-wrap](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-wrap)
-16. Our test, December 2026, in Chrome 159 and Firefox 162: in a table heading, a long German word got hyphens, and a long word that the browser has no rules for stuck out with `break-word`. With `overflow-wrap: anywhere` it fitted, but beside a wide column the German heading "Datenschutzerklärung" was broken into six pieces
+16. Our test, December 2026, in Chrome 159 and Firefox 162: a long fake word and a long German word, beside an icon in a button of 200 pixels, stuck out with `break-word` alone, and fitted with `min-width: 0`. `overflow-wrap: anywhere` needs no `min-width`, but in a table it breaks words that have room
 17. "When Arabic text doesn't fit within the available line width, the text is wrapped to the next line between words" - Arabic & Persian Layout Requirements, W3C [https://www.w3.org/TR/alreq/](https://www.w3.org/TR/alreq/). Some other languages in the Arabic script do hyphenate: "Arabic language content doesn't usually permit hyphenation, but Uighur does" - Approaches to line breaking, W3C Internationalization [https://www.w3.org/International/articles/typography/linebreak.en](https://www.w3.org/International/articles/typography/linebreak.en)
 18. Our test, December 2026, with الاستخدامات in a box of 60 pixels. Chrome 159 put the last three characters on the second line, and Firefox 162 the last two
-19. Our test, December 2026, in Chrome 159 and Firefox 162. The word stayed in one piece when the rule stood before or after the rule for `.label`. It broke when the text had no language tag, when a later rule with two classes set `break-word`, and when the rule for Arabic was only `:lang(ar)` and the rule for `.label` came later
+19. Our test, December 2026, in Chrome 159 and Firefox 162, with one word each in Arabic, Urdu, Persian, Uyghur, Central Kurdish, Pashto and Sindhi. All stayed in one piece. With `:lang(ar)` in place of `:dir(rtl)`, only the Arabic word did. A word broke when the text had no `dir`, and when a later rule with two classes set `break-word`. "The :dir() CSS pseudo-class matches elements based on the directionality of the text contained in them" - :dir(), MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:dir](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:dir)
 20. "Examples of content which requires two-dimensional layout are images required for understanding (such as maps and diagrams), video, games, presentations, data tables (not individual cells)" - Success Criterion 1.4.10 Reflow (Level AA), Note 2, WCAG 2.2, W3C [https://www.w3.org/TR/WCAG22/#reflow](https://www.w3.org/TR/WCAG22/#reflow)
 21. Our test, December 2026, in Chrome 159 and Firefox 162: a table with four Arabic headings in a box of 288 pixels with `overflow-x: auto`. No word was broken or cut, and only the box scrolled
 22. "Be especially careful about fitting text snugly into graphic designs" - Text size in translation, W3C Internationalization [https://www.w3.org/International/articles/article-text-size](https://www.w3.org/International/articles/article-text-size)

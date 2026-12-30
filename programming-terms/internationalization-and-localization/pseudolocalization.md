@@ -81,7 +81,7 @@ Say your team has built the card from the picture, and German comes next year. I
 The team takes these steps:
 
 1. **Decide what stops a release, and write it down.** For example: a cut in a text that may never be cut, plain text, and a sentence in pieces stop it, because people lose words, or a translator cannot change them. A label that wraps onto two lines and looks less good does not. The page on truncation helps with the list of text that may never be cut.
-2. **Try it in the design file first.** This needs no developer. The designer copies the component and pastes these texts into it, one after the other. Both have more than 25 characters, enough for a label of up to 10:
+2. **Try it in the design file first.** This needs no developer. The designer copies the component and pastes these texts into it, one after the other. Both have more than 25 characters, enough for a label of up to 12:
    * `[Šéţţîñĝš one two three four]` has spaces, so it can wrap, which means that it continues on the next line.
    * `[Šéţţîñĝšéţţîñĝšéţţîñĝšéţţîñĝš]` is one long word, like those in German or Finnish.
 
@@ -95,7 +95,7 @@ A long fake word may break onto the next line without a hyphen. That is right to
 
 ### Common mistake
 
-**Testing short labels with 40% more text.** Microsoft suggests this number for English text. The same page says that a real translation can be "200% or even 400% longer", which is 3 or 5 times as long.<sup>13</sup> So "Save" can pass this test, and its translation can still be cut. Use the rule from text expansion: at least 25 characters for a label of up to 10.
+**Testing short labels with 40% more text.** Microsoft suggests this number for English text. The same page says that a real translation can be "200% or even 400% longer", which is 3 or 5 times as long.<sup>13</sup> So "Save" can pass this test, and its translation can still be cut. Use the rule from text expansion: never less than 25 characters.
 
 ### In practice
 
