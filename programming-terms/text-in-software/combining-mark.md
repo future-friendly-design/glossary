@@ -50,7 +50,7 @@ A combining mark is not meant to stand on its own. The character that it attache
 | --- | --- | --- | --- |
 | Nonspacing mark | Above, below or through the base<sup>3</sup> | No | The tilde of ñ, when it is stored separately |
 | [Spacing combining mark](spacing-combining-mark.md) | Often beside the base | Yes | The vowel mark of का, used in Hindi |
-| [Enclosing mark](enclosing-mark.md) | Around the base | No | The box of 1️⃣ |
+| [Enclosing mark](enclosing-mark.md) | Around the base | No, but its shape can need room | The box of 1️⃣ |
 
 "Combining mark" says how text is stored. What a reader sees is an accent or another [mark](../../language-terms/writing-systems-and-scripts/mark.md), and nobody can see on the screen how it is stored. Many accented letters can be stored in two ways: as a base and a combining mark, or as one [precomposed character](precomposed-character.md).<sup>4</sup> [Normalization](normalization.md) rewrites both in the same way, so that they match.<sup>5</sup> Other letters have no single character. One is the Yoruba letter ẹ́, which has a dot below, and above it an accent for the tone. At least one of these two marks is stored as a combining mark.<sup>6</sup>
 
@@ -64,9 +64,9 @@ Say your product adds Yoruba. Somebody who reads Yoruba lists the letters to tes
 | --- | --- | --- |
 | [Noto Sans](../fonts/noto-fonts.md) | The letter ẹ and the combining accent | The accent stands above the letter |
 | Rockwell | The letter ẹ and the combining accent | The accent stands too far to the right, beside the letter |
-| Superclarendon | The letter ẹ, and no combining accent | The whole letter in another font, called a [fallback font](../fonts/fallback-font.md)<sup>7</sup> |
+| Superclarendon | The letter ẹ, and no combining accent | The whole letter in another font, called a [fallback font](../fonts/fallback-font.md).<sup>7</sup> Firefox 162 can take only the accent from it<sup>8</sup> |
 
-So a list of the characters in a font is not enough: Rockwell has every character, and the letter still looks wrong. The designer chooses a font that passes, such as Noto Sans. If the team wants to keep Superclarendon, the designer chooses a fallback font that passes the same test and looks right beside it, and a developer adds that font to the list of fonts in the code.
+So a list of the characters in a font is not enough: Rockwell has every character, and the letter still looks wrong. The designer chooses a font that passes, such as Noto Sans. If the team wants to keep Superclarendon for English, a developer gives Yoruba text a list of fonts of its own (`:lang(yo)` in the code), with a font that passes first. It is not enough to add that font after Superclarendon. In our test with Georgia as the second font, Firefox kept the ẹ of Superclarendon, and the accent from Georgia stood far to the right.<sup>9</sup> A name in English text is often not marked as Yoruba, so use a font that passes in every place that shows names, one of the choices on the page about [font coverage](../fonts/font-coverage.md).
 
 Then the designer checks the line height with ẹ́, because it has one mark above and one below. A button that was made for English may have to grow. At the end, somebody who reads Yoruba looks at whole words on the finished screen, and says whether each mark is where it belongs.
 
@@ -84,11 +84,12 @@ Then the designer checks the line height with ẹ́, because it has one mark abo
 
 <details>
 
-<summary>To add a language: can the font draw the letter with its marks? (5)</summary>
+<summary>To add a language: can the font draw the letter with its marks? (6)</summary>
 
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep the list of letters that you test a font with there. Somebody who reads each language makes it, and your team uses it again for the next font
-* [Fallback font](../fonts/fallback-font.md): the font software uses when yours has no shape for a character. It can take over the letter together with its mark, so one letter in a word can look different from the rest
+* [Fallback font](../fonts/fallback-font.md): the font software uses when yours has no shape for a character. It can take over the letter together with its mark, or only the mark, which can then stand in the wrong place. So for a language with such letters, put a font that passes your test first
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Test it with whole words, because it can have a letter and its mark, and still put the mark in the wrong place
+* [Font coverage](../fonts/font-coverage.md): the set of characters that a font has glyphs for. That page has three choices for names. Its third one, a second font after the main font, can break a letter such as ẹ́ in Firefox, so test that one first
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A letter with a mark above and one below needs room on both sides, so test with real words in the new language
 * [Noto fonts](../fonts/noto-fonts.md): a free collection that aims to have a font for every script. Noto Sans passed our test with ẹ́, and each letter of your own languages still needs a test
 
@@ -143,3 +144,5 @@ Then the designer checks the line height with ẹ́, because it has one mark abo
 5. "A process of removing alternate representations of equivalent sequences from textual data, to convert the data into a form that can be binary-compared for equivalence" - Unicode Glossary: Normalization [https://www.unicode.org/glossary/#normalization](https://www.unicode.org/glossary/#normalization)
 6. "{ẹ́}", in the list of characters commonly used to write Yoruba (`exemplarCharacters`), where the braces hold a letter that is stored as more than one character - Unicode CLDR, release 49.1, language data for Yoruba [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml)
 7. "If all characters in the sequence b + c1 + c2 … are completely supported by the font, select this font for the sequence" - CSS Fonts Module Level 4, W3C, section 5.3 [https://www.w3.org/TR/css-fonts-4/#cluster-matching](https://www.w3.org/TR/css-fonts-4/#cluster-matching)
+8. Our own test, December 2026, in Firefox 162 on a Mac, with Superclarendon first in the list and another font after it
+9. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with Superclarendon and each of six fonts that place the accent well alone: Georgia, Arial, Noto Sans, Open Sans, Times New Roman and Baskerville. With that font first, ẹ́ was right in both browsers with all six
