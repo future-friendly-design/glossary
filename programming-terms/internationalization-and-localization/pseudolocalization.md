@@ -52,16 +52,16 @@ Software makes the fake text, and not a translator. "Settings" became "\[Šéţ�
 | Extra words | Where a longer translation would not fit<sup>4</sup> |
 | A bracket at each end | Where the text was cut, because a bracket is missing<sup>5</sup> |
 
-So a person can read the screen like a checklist:
+This gives a checklist:
 
 | What you see | What it means | Who repairs it |
 | --- | --- | --- |
-| Plain text, like "Save" in the picture | Somebody typed the text into the code, and no translator will get it<sup>6</sup> | The developer |
+| Plain text, like "Save" in the picture | Often, somebody typed the text into the code, and no translator will get it<sup>6</sup> | The developer |
 | No closing bracket, like the title | The text was cut, which is called [truncation](truncation.md) | The designer decides what the component does, and the developer builds it |
 | One sentence in two pairs of brackets, like the message | The sentence was put together from pieces. A translator cannot change their order, and another [language](../../language-terms/linguistics/language.md) may need another one<sup>7</sup> | The developer and the writer make it one message |
 | Text that covers its neighbour or leaves its box | There is no room for [text expansion](text-expansion.md), the growth of translated text<sup>8</sup> | The designer and the developer |
 
-Not every sign is a mistake. A brand name, or a name that a person typed, stays plain. Two separate labels beside each other have a pair each.
+Not every sign is a mistake. Brand names and names that people typed stay plain. Dates and prices, which software writes, can too. Two separate labels beside each other have a pair each.
 
 The test does not replace a test of the real translation.<sup>9</sup> It cannot show these things:
 

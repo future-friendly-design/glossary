@@ -69,7 +69,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format()
    ```
 
-   A name and a date in the language: the browser has both. A code, or a name or a date in the language of your browser: that part is missing. In Firefox set to English, `crk` gave "Plains Cree" and an English date.
+   Both have to be in the language. If one is not, check the code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree" and an English date.
 
 3. **Take the name from the community,** and not from the browser. Ask how they write the name of their language ([autonym](../../language-terms/linguistics/autonym.md)). The developer saves it with the translations of your product.
 4. **Choose the date together with the community:**
