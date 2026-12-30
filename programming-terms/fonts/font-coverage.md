@@ -128,7 +128,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>To choose the words you test: what is easy to miss? (6)</summary>
+<summary>To choose the words you test: what is easy to miss? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font can cover every letter and still not connect them, so test a word and not single letters
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that combine, with no vowel between them. Test a word that has one, because a font can cover each consonant and not have the instruction to combine them
@@ -136,6 +136,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 * [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): a font can list the Georgian capitals and draw them as small letters, so compare the two and do not trust the list
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Test a whole word, because single letters do not show whether they connect
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. Test a name such as Nguyễn, because a font made for English may not have the ễ
+* [Plane / Basic Multilingual Plane](../text-in-software/plane-bmp.md): one part of the range of Unicode's numbers. A font for Chinese can have the common characters and lack 𨋢, a word that people in Hong Kong use, because its number is outside the first part. That page compares three fonts for it
 
 </details>
 
@@ -169,7 +170,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>Backlinks: 62 pages that link to Font coverage</summary>
+<summary>Backlinks: 63 pages that link to Font coverage</summary>
 
 **Font terms (12):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
 
@@ -183,7 +184,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 **Text shaping & layout terms (3):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (2):** [Character encoding](../text-in-software/character-encoding.md) · [Combining mark](../text-in-software/combining-mark.md)
+**Text encoding & character terms (3):** [Character encoding](../text-in-software/character-encoding.md) · [Combining mark](../text-in-software/combining-mark.md) · [Plane / Basic Multilingual Plane](../text-in-software/plane-bmp.md)
 
 </details>
 

@@ -159,9 +159,9 @@ Taking the `length` that a programming language gives for the number of characte
 
 <details>
 
-<summary>Backlinks: 20 pages that link to Grapheme cluster</summary>
+<summary>Backlinks: 21 pages that link to Grapheme cluster</summary>
 
-**Text encoding & character terms (15):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Normalization](normalization.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md)
+**Text encoding & character terms (16):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Code unit](code-unit.md) · [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Normalization](normalization.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Spacing combining mark](spacing-combining-mark.md) · [Surrogate pair](surrogate-pair.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md) · [UTF-8](utf-8.md)
 
 **Writing systems & script terms (1):** [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md)
 

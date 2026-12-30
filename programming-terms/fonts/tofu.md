@@ -53,7 +53,7 @@ The box is put there on purpose. A font keeps one special glyph to show when a c
 | What you see | Where it comes from |
 | --- | --- |
 | An empty box, or a box with a question mark or an X inside | The `.notdef` of a font. The guide for font makers recommends these shapes<sup>7</sup> |
-| A box with small digits and letters inside | Some software shows the number of the character.<sup>8</sup> Firefox did this in our test<sup>9</sup> |
+| A box with small digits and letters inside | Some software shows the number of the character that no font has.<sup>8</sup> Firefox did this in our test. Only a box with four digits from D800 to DFFF means something else: half of a character that code cut in two (a [surrogate pair](../text-in-software/surrogate-pair.md)). No font repairs that<sup>9</sup> |
 | An empty space | Some fonts have nothing drawn in their `.notdef`. Chrome can then show only a gap, as it did in our test,<sup>10</sup> and a reader may not know that something is missing<sup>11</sup> |
 
 Tofu is often confused with another failure:
@@ -95,7 +95,7 @@ When your team looks for boxes:
 
 <details>
 
-<summary>To find out what went wrong: is it the font or the text? (8)</summary>
+<summary>To find out what went wrong: is it the font or the text? (7)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Each box stands for one that was stored correctly, so nobody has to type it again
 * [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong characters, such as `Ã©` for `é`, point to this, and empty boxes point to a font
@@ -104,7 +104,15 @@ When your team looks for boxes:
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the font you want to add, before you ship it
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. If the text used to be right, the cut may have removed its shapes. It can remove the drawing of the box too, and then people may see only a gap
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks glyphs and places them. It cannot add a missing glyph, so look at the font first when you see a box
-* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also names the script of most characters, so a developer can look up what the boxes hide
+
+</details>
+
+<details>
+
+<summary>To read a box with a number inside: what does the number say? (2)</summary>
+
+* [Surrogate pair](../text-in-software/surrogate-pair.md): two halves that hold one character. Firefox shows half of one as a box, with a number from D800 to DFFF. Then ask a developer where the text is cut, and do not look for a font
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. With any other number, a developer can look up the character and its script there, and then find a font for it
 
 </details>
 
@@ -125,13 +133,13 @@ When your team looks for boxes:
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Tofu</summary>
+<summary>Backlinks: 15 pages that link to Tofu</summary>
 
 **Font terms (6):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md)
 
 **Language & linguistic terms (3):** [Autonym](../../language-terms/linguistics/autonym.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Glottolog](../../language-terms/linguistics/glottolog.md)
 
-**Text encoding & character terms (4):** [Character encoding](../text-in-software/character-encoding.md) · [Enclosing mark](../text-in-software/enclosing-mark.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md)
+**Text encoding & character terms (5):** [Character encoding](../text-in-software/character-encoding.md) · [Code unit](../text-in-software/code-unit.md) · [Enclosing mark](../text-in-software/enclosing-mark.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 
@@ -152,7 +160,7 @@ When your team looks for boxes:
 6. "If a particular character cannot be displayed using any font, the user agent should indicate by some means that a character is not being displayed" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/#font-style-matching](https://www.w3.org/TR/css-fonts-3/#font-style-matching)
 7. "It is recommended that the shape of the .notdef glyph be either an empty rectangle, a rectangle with a question mark inside of it, or a rectangle with an “X”" - OpenType font recommendations, Glyph 0: the .notdef glyph (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph](https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph)
 8. "any unrenderable character can only be indicated by some placeholder, such as displaying the hexadecimal value of the code point" - The Unicode Standard, Version 18.0, section 5.3 Unknown and Missing Characters [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
-9. Our own test, December 2026: characters of the Tolong Siki script, for which our Mac has no font, in Firefox 162. Each one appeared as a box with its number inside, such as 011DB0, in all 32 fonts that we tried
+9. Our own test, December 2026: characters of the Tolong Siki script, for which our Mac has no font, in Firefox 162. Each one appeared as a box with its number inside, such as 011DB0, in all 32 fonts that we tried. In another test, code put the two halves of 👍 in boxes of their own, and Firefox showed D83D and DC4D
 10. Our own test, December 2026: the same characters in Chrome 159 on a Mac. With the full files of Open Sans, Pacifico and Vazirmatn, whose `.notdef` has no drawing, only an empty space appeared. With the full files of 28 other fonts, a box or another shape appeared. With Open Sans loaded from the Google Fonts CSS address, a box from another font appeared
 11. "This glyph should not be left without an outline as the user will only see what looks like a space if a glyph is missing and not be aware of the active font’s limitation" - OpenType font recommendations, Glyph 0: the .notdef glyph (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph](https://learn.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph)
 12. "Garbled or incorrectly rendered or processed characters, generally caused by using the wrong character encoding to interpret the bytes in a string or file" - Internationalization Glossary, W3C Group Note: Mojibake [https://www.w3.org/TR/i18n-glossary/#dfn-mojibake](https://www.w3.org/TR/i18n-glossary/#dfn-mojibake)

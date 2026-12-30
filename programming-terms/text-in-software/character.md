@@ -60,7 +60,7 @@ Say somebody types the name दीपिका (Deepika) into a text field with 
 
 If the specification of the text field says "count grapheme clusters", a developer builds the counter that way once. Then every form that uses the component shows 3 for this name. Test the counter with names whose accents or vowel marks are characters of their own, such as दीपिका. A Hindi name such as नमन has none, so both ways of counting give 3, and the test shows nothing.
 
-Other limits can still stop a name. On a web page, a text field can have one of its own, called `maxlength`. It counts the stored pieces of the text, and this name has 6. So in our test, a `maxlength` of 3 cut दीपिका to दीप.<sup>6</sup> A database, the place where a product keeps its saved data, can have one too. Ask a developer to find both limits, and to raise them until the longest names you test with are saved whole, in each language you support. A longer name is always possible, so the form also needs a message that says a text is too long.
+Other limits can still stop a name. On a web page, a text field can have one of its own, called `maxlength`. It counts the stored pieces of the text, and this name has 6. So in our test, a `maxlength` of 3 cut दीपिका to दीप.<sup>6</sup> A database, the place where a product keeps its saved data, can have one too. Ask a developer to take the `maxlength` away, and to raise the limit of the database until the longest names you test with are saved whole, in each language you support. A longer name is always possible, so the form also needs a message that says a text is too long.
 
 ***
 
