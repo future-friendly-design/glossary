@@ -22,7 +22,7 @@ related:
   - matra
 child_of: text-shaping
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,44 +42,65 @@ Complex text layout is a name for text shaping in the scripts where shaping has 
 
 It is not a separate step from [text shaping](text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes.
 
-It is often shortened to CTL. A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and rules used to write one or more [languages](../../language-terms/linguistics/language.md), and the scripts that need this extra work are often called complex scripts. [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) are three of them.<sup>3</sup>
+The name "complex text layout" is often shortened to CTL. A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). The scripts that need the most shaping are often called complex scripts. [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) are three of them.<sup>3</sup>
+
+Text shaping is the job, in every script. Complex text layout is a name for the same job in some scripts, and in some tools it is also the name of a setting. There it often stands beside the setting for the [direction](../../language-terms/writing-systems-and-scripts/text-direction.md) of the text, so this page shows how to set that too.
+
+These are four things that can happen in such a script. This glossary does not cover every script or every behaviour. Select a linked term to read more:
+
+| What happens | Example | Glossary term |
+| --- | --- | --- |
+| Letters connect | The Arabic letters ك, ت and ب appear as كتب<sup>4</sup> | [Joining](../../language-terms/writing-systems-and-scripts/joining.md) |
+| Two letters become one shape | The Arabic letters ل and ا appear as لا<sup>5</sup> | [Ligature](../fonts/ligature.md) |
+| Consonants merge | The Devanagari consonants क and ष, with no vowel between them, appear as क्ष<sup>6</sup> | [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) |
+| A [mark](../../language-terms/writing-systems-and-scripts/mark.md) appears before the consonant it is stored after | The vowel mark in the Devanagari कि<sup>7</sup> | [Reordering](reordering.md) |
+
+"Complex" is about the work for the software. It says nothing about how hard a script is to read or to write. The word compares these scripts with the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), above all with English.<sup>8</sup> English text is shaped too, and usually needs less work.
+
+The name does not mean the same everywhere:
+
+* **In LibreOffice,** a free office suite, it is a setting. It is for Hindi, Thai, [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) and Arabic, and it also covers writing from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md).<sup>9</sup>
+* **In Microsoft's guides for font makers,** a script is complex when its symbols change their order, or change their shape because of their neighbours.<sup>10</sup> Another page by Microsoft, for developers, names direction too<sup>11</sup>
+
+So when a seller says "we support complex scripts", ask which ones, and whether they mean the direction too. A good answer names your scripts, and shows you a finished file in each one.
 
 ### Why it matters in design systems
 
-Type an English word and each letter appears as you press its key. The first letter sits at the left, the next one to its right, and no letter has to change because of the one beside it. The letters can appear in the same order they are stored.<sup>4</sup>
+If we zoom out to look at a [design system](../../design-terms/design-system.md), complex text layout is part of the settings of the tools that show your text, and is related to the scripts of your languages and to their text direction. It matters because some tools need a setting, or another version, before they are ready for these scripts. A team that works in English never sees that something is missing. So your team has to decide which settings each tool needs before text in such a script goes into it. Then people get a brochure, a slide or a form that they can read.
 
-Many scripts do not work this way, because what appears on screen depends on the neighbours. This glossary does not cover every script or every behaviour, so here are four to start with. Select a linked term to go to its glossary page.
+Say your team makes a brochure in Adobe InDesign, and it needs an Arabic version. The designer pastes the Arabic text, and looks for the button that makes a paragraph run from right to left. It is not there. Adobe's help page says why: this needs the Middle Eastern or North African version of InDesign.<sup>12</sup> So the designer installs that version first, and only then pastes the text.
 
-| What happens                                                                                                    | Example                                                                                  | Glossary term                                                            |
-| --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| Letters take a joined form                                                                                      | The Arabic letters kāf ك, tāʾ ت and bāʾ ب appear as كتب in a word<sup>5</sup>            | [Joining](../../language-terms/writing-systems-and-scripts/joining.md)   |
-| Two letters become one shape                                                                                    | The Arabic letters lam (ل) and alef (ا) appear as لا when written together<sup>6</sup>   | [Ligature](../fonts/ligature.md)                                         |
-| Consonants merge                                                                                                | The Devanagari consonants क and ष, with no vowel between them, appear as क्ष<sup>7</sup> | [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) |
-| A [mark](../../language-terms/writing-systems-and-scripts/mark.md) stored after its consonant appears before it | In the Devanagari कि, the vowel mark is stored after क and shown to its left<sup>8</sup> | [Reordering](reordering.md)                                              |
+This is what the makers' own pages say about writing from right to left. We read them on 30 December 2026. We tested only the setting for a web page, in a browser:
 
-Displaying text like this takes two things working together. The [font](../fonts/font.md) is a file of shapes, and each shape is called a [glyph](../fonts/glyph.md). The font has to contain the extra glyphs, and instructions for when to use them. The software has to contain a [shaping engine](shaping-engine.md), the part that reads those instructions and applies the rules of the script.<sup>9</sup> So when a team adds a language such as Arabic or Hindi, choosing the font is only half of the work. Each tool that shows the text has to be tested too.
+| Tool | What to set |
+| --- | --- |
+| Figma | Usually nothing: it finds the direction by itself. To change it, select the text, and open the main menu, Text, Text direction<sup>13</sup> |
+| A web page | The developer writes `dir="rtl"` in the code of the page<sup>14</sup> |
+| Adobe InDesign | The Middle Eastern or North African version. Then open the Paragraph panel, and select the icon Right-to-Left Paragraph Direction |
+| Microsoft 365, such as Word and PowerPoint, on Windows | Add a right-to-left language to the settings first. Then a button for the direction appears on the Home tab, under Paragraph.<sup>15</sup> On a Mac, look in the Format menu: Apple says that some apps have a command for the writing direction there, and some do not<sup>16</sup> |
+| Apple Keynote | Add a right-to-left language to the languages of your Mac first. Then a button for the direction appears under Text, Alignment<sup>17</sup> |
+| LibreOffice | Switch on complex text layout, in the settings for languages. Then press Ctrl+Shift+D, or Command+Shift+D on a Mac, to write from right to left.<sup>18</sup> These scripts have a font setting of their own, so set a font for Arabic there too<sup>19</sup> |
+| Adobe Acrobat, for forms and notes in a PDF | Works with Arabic and Hebrew on Windows. Switch on the right-to-left language options<sup>20</sup> |
 
-The word "complex" describes the work the software has to do, and says nothing about how hard a script is to read or to write. The comparison behind the word is with English written in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), which one widely used code library, [ICU](../internationalization-and-localization/icu.md), describes as the least complex script to display.<sup>10</sup>
+**Is your tool not here,** such as a video editor? Search its help pages for "right-to-left". If you find nothing, ask the seller. The page on text shaping says what you can do when a video tool cannot show Arabic.
 
-"Not complex" does not mean "no work", either. English text is shaped too. Some pairs of letters are moved closer together, which is called [kerning](../../design-terms/typography/kerning.md), and where a Latin letter carries an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), the accent has to be placed on it.<sup>11</sup>
+Then the team takes three steps:
 
-You will meet more than one name for this idea:
+1. **Write the settings beside each tool,** in the guidelines of the design system. The person who uses the tool most does this. Say who has to install or switch on what.
+2. **Test the direction with a mixed line.** Paste `سلام Figma 2026!` into the tool, and set the direction to right to left. Then compare it with this picture:<sup>21</sup>
 
-* **Complex Text Layout (CTL)** is the name used in LibreOffice, a free office suite, where it is a setting you switch on for certain languages.<sup>12</sup>
-* **Complex text** and **complex scripts** are the words used in ICU's documentation for its layout engine, which has since been removed.<sup>13</sup>
-* **Complex script** is the term in Microsoft's guidance for font makers, which calls every other script a standard script.<sup>14</sup>
+<figure><img src="../../.gitbook/assets/complex-text-layout-mixed-line.png" alt="The same line in two text boxes. Correct, right to left: the Arabic word stands at the right edge, then Figma 2026 to its left, and the exclamation mark at the left end. Wrong, left to right: the Arabic word stands at the left edge, and the exclamation mark at the right end."><figcaption><p>The line <code>سلام Figma 2026!</code> ("Peace, Figma 2026!") on a web page, with the direction set and not set. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-The lists behind these names do not match exactly. LibreOffice counts writing from right to left as one reason to call a language CTL.<sup>15</sup> So in LibreOffice the name also covers direction, which is a separate job from shaping. Microsoft's test is narrower: a script is complex if it needs reordering or contextual analysis, which means working out a shape from its neighbours.<sup>16</sup>
+Look at the order, and not only at the edge: a line can stand at the right edge and still run from left to right. If the order is the one in the right box, the direction is not set. In step 2 above, the line has that order too, because this page is in English. If you see a third order, the tool has another problem: show it to the seller.
+3. **Test the shapes too.** The page on [shaping engines](shaping-engine.md) has seven words, with a picture. Ask somebody who reads the language to look at both results.
 
 ### Common mistake
 
-Treating right-to-left as the test. A team builds "RTL support", sees Arabic start from the right edge, and counts the script as done. But direction and shaping are two separate jobs, and a shaping engine such as HarfBuzz does not sort out mixed-direction text at all.<sup>17</sup> So Arabic can run the correct way and still come out as separate letters. It fails the other way round too: Devanagari is written from [left to right](../../language-terms/writing-systems-and-scripts/left-to-right.md), like English, and still needs this work.<sup>18</sup> Check the direction and the shaping as two separate things. This glossary covers direction on its own pages: [text direction](../../language-terms/writing-systems-and-scripts/text-direction.md), [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) and [bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md).
+**Treating right-to-left as the test.** A team builds "RTL support", sees Arabic start from the right edge, and counts the script as done. But direction and shaping are two separate jobs, and a shaping engine such as HarfBuzz does not sort out mixed-direction text at all.<sup>22</sup> So Arabic can start on the correct side and still come out as separate letters. The opposite mistake is to skip the test for a script that runs from [left to right](../../language-terms/writing-systems-and-scripts/left-to-right.md). Devanagari runs like English, and still needs this work.<sup>23</sup> Lines that mix two directions are called [bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md), and have a page of their own.
 
 ### In practice
 
-* **Test one real word for each behaviour.** The table above is a test plan. Pick a word that joins, a word with a required ligature, a word with a conjunct and a word with a reordered mark, and put them into every tool your text passes through: the design tool, the browser, and anything that produces a PDF or an image. If you do not read the script, ask someone who does, because broken text can look fine to a person who cannot read it.
-* **Keep letter spacing at zero for scripts that join.** Extra space can pull joined symbols apart, depending on the tool, and readers of the Arabic script expect connected letters to stay connected.<sup>19</sup> If your [design system](../../design-terms/design-system.md) has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), give them the value zero for these scripts. Do not space out ordinary words in Devanagari either, because added space can break the bar along the top of a word.<sup>20</sup>
-* **Look for more than one font setting in office tools.** LibreOffice keeps one font setting for text in the Latin script, one for Chinese, Japanese and Korean, and one for complex text layout.<sup>21</sup> When you build templates, set your [brand](../../design-terms/design-tokens/brand.md) font in the first, and in the last a font that covers the script with complex text layout that you need, such as Arabic.
+* **Keep letter spacing at zero for scripts that connect.** Extra space can pull connected letters apart, depending on the tool.<sup>24</sup> If your design system has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), named design decisions, give them the value zero in the [theme](../../design-terms/theme.md) for these languages. A theme is the styling for one context. Do the same for Devanagari, because the space can break the bar along the top of a word.<sup>25</sup> The page on letter spacing has one exception, for decorative banners.
 
 ***
 
@@ -96,10 +117,11 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 
 <details>
 
-<summary>To plan for a script: does it need this work? (7)</summary>
+<summary>To plan for a script: does it need this work? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): yes. Letters connect and change shape, and the text also runs from right to left, so test two things
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): yes, although it runs from left to right like English
+* [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): yes, when it is written with its vowel marks. Its letters do not connect. LibreOffice also counts it because it runs from right to left
 * [Language](../../language-terms/linguistics/language.md): check the script that each of your languages is written in, because the script decides how much of this work there is
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): no. "Complex" means complex beside English in this script, and Latin text still goes through shaping
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. "Complex" is about the work for software, and not about how hard the script is to read
@@ -113,7 +135,7 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 <summary>To write a test plan: which words do you try? (5)</summary>
 
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that merge. Try a word that has one, in every tool
-* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. Try a word whose letters all have to connect, such as كتب in Arabic
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. Try more than one word, such as سلام and العَرَبِيَّة in Arabic, because one easy word can hide a gap
 * [Ligature](../fonts/ligature.md): one shape that stands for two or more characters. Try a word with a required one, such as lam and alef in Arabic
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Try a word with marks, and look at where each one sits
 * [Reordering](reordering.md): showing symbols in a different order from the stored one. Try a word with a vowel mark that has to appear before its consonant
@@ -134,12 +156,13 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 
 <details>
 
-<summary>To set up a design system for these scripts: what do you set, and what do you test? (4)</summary>
+<summary>To set up a design system for these scripts: what do you set, and what do you test? (5)</summary>
 
 * [Brand](../../design-terms/design-tokens/brand.md): in LibreOffice, the brand's font goes in the font setting for Latin text. It may not cover these scripts, so choose a font that does in the setting for complex text layout
 * [Design system](../../design-terms/design-system.md): list the tools your team uses, and test each script in every one
 * [Design token](../../design-terms/design-token.md): a design decision with a name. In a theme for Arabic, a token for letter spacing can have the value zero
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): the space between all the characters. Keep it at zero for scripts that connect, because it can pull connected letters apart
+* [Theme](../../design-terms/theme.md): the styling for one context, such as a language. In a theme for Arabic, the letter spacing can be zero
 
 </details>
 
@@ -185,21 +208,25 @@ Treating right-to-left as the test. A team builds "RTL support", sees Arabic sta
 1. "for other scripts (often unceremoniously called complex scripts), any combination of several shaping operations may be required, and the rules for how and when they are applied vary from script to script" - Shaping concepts, HarfBuzz Manual [https://harfbuzz.github.io/shaping-concepts.html](https://harfbuzz.github.io/shaping-concepts.html)
 2. "In this document, "standard" refers to any non-complex script, that is, any script that does not require re-ordering or contextual analysis" - Developing OpenType Fonts for Standard Scripts (Microsoft), Introduction [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
 3. "Examples of complex scripts are the Indic scripts (for example, Devanagari, Tamil, Telugu, and Gujarati), Thai, and Arabic" - Layout Engine, ICU Documentation [https://unicode-org.github.io/icu/userguide/layoutengine/](https://unicode-org.github.io/icu/userguide/layoutengine/)
-4. "Using the Latin script, characters can be displayed from left to right in the order that they are stored in memory" - Layout Engine, ICU Documentation [https://unicode-org.github.io/icu/userguide/layoutengine/](https://unicode-org.github.io/icu/userguide/layoutengine/)
-5. "To decide, you need to analyze the whole string and determine the appropriate glyph for each character based on its position" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-6. "When supported by the style of the font, lam-alef ligatures are considered obligatory" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
-7. "a fully ligated conjunct K.SSA, in which the components are no longer distinct" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
-8. "Because Devanagari and other Indic scripts have some dependent vowels that must be depicted to the left side of their consonant letter, the software that renders the Indic scripts must be able to reorder elements in mapping from the logical (character) store to the presentational (glyph) rendering" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
-9. "HarfBuzz and other shaping engines implement these rules" - Shaping concepts, HarfBuzz Manual [https://harfbuzz.github.io/shaping-concepts.html](https://harfbuzz.github.io/shaping-concepts.html)
-10. "The Latin script, which is the most commonly used script among software developers, is also the least complex script to display especially when it is used to write English" - Layout Engine, ICU Documentation [https://unicode-org.github.io/icu/userguide/layoutengine/](https://unicode-org.github.io/icu/userguide/layoutengine/)
-11. "Apply feature 'kern' to provide pair kerning between base glyphs requiring adjustment for better typographical quality" and "Apply feature 'mark' to position diacritic glyphs to the base glyph" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
-12. "Currently, LibreOffice supports Hindi, Thai, Hebrew, and Arabic as CTL languages" and "Enable CTL support using" - General Glossary: Complex Text Layout (CTL), LibreOffice Help [https://help.libreoffice.org/latest/en-US/text/shared/00/00000005.html](https://help.libreoffice.org/latest/en-US/text/shared/00/00000005.html)
-13. "We refer to these scripts as “complex scripts” and to text written in these scripts as “complex text.”" and "The ICU Line LayoutEngine has been removed in ICU 58" - Layout Engine, ICU Documentation [https://unicode-org.github.io/icu/userguide/layoutengine/](https://unicode-org.github.io/icu/userguide/layoutengine/)
-14. "In this document, "standard" refers to any non-complex script, that is, any script that does not require re-ordering or contextual analysis" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
-15. "Languages with complex text layout may have some or all of the following features", one of which is "The text direction is from right to left" - General Glossary: Complex Text Layout (CTL), LibreOffice Help [https://help.libreoffice.org/latest/en-US/text/shared/00/00000005.html](https://help.libreoffice.org/latest/en-US/text/shared/00/00000005.html)
-16. "Standard Script - Any non-complex script; any script that does not require re-ordering or contextual analysis in the shaping process" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
-17. "HarfBuzz won't help you with bidirectionality" - What HarfBuzz doesn't do, HarfBuzz Manual [https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html](https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html)
-18. Of the scripts of South Asia: "With minor historical exceptions, they are written from left to right" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
-19. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
-20. "The top bar is broken in letter spacing and the space letter is added between orthographic syllable" - Indic Layout Requirements, W3C Working Draft, 6. Letter Spacing [https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing](https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing)
-21. "you can change the formatting for the following font types", which are "Western text font - Latin character sets", "Asian text font - Chinese, Japanese, or Korean character sets" and "Complex text layout font - right-to-left text direction" - Font, LibreOffice Help [https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html](https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html)
+4. "The Arabic script is cursive, even in its printed form (see Figure 9-1). As a result, the same letter may be written in different forms depending on how it joins with its neighbors" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
+5. "When supported by the style of the font, lam-alef ligatures are considered obligatory" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
+6. "a fully ligated conjunct K.SSA, in which the components are no longer distinct" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
+7. "Because Devanagari and other Indic scripts have some dependent vowels that must be depicted to the left side of their consonant letter, the software that renders the Indic scripts must be able to reorder elements in mapping from the logical (character) store to the presentational (glyph) rendering" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
+8. "The Latin script, which is the most commonly used script among software developers, is also the least complex script to display especially when it is used to write English" - Layout Engine, ICU Documentation [https://unicode-org.github.io/icu/userguide/layoutengine/](https://unicode-org.github.io/icu/userguide/layoutengine/)
+9. "Currently, LibreOffice supports Hindi, Thai, Hebrew, and Arabic as CTL languages" and "The text direction is from right to left" - General Glossary: Complex Text Layout (CTL), LibreOffice Help [https://help.libreoffice.org/latest/en-US/text/shared/00/00000005.html](https://help.libreoffice.org/latest/en-US/text/shared/00/00000005.html)
+10. "Standard Script - Any non-complex script; any script that does not require re-ordering or contextual analysis in the shaping process" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
+11. "Bidirectional rendering is handling of text that reads both left-to-right and right-to-left" is the first of the "properties that a complex script might have" - About Complex Scripts (Microsoft) [https://learn.microsoft.com/en-us/windows/win32/intl/about-complex-scripts](https://learn.microsoft.com/en-us/windows/win32/intl/about-complex-scripts)
+12. "These features require the Middle Eastern or North African version of InDesign" - Control text direction in InDesign, Adobe Help, read on 30 December 2026 [https://helpx.adobe.com/indesign/desktop/language-and-proofing/arabic-and-hebrew/change-text-direction.html](https://helpx.adobe.com/indesign/desktop/language-and-proofing/arabic-and-hebrew/change-text-direction.html)
+13. "By default, Figma automatically handles text direction based on language detection. However, you can override text direction with controls", in the menu "Text > Text direction" - Add right-to-left text, Figma Learn, read on 30 December 2026 [https://help.figma.com/hc/en-us/articles/4972283635863](https://help.figma.com/hc/en-us/articles/4972283635863)
+14. "Add dir="rtl" to the html tag any time the overall document direction is right-to-left (RTL)" - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
+15. "this only appears if you have a right-to-left language enabled" - Using right-to-left languages in Office, Microsoft Support, read on 30 December 2026 [https://support.microsoft.com/en-US/office/languages/using-right-to-left-languages-in-office](https://support.microsoft.com/en-US/office/languages/using-right-to-left-languages-in-office)
+16. "choose a writing direction command from the Format menu" and "Some apps may not offer the commands" - Change the direction of text as you type on Mac, Apple Support, read on 30 December 2026 [https://support.apple.com/guide/mac-help/change-direction-text-type-mac-mh21243/mac](https://support.apple.com/guide/mac-help/change-direction-text-type-mac-mh21243/mac)
+17. "To use bidirectional text, you must have at least one right-to-left language in your device’s preferred language list" - Use bidirectional text in Keynote on Mac, Apple Support, read on 30 December 2026 [https://support.apple.com/guide/keynote/tanf8cbce81c/mac](https://support.apple.com/guide/keynote/tanf8cbce81c/mac)
+18. "To enable support for complex text layout and Asian character sets", select "the Enabled box in the corresponding area" - Font, LibreOffice Help, read on 30 December 2026 [https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html](https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html). "You can change the text writing direction directly by pressing one of the following key combinations", and the first pair will "switch to right-to-left text entry" - Languages Using Complex Text Layout, LibreOffice Help, read on 30 December 2026 [https://help.libreoffice.org/latest/en-US/text/shared/guide/ctl.html](https://help.libreoffice.org/latest/en-US/text/shared/guide/ctl.html)
+19. "you can change the formatting for the following font types", which are "Western text font - Latin character sets", "Asian text font - Chinese, Japanese, or Korean character sets" and "Complex text layout font - right-to-left text direction" - Font, LibreOffice Help [https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html](https://help.libreoffice.org/latest/en-US/text/shared/01/05020100.html)
+20. "In Windows, Acrobat supports Arabic and Hebrew", and "You can use the right-to-left language options in Acrobat to display the user interface elements for controlling paragraph direction, digit style, and ligature" - Asian, European, and Middle Eastern language support, Adobe Help, read on 30 December 2026 [https://helpx.adobe.com/acrobat/desktop/get-started/learn-the-basics/language-support.html](https://helpx.adobe.com/acrobat/desktop/get-started/learn-the-basics/language-support.html)
+21. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac. With no direction set, the letters of سلام were connected and in the right order, and the line stood on the left with the ! on the right. With `dir="rtl"`, the line stood on the right with the ! on the left
+22. "HarfBuzz won't help you with bidirectionality" - What HarfBuzz doesn't do, HarfBuzz Manual [https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html](https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html)
+23. Of the scripts of South Asia: "With minor historical exceptions, they are written from left to right" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
+24. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
+25. "The top bar is broken in letter spacing and the space letter is added between orthographic syllable" - Indic Layout Requirements, W3C Working Draft, 6. Letter Spacing [https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing](https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing)

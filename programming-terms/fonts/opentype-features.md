@@ -77,7 +77,7 @@ If the font does not have the feature, a web page shows the text as if nobody ha
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), OpenType features are part of [typography](../../terms/typography.md), and are related to your [text styles](../../design-terms/design-systems/text-style.md) and to the font for each script. They matter because a text style can ask for a feature in every language, and only some of the fonts may have it. So your team has to decide which optional features a text style switches on, and what happens where a font lacks them. Then prices line up in every language, and nobody loses a feature that their language needs.
 
-Say your product has a text style for prices, with tabular figures on. In English, the prices line up. Then the product adds Hindi, with prices in the digits ० to ९. On a Mac, the designer tries two fonts. In Kohinoor Devanagari, the prices line up, because the font has the feature. In Devanagari Sangam MN they do not, and nothing warns the designer.<sup>19</sup>
+Say your product has a text style for prices, with tabular figures on. In English, the prices line up. Then the product adds Hindi, with prices in the digits ० to ९. The developer shows them on a test page in a browser, in two fonts that come with a Mac. In Kohinoor Devanagari, the prices line up, because the font has the feature. In Devanagari Sangam MN they do not, and the browser gives no warning.<sup>19</sup>
 
 Your team can plan for this:
 

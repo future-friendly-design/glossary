@@ -132,11 +132,13 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Surrogate pair</summary>
+<summary>Backlinks: 8 pages that link to Surrogate pair</summary>
 
 **Text encoding & character terms (5):** [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Unicode Standard](unicode-standard.md) · [UTF-16](utf-16.md)
 
 **Font terms (1):** [Tofu](../fonts/tofu.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 

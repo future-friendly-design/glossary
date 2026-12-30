@@ -72,13 +72,14 @@ So test the font before it goes into the text style. These words are a start:
 | Language | Words |
 | --- | --- |
 | Arabic | العَرَبِيَّة ("Arabic"), كِتَابًا ("a book") and سلام ("peace"). The page on GSUB has the same words, and says how their letters should look |
+| Hindi | किंतु ("but") and कृपया ("please"). The dot has to stand above the क, and the small curve under the क |
 | Vietnamese | Tiếng Việt ("Vietnamese"), and Nguyễn (a family name), also in capitals |
 | Yoruba | ẹ́ and its capital Ẹ́. The page on [combining marks](../text-in-software/combining-mark.md) shows how to list the other letters |
 
 Then take four steps:
 
 1. **Finish the list.** Somebody who reads the language, such as your translator, adds words. Use whole words, and not only single letters: an Arabic letter has another shape at the start, in the middle and at the end of a word, and a mark needs a place on each shape. Include a mark above, a mark below, and two marks on one letter.
-2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font, and its marks can look right. The page on combining marks says how.
+2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font, and its marks can look right. A font that is installed on the computer can stand in for your file too. Step 2 on the page about GSUB says how to see both.
 3. **Look at the words in large type,** such as `4rem` (64 pixels). The designer looks for marks that hang beside their letter, touch it, or touch each other. The exact place can differ from font to font: in Arabic, the mark for "i" can stand below the letter, or above it under a second mark.<sup>14</sup> So the person who reads the language decides whether each word is right. Then look at the real size. If a mark is cut off, the [line height](../../design-terms/typography/line-height.md) may be too small.
 4. **Decide.** The text style gets the font when every word passes. If a word fails, find the cause with the three questions in step 4 of the page on GSUB: is it the same file, is it the font, or is it the software? Use the same weight for the comparison, such as bold beside bold. If it is the font, keep the old font for that language until you find one that passes.
 
