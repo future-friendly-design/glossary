@@ -50,7 +50,7 @@ For example, an app has a date to show. It gives ICU the date and a [locale](loc
 
 | Job | What ICU does |
 | --- | --- |
-| Dates, numbers and money | Writes them the way the locale expects<sup>3</sup> |
+| Dates, numbers, money, and times such as "2 hours ago" | Writes them the way the locale expects, so nobody types or translates them<sup>3</sup> |
 | Sorted lists | Compares two texts by the rules of a language, which is called [collation](collation.md)<sup>4</sup> |
 | Words and lines | Finds where a word ends, and where a line may break, which is called [segmentation](../text-in-software/segmentation.md)<sup>5</sup> |
 | Messages with a number | Picks the right version of a sentence, such as "1 item" or "2 items"<sup>6</sup> |
@@ -171,7 +171,7 @@ If a form is missing, ICU uses `other`, and no error appears. In our test, an Ar
 
 1. "ICU is a mature, widely used set of C/C++ and Java libraries providing Unicode and Globalization support for software applications" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
 2. "Unicode ICU Technical Committee", "Responsible for the ICU (International Components for" Unicode) project, and "The Unicode Consortium is a non-profit corporation" - The Unicode Consortium [https://www.unicode.org/consortium/consort.html](https://www.unicode.org/consortium/consort.html)
-3. "Format numbers, dates, times and currency amounts according the conventions of a chosen locale. This includes translating month and day names into the selected language" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
+3. "Format numbers, dates, times and currency amounts according the conventions of a chosen locale. This includes translating month and day names into the selected language" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/). For times: "language-sensitive relative time formatting" - Intl.RelativeTimeFormat, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat). Our test, December 2026: Chrome 159 and Firefox 162 wrote 0, 1, 2, 3, 11 and 100 hours in English, German, Arabic and Japanese, with the right form for each number in the rules of CLDR
 4. "Compare strings according to the conventions and standards of a particular language, region or country" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
 5. "Locate the positions of words, sentences, paragraphs within a range of text, or identify locations that would be suitable for line wrapping when displaying the text" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
 6. "Use a "plural" argument to select sub-messages based on a numeric value, together with the plural rules for the specified language" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)

@@ -134,11 +134,13 @@ When your team looks for boxes:
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Tofu</summary>
+<summary>Backlinks: 17 pages that link to Tofu</summary>
 
 **Font terms (7):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md)
 
 **Language & linguistic terms (3):** [Autonym](../../language-terms/linguistics/autonym.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Glottolog](../../language-terms/linguistics/glottolog.md)
+
+**Internationalization & localization terms (1):** [Localization (l10n)](../internationalization-and-localization/localization.md)
 
 **Text encoding & character terms (5):** [Character encoding](../text-in-software/character-encoding.md) · [Code unit](../text-in-software/code-unit.md) · [Enclosing mark](../text-in-software/enclosing-mark.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [Unicode](../text-in-software/unicode.md)
 

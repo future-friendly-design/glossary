@@ -8,9 +8,38 @@ For example, the order a date appears in its numeric form is different between t
 
 ### Why it matters
 
-Almost none of this is translation. A design system supporting several languages has to decide what a text [style](../../design-terms/design-systems/style.md) does when the same label arrives three times as long, what a sort order means when the [script](../../language-terms/writing-systems-and-scripts/script.md) is not the one the code was written for, how a person types a language that is written with more [characters](../text-in-software/character.md) than there are keys on their keyboard, and which of a date, a number, a name order, and a currency are allowed to be assumptions.
+Translation is only one part of this. Before a translator gets the first word, your team decides what a button does when its label gets three times as long, how a list of names is sorted, what a search does while somebody is still choosing a Japanese [character](../text-in-software/character.md), and who reads the finished screens.
 
-Those are design decisions with visible consequences, made long before a translator sees a string.
+#### Find the page you need
+
+| What you see, or what you want to do | Page to open |
+| --- | --- |
+| Half of the screen is still in English | [Localization](localization.md) |
+| A label is cut off, or sticks out of its box | [Text expansion](text-expansion.md). If it ends in three dots, [Truncation](truncation.md) |
+| A date that can be read in two ways, a time such as "2 hours ago" in the wrong language, or a price with the wrong currency | [Locale](locale.md) |
+| A wrong word beside a number, such as "1 items" | [ICU](icu.md) |
+| A code, such as `crk`, in place of the name of a language | [CLDR](cldr.md). How to write the name is on [Autonym](../../language-terms/linguistics/autonym.md) |
+| A list in the wrong order, or a name that people cannot find in it | [Collation](collation.md) |
+| A word in capitals that is spelled wrongly | [Case mapping](case-mapping.md) |
+| In Japanese, a chat sends half a message, or a list closes too early | [Input method editor](input-method-editor.md) |
+| A shortcut that does nothing, or something else, on another keyboard | [Keyboard layout](keyboard-layout.md) |
+| A Japanese name in Chinese shapes, or a quote read aloud with the wrong sounds | [Language tag](language-tag.md) |
+| An arrow, an icon or a space on the wrong side in Arabic | [Internationalization](internationalization.md), then [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) |
+| Empty boxes, or letters in another style | [Font terms](../fonts/README.md#find-the-page-you-need) |
+| You want to test before there is a translation | [Pseudolocalization](pseudolocalization.md) |
+| You want to know whether the translated words are right | [Localization](localization.md) |
+
+#### When you add a language
+
+These steps are for a product that has one language now. If you add several languages, do steps 1 and 2 for all of them first. Steps 3 to 6 are for the product: you do most of that work once, and look at it again for each new language. Step 7 starts again with each language. So ask for time and money for the product, and for each language. If you are the only designer, you still need a developer, and people who read each language.
+
+1. **Find two people who read the language:** one who translates, and one who reads the finished screens. The designer does this first, because it can take time. Ask which [scripts](../../language-terms/writing-systems-and-scripts/script.md) people read. A script is a set of symbols used to write one or more languages, and Japanese uses three. The page on [localization](localization.md) says where to look.
+2. **List what the language needs.** The designer follows [Trace a language's requirements](../../language-terms/linguistics/language.md#trace-a-languages-requirements). German can bring longer words. Arabic also brings another direction and another script. Japanese brings other fonts, and another way to type. When the script is new for your product, start [the steps for fonts](../fonts/README.md#when-you-add-a-language) now.
+3. **Prepare the components.** The designer decides what can change in each one, and the developer builds it ([Internationalization](internationalization.md), [Text expansion](text-expansion.md)). For Arabic, read [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) first.
+4. **Test them with fake text.** The developer switches it on, and the designer looks ([Pseudolocalization](pseudolocalization.md)). First decide together which problems stop a release, and repair those before you send text to a translator.
+5. **Decide whose habits the product follows.** The designer and the developer do this for dates and prices ([Locale](locale.md)), and for texts in a second language ([Language tag](language-tag.md)).
+6. **Go through the parts that your product has.** The designer and the developer do the tests on these pages: messages with a number ([ICU](icu.md)), sorted lists ([Collation](collation.md)), words in capitals ([Case mapping](case-mapping.md)), text fields ([Input method editor](input-method-editor.md)) and shortcuts ([Keyboard layout](keyboard-layout.md)).
+7. **Translate, and test with the reader.** The writer adds notes to the texts, and the developer sends them to the translator. Then the reader uses the finished screens, and the team repairs what the reader finds ([Localization](localization.md)). Each new text goes through this step again.
 
 ***
 
@@ -24,7 +53,7 @@ This glossary does not cover every part of building multilingual software. If th
 
 #### The two halves of the multi-language job
 
-Preparing a product to hold any language, and then adapting it to one. Plus the technique for finding out whether the first half was actually done. Internationalization is the parent of the other terms in this section, except localization, its partner. Some are tools for the work, and the rest are things it has to plan for.
+Internationalization prepares a product for other languages. Localization then adapts it to one of them. Pseudolocalization tests the first half before the second one starts. Internationalization is the main term of this section, and every other page here, apart from localization, is about one part of it.
 
 [**Internationalization (i18n)**](internationalization.md)
 
@@ -42,7 +71,7 @@ Pseudolocalization is a testing technique that swaps a product's text for a fake
 
 #### Describing a language and a place
 
-A product needs a way to say which language and which regional conventions it is using, and a [source of truth](../../design-terms/source-of-truth.md) for what those conventions actually are. Language tags and locales are the same kind of code doing two jobs: a language tag says what language the content is in, and a locale says what the reader expects.
+A language tag and a locale often look the same, and they answer two questions. A language tag says which language a text is in. A locale says how the reader expects dates, numbers and prices to be written. CLDR is the data about these habits, and ICU is code that reads it.
 
 [**CLDR**](cldr.md)
 
@@ -62,7 +91,7 @@ A locale is a short code that names a language, and often a specific location, s
 
 #### What changes when the language changes
 
-Some behaviour a product treats as fixed is really a local convention, and it changes underneath you.
+The order of a list, the capital of a letter and the length of a label can all change with the language. These pages say what to plan for.
 
 [**Case mapping**](case-mapping.md)
 
@@ -84,7 +113,7 @@ Truncation is cutting text short so it fits the space it is given, usually with 
 
 #### Typing in another language
 
-Input is the half of multilingual support that design most often forgets, because the team's own keyboards already work.
+People type with other keyboards, and some choose each character from a list. A team that tests only with its own keyboard does not notice what goes wrong.
 
 [**Input method editor (IME)**](input-method-editor.md)
 
@@ -99,5 +128,5 @@ A keyboard layout is the set of rules that decides which character appears when 
 ### Where to go next
 
 * How the text itself is stored, counted, and compared is covered in [Text encoding & character terms](../text-in-software/).
-* Whether your fonts have the glyphs for the languages you are adding is covered in [Font terms](../fonts/).
+* Whether your fonts have a shape for each character of the languages you are adding is covered in [Font terms](../fonts/).
 * What the languages and [scripts](../../language-terms/writing-systems-and-scripts/script.md) themselves require is covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/) and [Language & linguistics](../../language-terms/linguistics/).

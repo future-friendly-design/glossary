@@ -83,7 +83,7 @@ For a [design system](../../design-terms/design-system.md) the payoff is knowing
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. "Supports Japanese" means planning for two syllabaries, Han characters and Latin letters, not for one script
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A syllabary is a fixed set, so check that the font has every symbol in it for each language you support
 * [Han characters script](han-characters.md): called kanji in Japanese. They share a line with hiragana and katakana, so check that the weights and sizes look right together
-* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Someone typing Japanese sees unfinished text first, so do not search or check the field too early
+* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Someone typing Japanese sees unfinished text first, so do not show an error or send it too early
 
 </details>
 

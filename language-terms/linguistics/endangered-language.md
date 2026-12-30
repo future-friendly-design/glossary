@@ -159,13 +159,13 @@ So when the spelling is right and people still cannot see, type or save a symbol
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Endangered language</summary>
+<summary>Backlinks: 17 pages that link to Endangered language</summary>
 
 **Language & linguistic terms (7):** [Ethnologue](ethnologue.md) · [Glottolog](glottolog.md) · [L1 speakers (first language)](l1-speakers.md) · [Language](language.md) · [SILICON](silicon.md) · [UNESCO Atlas of the World's Languages in Danger](unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](unesco-endangerment-scale.md)
 
 **Writing systems & script terms (6):** [Canadian Aboriginal Syllabics script](../writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Mark](../writing-systems-and-scripts/mark.md) · [Script](../writing-systems-and-scripts/script.md) · [Syloti Nagri script](../writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../writing-systems-and-scripts/warang-citi.md)
 
-**Internationalization & localization terms (2):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md)
+**Internationalization & localization terms (3):** [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) · [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md)
 
 **Text encoding & character terms (1):** [Unicode](../../programming-terms/text-in-software/unicode.md)
 

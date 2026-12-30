@@ -142,13 +142,15 @@ When you have to make a breaking change, try this.
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Breaking change</summary>
+<summary>Backlinks: 17 pages that link to Breaking change</summary>
 
 **Design systems (9):** [Architecture decision record](architecture-decision-record.md) · [Component](component.md) · [Component library](design-systems/component-library.md) · [Component property](design-systems/component-property.md) · [Deprecation](design-systems/deprecation.md) · [Design system](design-system.md) · [Handoff](design-systems/handoff.md) · [Main component](design-systems/main-component.md) · [Versioning](design-systems/versioning.md)
 
 **Design tokens (5):** [Brand](design-tokens/brand.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Design token](design-token.md) · [Token name](design-tokens/token-name.md) · [Token value](design-tokens/token-value.md)
 
 **Systems thinking (2):** [Relationship](systems-thinking/relationship.md) · [Systems map](systems-thinking/systems-map.md)
+
+**Internationalization & localization terms (1):** [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md)
 
 </details>
 

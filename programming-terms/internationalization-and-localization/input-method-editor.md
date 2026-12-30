@@ -140,9 +140,9 @@ The team takes these steps:
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Input method editor (IME)</summary>
+<summary>Backlinks: 11 pages that link to Input method editor (IME)</summary>
 
-**Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md)
+**Internationalization & localization terms (3):** [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Localization (l10n)](localization.md)
 
 **Writing systems & script terms (6):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Syllabary](../../language-terms/writing-systems-and-scripts/syllabary.md)
 
