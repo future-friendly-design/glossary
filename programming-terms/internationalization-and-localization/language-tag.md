@@ -86,7 +86,7 @@ Your own rule can start from this table:
 | --- | --- | --- |
 | The whole page | Your team | The developer, at the top of the page: `<html lang="en">` |
 | A quote, a title or a name in the design | The person who put it there | The designer writes it beside the text in the [handoff](../../design-terms/design-systems/handoff.md): "Arabic, `ar`, right to left". The developer puts it in the code |
-| A translated page | The translator | The developer takes it from the list of translations, such as `fr-CA`. A text that is still in English there needs `en` |
+| A translated page | The translator | The developer takes it from the list of translations, such as `fr-CA`. A text that is still in English there needs `en`, and on an Arabic page also `dir="ltr"` |
 | An article | Its writer | The writer, in a field for the language. Your team adds this field to the form where articles are written |
 | What people type, such as names and comments | The person who typed it | The person, in a field beside the text: "Which language is your name in?" The developer puts the answer in the code. Without an answer, do not guess from the country or the characters: the developer writes an empty tag, `lang=""`.<sup>16</sup> 直美 can then still get Chinese shapes. With `dir="auto"`, the browser finds the direction from the first letter. For an Arabic comment that starts with "iPhone", that is wrong, so when you know that the text is Arabic, use `dir="rtl"` ([bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)) |
 
@@ -187,9 +187,9 @@ The test does not find a text that nobody wrote down. So for each component, the
 
 <details>
 
-<summary>Backlinks: 29 pages that link to Language tag</summary>
+<summary>Backlinks: 30 pages that link to Language tag</summary>
 
-**Internationalization & localization terms (5):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Text expansion](text-expansion.md)
+**Internationalization & localization terms (6):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Text expansion](text-expansion.md)
 
 **Writing systems & script terms (2):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
 

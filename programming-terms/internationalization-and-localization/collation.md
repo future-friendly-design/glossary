@@ -85,6 +85,8 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
    | Swedish | Anna, de Vries, Zlatan, Åsa, Ärla, Örjan, Иван, 青木, 佐藤, 東海林 |
    | Japanese | Anna, Ärla, Åsa, de Vries, Örjan, Zlatan, 青木, 佐藤, 東海林, Иван |
 
+   The developer finds the cause of a difference. These are the usual ones:
+
    * Åsa is near Anna in the Swedish list: the code that sorts did not get the language.
    * De Vries is after Zlatan: the list is sorted by the numbers that the computer stores for each [character](../text-in-software/character.md), and no language does that.<sup>18</sup>
    * 佐藤 is before 青木: the list is sorted by the usual characters, and not by the reading.
@@ -93,7 +95,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 
 ### Common mistake
 
-**Sorting without naming the language.** Then the browser uses its own language, also when the person chose another one in your product. In our test, a page marked as Swedish still had Åsa beside Anna, because the browser was in English.<sup>19</sup> In a Swedish browser, the same list looks right, so your Swedish tester may not see the mistake. The developer names the locale each time.
+**Sorting without naming the language.** Then the browser uses its own language, also when the person chose another one in your product. In our test, a page marked as Swedish still had Åsa beside Anna, because the browser was in English.<sup>19</sup> In a Swedish browser, the same list looks right, so your Swedish tester may not see the mistake. The developer names the locale each time. The browser does the same, with no error, when it has no rules for a language, as Chrome 159 has none for Icelandic. So the developer asks it with `Intl.Collator.supportedLocalesOf`, and sorts with ICU when the answer is empty.<sup>20</sup> For some languages, such as Plains Cree, CLDR has no order either. Then somebody who reads the language says whether the general order is right.
 
 ***
 
@@ -185,3 +187,4 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 17. Our test, December 2026, in Chrome 159 and Firefox 162, with `Intl.Collator` for `sv` and `ja`. The Japanese names were sorted by their reading. `tr` put Ceren before Çağla, and `en` put Çağla first. For the groups at the side: "There are special buckets for before the first character, between buckets of different scripts, and after the last bucket" - Unicode Technical Standard #35, version 49, Part 5: Collation, Index Characters [https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html)
 18. "it is not even possible to arrange the encoding for characters so that simple binary string comparison produces the desired collation order for any particular language" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1.1.1 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
 19. "The runtime's default locale is used when undefined is passed" - Intl.Collator() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/Collator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/Collator). Our test, December 2026, in Chrome 159 and Firefox 162, both set to English: a page with `lang="sv"`, sorted with `localeCompare` and no language
+20. "returns an array containing those of the provided locales that are supported in collation without having to fall back to the runtime's default locale" - Intl.Collator.supportedLocalesOf(), MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/supportedLocalesOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/supportedLocalesOf). Our test, December 2026: the answer was empty in Chrome 159 for Icelandic, Azerbaijani, Welsh and Georgian, among others, and Chrome sorted Icelandic names as in English. Firefox 162 had rules for these four

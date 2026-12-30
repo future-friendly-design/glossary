@@ -97,7 +97,7 @@ For type and product work the defining consequence is scale. A logographic scrip
 
 <summary>To support more languages and scripts: what changes when you add one? (1)</summary>
 
-* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns typed sounds or shapes into characters. Do not react to each key press, because the person is still choosing the character
+* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns typed sounds or shapes into characters. While the person is still choosing the character, Enter and the arrows are for that choice, so do not send or select anything
 
 </details>
 

@@ -82,11 +82,11 @@ The team takes these steps:
 
    | May follow unfinished text | Waits for confirmed text |
    | --- | --- |
-   | What people only look at: suggestions, a counter, a field that grows | What takes a key from the IME, or cannot be taken back: Enter, the arrows, Escape, sending, an error, cutting the text at a limit |
+   | What people only look at: suggestions, a counter, a field that grows | What takes a key from the IME, or cannot be taken back: Enter, the arrows, Tab, Escape, sending, an error, cutting the text at a limit |
 
    Do not let the suggestions wait too. On an Android phone, people would see none while they type "recipe".<sup>12</sup> In Japanese too, they can help: Microsoft describes a search where people find a result by its sound.<sup>13</sup> A tap on a row or on the send button is not a key of the IME, so it works at any time.
 
-2. **Build it.** The browser tells the code when a composition starts (`compositionstart`) and ends (`compositionend`).<sup>14</sup> While it runs, the component ignores the arrows, Escape and Enter. For the Enter that accepts the text, see "Common mistake".
+2. **Build it.** The browser tells the code when a composition starts (`compositionstart`) and ends (`compositionend`).<sup>14</sup> While it runs, the component ignores the arrows, Tab, Escape and Enter. For the Enter that accepts the text, see "Common mistake".
 3. **Draw the field with text that is not finished.** The underline and the small list come from the IME, and the small list can cover your suggestions or an error message. The designer draws it on top, as in the picture. If it hides something that people need then, move your own list or message. Microsoft asks for this check too.<sup>15</sup>
 4. **Test it, also when nobody on the team reads Japanese.** On a Mac, open System Settings, Keyboard. Under Text Input, choose Edit, add "Japanese - Romaji", and choose it in the Input menu.<sup>16</sup> For Windows, Microsoft has [a page](https://support.microsoft.com/en-us/windows/microsoft-japanese-ime-da40471d-6b91-4042-ae8b-713a96476916). For rounds 1 and 2, the developer makes the list show the same three rows for every text:
 
@@ -94,11 +94,11 @@ The team takes these steps:
    | --- | --- | --- |
    | 1 | Type `shi`. Press the space bar twice and the arrow down once. Press Enter until the underline is gone, which can take two presses | Your list stays open. The marked row does not change, and no row opens. In a chat, nothing is sent |
    | | Press Enter once more | The component does what your specification says for Enter |
-   | 2 | Type `shi`, and press the space bar and Escape | Your list stays open |
+   | 2 | Type `shi`, and press the space bar and Escape. If your component uses Tab, press Tab before Escape | Your list stays open, and Tab takes no row |
    | 3 | On an Android phone, with the real search, type "recipe" without a space | Suggestions appear while you type |
    | | Press Enter, and in a chat try the send button too | The search or the message goes out |
 
-   Do rounds 1 and 2 in Chrome, Firefox and Safari, and in every kind of field. Afterwards, remove the IME, and Japanese from the Mac's list of languages. We have not tried this with a real IME or phone. In Chrome 159 and Firefox 162, key presses sent by code gave these results.<sup>17</sup>
+   Do rounds 1 and 2 in Chrome, Firefox and Safari, and in every kind of field. They do not show an error that comes too early, or a cut at a limit. Afterwards, remove the IME, and Japanese from the Mac's list of languages. We have not tried this with a real IME or phone. In Chrome 159 and Firefox 162, key presses sent by code gave these results.<sup>17</sup>
 
 5. **Then ask people who type Chinese, Japanese or Korean every day** to use the fields, on a computer and on a phone. They also type [full-width](../text-in-software/full-width.md) digits like `０`.
 
@@ -140,9 +140,9 @@ The team takes these steps:
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Input method editor (IME)</summary>
+<summary>Backlinks: 11 pages that link to Input method editor (IME)</summary>
 
-**Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md)
+**Internationalization & localization terms (3):** [Internationalization (i18n)](internationalization.md) · [Keyboard layout](keyboard-layout.md) · [Localization (l10n)](localization.md)
 
 **Writing systems & script terms (6):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Syllabary](../../language-terms/writing-systems-and-scripts/syllabary.md)
 
@@ -175,6 +175,6 @@ The team takes these steps:
 14. "a composition session consists of one compositionstart event, one or more compositionupdate events, and one compositionend event" - UI Events, W3C Working Draft, section 3.6 Composition Events [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
 15. "adjusting your UI so it isn't occluded by the touch keyboard or IME candidate window" - Input Method Editor (IME), Microsoft Learn [https://learn.microsoft.com/en-us/windows/apps/design/input/input-method-editors](https://learn.microsoft.com/en-us/windows/apps/design/input/input-method-editors)
 16. "Go to Text Input, then click Edit" - Set up a Japanese input source on Mac, Apple Support, for macOS 27, read 30 December 2026 [https://support.apple.com/guide/japanese-input-method/set-up-the-japanese-input-source-jpim10267/mac](https://support.apple.com/guide/japanese-input-method/set-up-the-japanese-input-source-jpim10267/mac). Choose it in the Input menu: Write in another language on Mac, Apple Support, which says that the new language is also added to your list of preferred languages [https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac](https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac)
-17. Our test, December 2026, in Chrome 159 and Firefox 162 on a Mac, without a real IME or a phone. Code sent the three rounds to four fields. The field built as on this page passed all of them. One that reacted to every key moved, closed and opened its list. One that waited with everything showed no suggestions for "recipe". One that checked only `isComposing` acted on an Enter that came after the end of the composition, with `keyCode` 229. Apple lists "Windows-like shortcuts" as a setting, and does not say how many times to press Return - Change Japanese input source settings on Mac, Apple Support [https://support.apple.com/guide/japanese-input-method/change-japanese-settings-jpim662a12b9/mac](https://support.apple.com/guide/japanese-input-method/change-japanese-settings-jpim662a12b9/mac)
+17. Our test, December 2026, in Chrome 159 and Firefox 162 on a Mac, without a real IME or a phone. Code sent the three rounds to four fields. The field built as on this page passed all of them, also with a Tab during the composition. One that reacted to every key moved, closed and opened its list. One that waited with everything showed no suggestions for "recipe". One that checked only `isComposing` acted on an Enter that came after the end of the composition, with `keyCode` 229. Apple lists "Windows-like shortcuts" as a setting, and does not say how many times to press Return - Change Japanese input source settings on Mac, Apple Support [https://support.apple.com/guide/japanese-input-method/change-japanese-settings-jpim662a12b9/mac](https://support.apple.com/guide/japanese-input-method/change-japanese-settings-jpim662a12b9/mac)
 18. "compositionend may fire before keydown when typing the last character that closes the IME. In these cases, isComposing is false even when the event is part of composition. However, KeyboardEvent.keyCode is still 229 in these cases" - Element: keydown event, MDN [https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event)
 19. Our test, the same as in source 17
