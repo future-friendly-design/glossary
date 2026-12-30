@@ -125,7 +125,7 @@ Typing full-width letters because they look wide. If a writer types `ＳＡＬ�
 
 <details>
 
-<summary>To search or compare text: why does `Ａ` not match `A`? (5)</summary>
+<summary>To search or compare text: why does Ａ not match A? (5)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. `Ａ` is `U+FF21` and `A` is `U+0041`, so software sees two different characters
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. A wide letter and an ordinary one both count as one, so the width does not change a limit

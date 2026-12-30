@@ -65,7 +65,7 @@ So the designer writes in the specification: "The heading appears one [grapheme 
 | Text | What has to happen |
 | --- | --- |
 | 👍 and 𨋢 | Each one appears whole, in one step |
-| दीपिका (Deepika), a Hindi name | It appears in three steps, दी, पि and का. Each vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md) comes with its consonant |
+| स्वागत ("welcome"), in Hindi | It appears in three steps, स्वा, ग and त. The vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md) comes with its consonants |
 | مرحبا بكم ("welcome"), in Arabic, and اردو زبان ("Urdu language"), in Urdu | Each one appears in two steps, first the word on the right. No letters come apart |
 | லக்ஷ்மி (Lakshmi), a Tamil name | It appears in one step |
 | 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam script<sup>8</sup> | It appears in one step, and its letters connect |
@@ -88,7 +88,7 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 
 <details>
 
-<summary>To find out why `�` or a box appears: was the text cut? (6)</summary>
+<summary>To find out why � or a box appears: was the text cut? (6)</summary>
 
 * [Code unit](code-unit.md): the smallest piece of storage an encoding uses, and one half of a pair. Code that cuts after a fixed number of these can stop between the two halves of an emoji
 * [Component](../../design-terms/component.md): a reusable piece of an interface. Look for the ones that shorten a text or show it letter by letter, because each of those can break a pair

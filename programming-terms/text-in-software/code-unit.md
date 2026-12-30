@@ -73,7 +73,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say the specification of a text field says "at most 8 characters". A developer builds that with a `maxlength` of 8. Somebody who writes English can type eight letters. Somebody who writes Fulani in Adlam types 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of their language. It has only five letters, and the last one does not fit, because each letter takes two code units. In our test, Chrome 159 and Firefox 162 both stopped after four letters (December 2026).<sup>6</sup>
 
-So the designer changes the specification to "at most 8 grapheme clusters, and a message when a text is too long". The developer makes the component count those, as the page on [grapheme clusters](grapheme-cluster.md) explains, and takes the `maxlength` away. A larger one is no answer: in our test, a `maxlength` of 80 still cut eight flag emoji, without a message.<sup>6</sup> The database, the place where a product keeps its saved data, gets a limit of its own. Ten bytes for each cluster is a place to start, and the page on [UTF-8](utf-8.md) shows how to test it.
+So the designer changes the specification to "at most 8 grapheme clusters, and a message when a text is too long". The developer makes the component count those, as the page on [grapheme clusters](grapheme-cluster.md) explains, and takes the `maxlength` away. A larger one is no answer: in our test, a `maxlength` of 80 still cut eight of the emoji 🧑🏽‍🤝‍🧑🏻, without a message.<sup>6</sup> The database, the place where a product keeps its saved data, gets a limit of its own. Ten bytes for each cluster is a place to start, and the page on [UTF-8](utf-8.md) shows how to test it.
 
 These texts show whether the counter counts clusters, and whether something is cut without a message. A designer pastes each one into the field, saves it and opens it again. If your counter shows the room that is left, take these numbers from 8:
 
@@ -81,8 +81,8 @@ These texts show whether the counter counts clusters, and whether something is c
 | --- | --- |
 | 𞤆𞤵𞤤𞤢𞤪 (Pular) | The counter shows 5, and the whole word is saved |
 | दीपिका शर्मा (Deepika Sharma), a Hindi name | The counter shows 6, and the whole name is saved |
-| 👨‍👩‍👧 eight times | The counter shows 8. All eight are saved, or the form says that the text is too long |
-| 👨‍👩‍👧 nine times | The form says that the text is too long |
+| 🧑🏽‍🤝‍🧑🏻 eight times | The counter shows 8. All eight are saved, or the form says that the text is too long |
+| 🧑🏽‍🤝‍🧑🏻 nine times | The form says that the text is too long |
 
 When somebody gives you a limit as a number alone, such as 255, ask: 255 of what? A developer can look in the code or in the database. Write the answer beside the number. If people see the limit, change it to grapheme clusters.
 
@@ -148,4 +148,4 @@ When somebody gives you a limit as a number alone, such as 255, ask: 255 of what
 3. "Adlam is an alphabetic script used to write Fulani and other African languages" - The Unicode Standard, Core Specification, Chapter 19 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-19/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-19/); "𞤆𞤵𞤤𞤢𞤪", the name that CLDR 49.1, a public collection of data about languages, has for the language `ff` - Fulani data in Adlam, CLDR [https://raw.githubusercontent.com/unicode-org/cldr/release-49-1/common/main/ff\_Adlm.xml](https://raw.githubusercontent.com/unicode-org/cldr/release-49-1/common/main/ff_Adlm.xml)
 4. "The length data property of a String value contains the length of the string in UTF-16 code units" - String: length, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/String/length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length)
 5. "The length is measured in UTF-16 code units, which is often but not always equal to the number of characters" - maxlength HTML attribute, MDN [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength)
-6. Our own test, December 2026, in Chrome 159 and Firefox 162, on a Mac: a text field with a `maxlength` of 8 kept eight English letters, and only the first four letters of 𞤆𞤵𞤤𞤢𞤪. With a `maxlength` of 80, only five of eight flags of England were whole, because each one takes 14 code units. The counts in the table are from the same two browsers, which gave the same numbers
+6. Our own test, December 2026, in Chrome 159 and Firefox 162, on a Mac: a text field with a `maxlength` of 8 kept eight English letters, and only the first four letters of 𞤆𞤵𞤤𞤢𞤪. With a `maxlength` of 80, only six of eight 🧑🏽‍🤝‍🧑🏻 were whole, because each one takes 12 code units. The counts in the table are from the same two browsers, which gave the same numbers
