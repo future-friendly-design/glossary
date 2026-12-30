@@ -78,7 +78,7 @@ This is what the makers' own pages say about writing from right to left. We read
 | A web page | The developer writes `dir="rtl"` in the code of the page<sup>14</sup> |
 | Adobe InDesign | The Middle Eastern or North African version. Then open the Paragraph panel, and select the icon Right-to-Left Paragraph Direction |
 | Microsoft 365, such as Word and PowerPoint, on Windows | Add a right-to-left language to the settings first. Then a button for the direction appears on the Home tab, under Paragraph.<sup>15</sup> On a Mac, look in the Format menu: Apple says that some apps have a command for the writing direction there, and some do not<sup>16</sup> |
-| Apple Keynote | Add a right-to-left language to the languages of your Mac first. Then a button for the direction appears under Text, Alignment<sup>17</sup> |
+| Apple Keynote | Add a right-to-left language to the languages of your Mac first. Then a button for the direction appears in the Format sidebar, under Text, Alignment<sup>17</sup> |
 | LibreOffice | Switch on complex text layout, in the settings for languages. Then press Ctrl+Shift+D, or Command+Shift+D on a Mac, to write from right to left.<sup>18</sup> These scripts have a font setting of their own, so set a font for Arabic there too<sup>19</sup> |
 | Adobe Acrobat, for forms and notes in a PDF | Works with Arabic and Hebrew on Windows. Switch on the right-to-left language options<sup>20</sup> |
 
