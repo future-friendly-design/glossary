@@ -193,7 +193,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Tibetan script</summary>
+<summary>Backlinks: 10 pages that link to Tibetan script</summary>
 
 **Writing systems & script terms (6):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md) · [Script rules](script-rules.md) · [Stacking script](stacking-script.md) · [Tsheg](tsheg.md)
 
@@ -201,7 +201,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
 
-**Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
+**Text shaping & layout terms (2):** [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md) · [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
 </details>
 

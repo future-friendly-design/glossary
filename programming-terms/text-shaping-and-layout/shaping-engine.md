@@ -19,7 +19,7 @@ related:
   - complex-text-layout
 child_of: text-shaping
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -37,33 +37,62 @@ tags:
 
 A shaping engine is the software that does text shaping: it reads a font's instructions and uses them to pick the right shapes for a piece of text and put each one in the right place.<sup>1</sup>
 
-[Text shaping](text-shaping.md) is the name of the job, and the shaping engine is what does it. It is built into the software you already use, such as a browser, a design tool or an operating system, so you do not normally install it or open it.<sup>2</sup>
+[Text shaping](text-shaping.md) is the name of the job, and the shaping engine is what does it. A shaping engine is built into the software you already use, such as a browser, a design tool or an operating system, so you do not normally install it or open it.<sup>2</sup>
+
+For example, here is the same job in three [scripts](../../language-terms/writing-systems-and-scripts/script.md). A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md):
+
+| What is stored | What the reader should see | What the shaping engine did |
+| --- | --- | --- |
+| `c`, `a`, `t` | `cat` | Chose one shape for each letter, and placed them from left to right |
+| The [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters ك, ت and ب | كتب | Chose the [joined](../../language-terms/writing-systems-and-scripts/joining.md) form of each letter. An Arabic letter changes shape with its place in the word<sup>3</sup> |
+| The consonant क (k) in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, then a [mark](../../language-terms/writing-systems-and-scripts/mark.md) for the vowel "i" | कि | Moved the vowel mark to the left of the consonant<sup>4</sup> |
+
+The engine needs four things: the stored [characters](../text-in-software/character.md), the [font](../fonts/font.md), the script and the language.<sup>5</sup> The font holds the shapes, called [glyphs](../fonts/glyph.md). An [OpenType](../fonts/opentype.md) font, the most common kind, also holds instructions: [GSUB](../fonts/gsub.md) says which glyphs to swap, and [GPOS](../fonts/gpos.md) says where to place them. The engine follows these, and brings rules of its own for many scripts.<sup>6</sup> Moving the vowel mark, which is called [reordering](reordering.md), is one of its own rules. People who make fonts for Devanagari are told to leave it to the engine.<sup>7</sup>
+
+A program can also show text with no shaping engine. Then it only places one shape after another. This can happen without a warning. Pillow, a free tool that writes text into images, looks for an engine on the computer. On our Mac it found none, and no error appeared.<sup>8</sup>
+
+So a wrong word has different causes, and what you see is a first sign:
+
+| What you see | What it usually means |
+| --- | --- |
+| Empty boxes | No font that the software tried has a shape for the character.<sup>9</sup> The page on [font coverage](../fonts/font-coverage.md) says what to do |
+| Arabic letters that stand apart, in the right order | Extra [letter spacing](../../design-terms/typography/letter-spacing.md), a style on only some of the letters, a font without the instructions,<sup>10</sup> or software without shaping. First set the letter spacing to zero, and give the whole word one style. If that does not help, the three questions in step 4 on the page about GSUB find the cause |
+| The letters of one Arabic word in the wrong order, from left to right | If they stand apart: the software. The part that works out the direction is missing, and an engine such as HarfBuzz does not do that job.<sup>11</sup> If they connect: somebody may have typed the word backwards<sup>12</sup> |
+| A vowel mark in Devanagari on the wrong side of its consonant | The software, because the font is not meant to move it. Or somebody typed the mark in the wrong place. The page on reordering has a test that tells the two apart |
 
 ### Why it matters in design systems
 
-Press a key on an English keyboard and a letter appears on screen at once, so it looks as if nothing happens in between. In fact, a lot happens.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a shaping engine is part of the tools that show your text, and is related to your fonts and to the scripts of your languages. It matters because the best font cannot help in a tool that does not shape the text. So your team has to decide what a tool has to show before you buy it or build on it. Then people can read their language in everything that you make with it.
 
-Text is stored as [characters](../text-in-software/character.md), and each character is saved as a number. A [font](../fonts/font.md) is a file of shapes, and each shape is called a [glyph](../fonts/glyph.md).<sup>3</sup> Software has to get from the stored numbers to the right glyphs and then work out where each glyph sits. The part of the software that does this is the shaping engine.
+Say your product is in English, Arabic and Hindi, and your team wants to buy a tool that makes images for social media, with a headline on each one. The seller says: "We support all languages." The designer asks for a trial, types the Hindi word हिन्दी, and saves the image. The tall mark at the start stands after the first consonant. The font is not the cause, so another font does not repair it.
 
-For a lot of English text the job looks easy: one character, one glyph, each placed to the right of the last. Other writing asks for more. A [script](../../language-terms/writing-systems-and-scripts/script.md) is the set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and rules a [language](../../language-terms/linguistics/language.md) is written with, and for many scripts the job takes real work. Here is the same job in three scripts:
+Before you buy, take four steps:
 
-| What is stored                                                                                                                                                                        | What the reader should see | What the shaping engine did                                                                                                                                                 |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `c`, `a`, `t`                                                                                                                                                                         | `cat`                      | Chose one glyph for each character and placed them left to right.                                                                                                           |
-| The [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters kāf ك, tāʾ ت and bāʾ ب                                                                        | كتب                        | Chose the [joined](../../language-terms/writing-systems-and-scripts/joining.md) form of each letter. An Arabic letter changes shape with its place in the word.<sup>4</sup> |
-| The [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) consonant क, then the vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md) for "i" | कि                         | Moved the vowel mark to the left of the consonant, although it is stored after it.<sup>5</sup>                                                                              |
+1. **Ask the seller.** The person who buys the tool sends these questions:
+   * Does the tool shape the text in the finished file too, and not only while you type?
+   * Which shaping engine does it use? HarfBuzz is a common answer: Chrome, Firefox, Figma, LibreOffice and Adobe InDesign use it, say its makers.<sup>13</sup> DirectWrite on Windows<sup>14</sup> and CoreText on a Mac<sup>15</sup> are two others. The name shows that the seller knows the subject. It does not replace step 2.
+   * Who has checked the text in each of our languages? Can that person read the language?
+   * How do we set the text to run from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md)? The page on [complex text layout](complex-text-layout.md) has a line that tests this.
+   * Can we use our own fonts?
+   * If a word is wrong, who repairs it, and where do we report it?
+2. **Try these words.** The designer copies them from the table into the tool, in the [Noto fonts](../fonts/noto-fonts.md) of the picture: Noto Sans for each script, and Noto Serif Tibetan. Then the designer compares the finished file with the picture. The rings show where to look:<sup>16</sup>
 
-The result depends on the text, the font, and the script and the language of the text.<sup>6</sup> The font carries more than glyphs. It also carries instructions, such as "when these two glyphs meet, use this one combined glyph instead" and "place this mark this far above that symbol".<sup>7</sup> The font holds the instructions, and the shaping engine follows them.
+<figure><img src="../../.gitbook/assets/shaping-engine-test-words.png" alt="Seven words, each shown twice: when the tool shapes the text, and when it does not. Without shaping, the letters of the two Arabic words stand apart and in the opposite order, and small marks pile up in the second word. In the first Hindi word, the tall mark stands after the first letter, and a small slanted mark hangs below. In the second Hindi word, a whole letter takes the place of the small hook on top. In the Tamil word, the round mark stands on the right. In the Thai word, two marks run into each other. In the Tibetan word, the curved mark is on the second letter, and the small letter below is under the last one. Orange rings are around these places."><figcaption><p>From top to bottom, the seven words of the table, in Noto fonts. Left: Chrome 159. Right: Pillow 11.3, with a setting that does not shape. December 2026.</p></figcaption></figure>
 
-The shaping engine also brings rules of its own for many scripts.<sup>8</sup> Moving the Devanagari vowel mark in the table above is one of those rules. With the most widely used kind of font, the people who make the font are told to leave that [reordering](reordering.md) out of it, because the shaping engine does it.<sup>9</sup>
+| Word | When the tool shapes it |
+| --- | --- |
+| Arabic: سلام ("peace") | The letters connect, except the last one |
+| Arabic: العَرَبِيَّة ("Arabic") | Each small mark is clear of the letters and of the other marks. Some tools connect the letters and still fail here<sup>17</sup> |
+| Hindi: हिन्दी ("Hindi") | A tall mark stands at the very start, and there is no small slanted stroke under the word, as in the ring |
+| Hindi: मार्च ("March") | A small hook stands on top, at the end |
+| [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md): மே ("May") | The mark with two loops stands on the left |
+| [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md): ที่นี่ ("here") | Two marks stand above each letter, one over the other |
+| [Tibetan](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད ("Tibetan") | The curved mark is on the first letter, and the small letter below is under the third. The dot in the middle is not a letter |
 
-Now that the idea is in place, here are the names that go with it. The most widely used font format is called [OpenType](../fonts/opentype.md).<sup>10</sup> An OpenType font keeps its instructions in two parts: [GSUB](../fonts/gsub.md) lists the glyphs to swap, and [GPOS](../fonts/gpos.md) lists where to place them. The shaping engines have names too. On Windows, much of this work is now done by a text system called DirectWrite, which followed an earlier one called Uniscribe.<sup>11</sup> On macOS it is CoreText.<sup>12</sup> HarfBuzz is another, used in Firefox, in Chrome, in LibreOffice (a free office suite) and in design tools such as Figma and Adobe InDesign.<sup>13</sup>
+3. **Ask somebody who reads the language.** You can compare shapes, and only a reader can say that a word is right. They add words of their own, because no list tests everything. For a script that is not in the table, this person writes the list.
+4. **Decide for each script.** The tool passes when every word is right in the finished file. This tests the tool, and not your own font: the pages on GSUB and GPOS have words for that. If a word is wrong, tell the seller, with a picture of the wrong word, a picture of the right one, and the name of the font. Until it is repaired, do not use the tool for this language.
 
-Shaping is not everything that happens to text on its way to the screen. HarfBuzz, for example, places the text it is given along one endless line, and leaves the decision of where a line breaks to other software.<sup>14</sup>
-
-Because a font only holds the glyphs and instructions, the right font is necessary but not enough. A font with every glyph and every instruction still depends on software that follows them. If a tool sets glyphs side by side without shaping them, Arabic comes out as separate letters and the Devanagari vowel mark lands on the wrong side, even though the font had everything needed.
-
-That gives you a way to tell two failures apart. Empty boxes mean that no available font has a glyph for the character, which is a [font coverage](../fonts/font-coverage.md) problem.<sup>15</sup> Separate Arabic letters usually mean that the glyphs were there, and that one of two things was missing. Either the font has no instructions for joining them,<sup>16</sup> or the tool did not follow the instructions. To find out which, first set the [letter spacing](../../design-terms/typography/letter-spacing.md) to zero, because in some tools extra space pulls the letters apart.<sup>17</sup> If they connect now, the spacing was the cause. If not, show the same word in the same tool with a font made for Arabic, such as one of the [Noto fonts](../fonts/noto-fonts.md). If the letters now connect, the first font was the problem. If they still stand apart, it is usually the tool. A Devanagari vowel mark on the wrong side usually means the tool, because moving it is the shaping engine's own job. And because different tools can use different shaping engines, check your text in every tool your team uses, not only in the browser.
+If your own team builds the tool, the developer adds a shaping engine, such as HarfBuzz, and tries the same words on the server too, the computer that makes the finished images. As with Pillow, the engine can be there on one computer and missing on another.
 
 ***
 
@@ -94,15 +123,27 @@ That gives you a way to tell two failures apart. Empty boxes mean that no availa
 
 <details>
 
-<summary>To test your tools: what should each one show? (7)</summary>
+<summary>To test your tools: what should each one show? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most of its letters connect. In a tool that does not shape text, all of them stand apart
+* [Design system](../../design-terms/design-system.md): names the tools that your team may use for each script. The best font cannot help in a tool without a shaping engine
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the vowel mark in कि belongs on the left. A tool that does not shape text shows it on the right
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect and change shape with their place in the word. The engine chooses the form by looking at the letters beside each one
 * [Language](../../language-terms/linguistics/language.md): test a word from each one in every tool, because different tools can use different engines
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): a change to the space between all the characters. In some tools it pulls connected letters apart, so set it to zero before you test a font or a tool
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Check that the engine puts each mark with the symbol it belongs to
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. An engine can shape one script correctly and another one wrongly
+
+</details>
+
+<details>
+
+<summary>To read the test words: what does each script need from the engine? (4)</summary>
+
+* [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew. Another part of the software works it out, so ask the seller about it too
+* [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): the engine moves some vowel marks to the left of their consonant
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): the engine places one mark above another. A word with only one mark on each consonant can look right without shaping
+* [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): the engine builds stacks of consonants. Without it, the lower part of a stack can slide under the next letter
 
 </details>
 
@@ -139,18 +180,18 @@ That gives you a way to tell two failures apart. Empty boxes mean that no availa
 
 1. "If you give HarfBuzz a font and a string containing a sequence of Unicode codepoints, HarfBuzz selects and positions the corresponding glyphs from the font, applying all of the necessary layout rules and font features" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
 2. "normally, a layout engine, toolkit, or other library will turn text into glyphs for you" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-3. "OpenType fonts contain a set of glyphs (that is, shapes to represent the letters, numbers, punctuation marks, and all other symbols)" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-4. "To decide, you need to analyze the whole string and determine the appropriate glyph for each character based on its position" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-5. "Because Devanagari and other Indic scripts have some dependent vowels that must be depicted to the left side of their consonant letter, the software that renders the Indic scripts must be able to reorder elements in mapping from the logical (character) store to the presentational (glyph) rendering" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
-6. "The shaping process is dependent on the input string, the active font, the script (or writing system) that the string is in, and the language that the string is in" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
-7. GSUB "Contains information about glyph substitutions to handle single glyph substitution" and "multiple glyph substitution (ligatures)"; GPOS "Contains information about X and Y positioning of glyphs to handle" several kinds, among them "mark attachment" - OpenType Layout overview (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
-8. "For many of the scripts supported in Unicode, these steps involve script-specific layout rules, including complex joining, reordering, and positioning behavior. Implementing these rules is the job of the shaping engine" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-9. "OpenType fonts should not have substitutions that attempt to perform the re-ordering" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
-10. "There are several font formats that a program might encounter, each of which has a set of standard text-shaping rules. The dominant format is OpenType" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
-11. The article, which explains "the Windows Unicode Script Processor (Uniscribe)", carries a note that it "describes the infrastructure in place prior to the DirectWrite platform that is now responsible for much of the text layout and display in Windows" - Windows glyph processing for OpenType fonts, part 1 (Microsoft) [https://learn.microsoft.com/en-us/typography/develop/processing-part1](https://learn.microsoft.com/en-us/typography/develop/processing-part1)
-12. "You could use Uniscribe if you are writing Windows software; you could use CoreText on macOS; or you could use HarfBuzz" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-13. "HarfBuzz is used in Android, Chrome, ChromeOS, Firefox, Flutter, GNOME, GTK+, KDE, Qt, LibreOffice, OpenJDK, XeTeX, Adobe Photoshop, Illustrator, InDesign, Microsoft Edge, Amazon Kindle, PlayStation, Godot Engine, Unreal Engine, Figma, Canva, QuarkXPress, Scribus, smart TVs, car displays, and many other places" - HarfBuzz README, Users [https://github.com/harfbuzz/harfbuzz/blob/main/README.md](https://github.com/harfbuzz/harfbuzz/blob/main/README.md)
-14. "HarfBuzz won't help you with line breaking, hyphenation, or justification. As mentioned above, HarfBuzz lays out the string along a single line of, notionally, infinite length" - What HarfBuzz doesn't do, HarfBuzz Manual [https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html](https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html)
-15. "The .notdef glyph is very important for providing the user feedback that a glyph is not found in the font" and "It is recommended that the shape of the .notdef glyph be either an empty rectangle" - Recommendations for OpenType Fonts, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/recom](https://learn.microsoft.com/en-us/typography/opentype/spec/recom)
-16. "Some legacy fonts may include a given character in the character map but lack the shaping information (e.g. OpenType layout tables or Graphite tables) necessary for correctly rendering text runs containing that character" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
-17. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
+3. "To decide, you need to analyze the whole string and determine the appropriate glyph for each character based on its position" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
+4. "Because Devanagari and other Indic scripts have some dependent vowels that must be depicted to the left side of their consonant letter, the software that renders the Indic scripts must be able to reorder elements in mapping from the logical (character) store to the presentational (glyph) rendering" - The Unicode Standard, Version 18.0, Chapter 12: South and Central Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/)
+5. "The shaping process is dependent on the input string, the active font, the script (or writing system) that the string is in, and the language that the string is in" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
+6. "For many of the scripts supported in Unicode, these steps involve script-specific layout rules, including complex joining, reordering, and positioning behavior. Implementing these rules is the job of the shaping engine" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
+7. "OpenType fonts should not have substitutions that attempt to perform the re-ordering" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
+8. "Raqm layout is recommended for all non-English text", and when it is not available, "basic layout will be used" - ImageFont module, Pillow documentation [https://pillow.readthedocs.io/en/latest/reference/ImageFont.html](https://pillow.readthedocs.io/en/latest/reference/ImageFont.html). In our test in December 2026, Pillow 11.3 on a Mac did not find Raqm, used its basic layout, and gave no error
+9. "The .notdef glyph is very important for providing the user feedback that a glyph is not found in the font" and "It is recommended that the shape of the .notdef glyph be either an empty rectangle" - Recommendations for OpenType Fonts, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/recom](https://learn.microsoft.com/en-us/typography/opentype/spec/recom)
+10. "Some legacy fonts may include a given character in the character map but lack the shaping information (e.g. OpenType layout tables or Graphite tables) necessary for correctly rendering text runs containing that character" - CSS Fonts Module Level 3, W3C Recommendation, section 5.2 [https://www.w3.org/TR/css-fonts-3/](https://www.w3.org/TR/css-fonts-3/)
+11. "HarfBuzz won't help you with bidirectionality" - What HarfBuzz doesn't do, HarfBuzz Manual [https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html](https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html)
+12. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: سلام with its letters stored in the opposite order. The letters connect to each other, in new shapes
+13. "HarfBuzz is used in Android, Chrome, ChromeOS, Firefox, Flutter, GNOME, GTK+, KDE, Qt, LibreOffice, OpenJDK, XeTeX, Adobe Photoshop, Illustrator, InDesign, Microsoft Edge, Amazon Kindle, PlayStation, Godot Engine, Unreal Engine, Figma, Canva, QuarkXPress, Scribus, smart TVs, car displays, and many other places" - HarfBuzz README, read on 30 December 2026 [https://github.com/harfbuzz/harfbuzz/blob/main/README.md](https://github.com/harfbuzz/harfbuzz/blob/main/README.md)
+14. "Language-guided script itemization, number substitution, and glyph shaping ensure that text in any script has the correct layout and rendering" - Introducing DirectWrite (Microsoft) [https://learn.microsoft.com/en-us/windows/win32/directwrite/introducing-directwrite](https://learn.microsoft.com/en-us/windows/win32/directwrite/introducing-directwrite)
+15. "You could use Uniscribe if you are writing Windows software; you could use CoreText on macOS; or you could use HarfBuzz" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
+16. Our own test, December 2026. Correct: Chrome 159 and Firefox 162 on a Mac, in Noto fonts. Without shaping: Pillow 11.3 with its basic layout, in the same fonts. The Thai word สวัสดี ("hello") looked right without shaping, so it is no test. The names of Hindi and Tibetan and the months are from the Unicode data collection CLDR, version of December 2026 [https://github.com/unicode-org/cldr/tree/main/common/main](https://github.com/unicode-org/cldr/tree/main/common/main)
+17. Our own test, December 2026: we put the ready-made connected shapes of Noto Sans Arabic into Pillow 11.3 by hand, in the order of the screen, with no shaping engine. سلام looked right. In العَرَبِيَّة, two marks touched each other, and one ran into the dot of its letter

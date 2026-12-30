@@ -188,7 +188,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Tamil script</summary>
+<summary>Backlinks: 9 pages that link to Tamil script</summary>
 
 **Writing systems & script terms (3):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Hanging baseline](hanging-baseline.md)
 
@@ -196,7 +196,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
 
-**Text shaping & layout terms (1):** [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md)
+**Text shaping & layout terms (2):** [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md)
 
 **Text encoding & character terms (2):** [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md) · [Surrogate pair](../../programming-terms/text-in-software/surrogate-pair.md)
 
