@@ -52,7 +52,7 @@ Letter case is the pairing of two forms of the same letter, a capital one and a 
 
 ### Why it matters in design systems
 
-A button label in capital letters, a small heading above a card, a row of navigation tabs: [design systems](../../design-terms/design-system.md) often set text in all capitals. Usually nobody retypes the words. A text [style](../../design-terms/design-systems/style.md) carries an uppercase setting, and the software changes the letters at the moment it shows them. The setting sits beside the [font](../fonts/font.md) size and the [weight](../fonts/font-weight.md), so it reads as one more visual choice.
+A button label in capital letters, a small heading above a card, a row of navigation tabs: [design systems](../../design-terms/design-system.md) often set text in all capitals. Usually nobody retypes the words. A text [style](../../design-terms/design-systems/style.md) carries an uppercase setting, and the software changes the letters at the moment it shows them. The style holds this setting together with the [font](../fonts/font.md) size and the [weight](../fonts/font-weight.md), so it reads as one more visual choice.
 
 It is a different kind of choice. Size and weight change how the same [characters](../text-in-software/character.md) are drawn, while uppercase shows other characters in their place, and which characters those are can depend on the language the text is written in. An uppercase style that was checked only with English words has been tested only with English rules.
 
