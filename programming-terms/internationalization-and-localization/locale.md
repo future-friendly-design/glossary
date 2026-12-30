@@ -85,7 +85,7 @@ The team takes these steps:
    * The price looks the same in `en-CA` and `fr-CA`: somebody typed the price as text, or the software did not get the locale.
    * `en-CA` shows `CA$1,234.50`: the place is missing.
    * The price has another currency: see the mistake below.
-   * The price is right, and the month is in another language than the page: somebody typed the date as text, or the software that writes it did not get the locale.
+   * The price is right, and the month, or a time such as "2 hours ago", is in another language than the page: somebody typed the date as text, or the software that writes it did not get the locale.
 
    Then change the region, close the product and open it again. Your choice has to be there.
 

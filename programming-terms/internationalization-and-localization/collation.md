@@ -93,7 +93,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 
 ### Common mistake
 
-**Sorting without naming the language.** Then the browser uses its own language, also when the person chose another one in your product. In our test, a page marked as Swedish still had Åsa beside Anna, because the browser was in English.<sup>19</sup> In a Swedish browser, the same list looks right, so your Swedish tester may not see the mistake. The developer names the locale each time. The browser does the same, with no error, when it has no rules for a language, as Chrome 159 has none for Icelandic: so the developer asks it with `Intl.Collator.supportedLocalesOf`, and sorts with ICU when the answer is empty.<sup>20</sup>
+**Sorting without naming the language.** Then the browser uses its own language, also when the person chose another one in your product. In our test, a page marked as Swedish still had Åsa beside Anna, because the browser was in English.<sup>19</sup> In a Swedish browser, the same list looks right, so your Swedish tester may not see the mistake. The developer names the locale each time. The browser does the same, with no error, when it has no rules for a language, as Chrome 159 has none for Icelandic. So the developer asks it with `Intl.Collator.supportedLocalesOf`, and sorts with ICU when the answer is empty.<sup>20</sup> For some languages, such as Plains Cree, CLDR has no order either. Then somebody who reads the language says whether the general order is right.
 
 ***
 

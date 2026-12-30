@@ -40,7 +40,7 @@ Localization is the work of adapting a product to one particular language and pl
 
 It is often written "l10n", because there are 10 letters between the l and the n.<sup>3</sup>
 
-**Localization is easy to mix up with [internationalization](internationalization.md),** the work that makes a product able to be adapted. Designers and developers do the internationalization first, and mostly once. Translators, and the other people who adapt the product, then do the localization for each language.<sup>4</sup>
+**Localization is easy to mix up with [internationalization](internationalization.md),** the work that makes a product able to be adapted. Designers and developers do the internationalization first, and mostly once. Translators and others then do the localization, for each language.<sup>4</sup>
 
 Translation is only one part of localization.<sup>5</sup> These things can change too: the way dates and prices are written ([locale](locale.md)), the order of a list ([collation](collation.md)), the side where a line starts ([text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)), and which part of a name comes first.<sup>6</sup> A picture can be misread, or give offence, in another culture.<sup>7</sup> Many of these habits are in [CLDR](cldr.md), a shared collection of data. People supply and check it for their own language.<sup>8</sup>
 
@@ -58,7 +58,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your shop is in English, and it adds Arabic. The components have passed the tests on the page about internationalization. The team then takes these steps, for each language:
 
-1. **Find two people who read Arabic.** The designer looks among customers and colleagues, or asks the company that translates. One person translates, and the other one reads the finished screens.<sup>17</sup> A translator already knows what each text should say, and may not notice that it is unclear. If you find only one person, let them do both. For a small language, start with its community ([endangered languages](../../language-terms/linguistics/endangered-language.md)). Agree on the time and the pay first.
+1. **Find two people who read Arabic.** The designer looks among customers and colleagues, or asks the company that translates. One person translates, and the other one reads the finished screens.<sup>17</sup> If you find only one person, let them do both. For a small language, start with its community ([endangered languages](../../language-terms/linguistics/endangered-language.md)). Agree on the time and the pay first.
 2. **Decide what people see when a translation is missing.** The person who decides on the release chooses, such as a product manager. In a small team, the designer and the developer choose together:
 
    | What you can do | When it fits | What can go wrong |
@@ -67,7 +67,7 @@ Say your shop is in English, and it adds Arabic. The components have passed the 
    | Show another language | People can use the screen without this text | They may not be able to read it. Ask them which language to show, and do not guess |
    | Leave the part out, or link to it and name its language | It is an extra, such as news | People miss something, and do not know it. USAGov writes "en inglés" (in English) behind such links on its Spanish site<sup>18</sup> |
 
-   To show another language, the developer looks for "fallback" in the documentation of your translation tool. The text needs its own [language tag](language-tag.md), here `lang="en"`. The accessibility standard WCAG 2.2 requires this at Level AA, with a few exceptions.<sup>19</sup> On an Arabic page, it also needs its own direction, `dir="ltr"`:
+   To show another language, the developer looks for "fallback" in the documentation of your translation tool. The text needs the [language tag](language-tag.md) of the language that people really see, here `lang="en"`. The accessibility standard WCAG 2.2 requires this at Level AA, with a few exceptions.<sup>19</sup> On an Arabic page, it also needs its own direction, `dir="ltr"`. The code sets both from the language that was used for this text. If somebody types them into the component, they stay when the translation arrives. To test that, add the translation: the Arabic text has to start on the right.
 
    <figure><img src="../../.gitbook/assets/localization-missing-translation.png" alt="Two copies of a box with an Arabic title and two Arabic buttons. The question between them is still in English. With nothing set, it says ?Delete 3 files, with the question mark at the beginning. With its own language and direction, it stands at the left and says Delete 3 files? with the question mark at the end."><figcaption><p>An English text in an Arabic box. The second box is right: the question mark is at the end, and the line starts on the left, as English does. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
@@ -77,19 +77,19 @@ Say your shop is in English, and it adds Arabic. The components have passed the 
    | You can see | The page with the test | Only a reader can say |
    | --- | --- | --- |
    | Is a label cut off? | [Text expansion](text-expansion.md), [Truncation](truncation.md) | Is the line broken in a good place? |
-   | Does the software write dates and prices for this locale? | The page on locale | Which digits do people expect? |
-   | Does a message with a number have all the forms of the language? | [ICU](icu.md) | Is each sentence right? |
-   | Is a list in the order that the page shows? | The page on collation | Do people find a name where they look? |
+   | Are dates and prices written for this locale? | The page on locale | Which digits do people expect? |
+   | Does the list of texts have a version for each form that a number needs? | [ICU](icu.md) | Is each sentence right? |
+   | In an Arabic list, do Arabic names stand before "Anna"?<sup>22</sup> | The page on collation | Do people find a name where they look? |
    | Do text fields and shortcuts work? | [Input method editor](input-method-editor.md), [Keyboard layout](keyboard-layout.md) | Can people type as they do every day? |
    | Is there an empty box? | [Tofu](../fonts/tofu.md) | Do the letters look right? |
 
-5. **Let the reader use the product.** The designer writes a few tasks, such as "buy a cup", and sits beside the reader.<sup>22</sup> Ask what each label, button and error message tells them, and whether people would say it like this.
+5. **Let the reader use the product.** The designer writes a few tasks, such as "buy a cup", and sits beside the reader.<sup>23</sup> Ask what each label, button and error message tells them, and whether people would say it like this.
 6. **Repair what the reader found,** and show it to them again:
 
    | What the reader found | Who changes it |
    | --- | --- |
    | A word that is wrong, or that nobody would say | The translator |
-   | The right word, with no room for it | The designer changes the component, and not the word |
+   | The right word, with no room for it | The designer, who changes the component |
    | A wrong date, price or order | The developer |
    | A sentence in pieces | The writer and the developer make it one message |
 
@@ -215,4 +215,5 @@ The language is ready when the reader can do every task, and nothing is left tha
 19. "The human language of each passage or phrase in the content can be programmatically determined except for proper names, technical terms, words of indeterminate language" and some other words - Understanding Success Criterion 3.1.2: Language of Parts (Level AA), W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html)
 20. "Mistranslation, possibly due to lack of contextual comments" - How to perform localization testing, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing](https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing)
 21. "there is also a risk that the translator struggles to identify the beginning and end of such messages, especially if the strings are not supplied to the translator together and in order" - Working with Composite Messages, W3C Internationalization [https://www.w3.org/International/articles/composite-messages/](https://www.w3.org/International/articles/composite-messages/)
-22. "A product team member who works side-by-side with the reviewer" - How to perform localization testing, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing](https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing)
+22. Our test, December 2026: in Chrome 159 and Firefox 162, the order for `ar` and `ar-EG` was أحمد, ياسمين, Anna, Zlatan. For English and German, and without a language, the names in Latin letters came first. The rules for Arabic say so: "reorder Arab" - collation data for Arabic, Unicode CLDR [https://github.com/unicode-org/cldr/blob/main/common/collation/ar.xml](https://github.com/unicode-org/cldr/blob/main/common/collation/ar.xml)
+23. "A product team member who works side-by-side with the reviewer" - How to perform localization testing, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing](https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing)

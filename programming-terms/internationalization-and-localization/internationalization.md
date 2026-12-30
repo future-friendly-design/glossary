@@ -41,7 +41,7 @@ It is often written "i18n", because there are 18 letters between the i and the n
 
 For example, here is one card in three languages:
 
-<figure><img src="../../.gitbook/assets/internationalization-three-cards.png" alt="One card in English, German and Arabic, with a picture of a cup, a title, a price and a button with an arrow. In German, the title needs two lines, and the button is wider and stands lower. In Arabic, the picture is on the right, the text starts on the right, and the arrow stands left of the label and points left. The handle of the cup is on the right in all three."><figcaption><p>The words, the price and the sides change. The picture of the cup does not. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/internationalization-three-cards.png" alt="One card in English, German and Arabic, with a picture of a cup, a title, a price and a button with an arrow. In German, the title needs two lines, and the button is wider and stands lower. In Arabic, the picture is on the right, the text starts on the right, and the arrow stands left of the label and points left. The price is €12.50 in English and 12,50 € in German, and has Arabic digits in Arabic. The handle of the cup is on the right in all three."><figcaption><p>The words, the price and the sides change. The picture of the cup does not. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
 This is one [component](../../design-terms/component.md), and some of its parts can change. A product that was made in one [language](../../language-terms/linguistics/language.md) often has parts that cannot. Internationalization finds and changes them:
 
@@ -50,19 +50,19 @@ This is one [component](../../design-terms/component.md), and some of its parts 
 | The words | A translator cannot reach words that were typed into the code | Keeps every text in a list apart from the code, and loads a translated list in its place.<sup>3</sup> The list also has the names of buttons that show only an icon, such as "More" for three dots. Software that reads the screen aloud says them<sup>4</sup> |
 | How long a text is ([text expansion](text-expansion.md)) | A longer label is cut off ([truncation](truncation.md)), or leaves its box | Lets the text wrap onto the next line, and lets the box grow<sup>5</sup> |
 | The order of a sentence | The pieces "You have", "3" and "new messages" come out in the wrong order<sup>6</sup> | Writes one sentence with a gap for the number.<sup>7</sup> Code such as [ICU](icu.md) fills it |
-| Dates, numbers, prices, and times such as "2 hours ago" | 03/04 is March 4 in the United States, and 3 April in most of Europe<sup>8</sup> | Saves only the date or the number. Software writes the text for the reader's [locale](locale.md), a code for a language and often a place, with shared data ([CLDR](cldr.md))<sup>9</sup> |
+| Dates, numbers, prices, and times such as "2 hours ago" | 03/04 is March 4 in the United States, and 3 April in most of Europe<sup>8</sup> | Saves the date, the number, or the amount with its currency. Software writes the text for the reader's [locale](locale.md), a code for a language and often a place, with shared data ([CLDR](cldr.md))<sup>9</sup> |
 | The order of a list ([collation](collation.md)), and capitals ([case mapping](case-mapping.md)) | People do not find a name, or a word in capitals is spelled wrongly | Names the language in the code that sorts the list or changes the letters<sup>10</sup> <sup>11</sup> |
 | The side where a line starts ([text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)) | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) start on the right,<sup>12</sup> and icons and space stay on the wrong side | Describes sides as start and end, and not as left and right.<sup>13</sup> Flips the arrows that mean next or back<sup>14</sup> |
 | The [characters](../text-in-software/character.md) | A name in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages, is not saved, or shows as empty boxes | Stores text with [Unicode](../text-in-software/unicode.md),<sup>15</sup> chooses [fonts](../fonts/font.md) that have a shape for each character ([font coverage](../fonts/font-coverage.md)),<sup>16</sup> and marks the language of a text with a [language tag](language-tag.md)<sup>17</sup> |
 | How people type | A chat sends half a message ([input method editor](input-method-editor.md)), or a shortcut is on another key ([keyboard layout](keyboard-layout.md)) | Tests text fields with an input method editor, and shortcuts with other keyboards<sup>18</sup> |
 
-**Internationalization is easy to mix up with [localization](localization.md).** Localization adapts a product to one language and place, translation included. Designers and developers do the internationalization first, so that translators can do their part of the localization.<sup>19</sup>
+**Internationalization is easy to mix up with [localization](localization.md).** Localization adapts a product to one language and place, translation included, and starts again with each language. Designers and developers do the internationalization first, so that translators can then do their part.<sup>19</sup>
 
-**Most of it is done once.** When GOV.UK Pay, a service for paying the UK government online, added Welsh, most of the work was making the product easy to translate.<sup>20</sup> Many languages could then use the same pages, but Arabic would need changes to them.<sup>21</sup> Localization starts again with each language.
+**Most of it is done once.** When GOV.UK Pay, a service for paying the UK government online, added Welsh, most of the work was making the product easy to translate.<sup>20</sup> Many languages could then use the same pages, but Arabic would need changes to them.<sup>21</sup>
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), internationalization (making a product able to be adapted to other languages and places) is part of your components and of content, the words in your product, and is related to text direction and to localization. It matters because a component is made once and used on many screens. If one side or width in it cannot change, all of these screens are wrong in another language. So your team has to decide which words, sizes and sides in a component are fixed, and which can change with the language. Then people can read and use the whole component in their own language.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), internationalization (making a product able to be adapted to other languages and places) is part of your components and of content, the words in your product, and is related to text direction and to localization. It matters because a component is made once and used on many screens. A side or a width that cannot change is then wrong on all of them. So your team has to decide which words, sizes and sides in a component are fixed, and which can change with the language. Then people can read and use the whole component in their own language.
 
 Say your product has this card, only in English. The team takes these steps before anybody translates it:
 
@@ -76,20 +76,21 @@ Say your product has this card, only in English. The team takes these steps befo
    | Button | Its smallest height | Its width and its number of lines |
    | Arrow | Its size, its place after the label, and the space between them | The side, and the way it points |
 
-2. **Build it.** The developer takes each text from the list, gives the button a minimum height and no fixed width, and uses start and end in the code. The arrow follows the direction of the text, and not the language, so it is right for Hebrew and Urdu too.
-3. **Test the room.** The developer puts fake text into the card, as the page on [pseudolocalization](pseudolocalization.md) shows. The designer looks: can you read the title and the label from the first character to the last?
+2. **Build it.** The developer takes each text from the list, gives the button a minimum height and no fixed width, lets its label wrap, and uses start and end in the code. The arrow follows the direction of the text, and not the language.
+3. **Test the room.** The developer puts fake text into the card, as the page on [pseudolocalization](pseudolocalization.md) shows. The designer looks: can you read the title and the label from the first character to the last, and does all of it stay inside the button and the card? After a repair, look at the English card again.
 4. **Test the sides.** The developer opens a test page and the browser's console, a place to run code, and pastes `document.documentElement.dir = "rtl"`. The words stay in English, and the rest has to look like the Arabic card. The designer compares:
 
    | What you see | What is wrong |
    | --- | --- |
    | The text still starts on the left | The code says left, and not start |
-   | The arrow touches the label | The space between them is set on the left side |
+   | The arrow touches the label | The space is set on the left or right, and not on the start or end |
    | The arrow stands left of the label, and points right | Nobody flipped it, or the code flips it only for one language |
    | The handle of the cup is on the left | The picture was mirrored |
+   | Nothing moves | Look for another `dir` in the code. It can set the direction of a box inside |
 
-5. **Test the price.** The developer changes the locale to `de-DE`. If the price still has a period, somebody typed it as text, or the software did not get the locale.
+5. **Test the price.** On the test page, the developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. If one is different, somebody typed a part of it, the software did not get the whole locale, or the code takes the currency from the place.
 
-The component is ready when it passes these three tests, and all its texts are in the list. The tests do not show whether taller text fits, or whether the words are right. For that, somebody has to read the real translation on the finished screen (localization).
+The component is ready when it passes these three tests, and all its texts are in the list. These tests do not show whether taller text fits, or whether the words are right. The page on localization has the test for that.
 
 ### Common mistake
 
@@ -97,8 +98,8 @@ The component is ready when it passes these three tests, and all its texts are i
 
 ### In practice
 
-* **Name component [children](../../design-terms/design-systems/child-component.md) based on logical property names.** Children are the parts inside, such as the icon in a button. Logical properties are names in [CSS](../css.md), the code that styles web pages, that say start and end, and not left and right: `padding-inline-start`, and not `padding-left`.<sup>23</sup> Use the same two words for the layers in your design file, and for [properties](../../design-terms/design-systems/component-property.md) and [tokens](../../design-terms/design-token.md) that are about one side: `icon-start`, and not `icon-left`. The start is on the left in English and on the right in Arabic,<sup>24</sup> and the name is right in both. The designer and the developer agree on it before the component is published. A new name later can be a [breaking change](../../design-terms/breaking-change.md): other people then have to repair their work.
-* **In content guidelines, ask for whole sentences.** These guidelines are the rules for the words in your product. If you have none, write in the specification that "You have {count} new messages" is one message. A translator has to be able to move the gap to any place in it.<sup>25</sup>
+* **Name component [children](../../design-terms/design-systems/child-component.md) based on logical property names.** Children are the parts inside, such as the icon in a button. Logical properties are names in [CSS](../css.md), the code that styles web pages, that say start and end, and not left and right: `padding-inline-start`, and not `padding-left`.<sup>23</sup> Use the same two words for the layers in your design file, and for [properties](../../design-terms/design-systems/component-property.md) and [tokens](../../design-terms/design-token.md) that are about one side: `icon-start`, and not `icon-left`. The start is on the left in English and on the right in Arabic,<sup>24</sup> and the name is right in both. The designer and the developer agree on it before the component is published. A new name later can be a [breaking change](../../design-terms/breaking-change.md), and other people have to repair their work.
+* **In the rules for the words in your product, ask for whole sentences.** "You have {count} new messages" is one message. A translator has to be able to move the gap to any place in it.<sup>25</sup>
 
 ***
 
