@@ -209,7 +209,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 25 pages that link to Han characters script</summary>
+<summary>Backlinks: 26 pages that link to Han characters script</summary>
 
 **Writing systems & script terms (8):** [CJK](cjk.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Syllabary](syllabary.md) · [Writing system](writing-system.md)
 
@@ -221,7 +221,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Internationalization & localization terms (3):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
 
-**Text encoding & character terms (4):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Plane / Basic Multilingual Plane](../../programming-terms/text-in-software/plane-bmp.md)
+**Text encoding & character terms (5):** [Character](../../programming-terms/text-in-software/character.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Normalization](../../programming-terms/text-in-software/normalization.md) · [Plane / Basic Multilingual Plane](../../programming-terms/text-in-software/plane-bmp.md) · [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md)
 
 </details>
 

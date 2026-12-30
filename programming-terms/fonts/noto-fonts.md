@@ -124,7 +124,7 @@ Because the collection is large, load only the families you need. If a family is
 
 <details>
 
-<summary>Backlinks: 38 pages that link to Noto fonts</summary>
+<summary>Backlinks: 39 pages that link to Noto fonts</summary>
 
 **Font terms (8):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
 
@@ -134,7 +134,7 @@ Because the collection is large, load only the families you need. If a family is
 
 **Text shaping & layout terms (1):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md)
 
-**Text encoding & character terms (1):** [Unicode Standard](../text-in-software/unicode-standard.md)
+**Text encoding & character terms (2):** [Combining mark](../text-in-software/combining-mark.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
 
 **Browse by topic (1):** [Reference sources](../../terms/reference-sources.md)
 

@@ -20,7 +20,7 @@ related:
   - unicode
 child_of: combining-mark
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors:
   - sam-gordashko
 further_reading:
@@ -38,13 +38,23 @@ tags:
 
 A spacing combining mark is a [character](character.md) that attaches to a character before it and takes up its own width on the line, rather than sitting only above or below that character.
 
-For example, in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) the consonant `क` (ka) plus the aa-mark `ा` becomes `का` (kaa); this [mark](../../language-terms/writing-systems-and-scripts/mark.md) sits to the right and takes its own width. Others sit to the left: in `कि` (ki), the mark `ि` is shown before the consonant and stored after it.<sup>1</sup>
+For example, in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the [script](../../language-terms/writing-systems-and-scripts/script.md) that Hindi is written in, the consonant `क` (ka) with the vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md) for "aa" becomes का (kaa). This mark stands to the right of the consonant, and the text gets wider. The vowel mark for "i" stands to the left, as in कि (ki), although it is stored after the consonant.<sup>1</sup>
+
+A spacing combining mark is one of the three kinds of [combining mark](combining-mark.md), a character that attaches to one before it. [Unicode](unicode.md), the standard that aims to give every character a number, gives this kind the short name `Mc`.<sup>2</sup> These are common in [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md), where many vowel marks ([matra](../../language-terms/writing-systems-and-scripts/matra.md)s) sit beside the consonant and occupy real horizontal space.
+
+The other two kinds go somewhere else. A nonspacing mark, such as most [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), sits above, below or through the character. An [enclosing mark](enclosing-mark.md) goes around it. Only the spacing kind has a width of its own.
+
+A consonant and its spacing combining mark usually count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>3</sup> So `क` counts as one and का counts as one, and का is wider.
 
 ### Why it matters in design systems
 
-Not every attaching mark sits above or below the symbol it belongs to. In many scripts of South and Southeast Asia, some vowel marks are written beside the consonant, in line with it. In Devanagari and many others, such a mark is still one part of a single written unit, and the computer stores it as a separate character attached to the one before it. But it takes up room of its own, which an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) usually does not.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a spacing combining mark is part of the text in your labels, and is related to the [components](../../design-terms/component.md) that hold that text, such as a table or a tag, and to the scripts that your product supports. It matters because two words can have the same number of units for a reader, and need different amounts of room. So your team has to decide how a component gets its width: from the text itself, measured in its [font](../fonts/font.md), and not from a count. Then the end of a name is not cut off.
 
-That is the spacing combining mark. A [combining mark](combining-mark.md) is any character that attaches to one before it. [Unicode](unicode.md) sorts combining marks into three kinds, and this is the kind with a width of its own. Its short name there is `Mc`.<sup>2</sup> These are common in [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md), where many vowel marks ([matra](../../language-terms/writing-systems-and-scripts/matra.md)s) sit beside the consonant and occupy real horizontal space. Code that counts every combining mark as having no width leaves too little room for them, so the end of a label can be cut off. The consonant and its mark still usually count as one [grapheme cluster](grapheme-cluster.md), one unit as far as a reader is concerned, not two.<sup>3</sup>
+Say your product shows a table of names. A developer gives the column room for a number of grapheme clusters, and tests it with the Hindi name नमन (Naman), which fits. Then दीपिका (Deepika) signs up. A reader counts three units in each name, but each unit of दीपिका has a vowel mark that takes up room. In our test with six Devanagari fonts, दीपिका was 46 to 70 percent wider than नमन. A single का was 34 to 48 percent wider than `क`.<sup>4</sup> So the end of the longer name is cut off.
+
+The designer changes the specification of the table: "The column grows with the longest name. If there is no more room, the name continues on a second line, also when it is one word." On a web page, a developer then takes away the fixed width, and the browser measures the text by itself. In our test, a browser did not break दीपिका by itself, so the developer has to allow that in the code.<sup>5</sup> Some code has to know the width before the text is shown, for example in a chart. There the developer can ask the browser with `measureText()`, which gives back the width of a text in a font.<sup>6</sup> The font has to be loaded first.
+
+Test the table with names that have these marks, such as दीपिका. A name such as नमन has none, so it does not show the problem. For more names, and for longer words, ask somebody who reads the [language](../../language-terms/linguistics/language.md).
 
 ***
 
@@ -60,13 +70,26 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 
 <details>
 
-<summary>To make room for it: how much wider does the text get? (5)</summary>
+<summary>To make room for it: how much wider does the text get? (7)</summary>
 
 * [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md): a family of scripts used across South and Southeast Asia. These marks are common in them, so test the width of a label with real words in each one you support
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. `का` takes more room than `क`, although both are one unit for a reader
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. का takes more room than `क`, although both are one unit for a reader
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. An accent usually adds no width and this kind of mark does, so a test with `é` does not show the difference
+* [Language](../../language-terms/linguistics/language.md): what a community speaks, signs or writes. Test the width with names and words from each language that you support, and ask somebody who reads it for long ones
 * [Matra](../../language-terms/writing-systems-and-scripts/matra.md): the mark for a vowel in a Brahmic script. Many sit beside the consonant and need room there, and others sit above or below it
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts of South and Southeast Asia have these marks, and the Latin script does not, so a test in English does not show the problem
 * [Unicode](unicode.md): the standard that gives every character a number. It puts these marks in a class of their own, `Mc`, so ask a developer to measure text that has them, or a label can be too narrow
+
+</details>
+
+<details>
+
+<summary>To write a specification: where does the width come from? (4)</summary>
+
+* [Component](../../design-terms/component.md): a reusable piece of an interface. If it gets its width from a count, a name with these marks can be cut off
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that a component measures its text, so that nobody has to decide it again for each language
+* [Enclosing mark](enclosing-mark.md): goes around a character, and not beside it. Its shape can be bigger than the character, and a measured width can leave that out, so look at the text on the screen too
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The same word has another width in another font, so measure it in the font that the product loads
 
 </details>
 
@@ -74,7 +97,7 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 
 <summary>To count, cut or select text: what belongs together? (3)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. The mark is one of its own, so `का` counts as two in the code
+* [Character](character.md): the basic unit of text that software stores. The mark is one of its own, so का counts as two in the code
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It usually holds the consonant and its mark, so a cursor has to pass both in one step
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. When a cut leaves out a vowel mark, the reader sees another syllable
 
@@ -99,3 +122,6 @@ That is the spacing combining mark. A [combining mark](combining-mark.md) is any
 1. "Some Indic vowel signs are rendered to the left of a consonant letter or consonant cluster, even though their logical order in the Unicode encoding follows the consonant letter" - The Unicode Standard, Version 18.0, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 2. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
 3. The rule "Do not break before SpacingMarks" applies to extended grapheme clusters, the default kind, and the definition of SpacingMark names some spacing marks that "are specifically excluded", such as U+102B MYANMAR VOWEL SIGN TALL AA - Unicode Standard Annex #29: Grapheme Cluster Boundary Rules [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundary\_Rules](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundary_Rules)
+4. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with the fonts Noto Sans Devanagari, Kohinoor Devanagari, Devanagari MT, Devanagari Sangam MN, ITF Devanagari and Shree Devanagari 714. The letters of the two names differ too, so only part of the difference between the names comes from the marks
+5. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: in a box that was too narrow, दीपिका stayed on one line and ran out of the box. With `overflow-wrap: anywhere` it broke into दीपि and का, between two grapheme clusters
+6. "returns a TextMetrics object that contains information about the measured text (such as its width, for example)" - CanvasRenderingContext2D: measureText() method, MDN [https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/measureText](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/measureText)

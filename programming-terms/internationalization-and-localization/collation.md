@@ -13,7 +13,7 @@ summary: Collation is the set of rules that software follows to put text in orde
 related: [locale, icu, cldr, localization, internationalization]
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-29
 contributors: [sam-gordashko]
 further_reading:
   - title: "Intl.Collator (MDN)"
@@ -57,11 +57,11 @@ Language is not the only thing that changes the order. Inside a single language,
 
 Not every [script](../../language-terms/writing-systems-and-scripts/script.md) has one fixed order to fall back on. [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) can be sorted by how they are pronounced or by how they are drawn.<sup>11</sup> Sorting them by sound usually needs the pronunciation to be kept with the text,<sup>12</sup> which in a product can mean one more field in the form and one more column in the data.
 
-Search follows sorting. If the rules of a language sort two symbols as the same one, a search in that language should treat them as the same one too.<sup>13</sup>
+Search follows sorting. If the rules of a language sort two symbols as the same one, a search in that language should treat them as the same one too.<sup>13</sup> A search can also ignore accents, so that `Zoe` finds `Zoë`, and the rules for that differ by language too. With English rules, `Ostlund` finds `Östlund`. With Swedish rules it does not.<sup>14</sup>
 
-The shared rulebook for all of this is the Unicode Collation Algorithm. It gives one starting order for every character, built so that it can be adjusted for each language.<sup>14</sup> It is published as Unicode Technical Standard #10, which is a specification of its own and not a part of the [Unicode Standard](../text-in-software/unicode-standard.md).<sup>15</sup> The adjustments for many languages are published in [CLDR](cldr.md), a public collection of language conventions. Software chooses a set of rules from a [locale](locale.md), the code that says which language and regional conventions the reader expects. The order follows the reader and not the names: in a list of cities, a German reader expects a Swedish city in its German place too.<sup>16</sup>
+The shared rulebook for all of this is the Unicode Collation Algorithm. It gives one starting order for every character, built so that it can be adjusted for each language.<sup>15</sup> It is published as Unicode Technical Standard #10, which is a specification of its own and not a part of the [Unicode Standard](../text-in-software/unicode-standard.md).<sup>16</sup> The adjustments for many languages are published in [CLDR](cldr.md), a public collection of language conventions. Software chooses a set of rules from a [locale](locale.md), the code that says which language and regional conventions the reader expects. The order follows the reader and not the names: in a list of cities, a German reader expects a Swedish city in its German place too.<sup>17</sup>
 
-Those published rules are worth reading before you trust what you remember about a language. The standard rules for Spanish move one letter: ñ goes after n.<sup>17</sup> A second, optional set of Spanish rules, called traditional, also sorts ch after c and ll after l.<sup>18</sup> Which of the two a Spanish reader expects is a question to ask, and the answer may differ between a phone book and a product catalogue.
+Those published rules are worth reading before you trust what you remember about a language. The standard rules for Spanish move one letter: ñ goes after n.<sup>18</sup> A second, optional set of Spanish rules, called traditional, also sorts ch after c and ll after l.<sup>19</sup> Which of the two a Spanish reader expects is a question to ask, and the answer may differ between a phone book and a product catalogue.
 
 For a [design system](../../design-terms/design-system.md), this turns "sort A to Z" into three questions for every sorted list: which language's order, for what purpose, and what happens to an entry in a script that has no A and no Z. Write the answers into the specification of the [component](../../design-terms/component.md). And look at the label on the control, because a sort button that says "A to Z" has already assumed the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).
 
@@ -112,13 +112,13 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Collation</summary>
+<summary>Backlinks: 11 pages that link to Collation</summary>
 
 **Internationalization & localization terms (5):** [CLDR](cldr.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md)
 
 **Language & linguistic terms (3):** [Autonym](../../language-terms/linguistics/autonym.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md)
 
-**Text encoding & character terms (2):** [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+**Text encoding & character terms (3):** [Normalization](../text-in-software/normalization.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
 
 </details>
 
@@ -142,8 +142,9 @@ For a [design system](../../design-terms/design-system.md), this turns "sort A t
 11. "For non-alphabetic scripts such as East Asian ideographs, collation can be either phonetic or based on the appearance of the character" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1 Introduction [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
 12. "Phonetic sorting of Han characters requires use of either a lookup dictionary of words or, more typically, special construction of programs or databases to maintain an associated phonetic spelling for the words in the text" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1.4 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
 13. "if two letters are treated as identical base letters for sorting, then those letters should also be treated as identical for searching" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1.5 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
-14. "This standard includes the Default Unicode Collation Element Table (DUCET), which is data specifying the default collation order for all Unicode characters, and the CLDR root collation element table that is based on the DUCET. This table is designed so that it can be tailored to meet the requirements of different languages and customizations" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1.9 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
-15. "A Unicode Technical Standard (UTS) is an independent specification. Conformance to the Unicode Standard does not imply conformance to any UTS" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, Status [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
-16. "Collation is not a property of strings. In a list of cities, with each city correctly tagged with its language, a German user will expect to see all of the cities sorted according to German order" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
-17. The `standard` collation for Spanish holds one rule, `&N<ñ<<<Ñ` - CLDR 48, common/collation/es.xml [https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml](https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml)
-18. The `traditional` collation for Spanish adds two rules, `&C<ch<<<Ch<<<CH` and `&l<ll<<<Ll<<<LL` - CLDR 48, common/collation/es.xml [https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml](https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml)
+14. "an unaccented query character matches that character or any accented version of that character" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 11.2 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html). Our own test, December 2026, in Chrome 159 and Firefox 162, with `Intl.Collator`, the setting `usage: "search"` and `sensitivity: "base"`, for `en` and `sv`
+15. "This standard includes the Default Unicode Collation Element Table (DUCET), which is data specifying the default collation order for all Unicode characters, and the CLDR root collation element table that is based on the DUCET. This table is designed so that it can be tailored to meet the requirements of different languages and customizations" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1.9 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
+16. "A Unicode Technical Standard (UTS) is an independent specification. Conformance to the Unicode Standard does not imply conformance to any UTS" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, Status [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
+17. "Collation is not a property of strings. In a list of cities, with each city correctly tagged with its language, a German user will expect to see all of the cities sorted according to German order" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
+18. The `standard` collation for Spanish holds one rule, `&N<ñ<<<Ñ` - CLDR 48, common/collation/es.xml [https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml](https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml)
+19. The `traditional` collation for Spanish adds two rules, `&C<ch<<<Ch<<<CH` and `&l<ll<<<Ll<<<LL` - CLDR 48, common/collation/es.xml [https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml](https://github.com/unicode-org/cldr/blob/release-48/common/collation/es.xml)

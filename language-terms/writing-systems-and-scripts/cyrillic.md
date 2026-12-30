@@ -179,7 +179,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Cyrillic script</summary>
+<summary>Backlinks: 22 pages that link to Cyrillic script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Greek script](greek-script.md) · [Latin script](latin-script.md) · [Mongolian script (traditional)](mongolian-script.md) · [Orthography](orthography.md) · [Text direction](text-direction.md)
 
@@ -193,7 +193,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (1):** [Code point](../../programming-terms/text-in-software/code-point.md)
+**Text encoding & character terms (2):** [Code point](../../programming-terms/text-in-software/code-point.md) · [Normalization](../../programming-terms/text-in-software/normalization.md)
 
 </details>
 
