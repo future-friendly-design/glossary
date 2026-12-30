@@ -14,7 +14,7 @@ related:
   - iso-639
   - component
 status: voice-passed
-updated: 2026-12-28
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -44,7 +44,7 @@ The name that people use for themselves is the [autonym](autonym.md). An autonym
 
 ### Why it matters in design systems
 
-An exonym, the name that outsiders use for a language or a place, matters most when a product shows that name to somebody who does not speak the language. The name can be in a form, a translation tool, a search box or on a map. The reader needs the word they already know, so the right exonym depends on the language of the page.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), an exonym is part of content, the words in your product, and is related to the languages you support and to search. An exonym, the name that outsiders use for a language or a place, matters most when a product shows that name to somebody who does not speak the language. The name can be in a form, a translation tool, a search box or on a map. The reader needs the word they already know, so the right exonym depends on the language of the page.
 
 When the language of the page changes, many exonyms on it change too. In a translation tool, the label `日本語 (Japanese)` helps people who cannot read `日本語`.<sup>7</sup> The word in brackets is the exonym, and on a French page it becomes `japonais`.<sup>8</sup> The new word is often longer or shorter (see [text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)), so the [component](../../design-terms/component.md) that holds the label needs room for each language of the product.
 
@@ -78,9 +78,10 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 <details>
 
-<summary>To choose which name to show: which one fits the reader and the community? (3)</summary>
+<summary>To choose which name to show: which one fits the reader and the community? (4)</summary>
 
 * [Autonym](autonym.md): the name people use for their own language. Show it when somebody chooses the language they want to read. In a form that asks about languages, show each name as it is in the language of the form, such as "Japanese" in English
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. An exonym can be in a form, a translation tool, a search box or on a map, and many exonyms change with the language of the page
 * [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write down which name a community prefers, with the date and who told you
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Exonyms have to be translated for every language of the product, and autonyms do not
 

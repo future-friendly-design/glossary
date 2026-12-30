@@ -15,7 +15,7 @@ related:
   - autonym
   - orthography
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,7 +54,7 @@ No single test separates a dialect from a language. Swedish and Norwegian speake
 
 ### Why it matters in design systems
 
-A dialect can change a word, a spelling or a sound while the language stays the same. That matters most to a [design system](../../design-terms/design-system.md) when people read, search or speak in their own words.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a dialect is part of language support (the work that lets people use a product in their own language), and is related to the text, the search and the voice features in your product. A dialect can change a word, a spelling or a sound while the language stays the same. That matters most to a design system when people read, search or speak in their own words.
 
 When a product offers a second dialect, the first thing to change is the text. Some dialects have their own spelling rules, which are part of their [orthography](../writing-systems-and-scripts/orthography.md), so one language can need two versions of the text on a button or in a label. A version for one place can have its own [locale](../../programming-terms/internationalization-and-localization/locale.md), a code for a language and a location, such as `en-CA`, `en-GB` or `en-US`. The language picker then changes too. If you offer only one kind of French, the option can say "French". If you offer two, it is clearer to name both, such as "French (Canada)" and "French (France)",<sup>11</sup> and the longer names need room in the [component](../../design-terms/component.md).
 

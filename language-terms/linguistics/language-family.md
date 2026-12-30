@@ -12,7 +12,7 @@ related:
   - dialect
   - glottolog
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,7 +41,7 @@ Some languages have no known relatives. They are called isolates,<sup>4</sup> an
 
 ### Why it matters in design systems
 
-A language family is like a map of how languages are related. The map is most useful to a [design system](../../design-terms/design-system.md) when a team works with many languages at once, such as a long list of languages or a set of translations.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a language family is part of the research behind language support (the work that lets people use a product in their own language), and is related to the languages in your product and to the translation of its text. A language family is like a map of how languages are related. The map is most useful to a design system when a team works with many languages at once, such as a long list of languages or a set of translations.
 
 The map shows history, and not how a language is written. Hindi and Urdu are both in the Indo-European family,<sup>6</sup> so a team that supports Hindi may expect Urdu to be a small step. But Hindi is written in [Devanagari](../writing-systems-and-scripts/devanagari.md),<sup>7</sup> and Urdu in the [Arabic script](../writing-systems-and-scripts/arabic-script.md),<sup>8</sup> so a [font](../../programming-terms/fonts/font.md) chosen for Hindi may not work for Urdu. The Arabic script runs from right to left,<sup>9</sup> so most of the page has to be mirrored, and its components have to work in both directions. English and Spanish, two more languages of the family, use the [Latin script](../writing-systems-and-scripts/latin-script.md) and may be able to share a font, while a font for Russian has to cover [Cyrillic](../writing-systems-and-scripts/cyrillic.md).<sup>10</sup> One family can use many [scripts](../writing-systems-and-scripts/script.md), so the script has to be looked up for each language.
 

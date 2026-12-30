@@ -14,7 +14,7 @@ related:
   - script
   - locale
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,7 +54,7 @@ These terms sit close to language:
 
 ### Why it matters in design systems
 
-Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a [design system](../../design-terms/design-system.md) most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same typeface, if its fonts have the [glyphs](../../programming-terms/fonts/glyph.md), the shapes, for every symbol and mark the new language uses. Checking for the glyphs is only the first step. The software also has to pick the right glyphs and place any marks well. The orthography of the new language can also change what the text needs: the stacked marks of Vietnamese need more line height, and French uses other quotation marks than English does. Longer words and different formats can also break a layout. Adding a language with a different direction or script is often a much bigger job.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a language is part of content, what people read, hear or watch in your product, and is related to the layout of your pages and, when the language is written, to its writing system. Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a design system most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same typeface, if its fonts have the [glyphs](../../programming-terms/fonts/glyph.md), the shapes, for every symbol and mark the new language uses. Checking for the glyphs is only the first step. The software also has to pick the right glyphs and place any marks well. The orthography of the new language can also change what the text needs: the stacked marks of Vietnamese need more line height, and French uses other quotation marks than English does. Longer words and different formats can also break a layout. Adding a language with a different direction or script is often a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
