@@ -47,7 +47,7 @@ A language can have a code and still have little or nothing in CLDR, and a brows
 
 And this is what two browsers showed when we asked for the name of each language and for a date:
 
-<figure><img src="../../.gitbook/assets/cldr-two-browsers.png" alt="Two tables. In Chrome 159, the names are csw, crk and sgw, and each date is Friday, April 3, 2026. In Firefox 162, the name of Swampy Cree and its date are in syllabics, the name of Plains Cree is in English, and Sebat Bet Gurage is sgw. The last two dates are in English."><figcaption><p>Chrome shows a code in place of each name, and writes each date in English, the language of the browser. Firefox has Swampy Cree. On a Mac, December 2026.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cldr-two-browsers.png" alt="Two tables. In Chrome 159, the names are csw, crk and sgw, and each date is Friday, April 3, 2026. In Firefox 162, the name of Swampy Cree and its date are in syllabics, the name of Plains Cree is in English, and Sebat Bet Gurage is sgw. The last two dates are in English."><figcaption><p>Chrome shows a code in place of each name, and writes each date in the language of the browser, here English. Firefox has Swampy Cree. On a Mac, December 2026.</p></figcaption></figure>
 
 **How a language gets into CLDR.** People who use the language supply the data and check it, on a website called the [Survey Tool](https://cldr.unicode.org/index/survey-tool). It is usually open once a year.<sup>11</sup> Anyone can look, and you need an account to propose something.<sup>12</sup> Native speakers can get a guest account.<sup>13</sup> A new language is added only when somebody promises to supply its data.<sup>14</sup> If the basic data does not come, CLDR can take the language out again.<sup>15</sup> When people disagree, they vote. All guests together have one vote, and the vote of an organization counts four times as much. A tribal government, a university or an NGO, an organization that does not belong to a government, can apply to be one.<sup>16</sup>
 
@@ -59,7 +59,7 @@ CLDR is one of the tools of [internationalization (i18n)](internationalization.m
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), CLDR is part of the data behind your [components](../../design-terms/component.md), and is related to locales and to the languages you support. It matters because a language picker or a date can show a code, or another language, when the data is missing, and no error appears. So your team has to decide what your product shows when CLDR, or a browser, has no name or date format for a language. Then people find their language in the picker, and can read every date.
 
-Say your product adds Plains Cree. The words are translated. But in Chrome the picker shows `crk`, and in Chrome and Firefox the dates are in English. The developer tells you, "CLDR has its name in English, and no dates. And Chrome leaves out the name." The team takes these steps:
+Say your product adds Plains Cree. The words are translated. But in Chrome the picker shows `crk`, and in Chrome and Firefox the dates are in the language of the browser, such as English. The developer tells you, "CLDR has its name in English, and no dates. And Chrome leaves out the name." The team takes these steps:
 
 1. **Ask which language it is.** The designer asks the people who will use the product which Cree language they read, and in which [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages. Cree is written in [syllabics](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) and in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). The [Language Subtag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) has the code.
 2. **See what is missing.** The developer opens each browser that you support, and its console, a place to run code. There, the developer pastes these two lines, with the code of your language in the first:
@@ -69,7 +69,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format()
    ```
 
-   A name and a date in the language: the browser has both. A code, a name in English or a date in English: that part is missing. In Firefox, `crk` gave "Plains Cree" and an English date.
+   A name and a date in the language: the browser has both. A code, or a name or a date in the language of your browser: that part is missing. In Firefox set to English, `crk` gave "Plains Cree" and an English date.
 
 3. **Take the name from the community,** and not from the browser. Ask how they write the name of their language ([autonym](../../language-terms/linguistics/autonym.md)). The developer saves it with the translations of your product.
 4. **Choose the date together with the community:**
