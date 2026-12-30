@@ -109,7 +109,7 @@ A fact about the term itself, such as that a resource has a free and a paid vers
 
 For example, for tracking (Claude's example; the page has its own words): "If we zoom out to look at a design system, tracking is part of typography, and is related to text styles and scripts. It matters because your team chooses the tracking of a text style, and every label with that style gets it. A little space can make a small label in English easier to read. Hindi is written in the Devanagari script, where the symbols of a word are meant to touch, so your team sets the tracking to zero for Hindi, and the words stay whole."
 
-**These pages keep their own openings,** because Sam wrote or approved them: every page in Writing systems & scripts, such as Script, Writing system, Text direction and Symbol, and also Baseline, Line height, Autonym and Phoneme.
+**These pages keep their own openings,** because Sam wrote or approved them: every page in Writing systems & scripts, such as Script, Writing system, Text direction and Symbol, and also Baseline and Line height.
 
 ### Fill in the blanks
 

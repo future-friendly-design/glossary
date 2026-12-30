@@ -28,7 +28,7 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 ## What is particular to this kind
 
 - **Definition:** the example is part of it, led in with "For example".
-- **Why it matters in design systems:** starts with [the template](every-page.md#why-it-matters-in-design-systems). Autonym and Phoneme keep their own openings.
+- **Why it matters in design systems:** starts with [the template](every-page.md#why-it-matters-in-design-systems).
 - **Do and don't:** a short table with two columns, Do and Don't; see [every-page.md](every-page.md#guidance).
 - **Common mistake:** one, or two when each is real and different.
 - **Future friendly approach to ...:** follows the same rules as in [Sam's own subjects](own-subject.md) and [record 0028](../../adr-decisions/0028-our-own-approach-has-its-own-section.md). Here "Do and don't" and "Example" stay where they are.

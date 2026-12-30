@@ -66,10 +66,10 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
 
    ```js
    tag = "crk";
-   new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format()
+   new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format() + " / " + new Intl.RelativeTimeFormat(tag).format(-2, "hour")
    ```
 
-   Both have to be in the language. If one is not, check the code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree" and an English date.
+   The name, the date and "2 hours ago" have to be in the language. A code such as `M04` or `-2 h` means that the words are missing. If one part is wrong, check the code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree", and the rest in English.
 
 3. **Take the name from the community,** and not from the browser. Ask how they write the name of their language ([autonym](../../language-terms/linguistics/autonym.md)). The developer saves it with the translations of your product.
 4. **Choose the date together with the community:**
@@ -78,13 +78,15 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    | --- | --- |
    | The month as a word, in their language | Saves the twelve names, the order of day, month and year, and the words for times such as "2 hours ago", with your translations. The community supplies them all |
    | Only digits, as in 2026-04-03 | Writes this form for every reader of the language. W3C says that it cannot be misread, and that it is less friendly.<sup>18</sup> The words for times such as "2 hours ago" still come from your translations |
-   | The date in another language that they read, such as French | Gives the software a list: `["crk", "fr-CA"]`. It takes the first one that it has.<sup>19</sup> The date then needs the [language tag](language-tag.md) of the language that was used, which can differ between browsers. The developer reads it with `resolvedOptions().locale` |
+   | The date in another language that they read, such as French | Gives the software a list: `["crk", "fr-CA"]`. It takes the first one that it has.<sup>19</sup> The date then needs the [language tag](language-tag.md) of the language that was used, which can differ between browsers. The developer reads it with `resolvedOptions().locale`. For Hawaiian, Firefox had the date, and still wrote `-2 h`.<sup>19</sup> Such words come from your translations |
 
-5. **Look at the finished screen.** The designer does this in each browser, with somebody who reads the language. No code stands in the place of a name, each date is the one that you chose, and a time such as "2 hours ago" is in words that people can read. In our test, Firefox 162 had the date in Hawaiian, and wrote `-2 h` for that time.<sup>19</sup> If this happens, the words come from your translations, as in step 4. If the developer writes a test in code, it does not expect one exact text from CLDR, because the data changes with new versions.
+   The developer uses the saved words only for this language. The others keep their forms from CLDR.
+
+5. **Look at the finished screen.** The designer does this in each browser, with somebody who reads the language. No code stands in the place of a name, each date is the one that you chose, and a time such as "2 hours ago" is in words. If the developer writes a test in code, it does not expect one exact text from CLDR, because the data changes with new versions.
 
 ### Common mistake
 
-**Correcting a wrong date by hand, on one screen.** The next screen still has the mistake. First the developer checks which locale the code passes to the software that writes the date. If that is right, somebody who reads the language compares the date with [the data](https://www.unicode.org/cldr/charts/49/summary/root.html). Choose the language there first, because the link opens "Root", which is not a language. If the data is wrong, [tell CLDR](https://cldr.unicode.org/requesting_changes), and it can be repaired for everybody.<sup>20</sup> If the data is right, the browser may have an older copy of it. In our test, Firefox 162 still wrote January in Kikuyu, a language of Kenya, with the older name.<sup>21</sup> Until a new version of the browser has the right words, save them with your translations, as in step 4, for every screen.
+**Correcting a wrong date by hand, on one screen.** The next screen still has the mistake. First the developer checks which locale the code passes to the software that writes the date. If that is right, somebody who reads the language compares the date with [the data](https://www.unicode.org/cldr/charts/49/summary/root.html). Choose the language there first, because the link opens "Root", which is not a language. If the data is wrong, [tell CLDR](https://cldr.unicode.org/requesting_changes), and it can be repaired for everybody.<sup>20</sup> If the data is right, the browser may have an older copy of it. In our test, Firefox 162 still wrote January in Kikuyu, a language of Kenya, with the older name.<sup>21</sup> Then the developer saves the right words for every screen, as in step 4.
 
 ***
 

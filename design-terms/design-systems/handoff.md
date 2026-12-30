@@ -122,7 +122,7 @@ To make the next handoff easier, try this. If another way suits your team, use i
 * [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision, so "why is it not blue?" has an answer after the meeting is forgotten
 * [Documentation](documentation.md): shows people how to use a part. It can say what happens when the text is long or when something fails
 * [Interaction state](interaction-state.md): how a component looks while somebody uses it. If the loading button is not drawn, the question can come two weeks later
-* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ar` for Arabic. A developer may not recognize the language of a quote, so write its tag beside it, and "right to left" if it runs that way
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ar` for Arabic. A developer may not recognize the language of a text, so write its tag beside it, and "right to left" if it runs that way
 
 </details>
 
