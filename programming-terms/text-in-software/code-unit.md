@@ -18,7 +18,7 @@ related:
   - character-encoding
 child_of: character-encoding
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -55,7 +55,7 @@ So one text can have a different count in each encoding, and the count is often 
 | `न` | 1 | 1 | 3 | 1 |
 | 👍 | 1 | 1 | 4 | 2 |
 | दीपिका (Deepika), a Hindi name | 3 | 6 | 18 | 6 |
-| 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam [script](../../language-terms/writing-systems-and-scripts/script.md)<sup>3</sup> | 5 | 5 | 20 | 10 |
+| The word 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam [script](../../language-terms/writing-systems-and-scripts/script.md)<sup>3</sup> | 5 | 5 | 20 | 10 |
 
 If you see boxes in the last row, your device has no font for Adlam ([tofu](../fonts/tofu.md)). The numbers stay the same.
 
@@ -79,7 +79,7 @@ These texts show whether the counter counts clusters, and whether one of them is
 
 | Paste this | What has to happen |
 | --- | --- |
-| 𞤆𞤵𞤤𞤢𞤪 (Pular) | The counter shows 5, and the whole word is saved |
+| The word 𞤆𞤵𞤤𞤢𞤪 (Pular) | The counter shows 5, and the whole word is saved |
 | दीपिका शर्मा (Deepika Sharma), a Hindi name | The counter shows 6, and the whole name is saved |
 | 🧑🏽‍🤝‍🧑🏻 eight times | The counter shows 8. All eight are saved, or the form says that the text is too long |
 | 🧑🏽‍🤝‍🧑🏻 nine times | The form says that the text is too long |

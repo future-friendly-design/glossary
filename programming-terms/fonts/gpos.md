@@ -71,7 +71,7 @@ So test the font before it goes into the text style. These words are a start:
 
 | Language | Words |
 | --- | --- |
-| Arabic | العَرَبِيَّة ("Arabic"), كِتَابًا ("a book") and سلام ("peace"). The page on GSUB has the same words, and says how their letters should look |
+| Arabic | The words العَرَبِيَّة ("Arabic"), كِتَابًا ("a book") and سلام ("peace"). The page on GSUB has the same words, and says how their letters should look |
 | Hindi | किंतु ("but") and कृपया ("please"). The dot has to stand above the क, and the small curve under the क |
 | Vietnamese | Tiếng Việt ("Vietnamese"), and Nguyễn (a family name), also in capitals |
 | Yoruba | ẹ́ and its capital Ẹ́. The page on [combining marks](../text-in-software/combining-mark.md) shows how to list the other letters |
