@@ -144,9 +144,9 @@ Ask these questions before the smaller font goes out:
 
 <details>
 
-<summary>Backlinks: 14 pages that link to Font subsetting</summary>
+<summary>Backlinks: 15 pages that link to Font subsetting</summary>
 
-**Font terms (6):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
+**Font terms (7):** [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [SIL fonts](sil.md) · [Tofu](tofu.md)
 
 **Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md)
 

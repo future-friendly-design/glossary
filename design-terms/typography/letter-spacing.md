@@ -156,7 +156,7 @@ Say your small form labels look crowded, so a designer adds a little letter spac
 
 <details>
 
-<summary>Backlinks: 25 pages that link to Letter spacing</summary>
+<summary>Backlinks: 26 pages that link to Letter spacing</summary>
 
 **Typography (4):** [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Tracking](tracking.md)
 
@@ -170,7 +170,7 @@ Say your small form labels look crowded, so a designer adds a little letter spac
 
 **Programming Terms (1):** [CSS](../../programming-terms/css.md)
 
-**Font terms (2):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Ligature](../../programming-terms/fonts/ligature.md)
+**Font terms (3):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md)
 
 **Text shaping & layout terms (2):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md)
 

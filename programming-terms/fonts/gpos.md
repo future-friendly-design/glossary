@@ -15,7 +15,7 @@ related:
   - text-shaping
 child_of: opentype
 status: voice-passed
-updated: 2026-12-27
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,35 +36,53 @@ tags:
 
 GPOS is the part of a font file that tells software where to place each glyph in relation to the glyphs around it.<sup>1</sup>
 
-GPOS is one of the parts of a font in the [OpenType](opentype.md) format, the most widely used one.<sup>2</sup> It is also one of the tools of [text shaping](../text-shaping-and-layout/text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that does it, reads GPOS from the font.<sup>3</sup>
+A [glyph](glyph.md) is one of the shapes stored in a [font](font.md). For example, here are the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) word كَتَبَ ("he wrote") and the Yoruba letter ẹ́, with GPOS and without it. The rings show where to look:
 
-The name is short for Glyph Positioning. A [glyph](glyph.md) is one of the shapes stored in a [font](font.md).
+<figure><img src="../../.gitbook/assets/gpos-marks.png" alt="An Arabic word and a letter e with an accent above and a dot below, each shown twice. With GPOS, every mark stands above or below its letter. Without GPOS, the last short line of the Arabic word hangs beside its letter, the dot below it has moved to the left, and the accent touches the right side of the e. An orange ring is around each of the three."><figcaption><p>The same text in Noto Sans Arabic and Noto Sans, and in copies of these fonts from which we took GPOS out. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+
+Without GPOS, the browser had to guess where the [marks](../../language-terms/writing-systems-and-scripts/mark.md) go. A mark is a [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) that is added to another symbol, such as a letter. A mark in the wrong place can make a word hard to read, or change what it says.<sup>2</sup>
+
+The name is short for Glyph Positioning. GPOS is one of the parts of a font in the [OpenType](opentype.md) format.
+
+In a horizontal line, placing is often simple: place a glyph, move along by its width, and place the next one.<sup>3</sup> GPOS is for the cases where that is not enough:
+
+| What needs placing | Example | When it goes wrong |
+| --- | --- | --- |
+| A mark above or below a letter | The Arabic vowel marks in بَ (ba), بِ (bi) and بُ (bu)<sup>4</sup> | The mark floats beside the letter, or touches it |
+| A mark on another mark | The two marks of the Vietnamese ế, in a font that builds it from parts. The upper mark is a [tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md)<sup>5</sup> | The two marks touch |
+| The dots of a letter, in a font that keeps each dot as a glyph of its own | The dot of ب in Noto Sans Arabic<sup>6</sup> | The dot moves away from its letter, also in a word with no vowel marks |
+| Two letters with a gap between them | `A` beside `V` | The pair looks too far apart. Closing the gap is called [kerning](../../design-terms/typography/kerning.md)<sup>7</sup> |
+
+The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) scripts need this too, when an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is a glyph of its own.<sup>8</sup> For é, many fonts have one ready glyph, and then there is nothing to place.
+
+The measurements fit only the glyphs of one font, because the right place depends on the height and the width of the letter.<sup>9</sup> So regular and bold each have their own.
+
+The font does not place anything. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), a part of the software, reads GPOS and follows it. This is one part of [text shaping](../text-shaping-and-layout/text-shaping.md). First the software swaps glyphs, from a list called [GSUB](gsub.md), and then it places the final ones.<sup>10</sup> So GSUB says which glyph, and GPOS says where it goes.
+
+Software should always place marks,<sup>11</sup> and people can switch kerning off.<sup>12</sup> Placing marks and kerning are both [OpenType features](opentype-features.md), which are names for groups of instructions.
 
 ### Why it matters in design systems
 
-Choosing a font for a [design system](../../design-terms/design-system.md) usually means choosing its GPOS too, and that affects where [marks](../../language-terms/writing-systems-and-scripts/mark.md), the [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) that attach to other symbols, sit in the labels. With the wrong choice, marks can float, collide or pile up. If somebody changes the font in a [text style](../../design-terms/design-systems/text-style.md), the text properties that a team sets once and reuses, the marks in that text can move. When a mark is a separate glyph, the measurements for placing it should come from the font. An OpenType font usually keeps them in its GPOS. A font can have a glyph for every mark in a [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages, and still lack the measurements for placing them.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), GPOS is part of the font files that your product loads, and is related to your [text styles](../../design-terms/design-systems/text-style.md) and to the marks in your [languages](../../language-terms/linguistics/language.md). It matters because a text style puts one font on many labels, and that font decides where the marks in all of them stand. So your team has to decide which words with marks a font has to pass, before a text style gets that font. Then people can read every word, with each mark where it belongs.
 
-In a [language](../../language-terms/linguistics/language.md) that uses many marks, a mark in the wrong place can make a word hard to read or change what it says.<sup>4</sup> In Yoruba, no single [character](../text-in-software/character.md) holds ẹ́, a letter with one mark above it and one below, so software usually has to place at least one of its marks, with measurements from the font.<sup>5</sup>
+Say your product is in Arabic, and the designer gives the text style for labels a new font. The labels look right, because everyday Arabic is usually written without its short vowel marks.<sup>13</sup> Later the product adds lessons for children, and those words have vowel marks. Now the marks hang beside their letters. The new font is the cause, and until now no label showed it.
 
-You cannot edit GPOS in a design tool. What you can do is choose fonts with care and test them, because the placing information comes from the font itself.<sup>6</sup> So test a font with real words that carry marks, in each tool your team uses. Include a letter that has no ready-made character, such as ẹ́. Then ask someone who reads the script whether the marks sit where they should.
+So test the font before it goes into the text style. These words are a start:
 
-Every symbol you see on screen has been put in an exact spot. Often the rule is simple. Place a glyph, move along by its width, and place the next one.<sup>7</sup>
+| Language | Words |
+| --- | --- |
+| Arabic | العَرَبِيَّة ("Arabic"), كِتَابًا ("a book") and سلام ("peace"). The page on GSUB has the same words, and says how their letters should look |
+| Vietnamese | Tiếng Việt ("Vietnamese"), and Nguyễn (a family name), also in capitals |
+| Yoruba | ẹ́ and its capital Ẹ́. The page on [combining marks](../text-in-software/combining-mark.md) shows how to list the other letters |
 
-That simple rule is not enough for a lot of writing:
+Then take four steps:
 
-| What needs placing                                                                                      | Example                                                                                                                                                                                             | When it is not placed well                                                                                                               |
-| ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Two letters whose shapes leave a gap between them                                                       | `A` next to `V`                                                                                                                                                                                     | The pair looks too far apart. Closing the gap is called [kerning](../../design-terms/typography/kerning.md).<sup>8</sup> |
-| A mark that belongs above or below a symbol | The [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) vowel marks in `بَ` (ba), `بِ` (bi), `بُ` (bu)                                                                      | The mark sits too high, too low, or on top of the symbol.<sup>9</sup>                                                    |
-| A mark that sits on another mark                                                                        | The Vietnamese ế in Tiếng Việt, where a [tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md), which shows the tone of the syllable, sits on top of a mark that changes the vowel | In a font that builds ế from separate parts, the two marks can overlap.<sup>10</sup>                                          |
+1. **Finish the list.** Somebody who reads the language, such as your translator, adds words. Use whole words, and not only single letters: an Arabic letter has another shape at the start, in the middle and at the end of a word, and a mark needs a place on each shape. Include a mark above, a mark below, and two marks on one letter.
+2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font, and its marks can look right. The page on combining marks says how.
+3. **Look at the words in large type,** such as `4rem` (64 pixels). The designer looks for marks that hang beside their letter, touch it, or touch each other. The exact place can differ from font to font: in Arabic, the mark for "i" can stand below the letter, or above it under a second mark.<sup>14</sup> So the person who reads the language decides whether each word is right. Then look at the real size. If a mark is cut off, the [line height](../../design-terms/typography/line-height.md) may be too small.
+4. **Decide.** The text style gets the font when every word passes. If a word fails, find the cause with the three questions in step 4 of the page on GSUB: is it the same file, is it the font, or is it the software? Use the same weight for the comparison, such as bold beside bold. If it is the font, keep the old font for that language until you find one that passes.
 
-The measurements for this are kept in the font, because they depend on the font's own glyphs. The right spot for a mark depends on the height and width of the symbol it belongs to.<sup>11</sup> GPOS is where an OpenType font usually keeps those measurements.
-
-The font does not place anything. A font is a file, and the placing is done by the shaping engine, which reads GPOS and follows it. It does this after any glyphs have been swapped for others, so that it is placing the final glyphs.<sup>12</sup> Those swaps are listed in a second part of the font, called [GSUB](gsub.md). GSUB says which glyphs. GPOS says where they go.
-
-Kerning is a refinement that gives better typographic quality,<sup>13</sup> and in a design tool you can often switch it off. Placing marks is different, because the word itself can depend on it.
-
-The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) needs its marks placed too. In Latin, [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) or [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) text, Microsoft's guide for font makers has the shaping engine place each separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) on its base letter in this way.<sup>14</sup> The base letter is the letter that the accent belongs to, such as the e in é.
+Keep the words beside the text style, and use them again each time its font changes. A checker for [font coverage](font-coverage.md) cannot replace this test, because a font can have a glyph for every mark and still put the marks in the wrong place.
 
 ***
 
@@ -80,13 +98,15 @@ The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script
 
 <details>
 
-<summary>To add a language: does its text have marks to place? (6)</summary>
+<summary>To add a language: does its text have marks to place? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its vowel marks sit above or below a letter. Test a word with those marks, and not only the plain letters
+* [Combining mark](../text-in-software/combining-mark.md): a character that attaches to the one before it, such as an accent. Its page tests single letters, and an Arabic mark also needs whole words
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): an accent can be stored apart from its letter, so test a Cyrillic word that is stored that way
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): as in Latin, an accent can be stored apart from its letter, so test a Greek word that is stored that way
 * [Language](../../language-terms/linguistics/language.md): a mark in the wrong place can make another word, so ask somebody who reads the language to check
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): it has accents to place when they are stored apart from their letters, so do not test only the scripts that are known for their marks
+* [Line height](../../design-terms/typography/line-height.md): the space that one line of text takes up. A mark can stand in the right place and still be cut off, so look at both
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. A font can have shapes for a script's marks, and no measurements for placing them
 
 </details>
@@ -140,16 +160,16 @@ The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script
 ## Cited sources
 
 1. "The Glyph Positioning table (GPOS) provides precise control over glyph placement for sophisticated text layout and rendering in each script and language system that a font supports" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
-2. "There are several font formats that a program might encounter, each of which has a set of standard text-shaping rules. The dominant format is OpenType" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
-3. "Apply OpenType GPOS features to position glyphs or marks" - Developing OpenType Fonts for Devanagari Script (Microsoft), Shaping Engine [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
-4. "These writing systems require controlled placement of all marks in relation to one another for legibility and linguistic accuracy" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
-5. "{ẹ́}", in the list of characters commonly used to write Yoruba (`exemplarCharacters`), where the braces hold a letter that is stored as more than one character - Unicode CLDR, release 49.1, language data for Yoruba [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/yo.xml)
-6. "All the information controlling the substitution and relative positioning of glyphs during glyph processing is contained within the font itself" - Windows glyph processing for OpenType fonts, part 1 (Microsoft) [https://learn.microsoft.com/en-us/typography/develop/processing-part1](https://learn.microsoft.com/en-us/typography/develop/processing-part1)
-7. "For some writing systems (or scripts) and languages, the process is simple, requiring the shaper to do little more than advance the horizontal position forward by the correct amount for each successive glyph" - Shaping concepts, HarfBuzz Manual [https://harfbuzz.github.io/shaping-concepts.html](https://harfbuzz.github.io/shaping-concepts.html)
-8. "A pair adjustment positions two glyphs with respect to one another. Kerning is an example of pair adjustment" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
-9. "A mark-to-base attachment positions combining marks with respect to base glyphs, as when positioning vowels, diacritical marks, or tone marks in Arabic, Hebrew, and Vietnamese" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
-10. "A mark-to-mark attachment positions one mark relative to another, as when positioning tone marks with respect to vowel diacritical marks in Vietnamese" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
-11. "exactly where you should draw the breve depends on the height and width of the preceding zhe glyph. To find the right position, you need to consult the table inside the font (the GPOS table) that contains positioning information" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-12. "Using positioning information in the GPOS table and baseline offset information in the BASE table, the client then positions the glyphs" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
-13. "Apply feature 'kern' to provide pair kerning between base glyphs requiring adjustment for better typographical quality" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
-14. "Apply feature 'mark' to position diacritic glyphs to the base glyph" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
+2. "These writing systems require controlled placement of all marks in relation to one another for legibility and linguistic accuracy" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
+3. "For some writing systems (or scripts) and languages, the process is simple, requiring the shaper to do little more than advance the horizontal position forward by the correct amount for each successive glyph" - Shaping concepts, HarfBuzz Manual [https://harfbuzz.github.io/shaping-concepts.html](https://harfbuzz.github.io/shaping-concepts.html)
+4. "A mark-to-base attachment positions combining marks with respect to base glyphs, as when positioning vowels, diacritical marks, or tone marks in Arabic, Hebrew, and Vietnamese" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
+5. "A mark-to-mark attachment positions one mark relative to another, as when positioning tone marks with respect to vowel diacritical marks in Vietnamese" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
+6. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac. In Noto Sans Arabic, ب is one glyph for the curve and one for the dot. In a copy without GPOS, the dot of كتب moved to the left. In Arial and Tahoma, the letter and its dot are one glyph
+7. "A pair adjustment positions two glyphs with respect to one another. Kerning is an example of pair adjustment" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
+8. "Apply feature 'mark' to position diacritic glyphs to the base glyph" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
+9. "exactly where you should draw the breve depends on the height and width of the preceding zhe glyph. To find the right position, you need to consult the table inside the font (the GPOS table) that contains positioning information" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
+10. "Using positioning information in the GPOS table and baseline offset information in the BASE table, the client then positions the glyphs" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
+11. 'mark': "In recommended usage, this feature triggers positioning of mark glyphs required for correct layout. It should always be applied" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko)
+12. 'kern': "when activated by default for a text run, it should be possible for users to disable it for that run" - Registered features, k-o, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko)
+13. "In Modern Standard Arabic short vowel diacritics are usually not shown, except in dictionaries, educational materials, and where the pronunciation needs to be made clear" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+14. "When kasra and shadda diacritics appear together, the kasra may be below the base character (right), or below the shadda (left), depending on the font" - Arabic orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
