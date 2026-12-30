@@ -161,7 +161,7 @@ So it's important to check that the font you are using supports all the language
 
 <details>
 
-<summary>Backlinks: 118 pages that link to Font</summary>
+<summary>Backlinks: 120 pages that link to Font</summary>
 
 **Font terms (18):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -179,7 +179,7 @@ So it's important to check that the font you are using supports all the language
 
 **Text shaping & layout terms (4):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Reordering](../text-shaping-and-layout/reordering.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
-**Text encoding & character terms (8):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Code point](../text-in-software/code-point.md) · [Combining mark](../text-in-software/combining-mark.md) · [Enclosing mark](../text-in-software/enclosing-mark.md) · [Spacing combining mark](../text-in-software/spacing-combining-mark.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
+**Text encoding & character terms (10):** [Character](../text-in-software/character.md) · [Character encoding](../text-in-software/character-encoding.md) · [Code point](../text-in-software/code-point.md) · [Combining mark](../text-in-software/combining-mark.md) · [Enclosing mark](../text-in-software/enclosing-mark.md) · [Full-width](../text-in-software/full-width.md) · [Grapheme](../text-in-software/grapheme.md) · [Spacing combining mark](../text-in-software/spacing-combining-mark.md) · [Unicode](../text-in-software/unicode.md) · [Unicode Standard](../text-in-software/unicode-standard.md)
 
 **Browse by topic (2):** [Reference sources](../../terms/reference-sources.md) · [Typography](../../terms/typography.md)
 

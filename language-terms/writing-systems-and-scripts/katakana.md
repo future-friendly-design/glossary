@@ -181,13 +181,15 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Katakana script</summary>
+<summary>Backlinks: 7 pages that link to Katakana script</summary>
 
 **Writing systems & script terms (4):** [CJK](cjk.md) · [Han characters script](han-characters.md) · [Hiragana script](hiragana.md) · [Syllabary](syllabary.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
 **Typography (1):** [Tracking](../../design-terms/typography/tracking.md)
+
+**Text encoding & character terms (1):** [Full-width](../../programming-terms/text-in-software/full-width.md)
 
 </details>
 

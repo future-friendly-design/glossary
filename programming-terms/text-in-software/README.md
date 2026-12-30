@@ -8,7 +8,7 @@ That trip is not always one to one. What a reader counts as one [character](char
 
 ### Why it matters
 
-Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a name field cuts the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because of its accent, open [Normalization](normalization.md). If a name shows odd characters, open [Character encoding](character-encoding.md).
+Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a name field cuts the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because of its accent, open [Normalization](normalization.md). If it misses words in Thai or Japanese, open [Segmentation](segmentation.md). If a form refuses the digits that somebody types, such as `０１２` or `٠١٢`, open [Full-width](full-width.md). If a name shows odd characters, open [Character encoding](character-encoding.md).
 
 If this is new to you, start with [Character](character.md).
 
@@ -127,7 +127,7 @@ Segmentation is the process of dividing text into meaningful units, such as sent
 
 #### Character forms
 
-Some characters exist in more than one width or form, which affects how text lines up in a column.
+Some characters exist in more than one width or form. That affects how text lines up in a column, and whether a form accepts a number that somebody types.
 
 [**Full-width**](full-width.md)
 
