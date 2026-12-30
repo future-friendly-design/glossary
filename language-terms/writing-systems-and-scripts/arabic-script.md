@@ -155,7 +155,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To make words stand out: do bold and italic work in this script? (2)</summary>
 
 * [Faux bold](../../programming-terms/fonts/faux-bold.md): an imitation of bold that software makes when there is no bold font. In Arabic, it can make the dots of a letter run together, so load a real bold
-* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation of italic that software makes by slanting the shapes. One guide for subtitles says not to use italic in Arabic, so ask a reader how to show a title
+* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation of italic that software makes by slanting the shapes. Sources differ on slanted letters in Arabic, so ask a reader how to show a title
 
 </details>
 

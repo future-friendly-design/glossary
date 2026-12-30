@@ -106,6 +106,8 @@ Your team can find this before the people who read Thai do:
 
 Two scripts can also stand side by side, such as a Thai name in an English sentence. Both fonts then get the same number, and one can still look darker.<sup>14</sup> The designer looks at such a sentence with somebody who reads Thai, at the size of the product. If the name stands out although it should not, look for a Thai font with strokes about as thick as those of your English font.
 
+This is the order when your team adds a script. Start with the list of weights in step 1. Then choose which files to load (the page on variable fonts), look for faked styles (the page on faux bold), and decide how the language shows titles and emphasis ([Faux italic](faux-italic.md)).
+
 ***
 
 ## References
@@ -147,12 +149,13 @@ Two scripts can also stand side by side, such as a Thai name in an English sente
 
 <details>
 
-<summary>To add a script: do the weights still work? (7)</summary>
+<summary>To add a script: do the weights still work? (8)</summary>
 
 * [Character](../text-in-software/character.md): software chooses a font for each character, so a name in another script may be shown in a font with fewer weights
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Two or three scripts can share a line there, so their weights have to look even
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Medium and regular can look the same in a font that has no medium, so the difference is lost
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. If it looks too heavy or too light beside the main font, try another fallback
+* [Faux italic](faux-italic.md): italic that software imitates by slanting the shapes. A new script may have no italic, so decide how it shows titles and emphasis
 * [Language](../../language-terms/linguistics/language.md): ask people who read it whether they can see each step of weight, because a step that is clear in English can be too small in another font
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Another script is often shown in another font, so list the weights for each script
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some fonts for Thai have only one or two weights, so look at every step of weight with a Thai word
