@@ -82,7 +82,7 @@ Say your product has this card, only in English. The team takes these steps befo
    * The picture stands on the right, and the handle of the cup is still on its right side.
    * The arrow stands left of the label and points left, with the same space between them.
 
-   English text may still start on the left, because it can have a direction of its own. Look at the text again when it is in Arabic.
+   English text or a button can have a direction of its own, and still look as in English, so look again when the words are in Arabic. The test can also miss an arrow that is flipped only for Arabic.
 
 5. **Test the price.** On the test page, the developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. In euros, the price has to show €.
 
