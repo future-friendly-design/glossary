@@ -95,9 +95,9 @@ The larger problem is whether a layout exists at all. For most of the world's la
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Keyboard layout</summary>
+<summary>Backlinks: 12 pages that link to Keyboard layout</summary>
 
-**Internationalization & localization terms (3):** [Input method editor (IME)](input-method-editor.md) · [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md)
+**Internationalization & localization terms (4):** [CLDR](cldr.md) · [Input method editor (IME)](input-method-editor.md) · [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md)
 
 **Writing systems & script terms (4):** [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 

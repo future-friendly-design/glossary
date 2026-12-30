@@ -169,7 +169,7 @@ Judging the fallback on your own screen. Somebody who designs or builds the prod
 
 <details>
 
-<summary>Backlinks: 56 pages that link to Fallback font</summary>
+<summary>Backlinks: 57 pages that link to Fallback font</summary>
 
 **Font terms (13):** [Ascent and descent](ascent-and-descent.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Variable font](variable-font.md)
 
@@ -183,7 +183,7 @@ Judging the fallback on your own screen. Somebody who designs or builds the prod
 
 **Programming Terms (1):** [CSS](../css.md)
 
-**Internationalization & localization terms (1):** [Case mapping](../internationalization-and-localization/case-mapping.md)
+**Internationalization & localization terms (2):** [Case mapping](../internationalization-and-localization/case-mapping.md) · [Language tag](../internationalization-and-localization/language-tag.md)
 
 **Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 

@@ -10,17 +10,20 @@ keywords:
   - ICU4C
   - ICU4J
 level: advanced
-depth: core
+depth: deep
 summary: ICU is a widely used collection of ready-made code that products reuse to handle text and local conventions in many languages, such as formatting a date or sorting a list.
 related:
   - cldr
   - collation
   - segmentation
   - locale
+  - localization
   - internationalization
 child_of: internationalization
+contrasts_with:
+  - cldr
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,30 +44,64 @@ tags:
 
 ICU is a widely used collection of ready-made code that products reuse to handle text and local conventions in many languages, such as formatting a date or sorting a list.<sup>1</sup>
 
-ICU is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.<sup>2</sup>
+ICU stands for International Components for Unicode. It is [a project of the Unicode Consortium](https://icu.unicode.org/), the nonprofit organization that also looks after [Unicode](../text-in-software/unicode.md), the standard that gives every [character](../text-in-software/character.md) a number.<sup>2</sup>
 
-The name ICU stands for International Components for Unicode.<sup>3</sup> [Unicode](../text-in-software/unicode.md) is the standard that gives every [character](../text-in-software/character.md) a number. ICU carries the Unicode name too: one of Unicode's own websites calls it Unicode's production code for four programming languages, C, C++, Java and Rust.<sup>4</sup> Developers call a collection of reusable code like this one a library.
+For example, an app has a date to show. It gives ICU the date and a [locale](locale.md), a short code for a language, and often a place. For `fr-CA`, ICU hands back "3 avril 2026". It does more jobs of this kind:
+
+| Job | What ICU does |
+| --- | --- |
+| Dates, numbers and money | Writes them the way the locale expects<sup>3</sup> |
+| Sorted lists | Compares two texts by the rules of a language, which is called [collation](collation.md)<sup>4</sup> |
+| Words and lines | Finds where a word ends, and where a line may break, which is called [segmentation](../text-in-software/segmentation.md)<sup>5</sup> |
+| Messages with a number | Picks the right version of a sentence, such as "1 item" or "2 items"<sup>6</sup> |
+
+**ICU is easy to mix up with [CLDR](cldr.md).** ICU is the code, and CLDR is the data that it reads. For "3 avril 2026", CLDR holds the word "avril" and the order of the parts. ICU takes the date and the locale, and writes the text. Chrome and Firefox have ICU inside, and a website can use it for dates, numbers and lists.<sup>7</sup> For messages, a website needs extra code, such as FormatJS.<sup>8</sup>
+
+Designers and writers meet the name ICU in messages. Here is one in the ICU style, for a shopping cart:
+
+```
+{count, plural,
+  one {# item in your cart}
+  other {# items in your cart}
+}
+```
+
+`count` is the number that the product knows. `one` and `other` are names for two forms, and `#` is the place where the number goes. For 3, people see "3 items in your cart".
+
+How many forms there are depends on the [language](../../language-terms/linguistics/language.md). CLDR has the rules:<sup>9</sup>
+
+| Language | Forms | Which numbers use them |
+| --- | --- | --- |
+| Japanese | 1 | `other`: every number |
+| English | 2 | `one`: 1. `other`: the rest, also 0 and 1.5 |
+| French | 3 | `one`: 0, 1 and 1.5. `many`: whole millions, such as 1,000,000. `other`: the rest |
+| Arabic | 6 | `zero`: 0. `one`: 1. `two`: 2. `few`: 3 to 10, and also 103 to 110, 203 to 210 and so on. `many`: 11 to 99, and also 111 to 199, 211 to 299 and so on. `other`: the rest, such as 100, 101, 102 and 1.5 |
+
+This is what the forms look like for "hours":
+
+<figure><img src="../../.gitbook/assets/icu-hours-in-arabic.png" alt="Two rows of six labels, for 0, 1, 2, 3, 11 and 100 hours. In English, only 1 hour has another word, and every label has a number. In Arabic, the labels for 1 and 2 are a single word each, with no number, and the label for 3 has another word than the ones for 0, 11 and 100."><figcaption><p>Hours in English and in Arabic, with the name of the form below each one. In Arabic, 1 and 2 have no digit at all. Chrome 159 on a Mac, December 2026. Firefox 162 wrote the same.</p></figcaption></figure>
+
+A newer way to write messages, MessageFormat 2.0, has been stable in CLDR since March 2025.<sup>10</sup> In ICU, parts of it are still a preview.<sup>11</sup> The message then looks different, and the forms are the same.<sup>12</sup>
+
+ICU is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>13</sup>
 
 ### Why it matters in design systems
 
-Your phone shows today's date the way you expect it, in most apps, including apps made by people who have never seen your language. Those people did not study how your language writes a date. Their code asked for "this date, for this reader", and something else handed back the finished text. Often that something is ICU.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), ICU is part of the code behind your [components](../../design-terms/component.md), and is related to content, the words in your product, and to [localization](localization.md), the work of adapting a product to one language and place. It matters because a label with a number needs two versions in English, and can need six in Arabic. So your team has to decide who writes all the versions of a message with a number in it, and how that message reaches the translator. Then people read a correct sentence for every number.
 
-The reader is described by a [locale](locale.md), a short code for a language, and often a place. Give ICU a value and a locale, and it does jobs like these:
+Say your cart has a label, "3 items in your cart", and the product adds French and Arabic. The team takes these steps:
 
-| Job | What ICU does |
-| --- | ------------- |
-| Formatting | Writes a number, a date, a time or an amount of money the way the locale expects, including the names of months and days in that language.<sup>5</sup> |
-| Sorting | Compares two pieces of text by the conventions of a language or a region, so that a list comes out in the order its readers expect.<sup>6</sup> This is called [collation](collation.md). |
-| Calendars | Works with calendars other than the Gregorian one, the calendar of twelve months that runs from January to December.<sup>7</sup> |
-| Finding boundaries | Finds where words and sentences begin and end, and where a line of text may be broken.<sup>8</sup> This is called [segmentation](../text-in-software/segmentation.md). |
+1. **Write whole sentences.** The writer writes one full sentence for each English form, as in the message above. If an empty cart needs other words, the writer adds one more line to the message: `=0 {Your cart is empty}`. An equals sign means exactly this number.
+2. **Send it as one message.** The developer puts all the versions into one message. Then one translator sees them together, and can move the number to another place in the sentence.<sup>14</sup> The writer adds a note: what is counted, and where people see it.
+3. **Translate every form.** The translator writes as many forms as the language has, and not as many as English. Some translation tools offer the right number of forms by themselves. Crowdin says that it does.<sup>15</sup> The developer checks this before the work starts, in the tool that your translators use.
+4. **Draw one component, with one place for the whole sentence.** The designer does not put the number in a box of its own, because in Arabic it can be missing. The designer draws the longest version, and the one for an empty cart. The page on [text expansion](text-expansion.md) says how much room to leave.
+5. **Test the numbers.** The developer shows the label with 0, 1, 2, 3, 11 and 100, in each language. For French, add 1,000,000 if your product can count that far, and 1.5 if it has halves. Somebody who reads the language says whether each sentence is right.
 
-ICU is the code. The conventions it follows when it sorts and formats come from somewhere else: a shared public collection of the conventions of many languages, called [CLDR](cldr.md). ICU's sorting uses the rules recorded there,<sup>9</sup> and so does its formatting.<sup>10</sup> The two names are often used together, so keep them apart like this: CLDR is the data, and ICU is software that uses the data. A wrong month name is a data question. A product that ignores the reader's locale altogether is a code question.
+If a form is missing, ICU uses `other`, and no error appears. In our test, an Arabic message with only `one` and `other` gave the wrong form for 2 and for 3.<sup>16</sup> So a test with only 1 and 100 finds nothing.
 
-Most products reach ICU indirectly. An app asks the operating system to format a date, the operating system calls ICU, and ICU reads CLDR.<sup>11</sup> ICU is also not the only code that reads CLDR, since other programming languages have libraries of their own that do the same job.<sup>12</sup> Web pages get a similar set of services from the browser, covering comparing text, formatting numbers, and formatting dates and times.<sup>13</sup>
+### Common mistake
 
-The place a designer or a writer is most likely to meet ICU by name is in the text sent to translators. ICU has a way of writing one message that holds several versions of a sentence, and the software picks a version by a number, following the plural rules of the language.<sup>14</sup> One message can hold both `{host} invites {guest} to her party.` and `{host} invites {guest} and # other people to her party.`<sup>15</sup> The words in curly brackets and the `#` are gaps, called placeholders, which software fills in when the message is shown. Another language can need more versions than English: Arabic can need six.<sup>16</sup>
-
-This is where ICU reaches into design. A message has to be written and translated as one whole unit, because translators move the placeholders around to suit the grammar of their language.<sup>17</sup> A [component](../../design-terms/component.md) that builds a sentence out of separate pieces, a number here and a fixed word there, takes that freedom away, and the result can read wrongly in languages whose word order or plural forms differ from the one it was designed in. So design text components to show one whole message, not pieces of one, and write each version of the sentence out in full.<sup>18</sup>
+**Asking in the code whether the number is 1.** Many products have a rule such as "if the number is 1, show `hour`, and otherwise show `hours`". It is right in English. In French, 0 takes the same form as 1: "0 heure", and not "0 heures".<sup>17</sup> In Arabic, the rule finds two of the six forms. The number belongs in the message, where the translator can write each form. For the same reason, write the form `one` there, and not `=1`. The form `one` is for 0 and 1 in French, and `=1` is only for 1.<sup>18</sup> Use the equals sign only for a sentence that is different, as for the empty cart.
 
 ***
 
@@ -80,9 +117,10 @@ This is where ICU reaches into design. A message has to be written and translate
 
 <details>
 
-<summary>To use it in a product: which jobs can it do for you? (3)</summary>
+<summary>To use it in a product: which jobs can it do for you? (4)</summary>
 
 * [Collation](collation.md): the rules for putting text in order. ICU can sort a list of names the way its readers usually expect, when it knows their locale
+* [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. For a list of Slovak names, ICU can make the headings, with CH after H, when the developer gives it the language
 * [Locale](locale.md): a code for a language, and often a place. ICU needs one with every date, number or list. With the wrong one, a reader can take 3 April for March 4
 * [Segmentation](../text-in-software/segmentation.md): dividing text into characters, words or sentences. ICU can find where a Thai word ends, which a search for spaces cannot do
 
@@ -90,11 +128,13 @@ This is where ICU reaches into design. A message has to be written and translate
 
 <details>
 
-<summary>To write a message that people can translate: what goes into it? (3)</summary>
+<summary>To write a message that people can translate: what goes into it? (5)</summary>
 
-* [Component](../../design-terms/component.md): a reusable piece of an interface. Let it hold one whole message with its gaps, because a sentence built from separate pieces cannot be put in another order
+* [Component](../../design-terms/component.md): a reusable piece of an interface. Let it hold one whole message, because a sentence built from separate pieces cannot be put in another order
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there that every message with a number has all its forms, so that nobody adds an "s" in the code
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Arabic can need six versions of a message with a number in it, so do not plan for only two
-* [Localization (l10n)](localization.md): adapting a product to one language and place. A translator has to be able to move a gap such as `{guest}` to another place in the sentence
+* [Localization (l10n)](localization.md): adapting a product to one language and place. The translator writes every form of the message, and somebody who reads the language checks them on the finished screen
+* [Text expansion](text-expansion.md): the growth of translated text. The forms of one message can have different lengths, so leave room for the longest one
 
 </details>
 
@@ -130,20 +170,20 @@ This is where ICU reaches into design. A message has to be written and translate
 ## Cited sources
 
 1. "ICU is a mature, widely used set of C/C++ and Java libraries providing Unicode and Globalization support for software applications" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
-2. "The software internationalization development process uses libraries (such as the International Components for Unicode (ICU) libraries)" - Introduction to ICU, ICU User Guide [https://unicode-org.github.io/icu/userguide/icu/](https://unicode-org.github.io/icu/userguide/icu/)
-3. Page title "ICU - International Components for Unicode" - ICU: International Components for Unicode [https://icu.unicode.org/](https://icu.unicode.org/)
-4. "Unicode’s production code for C, C++, Java, and Rust" - Unicode CLDR Project: Who uses CLDR? [https://cldr.unicode.org/](https://cldr.unicode.org/)
-5. "Format numbers, dates, times and currency amounts according the conventions of a chosen locale. This includes translating month and day names into the selected language" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
-6. "Compare strings according to the conventions and standards of a particular language, region or country" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
-7. "Multiple types of calendars are provided beyond the traditional Gregorian calendar" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
-8. "Locate the positions of words, sentences, paragraphs within a range of text, or identify locations that would be suitable for line wrapping when displaying the text" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
-9. "ICU's collation is based on the Unicode Collation Algorithm plus locale-specific comparison rules from the Common Locale Data Repository" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
-10. "This data also comes from the Common Locale Data Repository" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
-11. "an application uses an operating system service (eg, to format a date), which calls an ICU library (Unicode’s production code for C, C++, Java, and Rust), which then uses CLDR" - Unicode CLDR Project: Who uses CLDR? [https://cldr.unicode.org/](https://cldr.unicode.org/)
-12. "There are other libraries for other programming languages, such as Babel (Python), TwitterCLDR (Ruby), and Unicode::CLDR (Perl)" - Unicode CLDR Project: Who uses CLDR? [https://cldr.unicode.org/](https://cldr.unicode.org/)
-13. "the ECMAScript Internationalization API, which provides language sensitive string comparison, number formatting, date and time formatting, and more" - Intl (MDN) [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl)
-14. "Use a "plural" argument to select sub-messages based on a numeric value, together with the plural rules for the specified language" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
-15. "=1 {{host} invites {guest} to her party.}" and "other {{host} invites {guest} and # other people to her party.}" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
-16. The Arabic row lists six cardinal categories: "zero", "one", "two", "few", "many" and "other" - Language Plural Rules, CLDR 48 charts [https://www.unicode.org/cldr/charts/48/supplemental/language_plural_rules.html](https://www.unicode.org/cldr/charts/48/supplemental/language_plural_rules.html)
-17. "a message has to be written and translated as a single unit, typically a string with placeholder syntax for the variable elements" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
-18. "use complex arguments as the outermost structure of a message, and write full sentences in their sub-messages" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
+2. "Unicode ICU Technical Committee", "Responsible for the ICU (International Components for" Unicode) project, and "The Unicode Consortium is a non-profit corporation" - The Unicode Consortium [https://www.unicode.org/consortium/consort.html](https://www.unicode.org/consortium/consort.html)
+3. "Format numbers, dates, times and currency amounts according the conventions of a chosen locale. This includes translating month and day names into the selected language" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
+4. "Compare strings according to the conventions and standards of a particular language, region or country" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
+5. "Locate the positions of words, sentences, paragraphs within a range of text, or identify locations that would be suitable for line wrapping when displaying the text" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
+6. "Use a "plural" argument to select sub-messages based on a numeric value, together with the plural rules for the specified language" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
+7. The source code of Firefox 162 has ICU 78.3 [https://github.com/mozilla-firefox/firefox/blob/FIREFOX_162_0_2_RELEASE/intl/icu/source/common/unicode/uvernum.h](https://github.com/mozilla-firefox/firefox/blob/FIREFOX_162_0_2_RELEASE/intl/icu/source/common/unicode/uvernum.h), and the source code of Chrome 159 has ICU 78.2 [https://chromium.googlesource.com/chromium/deps/icu/+/d3c612f4414600bd06a68db89944df130b5bc248/README.chromium](https://chromium.googlesource.com/chromium/deps/icu/+/d3c612f4414600bd06a68db89944df130b5bc248/README.chromium). Websites use it through "the ECMAScript Internationalization API, which provides language sensitive string comparison, number formatting, date and time formatting, and more" - Intl, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl)
+8. "ICU Message syntax" is the way FormatJS, a set of code for web pages, writes its messages [https://formatjs.github.io/docs/core-concepts/icu-syntax/](https://formatjs.github.io/docs/core-concepts/icu-syntax/). In our test, December 2026, neither Chrome 159 nor Firefox 162 had a part of its own for messages (`Intl.MessageFormat`)
+9. The rows for Japanese, English, French and Arabic, under "cardinal" - Language Plural Rules, CLDR 49 charts [https://www.unicode.org/cldr/charts/49/supplemental/language_plural_rules.html](https://www.unicode.org/cldr/charts/49/supplemental/language_plural_rules.html). Our test, December 2026: Chrome 159 and Firefox 162 chose these forms for the numbers in the table
+10. "MessageFormat has advanced from Final Candidate to Stable" - CLDR 47 Release Note, March 2025 [https://cldr.unicode.org/downloads/cldr-47](https://cldr.unicode.org/downloads/cldr-47)
+11. "C++ and Java implementations of the CLDR MessageFormat 2.0 specification have been updated to CLDR 49. Some of the API remains in technology preview" - ICU 79 [https://unicode-org.github.io/icu/download/79.html](https://unicode-org.github.io/icu/download/79.html)
+12. Messages there choose "using CLDR's plural rules" too - Unicode Technical Standard #35, version 49, Part 9: MessageFormat [https://www.unicode.org/reports/tr35/tr35-79/tr35-messageFormat.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-messageFormat.html)
+13. "The software internationalization development process uses libraries (such as the International Components for Unicode (ICU) libraries)" - Introduction to ICU, ICU User Guide [https://unicode-org.github.io/icu/userguide/icu/](https://unicode-org.github.io/icu/userguide/icu/)
+14. "Keeping these choices together in one message pattern string facilitates translation in context, by one single translator" and "translators move around the variable elements according to the grammar of the target language" - Formatting Messages, ICU User Guide [https://unicode-org.github.io/icu/userguide/format_parse/messages/](https://unicode-org.github.io/icu/userguide/format_parse/messages/)
+15. "the source string will be copied to the translation field with the number of plural categories right for the current target language" - ICU Message Syntax, Crowdin, read 30 December 2026 [https://support.crowdin.com/icu-message-syntax/](https://support.crowdin.com/icu-message-syntax/). We did not try it
+16. Our test, December 2026, with ICU 78.1 on a Mac. The same message with all six forms chose `two` for 2 and `few` for 3
+17. Our test, December 2026: Chrome 159 and Firefox 162 wrote "0 heure", "1 heure" and "2 heures" for `fr-CA`, with the words from CLDR
+18. "Don't use =1 in place of one. one doesn't always mean 1 but rather means singular, which can match to more than number 1 in certain locales" - ICU Message syntax, FormatJS [https://formatjs.github.io/docs/core-concepts/icu-syntax/](https://formatjs.github.io/docs/core-concepts/icu-syntax/). Our test, December 2026: in French, Chrome 159, Firefox 162 and ICU 78.1 chose `one` for 0, 1 and 1.5

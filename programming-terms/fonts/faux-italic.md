@@ -147,13 +147,15 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Faux italic</summary>
+<summary>Backlinks: 11 pages that link to Faux italic</summary>
 
 **Font terms (5):** [Faux bold](faux-bold.md) · [Font](font.md) · [Font weight](font-weight.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
 **Writing systems & script terms (4):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 
 **Design tokens (1):** [Emphasis](../../design-terms/design-tokens/emphasis.md)
+
+**Internationalization & localization terms (1):** [Language tag](../internationalization-and-localization/language-tag.md)
 
 </details>
 
