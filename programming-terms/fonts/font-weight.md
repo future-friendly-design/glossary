@@ -106,7 +106,7 @@ Your team can find this before the people who read Thai do:
 
 Two scripts can also stand side by side, such as a Thai name in an English sentence. Both fonts then get the same number, and one can still look darker.<sup>14</sup> The designer looks at such a sentence with somebody who reads Thai, at the size of the product. If the name stands out although it should not, look for a Thai font with strokes about as thick as those of your English font.
 
-This is the order when your team adds a script. Start with the list of weights in step 1. Then choose which files to load (the page on variable fonts), look for faked styles (the page on faux bold), and decide how the language shows titles and emphasis ([Faux italic](faux-italic.md)).
+This is the order when your team adds a script. Start with the list of weights in step 1. Then choose which files to load (the page on variable fonts), look for faked styles (the page on faux bold), and decide how the language shows titles and emphasis ([Faux italic](faux-italic.md)). When the rules for that language are in place, look for faked styles again.
 
 ***
 
