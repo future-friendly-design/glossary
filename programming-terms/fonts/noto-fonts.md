@@ -21,7 +21,7 @@ related:
   - unicode
 child_of: font
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,37 +42,56 @@ tags:
 
 The Noto fonts are a collection of free [fonts](font.md), directed by Google, that aims to provide a font for every script in Unicode.<sup>1</sup> <sup>2</sup>
 
-A font is the file that holds the shapes software uses to show text.
+For example, Noto Sans Bengali is a font family in this collection, for the [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md). A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md), and this one is used for Bengali and Assamese. A font is the file that holds the shapes software uses to show text. A font family is a set of fonts that share one design, such as its regular and its bold. [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in every script a number.
 
-A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and rules used to write one or more [languages](../../language-terms/linguistics/language.md), such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) or [Ethiopic](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). [Unicode](../text-in-software/unicode.md) is the standard that aims to give every [character](../text-in-software/character.md) in every script its own number. Each font has [glyphs](glyph.md) for some of those characters.
+The name Noto is short for "no tofu".<sup>3</sup> [Tofu](tofu.md) is the nickname for the empty box that people see when no font has a shape for a character.
+
+There is no single font with everything in it, because one font cannot hold that many shapes.<sup>4</sup> So you choose from many families, and the name usually says which script a family is for.<sup>5</sup> The glossary does not cover every family, so here are some of them. Select a linked term to read about the script:
+
+| Text | Families | How they differ |
+| --- | --- | --- |
+| English, Russian, Greek and others, in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) or [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) script | Noto Sans, Noto Serif<sup>6</sup> | Noto Serif has small finishing lines at the ends of its strokes |
+| Bengali, Assamese | Noto Sans Bengali, Noto Serif Bengali<sup>7</sup> | Noto Serif Bengali has strokes that go from thin to thick |
+| Arabic, and others in the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) | Noto Sans Arabic, Noto Naskh Arabic, Noto Kufi Arabic | The makers suggest Naskh for longer texts, and Kufi for headlines and short texts<sup>8</sup> |
+| Urdu | Noto Nastaliq Urdu | Letters that connect slope down along the line. This style, called Nastaliq, is the preferred one for Urdu<sup>9</sup> |
+| [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) | Noto Sans Thai, Noto Sans Thai Looped | The looped one has small loops in its letters, and is more traditional<sup>10</sup> |
+| Japanese, Korean, Simplified Chinese, Traditional Chinese ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) | Noto Sans JP, KR, SC and TC, and HK for Hong Kong<sup>11</sup> | The languages share characters, and their readers expect small differences in the shapes |
+
+So one script can have several families, and they can look very different. Here is one Urdu word in two of them:
+
+<figure><img src="../../.gitbook/assets/noto-fonts-two-for-urdu.png" alt="The Urdu word زندگی twice. On the left, in Noto Sans Arabic, the strokes are even and the word is low and wide. On the right, in Noto Nastaliq Urdu, the strokes go from thin to thick, and the word is much taller."><figcaption><p>The word زندگی ("life") in Noto Sans Arabic and in Noto Nastaliq Urdu, at the same size. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+
+Four more facts about the collection:
+
+* **It is large, and not finished.** The project says that it covers more than 1,000 languages and over 150 scripts.<sup>12</sup> A new script can be missing: on 30 December 2026, Google Fonts had a Noto family for two of the 14 scripts that Unicode added in 2024, 2025 and 2026.<sup>13</sup>
+* **Families differ in what they have.** On that day, more than half of the 212 Noto families there had one [weight](font-weight.md), and five had an italic.<sup>14</sup>
+* **Google makes it with others,** such as the companies Monotype and Adobe.<sup>15</sup> In about 2016, the project said that people who read each living language review the designs, and that Google decides.<sup>16</sup>
+* **You may use the fonts for free,** in print, on a website and in an app, also in a product that you sell. They have the SIL Open Font License,<sup>17</sup> and the page on [SIL fonts](sil.md) has a table of what it asks.
 
 ### Why it matters in design systems
 
-You have probably seen a row of empty boxes where words should be. Each box appears when no available font has a glyph for a character. The boxes are nicknamed [tofu](tofu.md), and the Noto project says its name is short for "no tofu".<sup>3</sup>
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the Noto fonts are part of the font files that your product loads, and are related to the scripts of your languages and to your [fallback fonts](fallback-font.md), the fonts that software uses when your main font has no shape for a character. They matter because your main font covers only some scripts, and Noto has a family for most of the others. So your team has to decide which Noto families the product loads, and in which order. Then people see their language in a font that your team chose, and not in empty boxes.
 
-So Noto is a natural place to look when a product has to show a script that its [brand](../../design-terms/design-tokens/brand.md) font does not cover.
+Say your product is in English, in the font Inter, and it adds Bengali. Your team takes five steps:
 
-The counts in the table are the project's own, read in December 2026.
+1. **Find the families.** The designer opens [Google's page for the Noto fonts](https://fonts.google.com/noto/fonts), and types "Bengali" in the search box. On 30 December 2026, this gave three families. Two are for the Bengali-Assamese script. The third, Noto Sans Newa, has another script in its name, Newa.<sup>18</sup> If nothing comes up, look at the SIL fonts, and ask the people who write the language which font they use.
+2. **Choose with somebody who reads the language,** such as your translator. The designer shows a few real sentences from the product in each family, beside the main font, and asks two questions: is every word written the way you expect, and which one do you like to read here? Noto is designed to look consistent across scripts,<sup>19</sup> and a community may prefer a [typeface](typeface.md) by its own designers, or another style. So if the answer is "none of them", show the reader other fonts. Google Fonts had nine more families for Bengali on that day.
+3. **Check what the family has.** The designer checks two things. Does it have the characters of each language? Assamese uses letters that Bengali does not. [Font coverage](font-coverage.md) shows how to check. Does it have the weights that your design uses?
+4. **Load it, and write the list.** The developer presses "Get font" on the page of the family at Google Fonts, and takes only the weights that the design uses. For an app, the developer adds the files to the app. For a website, there are two ways, and the developer chooses together with the person who looks after privacy:
+   * **From Google's server.** The site gets a line of code. Each reader's browser downloads only a part of the font, and Google receives the reader's IP address, the number of their internet connection.<sup>20</sup>
+   * **From your own server.** The developer downloads the files, puts them on your site, and writes an `@font-face` rule for each one. This rule says where the file is, and under which name the page loads it. Google receives nothing. The files are larger, so [font subsetting](font-subsetting.md) can help, and the developer has to update them.<sup>21</sup>
 
-| Question                | Answer                                                                                                                                                                                           |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| What is in it?          | Fonts in several [weights](font-weight.md) and widths (some families may have only one), in styles with and without the small finishing strokes called serifs, and in other styles.<sup>4</sup>                                                      |
-| How much does it cover? | More than 1,000 languages and over 150 [scripts](../../language-terms/writing-systems-and-scripts/script.md), which the project calls writing systems.<sup>5</sup>                                                                                                                              |
-| Who makes it?           | Type designers and font companies, working with Google. Google sets the direction and makes the final design decisions.<sup>6</sup>                                                                                                                      |
-| What is the licence?    | The SIL Open Font License, version 1.1.<sup>7</sup> It lets you use, change and share the fonts, and include them inside a product you sell, as long as the copyright notice and the licence go with them. The fonts may not be sold on their own.<sup>8</sup> |
-| Is it one font file?    | No. There are more glyphs in Noto than one font can hold, so it is split into many families, such as Noto Sans Ethiopic for Ethiopic and Noto Sans Devanagari for Devanagari.<sup>9</sup>   |
+   Then the developer writes the list of fonts in the [CSS](../css.md), the code that styles web pages: `font-family: "Inter", "Noto Sans Bengali", sans-serif;`.
+5. **Look at the finished page.** The look alone does not show whether the page loaded the font. Many Android phones have Noto fonts of their own,<sup>22</sup> and a Mac comes with many: in our test, Noto Nastaliq Urdu and Noto Sans Canadian Aboriginal appeared on a page that did not load them.<sup>23</sup> So the developer opens the page in Chrome, and looks in the developer tools under Rendered Fonts, as the page on fallback fonts shows. For the Bengali text, it has to say "Noto Sans Bengali" and "Network resource". "Local file" means that the font came from this computer, and other people may see another font.<sup>24</sup> Then the person who reads Bengali looks at the page too, because a font can have every character, and a word can still come out wrong. [GSUB](gsub.md) has the steps to find the cause.
 
-That last row shapes how Noto is used. You do not add "Noto" to a product. You add the families for the scripts you support, and you list them in order after your main font, as [fallback fonts](fallback-font.md). For example, `font-family: "Noto Sans", "Noto Sans Ethiopic", "Noto Sans Devanagari", sans-serif`. With that list, and with the fonts loaded, the Amharic word ሰላም ("selam", "peace") and the Hindi word हिन्दी ("Hindi") are each shown in a Noto font, and not in whatever font the device happens to have. Figma, a design tool, also shows a character in a Noto font when the font in the design does not have it.<sup>10</sup>
+**Which order is right?** For each character, the browser usually takes the first font in the list that has it. Noto Sans Bengali also has the letters of English and the digits 0 to 9. So if Inter comes first, the English words in a Bengali text are in Inter. If Noto Sans Bengali comes first, they are in Noto Sans Bengali.<sup>25</sup> The designer looks at both, and chooses.
 
-Noto has limits, and three of them matter when you choose it.
+**When does one list go wrong?** When two languages share characters and need different families:
 
-**Covering a script is not the same as being the typeface its readers prefer.** A [typeface](typeface.md) is the design of a script's symbols and [marks](../../language-terms/writing-systems-and-scripts/mark.md), and many scripts have long traditions with several styles of their own. Noto is designed to look consistent across scripts.<sup>11</sup> Readers of each living language review the designs,<sup>12</sup> and Google makes the final decisions. A community may read more comfortably in a typeface made by its own designers, or may expect a style Noto does not offer. Ask people who read the script before you settle on it.
+* **Arabic and Urdu.** With Noto Sans Arabic before Noto Nastaliq Urdu, the Urdu text was in Noto Sans Arabic in our test. So the developer writes a second list, only for Urdu: `:lang(ur) { font-family: "Inter", "Noto Nastaliq Urdu", serif; }`. This rule works only where the text has the [language tag](../internationalization-and-localization/language-tag.md) `ur`, and where no stronger or later rule sets another font.<sup>26</sup> So the developer looks under Rendered Fonts here too, as in step 5. If it names another font, check the tag, the rules and the loading, in this order. Nastaliq is taller, so check the [line height](../../design-terms/typography/line-height.md) too.
+* **Japanese, Korean, Simplified Chinese and Traditional Chinese.** Each one needs a list of its own. The page on fallback fonts shows how, and says which font comes first.
 
-**The goal is not finished.** The project intends to support every script in Unicode, and that takes time.<sup>13</sup> Unicode keeps growing, and version 18.0 alone added three scripts,<sup>14</sup> so a newly added script may not have a Noto family yet. Check that the family for your script exists and has glyphs for the characters your languages need, which is its [font coverage](font-coverage.md).
-
-**Having every character is not the same as showing the text correctly.** Many scripts need their glyphs connected, stacked or moved, and that depends on instructions inside the font<sup>15</sup> and on the software following them.<sup>16</sup> The project keeps a public list of reported problems in its fonts.<sup>17</sup> Test a real word in each script you ship, and have someone who reads it check the result.
-
-Because the collection is large, load only the families you need. If a family is cut down further to make its file smaller, which is called [font subsetting](font-subsetting.md), check that the cut did not remove characters your readers will type.
+If a word looks wrong in a Noto font, look at the list of known problems on the [project's site](https://notofonts.github.io/). If the problem is not on the list, report it there.<sup>27</sup>
 
 ***
 
@@ -84,49 +103,66 @@ Because the collection is large, load only the families you need. If a family is
 
 <details>
 
-<summary>To choose the families you need: which scripts do you have to show? (7)</summary>
+<summary>To choose a family: which script and which language is it for? (7)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has a family of its own, Noto Sans Arabic, so adding "Noto Sans" alone does not give you Arabic
-* [Brand](../../design-terms/design-tokens/brand.md): a brand's font may not cover every script. Noto can fill the gap, and the two have to look good in one line
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has its own family, Noto Sans Devanagari, for languages such as Hindi
-* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): has its own family, Noto Sans Ethiopic, for languages such as Amharic
-* [Language](../../language-terms/linguistics/language.md): Noto covers more than 1,000 languages. Look for the family by the script your language is written in
-* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Noto is split into families by script, so list your scripts first
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used for Arabic, Urdu and many other languages. Noto has several families for it, and Urdu usually needs Noto Nastaliq Urdu
+* [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md): has Noto Sans Bengali and Noto Serif Bengali. Assamese uses letters that Bengali does not, so check for them
+* [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Noto has separate families for Japanese, Korean, Simplified Chinese and Traditional Chinese, so choose one for each language
+* [Language](../../language-terms/linguistics/language.md): two of them can share a script and need different families, so choose by the language, and not only by the script
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Most families are made for one script, so list your scripts first
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has families with small loops in the letters, and one without them. Ask people who read Thai which one suits your text
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A family for your script can still lack a character that your language needs, so check
 
 </details>
 
 <details>
 
-<summary>To add Noto to a product: what do you set up? (4)</summary>
+<summary>To find a script in the collection: under which name do you look? (6)</summary>
 
-* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the Noto families as fallbacks, after your main font
-* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Load only the families you need before you cut one down, and check that the copy covers the characters people type
-* [Font weight](font-weight.md): how thick the strokes are. Some Noto families may have only one weight, so check each family for the weights your styles use
-* [Tofu](tofu.md): the empty box people see when no available font has a shape for a character. Add the Noto family for the script that the boxes belong to
-
-</details>
-
-<details>
-
-<summary>To check whether Noto is right for your readers: what can it not promise? (8)</summary>
-
-* [Character](../text-in-software/character.md): one unit of text, such as a letter. A newly added one may not be in Noto yet, so check the ones your languages need
-* [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the family you add, because the collection is not finished
-* [Glyph](glyph.md): the shape a font holds for a character. A font can have them all, and a word can still look wrong, so test real words
-* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Look at where the marks sit in a real word, with somebody who reads the script
-* [SIL fonts](sil.md): free fonts from SIL Global, under the same licence. They are made around the needs of particular communities, so compare them for your language
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A community may expect a form that Noto does not show
-* [Typeface](typeface.md): the design that a font carries. Noto aims to look consistent across scripts, and readers may prefer one made by their own designers
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): is in Noto Sans and Noto Serif, together with Latin and Greek, so you may not need another family
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has its own family, Noto Sans Devanagari, for languages such as Hindi
+* [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): has its own family, Noto Sans Ethiopic, for languages such as Amharic
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): is in Noto Sans and Noto Serif, together with Latin and Cyrillic, so do not look for a family with Greek in its name
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is in Noto Sans and Noto Serif. The families for other scripts can have Latin letters too, so the order of the list decides which ones people see
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It keeps growing, so a new script can be in it before Noto has a font
 
 </details>
 
 <details>
 
-<summary>Backlinks: 41 pages that link to Noto fonts</summary>
+<summary>To put Noto in your product: what do you set up? (8)</summary>
 
-**Font terms (9):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [GSUB](gsub.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
+* [Brand](../../design-terms/design-tokens/brand.md): a brand's font may not cover every script. Noto can fill the gap, and the two have to look good in one line
+* [CSS](../css.md): the code that styles web pages. It holds the list of fonts, and a name in that list does nothing on a device that does not have the font, unless the page loads it
+* [Design system](../../design-terms/design-system.md): write in it which Noto family each script uses, so that every team loads the same ones
+* [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. List the Noto families in the order that each language needs
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Load only the families you need before you cut one down, and check that the copy covers the characters people type
+* [Font weight](font-weight.md): how thick the strokes are. Many Noto families have only one weight, so check each family for the weights your design uses
+* [Language tag](../internationalization-and-localization/language-tag.md): the code for the language of a text. Without it, a rule that is only for Urdu or Japanese does not work
+* [Line height](../../design-terms/typography/line-height.md): the space that each line takes up. Noto Nastaliq Urdu is taller than Noto Sans Arabic, so a line that fits one can be too small for the other
+
+</details>
+
+<details>
+
+<summary>To check Noto with your readers: what can it not promise? (8)</summary>
+
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. A newly added one may not be in Noto yet, so check the ones your languages need
+* [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the family you add, because the collection is not finished
+* [GSUB](gsub.md): the list of shapes to swap in a font. Its page uses a Noto font to find out whether your font or the software is the cause of a wrong word
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Look at where the marks sit in a real word, with somebody who reads the script
+* [SIL fonts](sil.md): free fonts from SIL Global, under the same licence. Look there when Noto lacks your script, or when readers do not know its shapes
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A community may expect a form that Noto does not show
+* [Tofu](tofu.md): the empty box people see when no available font has a shape for a character. Find out which script it belongs to, and add the Noto family for that script
+* [Typeface](typeface.md): the design that a font carries. Noto aims to look consistent across scripts, and readers may prefer one made by their own designers
+
+</details>
+
+<details>
+
+<summary>Backlinks: 44 pages that link to Noto fonts</summary>
+
+**Font terms (12):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [GSUB](gsub.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
 
 **Writing systems & script terms (25):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 
@@ -150,17 +186,27 @@ Because the collection is large, load only the families you need. If a family is
 1. "We do intend to support all scripts encoded by Unicode" "Google provides the direction, planning, and final aesthetic decisions" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
 2. "Noto is a collection of high-quality fonts for all modern and ancient languages" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)
 3. "The name is also short for “no tofu,” as the project aims to eliminate the tofu-like blank rectangles that appear when no font is available for your text" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)
-4. "Noto is a collection of high-quality fonts with multiple weights and widths in sans, serif, mono, and other styles" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)
-5. "in more than 1,000 languages and over 150 writing systems" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)
-6. "We work together with font foundries, design houses, and talented designers" "Google provides the direction, planning, and final aesthetic decisions" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
-7. "This Font Software is licensed under the SIL Open Font License, Version 1.1" - fonts/LICENSE, notofonts.github.io repository [https://github.com/notofonts/notofonts.github.io/blob/main/fonts/LICENSE](https://github.com/notofonts/notofonts.github.io/blob/main/fonts/LICENSE)
-8. "The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software" "provided that each copy contains the above copyright notice and this license" - SIL Open Font License, official text, Preamble and Permission & Conditions [https://openfontlicense.org/open-font-license-official-text/](https://openfontlicense.org/open-font-license-official-text/)
-9. "A single file is not possible, because there are many more glyphs in Noto than can fit into a single font" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
-10. "If a font doesn't support a character you input, Figma will render that specific character in a Noto font" - Add text in Chinese, Japanese, and Korean, Figma Learn [https://help.figma.com/hc/en-us/articles/360040449673](https://help.figma.com/hc/en-us/articles/360040449673)
-11. "Noto provides pan-language harmony, yet maintains authenticity" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
-12. "We then work with reviewers who are native readers of the languages" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
-13. "That takes time and the ordering is based on a complex changing mix of factors" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
-14. "The new additions include three new scripts" - Unicode 18.0.0, The Unicode Consortium [https://www.unicode.org/versions/Unicode18.0.0/](https://www.unicode.org/versions/Unicode18.0.0/)
-15. "many other features are used to activate capabilities that are required for correct display of text; for example, required ligatures for Arabic script, or positioning of mark glyphs" - OpenType specification overview (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
-16. "In all cases, the text-processing client is responsible for applying, combining, and arbitrating among features and rendering the result" - Registered features, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags](https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags)
-17. "See the reported issues in Noto fonts and report new issues" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)
+4. "A single file is not possible, because there are many more glyphs in Noto than can fit into a single font" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
+5. "Each supported script has at least one font in a basic style, usually called Noto Sans [script] Regular" - Use Noto fonts, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/use/](https://notofonts.github.io/noto-docs/website/use/)
+6. "The main Noto Sans and Noto Serif families (without any suffixes) have letters for languages that use the Latin, Cyrillic, and Greek alphabets" - Use Noto fonts, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/use/](https://notofonts.github.io/noto-docs/website/use/)
+7. Our own search for "Bengali", on 30 December 2026: Noto Sans Bengali, Noto Serif Bengali and Noto Sans Newa - Noto fonts, Google Fonts [https://fonts.google.com/noto/fonts](https://fonts.google.com/noto/fonts). On the serif designs: "modulated strokes and visible stroke endings" - Use Noto fonts, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/use/](https://notofonts.github.io/noto-docs/website/use/)
+8. "Noto Kufi Arabic is more simplified than Noto Sans Arabic, and is suitable for headlines and short texts", and of Noto Naskh Arabic: "suitable for longer texts" - Use Noto fonts, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/use/](https://notofonts.github.io/noto-docs/website/use/)
+9. "Nasta'liq became the preferred writing style for Urdu" - Urdu, Nastaliq orthography notes (Richard Ishida) [https://r12a.github.io/scripts/arab/ur.html](https://r12a.github.io/scripts/arab/ur.html)
+10. Of the looped families: "in the more traditional style that includes loops". Of Noto Sans Thai: "in the more modern loopless style" - Use Noto fonts, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/use/](https://notofonts.github.io/noto-docs/website/use/)
+11. "These fonts are available in these language variants" - Use Noto fonts, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/use/](https://notofonts.github.io/noto-docs/website/use/)
+12. "in more than 1,000 languages and over 150 writing systems" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)
+13. Our own look at the list of families, on 30 December 2026. The two are Noto Sans Sunuwar and Noto Serif Todhri - Google Fonts [https://fonts.google.com/noto/fonts](https://fonts.google.com/noto/fonts). The 14: seven in version 16.0 (2024), four in 17.0 (2025) and three in 18.0 (2026) - Supported Scripts, The Unicode Consortium [https://www.unicode.org/standard/supported.html](https://www.unicode.org/standard/supported.html)
+14. Our own count, on 30 December 2026: 114 of 212 families had one weight. The five with an italic are Noto Sans, Noto Sans Display, Noto Serif, Noto Serif Display and Noto Serif Tamil - Google Fonts [https://fonts.google.com/noto/fonts](https://fonts.google.com/noto/fonts)
+15. "Google has developed Noto with Monotype, Adobe, and leading experts from around the world" - Homepage, Noto fonts documentation (the Noto project) [https://notofonts.github.io/noto-docs/website/homepage/](https://notofonts.github.io/noto-docs/website/homepage/)
+16. "We then work with reviewers who are native readers of the languages (for living languages)" and "Google provides the direction, planning, and final aesthetic decisions". The page gives its state "As of September 2016" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
+17. "This Font Software is licensed under the SIL Open Font License, Version 1.1" - fonts/LICENSE, notofonts.github.io repository [https://github.com/notofonts/notofonts.github.io/blob/main/fonts/LICENSE](https://github.com/notofonts/notofonts.github.io/blob/main/fonts/LICENSE)
+18. Our own search for "Bengali", on 30 December 2026. In the whole catalogue, nine more families had the Bengali script - Noto fonts, Google Fonts [https://fonts.google.com/noto/fonts](https://fonts.google.com/noto/fonts)
+19. "Noto provides pan-language harmony, yet maintains authenticity" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
+20. "Such HTTP requests include (1) the IP address used by the respective user to access the Internet" and "the developer will download the entire font file, as opposed to pieces of it, which is the case when the Google Fonts Web API delivers fonts" - Frequently Asked Questions, Google Fonts [https://fonts.google.com/faq](https://fonts.google.com/faq)
+21. "When a font is loaded from the website operator’s servers, Google does not receive any kind of data related to the visits to the website" and "developers must manually update self-hosted fonts" - Frequently Asked Questions, Google Fonts [https://fonts.google.com/faq](https://fonts.google.com/faq)
+22. "Both Android and ChromeOS have switched to Noto" - Noto fonts FAQ (the Noto project, archived repository) [https://github.com/notofonts/noto-fonts/blob/main/FAQ.md](https://github.com/notofonts/noto-fonts/blob/main/FAQ.md)
+23. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: the code named each font and had no `@font-face` rule for it. The browsers used the copy that comes with macOS
+24. Our own test, December 2026, in Chrome 159 on a Mac. The two labels are in the source of the developer tools: "Network resource" and "Local file" - Chrome DevTools [https://github.com/ChromeDevTools/devtools-frontend/blob/main/front_end/panels/elements/PlatformFontsWidget.ts](https://github.com/ChromeDevTools/devtools-frontend/blob/main/front_end/panels/elements/PlatformFontsWidget.ts)
+25. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with Inter and Noto Sans Bengali in both orders
+26. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac. Without the tag, the same word was in Noto Sans Arabic. It was too when a rule for a class came later, or when its selector had two classes
+27. "See the reported issues in Noto fonts and report new issues" - Noto dashboard, Noto Fonts project site [https://notofonts.github.io/](https://notofonts.github.io/)

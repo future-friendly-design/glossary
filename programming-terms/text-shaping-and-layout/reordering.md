@@ -68,7 +68,7 @@ Say your product is in Hindi. A tester who does not read Hindi reports a label: 
 
 1. The developer copies the stored text of the label, and puts it on a plain test page twice, each time in one piece. The first line has the font of the label. Another font can place the mark in another spot.<sup>15</sup> The second line has Noto Sans Devanagari, and is only there to look for a circle. The developer checks that both fonts have loaded, and that the first line uses the same font file as the label. A font that is installed on the computer can stand in for a file. Step 2 on the page about GSUB says how to see that.
 2. The designer opens this page in Firefox. It reordered our test words correctly,<sup>16</sup> and it also shows when a font lacks the mark, which Chrome can hide.<sup>17</sup>
-3. The designer puts the label and the page side by side, in large type, and takes the first row of this table that fits.
+3. The designer puts the label and the page side by side, in large type, and takes the first row of this table that fits. For a PDF, an image or a video, use a screenshot of the finished file as the label. In step 1, take the text and the font from the person who made the file, because text copied out of a PDF can come out wrong.
 
 | What you see | What it means | Who does what |
 | --- | --- | --- |

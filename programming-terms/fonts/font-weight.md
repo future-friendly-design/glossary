@@ -102,7 +102,7 @@ Your team can find this before the people who read Thai do:
    * Use fewer steps in the whole system, such as only regular and bold.
    * Show the difference in a second way too, such as with a dot beside the message.
    * Give the token another number for Thai, in a [theme](../../design-terms/theme.md), the styling for one context, such as a language. In the case above, medium becomes 700. Do this only if medium and bold may look the same in Thai.
-4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. Each word should look heavier than the word above it. Only a step for which you chose the dot or another number may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on faux bold has a test for that.
+4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many Noto fonts, so the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [Noto fonts](noto-fonts.md) says how. Each word should look heavier than the word above it. Only a step for which you chose the dot or another number may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on faux bold has a test for that.
 
 Two scripts can also stand side by side, such as a Thai name in an English sentence. Both fonts then get the same number, and one can still look darker.<sup>14</sup> The designer looks at such a sentence with somebody who reads Thai, at the size of the product. If the name stands out although it should not, look for a Thai font with strokes about as thick as those of your English font.
 
@@ -138,9 +138,10 @@ This is the order when your team adds a script. Start with the list of weights i
 
 <details>
 
-<summary>To check a font before you use a weight: does the font have it? (4)</summary>
+<summary>To check a font before you use a weight: does the font have it? (5)</summary>
 
 * [Faux bold](faux-bold.md): bold that software imitates when a family has no bold font. It is not the same as a nearby weight, which is real
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Many of its families have only one weight, so look at the family before you plan your steps
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Its lines are the strokes that get thicker, so one with many lines can fill up in a heavy weight
 * [Typeface](typeface.md): the design that a font carries. One may come in nine weights and another in one, so look at the family before you plan with it
 * [Variable font](variable-font.md): one file that can hold a range of weights. You can use any number inside its range, and not only the hundreds

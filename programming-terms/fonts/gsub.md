@@ -89,7 +89,7 @@ Then take four steps:
 4. **If a word is wrong, find the cause.** Ask three questions, in this order:
    * **Is it the same font file?** An app and a website can load two copies of one font, and a smaller copy can lack the swaps. Making one is called [font subsetting](font-subsetting.md). The developer compares the files, and loads the one that has the swaps.
    * **Is it the font?** Show the word in the same place, in another font made for that script, such as one of the [Noto fonts](noto-fonts.md). In a design tool, the designer does this. For a website or an app, the developer does it in a test version. If the word is right in the Noto font, your font is the cause. The designer chooses another font, or writes to its makers.
-   * **Is it the software?** If the word is wrong in the Noto font too, this is the usual cause. On a website, the developer first looks for a line of code that switches the swaps off. In your own app, your developer repairs it: that part of the app may not use a shaping engine. In a tool from another company, the person on your team who looks after it reports it to the company. Until it is repaired, do not show this language there.
+   * **Is it the software?** If the word is wrong in the Noto font too, this is the usual cause. On a website, the developer first looks for a line of code that switches the swaps off. In your own app, your developer repairs it: that part of the app may not use a shaping engine. In a tool from another company, the person who uses it reports it to the company. Until it is repaired, do not show this language there.
 
 No list tests every word. Use these words again when the font changes, or when somebody makes a new copy of its file.
 
@@ -159,9 +159,9 @@ No list tests every word. Use these words again when the font changes, or when s
 
 <details>
 
-<summary>Backlinks: 8 pages that link to GSUB</summary>
+<summary>Backlinks: 9 pages that link to GSUB</summary>
 
-**Font terms (6):** [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Ligature](ligature.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
+**Font terms (7):** [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Ligature](ligature.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
 
 **Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 

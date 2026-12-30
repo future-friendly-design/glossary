@@ -17,7 +17,7 @@ related:
   - variable-font
 child_of: typeface
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -60,7 +60,7 @@ If we zoom out to look at a design system, a font is part of the code that shows
 
 Say your design uses Noto Sans in regular and bold. The designer lists the two fonts, and a developer loads both files. Then the product adds Arabic. Noto Sans has no Arabic letters,<sup>2</sup> so the designer chooses Noto Sans Arabic, in the same two weights. Now the list has four files, and one more weight can mean two more. So before adding a weight, the designer asks whether one on the list can do the job.
 
-The person who gets the new files reads their licence: does it allow use in your design tool, and on your website or in your app?<sup>8</sup>
+The person who gets the new files reads their licence: does it allow use in your design tool, and on your website or in your app?<sup>8</sup> Many free fonts have the SIL Open Font License, and the page on [SIL fonts](sil.md) has a table for it.
 
 It's important to remember that each language has different requirements for the [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) needs, even when two languages share the same script! Vietnamese and English both use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese also needs [tone marks](../../language-terms/writing-systems-and-scripts/tone-mark.md) placed on top of other marks, as in ễ.<sup>9</sup>
 

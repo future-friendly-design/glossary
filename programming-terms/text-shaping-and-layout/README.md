@@ -16,7 +16,23 @@ For many other scripts it has much more to work out. [Symbols](../../language-te
 
 A tool that places glyphs without shaping them will show [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) as separate letters and Devanagari with its vowel marks in the wrong place, using a font that is perfectly capable of doing better.
 
-That is why the advice throughout this glossary is to test in the real design tools and the real browser, not only to confirm that a font covers a script.
+So the people who use each tool test it with real words. It is not enough that the font has the characters. The page on [shaping engines](shaping-engine.md) has words to start with, and shows what is right and what is wrong.
+
+#### Find the page you need
+
+| What you see, or what you want to do | Page to open |
+| --- | --- |
+| Arabic letters that stand apart, or run in the wrong order | [Shaping engine](shaping-engine.md) |
+| A word that is right on the website, and broken in a video, an image or a PDF | [Text shaping](text-shaping.md) |
+| A mark on the wrong side of its letter, or on a circle of dots | [Reordering](reordering.md) |
+| A mark that hangs beside its letter, or touches it | [GPOS](../fonts/gpos.md) |
+| Arabic text that starts at the left edge in Figma, Word, InDesign or another tool | [Complex text layout](complex-text-layout.md) |
+| A line with Arabic and English in the wrong order | [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) |
+| Letters that stay stuck together in a heading with letter spacing | [Ligature](../fonts/ligature.md) |
+| Your team wants to buy a tool, and needs to know whether it works for your languages | [Shaping engine](shaping-engine.md) |
+| Empty boxes in place of text | [Tofu](../fonts/tofu.md). This is about a missing font, and not about shaping |
+
+If this is new to you, start with [Text shaping](text-shaping.md).
 
 ***
 
@@ -32,7 +48,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### The shaping step
 
-What shaping is, what does it, and which scripts need more of it than others. Text shaping is the main term of this section. The other terms are the software that does it, another name for it, the instructions it reads from the font, and what it produces.
+Text shaping is the main term of this section. A shaping engine is the software that does it, and its page has questions for the seller of a tool. Complex text layout is another name for text shaping in some scripts, and its page has the settings for Figma, Word, InDesign and other tools.
 
 [**Text shaping**](text-shaping.md)
 
@@ -48,15 +64,15 @@ Complex text layout is a name for text shaping in the scripts where shaping has 
 
 #### What shaping does to the glyphs
 
-Shaping swaps glyphs for other glyphs, moves them relative to one another, and in some scripts changes the order they appear in. A font carries the instructions for the first two jobs, in two separate lists. With most fonts, changing the order is done by the shaping engine.
+Shaping swaps glyphs for other glyphs, moves them relative to one another, and in some scripts changes the order they appear in. An OpenType font, the most common kind, has a list for each of the first two jobs: GSUB for the swaps, and GPOS for the places. The shaping engine changes the order by rules of its own.
 
 [**GSUB**](../fonts/gsub.md)
 
-GSUB is the part of a font file that lists which shapes to swap for other shapes, and when.
+GSUB is the part of a font file that lists which glyphs to swap for other glyphs, and when.
 
 [**GPOS**](../fonts/gpos.md)
 
-GPOS is the part of a font file that tells software where to place each shape in relation to the shapes around it.
+GPOS is the part of a font file that tells software where to place each glyph in relation to the glyphs around it.
 
 [**Ligature**](../fonts/ligature.md)
 
@@ -70,7 +86,7 @@ Reordering is a step in displaying text in which software shows some symbols in 
 
 #### Laying out the lines
 
-Once the shapes are chosen, software still has to fit them into the space they have: which way each line runs, where a line may break, and what happens when the text does not fit. These terms live in other sections, because each one belongs with its own family, but they are the layout half of this section's job.
+Layout here means fitting the shapes into lines: which way each line runs, where a line may break, and what happens when the text does not fit. In a language such as Thai, which has no spaces between words, software first has to find the words before it can break a line. That is a job for segmentation. The five pages below are in other sections of the glossary.
 
 [**Bidirectional text**](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)
 
@@ -78,7 +94,7 @@ Bidirectional text refers to both [left-to-right](../../language-terms/writing-s
 
 [**Segmentation**](../text-in-software/segmentation.md)
 
-Segmentation is the process of dividing text into meaningful units such as characters, words, or sentences.
+Segmentation is the process of dividing text into meaningful units, such as sentences, words, or the units that a reader counts as one character.
 
 [**Text direction**](../../language-terms/writing-systems-and-scripts/text-direction.md)
 
