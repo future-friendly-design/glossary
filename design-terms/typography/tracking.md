@@ -14,7 +14,7 @@ related:
   - letter-spacing
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -64,7 +64,9 @@ Take a small label in capitals, such as SETTINGS on a button. Some fonts, especi
 
 Then your product adds Hindi, which is written in the Devanagari script. With the same tracking, the line along the top of a word such as नमस्ते (namaste) breaks into pieces in some fonts, and stays whole in others. So a test in one font does not tell your team that the next font is safe.
 
-So your team sets the tracking to zero for Hindi, and the line stays whole. If the tracking is saved as a [design token](../design-token.md), a [theme](../theme.md) in the code can give Hindi its own value.
+So your team sets the tracking to zero for Hindi, and the line stays whole. That is a signal. One setting does not work for all languages, so tracking may need to live in the part of your [design tokens](../design-token.md) that changes with the active language, the language [theme](../theme.md#when-one-setting-does-not-suit-every-language).
+
+English keeps the tracking of your brand, and the theme for Hindi overrides it with zero. That works in the code. In Figma, a percentage that you type does not change with a theme, so each label style needs a second one for Hindi, with a tracking of zero. A team without tokens can make that second text style too, and a developer sets the zero for Hindi in the CSS.
 
 ### Do and don't
 

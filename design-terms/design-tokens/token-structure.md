@@ -28,7 +28,7 @@ child_of: design-token
 contrasts_with:
   - alias-token
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -75,7 +75,7 @@ Teams also picture the tiers in different directions. [Primer](https://primer.st
 
 ### Common mistake
 
-Treating the three tiers of a token structure as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several themes may need extra layers in the middle. One with several brands may need an extra layer in the first tier, for each brand's choices. Start from the decisions your team has to make, then check whether the three tiers describe them.
+Treating the three tiers of a token structure as a rule that every system has to fit. Three tiers is the simple picture, and it is often overly simplified. When you map out a real system, it tends to look more complicated, and most of that growth is in the middle. A small system may have no component-specific tokens at all, and a system with several themes may need extra layers in the middle, such as one for the language. One with several brands may need an extra layer in the first tier, for each brand's choices. Start from the decisions your team has to make, then check whether the three tiers describe them.
 
 ### Future friendly approach to token structure
 

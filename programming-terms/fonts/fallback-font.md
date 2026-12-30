@@ -80,7 +80,7 @@ Judging the fallback on your own screen. Somebody who designs or builds the prod
 ### In practice
 
 * **Put a font in the list for every script you support,** and check that it has the characters of each language you support. Then the device does not have to choose, as long as the fonts load.
-* **Give Japanese, Korean, Simplified Chinese and Traditional Chinese a list each** ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)). These languages can share characters, but readers of each expect small differences in the shapes.<sup>23</sup> In one shared list with a Chinese font first, Japanese text can get Chinese shapes. In CSS, a developer can write `:lang(ja) { font-family: "Noto Sans", "Noto Sans JP", sans-serif; }` for Japanese.<sup>24</sup> <sup>25</sup> In Figma, choose the font for each language yourself, because Figma may pick the wrong version of a character.<sup>26</sup>
+* **Give Japanese, Korean, Simplified Chinese and Traditional Chinese a list each** ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)). These languages can share characters, but readers of each expect small differences in the shapes.<sup>23</sup> In one shared list with a Chinese font first, Japanese text can get Chinese shapes. In CSS, a developer can write `:lang(ja) { font-family: "Noto Sans", "Noto Sans JP", sans-serif; }` for Japanese.<sup>24</sup> <sup>25</sup> If the list is saved as a token, this is a signal: it may need to live in a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your tokens that changes with the active language. In Figma, choose the font for each language yourself, because Figma may pick the wrong version of a character.<sup>26</sup>
 * **Choose which font comes first in each of these lists.** Start with the main font. Put the font for the language first if the main font has shapes for the shared characters that are made for another of these languages, or if its punctuation looks wrong. For example, the main font's ellipsis (…) can sit too low for Chinese, and its quotation marks (“ ”) can be too narrow for Simplified Chinese.<sup>27</sup> With the font for the language first, the English words in that text are usually in that font too, and not in your main font.
 * **Check that the rule for a language works.** `:lang(ja)` works only for text with a matching [language tag](../internationalization-and-localization/language-tag.md), the code for the language of the text, such as `ja`. Another rule can also override it. And it reaches icons and code in that text too, so look whether they keep their own font. The page on Noto fonts says what to do if they do not.
 * **End the list with a generic name that fits your main font,** such as `serif` for a font with small finishing lines. The browser then has a font to try when the others are not available.<sup>28</sup> But the font behind the generic name can change with the character, the language and the person's own settings,<sup>29</sup> so still choose a font for each script.
@@ -117,12 +117,13 @@ Judging the fallback on your own screen. Somebody who designs or builds the prod
 
 <details>
 
-<summary>To get the list into the product: where is it kept? (5)</summary>
+<summary>To get the list into the product: where is it kept? (6)</summary>
 
 * [CSS](../css.md): the code that styles web pages. A developer lists the fonts there in order, so hand over the order as well as the names
 * [Design system](../../design-terms/design-system.md): can name a list of fonts instead of one font, so that each product does not have to choose its own fallbacks
 * [Design token](../../design-terms/design-token.md): a named design decision that tools and code share. It can hold one font name or the whole list, so check which, or the fallbacks can be left out of the code
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Without it, a list that is only for Japanese is not used
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. A theme for Japanese can hold a list with a Japanese font, under the same token name
 * [Typography](../../terms/typography.md): the work of deciding how text looks. That work covers the fallbacks too, because for some readers they are the font on the page
 
 </details>

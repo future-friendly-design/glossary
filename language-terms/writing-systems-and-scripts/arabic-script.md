@@ -21,7 +21,7 @@ related:
   - complex-text-layout
 child_of: abjad
 status: voice-passed
-updated: 2026-07-04T00:00:00.000Z
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -203,7 +203,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. It can set a font for Arabic, but each tool still has to join the letters, so test every tool
 * [Design token](../../design-terms/design-token.md): saves one design decision. Name it for its role, such as body text, so that it can stand for one typeface in Latin text and another in Arabic text
-* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in the Arabic script can bring its own typeface and line height, so you do not need a second set of components
+* [Theme](../../design-terms/theme.md): styling decisions that switch together. A theme for a language written in the Arabic script can bring its own typeface and line height, and set the letter spacing to zero, so you do not need a second set of components
 
 </details>
 

@@ -23,7 +23,7 @@ contrasts_with:
   - extended-collection
   - mode
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -50,7 +50,7 @@ You have probably switched an app to dark mode. The buttons and the text stay wh
 
 Say a company has two brands, and each one needs the same button in its own colour. Without themes, a team can end up building and maintaining a second button. Every fix then has to be made twice, and over time the two buttons stop behaving the same. With themes, there is one button. You turn on the theme for brand A or brand B, and the button takes that brand's colours.
 
-It is easy to think theming only means light and dark. It can be a lot more than that. A theme can carry the colours and corners of a brand, how tight or roomy the [spacing](design-tokens/spacing.md) is, the sizes used on a small screen, or the [typeface](../programming-terms/fonts/typeface.md) a [language](../language-terms/linguistics/language.md) needs. That lets a [design system](design-system.md), the set of related systems that manage a team's design decisions, serve more brands and more people without building each part again.
+It is easy to think theming only means light and dark. It can be a lot more than that. A theme can carry the colours and corners of a brand, how tight or roomy the [spacing](design-tokens/spacing.md) is, the sizes used on a small screen, or the [typeface](../programming-terms/fonts/typeface.md) a [language](../language-terms/linguistics/language.md) needs. That lets a [design system](design-system.md) serve more brands and more people without building each part again.
 
 ### How teams do it
 
@@ -99,6 +99,22 @@ To try this in your own system, start here.
 * **List what changes, then what changes it.** Write down everything that can change the look of your product, such as brand, light or dark, [screen size](design-tokens/breakpoint.md), [density](design-tokens/density.md) and language. Then note which decisions each one touches. That list tells you which themes you need before you build any of them.
 * **Test themes together.** A label that fits in one language at a roomy density can be cut off in another language at a tight one. Check the combinations people will really use, not one theme at a time.
 * **Look for where the theme is applied.** When one card on a screen has the wrong colours, a theme has often been set on that card, and it no longer follows the page around it. Remove the setting there before you change any values.
+
+#### When one setting does not suit every language
+
+When you learn that one [typography](../terms/typography.md) setting may not suit every language, that is a signal. The decision may need to live in the part of your design tokens that changes with the active language, the one that the product is showing. In Future Friendly UI, that part is called the language theme.
+
+It sits between the brand and the [text styles](design-systems/text-style.md). A language keeps the decisions of the brand, and overrides one only where it needs something else. For example, English, French, German and Dutch keep the typefaces of the brand, and Ukrainian overrides them with typefaces from the Noto family.
+
+Of the settings of a text style, the language theme of Future Friendly UI holds the typeface and the weight today. [Letter spacing](typography/letter-spacing.md) and [line height](typography/line-height.md) come from the brand there. When a language needs another value for one of them, that setting first gets a token in the language theme. For most languages, the token points to the value of the brand. For the language that needs something else, it holds a value of its own.
+
+Which tokens belong in it is different for each project, because it depends on the languages. To find yours:
+
+1. **List the settings of a text style:** typeface, weight, line height and letter spacing.
+2. **Try each setting in each language,** with real text, together with somebody who reads the language.
+3. **When a language needs another value, give that setting a token in the language theme.** For the other languages, the token can point to the value of the brand.
+
+**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the font size. The Figma text styles of Future Friendly UI save line height and letter spacing as percentages. So in Figma, a language that needs another percentage needs another text style. In the code, the theme can switch both.
 
 ***
 
@@ -161,6 +177,17 @@ To try this in your own system, start here.
 
 <details>
 
+<summary>To support another language: which settings may need another value? (4)</summary>
+
+* [Letter spacing](typography/letter-spacing.md): the space between the characters. Arabic needs zero, so a small space that helps in English cannot be one setting for every language
+* [Line height](typography/line-height.md): how much space each line takes up. Marks that reach far up or down need more of it, so a theme for a language can hold a higher value
+* [Text style](design-systems/text-style.md): one name for all the settings of a text. Where a setting cannot switch in Figma, the language needs a text style of its own
+* [Typography](../terms/typography.md): the work of deciding how text looks. Some of its decisions hold for every language, and some have to be made again for one
+
+</details>
+
+<details>
+
 <summary>To support more brands: what do you build only once? (2)</summary>
 
 * [Scaling](systems-thinking/scaling.md): doing more without the same amount of extra work. With themes, a new brand can bring values and no new components
@@ -170,7 +197,7 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 70 pages that link to Theme</summary>
+<summary>Backlinks: 82 pages that link to Theme</summary>
 
 **Design systems (15):** [Accessibility](design-systems/accessibility.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Mode](design-systems/mode.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md)
 
@@ -178,7 +205,7 @@ To try this in your own system, start here.
 
 **Language & linguistic terms (2):** [ISO 639](../language-terms/linguistics/iso-639.md) · [Language](../language-terms/linguistics/language.md)
 
-**Typography (2):** [Line height](typography/line-height.md) · [Tracking](typography/tracking.md)
+**Typography (10):** [Baseline](typography/baseline.md) · [Legibility](typography/legibility.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Small caps](typography/small-caps.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
 
 **Design tokens (18):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Density](design-tokens/density.md) · [Design token](design-token.md) · [Emphasis](design-tokens/emphasis.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token value](design-tokens/token-value.md) · [White-label](design-tokens/white-label.md)
 
@@ -186,7 +213,9 @@ To try this in your own system, start here.
 
 **Programming Terms (1):** [CSS](../programming-terms/css.md)
 
-**Font terms (4):** [Faux bold](../programming-terms/fonts/faux-bold.md) · [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Typeface](../programming-terms/fonts/typeface.md)
+**Font terms (7):** [Fallback font](../programming-terms/fonts/fallback-font.md) · [Faux bold](../programming-terms/fonts/faux-bold.md) · [Faux italic](../programming-terms/fonts/faux-italic.md) · [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
+
+**Internationalization & localization terms (1):** [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../programming-terms/text-shaping-and-layout/complex-text-layout.md)
 
@@ -212,3 +241,5 @@ To try this in your own system, start here.
 9. "Theming, such as light mode, dark mode, and high contrast color modes" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
 10. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
 11. "Different color themes, like light and dark modes" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+12. "Font family" and "Font style and weight (name only, e.g. regular, bold, black italic)", in the list of what a string variable can be applied to, "Font size", in the list for a number variable, and "the layer expresses the value based on the mode it's currently in" - Overview of variables, collections, and modes, Figma Learn (read 30 December 2026) [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+13. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn (read 30 December 2026) [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)

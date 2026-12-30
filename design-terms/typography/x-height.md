@@ -15,7 +15,7 @@ related:
   - descender
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -56,7 +56,7 @@ If we zoom out to look at a [design system](../design-system.md), the x-height i
 
 Say your team changes its typeface from Open Sans to Georgia, which has a smaller x-height. A button label is still `1rem` (16px), but it looks smaller and can be harder to read. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. So the team raises the size to `1.125rem` (18px), and the lowercase letters are about as tall as before. The [line height](line-height.md) is saved as 1.5 times the font size, so it grows from 24 to 27 pixels. If the button grows with its text, it is now 3 pixels taller. We measured this in Chrome in December 2026.
 
-Compare the typefaces again when you add a language. In a language with many accents, a typeface with a very large x-height can be harder to read. Some scripts, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), have no lowercase letters,<sup>12</sup> so there is no x-height to compare. Put a few words in that script beside a few words in your main font, and see if they look the same size. If they do not, change the font size of one of them.
+Compare the typefaces again when you add a language. In a language with many accents, a typeface with a very large x-height can be harder to read. Some scripts, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), have no lowercase letters,<sup>12</sup> so there is no x-height to compare. Put a few words in that script beside a few words in your main font, and see if they look the same size. If they do not, change the font size of one of them. When a whole language needs another size, that is a signal: the size may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language.
 
 ### Do and don't
 
@@ -88,13 +88,14 @@ Compare the typefaces again when you add a language. In a language with many acc
 
 <details>
 
-<summary>To set the sizes in the design file and in the code: what do you check? (5)</summary>
+<summary>To set the sizes in the design file and in the code: what do you check? (6)</summary>
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Its property `font-size-adjust` can change the size of a fallback font until the x-heights match
 * [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because a new typeface can have a different x-height
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. If its x-height is different, that text can look like another size
 * [Scale](../design-tokens/scale.md): a range of values in order, such as text sizes from small to large. With a new typeface, there may be no step that looks like the old size, so ask your team whether you can add one in between
 * [Text style](../design-systems/text-style.md): saves the font, the size and the line height together. The typeface can change there while the size stays the same, so set a new size when the x-height is different
+* [Theme](../theme.md): the styling decisions for one context, such as a language. A theme can hold another font size for a script that looks smaller than your main one
 
 </details>
 

@@ -12,7 +12,7 @@ related:
   - x-height
   - ascent-and-descent
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -62,7 +62,7 @@ Put the word `page` in a button, and `HELLO` in the one beside it. With a vertic
 
 In a paragraph, the tails of letters such as p and g reach towards the next line, and the line height keeps them apart from it. If you change to a [typeface](../../programming-terms/fonts/typeface.md) with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>12</sup> and your team raises it in the [text style](../design-systems/text-style.md).
 
-A new language can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `page` above `ÀÉÀÉ` to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too.
+A new language can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `page` above `ÀÉÀÉ` to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too. A higher value for Arabic does not have to change the other languages. The page on line height says where to save it.
 
 ***
 

@@ -88,7 +88,7 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
   * Emphasis with dots in Japanese: `em:lang(ja) { font-style: normal; text-emphasis: dot; }`.
   * Emphasis in Hindi, with quotation marks that the translator types: `em:lang(hi) { font-style: normal; }`. Titles and emphasis then have the same marks. If the reader wants to tell them apart, use bold for emphasis: the developer adds `font-weight: 700;` to this rule, and loads a real bold. It does not show in text that is already bold.
 
-  The rules work only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ja` or `hi`. They also reach longer tags, such as `hi-Latn`, Hindi in Latin letters. Ask the reader about such text too.
+  The rules work only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ja` or `hi`. They also reach longer tags, such as `hi-Latn`, Hindi in Latin letters. Ask the reader about such text too. If your text styles are saved as tokens, these rules are also a signal: the slant, or the weight that takes its place, may need to live in a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your tokens that changes with the active language.
 * **Forbid the faked slant as well,** in each language whose reader does not want it, in case somebody forgets a rule. For three languages: `:lang(ar), :lang(hi), :lang(ja) { font-synthesis-style: none; }`.<sup>33</sup> A real italic or oblique in the font still works. A stronger rule in your CSS can win over this one, and over the rules above. Do this after the step above. If it is the only thing you do, titles and emphasis look like the text around them.<sup>34</sup>
 * **Look for faked slants, and ask a reader.** Under "In practice", the page on faux bold has one test for both, faked bold and faked italic, with who does each step. Then the designer shows the finished screen to somebody who reads the language, points at a title and at a stressed word, and asks about each one: is it clear why this stands out?
 
@@ -133,7 +133,7 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 
 <details>
 
-<summary>To set a rule for the system: what should happen when there is no italic? (7)</summary>
+<summary>To set a rule for the system: what should happen when there is no italic? (8)</summary>
 
 * [CSS](../css.md): the code that styles web pages. `font-synthesis-style: none` keeps text upright when there is no italic and no drawn oblique, and you can set it for one language only
 * [Design system](../../design-terms/design-system.md): where you switch faux italic off, decide on another way to show emphasis, or the emphasis is lost
@@ -142,6 +142,7 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 * [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md): one of the scripts of Japanese. A word written in it can stand out, as italic does in English. That is the choice of the writer, and no style can do it
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ja`. The browser needs it to use the rule for that language
 * [Text style](../../design-terms/design-systems/text-style.md): a set of text settings with a name. Name it for its job, such as title, because in another language a title may not be italic
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. A theme for Hindi can keep the text upright, where English has italic
 
 </details>
 

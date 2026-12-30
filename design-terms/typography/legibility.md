@@ -13,7 +13,7 @@ related:
   - symbol
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -80,7 +80,7 @@ Write a test string for each script in your product, with somebody who reads it.
 
 #### When two characters look alike
 
-**If r and n look like an m,** a little more letter spacing can keep them apart. Letter spacing can break words whose symbols connect, as in Arabic and Hindi, so do not add it there.
+**If r and n look like an m,** a little more letter spacing can keep them apart. Letter spacing can break words whose symbols connect, as in Arabic and Hindi, so do not add it there. That is a signal: letter spacing may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. The page on letter spacing says what to do in Figma.
 
 **If I, l and 1 look alike, or O and 0,** more space cannot help. Take these steps:
 
@@ -132,7 +132,7 @@ When the typeface changes, start again.
 
 <details>
 
-<summary>To test it in every script: which shapes are easy to mix up? (6)</summary>
+<summary>To test it in every script: which shapes are easy to mix up? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many letters share one base shape and differ only in their dots, so the dots have to stay clear in small text
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has uppercase and lowercase letters. A test string in Latin letters does not show all the Cyrillic letters that look alike
@@ -140,6 +140,7 @@ When the typeface changes, start again.
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters is not a test of another script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The shapes that are easy to mix up can be different in each script, so ask somebody who reads it to write the test
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Test the symbols that look alike at the smallest size your text will have
+* [Theme](../theme.md): the styling decisions for one context, such as a language. More letter spacing can help in English, and the theme for Arabic keeps it at zero
 
 </details>
 

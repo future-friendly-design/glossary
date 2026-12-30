@@ -53,7 +53,7 @@ Line height decides how much room text gets, and text is in almost every part of
 | [Writing system scripts](../../language-terms/writing-systems-and-scripts/script.md) | A script here is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages, not a [handwriting style of typeface](script-typeface.md) or a piece of code. In the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) scripts, letters and marks tend to reach further up and down than in Latin.<sup>8</sup> <sup>9</sup> |
 | [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font file stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md). A new typeface, or a different font file, may no longer fit the old line height. |
 | [Components](../component.md) | Line height sets how tall each line is in a button, a form field or a table row, so the component may need to grow too. |
-| [Design tokens](../design-token.md) and [themes](../theme.md) | A token is a named design decision that tools and code share. Saved as one, with no unit, line height is changed in one place, and it still follows the font size on every screen. A theme can change it for a language. |
+| [Design tokens](../design-token.md) and [themes](../theme.md#when-one-setting-does-not-suit-every-language) | A token is a named design decision that tools and code share. Saved as one, with no unit, line height is changed in one place, and it still follows the font size on every screen. When one language needs another value, that is a signal: line height may need to live in the language theme, the part of your tokens that changes with the active language. |
 
 For languages written with tall marks, start higher than you would for English. Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses about `1.69` on 16px text for Arabic, Hindi, Thai and Vietnamese.<sup>10</sup> Some fonts need more. When we measured the traditional looped style of Thai, in the font [Noto Sans Thai Looped](../../programming-terms/fonts/noto-fonts.md), it needed `1.85`, and Arabic with many marks can need more still.
 
@@ -190,7 +190,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 52 pages that link to Line height</summary>
+<summary>Backlinks: 53 pages that link to Line height</summary>
 
 **Typography (10):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
@@ -200,7 +200,7 @@ If another way suits your team, use it.
 
 **Design tokens (5):** [Composite token](../design-tokens/composite-token.md) · [Density](../design-tokens/density.md) · [Design token](../design-token.md) · [Theme dimension](../design-tokens/theme-dimension.md) · [Token type](../design-tokens/token-type.md)
 
-**Design systems (7):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design element](../design-systems/design-element.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md)
+**Design systems (8):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Design element](../design-systems/design-element.md) · [Figma variable](../figma-variable.md) · [Mode](../design-systems/mode.md) · [Style](../design-systems/style.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
 
 **Systems thinking (1):** [System](../systems-thinking/system.md)
 

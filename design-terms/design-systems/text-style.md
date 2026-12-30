@@ -100,8 +100,8 @@ To try this with your own text styles, start here.
 
 * **Use emphasis words, not weights.** `strong` can be semi-bold, bold or black. If you change your mind, the name is still accurate. `heading-bold` is wrong the day you switch to semi-bold.
 * **Choose words your team understands.** `statement` may not be the word for you. `heading-2xl-strong` works in the same way. Ask a few people what they think a name is for before you settle on it.
-* **Check more than one [script](../../language-terms/writing-systems-and-scripts/script.md).** A line height that suits English can be too tight for scripts with marks above and below the symbols. If your product is used in several [languages](../../language-terms/linguistics/language.md), try each style with real text in all of them.
-* **Check what is inside.** In Figma, the parts of a text style can use [variables](../figma-variable.md), named values you can reuse, and they don't have to. Open the style's settings to see, because only the parts that use variables can change with a [theme](../theme.md), the styling decisions for a specific context. Before you delete a variable, check that no text style is using it.
+* **Check more than one [script](../../language-terms/writing-systems-and-scripts/script.md).** A line height that suits English can be too tight for scripts with marks above and below the symbols. If your product is used in several [languages](../../language-terms/linguistics/language.md), try each style with real text in all of them. When one setting does not suit them all, that is a signal: it may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. A line height that you type in Figma cannot change that way, so there the language needs another text style.
+* **Check what is inside.** In Figma, the parts of a text style can use [variables](../figma-variable.md), named values you can reuse, and they don't have to. Open the style's settings to see, because only the parts that use variables can change with a theme, the styling decisions for a specific context. Before you delete a variable, check that no text style is using it.
 
 ***
 
@@ -164,9 +164,9 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 30 pages that link to Text style</summary>
+<summary>Backlinks: 31 pages that link to Text style</summary>
 
-**Design systems (2):** [Figma variable](../figma-variable.md) · [Style](style.md)
+**Design systems (3):** [Figma variable](../figma-variable.md) · [Style](style.md) · [Theme](../theme.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 

@@ -85,7 +85,7 @@ Say your product is in English and Arabic, and a developer suggests a variable f
 1. **How many weights do we use from each font family?** The designer counts them in the [text styles](../../design-terms/design-systems/text-style.md). Count each family by itself. Regular and bold in an English family and in an Arabic family is two and two, and not four. With one or two, standard fonts are often smaller. With three or more, the variable font usually is. The developer compares the sizes of the files that the product would load.
 2. **Does the file have our scripts and our languages?** A variable font covers only the [characters](../text-in-software/character.md) that somebody drew, like any other font. If it has no Arabic, you need a second font for Arabic, variable or not. [Font coverage](font-coverage.md) shows how to check.
 3. **Does it have the range and the italic that we need?** The developer opens a page that uses the font in Firefox. In the developer tools, the Fonts tab shows its axes.<sup>14</sup> If the italic is a second variable font, the developer adds its size.
-4. **What does the font for the other script do with our numbers?** Say the English text uses 550, and the Arabic font has only 400 and 700. Above 500, the browser goes up to the next heavier weight, so it shows the Arabic text in 700.<sup>15</sup> Then the English is a little heavier than medium, and the Arabic beside it is bold. The designer can use a number that both fonts have, such as 400 or 700, or look for an Arabic font that has 550 too.
+4. **What does the font for the other script do with our numbers?** Say the English text uses 550, and the Arabic font has only 400 and 700. Above 500, the browser goes up to the next heavier weight, so it shows the Arabic text in 700.<sup>15</sup> Then the English is a little heavier than medium, and the Arabic beside it is bold. The designer can use a number that both fonts have, such as 400 or 700, or look for an Arabic font that has 550 too. A third way is a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language: there, Arabic gets a number of its own.
 
 In Figma, a design tool, a variable font has a Variable tab in the type settings, with a slider for each axis.<sup>16</sup> A weight that a designer sets with the slider reaches your product only if the product loads the variable font too. So the designer tells the developer the name of the font and the number.
 
@@ -126,7 +126,7 @@ In Figma, a design tool, a variable font has a Variable tab in the type settings
 
 <details>
 
-<summary>To use it in several languages: what is not in the file? (6)</summary>
+<summary>To use it in several languages: what is not in the file? (7)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Software chooses a font for each one, so one word can be partly in the variable font and partly in another
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It may have only two weights, so 550 can come out as bold there
@@ -134,6 +134,7 @@ In Figma, a design tool, a variable font has a Variable tab in the type settings
 * [Font coverage](font-coverage.md): the characters a font has shapes for. A range of weights says nothing about them, so check each of your languages
 * [Language](../../language-terms/linguistics/language.md): two languages can share a script and need different letters, so check the file for each language and not only for the script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. If the file does not have yours, you need another font for it
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. A theme for Arabic can hold a weight that the Arabic font really has
 
 </details>
 
