@@ -18,7 +18,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,34 +40,55 @@ tags:
 
 OpenType is a font file format, and it is the most widely used one.<sup>1</sup>
 
-A [font](font.md) is the file that holds the shapes software uses to show text, and OpenType is one of the formats it can be stored in.<sup>2</sup>
+A [font](font.md) is a file that holds the shapes software uses to show text. A file format is an agreed way to arrange what is inside a file. Software that knows the format can open the file and find each part. For example, Open Sans is an OpenType font, so a browser can use it, and so can a design tool.
 
-A file format is an agreed way of arranging what is inside a file, so that software that knows the format can open the file and find what it needs. A font file holds shapes, called [glyphs](glyph.md), plus instructions for picking those glyphs and placing them in a line.<sup>3</sup> OpenType is the agreement about where each of those things sits in the file.
+The end of the file name tells you a little:
+
+| The file name ends in | What it can be |
+| --- | --- |
+| `.ttf` or `.otf` | An OpenType font<sup>2</sup> |
+| `.ttc` or `.otc` | Several OpenType fonts in one file<sup>3</sup> |
+| `.woff2` | The same kind of font, made smaller for websites.<sup>4</sup> In 2025, about 65 percent of the fonts that web pages asked for were in this form<sup>5</sup> |
+
+This is what an OpenType font can hold:
+
+| Part | What it is for |
+| --- | --- |
+| [Glyphs](glyph.md) | The shapes that software shows on the screen<sup>6</sup> |
+| A list that matches characters to glyphs | Text is stored as [characters](../text-in-software/character.md), such as letters and digits. The list says which glyph belongs to each character<sup>7</sup> |
+| [GSUB](gsub.md) | A list of glyphs to swap for other glyphs. For example, an [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letter changes its shape inside a word<sup>8</sup> |
+| [GPOS](gpos.md) | Measurements that say where to place glyphs, such as a [mark](../../language-terms/writing-systems-and-scripts/mark.md) above a letter<sup>9</sup> |
+| A range of [weights](font-weight.md) or widths | A font with such a range is called a [variable font](variable-font.md)<sup>10</sup> |
+
+The word "can" is important. The format can support every character in [Unicode](../text-in-software/unicode.md), the standard that aims to give every character a number.<sup>11</sup> But each font has only the glyphs and instructions that its makers put in. For example, the Open Sans that we tested has [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters, and no Arabic letters.<sup>12</sup> So "it is an OpenType font" does not tell you which [scripts](../../language-terms/writing-systems-and-scripts/script.md) the font has. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md).
+
+People also say "OpenType" when they mean [OpenType features](opentype-features.md).<sup>13</sup> Those are named groups of instructions in the font, such as the one that makes all digits equally wide. Design tools show some of them as settings.
+
+A font is a file, so it does nothing by itself. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), a part of the software, reads the font and follows its instructions.<sup>14</sup> Two more jobs are done by software, and by no font:
+
+* **Changing the order of symbols.** In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, one [vowel mark](../../language-terms/writing-systems-and-scripts/matra.md) is stored after its consonant and shown before it. The shaping engine does this, and people who make fonts are told to leave it out.<sup>15</sup>
+* **Working out the direction of a line.** Another part of the software does this. It follows rules that Unicode publishes, for text that runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), and for a line that [mixes two directions](../../language-terms/writing-systems-and-scripts/bidirectional-text.md).<sup>16</sup>
 
 ### Why it matters in design systems
 
-Download a font and look at the file name. It usually ends in `.otf` or `.ttf`, and a file with either ending can be an OpenType font.<sup>4</sup> The word also turns up in design tools, where a panel of type settings is often labelled "OpenType". So the name is familiar long before anyone explains what it promises, and it is easy to assume it promises more than it does.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), OpenType is part of the font files that your product loads, and is related to the fonts you choose and to the scripts of your languages. It matters because most fonts are OpenType fonts, and the name does not say what a font can do. So your team has to decide which questions to ask about a font before you choose it. Then people can read their language in the font that your team chose.
 
-| An OpenType font file can hold           | What that is for                                                                                                                                            |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Glyphs                                   | The shapes that software shows on the screen, usually stored as outlines.<sup>5</sup>                                                                                                                     |
-| A list that matches characters to glyphs | Text is stored as [characters](../text-in-software/character.md), each saved as a number. The list says which glyph to start with for each one.<sup>6</sup> |
-| Instructions for swapping glyphs         | Two or more characters shown as one combined glyph, or an [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letter changing form inside a word. This part of the file is called [GSUB](gsub.md).<sup>7</sup>      |
-| Instructions for placing glyphs          | Setting a [mark](../../language-terms/writing-systems-and-scripts/mark.md) above a [symbol](../../language-terms/writing-systems-and-scripts/symbol.md), or closing the gap between two glyphs. This part is called [GPOS](gpos.md).<sup>8</sup>                                     |
-| A range of [weights](font-weight.md) or widths in one font | A font built this way is called a [variable font](variable-font.md).<sup>9</sup>                                                                            |
+Say your product is in English, in Open Sans, and it adds Arabic. Somebody on the team says: "Open Sans is an OpenType font, and OpenType works for Arabic. So Open Sans works for Arabic." The first sentence is true. The second is wrong, because Open Sans has no Arabic letters. The browser would show the Arabic text in another font, a [fallback font](fallback-font.md) that nobody chose. The designer can find out what a font lacks before anybody builds the page, with these questions:
 
-The heading says "can hold". That is the part people miss. The format can support any character in [Unicode](../text-in-software/unicode.md), the standard list of the world's characters.<sup>10</sup> A font holds only the glyphs somebody drew for it, which may come from one [script](../../language-terms/writing-systems-and-scripts/script.md) or from many.<sup>11</sup> A script is a set of symbols and rules used to write one or more [languages](../../language-terms/linguistics/language.md), such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), Arabic or [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md). So "it is an OpenType font" tells you how the file is arranged. It does not tell you which scripts the font has glyphs for.
+| Question | Who finds out, and how | Read more |
+| --- | --- | --- |
+| Does the font have a glyph for every character that our languages need? | The designer opens the font in a checker, such as the website Hyperglot | [Font coverage](font-coverage.md) |
+| Does it swap the shapes that our scripts need? | The designer types test words, and somebody who reads the language looks at them | GSUB, which has words to start with |
+| Does it put marks in the right place? | The same two people, with words that have marks | GPOS, which has words too |
+| Does it have the extra shapes that our design uses, such as digits of equal width? | The designer looks at the type settings in Figma, and tests the digits | OpenType features |
+| Does it have the weights that we use? | The designer compares the font with the text styles | Font weight |
+| May we use it in our design tool, on our website and in our app? | The person who gets the font reads its licence | Font |
 
-It helps to keep four levels apart, because a problem at one level is not fixed at another:
+Ask all six. A font can have every Arabic letter, for example, and still show the letters apart.
 
-* **The format** is OpenType. It decides what a font file is able to hold.
-* **The font** is one file in that format. It holds the glyphs and instructions its maker put in, and nothing else. The instructions are sorted into named groups called [OpenType features](opentype-features.md).
-* **The software** that picks and places the glyphs reads the font and follows its instructions.<sup>12</sup> A font is a file, and a file does nothing by itself. This software is called a [shaping engine](../text-shaping-and-layout/shaping-engine.md).
-* **The script** sets how its symbols combine and which direction they run. The software supplies some of those rules itself, and the OpenType specification says plainly that the full rules for each script are outside what it covers.<sup>13</sup>
+Then the designer and the developer put the test words into each place that shows your text, such as the design tool, the website and the app. A good font is not enough when the software does not follow its instructions. The page on GSUB shows how to find the cause of a wrong word.
 
-Two things that are often credited to OpenType sit at the software level. When a Devanagari [vowel mark](../../language-terms/writing-systems-and-scripts/matra.md) appears before the letter it is typed after, the software moves it, and the people who make fonts are told to leave that to the software.<sup>14</sup> And the order of [right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) text, including what happens when Arabic or [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) is mixed with English on one line, is worked out by the software from rules that Unicode publishes.<sup>15</sup> Neither is an OpenType feature, and no font setting switches them on.
-
-For your work, this changes the question to ask about a font. The answer to "Is it OpenType?" is usually yes, and it does not tell you enough. Ask instead which scripts the font has glyphs for, whether it has the instructions those scripts need, and whether each tool your team uses follows them. The quickest check for all three is to type a real word in that script into each tool and show it to someone who reads it.
+**Do not forget images, PDF files and charts.** Say your product makes a certificate with a person's name on it. A server often draws it, and that computer has its own fonts and its own software. So the developer makes certificates with the test words and a few real names, in the same way as the product does. Somebody who reads the language looks at the finished certificate, and asks: do the letters connect, is every mark in its place, are the words in the right order, and is there an empty box ([tofu](tofu.md)) in place of a letter?
 
 ***
 
@@ -109,7 +130,7 @@ For your work, this changes the question to ask about a font. The answer to "Is 
 
 <details>
 
-<summary>To find the cause when text looks wrong: which jobs are not done by the format? (6)</summary>
+<summary>To find the cause when text looks wrong: which jobs are not done by the format? (7)</summary>
 
 * [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): text with two directions in one line. Software puts the parts in order by rules from Unicode, so another font does not fix it
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): its vowel marks need instructions in the font. The order of a line that Hebrew shares with English comes from the software
@@ -117,6 +138,18 @@ For your work, this changes the question to ask about a font. The answer to "Is 
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): a direction of writing. It is not an OpenType feature, so look for it in the design tool or the code
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that reads the font and follows its instructions. A font does nothing by itself, so check each tool as well
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. The format holds instructions for it, and the software does the work
+* [Tofu](tofu.md): the empty box for a character that no font has. A server that draws an image may not have your font, so look for boxes in the finished image
+
+</details>
+
+<details>
+
+<summary>To add a script: does the font you have already cover it? (4)</summary>
+
+* [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): used for Russian and other languages. Some fonts made for English have it too, so look before you add a second font
+* [Design system](../../design-terms/design-system.md): it names the fonts for each script. Write down what each font can do, and not only that it is an OpenType font
+* [Fallback font](fallback-font.md): the font that software uses when yours has no shape for a character. If nobody asks what the font has, the browser may choose this one for a whole language
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): some fonts for English have it, and others do not. The name of the format does not tell you
 
 </details>
 
@@ -144,17 +177,18 @@ For your work, this changes the question to ask about a font. The answer to "Is 
 ## Cited sources
 
 1. "There are several font formats that a program might encounter, each of which has a set of standard text-shaping rules. The dominant format is OpenType" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
-2. "The OpenType font format is a widely-supported format for font data with a rich set of capabilities for digital typography" - OpenType specification overview (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
-3. "Portions of the data are used by applications to calculate the layout of text using the font; that is, the selection of glyphs and their placement within a line. Other data provide descriptions of glyphs" - The OpenType Font File, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otff](https://learn.microsoft.com/en-us/typography/opentype/spec/otff)
-4. "OpenType font files may have the extension .OTF, .TTF, .OTC or .TTC. (The extension may be upper or lower case.)" - The OpenType Font File, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otff](https://learn.microsoft.com/en-us/typography/opentype/spec/otff)
-5. "Glyph outline data can use the CFF or CFF version 2 (“CFF2”) formats, as well as the TrueType glyph format" - OpenType specification overview (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
-6. "To retrieve glyphs, the client uses information in the 'cmap' table of the font, which maps the client’s character codes to glyph indices" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
-7. "The Glyph Substitution (GSUB) table provides data for substitution of glyphs for appropriate rendering of scripts, such as cursively-connecting forms in Arabic script, or for advanced typographic effects, such as ligatures" - GSUB: Glyph Substitution Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gsub](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
-8. "The Glyph Positioning table (GPOS) provides precise control over glyph placement for sophisticated text layout and rendering in each script and language system that a font supports" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
-9. "OpenType Font Variations allow a font designer to incorporate multiple font faces within a font family into a single font resource" - OpenType Font Variations Overview, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview](https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview)
-10. "All Unicode® characters can be supported, including supplementary-plane characters, as well as Unicode variation sequences" - OpenType specification overview (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
-11. "A font may support characters from a single script, or from many scripts" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
-12. "In all cases, the text-processing client is responsible for applying, combining, and arbitrating among features and rendering the result" - Feature Tags, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags](https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags)
-13. "complete specification of shaping algorithms for different scripts is beyond the scope of this specification" - OpenType specification overview (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
-14. "OpenType fonts should not have substitutions that attempt to perform the re-ordering" "If a font developer attempted to encode such reordering information in an OpenType font, they would need to add a huge number of many-to-many glyph mappings to cover the general algorithms that a shaping engine will use" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
-15. "This annex describes specifications for the positioning of characters in text containing characters flowing from right to left, such as Arabic or Hebrew" - Unicode Standard Annex #9: Unicode Bidirectional Algorithm, Revision 52 (Unicode 18.0.0) [https://www.unicode.org/reports/tr9/tr9-52.html](https://www.unicode.org/reports/tr9/tr9-52.html)
+2. "OpenType font files may have the extension .OTF, .TTF, .OTC or .TTC. (The extension may be upper or lower case.)" - The OpenType Font File, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otff](https://learn.microsoft.com/en-us/typography/opentype/spec/otff)
+3. "The extensions .OTC and .TTC should only be used for font collection files" - The OpenType Font File, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otff](https://learn.microsoft.com/en-us/typography/opentype/spec/otff)
+4. "It supports the entirety of the TrueType and OpenType specifications, including Variable fonts, Chromatic fonts, and font Collections" - WOFF File Format 2.0, W3C Recommendation [https://www.w3.org/TR/WOFF2/](https://www.w3.org/TR/WOFF2/)
+5. "In 2025, WOFF2 accounts for about 65% of font file requests on both desktop and mobile pages" - Fonts, 2025 Web Almanac, HTTP Archive [https://almanac.httparchive.org/en/2025/fonts](https://almanac.httparchive.org/en/2025/fonts)
+6. "Glyph outline data can use the CFF or CFF version 2 (“CFF2”) formats, as well as the TrueType glyph format" - OpenType specification overview, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
+7. "To retrieve glyphs, the client uses information in the 'cmap' table of the font, which maps the client’s character codes to glyph indices" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
+8. "The Glyph Substitution (GSUB) table provides data for substitution of glyphs for appropriate rendering of scripts, such as cursively-connecting forms in Arabic script, or for advanced typographic effects, such as ligatures" - GSUB: Glyph Substitution Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gsub](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
+9. "The Glyph Positioning table (GPOS) provides precise control over glyph placement for sophisticated text layout and rendering in each script and language system that a font supports" - GPOS: Glyph Positioning Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gpos](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos)
+10. "OpenType Font Variations allow a font designer to incorporate multiple font faces within a font family into a single font resource" - OpenType Font Variations Overview, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview](https://learn.microsoft.com/en-us/typography/opentype/spec/otvaroverview)
+11. "All Unicode® characters can be supported, including supplementary-plane characters, as well as Unicode variation sequences" - OpenType specification overview, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/overview](https://learn.microsoft.com/en-us/typography/opentype/spec/overview)
+12. Our own test, December 2026: the list of characters in Open Sans Regular, the file from Google Fonts. It has the Greek α, the Cyrillic ж and the Hebrew א, and not the Arabic ب
+13. "OpenType can refer to a format or a set of features or functions available in a font" - Use OpenType features (Figma Learn), read in December 2026 [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
+14. "In all cases, the text-processing client is responsible for applying, combining, and arbitrating among features and rendering the result" - Feature Tags, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags](https://learn.microsoft.com/en-us/typography/opentype/spec/featuretags)
+15. "OpenType fonts should not have substitutions that attempt to perform the re-ordering" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
+16. "This annex describes specifications for the positioning of characters in text containing characters flowing from right to left, such as Arabic or Hebrew" - Unicode Standard Annex #9: Unicode Bidirectional Algorithm, Revision 52 (Unicode 18.0.0) [https://www.unicode.org/reports/tr9/tr9-52.html](https://www.unicode.org/reports/tr9/tr9-52.html)

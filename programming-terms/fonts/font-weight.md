@@ -164,9 +164,9 @@ This is the order when your team adds a script. Start with the list of weights i
 
 <details>
 
-<summary>Backlinks: 23 pages that link to Font weight</summary>
+<summary>Backlinks: 24 pages that link to Font weight</summary>
 
-**Font terms (8):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
+**Font terms (9):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
 **Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md)
 

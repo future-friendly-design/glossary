@@ -14,7 +14,7 @@ related:
   - conjunct
 child_of: glyph
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -37,53 +37,60 @@ tags:
 
 ## Definition
 
-A ligature is a single [glyph](glyph.md), a shape in a font, that stands for two or more characters at once.<sup>1</sup>
+A ligature is a single glyph, a shape in a font, that stands for two or more characters at once.<sup>1</sup>
 
-Ligatures are one of the results of [text shaping](../text-shaping-and-layout/text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that does it, swaps the separate shapes for the single one.<sup>2</sup>
+For example, here are three texts with their ligatures and without them:
 
-Some ligatures are a style choice, while others are part of how a [script](../../language-terms/writing-systems-and-scripts/script.md) is written, and a word looks wrong without them. For example, the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters lam (ل) and alef (ا) are written together as لا, which is one shape.<sup>3</sup>
+<figure><img src="../../.gitbook/assets/ligature-three-kinds.png" alt="Three texts, each shown twice. In the word office, the two f and the i are one connected shape, and then three separate letters. In the Arabic word سلام, two letters cross in one shape, and then stand side by side as two upright strokes. In a line of code, an equals sign with a slash through it stands between a and b, and then an exclamation mark and an equals sign."><figcaption><p>From top to bottom: an English word in Newsreader, the Arabic word سلام ("peace") in Noto Sans Arabic, and a line of code in Fragment Mono. For the Arabic word on the right, we took the ligature out of a copy of the font. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+
+In the word "office", the ligature is a style choice.<sup>2</sup> In Arabic, the letters ل (lam) and ا (alef) are written as one shape, لا, in almost every style, so the word looks wrong without it.<sup>3</sup> In the line of code, somebody typed `!` and `=`, which often means "is not equal to". The font shows them as one sign.
+
+A ligature changes what people see, and not what is stored. The text still holds two or more [characters](../text-in-software/character.md).<sup>4</sup> A [shaping engine](../text-shaping-and-layout/shaping-engine.md), a part of the software, makes the change while it shows the text. This step is called [text shaping](../text-shaping-and-layout/text-shaping.md). The [font](font.md) has to hold the merged [glyph](glyph.md), and an instruction that says when to use it.<sup>5</sup> These instructions are in a part of the font called [GSUB](gsub.md).
+
+These are the kinds that you meet most often. The short names are [OpenType features](opentype-features.md), names for groups of instructions in a font:
+
+| Kind | Example | Before you change anything | Can you change it? |
+| --- | --- | --- | --- |
+| Required, `rlig` | ل and ا become لا | On | Leave it on. Tools are told not to offer a switch<sup>6</sup> |
+| Standard, `liga` | f and i become one "fi" | On, in a font that has it | You can switch it off<sup>7</sup> |
+| Discretionary, `dlig`, which means that you choose | c and t become one "ct" | Off | You can switch it on<sup>8</sup> |
+| Code signs, in fonts for code | `!=` becomes one sign | On in some fonts, off in others<sup>9</sup> | You can switch it off. It can be in `liga`, or in `calt`, contextual alternates: shapes that change because of their neighbours |
+
+The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) uses only a few ligatures today, and other [scripts](../../language-terms/writing-systems-and-scripts/script.md) use many.<sup>10</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, the consonants क and ष can merge into क्ष. This kind is called a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md).<sup>11</sup>
+
+Three details are easy to miss:
+
+* **Letters that connect are not always a ligature.** In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters of a word connect, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md). Each letter can still have a glyph of its own.
+* **Not every لا is a single glyph.** Noto Sans Arabic makes it from two glyphs, drawn only for this pair.<sup>12</sup> Inside that file, it is not a ligature as the first sentence of this page says. But readers see the same shape, and need it just as much, so people call it a ligature too.
+* **Some icon fonts use ligatures.** The code holds a name, such as `home`, and the font shows an icon in its place.<sup>13</sup>
 
 ### Why it matters in design systems
 
-Type "fi" in many fonts and look closely. The two letters appear as one merged shape. You typed two [characters](../text-in-software/character.md), and the software showed one glyph from the [font](font.md). That glyph is a ligature.<sup>4</sup>
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a ligature is part of [typography](../../terms/typography.md), and is related to your fonts, to [letter spacing](../../design-terms/typography/letter-spacing.md) and to the scripts of your languages. It matters because one setting for ligatures can suit one text and spoil another. So your team has to decide which text keeps its ligatures, and where they are switched off. Then people can read each text as it was meant.
 
-In English this is an improvement, not a need, and nothing breaks if the two letters are shown apart.<sup>5</sup>
+Say a designer spaces out an English heading with the word "Office". In Figma, a design tool, the letters after each "f" can stay stuck to it. Somebody asked about exactly this in Figma's forum in 2025, and switching off the ligatures solved it.<sup>14</sup> On a web page, the browser separates the letters by itself, because letter spacing switches off ligatures that are only a style choice.<sup>15</sup> So the design and the finished page can look different.
 
-That is not true everywhere. The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) has only a few ligatures in use today, and other scripts use many.<sup>6</sup> In some of them a ligature is not an improvement. It is the correct way to write.
+This is a plan to start from:
 
-There are three kinds you will meet most often:
+| Text | Ligatures | Who does what |
+| --- | --- | --- |
+| Paragraphs and headings | Keep what the font does | Nobody has to do anything |
+| A heading in English with added letter spacing | Off | The designer switches off Ligatures in Figma: type settings, Details tab, Letterforms.<sup>16</sup> Browsers switch them off by themselves |
+| Code samples | Off | The developer writes `code, pre { font-variant-ligatures: none; }` in the [CSS](../css.md), the code that styles web pages, after the rule that sets the font.<sup>17</sup> The designer switches off Ligatures and Contextual Alternates in Figma |
+| Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to Arabic, also not in a heading.<sup>18</sup> For Hindi, the page on letter spacing has the one exception. The CSS line above does not touch required ligatures<sup>19</sup> |
+| Icons that are made with ligatures | On, with no letter spacing | The developer opens a page with icons after each change to these rules. If people see a word, such as `home`, in place of an icon, a rule for text has reached the icon<sup>20</sup> |
 
-| Kind                                           | Example                                              | To begin with | Can you switch it off?                                                                                      |
-| ---------------------------------------------- | ---------------------------------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------- |
-| Required                                       | The Arabic letters lam (ل) and alef (ا) appear as لا | On            | Not with the normal controls. The script needs it, and tools are advised not to offer a switch.<sup>7</sup> |
-| Standard                                       | `f` and `i` appear as one "fi" glyph                 | On            | Yes.<sup>8</sup>                                                                                            |
-| Discretionary, which means left to your choice | `c` and `t` appear as one merged "ct" glyph          | Off           | Yes. You switch it on for a special effect.<sup>9</sup>                                                     |
+**Why off in code?** A person who learns to write code has to see which keys to press. And ≠ is also a character of its own, so nobody can see which of the two is in the code. Butterick's Practical Typography, a style guide, says to skip ligatures in code that other people will read.<sup>21</sup> Some people also listen to a page, with a screen reader. In our test, Chrome gave such tools the two signs that were typed.<sup>22</sup> So one person gets `!` and `=`, another sees ≠, and they can misunderstand each other.
 
-[Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) has ligatures too. When consonants meet with no vowel between them they can merge, so the consonants क and ष, with a [virama](../../language-terms/writing-systems-and-scripts/virama.md) (the mark that removes a vowel) between them, become क्ष. A merged shape like this is called a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md).<sup>10</sup>
-
-It helps to keep three levels apart:
-
-* **The script** sets whether a ligature is expected. Arabic expects lam and alef to merge into one shape, in almost every style of the script.<sup>11</sup>
-* **The font** has to hold the merged glyph, and an instruction that says when to use it.<sup>12</sup>
-* **The software** that shapes the text, the shaping engine, has to follow that instruction.<sup>13</sup>
-
-So when a product adds a language written in Arabic script, choose a font that has the required ligatures, and check that each tool your team uses shows them.
-
-A ligature changes what is shown, not what is stored. The text still holds two characters, and they can be shown as two glyphs or as one.<sup>14</sup>
-
-In design tools and in code you may see their short names, `rlig` for required, `liga` for standard and `dlig` for discretionary. Each one is a named group of instructions in the font, and these groups are called [OpenType features](opentype-features.md), after [OpenType](opentype.md), the most widely used font format.<sup>15</sup>
-
-A ligature is also not the same as [joining](../../language-terms/writing-systems-and-scripts/joining.md). In Arabic, most letters connect to their neighbours, but each letter keeps a glyph of its own. In a ligature, two or more glyphs are replaced by one.<sup>16</sup>
+Then the designer looks at the finished page. In the spaced heading, the gaps are even. If "ffi" is still one shape, the developer looks for a line that asks for `liga`. In the code, `!` and `=` are two signs. In an Arabic word such as سلام, ل and ا are still one shape.
 
 ### Common mistake
 
-Treating ligatures as one switch. A type guideline that says "ligatures off" is usually thinking of English, where a ligature is a style choice. The same word also covers the lam and alef of Arabic, which is not a style choice at all. Write the rule by kind instead: standard and discretionary ligatures are yours to choose, and required ligatures are not yours to switch off. [CSS](../css.md), the code that styles web pages, already separates the two. Even the setting `font-variant-ligatures: none` leaves required ligatures in place.<sup>17</sup>
+**Treating ligatures as one switch.** Somebody who writes "ligatures off" in a guideline is usually thinking of English. Write a rule for each kind of text, as in the table. The CSS value `none` is safe for Arabic, but a developer can still break it with a tag: `font-feature-settings: "rlig" 0` took the shape لا apart in our test.<sup>23</sup>
 
 ### In practice
 
-* **Find the control before you write the rule.** On the web it is the CSS property `font-variant-ligatures`, where the value `common-ligatures` covers the standard kind.<sup>18</sup> In Figma, the Details tab of the Type menu lists Ligatures and Rare Ligatures under Letterforms.<sup>19</sup> Rare Ligatures is Figma's name for the discretionary kind.<sup>20</sup> Make the same choice in both places, so the design and the built product match.
-* **Expect letter spacing to remove them.** When [letter spacing](../../design-terms/typography/letter-spacing.md) is anything other than zero, the CSS rules tell browsers not to use optional ligatures, because a merged pair cannot be spaced evenly with the letters around it.<sup>21</sup> So a heading set with wide letter spacing loses its "fi" ligature, and that is the intended result. Required ligatures are kept.
-* **Test required ligatures with a real word.** With the letter spacing at zero, put a word in which alef comes directly after lam, such as سلام ("salām", "peace"), into each tool and each font your team uses, and you should see the one merged glyph, لا. If you see lam and alef as two shapes, look at whether they connect. If they connect, the font lacks the ligature, or it is one of the few modern styles without it.<sup>22</sup> If they stand apart, the tool may not be shaping the text, or the font lacks the instructions for joining too. Ask someone who reads the script to check, because a missing ligature is easy to overlook when you do not.
+* **Test a required ligature with a real word.** Set the letter spacing to zero, and type سلام in each tool and each font that you use. The designer compares it with the picture at the top. If ل and ا are two upright strokes that connect at the bottom, the font does not have the shape. In a few modern fonts, that is on purpose.<sup>24</sup> If they do not connect at all, the font or the tool does not join the letters. The page on GSUB shows how to find out which. Somebody who reads the language says whether the word is right.
 
 ***
 
@@ -122,11 +129,22 @@ Treating ligatures as one switch. A type guideline that says "ligatures off" is 
 
 <details>
 
-<summary>To name what you see: is it a ligature or something else? (3)</summary>
+<summary>To name what you see: is it a ligature or something else? (4)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. A ligature still counts as two or more of them in the stored text
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): a ligature of two or more consonants, in scripts such as Devanagari
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect and each keep a glyph of their own. In a ligature, one glyph takes the place of several
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A ligature is one shape made for two or more of them
+
+</details>
+
+<details>
+
+<summary>To plan your text styles: which text keeps its ligatures? (3)</summary>
+
+* [Design system](../../design-terms/design-system.md): write one rule for each kind of text, such as headings, code and Arabic, and not one switch for all
+* [Language](../../language-terms/linguistics/language.md): a ligature can be a detail in one language and needed in another, so ask somebody who reads it
+* [Typography](../../terms/typography.md): the work of deciding how written text looks. Ligatures can help a paragraph and get in the way in code
 
 </details>
 
@@ -155,24 +173,26 @@ Treating ligatures as one switch. A type guideline that says "ligatures off" is 
 ## Cited sources
 
 1. "A glyph representing a combination of two or more characters" - Unicode Glossary: Ligature [https://www.unicode.org/glossary/#ligature](https://www.unicode.org/glossary/#ligature)
-2. "correctly shaping a text run in any script may still involve Unicode normalization, ligature substitutions, mark positioning, kerning, and applying other font features" - Script-specific shaping, HarfBuzz Manual [https://harfbuzz.github.io/script-specific-shaping.html](https://harfbuzz.github.io/script-specific-shaping.html)
-3. "When supported by the style of the font, lam-alef ligatures are considered obligatory" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
-4. "it is common for the "f, i" letter sequence to appear in print as the single ligature glyph" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-5. "While ligatures like "ﬁ" are optional typographic refinements, some languages require certain substitutions to be made in order to display text correctly" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
-6. "In the Latin script, there are only a few in modern use, such as the ligatures between “f” and “i” or “f” and “l”. Other scripts make use of many ligatures, depending on the font and style" - Unicode Glossary: Ligature [https://www.unicode.org/glossary/#ligature](https://www.unicode.org/glossary/#ligature)
-7. "This feature is used for ligatures that are required for correct display of a script"; its UI suggestion is "Control of this feature should not generally be exposed to the user" - Registered features, p-t: 'rlig', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
-8. "This feature covers the ligatures which the designer/manufacturer judges should be used in normal conditions"; its UI suggestion is that it "should be active by default", and "Discretionary feature: can be applied to glyph runs based on document markup, user control or other application criteria" - Registered features, k-o: 'liga', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
-9. "This feature covers those ligatures which may be used for special effect, at the user’s preference"; its UI suggestion is "This feature should be off by default" - Registered features, a-e: 'dlig', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ae](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae)
-10. "Consonant conjuncts (aka 'conjuncts') - Ligatures of two or more consonants" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
-11. "The lam-alef type of ligatures are extremely common in the Arabic script. These ligatures occur in almost all font designs, except for a few modern styles" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
-12. "A lookup table for the 'liga' feature maps sequences of glyphs to corresponding ligatures" - Registered features, k-o: 'liga', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko)
-13. "The GSUB table provides a way to describe such substitutions, enabling applications to apply such substitutions during text layout and rendering to achieve desired results" - GSUB: Glyph Substitution Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gsub](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
-14. "Sequences such as “fi” may be displayed with two independent glyphs or with a ligature glyph" - The Unicode Standard, Version 18.0, Chapter 2: General Structure [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
-15. "There are several font formats that a program might encounter, each of which has a set of standard text-shaping rules. The dominant format is OpenType" - What is HarfBuzz?, HarfBuzz Manual [https://harfbuzz.github.io/what-is-harfbuzz.html](https://harfbuzz.github.io/what-is-harfbuzz.html)
-16. "When a string of glyphs can be replaced with a single ligature glyph, the first glyph is substituted with the ligature" - GSUB: Glyph Substitution Table, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/gsub](https://learn.microsoft.com/en-us/typography/opentype/spec/gsub)
-17. "Required ligatures, needed for correctly rendering complex scripts, are not affected by the settings above, including ‘none’" - CSS Fonts Module Level 3, W3C Recommendation, 6.4 Ligatures: the font-variant-ligatures property [https://www.w3.org/TR/css-fonts-3/#font-variant-ligatures-prop](https://www.w3.org/TR/css-fonts-3/#font-variant-ligatures-prop)
-18. "These values control the most common ligatures, like for fi, ffi, th, or similar. They correspond to the OpenType values liga and clig" - font-variant-ligatures (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-ligatures](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-ligatures)
-19. The Details tab of the Type menu lists Ligatures and Rare Ligatures under Letterforms - Use OpenType features (Figma Learn) [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
-20. "(As an example, "discretionary ligatures" became "rare ligatures.")" - An ode to OpenType: Fall in love with the secret world of fonts, Figma blog (Marcin Wichary, 2019) [https://www.figma.com/blog/opentype-font-features/](https://www.figma.com/blog/opentype-font-features/)
-21. "When the effective spacing between two characters is not zero (due to either justification or a non-zero value of letter-spacing), user agents should not apply optional ligatures, i.e. those that are not defined as required for fundamentally correct glyph shaping" - CSS Text Module Level 3, W3C, Tracking: the letter-spacing property [https://www.w3.org/TR/css-text-3/#letter-spacing-property](https://www.w3.org/TR/css-text-3/#letter-spacing-property)
-22. "The lam-alef type of ligatures are extremely common in the Arabic script. These ligatures occur in almost all font designs, except for a few modern styles" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
+2. "While ligatures like "ﬁ" are optional typographic refinements, some languages require certain substitutions to be made in order to display text correctly" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
+3. "Almost all the writing styles of the Arabic script use a special shape when the letters lam and alef are joined", and "Ignoring this ligature, as shown in Figure 24, leads to incorrectly rendered text" - Text Layout Requirements for the Arabic Script (ALREQ), W3C [https://www.w3.org/TR/alreq/](https://www.w3.org/TR/alreq/)
+4. "Sequences such as “fi” may be displayed with two independent glyphs or with a ligature glyph" - The Unicode Standard, Version 18.0, Chapter 2: General Structure [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
+5. "A lookup table for the 'liga' feature maps sequences of glyphs to corresponding ligatures" - Registered features, k-o: 'liga', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko)
+6. "This feature is used for ligatures that are required for correct display of a script"; its UI suggestion is "Control of this feature should not generally be exposed to the user" - Registered features, p-t: 'rlig', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt)
+7. "This feature covers the ligatures which the designer/manufacturer judges should be used in normal conditions"; its UI suggestion is that it "should be active by default" - Registered features, k-o: 'liga', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko](https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ko)
+8. "This feature covers those ligatures which may be used for special effect, at the user’s preference"; its UI suggestion is "This feature should be off by default" - Registered features, a-e: 'dlig', OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ae](https://learn.microsoft.com/en-us/typography/opentype/spec/features\_ae)
+9. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac. By itself, `!=` became one sign in Fragment Mono, through `calt`, and in Monaspace Neon, through `liga`. In Spline Sans Mono it did so only with `dlig` switched on
+10. "In the Latin script, there are only a few in modern use, such as the ligatures between “f” and “i” or “f” and “l”. Other scripts make use of many ligatures, depending on the font and style" - Unicode Glossary: Ligature [https://www.unicode.org/glossary/#ligature](https://www.unicode.org/glossary/#ligature)
+11. "Consonant conjuncts (aka 'conjuncts') - Ligatures of two or more consonants" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
+12. Our own test, December 2026: the glyphs that HarfBuzz, a shaping engine, chose for سلام. Noto Sans Arabic gave one glyph for ل and one for ا, both made only for this pair. Arial, Tahoma and Geeza Pro gave one glyph for the two
+13. "This example uses a typographic feature called ligatures, which allows rendering of an icon glyph simply by using its textual name" - Material Icons Guide, Google Fonts [https://developers.google.com/fonts/docs/material_icons](https://developers.google.com/fonts/docs/material_icons)
+14. "when I type the word “Office”, the letter spacing is not showing the way I set after each lowercase “f”", and "Turning the ligatures off fixed the problem!" - two posts in the Figma Forum, 15 April 2025 [https://forum.figma.com/report-a-problem-6/can-t-adjust-letter-spacing-between-2-lowercase-f-39560](https://forum.figma.com/report-a-problem-6/can-t-adjust-letter-spacing-between-2-lowercase-f-39560). We did not try it in Figma ourselves
+15. "When the effective spacing between two characters is not zero (due to either justification or a non-zero value of letter-spacing), user agents should not apply optional ligatures, i.e. those that are not defined as required for fundamentally correct glyph shaping" - CSS Text Module Level 3, W3C, Tracking: the letter-spacing property [https://www.w3.org/TR/css-text-3/#letter-spacing-property](https://www.w3.org/TR/css-text-3/#letter-spacing-property). In our test in Chrome 159 and Firefox 162 on a Mac, "office" came apart in five fonts, and سلام did not change in eight. A line with `font-feature-settings: "liga"` kept "office" together
+16. Letterforms include: Ligatures, Rare Ligatures, Contextual Alternates - Use OpenType features (Figma Learn), read in December 2026 [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features). Rare Ligatures is the name there for the discretionary kind. We read the page and did not try these settings
+17. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, in Fragment Mono. When a rule with the short property `font` came after this line, or stood on a part inside the code, `!=` was one sign again
+18. "Authors should avoid applying letter-spacing to cursive scripts unless they are prepared to accept non-interoperable results" - CSS Text Module Level 3, W3C, Cursive Scripts [https://www.w3.org/TR/css-text-3/#cursive-tracking](https://www.w3.org/TR/css-text-3/#cursive-tracking)
+19. "Required ligatures, needed for correctly rendering complex scripts, are not affected by the settings above, including ‘none’" - CSS Fonts Module Level 3, W3C Recommendation, 6.4 Ligatures: the font-variant-ligatures property [https://www.w3.org/TR/css-fonts-3/#font-variant-ligatures-prop](https://www.w3.org/TR/css-fonts-3/#font-variant-ligatures-prop). In our test in Chrome 159 and Firefox 162 on a Mac, `none` took `!=` apart in Fragment Mono and in Monaspace Neon, and changed nothing in Arabic in eight fonts and in Hindi in three
+20. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with a font in which we made "home" a standard ligature. Letter spacing, and `font-variant-ligatures: none`, both showed the word. With `font-feature-settings: "liga"` on the icon, as in Google's guide, the icon stayed
+21. "So if you’re preparing your code for others to read—whether on screen or on paper—skip the ligatures" - Ligatures in programming fonts, Butterick’s Practical Typography [https://practicaltypography.com/ligatures-in-programming-fonts-hell-no.html](https://practicaltypography.com/ligatures-in-programming-fonts-hell-no.html)
+22. Our own test, December 2026: the accessibility tree of Chrome 159, which screen readers use, held `a != b` for text in Fragment Mono. We did not try a screen reader
+23. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, in Noto Sans Arabic, Arial, Tahoma and five other fonts
+24. "These ligatures occur in almost all font designs, except for a few modern styles" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
