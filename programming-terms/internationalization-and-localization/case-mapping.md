@@ -80,9 +80,9 @@ Say your buttons are in capitals, and the product adds Turkish, Greek, German, G
 | Azerbaijani, Greek, Turkish | Yes, with the language tag | The developer checks that each text has its tag, such as `lang="tr"` |
 | German | Yes, for words that your team writes | The designer leaves room for the longer word ([text expansion](text-expansion.md)). If your translator prefers ẞ, the writer types the whole word, STRAẞE |
 | Georgian | Not on a button. For a heading, ask your translator | Mtavruli is used only sometimes, for titles and emphasis.<sup>17</sup> The developer turns the setting off, as below |
-| Arabic, Chinese, Hindi, Japanese, Korean | The setting changes nothing | A label that stood out by its capitals does not stand out here. The designer chooses something else. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take their place. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
+| Arabic, Chinese, Hindi, Japanese, Korean | They change only Latin letters, as in `iPhone` | A label that stood out by its capitals does not stand out here. The designer chooses something else. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take their place. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
 
-Is your language not here, such as French or Russian? Ask somebody who reads it, and add a row.
+Is your language not here? Ask somebody who reads it, and add a row.
 
 **Never put the names of people in capitals.** Weiß and Weiss are two German names, and both become WEISS. Often nobody knows the language of a name. So a name stays as the person typed it, also when the text around it is in capitals.
 
