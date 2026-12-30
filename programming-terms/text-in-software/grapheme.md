@@ -132,7 +132,7 @@ For a limit on the length of a name, or a place to cut it ([truncation](../inter
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Grapheme</summary>
+<summary>Backlinks: 7 pages that link to Grapheme</summary>
 
 **Text encoding & character terms (1):** [Grapheme cluster](grapheme-cluster.md)
 
@@ -140,7 +140,7 @@ For a limit on the length of a name, or a place to cut it ([truncation](../inter
 
 **Language & linguistic terms (1):** [Phoneme](../../language-terms/linguistics/phoneme.md)
 
-**Internationalization & localization terms (2):** [CLDR](../internationalization-and-localization/cldr.md) · [ICU](../internationalization-and-localization/icu.md)
+**Internationalization & localization terms (3):** [CLDR](../internationalization-and-localization/cldr.md) · [Collation](../internationalization-and-localization/collation.md) · [ICU](../internationalization-and-localization/icu.md)
 
 </details>
 
