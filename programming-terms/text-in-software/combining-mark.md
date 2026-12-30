@@ -66,12 +66,12 @@ Say your product adds Yoruba. Somebody who reads Yoruba lists the letters to tes
 | Rockwell | The letter ẹ and the combining accent | The accent stands too far to the right, beside the letter |
 | Superclarendon | The letter ẹ, and no combining accent | The whole letter in another font, called a [fallback font](../fonts/fallback-font.md).<sup>7</sup> Firefox 162 can take only the accent from it<sup>8</sup> |
 
-So a list of the characters in a font is not enough. A font passes the test when two things are true:
+So a list of the characters in a font, its [font coverage](../fonts/font-coverage.md), is not enough. A font passes the test when two things are true:
 
 * **The whole ẹ́ comes from that font.** A developer can see this in the browser's developer tools, under Rendered Fonts in Chrome<sup>9</sup> and in the Fonts tab in Firefox.<sup>10</sup>
 * **Both marks stand in the right place.** The designer looks at the letter, large, on the screen.
 
-Superclarendon can stay for English. For Yoruba text and for people's names, the developer starts the list of fonts with one that passes. In an English sentence, only the name needs that font. The page about [font coverage](../fonts/font-coverage.md) has more choices for names. Then the two of them do the same test again on the finished screen, in Chrome and in Firefox, in regular, bold and italic if the product uses them.<sup>11</sup>
+Of the three fonts in the table, only Noto Sans passes. Superclarendon can stay for English. For Yoruba text and for people's names, the developer makes another list of fonts, which starts with a font that passes. In an English sentence, only the name uses that list. Then the designer and the developer do the same test again on the finished screen, in Chrome and in Firefox, in regular, bold and italic if the product uses them.<sup>11</sup>
 
 Then the designer checks the line height with ẹ́, because it has one mark above and one below. A button that was made for English may have to grow. At the end, somebody who reads Yoruba looks at whole words on the finished screen, and says whether each mark is where it belongs.
 
@@ -151,5 +151,5 @@ Then the designer checks the line height with ẹ́, because it has one mark abo
 7. "If all characters in the sequence b + c1 + c2 … are completely supported by the font, select this font for the sequence" - CSS Fonts Module Level 4, W3C, section 5.3 [https://www.w3.org/TR/css-fonts-4/#cluster-matching](https://www.w3.org/TR/css-fonts-4/#cluster-matching)
 8. Our own test, December 2026, in Firefox 162 on a Mac, with Superclarendon first in the list and another font after it
 9. "open Elements > Computed, scroll all the way down, and, under Rendered Fonts, discover that Chrome found Courier New in local files" - Apply other effects, Chrome DevTools documentation [https://developer.chrome.com/docs/devtools/rendering/apply-effects](https://developer.chrome.com/docs/devtools/rendering/apply-effects)
-10. "The top section of the Font Editor shows the fonts used by the currently inspected element" - Edit fonts, Firefox Source Docs [https://firefox-source-docs.mozilla.org/devtools-user/page\_inspector/how\_to/edit\_fonts/index.html](https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/how_to/edit_fonts/index.html)
+10. "The top section of the Font Editor shows the fonts used by the currently inspected element" - Edit fonts, Firefox Source Docs [https://source.firefox.dev/docs/devtools-user/page\_inspector/how\_to/edit\_fonts/index.html](https://source.firefox.dev/docs/devtools-user/page_inspector/how_to/edit_fonts/index.html)
 11. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with 24 fonts in regular and bold, alone and before Superclarendon in a list. When the whole ẹ́ came from a font alone, it also came from that font in the list. Some fonts passed in one weight only, such as Athelas in regular and Gill Sans in bold
