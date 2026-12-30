@@ -47,7 +47,7 @@ A [mark](../../language-terms/writing-systems-and-scripts/mark.md) is a symbol t
 
 | Word | What shaping did |
 | --- | --- |
-| [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): سلام | Chose the form of each letter that connects to its neighbours, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md).<sup>2</sup> Shaping also made one shape from ل and ا<sup>3</sup> |
+| [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): سلام | Chose the form of each letter that connects to its neighbours, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md).<sup>2</sup> Shaping also made ل and ا into one shape<sup>3</sup> |
 | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md): हिन्दी | Moved the tall mark to the start. It is stored after the first letter. This is called [reordering](reordering.md).<sup>4</sup> Shaping also joined two consonants, so there is no small mark below |
 | [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): ที่นี่ | Placed the upper mark on top of the lower one<sup>5</sup> |
 | [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད | Set one consonant under another, which is called [stacking](../../language-terms/writing-systems-and-scripts/stacking-script.md).<sup>6</sup> It also put the curved mark on the first letter |

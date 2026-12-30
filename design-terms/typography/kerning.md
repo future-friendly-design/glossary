@@ -64,7 +64,7 @@ data:text/html;charset=utf-8,<style>p{font:120px 'Verdana',cursive}</style><p st
 
 1. Copy the line into the address bar of the browser.
 2. Change `Verdana` to the name of your font, keep the quotes, and press Enter. For its bold, write `700 120px`. You can change the words `To AVATAR` too, in both places.
-3. First check that you see your own font. If the letters look like handwriting, the browser does not use your font, so check the name. Your font may also lack these letters: for an Arabic font, put an Arabic word in both places. Firefox can hide installed fonts to protect your privacy, so also try Chrome. Then compare the two lines. Kerning is on in the first, and off in the second. If the gaps differ, the font has kerning for these letters. If nothing differs, it has none for them.<sup>17</sup>
+3. First check that you see your own font. If the letters look like handwriting, the browser does not use your font, so check the name. Your font may also lack these letters: for an Arabic font, put an Arabic word in both places. Firefox can hide installed fonts to protect your privacy, so also try Chrome. Then compare the two lines. Kerning is on in the first, and off in the second. If the gaps differ, the font has kerning for these letters. If nothing differs, it has none for them, except in some Devanagari fonts (see "Do and don't").<sup>17</sup>
 
 In an [OpenType](../../programming-terms/fonts/opentype.md) font, kerning is usually a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>18</sup>
 
