@@ -42,7 +42,7 @@ In writing, the matching idea is the [grapheme](../../programming-terms/text-in-
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a phoneme is part of spoken content, the words that people hear from your product or say to it, and is related to the way those words are written and to search. When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when a product, website or tool supports text that is read out loud, or speech-to-text features, which need to consider how words are pronounced.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a phoneme is part of spoken language, the words that people hear from your product or say to it, and is related, when that language is written, to its writing system and to search. When we zoom in and look at how a phoneme is connected to other parts of a design system, the relationships are strongest when a product, website or tool supports text that is read out loud, or speech-to-text features, which need to consider how words are pronounced.
 
 Phonemes are the sounds that tell words apart, and writing does not always show them. So a screen reader, software that reads a page aloud, has to work out the sounds, and it can get a word or a name wrong. A voice assistant, or any app people talk to, goes the other way: it matches the sounds it hears to words it knows. Developers may need to add the pronunciation of surnames and business names,<sup>5</sup> so the names in your product are part of the design work.
 
