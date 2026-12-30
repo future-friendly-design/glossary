@@ -159,9 +159,9 @@ No list tests every word. Use these words again when the font changes, or when s
 
 <details>
 
-<summary>Backlinks: 8 pages that link to GSUB</summary>
+<summary>Backlinks: 9 pages that link to GSUB</summary>
 
-**Font terms (6):** [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Ligature](ligature.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
+**Font terms (7):** [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Ligature](ligature.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
 
 **Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 

@@ -16,6 +16,44 @@ Choosing fonts for a multilingual product needs to be done with care. A font tha
 
 Set a page in a font made only for the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), then show an Amharic name in it. The name does not appear in the style you chose. It appears as empty boxes, or in whatever unrelated font the operating system finds first. Neither outcome is a type decision anyone made on purpose.
 
+#### Find the page you need
+
+| What you see, or what you want to do | Page to open |
+| --- | --- |
+| Empty boxes in place of text | [Tofu](tofu.md). If the boxes are only on old phones, open [Unicode Standard](../text-in-software/unicode-standard.md) too |
+| Some letters, or one language, in another style than the rest | [Fallback font](fallback-font.md) |
+| A bold that looks smeared, or dots that run together | [Faux bold](faux-bold.md) |
+| Slanted text in a script that has no italic | [Faux italic](faux-italic.md) |
+| Medium, the weight between regular and bold, that looks like regular | [Font weight](font-weight.md) |
+| Prices that do not line up in a column | [Figure styles](../../design-terms/typography/figure-styles.md) |
+| A word that is right on the website, and broken in a video, an image or a PDF | [Text shaping](../text-shaping-and-layout/text-shaping.md). [OpenType](opentype.md) has the case of a certificate |
+| Letters that stand apart everywhere, and should connect | [Shaping engine](../text-shaping-and-layout/shaping-engine.md) |
+| A mark that hangs beside its letter, or touches it | [GPOS](gpos.md) |
+| A mark on the wrong side of its letter, or on a circle of dots | [Reordering](../text-shaping-and-layout/reordering.md) |
+| Arabic text that starts at the wrong side | [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) |
+| A reader says that one character has the wrong shape | [Glyph](glyph.md) |
+| A reader says: "These are not our letters" | [SIL fonts](sil.md) |
+| A label that moved when the font changed | [Ascent and descent](ascent-and-descent.md) |
+| Pages that load slowly because of their fonts | [Font subsetting](font-subsetting.md), and [Variable font](variable-font.md) |
+| You look for a font for a script or a language | [Noto fonts](noto-fonts.md), then [SIL fonts](sil.md) |
+| You want to know whether you may use a font on a website or in an app | [Font](font.md) says who checks this. [SIL fonts](sil.md) has a table for one licence that many free fonts have |
+
+#### When you add a language
+
+First find somebody who reads the language, such as your translator, because most steps need this person. Ask which script their readers use, and which kind of it, such as Simplified or Traditional Chinese. Then follow these steps. If you add several languages, do step 1 for all of them together, and the other steps for one script at a time.
+
+1. **[Font coverage](font-coverage.md).** The designer checks whether your font has the characters of each language.
+2. **[Typeface](typeface.md).** The designer shows your font to the reader. If it lacks characters, or its shapes look wrong to the reader, they choose another typeface together. A new typeface needs step 1 again. The designer also lists the weights that it has ([Font weight](font-weight.md)).
+3. **[Font](font.md).** If you chose a new font, the person who looks after licences reads whether you may use it on your website, in your app and in your design tool.
+4. **[Text shaping](../text-shaping-and-layout/text-shaping.md).** The designer lists the other tools that show your text, such as the ones that make PDF files and videos. The people who use them test each one now, because it takes time to find another tool.
+5. **[GSUB](gsub.md) and [GPOS](gpos.md).** The designer and the reader test the font with real words. For Chinese, Japanese and Korean, use [Glyph](glyph.md) in place of these two pages, because each of these languages can need other shapes for the same character. If a word is wrong and the font is the cause, go back to step 2.
+6. **[Variable font](variable-font.md) and [Fallback font](fallback-font.md).** The developer and the designer choose which files to load. Then the developer loads them, and writes the list of fonts for each language.
+7. **[Faux bold](faux-bold.md) and [Faux italic](faux-italic.md).** The designer and the developer look for faked styles. Then they decide with the reader how this language shows titles and emphasis, and look for faked styles again.
+8. **[Font subsetting](font-subsetting.md).** The developer makes the files smaller, if the pages load slowly. Fonts for Chinese, Japanese and Korean are often too large. Then the reader looks at the words of step 5 again.
+9. **[Ascent and descent](ascent-and-descent.md) and [Tofu](tofu.md).** The designer looks at the finished screens with the reader. Does the text fit its line and its button, and is there no empty box?
+
+Fonts are only one part of the work. [Trace a language's requirements](../../language-terms/linguistics/language.md#trace-a-languages-requirements) goes through the other parts, such as the direction of the text and the way dates are written.
+
 ***
 
 ### Terms by topic
@@ -30,7 +68,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### The font and its design
 
-Font is the parent of every term in this section: what a font holds, the format it is stored in, what it covers, and what happens when it falls short.
+Font is the main term of this section. The other pages are about what a font holds, what happens when something is missing in it, and where fonts come from.
 
 Typeface and font are used interchangeably in conversation, but they mean different things in a spec, a licence and a build. A typeface is the design. A font is the file that holds it, as a set of glyphs.
 
@@ -62,7 +100,7 @@ One more term shares the word "script" without sharing the meaning. A script typ
 
 [**Script (typeface)**](../../design-terms/typography/script-typeface.md)
 
-A script typeface is a typeface drawn to look like handwriting.
+In typography, a script typeface is a typeface drawn to look like handwriting.
 
 
 
@@ -94,7 +132,7 @@ A ligature is a single glyph, a shape in a font, that stands for two or more cha
 
 #### When the font falls short
 
-A font holds shapes only for the characters it was made for. When the text needs something the font does not have, software borrows a shape from another font, shows an empty box, or fakes a style the font does not include. Each of these is worth designing for on purpose.
+A font holds shapes only for the characters it was made for. When the text needs something the font does not have, software borrows a shape from another font, shows an empty box, or fakes a style the font does not include. The pages below say how to notice these things before your readers do, and what your team can decide.
 
 [**Font coverage**](font-coverage.md)
 
@@ -120,7 +158,7 @@ Faux italic is an imitation of italic text that software makes by slanting the s
 
 #### Getting fonts to people
 
-Where fonts for many scripts come from, and how to load only the part of a font a product needs.
+These pages say where to look for a font for your script, what a free licence asks of you, and how to make a font file smaller, so that a page can load faster.
 
 [**Noto fonts**](noto-fonts.md)
 
@@ -138,6 +176,6 @@ Font subsetting is the practice of making a smaller copy of a font file by keepi
 
 ### Where to go next
 
-* Having the right font is necessary but not sufficient: see [Text shaping & layout terms](../text-shaping-and-layout/) for the step that puts the glyphs in the right places.
+* The right font alone is not enough: see [Text shaping & layout terms](../text-shaping-and-layout/) for the step that puts the glyphs in the right places.
 * How type is sized and spaced once the font is chosen is covered in [Typography](../../design-terms/typography/).
 * What the scripts a font must cover actually require is covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/).

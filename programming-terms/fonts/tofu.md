@@ -16,7 +16,7 @@ related:
   - font-coverage
 child_of: glyph
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,7 +46,7 @@ A [glyph](glyph.md) is the shape a [font](font.md) holds for a [character](../te
 
 The text is not damaged, so nobody has to type it again. The software received the characters correctly, and then could not find a font with a glyph for them.<sup>2</sup> To make the word appear in a product, a developer adds a font made for its script. The software also has to [shape](../text-shaping-and-layout/text-shaping.md) the word: it picks the right glyphs and places them.
 
-The box appears when a longer search has failed. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), and then usually other fonts on the device.<sup>3</sup> So the same page can show boxes on one device and readable text on another. Icons can come from a font too. A box in place of an icon can mean that the icon font did not load, or that it has no shape for the icon.<sup>4</sup>
+The box appears when a longer search has failed. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), and then usually other fonts on the device.<sup>3</sup> So the same page can show boxes on one device and readable text on another. An old phone may have no font for a script that is new in Unicode. The page on the [Unicode Standard](../text-in-software/unicode-standard.md) says how to plan for that. Icons can come from a font too. A box in place of an icon can mean that the icon font did not load, or that it has no shape for the icon.<sup>4</sup>
 
 The box is put there on purpose. A font keeps one special glyph to show when a character is missing, which font makers call `.notdef`.<sup>5</sup> The nickname is for the box, but the sign of a missing character does not look the same everywhere:<sup>6</sup>
 
@@ -109,10 +109,11 @@ When your team looks for boxes:
 
 <details>
 
-<summary>To read a box with a number inside: what does the number say? (2)</summary>
+<summary>To find out why there is a box: what does its number say, and how new is the character? (3)</summary>
 
 * [Surrogate pair](../text-in-software/surrogate-pair.md): two halves that hold one character. Firefox shows half of one as a box, with a number from D800 to DFFF. Then ask a developer where the text is cut, and do not look for a font
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. A developer can look up the number, and then find a font for the script. A number from E000 to F8FF, or from F0000 on, is often an icon, so check first whether the icon font loaded
+* [Unicode Standard](../text-in-software/unicode-standard.md): the specification that adds new characters with each version. The newer a script is, the less you can expect a phone to have a font for it
 
 </details>
 

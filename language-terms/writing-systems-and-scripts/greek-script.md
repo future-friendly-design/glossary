@@ -183,7 +183,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Greek script</summary>
+<summary>Backlinks: 16 pages that link to Greek script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Latin script](latin-script.md) · [Text direction](text-direction.md)
 
@@ -191,7 +191,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (2):** [Cap height](../../design-terms/typography/cap-height.md) · [Small caps](../../design-terms/typography/small-caps.md)
 
-**Font terms (4):** [GPOS](../../programming-terms/fonts/gpos.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
+**Font terms (5):** [GPOS](../../programming-terms/fonts/gpos.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

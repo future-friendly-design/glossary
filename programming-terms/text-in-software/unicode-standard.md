@@ -103,11 +103,13 @@ The version belongs in a specification when a rule has changed. Write, for examp
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Unicode Standard</summary>
+<summary>Backlinks: 9 pages that link to Unicode Standard</summary>
 
 **Text encoding & character terms (3):** [Code point](code-point.md) · [Grapheme cluster](grapheme-cluster.md) · [Unicode](unicode.md)
 
 **Writing systems & script terms (3):** [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md)
+
+**Font terms (1):** [Tofu](../fonts/tofu.md)
 
 **Internationalization & localization terms (1):** [Collation](../internationalization-and-localization/collation.md)
 

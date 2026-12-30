@@ -12,7 +12,7 @@ related:
   - ligature
 child_of: font
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -50,6 +50,8 @@ Say your product is in Japanese, and it adds Simplified Chinese. Both languages 
 The font for Japanese has a glyph for 骨, so no empty box warns the team that the Chinese text has the Japanese shape. A person who reads Chinese can see it. Then the designer chooses a font made for Simplified Chinese. A developer gives the Chinese text its own list of fonts, with that font before any Japanese one, and the right [language tag](../internationalization-and-localization/language-tag.md), the code for its language. In our test with a separate font for each language, the tag alone did not change the shape.<sup>8</sup>
 
 So check the glyphs when your team changes a font or adds a language. Show real words from your product, in the design tool and in the finished product, to a person who reads the language. Ask two questions: is a shape missing, and is a shape different from the one you expect?
+
+If a shape is not the right one, the developer first checks that the text has the right language tag, because some fonts hold shapes for several languages, and use the tag to choose.<sup>9</sup> If the shape stays wrong, the designer looks for another font, and compares the two with the reader. For Chinese, Japanese and Korean, the [Noto fonts](noto-fonts.md) have a family for each language. If a whole style is not the one that a community uses, the page on [SIL fonts](sil.md) says where to look, and what to ask.
 
 ***
 
@@ -102,21 +104,23 @@ So check the glyphs when your team changes a font or adds a language. Show real 
 
 <details>
 
-<summary>To use another design of a letter or digit: does the font have the glyphs? (5)</summary>
+<summary>To use another design of a letter or digit: does the font have the glyphs? (7)</summary>
 
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. Each one is a set of glyphs for the same ten digits
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `bg` for Bulgarian. In some fonts it brings out other glyphs for the same letters
 * [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. If the glyphs for 0 and O look alike, look for a zero with a line through it
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. For Chinese, Japanese and Korean it has separate families, each with the shapes that its readers expect
 * [OpenType features](opentype-features.md): named instructions in a font that can swap one glyph for another. A feature does nothing in a font that does not have it
+* [SIL fonts](sil.md): free fonts from SIL Global. Some hold several shapes for one character, for different languages, so look there when readers do not know the shapes in your font
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters with glyphs of their own. When a font has none, a browser usually shrinks the capitals instead
 
 </details>
 
 <details>
 
-<summary>Backlinks: 76 pages that link to Glyph</summary>
+<summary>Backlinks: 75 pages that link to Glyph</summary>
 
-**Font terms (14):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
+**Font terms (13):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md)
 
 **Writing systems & script terms (39):** [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Logographic](../../language-terms/writing-systems-and-scripts/logographic.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md) · [Reph](../../language-terms/writing-systems-and-scripts/reph.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
 
@@ -146,3 +150,4 @@ So check the glyphs when your team changes a font or adds a language. Show real 
 6. "In displaying Unicode character data, one or more glyphs may be selected to depict a particular character. These glyphs are selected by a rendering engine during composition and layout processing" - Unicode Glossary: Glyph [https://www.unicode.org/glossary/#glyph](https://www.unicode.org/glossary/#glyph)
 7. "the well-known example of the CJK ideograph for “bone,” which shows significant shape differences from typeface to typeface, with some forms preferred in China and some in Japan. All of these forms are considered to be the same character, encoded at U+9AA8 in the Unicode Standard" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 8. Our own test, December 2026: 骨 (U+9AA8) in Noto Sans JP and in Noto Sans SC, in Chrome 159 and Firefox 162 on a Mac. With Noto Sans JP before Noto Sans SC in the list, or alone, text with the tag `zh-Hans` still got the shape for Japanese. With Noto Sans SC first, it got the shape for Simplified Chinese, also without a tag. One font that holds both shapes, Noto Sans CJK JP, did follow the tag
+9. Our own test, December 2026, with Abyssinica SIL from Google Fonts, in Chrome 159 and Firefox 162 on a Mac: ኟ (U+129F) had one shape with the tag `guk`, for Gumuz, and another with the tag `sgw`, for Sebat Bet Gurage
