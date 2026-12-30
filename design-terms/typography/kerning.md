@@ -54,17 +54,17 @@ Kerning is not [tracking](tracking.md), which changes the space between all the 
 | Adobe InDesign and Illustrator | The kerning field. Metrics uses the kerning in the font, Optical goes by the shapes of the characters, and 0 is off<sup>13</sup> <sup>14</sup> |
 | CSS | The property `font-kerning`: `normal` is on,<sup>15</sup> `none` is off, and with `auto` the browser decides<sup>16</sup> |
 
-To see whether your font has kerning, and what it does, look at a word with kerning on and off. You need Chrome or Firefox, the font installed on your computer, and this line:
+To see whether your font has kerning, and what it does, look at a word with kerning on and off. You need Chrome or Firefox, the font installed on your computer, and the line below. A font that you see in Figma may not be on your computer, so download and install it first.
 
 ```
-data:text/html;charset=utf-8,<style>p{font:120px Verdana,monospace}</style><p style=font-kerning:normal>To AVATAR<p style=font-kerning:none>To AVATAR
+data:text/html;charset=utf-8,<style>p{font:120px 'Verdana',cursive}</style><p style=font-kerning:normal>To AVATAR<p style=font-kerning:none>To AVATAR
 ```
 
 1. Copy the line into the address bar of the browser.
-2. Change `Verdana` to the name of your font, and press Enter. For its bold, write `700 120px`.
-3. Compare the two lines on the page. Kerning is on in the first, and off in the second. If the gaps differ, the font has kerning for these letters. If nothing differs, it has none for them.
+2. Change `Verdana` to the name of your font, keep the quotes, and press Enter. For its bold, write `700 120px`.
+3. First check that you see your own font. If the letters look like handwriting, the browser did not find it, so check the name. Then compare the two lines on the page. Kerning is on in the first, and off in the second. If the gaps differ, the font has kerning for these letters. If nothing differs, it has none for them.
 
-If the letters look very small, or like the letters of a typewriter, the browser did not find the font, so check the name. Put a name with a number in single quotes, such as `'Source Sans 3'`. In our test of seven fonts, six had kerning for these letters, and Open Sans had none.<sup>17</sup>
+In our test of seven fonts, six had kerning for these letters, and Open Sans had none.<sup>17</sup>
 
 In an [OpenType](../../programming-terms/fonts/opentype.md) font, kerning is usually a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>18</sup>
 
