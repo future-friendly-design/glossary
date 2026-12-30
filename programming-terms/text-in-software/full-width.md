@@ -61,13 +61,13 @@ So the designer writes this in the specification of the text field:
 | Field | What people can type | What is saved |
 | --- | --- | --- |
 | Japanese postcode | Wide or ordinary digits, with or without a hyphen | Seven ordinary digits: `1000001` |
-| Phone number | Wide or ordinary digits, spaces, brackets, hyphens and `+` | Ordinary digits, and the `+` when there is one |
+| Phone number | Wide or ordinary digits, spaces, brackets, hyphens and `+` | Ordinary digits, and the `+` when there is one, without the (0) that some people write after the country code |
 | Name, address or message | Any character | The text as the person typed it |
 
 A developer then builds this into the component, and every form that uses it accepts both:
 
 1. **Let the field take every digit.** A rule in the browser comes too early. With `pattern`, which says what a field accepts, a browser can refuse wide digits before the component has changed them. A number field (`type="number"`) can lose digits: in our test, `０９０` became 90 in Firefox, and ٠١٢ disappeared in Chrome. A `maxlength` of 7 cut off the last digit of `１００－０００１`.<sup>10</sup> The setting `inputmode="numeric"` refuses nothing. It asks a phone for a keyboard with the digits 0 to 9, and other keys can be missing.<sup>11</sup> So use it for a Japanese postcode, and not for a postcode with letters. For a phone number, `type="tel"` asks for the keys of a telephone, and refuses nothing either.<sup>10</sup>
-2. **Turn wide digits into ordinary ones,**<sup>12</sup> when the person sends the form. This works for every country. Do not do it only when the person leaves the field: after a click on the send button, Firefox on a Mac did not report that in our test.<sup>10</sup>
+2. **Turn wide digits and letters into ordinary ones,**<sup>12</sup> when the person sends the form. This works for every country. Do not do it only when the person leaves the field: after a click on the send button, Firefox on a Mac did not report that in our test.<sup>10</sup>
 3. **Remove the signs between the digits,** in the way that the country needs. For a Japanese postcode, remove everything that is not a digit. For Canada, keep the letters.<sup>13</sup>
 4. **Check the number, and only now.** A Japanese postcode has seven digits. If it does not, the form says so.
 5. **Save it as text, and not as a number,** because a number loses a 0 at the start.

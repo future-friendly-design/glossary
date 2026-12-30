@@ -79,7 +79,7 @@ The team takes these steps:
 3. **Put four titles in a test list, in this order:** the Tokyo title, the Kyoto title, the Tokyo title again, and รองเท้าผู้หญิง ("women's shoes"). The table below says what to copy into the search. Nobody has to read or type Japanese or Thai for this.
 4. **Ask somebody who reads each language** to type ten words from your product, and to say what is missing and what should not be there.
 
-This test shows whether the search finds whole words first. Only a reader can say whether it finds the right things:<sup>6</sup>
+This test catches most searches that do not put whole words first. Only a reader can say whether it finds the right things:<sup>6</sup>
 
 | Search for this | What has to come up, and nothing else |
 | --- | --- |
