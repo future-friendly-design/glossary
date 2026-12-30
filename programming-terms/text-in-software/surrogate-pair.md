@@ -52,7 +52,7 @@ These numbers are in hexadecimal, a way of counting with sixteen digits, 0 to 9 
 
 Only UTF-16 has surrogate pairs.<sup>5</sup> [UTF-8](utf-8.md), the usual way to store files, saves 👍 as one character of four bytes.
 
-When code separates the two halves, both are broken. In our test, Chrome 159 showed a `�` for each half. Firefox 162 showed a small box with four digits and letters in it, such as D83D (December 2026).<sup>6</sup> That box looks like [tofu](../fonts/tofu.md), the empty box for a character that no [font](../fonts/font.md) has. But no font can repair half a character. And when a text with half a pair is saved in UTF-8, the half becomes a `�`, and the character is lost.<sup>6</sup>
+When code separates the two halves, both are broken. In our test, Chrome 159 showed a `�` for each half. Firefox 162 showed a small box with four digits and letters in it, such as D83D (December 2026).<sup>6</sup> That box looks like [tofu](../fonts/tofu.md), the empty box for a character that no [font](../fonts/font.md) has. But no font can repair half a character. And when a text with half a pair is saved in UTF-8, the character is lost: in our test, the half became a `�`.<sup>6</sup>
 
 ### Why it matters in design systems
 
@@ -60,21 +60,21 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product has a heading that appears letter by letter. The developer's code takes the heading apart with `split("")`, which cuts after every code unit,<sup>7</sup> and moves each piece by itself. "Welcome" looks right. Then the product opens in Hong Kong, and a heading has the word 𨋢 in it. That one character becomes two `�` in Chrome, and two small boxes in Firefox. The team looks for another font, which does not help.
 
-So the designer writes in the specification: "The heading appears one [grapheme cluster](grapheme-cluster.md) at a time. In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), Adlam and [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md), it appears word by word." A grapheme cluster is roughly what a reader counts as one character. The designer adds these texts, and what has to happen with each one:
+So the designer writes in the specification: "The heading appears one [grapheme cluster](grapheme-cluster.md) at a time. In the scripts [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), Adlam and [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md), it appears word by word." A grapheme cluster is roughly what a reader counts as one character. The designer adds these texts, and what has to happen with each one:
 
 | Text | What has to happen |
 | --- | --- |
 | 👍 and 𨋢 | Each one appears whole, in one step |
 | दीपिका (Deepika), a Hindi name | It appears in three steps, दी, पि and का. Each vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md) comes with its consonant |
-| مرحبا بكم ("welcome"), in Arabic | It appears in two steps, first the word on the right. The letters of each word connect |
+| مرحبا بكم ("welcome"), in Arabic, and اردو زبان ("Urdu language"), in Urdu | Each one appears in two steps, first the word on the right. No letters come apart |
 | லக்ஷ்மி (Lakshmi), a Tamil name | It appears in one step |
 | 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam script<sup>8</sup> | It appears in one step, and its letters connect |
 
-To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in an ordinary line below it. The designer compares the two in Chrome and in Firefox. When the heading has finished, every shape and the order of the words have to be the same as in the ordinary line, with no `�` and no box. Neither of them may appear on the way there. If the ordinary line has a box too, a font is missing, so repair that first.
+To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in a line below it that does not move, with the same font, size and weight. The designer compares the two in Chrome and in Firefox. When the heading has finished, every shape and the order of the words have to be the same as in that line, with no `�` and no box. Neither of them may appear on the way there. If that line has a box too, a font is missing, so repair that first.
 
 Why word by word? In Arabic and Adlam, the shape of a letter depends on the letters beside it ([joining](../../language-terms/writing-systems-and-scripts/joining.md)). In our test, those letters came apart when each cluster moved by itself. In Tamil, க்ஷ is one shape and two clusters, and it came apart too. The letters of Hindi also touch, along the line at the top. But they keep their shapes.<sup>6</sup> For any other script, make the same comparison with real words: if a shape changes, show the text word by word. Arabic and Adlam also run from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so the developer sets that direction for the heading. Without it, the words of Adlam stood in the wrong order in our test.
 
-A preview that shortens a message needs only one rule: cut between two grapheme clusters. The page on UTF-16 shows how to see a wrong cut.
+In a preview that shortens a message, cut between two grapheme clusters. The page on UTF-16 shows how to see a wrong cut.
 
 Every script that Unicode has added since 2012 has all its characters above 65,535.<sup>9</sup> In Adlam, every letter is a pair. So the people whose scripts came into Unicode most recently can meet this mistake in every word they write.
 

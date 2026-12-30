@@ -68,18 +68,18 @@ These texts show whether the database has too little room. A developer saves eac
 | Save this | What has to happen |
 | --- | --- |
 | दीपिका six times, without spaces: 18 clusters and 108 bytes | It is whole |
-| The longest names you know in each script | They are whole. If one is not, make the limit larger |
+| The longest names you know in each script, up to 20 clusters | They are whole. If one is not, make the limit larger |
 | 👨‍👩‍👧 20 times | It is whole, or the form says that the text is too long |
 
 ### Common mistake
 
-Thinking that a file in UTF-8 looks right in every program. Say your product lets people download a list of customers as a CSV file, a simple text file that holds a table. A colleague opens it in Excel, and José looks like `JosÃ©`. The file can still be right. Excel looks for a hidden sign at the start of the file, which says "this is UTF-8". It is called a byte order mark (BOM).<sup>6</sup> With the sign, Excel opens the file normally.<sup>7</sup> Without it, Excel can read the names with an older encoding. The English names look right, so your team may not notice.
+Thinking that a file in UTF-8 looks right in every program. Say your product lets people download a list of customers as a CSV file, a simple text file that holds a table. A colleague opens it in Excel, and José looks like `JosÃ©`. The file can still be right. Excel looks for a hidden character at the start of the file, which says "this is UTF-8". It is called a byte order mark (BOM).<sup>6</sup> With it, Excel opens the file normally.<sup>7</sup> Without it, Excel can read the names with an older encoding. The English names look right, so your team may not notice.
 
 ### In practice
 
-* **Add a byte order mark to a CSV file that people open in Excel.** A developer puts the character `U+FEFF` at the very start of the file. To see whether Excel reads the file as UTF-8, put José and दीपिका in the list, and open the file with a double click. Both have to be right. José alone can also be right in an older encoding, which loses दीपिका. Another program may not expect the sign.<sup>8</sup> So leave it out of a file that only programs read, unless the makers of that program ask for it.
+* **Add a byte order mark to a CSV file that people open in Excel.** A developer puts the character `U+FEFF` at the very start of the file. To see whether Excel reads the file as UTF-8, put José and दीपिका in the list, and open the file with a double click. Both have to be right. José alone can also be right in an older encoding such as Latin-1, which loses दीपिका. Another program may not expect this character.<sup>8</sup> So leave it out of a file that only programs read, unless the makers of that program ask for it.
 * **When you open a CSV file and see `JosÃ©`, close it without saving.** Then import it again, and choose UTF-8 yourself. In Excel, go to Data, Get Data, From File, From Text/CSV,<sup>7</sup> and look for "File Origin".<sup>9</sup> In Numbers on a Mac, it is "Text Encoding", under "Adjust Import Settings".<sup>10</sup> In LibreOffice, it is "Character set".<sup>11</sup> If somebody has already saved the broken file, download the list again, and do not repair the names by hand. If José is still wrong, ask a developer what the product wrote into the file.
-* **In MySQL, ask for `utf8mb4`.** It has room for four bytes for each character. An older setting has room for three, so it cannot save 👍 or a word in Adlam. Its name was long `utf8`, so that name alone is not a safe answer.<sup>12</sup> The developer changes the tables that already exist too. To see whether a form still uses the older setting, save 👍 there and open it again. A name in Hindi does not show this mistake.
+* **In MySQL, ask for `utf8mb4`.** It has room for four bytes for each character. An older setting has room for three, so it cannot save 👍 or a word in Adlam. Its name was long `utf8`, so that name alone is not a safe answer.<sup>12</sup> The developer changes the tables that already exist too. To see whether a form still uses the older setting, save 👍 there, or 𨋢 if it takes no emoji, and open it again. A name in Hindi does not show this mistake.
 * **Ask a developer what the database counts.** The same limit can mean more room in one database than in another, as the table shows. None of these count grapheme clusters:
 
 | Database, and its kind of text | What its limit counts | How many of them दीपिका needs |

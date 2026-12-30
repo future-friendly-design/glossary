@@ -64,10 +64,10 @@ Say your team writes the specification of a message field. The designer lists th
 | "Send" is off while the field is empty | Yes. An empty text has a length of 0 |
 | The counter shows how much room is left | No. Count grapheme clusters |
 | The preview shows the first 40 grapheme clusters of the message | No. A cut by `length` can fall inside an emoji |
-| The name of the sender fits in its column | No. Measure the width, because no count gives it |
+| The name of the sender fits in its column | No. Measure the width, because a count does not say how wide a text is |
 | The message fits in the database, where the product keeps its saved data | Only if the database counts UTF-16 units too, as one kind of text in SQL Server does.<sup>6</sup> Others count bytes or characters |
 
-To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The counter has to go up by one. A name such as Anna does not show this, because every way of counting gives 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to show the whole family at its end, before any dots. A 👍 can hide a mistake here, because it is only one character.
+To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The number on the counter has to change by one. A name such as Anna does not show this, because clusters, characters and `length` all give 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to show the whole family at its end, before any dots. A 👍 can hide a mistake here, because it is only one character.
 
 Another programming language can count in another way. Python, for example, counts characters,<sup>7</sup> so it gives 5 for 👨‍👩‍👧. So ask what the server counts, the computer that receives the message.
 

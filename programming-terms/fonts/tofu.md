@@ -53,7 +53,7 @@ The box is put there on purpose. A font keeps one special glyph to show when a c
 | What you see | Where it comes from |
 | --- | --- |
 | An empty box, or a box with a question mark or an X inside | The `.notdef` of a font. The guide for font makers recommends these shapes<sup>7</sup> |
-| A box with small digits and letters inside | Some software shows the number of the character that no font has.<sup>8</sup> Firefox did this in our test. Only a box with four digits from D800 to DFFF means something else: half of a character that code cut in two (a [surrogate pair](../text-in-software/surrogate-pair.md)). No font repairs that<sup>9</sup> |
+| A box with small digits and letters inside | Some software shows the number of the character that no font has.<sup>8</sup> Firefox did this in our test. A box with four digits from D800 to DFFF means something else: half of a character that code cut in two (a [surrogate pair](../text-in-software/surrogate-pair.md)). No font repairs that<sup>9</sup> |
 | An empty space | Some fonts have nothing drawn in their `.notdef`. Chrome can then show only a gap, as it did in our test,<sup>10</sup> and a reader may not know that something is missing<sup>11</sup> |
 
 Tofu is often confused with another failure:
@@ -112,7 +112,7 @@ When your team looks for boxes:
 <summary>To read a box with a number inside: what does the number say? (2)</summary>
 
 * [Surrogate pair](../text-in-software/surrogate-pair.md): two halves that hold one character. Firefox shows half of one as a box, with a number from D800 to DFFF. Then ask a developer where the text is cut, and do not look for a font
-* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. With any other number, a developer can look up the character and its script there, and then find a font for it
+* [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. A developer can look up the number, and then find a font for the script. A number from E000 to F8FF, or from F0000 on, is often an icon, so check first whether the icon font loaded
 
 </details>
 

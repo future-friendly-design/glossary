@@ -57,7 +57,7 @@ Say your product supports Mundari, a [language](../../language-terms/linguistics
 
 So the team sends a font with the product. The designer chooses one, such as Noto Sans Nag Mundari from the [Noto fonts](../fonts/noto-fonts.md). A developer makes the page load the font file, and does not only write its name in the code. In our test, Firefox then showed the letters too.<sup>8</sup> The developer checks the finished page on the oldest phone and computer that you support, and in each browser. No box may be left. Choose devices that do not have a font for the script, because a font that is only named can look right on the others, as in Chrome. This shows whether letters are missing, and not whether their shapes are right. So somebody who reads Mundari looks at the words too.
 
-A font is not the only thing to test. All the letters of a script this new are outside the first [plane](plane-bmp.md), and code can cut them in two ([surrogate pair](surrogate-pair.md)). So save a word and open it again. The page on surrogate pairs has texts for the parts of your product that take a text apart.
+A font is not the only thing to test. All the letters of a script this new are outside the first [plane](plane-bmp.md), and code can cut them in two ([surrogate pair](surrogate-pair.md)). So save a word and open it again: it has to be the same. The page on surrogate pairs has texts for the parts of your product that take a text apart.
 
 For a newer script, there may be nothing to choose from yet. Garay, a script of West Africa, came with version 16.0, in September 2024.<sup>9</sup> In our test, both browsers showed boxes, and Google Fonts had no Noto font for it.<sup>8</sup> Then ask the people who write it which font they use.
 
