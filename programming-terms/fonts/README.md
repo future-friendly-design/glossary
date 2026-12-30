@@ -44,7 +44,7 @@ First find somebody who reads the language, such as your translator, because mos
 
 1. **[Font coverage](font-coverage.md).** The designer checks whether your font has the characters of each language.
 2. **[Typeface](typeface.md).** The designer shows your font to the reader. If it lacks characters, or its shapes look wrong to the reader, they choose another typeface together. A new typeface needs step 1 again. The designer also lists the weights that it has ([Font weight](font-weight.md)).
-3. **[Font](font.md).** If you chose a new font, the person who looks after licences reads whether you may use it on your website, in your app and in your design tool.
+3. **[Font](font.md).** If you chose a new font, the person who gets the new files reads in the licence whether you may use the font on your website, in your app and in your design tool.
 4. **[Text shaping](../text-shaping-and-layout/text-shaping.md).** The designer lists the other tools that show your text, such as the ones that make PDF files and videos. The people who use them test each one now, because it takes time to find another tool.
 5. **[GSUB](gsub.md) and [GPOS](gpos.md).** The designer and the reader test the font with real words. For Chinese, Japanese and Korean, use [Glyph](glyph.md) in place of these two pages, because each of these languages can need other shapes for the same character. If a word is wrong and the font is the cause, go back to step 2.
 6. **[Variable font](variable-font.md) and [Fallback font](fallback-font.md).** The developer and the designer choose which files to load. Then the developer loads them, and writes the list of fonts for each language.
