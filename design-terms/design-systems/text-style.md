@@ -22,7 +22,7 @@ related:
   - breakpoint
 child_of: style
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -61,6 +61,8 @@ It also helps to know what a text style leaves out, because that depends on the 
 | Underlines and other decoration | [Fallback fonts](../../programming-terms/fonts/fallback-font.md), because the style holds one font<sup>2</sup> |
 | Letter case, such as all capitals, and lists | |
 | [OpenType features](../../programming-terms/fonts/opentype-features.md), instructions built into a font, some of them optional | |
+| [Vertical trim](../typography/vertical-trim.md), which removes the space above and below the text | |
+| Wrap style, which decides where the lines break | |
 
 In Figma, colour is a separate decision, so the same style can be dark on a page and white on a button. In Sketch, another design tool, you can choose whether to include the colour.<sup>3</sup>
 
@@ -162,13 +164,13 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 29 pages that link to Text style</summary>
+<summary>Backlinks: 30 pages that link to Text style</summary>
 
 **Design systems (2):** [Figma variable](../figma-variable.md) · [Style](style.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 
-**Typography (11):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Readability](../typography/readability.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
+**Typography (12):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Kerning](../typography/kerning.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Readability](../typography/readability.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
 
 **Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
 
@@ -187,7 +189,7 @@ To try this with your own text styles, start here.
 
 ## Cited sources
 
-1. "Use the table below to see which properties are included in text styles." and "Color / fill" and "Horizontal and vertical alignment" and "Resizing behavior" - Create and apply text styles, Figma Learn [https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles](https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles)
+1. "Use the table below to see which properties are included in text styles." and "Color / fill" and "Horizontal and vertical alignment" and "Resizing behavior" - Create and apply text styles, Figma Learn [https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles](https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles) ; "Include a wrap style in the style's type properties when you create or edit it" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties) ; "leadingTrim: LeadingTrim" - TextStyle, Figma Plugin API [https://developers.figma.com/docs/plugins/api/TextStyle/](https://developers.figma.com/docs/plugins/api/TextStyle/)
 2. "fontName: FontName" - TextStyle, Figma Plugin API [https://developers.figma.com/docs/plugins/api/TextStyle/](https://developers.figma.com/docs/plugins/api/TextStyle/) ; "readonly family: string" - FontName, Figma Plugin API [https://developers.figma.com/docs/plugins/api/FontName/](https://developers.figma.com/docs/plugins/api/FontName/)
 3. "you can choose whether to include color and alignment as part of the style." - Text Styles, Sketch [https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/)
 4. "font.heading.large" - Typography, Atlassian Design System [https://atlassian.design/foundations/typography](https://atlassian.design/foundations/typography)

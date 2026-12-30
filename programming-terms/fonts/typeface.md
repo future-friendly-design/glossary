@@ -17,7 +17,7 @@ related:
   - typography
 child_of: typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -58,7 +58,7 @@ While it's tempting to use the terms font and typeface interchangeably, they are
 | What does a [design token](../../design-terms/design-token.md) such as `font-family-body` hold? | The name of a typeface, or several names in order.<sup>6</sup> |
 | Where are the shapes for each language? | In the fonts.<sup>7</sup> |
 
-Figma, a design tool, and [CSS](../css.md), the code that styles web pages, call a typeface a font family.<sup>8</sup>
+In Figma, a design tool, and in [CSS](../css.md), the code that styles web pages, you choose a typeface by its font family. Figma's help uses both words, and says that a font family is the collection of styles that make up a typeface.<sup>8</sup>
 
 A typeface often comes in several [weights](font-weight.md), such as regular and bold, and in more than one style, such as upright and italic.<sup>9</sup> Each combination is usually a font of its own.
 
@@ -200,7 +200,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 5. "A font license (also known as EULA or end-user license agreement) is a legally binding document authorizing you to use font software under pre-defined conditions" - Glossary: Font license, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary)
 6. "Represents a font name or an array of font names (ordered from most to least preferred)" - Design Tokens Format Module 2025.10, Design Tokens Community Group [https://www.designtokens.org/tr/2025.10/format/](https://www.designtokens.org/tr/2025.10/format/)
 7. "At the simplest level it contains information that maps character codes to shapes (called glyphs) that represent these characters" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
-8. "A typeface (or font family) is a design of letters, numbers and other symbols" - Glossary: Font family/Family/Typeface, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary) ; "Select the font name to browse a list of web fonts, fonts installed on your computer, and shared fonts to find a typeface or font family" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
+8. "A typeface (or font family) is a design of letters, numbers and other symbols" - Glossary: Font family/Family/Typeface, Monotype [https://support.monotype.com/en/articles/8949273-glossary](https://support.monotype.com/en/articles/8949273-glossary) ; "Select the font name to browse a list of web fonts, fonts installed on your computer, and shared fonts to find a typeface or font family" and "A font family is the collection of styles that make up a typeface" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 9. "Within a family, the shape displayed for a given character can vary by stroke weight, slant or relative width, among others" - CSS Fonts Module Level 3, W3C Recommendation: 1. Introduction [https://www.w3.org/TR/css-fonts-3/#introduction](https://www.w3.org/TR/css-fonts-3/#introduction)
 10. Our own check, December 2026: the files NotoSans-Regular.ttf and NotoSans-Bold.ttf, version 2.015, have glyphs for the letters of English, and none for the 43 characters from U+0620 to U+064A, the basic Arabic letters and marks [https://fonts.google.com/noto/specimen/Noto+Sans](https://fonts.google.com/noto/specimen/Noto+Sans)
 11. Our own check, December 2026: the font file of Poppins Regular on Google Fonts has a glyph for A to Z and a to z, and none for ễ (U+1EC5) [https://github.com/google/fonts/tree/main/ofl/poppins](https://github.com/google/fonts/tree/main/ofl/poppins)

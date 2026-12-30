@@ -32,7 +32,7 @@ related:
   - design-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-26
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -112,7 +112,7 @@ Neither set changes with [density](density.md), how tight or roomy the interface
 To set up your own spacing, try this.
 
 * **Choose values in multiples of four.** It gives you rules to follow, so you are not choosing between every number from 1 to 100. You might start with 4, 8, 12, 16 and 24 pixels, and take bigger steps as things get larger. You can add a half step, such as 2 pixels, for very small gaps. If your team already uses another base, such as 5, the same idea works.
-* **Call a margin a margin.** Figma has no margin, but you can still name the token `margin` when you add it as padding, so developers know what you mean.
+* **Call a margin a margin.** Figma's auto layout has no margin, but you can still name the token `margin` when you add it as padding, so developers know what you mean.
 * **Leave room to press.** WCAG 2.2, the [accessibility](../design-systems/accessibility.md) guidelines for the web, require a target such as a button to be at least 24 by 24 CSS pixels, the pixels used in web code, at level AA. There are some exceptions. One is that a smaller target can pass if there is enough space around it.<sup>16</sup>
 
 ***

@@ -18,7 +18,7 @@ related:
   - kerning
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2026-12-30
 contributors:
   - sam-gordashko
 further_reading:
@@ -149,7 +149,7 @@ Say your small form labels look crowded, so a designer adds a little letter spac
 
 <summary>To name the change: all the characters, or one pair? (2)</summary>
 
-* [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. In Figma, the Letter spacing field changes only that pair when the cursor is between two characters
+* [Kerning](kerning.md): a change to the space between one pair of glyphs, the shapes in a font. Most kerning comes with the font, and it has a setting of its own in Figma and in CSS
 * [Tracking](tracking.md): the change to letter spacing, often counted in thousandths of the font size. Its page has our tests of scripts, and advice for capitals and headlines
 
 </details>
