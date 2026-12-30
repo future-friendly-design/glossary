@@ -97,7 +97,7 @@ The language is ready when the reader can do every task, and nothing is left tha
 
 ### Common mistake
 
-**Taking every English word on the screen for a missing translation.** The developer looks first. For a date, a number or a time such as "2 hours ago", start on the page about locale, because software writes them. For other words, search the list of texts. A word without a translation goes to the translator. A word that is not in the list has to be added first. [Pseudolocalization](pseudolocalization.md), a test with fake text, finds many such words before the translation starts. Names of brands and people can stay.
+**Taking every English word on the screen for a missing translation.** The developer looks first. For a date, a number or a time such as "2 hours ago", start on the page about locale, because software writes them. For other words, search the list of texts. A word without a translation goes to the translator, and a word that has one goes to the developer, unless the translation is the same word, such as "Download" in German. A word that is not in the list has to be added first. [Pseudolocalization](pseudolocalization.md), a test with fake text, finds many such words before the translation starts. Names of brands and people can stay.
 
 ***
 

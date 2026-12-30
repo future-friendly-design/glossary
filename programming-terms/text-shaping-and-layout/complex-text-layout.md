@@ -50,8 +50,8 @@ These are four things that can happen in such a script. This glossary does not c
 
 | What happens | Example | Glossary term |
 | --- | --- | --- |
-| Letters connect | The Arabic letters ك, ت and ب appear as كتب<sup>4</sup> | [Joining](../../language-terms/writing-systems-and-scripts/joining.md) |
-| Two letters become one shape | The Arabic letters ل and ا appear as لا<sup>5</sup> | [Ligature](../fonts/ligature.md) |
+| Letters connect | In كتب, the Arabic letters ك, ت and ب connect<sup>4</sup> | [Joining](../../language-terms/writing-systems-and-scripts/joining.md) |
+| Two letters become one shape | In لا, the Arabic letters ل and ا are one shape<sup>5</sup> | [Ligature](../fonts/ligature.md) |
 | Consonants merge | The Devanagari consonants क and ष, with no vowel between them, appear as क्ष<sup>6</sup> | [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) |
 | A [mark](../../language-terms/writing-systems-and-scripts/mark.md) appears before the consonant it is stored after | The vowel mark in the Devanagari कि<sup>7</sup> | [Reordering](reordering.md) |
 
@@ -87,7 +87,7 @@ This is what the makers' own pages say about writing from right to left. We read
 Then the team takes three steps:
 
 1. **Write the settings beside each tool,** in the guidelines of the design system. The person who uses the tool most does this. Say who has to install or switch on what.
-2. **Test the direction with a mixed line.** Paste `سلام Figma 2026!` into the tool, and set the direction to right to left. Then compare it with the picture below the steps.<sup>21</sup> Look at the order, and not only at the edge: a line can stand at the right edge and still run from left to right. If the order is the one in the right box, the direction is not set. At the start of this step, the line has that order too, because this page is in English. If you see a third order, the tool has another problem: show it to the seller.
+2. **Test the direction with a mixed line.** Paste `سلام Figma 2026!` into the tool, and set the direction to right to left. Then compare it with the picture below the steps.<sup>21</sup> Look at the order, and not only at the edge: a line can stand at the right edge and still run from left to right. If the order is the one in the right box, the line still runs from left to right, so look at the setting again. If it is on, show the line to the seller, or to the developer of your own product. At the start of this step, the line has that order too, because this page is in English. If you see a third order, the tool has another problem: show it to the seller.
 3. **Test the shapes too.** The page on [shaping engines](shaping-engine.md) has seven words, with a picture. Ask somebody who reads the language to look at both results.
 
 <figure><img src="../../.gitbook/assets/complex-text-layout-mixed-line.png" alt="The same line in two text boxes. Correct, right to left: the Arabic word stands at the right edge, then Figma 2026 to its left, and the exclamation mark at the left end. Wrong, left to right: the Arabic word stands at the left edge, and the exclamation mark at the right end."><figcaption><p>The line <code>سلام Figma 2026!</code> ("Peace, Figma 2026!") on a web page, with the direction set and not set. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>

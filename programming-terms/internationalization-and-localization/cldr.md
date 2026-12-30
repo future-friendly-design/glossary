@@ -69,15 +69,15 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format()
    ```
 
-   A name and a date in the language: the browser has both. A code, or a name or a date in the language of your browser: that part is missing. In Firefox set to English, `crk` gave "Plains Cree" and an English date.
+   Both have to be in the language. If one is not, check the code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree" and an English date.
 
 3. **Take the name from the community,** and not from the browser. Ask how they write the name of their language ([autonym](../../language-terms/linguistics/autonym.md)). The developer saves it with the translations of your product.
 4. **Choose the date together with the community:**
 
    | What people see | What the developer does |
    | --- | --- |
-   | The month as a word, in their language | Saves the twelve names, and the order of day, month and year, with your translations. The community supplies both |
-   | Only digits, as in 2026-04-03 | Writes this form for every reader of the language. W3C says that it cannot be misread, and that it is less friendly<sup>18</sup> |
+   | The month as a word, in their language | Saves the twelve names, the order of day, month and year, and the words for times such as "2 hours ago", with your translations. The community supplies them all |
+   | Only digits, as in 2026-04-03 | Writes this form for every reader of the language. W3C says that it cannot be misread, and that it is less friendly.<sup>18</sup> The words for times such as "2 hours ago" still come from your translations |
    | The date in another language that they read, such as French | Gives the software a list: `["crk", "fr-CA"]`. It takes the first one that it has.<sup>19</sup> The date then needs the [language tag](language-tag.md) of the language that was used, which can differ between browsers. The developer reads it with `resolvedOptions().locale` |
 
 5. **Look at the finished screen.** The designer does this in each browser, with somebody who reads the language. No code stands in the place of a name, and each date is the one that you chose. If the developer writes a test in code, it does not expect one exact text from CLDR, because the data changes with new versions.
@@ -105,7 +105,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
 
 * [Collation](collation.md): the rules for putting text in order. CLDR can hold more than one set for a language, as it does for Spanish, so check which set your product asks for
 * [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. In Slovak, `ch` can be one, so the headings in CLDR have CH, and a list that takes the first character of each name shows C
-* [ICU](icu.md): ready-made code that reads CLDR. A wrong month name is a question about the data in CLDR. A product that ignores the reader's language is a question about the code
+* [ICU](icu.md): ready-made code that reads CLDR. When the locale is right, a wrong month name is a question about the data in CLDR. A product that ignores the reader's language is a question about the code
 * [Locale](locale.md): a code for a language, and often a place, such as `en-US`. Check which one the product asked for, because the right format for the wrong place looks like a mistake in the data
 
 </details>

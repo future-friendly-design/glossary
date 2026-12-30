@@ -78,7 +78,7 @@ This is a plan to start from:
 | A heading in English with added letter spacing | Off | The designer switches off Ligatures in Figma: type settings, Details tab, Letterforms.<sup>16</sup> Browsers switch them off by themselves |
 | Code samples | Off | In the [CSS](../css.md), the code that styles web pages, the developer writes `font-variant-ligatures: none;` in the rule that sets the font of the code, below the font. A part inside with a `font` of its own needs the line too.<sup>17</sup> The designer switches off Ligatures and Contextual Alternates in Figma |
 | Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to text in the Arabic script, which Persian and Urdu use too, also not in a heading.<sup>18</sup> For Hindi, the page on letter spacing has the one exception. The CSS line above does not touch required ligatures<sup>19</sup> |
-| Icons that are made with ligatures | On, with no letter spacing | The developer opens a page with icons after each change to these rules. If people see a word, such as `home`, in place of an icon, a rule for text has reached the icon<sup>20</sup> |
+| Icons that are made with ligatures | On, with no letter spacing | The developer opens a page with icons after each change to these rules. If people see a word, such as `home`, in place of an icon, the developer finds the cause. Often the icon font did not load, or a rule for text has reached the icon<sup>20</sup> |
 
 **Why off in code?** A person who learns to write code has to see which keys to press. And ≠ is also a character of its own, so a reader can take one for the other. Butterick's Practical Typography, a style guide, says to skip ligatures in code that other people will read.<sup>21</sup> Some people also listen to a page, with a screen reader. In our test, Chrome gave such tools the two signs that were typed.<sup>22</sup> So one person gets `!` and `=`, another sees ≠, and they can misunderstand each other.
 
@@ -121,7 +121,7 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 * [Font](font.md): the file that holds the shapes. It needs the merged shape and an instruction for when to use it, so a new font can lose a ligature
 * [GSUB](gsub.md): the part of a font that lists which glyphs to swap. If the swap is not listed there, the font is the cause
 * [OpenType](opentype.md): the most widely used format for font files. It has a place for ligatures, and a font has only the ones its maker put in
-* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that makes the swap. If the font has a required ligature and it does not appear, try another tool
+* [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that makes the swap. If the font has a required ligature and it does not appear, look for a line of CSS that switches it off, and then try another tool
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the step in which software picks shapes from the font and places them. A tool that skips it shows lam and alef as two shapes
 * [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that removes a vowel. Between two consonants of Devanagari it asks software to merge them, so check that it is in the text
 

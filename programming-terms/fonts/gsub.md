@@ -88,7 +88,7 @@ Then take four steps:
 3. **Ask the reader.** Is each word written the way you expect? The font passes when the answer is yes for every word. If a word is wrong anywhere, take step 4 before you decide.
 4. **If a word is wrong, find the cause.** Ask three questions, in this order:
    * **Is it the same font file?** An app and a website can load two copies of one font, and a smaller copy can lack the swaps. Making one is called [font subsetting](font-subsetting.md). The developer compares the files, and loads the one that has the swaps.
-   * **Is it the font?** Show the word in the same place, in another font made for that script, such as one of the [Noto fonts](noto-fonts.md). In a design tool, the designer does this. For a website or an app, the developer does it in a test version. If the word is right in the Noto font, your font is the cause. The designer chooses another font, or writes to its makers.
+   * **Is it the font?** Show the word in the same place, in another font made for that script, such as one of the [Noto fonts](noto-fonts.md). In a design tool, the designer does this. For a website or an app, the developer does it in a test version. If the word is right in the Noto font, your font is usually the cause. The developer first checks that every character of the word comes from your font, as in step 2. Then the designer chooses another font, or writes to its makers.
    * **Is it the software?** If the word is wrong in the Noto font too, this is the usual cause. On a website, the developer first looks for a line of code that switches the swaps off. In your own app, your developer repairs it: that part of the app may not use a shaping engine. In a tool from another company, the person who uses it reports it to the company. Until it is repaired, do not show this language there.
 
 No list tests every word. Use these words again when the font changes, or when somebody makes a new copy of its file.
@@ -153,7 +153,7 @@ No list tests every word. Use these words again when the font changes, or when s
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. The copy can lose swaps, so test that file too
 * [Language](../../language-terms/linguistics/language.md): two languages with one script can need different swaps, so test words from each language
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): added space can pull connected letters apart in some tools. Set it to zero, or a good font can seem to fail
-* [Noto fonts](noto-fonts.md): a free collection for many scripts. If a word is right in a Noto font and wrong in yours, your font is the cause
+* [Noto fonts](noto-fonts.md): a free collection for many scripts. If a word is right in a Noto font and wrong in yours, your font is usually the cause
 
 </details>
 

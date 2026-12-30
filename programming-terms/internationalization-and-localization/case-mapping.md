@@ -91,14 +91,17 @@ The team then takes these steps:
 1. **Write the table in the specification** of each style with capitals. The designer does this, and adds that names are never in capitals.
 2. **Turn the setting off where the table says no.** In Figma, a text style holds the letter case, so the designer makes a second style without capitals. In the code, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian. A name inside a label in capitals, as in "Message to Weiß", needs an element of its own, with `text-transform: none`.
 3. **Test the style.** The developer puts these words into it, each with its tag: `istanbul` (`tr`), `άσπρος` (`el`), `straße` (`de`), ადამიანი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
-   * `İSTANBUL` has a dot on the first letter, and `ΑΣΠΡΟΣ` has no accent. If not, the tag is missing or wrong.
+   * `İSTANBUL` has a dot on the first letter, and `ΑΣΠΡΟΣ` has no accent.
    * `STRASSE` fits into the button.
    * The Georgian word, the Hindi word and the name in "Message to Weiß" look as they were typed.
+
+   The developer finds the cause of a difference, often a missing tag.
+
 4. **If a Georgian heading keeps its capitals, look at the shapes.** The designer puts აკაკი there twice, with and without the setting. The capitals are all equally high and stand on the line.<sup>18</sup> The small letter კ reaches below the line:
 
 <figure><img src="../../.gitbook/assets/case-mapping-georgian.png" alt="The Georgian word აკაკი three times. As typed, two of its letters reach below the line. In capitals in Noto Sans Georgian, all letters are taller and stand on the line. In capitals in Menlo, two letters still reach below the line."><figcaption><p>In Menlo, the capitals have the same shapes as the small letters. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
-If the two words look the same, the font is like Menlo, or the browser is old and did not change the letters.<sup>19</sup> Try Noto Sans Georgian. If the capitals appear, the designer chooses that font, or tests another one in the same way.
+The two words have to look different. If not, the cause is often a font like Menlo, or an old browser.<sup>19</sup> Try Noto Sans Georgian. If the capitals appear, the designer chooses that font, or tests another one.
 
 Only a reader can say whether capitals suit the text.
 

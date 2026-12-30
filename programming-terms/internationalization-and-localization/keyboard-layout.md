@@ -74,9 +74,11 @@ The team takes these steps:
 4. **Show the key in the menu.** For a letter, draw it, such as Ctrl+Z. A sign such as `\` needs other keys on other layouts. VS Code, a program for writing code, shows the keys of each layout: Cmd+\ becomes Ctrl+Shift+Alt+Cmd+7 for German.<sup>18</sup>
 5. **Give every shortcut a second way,** such as a button or a menu, and let people change it. For a shortcut that is one character alone, such as N, the accessibility standard WCAG 2.2 has a requirement at Level A. One of these has to be true: people can turn the shortcut off, people can add a key such as Ctrl to it, or it works only while people are using that part of the page.<sup>19</sup>
 6. **Test it.** Somebody adds the French, German and Russian layouts to a computer. On a Mac, this is in System Settings, Keyboard, Text Input, Edit. "Show Keyboard Viewer" in the Input menu then shows what each key gives.<sup>20</sup> After a change in the drawing, press Ctrl, or Cmd on a Mac, with these keys:
-   * French, the key that gives `z`: undo. If nothing happens, the code asks only for the place.
-   * Russian, the key that gives `я`: undo. If nothing happens, the code asks only for the character.
-   * German, the key that gives `y`, in the place of Z: no undo. If it undoes, the code takes the place for Latin letters too.
+   * French, the key that gives `z`: undo.
+   * Russian, the key that gives `я`: undo.
+   * German, the key that gives `y`, in the place of Z: no undo.
+
+   The developer finds the cause of a difference. Often the code does not follow the rule in step 3.
 
    Test on Windows too. With Cmd, the Russian layout of a Mac gives `z`, so a mistake can stay hidden.<sup>21</sup> We ran these cases in Chrome 159 and Firefox 162 with key presses sent by code, and not with a real layout.
 
