@@ -55,7 +55,7 @@ Words are the hard part. [Thai](../../language-terms/writing-systems-and-scripts
 
 [Unicode](unicode.md), the standard that aims to give every character a number, also publishes general rules for finding all three units.<sup>3</sup> For words, those rules are not enough in [languages](../../language-terms/linguistics/language.md) such as these four. There, software also needs a dictionary or another method.<sup>4</sup> So two programs can divide the same text in two ways. In our test, Chrome 159 found three words in รองเท้าผู้หญิง ("women's shoes"), and Firefox 162 found four, because it cut รองเท้า ("shoes") in two (December 2026).<sup>5</sup>
 
-Segmentation is the work, and a grapheme cluster is one of the units that it finds. It does not change the text. It only says where one unit ends and the next begins.
+Segmentation is the work, and a grapheme cluster is one of the units that it finds. It does not change the text.
 
 ### Why it matters in design systems
 
@@ -76,12 +76,12 @@ The team takes these steps:
 
 1. **Write the order in the specification of the search.** The designer does this. Also say that a space divides the typed text, so that each part is searched by itself.
 2. **Build it where the search runs.** That is often the server, the computer that the search field sends the typed text to. The developer adds a segmenter there.
-3. **Put three titles in a test list:** the two in the table and รองเท้าผู้หญิง ("women's shoes"). The table below says what to type. Nobody has to read Japanese or Thai for this.
+3. **Put three titles in a test list:** the two in the table and รองเท้าผู้หญิง ("women's shoes"). The table below says what to copy into the search. Nobody has to read or type Japanese or Thai for this.
 4. **Ask somebody who reads each language** to type ten words from your product, and to say what is missing and what should not be there.
 
 This is the test of step 3:<sup>6</sup>
 
-| Type this | What has to come up |
+| Search for this | What has to come up |
 | --- | --- |
 | 京都 | The Kyoto title first, then the Tokyo title |
 | 美術 | Both museum titles |
@@ -95,9 +95,9 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 ### In practice
 
 * **Ask a developer for a segmenter.** On the web, `Intl.Segmenter` does this, with the setting `granularity: "word"` for words. It works in Thai, Lao, Chinese and Japanese too.<sup>8</sup> [ICU](../internationalization-and-localization/icu.md), ready-made code for other programming languages, has dictionaries for the same four, and for Khmer and Burmese.<sup>9</sup>
-* **Do not search by whole words alone.** The same tool can divide a word in one way when a person types it, and in another way inside a title. In our test, Firefox kept รองเท้า whole when it was typed alone, and cut it in two in the title "women's shoes". So a search for whole words missed that title.<sup>5</sup> The search for the typed text anywhere finds it.
+* **Do not search by whole words alone.** The same tool can keep a word whole when a person types it alone, and cut it in two inside a title, as Firefox did with รองเท้า.<sup>5</sup> Then only the search anywhere in the text finds that title.
 * **Do not drop the parts that a tool does not call a word.** `Intl.Segmenter` marks which parts of a text are words, with `isWordLike`. In our test, Firefox did not mark รองเท้า, 京都 or くつ when each stood alone. A search that drops them finds nothing.<sup>5</sup> So ask a developer to drop only spaces and punctuation.
-* **In Japanese, ask for the other spellings too.** くつ, クツ and 靴 can all mean "shoes". A person who types one may expect to find the others.<sup>10</sup> A segmenter does not do this. Ask the developer whether the search software does, and if not, somebody who reads Japanese lists the other spellings of your most important words. To test it, type each spelling: all three have to find the same titles.
+* **In Japanese, ask for the other spellings too.** くつ, クツ and 靴 can all mean "shoes". A person who types one may expect to find the others.<sup>10</sup> A segmenter does not do this. Ask the developer whether the search software does, and if not, somebody who reads Japanese lists the other spellings of your most important words. To test it, add a title with 靴 to the test list, and search for each spelling: all three have to find it.
 * **For a reading time in Chinese or Japanese, ask for a count of characters.** Some tools count each character there as one word.<sup>11</sup> Then ask somebody to read one article, and compare the time.
 * **Do not take the first sentence of a Thai text as its preview.** Thai usually has a space where English has a comma or a period,<sup>2</sup> so software can take several sentences for one. Ask the developer to cut the text at the end of a word, which a segmenter finds ([truncation](../internationalization-and-localization/truncation.md)). Somebody who reads Thai then looks at a few previews, and says whether the last word is whole.
 * **If the reader misses a word,** a developer can add it to the dictionary of the search software, where it allows that,<sup>12</sup> or try another segmenter. Then do the whole test again, because the change can divide other titles in a new way.

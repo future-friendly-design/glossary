@@ -69,14 +69,14 @@ Say your product has a list of contacts, with a heading for each letter, and it 
 The designer sees two headings with the same letter. So the team takes these steps:
 
 1. **Take the headings from the language that the person has chosen in your product.** The language of each name does not matter. [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I.<sup>3</sup> A developer can use [ICU](../internationalization-and-localization/icu.md), ready-made code that can build a list with these headings.<sup>8</sup> The same language has to decide the order of the names, as [collation](../internationalization-and-localization/collation.md) explains.
-2. **Show the headings to somebody who reads Slovak,** and ask which graphemes need a heading of their own. That can be the person who translates your product. If this person and CLDR do not agree, follow the person. If CLDR does not have the language, the person writes the headings down.
+2. **Show the headings to somebody who reads Slovak,** and ask which graphemes need a heading of their own. That can be the person who translates your product. If this person does not agree with CLDR, or CLDR does not have the language, the person writes down the headings and their order. A developer then sorts the names in that order too.
 3. **Write the answer in the specification of the list.** The designer also decides where a name goes that fits no heading, such as Андрей in a Slovak list.
 4. **Test it with the four names and Андрей.** In Slovak, Chovanec has to stand under CH, after Horváth, and no heading may come twice. Then change the language of the product to English: Chovanec now has to stand under C.
 5. **Ask the person who reads Slovak** to look for ten names in the finished list.
 
-Do the same for each language you add, because each one can have other headings.
+Do the same for each language you add.
 
-For a limit on the length of a name, or a place to cut it ([truncation](../internationalization-and-localization/truncation.md)), use grapheme clusters. They are the closest that software comes to what a reader counts.
+For a limit on the length of a name, or a place to cut it ([truncation](../internationalization-and-localization/truncation.md)), use grapheme clusters.
 
 ***
 

@@ -69,7 +69,7 @@ A grapheme cluster is easy to mix up with a [grapheme](grapheme.md). A grapheme 
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a grapheme cluster is part of the text that people type in your product, and is related to the [components](../../design-terms/component.md) that cut text, such as an avatar (a small picture for a person), and to segmentation. It matters because a cut in the wrong place can take the accent off a name, or break an emoji. So your team has to decide where a component may cut a text: between two grapheme clusters, and never inside one. Then people see the start of their own name, with its marks.
 
-Say your avatar is a circle, and it shows the start of the person's name when there is no photo. A developer built it to show the first character. That works for Anna. Then three other people sign up:
+Say your avatar is a circle, and it shows the start of the person's name when there is no photo. A developer built it to show the first character. Then three people sign up:
 
 | Name | The first character | The first grapheme cluster |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ Say your avatar is a circle, and it shows the start of the person's name when th
 | दीपिका | द, without its vowel mark | दी |
 | ไพลิน (Phailin), a Thai name | ไ, a vowel | ไ, a vowel |
 
-With the first cluster, É keeps its accent and दी its vowel mark. But for ไพลิน, nothing changes. The vowel ไ is written before the consonant พ, and the avatar shows it alone. In printed Thai, a large first letter can be such a vowel alone,<sup>8</sup> and a reader may still want ไพ in an avatar.
+For ไพลิน, the avatar still shows a vowel without its consonant. In printed Thai, a large first letter can be such a vowel alone,<sup>8</sup> and a reader may still want ไพ in an avatar.
 
 So the team takes these steps:
 
@@ -87,17 +87,17 @@ So the team takes these steps:
 4. **Test it with five names:** Émile with a separate accent has to show É, and दीपिका has to show दी. Адам, (Anna) and 👍🏽 have to show the picture, as long as nobody has checked Cyrillic.<sup>2</sup> To store the accent separately, a developer writes `"Émile".normalize("NFD")`. NFD is the form of [normalization](normalization.md) that takes accents apart.
 5. **Ask the same readers to look at the finished avatars.** A cluster can be wide, such as श्रे in the name श्रेया, so it also has to fit in the circle.
 
-A script is not a language, so one thing stays open. Chovanec, the Slovak name, gets a C. Nothing in the name tells the software that it is Slovak.
+A script is not a language, so one thing stays open. Chovanec, the Slovak name, gets a C, because nothing in the name tells the software that it is Slovak.
 
 ### Common mistake
 
-Taking the `length` that a programming language gives for the number of characters that people see. The family emoji has a `length` of 8. In our test, a text field with a `maxlength` of 20, a limit that a web page can set, had room for two of them, and cut the third one to 👨.<sup>2</sup> When you show people a count, it should match the number of grapheme clusters.<sup>9</sup>
+Taking the `length` that a programming language gives for the number of characters that people see. In our test, a text field with a `maxlength` of 20, a limit that a web page can set, had room for two of the emoji 👨‍👩‍👧, and cut the third one to 👨.<sup>2</sup> When you show people a count, it should match the number of grapheme clusters.<sup>9</sup>
 
 ### In practice
 
 * **Write the unit beside each limit.** A designer writes "20 grapheme clusters" in the specification, and not "20 characters". Then the counter on the screen and every check behind it count the same thing. If they do not, one part can accept a name that another part refuses. A rule for cutting text short ([truncation](../internationalization-and-localization/truncation.md)) needs the same unit.
-* **Ask a developer to count and cut by grapheme cluster,** and to take away a `maxlength` that stops people before your own limit does. On the web, `Intl.Segmenter` does this.<sup>10</sup> For another programming language, the developer looks for code that follows [Unicode Standard](unicode-standard.md) Annex #29, the document with the rules. The document has two versions of the rules. Ask for "extended grapheme clusters", because the older version, called "legacy", can separate a Hindi consonant from its vowel mark.<sup>11</sup>
-* **Ask what happens when a text is too long to save.** The database, the place where a product keeps its saved data, can have a limit in another unit. One is bytes, the small numbers that a computer stores. दीपिका has fewer clusters than Deepika, and needs more bytes: 18, and not 7.<sup>2</sup> So ask a developer to set that limit well above the one on the screen, and to save the longest names you test with in each language. A longer text is always possible, because a grapheme cluster has no greatest size.<sup>12</sup> So the form also needs a message that says a text is too long.
+* **Ask a developer to count and cut by grapheme cluster,** and to take away a `maxlength` that stops people before your own limit does. On the web, `Intl.Segmenter` does this.<sup>10</sup> For another programming language, the developer looks for code that follows [Unicode Standard](unicode-standard.md) Annex #29, the document with the rules. Ask for "extended grapheme clusters", because an older version of the rules, called "legacy", can separate a Hindi consonant from its vowel mark.<sup>11</sup>
+* **Ask what happens when a text is too long to save.** The database, the place where a product keeps its saved data, can have a limit in another unit. One is bytes, the small numbers that a computer stores. दीपिका has fewer clusters than Deepika, and needs more bytes: 18, and not 7.<sup>2</sup> So ask a developer to set that limit well above the one on the screen, and to save the longest names you test with in each language. A longer text is always possible, because a grapheme cluster has no greatest size.<sup>12</sup>
 * **Test the counter first.** Paste दीपिका, กัญญา and the two emoji into the field, and compare the counter with the second column of the first table. Then put in Émile with a separate accent: the counter has to show 5.<sup>2</sup> If a number is higher, ask a developer what the software counts, or how old its rules are.
 * **Then test the limit.** For a limit of 20, paste 👨‍👩‍👧 20 times and save. Open the text again: all 20 have to be there, or the form has to say that the text is too long. With 21, the form has to say so too. In both cases, nothing may be cut without a message.
 
