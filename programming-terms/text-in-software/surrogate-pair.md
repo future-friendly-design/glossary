@@ -60,22 +60,25 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product has a heading that appears letter by letter. The developer's code takes the heading apart with `split("")`, which cuts after every code unit,<sup>7</sup> and moves each piece by itself. "Welcome" looks right. Then the product opens in Hong Kong, and a heading has the word 𨋢 in it. That one character becomes two `�` in Chrome, and two small boxes in Firefox. The team looks for another font, which does not help.
 
-So the designer writes in the specification: "The heading appears one [grapheme cluster](grapheme-cluster.md) at a time. A heading with text in [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md), or in a script that connects its letters or runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and Adlam, appears as a whole." A grapheme cluster is roughly what a reader counts as one character. The designer adds these texts, and what has to happen with each one:
+So the designer writes in the specification: "A heading appears one [grapheme cluster](grapheme-cluster.md) at a time, with each word kept together, only when all its words are in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, and the page runs from left to right. Every other heading appears as a whole." A grapheme cluster is roughly what a reader counts as one character. English is written in Latin, and Hindi in Devanagari. A developer builds this by looking up the script of every character. Digits, punctuation and emoji do not count.
+
+The designer adds these texts:
 
 | Text | What has to happen |
 | --- | --- |
-| Welcome to our shop 👍 𨋢 | 👍 and 𨋢 each appear whole, in one step. In a narrow window, no word is cut at the end of a line |
-| स्वागत ("welcome"), in Hindi | It appears in three steps, स्वा, ग and त. The vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md) comes with its consonants |
-| Google Maps میں خوش آمدید ("welcome to Google Maps"), in Urdu, in the Arabic script | It appears in one step, with Google Maps on the right |
-| லக்ஷ்மி (Lakshmi), a Tamil name, and 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam script<sup>8</sup> | Each one appears in one step |
+| Welcome to our shop 👍 | 👍 appears whole, in one step. In a narrow window, no word is cut at the end of a line |
+| स्वागत ("welcome"), in Hindi | It appears in three steps, स्वा, ग and त |
+| Take the 𨋢 to floor 3 | It appears in one step |
+| Google Maps, on a page that runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md) | It appears in one step |
+| Google Maps میں خوش آمدید ("welcome to Google Maps"), in Urdu, on the same page | It appears in one step, with Google Maps on the right |
 
-To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in a line below it that does not move, with the same font, size, weight and direction. The designer compares the two in Chrome and in Firefox. When the heading has finished, the shapes and their order have to be the same. The spaces between letters can differ a little. No `�` and no box may appear, also not on the way there. If that line has a box too, a font is missing, so repair that first.
+To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in a line below it that does not move, with the same style and direction. The designer compares the two in Chrome and in Firefox. When the heading has finished, the shapes and their order have to be the same. The spaces between letters can differ a little. No `�` and no box may appear, also not on the way there. If the line below has a box too, a font is missing, so repair that first.
 
-Why as a whole? In Arabic and Adlam, the shape of a letter depends on the letters beside it ([joining](../../language-terms/writing-systems-and-scripts/joining.md)). In our test, those letters came apart when each cluster moved by itself. In Tamil, க்ஷ is one shape and two clusters, and it came apart too. The letters of Hindi touch too, but they keep their shapes.<sup>6</sup> And when each word of the Urdu text moved by itself, Google Maps became Maps Google. The developer still sets the direction of the heading. For any other script, make the same comparison with real words: if a shape or the order differs, show the heading as a whole.
+Why as a whole? In our test, letters came apart in [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), which [connects](../../language-terms/writing-systems-and-scripts/joining.md) them, and in [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md). A Chinese line could start with a comma, and on a page that runs from right to left, Google Maps became Maps Google.<sup>6</sup> So a script joins the first two only after somebody who reads it has compared real words, in a narrow window too.
 
 In a preview that shortens a message, cut between two grapheme clusters. The page on UTF-16 shows how to see a wrong cut.
 
-Every script that Unicode has added since 2012 has all its characters above 65,535.<sup>9</sup> In Adlam, every letter is a pair. So the people whose scripts came into Unicode most recently can meet this mistake in every word they write.
+Every script that Unicode has added since 2012 has all its characters above 65,535.<sup>8</sup> In Adlam, a script used to write Fulani, every letter is a pair. So the people whose scripts came into Unicode most recently can meet this mistake in every word they write.
 
 ***
 
@@ -100,12 +103,14 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 
 <details>
 
-<summary>To cut or count safely: which unit keeps a pair whole? (6)</summary>
+<summary>To cut or count safely: which unit keeps a pair whole? (8)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. A pair holds one, and half of a pair is not a character at all
 * [Code point](code-point.md): the number Unicode gives a character. Code that goes through a text one number at a time never splits a pair
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi and other languages. Two consonants and a vowel mark can be one cluster, such as स्वा, and older software can still cut it in two
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Cut only between these, and both a pair and an accent stay whole
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Moving one cluster at a time takes them apart, so show such a text as a whole
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write English and many other languages. Its common letters have no pairs, so an English word alone does not show this mistake
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. Keeping pairs whole does not protect it, because it can be stored as a character of its own, after the one it changes
 * [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md): used to write Tamil and Badaga. The shape க்ஷ is two clusters, so a cut between clusters can still take it apart
 
@@ -149,7 +154,6 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 3. "Surrogate code points (in the range U+D800..U+DFFF) are reserved for use in pairs to represent supplementary code points in UTF-16" ... "There are not and will never be surrogate characters" - Unicode FAQ: Basic Questions [https://www.unicode.org/faq/basic\_q.html](https://www.unicode.org/faq/basic_q.html)
 4. "Isolated surrogate code units have no interpretation on their own" - The Unicode Standard, Core Specification, Chapter 3, definition D75 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/)
 5. "Surrogate pairs are used only in UTF-16" - The Unicode Standard, Core Specification, Chapter 3, definition D75 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/)
-6. Our own test, December 2026, in Chrome 159 and Firefox 162, on a Mac, with five fonts, and with words in eleven scripts in one font. Each half, then each grapheme cluster, and then each word stood in a box of its own (`display: inline-block`), as code for an animation can do. When we saved a text with half a pair as UTF-8 (`TextEncoder`), both browsers wrote the three bytes of `�`
+6. Our own test, December 2026, in Chrome 159 and Firefox 162, on a Mac, with five fonts, and with words in eleven scripts in one font. Each half, then each grapheme cluster, and then each word stood in a box of its own (`display: inline-block`), as code for an animation can do. In Chinese, a comma or a full stop then started a line at 11 of 57 widths in Chrome, and at 12 in Firefox. When we saved a text with half a pair as UTF-8 (`TextEncoder`), both browsers wrote the three bytes of `�`
 7. "the string is not split by user-perceived characters (grapheme clusters) or unicode characters (code points), but by UTF-16 code units. This destroys surrogate pairs" - String.prototype.split(), MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/String/split](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
-8. "𞤆𞤵𞤤𞤢𞤪", the name that CLDR 49.1, a public collection of data about languages, has for the language `ff` - Fulani data in Adlam, CLDR [https://raw.githubusercontent.com/unicode-org/cldr/release-49-1/common/main/ff\_Adlm.xml](https://raw.githubusercontent.com/unicode-org/cldr/release-49-1/common/main/ff_Adlm.xml)
-9. Counted in two files of Unicode data, Version 18.0.0: 82 scripts were added from Version 6.1 to Version 18.0, and every character listed under one of them is above U+FFFF - Scripts [https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt](https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt) and DerivedAge [https://www.unicode.org/Public/18.0.0/ucd/DerivedAge.txt](https://www.unicode.org/Public/18.0.0/ucd/DerivedAge.txt). Version 6.1 was released on "2012 January 31" - Unicode 6.1.0 [https://www.unicode.org/versions/Unicode6.1.0/](https://www.unicode.org/versions/Unicode6.1.0/)
+8. Counted in two files of Unicode data, Version 18.0.0: 82 scripts were added from Version 6.1 to Version 18.0, and every character listed under one of them is above U+FFFF - Scripts [https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt](https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt) and DerivedAge [https://www.unicode.org/Public/18.0.0/ucd/DerivedAge.txt](https://www.unicode.org/Public/18.0.0/ucd/DerivedAge.txt). Version 6.1 was released on "2012 January 31" - Unicode 6.1.0 [https://www.unicode.org/versions/Unicode6.1.0/](https://www.unicode.org/versions/Unicode6.1.0/)
