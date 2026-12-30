@@ -76,16 +76,16 @@ The team takes these steps:
 
 1. **Write the order in the specification of the search.** The designer does this. Also say that a space divides the typed text, so that each part is searched by itself.
 2. **Build it where the search runs.** That is often the server, the computer that the search field sends the typed text to. The developer adds a segmenter there.
-3. **Put three titles in a test list,** the Tokyo title first, then the Kyoto title and รองเท้าผู้หญิง ("women's shoes"). The table below says what to copy into the search. Nobody has to read or type Japanese or Thai for this.
+3. **Put four titles in a test list, in this order:** the Tokyo title, the Kyoto title, the Tokyo title again, and รองเท้าผู้หญิง ("women's shoes"). The table below says what to copy into the search. Nobody has to read or type Japanese or Thai for this.
 4. **Ask somebody who reads each language** to type ten words from your product, and to say what is missing and what should not be there.
 
-This is the test of step 3:<sup>6</sup>
+This test shows whether the search finds whole words first. Only a reader can say whether it finds the right things:<sup>6</sup>
 
 | Search for this | What has to come up, and nothing else |
 | --- | --- |
-| 京都 | The Kyoto title first, then the Tokyo title |
-| 美術 | Both museum titles |
-| 京都　美術館, with a wide space | The Kyoto title first, then the Tokyo title |
+| 京都 | The Kyoto title first, then both Tokyo titles |
+| 美術 | All three museum titles |
+| 京都　美術館, with a wide space | The Kyoto title first, then both Tokyo titles |
 | รองเท้า ("shoes") | The Thai title |
 
 ### Common mistake
@@ -173,7 +173,7 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 3. "This annex describes guidelines for determining default segmentation boundaries between certain significant text elements: grapheme clusters ("user-perceived characters"), words, and sentences" - Unicode Standard Annex #29: Unicode Text Segmentation [https://unicode.org/reports/tr29/](https://unicode.org/reports/tr29/)
 4. "reliable detection of word boundaries in languages such as Thai, Lao, Chinese, or Japanese requires the use of dictionary lookup or other mechanisms, analogous to English hyphenation" - Unicode Standard Annex #29: Unicode Text Segmentation, section 2 Conformance [https://unicode.org/reports/tr29/#Conformance](https://unicode.org/reports/tr29/#Conformance)
 5. Our own test, December 2026, in Chrome 159 and Firefox 162, with `Intl.Segmenter` and `granularity: "word"`. รองเท้าผู้หญิง: Chrome gives รองเท้า, ผู้ and หญิง, and Firefox gives รอง, เท้า, ผู้ and หญิง. 赤い靴を買いました: six parts in both browsers, with one difference in where the last word is cut. With one word alone, Firefox gives `isWordLike: false` for รองเท้า, 京都 and くつ, and `true` for 靴. Chrome gives `true` for all four
-6. Our own test, December 2026, in Chrome 159 and Firefox 162, with `includes()` for the first way, and with `Intl.Segmenter` for the second. Both browsers divide the titles into 歴史, ある, 京都, の, 美術館 and 東京, 都, の, 美術館. The table of tests: our own code, which turns the text into NFKC, divides it at the spaces, and shows titles with the whole word first. It gave these results in both browsers. Without the division at the space, 京都　美術館 finds no title. The Kyoto title is longer, and comes later in the alphabetical order, so a search without a segmenter shows it second
+6. Our own test, December 2026, in Chrome 159 and Firefox 162, with `includes()` for the first way, and with `Intl.Segmenter` for the second. Both browsers divide the titles into 歴史, ある, 京都, の, 美術館 and 東京, 都, の, 美術館. The table of tests: our own code, which turns the text into NFKC, divides it at the spaces, and shows titles with the whole word first. It gave these results in both browsers. Without the division at the space, 京都　美術館 finds no title. Without a segmenter, the Kyoto title did not come first in any of the six orders that we tried: oldest or newest first, A to Z by code point or by Japanese rules, shortest first, and earliest match first
 7. "Fewer search omissions when using n-gram analysis" and "Less search noise when using morphological analysis". N-gram analysis compares short pieces of a text, and morphological analysis divides it into words with a dictionary - How to implement Japanese full-text search in Elasticsearch, Elastic [https://www.elastic.co/blog/how-to-implement-japanese-full-text-search-in-elasticsearch](https://www.elastic.co/blog/how-to-implement-japanese-full-text-search-in-elasticsearch)
 8. "if the locale of the text does not use whitespaces between words (which is the case for Japanese, Chinese, Thai, Lao, Khmer, Myanmar, etc.)", followed by a Japanese example - Intl.Segmenter, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter). The same general rules are its starting point: "Boundary determination is implementation-dependent, but general default algorithms are specified in Unicode Standard Annex #29" - ECMAScript Internationalization API Specification (ECMA-402), Abstract Operations for Segmenter Objects [https://tc39.es/ecma402/](https://tc39.es/ecma402/)
 9. "ICU provides dictionary support for word boundaries in Chinese, Japanese, Thai, Lao, Khmer and Burmese" - ICU User Guide: Boundary Analysis [https://unicode-org.github.io/icu/userguide/boundaryanalysis/](https://unicode-org.github.io/icu/userguide/boundaryanalysis/)

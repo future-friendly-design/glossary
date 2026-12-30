@@ -83,7 +83,7 @@ To test the field, copy each of these into it, and send the form once with the E
 | `100-0001` | `1000001` is saved |
 | `１００－０００` | The form says that a digit is missing |
 
-Then somebody types a postcode with a real Japanese input method, on a computer and on a phone.
+This shows whether the steps work for a Japanese postcode, and not for another country. Then somebody types one with a real Japanese input method, on a computer and on a phone.
 
 Wide digits are not the only other digits. Somebody in Egypt can type ٠١٢, somebody who writes Marathi, in the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, ०१२, and somebody who writes [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) ๐๑๒.<sup>15</sup> NFKC does not change these digits, and code that removes everything except 0 to 9 deletes them all.<sup>16</sup> So for a product in these languages, the developer turns them into ordinary digits in step 2 too. For web pages, libphonenumber does this for the digits used with Arabic and Persian, and not for ०१२ or ๐๑๒.<sup>14</sup> To test it, a developer writes one phone number that starts with 0 in each kind of digit, for you to copy. The same number has to be saved each time.
 
