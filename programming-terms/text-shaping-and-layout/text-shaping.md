@@ -94,7 +94,7 @@ Your team can find this before the video goes out:
 ### In practice
 
 * **In Hindi and Arabic, style whole words, and not parts of a word.** In our test, bold, a larger size, a border, and padding (space inside a box) on some of the letters broke a Hindi word in Chrome and in Firefox. In an Arabic word, each of the four took the letters apart in Firefox. In Chrome the letters kept their connected shapes, and padding left gaps between them.<sup>19</sup> The rules for web pages allow this at a border or at padding.<sup>20</sup> A full colour, a background colour and an underline changed no shape. A see-through colour can show dark spots where Arabic letters overlap.<sup>21</sup> In one Chinese and one Thai word that we tried, bold on a part of the word broke nothing.<sup>22</sup>
-* **A large first letter works in some scripts.** In English it is fine. In Hindi, make the whole first syllable large, and not one letter: in हिन्दी, that is हि.<sup>23</sup> The CSS for a first letter, `::first-letter`, did this in both browsers.<sup>24</sup> In Arabic, a large first letter is rare,<sup>25</sup> and Firefox took it off the word. Use a colour there, or nothing.
+* **A large first letter is an exception, in some scripts.** In English it is fine. In Hindi, make the whole first syllable large, and not one letter: in हिन्दी, that is हि.<sup>23</sup> The CSS for a first letter, `::first-letter`, did this in both browsers.<sup>24</sup> In Arabic, a large first letter is rare,<sup>25</sup> and Firefox took it off the word. Use a colour there, or nothing.
 * **Let an Arabic heading appear as a whole.** An animation that moves letters one by one can take a word apart too. The page on [surrogate pairs](../text-in-software/surrogate-pair.md) says which headings may appear in pieces, and how to test them.
 * **Set the language of the text.** The developer does this with a [language tag](../internationalization-and-localization/language-tag.md), a short code for the language. Browsers use it to choose glyphs.<sup>26</sup> For example, some [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters have one shape in Russian and another in Bulgarian,<sup>27</sup> if the font has both.
 
@@ -172,7 +172,7 @@ Your team can find this before the video goes out:
 * [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md): text with two directions in one line. Putting its parts in order is a separate job, so test it as well as the shaping
 * [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English, and of Devanagari too. So a script that runs this way can still need a lot of shaping
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew. Arabic text can start from the right and still be shown as separate letters
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. Other software works it out, so test it as well as the shapes
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. HarfBuzz, a widely used shaping engine, leaves it to other software, so test it as well as the shapes
 
 </details>
 

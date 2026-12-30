@@ -66,7 +66,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product is in Hindi. A tester who does not read Hindi reports a label: "This mark is in the wrong place." Nobody can tell that from the look alone. Hindi has other tall marks, which belong on the right, and in some words the mark for "i" stands in the middle. So compare first:
 
-1. The developer copies the stored text of the label, and puts it on a plain test page twice, each time in one piece. The first line has the font of the label. Another font can place the mark in another spot.<sup>15</sup> The second line has Noto Sans Devanagari, and is only there to look for a circle. The developer checks that each font has loaded.
+1. The developer copies the stored text of the label, and puts it on a plain test page twice, each time in one piece. The first line has the font of the label. Another font can place the mark in another spot.<sup>15</sup> The second line has Noto Sans Devanagari, and is only there to look for a circle. The developer checks that both fonts have loaded, and that the first line uses the same font file as the label. A font that is installed on the computer can stand in for a file. Step 2 on the page about GSUB says how to see that.
 2. The designer opens this page in Firefox. It reordered our test words correctly,<sup>16</sup> and it also shows when a font lacks the mark, which Chrome can hide.<sup>17</sup>
 3. The designer puts the label and the page side by side, in large type, and takes the first row of this table that fits.
 
@@ -74,8 +74,8 @@ Say your product is in Hindi. A tester who does not read Hindi reports a label: 
 | --- | --- | --- |
 | A circle of dots in the line in Noto Sans Devanagari | The stored text has no consonant before the mark<sup>18</sup> | See below |
 | A circle in the first line, and none in the Noto line. The label may have one or not | The font of the label has no shape for the mark<sup>17</sup> | The designer chooses another [font](../fonts/font.md), or the developer loads the whole file |
-| A circle only in the label | The label shows the word in pieces, and one piece starts with the mark.<sup>19</sup> It can be a style on one letter, or a heading that appears letter by letter | The developer keeps the word in one piece. The page on text shaping says which styles are safe |
-| No circle, but in the label a mark stands on the other side of its letter than in the first line | The software did not reorder. The stored text is not the cause, and another font does not help | Do not touch the text. In your own product, the developer first checks that the word is in one piece, and then repairs the software. In a tool that you bought, report it to its makers |
+| A circle only in the label | The label shows the word in pieces, and one piece starts with the mark.<sup>19</sup> It can be a style on one letter, or a heading that appears letter by letter | The developer keeps the word in one piece, or at least each mark with its consonant. The page on text shaping says which styles are safe |
+| No circle, but in the label a mark stands on the other side of its letter than in the first line | The software did not reorder. The stored text is not the cause, and the font is not either, because both lines have the same one | Do not touch the text. In your own product, the developer first checks that the word is in one piece, and then repairs the software. In a tool that you bought, report it to its makers |
 | No circle, and the label looks like the first line | The software is right. The text can still be wrong | Somebody who reads Hindi, such as your translator, says whether the word is right. If it is, nobody changes anything |
 
 Look for the circle in Noto Sans Devanagari, because some fonts have no circle. In our test with such a font, a mark that was typed first looked right.<sup>20</sup>
@@ -83,11 +83,11 @@ Look for the circle in Noto Sans Devanagari, because some fonts have no circle. 
 A circle in that line has two common causes:
 
 * **The text was cut.** Say a long message is divided into two, and the cut falls between क and its mark. The first part ends in a plain क, and the second part starts with the mark, on a circle. The developer changes the rule: cut between [grapheme clusters](../text-in-software/grapheme-cluster.md), roughly what a reader counts as one character. Then the mark stays with its consonant. If another company's service cuts the message, report it there.
-* **Somebody typed the mark first,** because it appears first. A person who reads the language types the word again: the consonant, and then the mark.
+* **Somebody typed the mark too early,** because it appears before its consonant. Then the stored text is wrong. A person who reads the language types the word again: first the consonant, or all the consonants that merge, and then the mark.
 
 ### Common mistake
 
-**Typing a word again to make it look right.** Say a tool does not reorder, and somebody moves the mark in the text until it looks right there. Now the stored text is wrong. In every tool that does reorder, the mark then appears on another consonant. The mistake is hard to notice. For example, सचिव ("secretary") becomes सिचव, with no circle and no error.<sup>21</sup> A search for सचिव does not find the wrong word. Repair the tool, and leave the text as it is.
+**Changing the text when the tool is wrong.** Say a tool does not reorder, and somebody moves the mark in the text until it looks right there. Now the stored text is wrong, and tools that do reorder show it. At the start of a word, the mark usually stands on a circle of dots. Inside a word, it usually goes to the letter before it, and that is hard to notice. For example, सचिव ("secretary") becomes सिचव, with no circle and no error.<sup>21</sup> A search for सचिव does not find the wrong word. Repair the tool, and leave the text as it is.
 
 ### In practice
 
@@ -122,7 +122,7 @@ A circle in that line has two common causes:
 
 <summary>To fix a mark on the wrong side: what do you change? (7)</summary>
 
-* [Character](../text-in-software/character.md): one unit of text, such as a letter. Leave the stored order as it is, because retyping breaks the word in tools that shape text
+* [Character](../text-in-software/character.md): one unit of text, such as a letter. When the tool is the cause, leave the stored order as it is, because moving a mark breaks the word in tools that shape text
 * [Design system](../../design-terms/design-system.md): write down who repairs what: the developer or the maker of a tool the software, and a reader of the language the text
 * [Font](../fonts/font.md): the file that holds the shapes. When the "i" in Devanagari is on the wrong side, another font will usually not move it, so look at the tool first
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. The instructions in a Devanagari font expect glyphs that software has already put in order
@@ -193,5 +193,5 @@ A circle in that line has two common causes:
 18. "Combining marks and signs that do not occur in conjunction with a valid base are considered invalid" and "a shaping engine implementation might treat an invalid mark as a separate cluster and display the stand-alone mark positioned on some default base glyph, such as a dotted circle" - Developing OpenType Fonts for Devanagari Script (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)
 19. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, in Noto Sans Devanagari and Noto Sans Tamil. The circle appeared when the vowel mark was the first character of a text or a word, and when bold, a larger size, padding or a border was given to the mark alone. A single Thai or Arabic vowel mark showed no circle in Noto Sans Thai and Noto Sans Arabic
 20. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with a copy of Noto Sans Devanagari without the dotted circle (U+25CC): किताब with the mark stored first looked like the correct word
-21. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: with the vowel mark stored before च, सचिव is shown as सिचव
+21. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: with the vowel mark stored before च, सचिव is shown as सिचव. In the same way, the mark went to the letter before it in राशि, अधिक and शक्ति. It stood on a circle at the start of किताब and क्षितिज, and when it was stored between the two consonants that merge in शक्ति
 22. "Do not break within certain combinations with Indic_Conjunct_Break (InCB)=Linker" - Unicode Standard Annex #29, Revision 49, rule GB9c [https://www.unicode.org/reports/tr29/tr29-49.html](https://www.unicode.org/reports/tr29/tr29-49.html). The list is in the Unicode data, where a script is covered if its vowel-cancelling mark is marked Linker: "094D ; InCB; Linker # Mn DEVANAGARI SIGN VIRAMA" but "0BCD ; InCB; Extend # Mn TAMIL SIGN VIRAMA" - DerivedCoreProperties, Version 18.0.0 [https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt](https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt)

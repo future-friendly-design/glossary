@@ -90,7 +90,7 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
 ### In practice
 
-* **Test a required ligature with a real word.** Set the letter spacing to zero, and type سلام in each tool and each font that you use. The designer compares it with the picture at the top. If ل and ا are two upright strokes that connect at the bottom, there are three usual causes. In a few modern fonts, the shape is drawn like this on purpose, or left out on purpose.<sup>24</sup> Another font lacks it by mistake. Or a line of CSS has switched it off. If they do not connect at all, the font or the tool does not join the letters. The page on GSUB shows how to find out which, and how to see that the word comes from the font file that your page loads. Somebody who reads the language says whether the word is right.
+* **Test a required ligature with a real word.** Set the letter spacing to zero, and type سلام in each tool and each font that you use. The designer compares it with the picture at the top. If ل and ا are two upright strokes that connect at the bottom, there are three usual causes. In a few modern fonts, the shape is drawn like this on purpose, or left out on purpose.<sup>24</sup> Another font lacks it by mistake. Or a line of CSS has switched it off. If they do not connect at all, the font or the tool does not join the letters. The page on GSUB shows how to find out which, and, if your page loads a font file, how to see that the word comes from it. Somebody who reads the language says whether the word is right.
 
 ***
 
