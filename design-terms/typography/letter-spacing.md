@@ -69,7 +69,7 @@ If we zoom out to look at a [design system](../design-system.md), letter spacing
 
 Say your small form labels look crowded, so a designer adds a little letter spacing to their text style. Later the font changes, so the designer looks at the labels again.
 
-Then the product adds Arabic, where the value has to be zero. That is a signal: letter spacing may need to live in the part of your [design tokens](../design-token.md) that changes with the active language, the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). In the code, most languages then keep the space that your brand chose, and the theme for Arabic overrides it with zero. In Figma, Arabic gets a text style of its own.
+Then the product adds Arabic, where the value has to be zero. That is a signal: letter spacing may need to live in the part of your [design tokens](../design-token.md) that changes with the active language, the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). In the code, English then keeps the space that your brand chose, and the theme for Arabic overrides it with zero. In Figma, each label style needs a second one for Arabic.
 
 ### Do and don't
 
@@ -144,7 +144,7 @@ Then the product adds Arabic, where the value has to be zero. That is a signal: 
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
 * [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size
 * [Text style](../design-systems/text-style.md): saves the letter spacing with the font, the size and the line height. In Figma, a percentage typed there follows the font size
-* [Theme](../theme.md): the styling decisions for one context, such as a language. In the code, the theme for Arabic can set the space to zero, and the other languages keep the value of the brand
+* [Theme](../theme.md): the styling decisions for one context, such as a language. In the code, the theme for Arabic can set the space to zero, and English can keep the value of the brand
 
 </details>
 

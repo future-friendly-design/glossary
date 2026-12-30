@@ -102,19 +102,19 @@ To try this in your own system, start here.
 
 #### When one setting does not suit every language
 
-When you learn that one [typography](../terms/typography.md) setting may not suit every language, that is also a signal. The decision may need to live in the part of your design tokens that changes with the active language. In Future Friendly UI, that part is called the language theme.
+When you learn that one [typography](../terms/typography.md) setting may not suit every language, that is a signal. The decision may need to live in the part of your design tokens that changes with the active language, the one that the product is showing. In Future Friendly UI, that part is called the language theme.
 
 It sits between the brand and the [text styles](design-systems/text-style.md). A language keeps the decisions of the brand, and overrides one only where it needs something else. For example, English, French, German and Dutch keep the typefaces of the brand, and Ukrainian overrides them with typefaces from the Noto family.
 
-Today, the language theme of Future Friendly UI holds typefaces and weights. [Letter spacing](typography/letter-spacing.md) and [line height](typography/line-height.md) are decisions of the brand there. When a language needs another value for one of them, that token has to move into the language theme first.
+Of the settings of a text style, the language theme of Future Friendly UI holds the typeface and the weight today. [Letter spacing](typography/letter-spacing.md) and [line height](typography/line-height.md) come from the brand there. When a language needs another value for one of them, that setting first gets a token in the language theme. For most languages, the token points to the value of the brand. For the language that needs something else, it holds a value of its own.
 
 Which tokens belong in it is different for each project, because it depends on the languages. To find yours:
 
 1. **List the settings of a text style:** typeface, weight, size, line height and letter spacing.
 2. **Try each setting in each language,** with real text, together with somebody who reads the language.
-3. **When a language needs another value, put that token in the language theme.** The other languages can keep the value of the brand.
+3. **When a language needs another value, give that setting a token in the language theme.** For the other languages, the token can point to the value of the brand.
 
-**In Figma, not every setting can switch.** A typeface or a weight can come from a variable, so it can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A variable does not help with letter spacing, because Figma reads its number as pixels.<sup>13</sup> So the theme switches these two in the code, and in Figma the language gets another text style. If your team has no tokens yet, another text style is the place for the decision too.
+**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the font size. Future Friendly UI saves line height and letter spacing as percentages. So in Figma, a language that needs another percentage needs another text style. In the code, the theme can switch both.
 
 ***
 
@@ -197,7 +197,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>Backlinks: 83 pages that link to Theme</summary>
+<summary>Backlinks: 82 pages that link to Theme</summary>
 
 **Design systems (15):** [Accessibility](design-systems/accessibility.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Mode](design-systems/mode.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md)
 
@@ -205,7 +205,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 **Language & linguistic terms (2):** [ISO 639](../language-terms/linguistics/iso-639.md) · [Language](../language-terms/linguistics/language.md)
 
-**Typography (11):** [Baseline](typography/baseline.md) · [Legibility](typography/legibility.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Measure](typography/measure.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Small caps](typography/small-caps.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
+**Typography (10):** [Baseline](typography/baseline.md) · [Legibility](typography/legibility.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Small caps](typography/small-caps.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
 
 **Design tokens (18):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Density](design-tokens/density.md) · [Design token](design-token.md) · [Emphasis](design-tokens/emphasis.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token value](design-tokens/token-value.md) · [White-label](design-tokens/white-label.md)
 
@@ -241,5 +241,5 @@ Which tokens belong in it is different for each project, because it depends on t
 9. "Theming, such as light mode, dark mode, and high contrast color modes" - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
 10. "A modifier MUST declare a contexts map of a string value to an array of token sources." - Design Tokens Resolver Module 2025.10 [https://www.designtokens.org/tr/2025.10/resolver/](https://www.designtokens.org/tr/2025.10/resolver/)
 11. "Different color themes, like light and dark modes" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-12. "Font style and weight (name only, e.g. regular, bold, black italic)", in the list of what a string variable can be applied to, and "the layer expresses the value based on the mode it's currently in" - Overview of variables, collections, and modes, Figma Learn (read 30 December 2026) [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+12. "Font family" and "Font style and weight (name only, e.g. regular, bold, black italic)", in the list of what a string variable can be applied to, "Font size", in the list for a number variable, and "the layer expresses the value based on the mode it's currently in" - Overview of variables, collections, and modes, Figma Learn (read 30 December 2026) [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
 13. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn (read 30 December 2026) [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)

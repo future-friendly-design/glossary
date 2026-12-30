@@ -58,7 +58,7 @@ Put a short label in a button with the same padding above and below. The label c
 
 The button also gets shorter when its height comes from its text, so choose the padding again. We tested a button that was 48 pixels tall, in ten fonts, in the same two browsers. With a trim on the label, it was 34.4 to 35.6 pixels tall. The numbers differ because the cap height can be different in each [typeface](../../programming-terms/fonts/typeface.md).<sup>11</sup> <sup>12</sup> So look again at the buttons with a trimmed label when the font changes.
 
-Then think about the languages you support. English and Vietnamese are both written in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md) above its letters, as in Tiếng Việt ("Vietnamese"). When the text box is trimmed to the capitals, those marks can stick out of the top, and they are more likely to overlap what is above.<sup>13</sup> So if a label will be translated, or shows a person's name, leave room for the marks, or do not trim. When a trim suits one language and not another, that is a signal: it may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. In Figma, a text style can hold the trim, so a language without the trim gets a text style of its own.
+Then think about the languages you support. English and Vietnamese are both written in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), but Vietnamese stacks [marks](../../language-terms/writing-systems-and-scripts/mark.md) above its letters, as in Tiếng Việt ("Vietnamese"). When the text box is trimmed to the capitals, those marks can stick out of the top, and they are more likely to overlap what is above.<sup>13</sup> So if a label will be translated, or shows a person's name, leave room for the marks, or do not trim. When a trim suits one language and not another, that is a signal: it may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. In Figma, a text style can hold the trim, so a language without it needs another text style. A theme does not help with a Vietnamese name on an English screen, so leave room there.
 
 ### Example
 
@@ -112,7 +112,7 @@ The top of the capitals and the baseline do not fit every script, but Chrome 159
 
 <details>
 
-<summary>To save the trim: is it the same for every language? (3)</summary>
+<summary>To save the trim: what else does it change, and for which languages? (3)</summary>
 
 * [Design token](../design-token.md): a named design decision that tools and code share. The same padding token usually leaves less space above and below the symbols on a trimmed label than on an untrimmed one
 * [Text style](../design-systems/text-style.md): a set of text settings saved under one name. In Figma it can hold the trim, so look at every component that uses the style

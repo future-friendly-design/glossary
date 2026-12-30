@@ -65,7 +65,7 @@ If we zoom out to look at a [design system](../design-system.md), small caps are
 
 Say your team chooses EB Garamond for its small caps, and uses them for every acronym. The full font file has them. The copy that Google Fonts sent to our test page in December 2026 did not, so the browsers made their own. The same happened with eight other fonts from Google Fonts, although their full files have small caps. With the full files, both browsers showed the real ones, so a developer can load those instead.<sup>20</sup> Nothing warns your team.
 
-Then think about the languages you support. Say that small caps show people which words are a heading or a category. In Arabic or Hindi, that signal is gone. Your team then has to show it in another way, such as with the size, the colour or the [weight](../../programming-terms/fonts/font-weight.md), and decide which one with somebody who reads the script. In Vietnamese or Russian, small caps can work, but only in a font that has them for every letter. If yours does not, use the other signal there too. So one setting does not work for every language, and the decision may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. In Figma, such a language gets a text style of its own.
+Then think about the languages you support. Say that small caps show people which words are a heading or a category. In Arabic or Hindi, that signal is gone. Your team then has to show it in another way, such as with the size, the colour or the [weight](../../programming-terms/fonts/font-weight.md), and decide which one with somebody who reads the script. In Vietnamese or Russian, small caps can work, but only in a font that has them for every letter. If yours does not, use the other signal there too. So one setting does not work for every language, and the decision may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. In Figma, such a language needs another text style.
 
 ### Examples
 
@@ -139,7 +139,7 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. In a script without capitals, a heavier weight can show what small caps show in English, if the font for that script has one
 * [Text style](../design-systems/text-style.md): saves the font, the size and the other settings of a text together. Give small caps a text style of their own, because they usually need more tracking than the text around them
-* [Theme](../theme.md): the styling decisions for one context, such as a language. A theme for Arabic can show a heading with a weight or a colour where English has small caps
+* [Theme](../theme.md): the styling decisions for one context, such as a language. A theme for Arabic can show a heading with a heavier weight where English has small caps
 * [Tracking](tracking.md): an even change to the space between characters. Give small caps more tracking than the text around them
 
 </details>

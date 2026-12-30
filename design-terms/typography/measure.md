@@ -10,7 +10,7 @@ depth: deep
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
 related: [line-height, typography]
 status: voice-passed
-updated: 2026-12-30
+updated: 2026-12-29
 contributors: [sam-gordashko]
 further_reading:
   - title: "Line length (Butterick's Practical Typography)"
@@ -51,7 +51,7 @@ Picture an article on a wide screen, with text that runs from one edge to the ot
 
 A new typeface can fit more characters in each line, even when the column stays the same width. We set the same English text in the same column twice, at the same font size. In Open Sans, a line held about 79 characters on average. In EB Garamond, it held about 92,<sup>16</sup> which is more than any number in the table above. Chrome 159 and Firefox 162 gave the same numbers (December 2026). So check the width again when the typeface changes.
 
-When you add a language in another script, look for the number of characters that suits it, and set a width of its own. That is a signal: the maximum width may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. When the measure changes, look at the line height next.
+When you add a language in another script, look for the number of characters that suits it, and set a width of its own. When the measure changes, look at the line height next.
 
 ### Example
 
@@ -89,14 +89,13 @@ Chinese, Japanese and Korean text is different, because its characters are usual
 
 <details>
 
-<summary>To choose a maximum width: how long can a line get before reading is hard? (6)</summary>
+<summary>To choose a maximum width: how long can a line get before reading is hard? (5)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): at its strictest level, the WCAG 2.2 standard says that readers can get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean
 * [Design system](../design-system.md): shares components across teams. Set a maximum width for text once, so that each team does not have to choose its own
 * [Design token](../design-token.md): a named design decision that tools and code share. Save the maximum width as a token, in a unit that grows with the text and not in pixels
 * [Line height](line-height.md): how much space each line takes up. Longer lines usually need more, so check the line height when the measure changes
 * [Readability](readability.md): how comfortably a reader moves through a block of text. In a long line, the start of the next line is harder to find
-* [Theme](../theme.md): the styling decisions for one context, such as a language. A line of Japanese holds at most about 40 characters, so its theme can hold another maximum width
 
 </details>
 
