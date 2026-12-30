@@ -182,7 +182,7 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 32 pages that link to Accessibility</summary>
+<summary>Backlinks: 33 pages that link to Accessibility</summary>
 
 **Design systems (9):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Mode](mode.md) · [Selection state](selection-state.md) · [Style](style.md) · [Validation state](validation-state.md)
 
@@ -192,7 +192,7 @@ To try this in your own system, start here.
 
 **Design tokens (7):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Density](../design-tokens/density.md) · [Elevation](../design-tokens/elevation.md) · [Emphasis](../design-tokens/emphasis.md) · [Spacing](../design-tokens/spacing.md)
 
-**Internationalization & localization terms (2):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+**Internationalization & localization terms (3):** [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 
 </details>
 

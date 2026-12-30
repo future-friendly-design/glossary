@@ -155,9 +155,9 @@ Using a region to stand in for a script. Chinese is written in two forms of its 
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Language tag</summary>
+<summary>Backlinks: 27 pages that link to Language tag</summary>
 
-**Internationalization & localization terms (2):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md)
+**Internationalization & localization terms (3):** [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Text expansion](text-expansion.md)
 
 **Writing systems & script terms (2):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
 
