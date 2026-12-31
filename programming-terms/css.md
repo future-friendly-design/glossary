@@ -77,16 +77,16 @@ The change can also stop on the way. The new CSS may not be published yet. A dev
 
 1. **Select the button.** Right-click it, and select Inspect. A panel opens, with one line of the HTML marked. If that line is only the label, point at the lines above it until the whole button is highlighted on the page, and select that line.<sup>9</sup> If the button disappears with its menu, ask a developer to look.<sup>10</sup>
 2. **Read the colour.** Open the tab Computed, and type `background-color` in its search field. You see the background colour that the browser uses,<sup>11</sup> such as `rgb(0, 0, 255)`, the `blue` of the example. Figma's colour picker can show RGB too.<sup>12</sup> If you see no colour, or `rgba(0, 0, 0, 0)`, you may have selected only the label.
-3. **Take a picture of the rules.** Open the tab Styles in Chrome, or Rules in Firefox, and type `background` in its search field. A name, such as `var(--brand-signature)`, or a colour, such as `#0000ff`, is only a hint, because a tool can replace names with values before publishing.<sup>13</sup>
+3. **Take a picture of the rules.** Open the tab Styles in Chrome, or Rules in Firefox, and type `background` in its search field. A name, such as `var(--brand-signature)`, or a colour, such as `#0000ff`, is only a hint: another rule may win, or a tool may have replaced a name with its value.<sup>13</sup>
 
 The designer sends the developer the colour, the picture and the name of the token, and asks three questions. Has the new value reached the CSS on the site? Which rule gives the button its colour? Does that rule use the token?
 
 **When the developer has repaired it,** the new blue can look right although somebody typed it. So try other colours on a test copy of the site:
 
 1. In the token file, the developer gives the token a colour that nobody can miss for each theme, such as pink for light and orange for dark, and rebuilds the test copy.
-2. The designer closes all private windows, and opens the test copy in a new one, so that the browser uses no old copy.<sup>14</sup> Look at the button and other parts with this blue, point at them, and press them. Do this in each theme, first with the setting of your computer, then with the site's own switch.
+2. The designer closes all private windows, and opens the test copy in a new one, so that the browser uses no old copy.<sup>14</sup> Look at the button and other parts with this blue, point at them, and press them. Do this in each theme, first with the setting of your computer, then with the site's own switch, if it has one.
 3. What stays blue does not get its colour from this token. Ask the developer about it, and about a part in the colour of the other theme.
-4. The developer enters the new blue in the token file for each theme, and publishes the site. The designer reads the colour again.
+4. The developer enters the new blue in the token file for each theme, and publishes the site. The designer again closes all private windows, opens the site in a new one, and reads the colour in each theme.
 
 This finds mistakes only where somebody looks, and never shows that there are none.
 
