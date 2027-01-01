@@ -67,7 +67,7 @@ To get from a number of characters to a width:
 
 1. **Choose a number of characters to aim for.** For English, aim for 73 on average, which is inside all the ranges in the table. For Korean, aim for 34: in our test in five [fonts](../../programming-terms/fonts/font.md), no line was then longer than 40.<sup>18</sup> For Chinese and Japanese, you do not have to count. Most characters are as wide as the text size, so `36rem` holds about 36 for text at `1rem`, and `45rem` does for text at `1.25rem`. That is under every maximum in the table. For Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), do not aim for a number, because software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol.<sup>19</sup> Start with your English maximum, and ask a reader, as above.
 2. **Set two paragraphs from your product** in Figma, in the typeface, weight and size of your paragraphs. Each needs at least five lines. Make the text layer 576 pixels wide.
-3. **Count.** Copy both paragraphs into Microsoft Word, without the last line of each. Select the word count at the bottom,<sup>20</sup> and take the number of characters that includes the spaces.<sup>21</sup> Divide it by the number of lines in Figma: 920 characters in 10 lines is 92.
+3. **Count.** Copy both paragraphs into Microsoft Word, without the last line of each. Select the word count at the bottom,<sup>20</sup> and take the number of characters that includes the spaces.<sup>21</sup> Divide it by the number of lines that you copied, counted in Figma: 920 characters in 10 lines is 92.
 4. **Work out the width.** Multiply the width by the number you want, and divide by the number you counted: 576 × 73 ÷ 92 is about 457. Set the text layer to that width, and count again. Stop when you are 1 character away or less.
 5. **Save the width as a token, in `rem`.** Divide the pixels by 16, whatever your text size, and round up to a whole number: 457 ÷ 16 is about 28.6, so the maximum is `29rem`. In Figma, type 464 pixels, which is 29 × 16. Rounding up can add 2 or 3 characters to a line. Here it adds 1.
 
@@ -81,7 +81,7 @@ To set it:
 | Do | Don't |
 | --- | --- |
 | Put the maximum width on the paragraph itself. In CSS, that is `max-width: 36rem` (576px). In Figma, it is "Add max width" on the text layer. [The steps](#in-your-tools-and-code) are above. | Put it on the card around the text. With 24px of space inside each edge, a card of `36rem` leaves `33rem` for the text, and a line gets shorter: in Open Sans, about 68 characters, not 73.<sup>27</sup> |
-| Give each size of paragraph text its own maximum. If text at `1rem` (16px) has `36rem`, text at `1.25rem` (20px) needs 1.25 times as much, `45rem`, to hold as many characters.<sup>27</sup> Round up to a whole `rem`. | Use `36rem` for both. In Open Sans, the larger text then has about 58 characters in a line, not 73.<sup>27</sup> |
+| Give each size of paragraph text its own maximum. If text at `1rem` (16px) has `36rem`, text at `1.25rem` (20px) needs 1.25 times as much, `45rem`, to hold about as many characters.<sup>27</sup> Round up to a whole `rem`. | Use `36rem` for both. In Open Sans, the larger text then has about 58 characters in a line, not 73.<sup>27</sup> |
 
 ### Common mistake
 
@@ -94,12 +94,12 @@ To set it:
 > Large text that’s as dependable as your morning coffee, balanced and readable.
 
 1. **Set the sentence on one line,** in your typeface and at the size of your paragraphs. In Figma, set the text layer to Auto width, so that the line does not break.<sup>33</sup>
-2. **Use the boldest [weight](../../programming-terms/fonts/font-weight.md) that your paragraphs use,** such as semi-bold. Bold text is usually wider, so the regular text fits too.
+2. **Use the boldest [weight](../../programming-terms/fonts/font-weight.md) that your paragraphs use,** such as semi-bold. Bold text is usually wider, so the regular text fits too. If you also use that weight in italic, measure both, and take the wider one.
 3. **Read the width of the text layer.** In Inter, semi-bold, at 16px, it is 614px.
 4. **Divide by 16, whatever your text size, and round up to a whole `rem`.** 614 ÷ 16 is about 38.4, so the maximum is `39rem`.
 5. **Save it as a token,** and do the same for each size of paragraph text. This one is `brand-calculated.line-length-max.body-md`. `brand-calculated` means that the value was worked out for one brand, and `body-md` is the medium size for paragraphs.
 
-This gives longer lines than the steps under "In your tools and code": about 80 characters of regular text on average, in our test in six fonts.<sup>34</sup> Choose it when you want fewer lines on the page. For shorter lines, follow [those steps](#in-your-tools-and-code), also for another script. [Readability](readability.md#future-friendly-approach-to-readability) shows how the maximum works together with the line height and the font size.
+This gives a wider maximum than [the steps](#in-your-tools-and-code) under "In your tools and code", for two reasons. The sentence has 78 characters, and for English those steps aim for 73. The sentence is also measured in the widest text that the paragraphs use. In Inter, it is 603px wide in regular, which gives `38rem`, and 614px in semi-bold, which gives `39rem`.<sup>34</sup> Future Friendly UI takes the widest result, so that bold words have room too. A line of regular text then holds about 80 characters on average, in our test in six fonts.<sup>35</sup> If you do not know yet how many characters you want in a line, aim for 73 and follow the steps. For another script, follow the steps too. [Readability](readability.md#future-friendly-approach-to-readability) shows how the maximum works together with the line height and the font size.
 
 If another way suits your team, use it.
 
@@ -227,4 +227,5 @@ If another way suits your team, use it.
 31. "In monospace (fixed-width) fonts, where all characters are the same width, 1ch equals one character" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
 32. "Represents the typical advance measure of CJK letters" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
 33. "Figma only creates a new line when you press Enter or Return", about text with resizing set to Auto width - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
-34. Our own test, January 2027. Six fonts from Google Fonts at 16px (Inter, Open Sans, DM Sans, EB Garamond, Roboto and Source Sans 3), and 29 paragraphs of this glossary in English, in Chrome 159 and Firefox 162 on a Mac. We set the sentence in semi-bold, rounded its width up to a whole `rem`, and put the paragraphs in that width in the regular weight. The averages were 78 to 82 characters, and the longest lines held 85 to 89. Another text gives different numbers
+34. Our own test, January 2027: the sentence in Inter at 16px, in Chrome 159 and Firefox 162 on a Mac. It was 603 pixels wide in regular, 611 in regular italic and 614 in semi-bold
+35. Our own test, January 2027. Six fonts from Google Fonts at 16px (Inter, Open Sans, DM Sans, EB Garamond, Roboto and Source Sans 3), and 29 paragraphs of this glossary in English, in Chrome 159 and Firefox 162 on a Mac. We set the sentence in semi-bold, rounded its width up to a whole `rem`, and put the paragraphs in that width in the regular weight. The averages were 78 to 82 characters, and the longest lines held 85 to 89. Another text gives different numbers
