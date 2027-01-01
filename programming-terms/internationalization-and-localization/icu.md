@@ -101,7 +101,7 @@ If a form is missing, ICU uses `other`, and no error appears. In our test, an Ar
 
 ### Common mistake
 
-**Asking in the code whether the number is 1.** Many products have a rule such as this: if the number is 1, show `hour`, and otherwise show `hours`. It is right in English. In French, 0 takes the same form as 1: "0 heure", and not "0 heures".<sup>18</sup> In Arabic, the rule finds two of the six forms. The number belongs in the message, where the translator can write each form. For the same reason, write the form `one` there, and not `=1`. The form `one` is for 0, 1 and 1.5 in French, and `=1` is only for 1.<sup>19</sup> Use the equals sign only for a sentence that is different, as for the empty cart.
+**Asking in the code whether the number is 1.** Many products have a rule such as this: if the number is 1, show "hour", and otherwise show "hours". It is right in English. In French, 0 takes the same form as 1: "0 heure", and not "0 heures".<sup>18</sup> In Arabic, the rule finds two of the six forms. The number belongs in the message, where the translator can write each form. For the same reason, write the form `one` there, and not `=1`. The form `one` is for 0, 1 and 1.5 in French, and `=1` is only for 1.<sup>19</sup> Use the equals sign only for a sentence that is different, as for the empty cart.
 
 ***
 

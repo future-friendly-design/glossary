@@ -47,7 +47,7 @@ tags:
 
 Case mapping is the process software uses to change text from one letter case to another, such as from lowercase to uppercase.<sup>1</sup>
 
-For example, a button has the word `save`, and people see `SAVE`. Nobody typed the capitals. The software shows another [character](../text-in-software/character.md) in the place of each letter: `S` is not a different look of `s`, but a character of its own.
+For example, a button has the word "save", and people see SAVE. Nobody typed the capitals. The software shows another [character](../text-in-software/character.md) in the place of each letter: "S" is not a different look of "s", but a character of its own.
 
 Letter case is the pairing of two forms of the same letter, a capital one and a small one, such as A and a.<sup>2</sup> Only some [scripts](../../language-terms/writing-systems-and-scripts/script.md), sets of symbols used to write one or more languages, have it. [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) do, and so do Cherokee<sup>3</sup> and Adlam.<sup>4</sup> Many have no case at all, among them [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md) and [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md).<sup>5</sup>
 
@@ -55,15 +55,15 @@ Which capital is right can depend on the [language](../../language-terms/linguis
 
 | Text | In capitals | What changed |
 | --- | --- | --- |
-| Turkish `istanbul` | `İSTANBUL` | Turkish has an i with a dot and an ı without one, and each keeps its own capital.<sup>7</sup> Azerbaijani does the same.<sup>8</sup> By English rules it is `ISTANBUL`, with the capital of the other letter |
-| German `straße` | `STRASSE` | One letter became two, so the word is longer. The official German rules allow STRASSE and also STRAẞE, with a capital ẞ.<sup>9</sup> The browsers write SS |
-| Greek `άσπρος` ("white") | `ΑΣΠΡΟΣ` | A vowel usually loses its accent.<sup>10</sup> By English rules it is `ΆΣΠΡΟΣ`, with the accent |
+| Turkish "istanbul" | İSTANBUL | Turkish has an i with a dot and an ı without one, and each keeps its own capital.<sup>7</sup> Azerbaijani does the same.<sup>8</sup> By English rules it is ISTANBUL, with the capital of the other letter |
+| German "straße" | STRASSE | One letter became two, so the word is longer. The official German rules allow STRASSE and also STRAẞE, with a capital ẞ.<sup>9</sup> The browsers write SS |
+| Greek άσπρος ("white") | ΑΣΠΡΟΣ | A vowel usually loses its accent.<sup>10</sup> By English rules it is ΆΣΠΡΟΣ, with the accent |
 | Georgian ადამიანი ("person") | ᲐᲓᲐᲛᲘᲐᲜᲘ | [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) has a second set of letters, Mtavruli, for headlines and emphasis.<sup>11</sup> [Unicode](../text-in-software/unicode.md), the shared list of characters, treats them as capitals |
-| Hindi `नमस्ते` ("hello") | `नमस्ते` | Nothing. Devanagari has no case |
+| Hindi नमस्ते ("hello") | नमस्ते | Nothing. Devanagari has no case |
 
-For Turkish and Greek, the browser needs to know the language of the text. It learns that from the [language tag](language-tag.md), a short code such as `tr` that a developer writes beside the text.<sup>12</sup> So capitals follow the text. A sorted list is different: it follows the person who reads it, by their [locale](locale.md). The Turkish city `istanbul` on an English page still needs Turkish capitals. In our test, German and Georgian came out the same without a tag.
+For Turkish and Greek, the browser needs to know the language of the text. It learns that from the [language tag](language-tag.md), a short code such as `tr` that a developer writes beside the text.<sup>12</sup> So capitals follow the text. A sorted list is different: it follows the person who reads it, by their [locale](locale.md). The Turkish city "istanbul" on an English page still needs Turkish capitals. In our test, German and Georgian came out the same without a tag.
 
-Dutch has a rule for a capital on the first letter only: `ijsland` ("Iceland") becomes `IJsland`, with two capitals, and needs its tag too.<sup>13</sup>
+Dutch has a rule for a capital on the first letter only: "ijsland" ("Iceland") becomes "IJsland", with two capitals, and needs its tag too.<sup>13</sup>
 
 On the web, the setting is `text-transform`, in [CSS](../css.md), the code that styles web pages. In Figma, a design tool, it is called Letter case.<sup>14</sup> Both change what people see, and the text stays as it was typed.<sup>15</sup>
 
@@ -80,7 +80,7 @@ Say your buttons are in capitals, and the product adds Turkish, Greek, German, G
 | Azerbaijani, Greek, Turkish | Yes, with the language tag | The developer checks that each text has its tag, such as `lang="tr"` |
 | German | Yes, for words that your team writes | The designer leaves room for the longer word ([text expansion](text-expansion.md)). If your translator prefers ẞ, the writer types the whole word, STRAẞE |
 | Georgian | Not on a button. For a heading, ask your translator | Mtavruli is used only sometimes, for titles and emphasis.<sup>17</sup> The developer turns the setting off, as below |
-| Arabic, Chinese, Hindi, Japanese, Korean | They change only letters that have a capital form, as in `iPhone` | A label that stood out by its capitals does not stand out here. The designer chooses something else, and that is a signal that your tokens may need a language theme. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take the place of capitals. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
+| Arabic, Chinese, Hindi, Japanese, Korean | They change only letters that have a capital form, as in iPhone | A label that stood out by its capitals does not stand out here. The designer chooses something else, and that is a signal that your tokens may need a language theme. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take the place of capitals. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
 
 Is your language not here? Ask somebody who reads it, and add a row.
 
@@ -93,9 +93,9 @@ The team then takes these steps:
    * In Figma, a text style holds the letter case, so the designer makes a second style without capitals.
    * In the code, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian.
    * A name inside a label in capitals, as in "Message to Weiß", needs an element of its own, with `text-transform: none`.
-3. **Test the style.** The developer puts these words into it, each with its tag: `istanbul` (`tr`), `άσπρος` (`el`), `straße` (`de`), ადამიანი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
-   * `İSTANBUL` has a dot on the first letter, and `ΑΣΠΡΟΣ` has no accent.
-   * `STRASSE` fits into the button.
+3. **Test the style.** The developer puts these words into it, each with its tag: "istanbul" (`tr`), άσπρος (`el`), "straße" (`de`), ადამიანი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
+   * İSTANBUL has a dot on the first letter, and ΑΣΠΡΟΣ has no accent.
+   * STRASSE fits into the button.
    * The Georgian word, the Hindi word and the name in "Message to Weiß" look as they were typed.
 
    The developer finds the cause of a difference, often a missing tag.
@@ -110,7 +110,7 @@ Only a reader can say whether capitals suit the text.
 
 ### Common mistake
 
-**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>20</sup> `STRASSE` comes back as `strasse`, and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>21</sup> Keep the text the way the person typed it, and let the style change only what people see.
+**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>20</sup> STRASSE comes back as "strasse", and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>21</sup> Keep the text the way the person typed it, and let the style change only what people see.
 
 ***
 
@@ -128,13 +128,13 @@ Only a reader can say whether capitals suit the text.
 
 <summary>To set text in capitals: what can go wrong with the words? (8)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. A capital is a different character and not another look of the same one, and German `ß` becomes two, so a label can get longer
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. A capital is a different character and not another look of the same one, and German ß becomes two, so a label can get longer
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Greek vowels usually lose it in capitals, and software cannot put it back later, so keep the original text
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The capital of `i` is `İ` in Turkish and `I` in English, so one rule for capitals cannot serve both
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The capital of "i" is İ in Turkish and "I" in English, so one rule for capitals cannot serve both
 * [Language tag](language-tag.md): a short code that says which language a text is in. Without `tr` on it, a Turkish word gets English capitals, so each text in another language needs its own tag, and not only the page
 * [Locale](locale.md): a code for a language, and often a place. A reader's locale can be English while a city on the page has a Turkish name, so choose the capitals by the language of the text
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Only some have capitals, so check this for each one you support
-* [Text expansion](text-expansion.md): the growth of translated text. Capitals can add to it, because German `ß` becomes `SS`, so test the longest label in capitals
+* [Text expansion](text-expansion.md): the growth of translated text. Capitals can add to it, because German ß becomes SS, so test the longest label in capitals
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. It also lists the capital of each character that has one, but some languages need rules of their own
 
 </details>
@@ -163,8 +163,8 @@ Only a reader can say whether capitals suit the text.
 * [Fallback font](../fonts/fallback-font.md): the font software uses when yours has no shape for a character. Capitals that appear can come from it, so check which font they come from before you choose one
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. When capitals look like another font or turn into boxes, the font may have no glyphs for them
 * [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. Sentences do not start with a capital. Chrome 159 and Firefox 162 put Mtavruli letters under an uppercase setting, and older browsers may not, so decide whether you want that on a button
-* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. `Σ` becomes `ς` at the end of a word and `σ` in other places, so going back to small letters needs the whole word
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write languages all over the world. The same letter `i` has another capital in Turkish than in English, so the script alone does not give the rule
+* [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. Σ becomes ς at the end of a word and σ in other places, so going back to small letters needs the whole word
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write languages all over the world. The same letter "i" has another capital in Turkish than in English, so the script alone does not give the rule
 * [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md): the rules one language has for using a script. It decides which words take a capital. German gives one to every noun, so do not let one style decide for every language
 
 </details>
@@ -176,7 +176,7 @@ Only a reader can say whether capitals suit the text.
 * [Casing](../../design-terms/design-tokens/casing.md): how names in files and code use capitals, as in `backgroundColor`. That is a rule for your team, and not for the words that people read
 * [Component](../../design-terms/component.md): a reusable piece of an interface. If it shows the names of people, say in its specification that they are never in capitals, also when the text around them is
 * [CSS](../css.md): the code that styles web pages. Its uppercase setting follows the rules of a language only when the page says which language the text is in
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Before you release its styles for capitals, ask a developer to try `istanbul`, marked as Turkish in the code. The result should be `İSTANBUL`
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Before you release its styles for capitals, ask a developer to try "istanbul", marked as Turkish in the code. The result should be İSTANBUL
 * [Design token](../../design-terms/design-token.md): a design decision saved under a name. If yours includes capitals, decide what it does in a script that has none
 * [Style](../../design-terms/design-systems/style.md): a set of properties saved under one name in Figma. The setting for capitals is in the type settings, and not beside the size and the weight, so it is easy to miss. It changes which characters are shown
 * [Text style](../../design-terms/design-systems/text-style.md): saves the settings for a kind of text together. When capitals are one of them, everybody who uses the style gets that setting in every language, even where it changes nothing
@@ -213,14 +213,14 @@ Only a reader can say whether capitals suit the text.
 3. "Starting with Version 8.0, the Unicode Standard includes a set of lowercase Cherokee syllables to accommodate the need to represent casing distinctions in Cherokee text" - The Unicode Standard, Version 18.0, Chapter 20, section 20.1 Cherokee [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-20/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-20/)
 4. "Adlam is a casing script with right-to-left directionality" - The Unicode Standard, Version 18.0, Chapter 19, section 19.9 Adlam [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-19/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-19/)
 5. No character assigned to the Arabic, Devanagari, Hangul, or Han script has an uppercase, lowercase, or titlecase mapping in the Unicode Character Database, checked by script against the 18.0 data files - UnicodeData.txt, Unicode Character Database 18.0 [https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt](https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt)
-6. Our test, December 2026, in Chrome 159 and Firefox 162 on a Mac: each word with `text-transform: uppercase`, with its language tag and on an English page without one. Both browsers gave the same results. The label "Message to Weiß" became `MESSAGE TO WEISS`, and `MESSAGE TO Weiß` with an element of its own for the name
+6. Our test, December 2026, in Chrome 159 and Firefox 162 on a Mac: each word with `text-transform: uppercase`, with its language tag and on an English page without one. Both browsers gave the same results. The label "Message to Weiß" became MESSAGE TO WEISS, and "MESSAGE TO Weiß" with an element of its own for the name
 7. "The principal example of a case mapping that depends on the locale is Turkish, where U+0131 “ı” LATIN SMALL LETTER DOTLESS I maps to U+0049 “I” LATIN CAPITAL LETTER I and U+0069 “i” LATIN SMALL LETTER I maps to U+0130 “İ” LATIN CAPITAL LETTER I WITH DOT ABOVE" - The Unicode Standard, Version 18.0, Chapter 5, section 5.18.2 Complications for Case Mapping [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
 8. "I and i-dotless; I-dot and i are case pairs in Turkish and Azeri" - SpecialCasing.txt, Unicode Character Database 18.0 [https://www.unicode.org/Public/18.0.0/ucd/SpecialCasing.txt](https://www.unicode.org/Public/18.0.0/ucd/SpecialCasing.txt)
 9. In German: beside the capital ẞ, "auch die Schreibung SS möglich: Straße – STRAẞE – STRASSE" - Amtliches Regelwerk der deutschen Rechtschreibung, 2024, § 25 E3, Rat für deutsche Rechtschreibung [https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf](https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf)
 10. "In Greek (el), vowels lose their accent when the whole word is in uppercase (ά/Α), except for the disjunctive eta (ή/Ή)" - MDN Web Docs, text-transform [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform)
 11. "For most of modern Mkhedruli writing, Mtavruli has been used as an emphatic or headline style. In Version 11.0 of the Unicode Standard, that usage was broadened to define formal case pair mappings between these forms, with Mkhedruli serving as lowercase and Mtavruli serving as uppercase" - The Unicode Standard, Version 18.0, Chapter 7, section 7.7 Georgian [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
 12. "If (and only if) the content language of the element is, according to the rules of the document language, known, then any appropriate language-specific rules must be applied as well" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, section 2.1.1 Mapping Rules [https://www.w3.org/TR/css-text-3/#text-transform-property](https://www.w3.org/TR/css-text-3/#text-transform-property)
-13. "In Dutch (nl), the ij digraph becomes IJ, even with text-transform: capitalize, which only puts the first letter of a word in uppercase" - MDN Web Docs, text-transform [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform). In our test, December 2026, Chrome 159 and Firefox 162 gave `Ijsland` without the tag
+13. "In Dutch (nl), the ij digraph becomes IJ, even with text-transform: capitalize, which only puts the first letter of a word in uppercase" - MDN Web Docs, text-transform [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform). In our test, December 2026, Chrome 159 and Firefox 162 gave "Ijsland" without the tag
 14. "Letter case allows you to change the case of selected text", and "this is a non-destructive action" - Explore text properties, Figma Learn, read 30 December 2026 [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties). The page does not say which language's rules Figma follows, and we did not test it
 15. "It has no effect on the underlying content" - CSS Text Module Level 3, W3C Candidate Recommendation Draft, section 2.1 [https://www.w3.org/TR/css-text-3/#text-transform-property](https://www.w3.org/TR/css-text-3/#text-transform-property)
 16. "Case mapping, at first, appears simple. However there are variations that need to be considered when treating the full range of Unicode in diverse languages" - Internationalization Glossary, W3C Group Note [https://www.w3.org/TR/i18n-glossary/#def\_case\_mapping](https://www.w3.org/TR/i18n-glossary/#def_case_mapping)

@@ -45,7 +45,7 @@ tags:
 
 A language tag is a short code that labels a piece of text or other content with the language it is in.<sup>1</sup>
 
-For example, `fr` says that a text is in French. Software cannot be sure of that by itself: `chat` is a conversation in English and a cat in French. So on a web page, a developer writes the tag into the code, in the `lang` attribute: `<p lang="fr">`. The tag counts for all the text inside, until a part has a tag of its own.<sup>2</sup>
+For example, `fr` says that a text is in French. Software cannot be sure of that by itself: "chat" is a conversation in English and a cat in French. So on a web page, a developer writes the tag into the code, in the `lang` attribute: `<p lang="fr">`. The tag counts for all the text inside, until a part has a tag of its own.<sup>2</sup>
 
 Software reads the tag, and changes what it does with the text:
 

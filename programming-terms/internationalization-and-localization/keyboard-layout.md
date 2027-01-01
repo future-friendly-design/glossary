@@ -40,13 +40,13 @@ For example, here are the same keys under two layouts:
 
 <figure><img src="../../.gitbook/assets/keyboard-us-french.png" alt="The left part of two keyboards. On the United States layout, Z is the first key of the bottom row. On the French layout, called AZERTY, Z is the second key of the top row, and W is the first key of the bottom row."><figcaption><p>A drawing. The blue key gives Z. On the French layout, W stands in the old place of Z, with the dashed line.</p></figcaption></figure>
 
-The layout is a setting in the software. The keys stay where they are, and the layout changes what they give.<sup>2</sup> So the print on a key can be wrong.<sup>3</sup> For example, the key with `2` on a keyboard from the United States gives `é` with the French layout, and `2` only together with Shift.<sup>4</sup>
+The layout is a setting in the software. The keys stay where they are, and the layout changes what they give.<sup>2</sup> So the print on a key can be wrong.<sup>3</sup> For example, the key with 2 on a keyboard from the United States gives é with the French layout, and 2 only together with Shift.<sup>4</sup>
 
-On a phone, the keyboard on the screen has a layout too. People hold a key down to get more [characters](../text-in-software/character.md), such as a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>5</sup> Some physical keyboards have a key for the accent alone. It types nothing until the next key: `^` and then `e` give `ê`.<sup>6</sup>
+On a phone, the keyboard on the screen has a layout too. People hold a key down to get more [characters](../text-in-software/character.md), such as a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>5</sup> Some physical keyboards have a key for the accent alone. It types nothing until the next key: ^ and then "e" give ê.<sup>6</sup>
 
 One [language](../../language-terms/linguistics/language.md) can have several layouts.<sup>7</sup> So the language does not tell you where a person's keys are.
 
-**A keyboard layout is easy to mix up with an [input method editor (IME)](input-method-editor.md).** A layout is a fixed rule: with the French layout, one key gives `é`, every time. An IME makes the text from several keys, and often asks the person to choose: `shi` gives し, and then 詩 or 市.
+**A keyboard layout is easy to mix up with an [input method editor (IME)](input-method-editor.md).** A layout is a fixed rule: with the French layout, one key gives é, every time. An IME makes the text from several keys, and often asks the person to choose: "shi" gives し, and then 詩 or 市.
 
 **Many languages have no good layout.** For most of the world's languages, support for typing is missing, or it does not give people what they need.<sup>8</sup> After a [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages, gets into [Unicode](../text-in-software/unicode.md), the shared list of characters, it often takes many years until people can type it.<sup>9</sup> [CLDR](cldr.md), a shared collection of data about languages, has a format in which a community can describe its layout.<sup>10</sup>
 
@@ -58,9 +58,9 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your team builds a drawing tool on keyboards from the United States, and Ctrl+Z is undo. The code can ask for the character that the key gives (`key`), or for the place of the key (`code`).<sup>12</sup> The developer chose the place. Then a colleague in France presses Ctrl and Z, and nothing is undone, because the code waits for the key in the bottom row. In December 2026, somebody with a French layout pressed Ctrl+Z in a program, and it changed the background picture of their screen.<sup>13</sup>
 
-Asking only for the character has a problem too: with an Arabic, Greek or Russian layout, no key gives a `z`:<sup>14</sup>
+Asking only for the character has a problem too: with an Arabic, Greek or Russian layout, no key gives a "z":<sup>14</sup>
 
-| What the code asks for | French or German, the key that gives `z` | Russian, the key that gives `я`, in the place of Z |
+| What the code asks for | French or German, the key that gives "z" | Russian, the key that gives я, in the place of Z |
 | --- | --- | --- |
 | The place | Nothing | Undo |
 | The character | Undo | Nothing |
@@ -69,24 +69,24 @@ Asking only for the character has a problem too: with an Arabic, Greek or Russia
 The team takes these steps:
 
 1. **The designer lists the shortcuts, with what each one stands for.** Undo and save are characters, because people know them by the letter: Ctrl+Z, Ctrl+S. A shortcut that depends on where the fingers rest is a place. Many games use W, A, S and D to move. On a French keyboard, the same places have Z, Q, S and D.<sup>15</sup>
-2. **Choose keys that people have.** `[`, `/` and `\` are easy on a United States keyboard, and other layouts may not have a key for them.<sup>16</sup> So for a command such as Ctrl+`[`, the designer chooses a letter that nothing else uses, not even the browser.
-3. **Build it.** The designer gives the developer this rule: "For a shortcut with a letter, compare the letter that the key gives (`key`), and ignore capitals. When the key gives a character of another script, such as я, compare the place (`code`). For a shortcut that is a place, compare only the place." TanStack Hotkeys, an open-source library, has such a rule, and [explains it](https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts).<sup>17</sup> On some layouts, a key in the place of a letter gives something else, such as `;` in Greek or `'` in Sinhala. There, the shortcut does nothing.
-4. **Show the key in the menu.** For a letter, show that letter, such as Ctrl+Z. A sign such as `\` needs other keys on other layouts, so show those. VS Code, a program for writing code, shows the keys of each layout: Cmd+\ becomes Ctrl+Shift+Alt+Cmd+7 for German.<sup>18</sup>
+2. **Choose keys that people have.** The square bracket (\[), the slash (/) and the backslash (\\) are easy on a United States keyboard, and other layouts may not have a key for them.<sup>16</sup> So for a command such as Ctrl+\[, the designer chooses a letter that nothing else uses, not even the browser.
+3. **Build it.** The designer gives the developer this rule: "For a shortcut with a letter, compare the letter that the key gives (`key`), and ignore capitals. When the key gives a character of another script, such as я, compare the place (`code`). For a shortcut that is a place, compare only the place." TanStack Hotkeys, an open-source library, has such a rule, and [explains it](https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts).<sup>17</sup> On some layouts, a key in the place of a letter gives something else, such as the question mark (;) in Greek or an apostrophe (') in Sinhala. There, the shortcut does nothing.
+4. **Show the key in the menu.** For a letter, show that letter, such as Ctrl+Z. A sign such as the backslash (\\) needs other keys on other layouts, so show those. VS Code, a program for writing code, shows the keys of each layout: Cmd+\ becomes Ctrl+Shift+Alt+Cmd+7 for German.<sup>18</sup>
 5. **Give every shortcut a second way,** such as a button or a menu, and let people change it. For a shortcut that is one character alone, such as N, the accessibility standard WCAG 2.2 has a requirement at Level A. One of these has to be true: people can turn the shortcut off, people can add a key such as Ctrl to it, or it works only while people are using that part of the page.<sup>19</sup>
 6. **Test it.** Somebody adds the French, German and Russian layouts to a computer. On a Mac, this is in System Settings, Keyboard, Text Input, Edit. "Show Keyboard Viewer" in the Input menu then shows what each key gives.<sup>20</sup> After a change in the drawing, press Ctrl, or Cmd on a Mac, with these keys:
-   * French, the key that gives `z`: undo.
-   * Russian, the key that gives `я`: undo.
-   * German, the key that gives `y`, in the place of Z: no undo.
+   * French, the key that gives "z": undo.
+   * Russian, the key that gives я: undo.
+   * German, the key that gives "y", in the place of Z: no undo.
 
    The developer finds the cause of a difference. Often the code does not follow the rule in step 3.
 
-   Test on Windows too. With Cmd, the Russian layout of a Mac gives `z`, so a mistake can stay hidden.<sup>21</sup> We ran these cases in Chrome 159 and Firefox 162 with key presses sent by code, and not with a real layout.
+   Test on Windows too. With Cmd, the Russian layout of a Mac gives "z", so a mistake can stay hidden.<sup>21</sup> We ran these cases in Chrome 159 and Firefox 162 with key presses sent by code, and not with a real layout.
 
 When you add a language, ask the people who write it how they type today, and which layout they use. Test every text field in that way. The page on [endangered languages](../../language-terms/linguistics/endangered-language.md) lists what else a language needs, such as a [font](../fonts/font.md).
 
 ### Common mistake
 
-**Naming a key by its place.** "Press the key next to 1" means `2` in the United States and `é` on a French layout. The writer names the character, "press Z", and never the place. For a shortcut that stands for a place, the writer shows a picture of the keyboard with the place marked.
+**Naming a key by its place.** "Press the key next to 1" means 2 in the United States and é on a French layout. The writer names the character, "press Z", and never the place. For a shortcut that stands for a place, the writer shows a picture of the keyboard with the place marked.
 
 ***
 
@@ -100,7 +100,7 @@ When you add a language, ask the people who write it how they type today, and wh
 
 <summary>To choose a shortcut or test a field: what does each key do? (5)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores. The key marked `2` in the United States gives `é` on a French layout, so a shortcut on `2` needs Shift there
+* [Character](../text-in-software/character.md): the basic unit of text that software stores. The key marked 2 in the United States gives é on a French layout, so a shortcut on 2 needs Shift there
 * [Component](../../design-terms/component.md): a reusable piece of an interface. Write beside each shortcut in its specification whether it is a character or a place, because the developer cannot see that in the design
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Choose the rule for shortcuts there once, so that undo works in the same way in every product
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Some layouts have a key that types no finished character until the next key, so a field should not show an error at that key
@@ -143,7 +143,7 @@ When you add a language, ask the people who write it how they type today, and wh
 1. Key map: "The basic mapping between hardware or on-screen positions and the output characters for each set of modifier combinations associated with a particular layout" - Unicode Technical Standard #35, version 49, Part 7: Keyboards, Definitions [https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html)
 2. "While the arrangement of keys on a keyboard may be fixed, the mapping of those keys may vary" - Unicode Technical Standard #35, version 49, Part 7: Keyboards, Definitions [https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html)
 3. "the visual appearance of the key has no bearing on its digital representation, and in many configurations may be completely inaccurate" - UI Events, W3C Working Draft, section 4.1.1 Key Legends [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
-4. Table "Handling the "2" Key (with and without Shift pressed) on various keyboard layouts", whose rows give `2` for US, and `é` and `2` for French - UI Events, W3C Working Draft, section 4.2.3 code Examples [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
+4. Table "Handling the "2" Key (with and without Shift pressed) on various keyboard layouts", whose rows give 2 for US, and é and 2 for French - UI Events, W3C Working Draft, section 4.2.3 code Examples [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/)
 5. Long-press key: "Secondary keys typically provide access to variants of the top level key, such as accented variants" - Unicode Technical Standard #35, version 49, Part 7: Keyboards, Definitions [https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html)
 6. "in many Latin keyboards hitting the ^ dead-key followed by the e key produces ê" - Unicode Technical Standard #35, version 49, Part 7: Keyboards, Definitions [https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html)
 7. "The layout attribute describes the layout pattern, such as QWERTY, DVORAK, INSCRIPT, etc. typically used to distinguish various layouts for the same language" - Unicode Technical Standard #35, version 49, Part 7: Keyboards, Element: info [https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-keyboards.html)
@@ -156,8 +156,8 @@ When you add a language, ask the people who write it how they type today, and wh
 14. "the v key on a US layout and the ر key on an Arabic layout will generate different events even though they are the same physical key" - UI Events, W3C Working Draft, section 4.3.1 Modifier keys [https://www.w3.org/TR/uievents/](https://www.w3.org/TR/uievents/). Our test, December 2026, in Chrome 159 and Firefox 162: code sent these keys with Ctrl to a page with each of the three kinds of code
 15. "Use the WASD (ZQSD on AZERTY) keys to move and steer" - KeyboardEvent: code property, MDN [https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code)
 16. "Figma’s default keyboard shortcuts are based on the layout of a US QWERTY keyboard. Some of the keys in these shortcuts aren’t available in other languages or layouts" - Select keyboard layout, Figma Learn, read 30 December 2026 [https://help.figma.com/hc/en-us/articles/5665442977431-Select-keyboard-layout](https://help.figma.com/hc/en-us/articles/5665442977431-Select-keyboard-layout)
-17. "On a Russian, Greek, Hebrew, or other non-Latin layout, the S key types a local character like ы. Logical bindings such as Mod+S fall back to the key's position" - Key Matching & Layouts, TanStack Hotkeys, read 30 December 2026 [https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts](https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts). We read this page, and did not try the library. That Greek has `;` in the place of Q, and Sinhala `'` in the place of Z, is from the keyboard layouts of a Mac, which we read as data
+17. "On a Russian, Greek, Hebrew, or other non-Latin layout, the S key types a local character like ы. Logical bindings such as Mod+S fall back to the key's position" - Key Matching & Layouts, TanStack Hotkeys, read 30 December 2026 [https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts](https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts). We read this page, and did not try the library. That Greek has the question mark (;) in the place of Q, and Sinhala the apostrophe (') in the place of Z, is from the keyboard layouts of a Mac, which we read as data
 18. "keyboard shortcut Cmd+\ in US keyboard layout will be shown as Ctrl+Shift+Alt+Cmd+7 when the layout is changed to German" - Keyboard shortcuts for Visual Studio Code, Microsoft [https://code.visualstudio.com/docs/configure/keybindings](https://code.visualstudio.com/docs/configure/keybindings)
 19. "The keyboard shortcut for a user interface component is only active when that component has focus", the third of the three ways - Understanding Success Criterion 2.1.4: Character Key Shortcuts (Level A), W3C Web Accessibility Initiative [https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html](https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html)
 20. "You can click Show Keyboard Viewer in the Input menu to see the keyboard layout for the language that’s currently selected" - Write in another language on Mac, Apple Support, read 30 December 2026 [https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac](https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac)
-21. The keyboard layouts of a Mac, read as data in December 2026: in 116 of the 117 layouts with no letter from a to z, the key in the place of Z gives `z` together with Cmd. We did not check what a browser then reports
+21. The keyboard layouts of a Mac, read as data in December 2026: in 116 of the 117 layouts with no letter from a to z, the key in the place of Z gives "z" together with Cmd. We did not check what a browser then reports

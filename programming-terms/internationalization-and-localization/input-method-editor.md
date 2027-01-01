@@ -41,23 +41,23 @@ For example, somebody types the Japanese word for city, which is said "shi", on 
 
 | What the person does | What the text field shows |
 | --- | --- |
-| Presses `s` | s |
-| Presses `i` | し, the [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) for the sound "shi" |
+| Presses "s" | s |
+| Presses "i" | し, the [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) for the sound "shi" |
 | Presses the space bar | 詩, a character that means poem and is also said "shi" |
 | Presses the space bar again | 市, the character that means city |
 | Presses Enter, until the underline is gone | 市, now part of the text |
 
-All these keys made one [character](../text-in-software/character.md), and the field showed four different things on the way.<sup>2</sup> Typing `shi` gives the same し as `si`.<sup>3</sup> The time from the first key to the last one is called a composition. It ends when the person accepts the text, or cancels it.<sup>4</sup>
+All these keys made one [character](../text-in-software/character.md), and the field showed four different things on the way.<sup>2</sup> Typing "shi" gives the same し as "si".<sup>3</sup> The time from the first key to the last one is called a composition. It ends when the person accepts the text, or cancels it.<sup>4</sup>
 
 <figure><img src="../../.gitbook/assets/ime-search-field.png" alt="A search field with the character 市, underlined. Below it is a large list with the rows of the product. A small list with 詩 and 市 covers the left part of the first two rows, and 市 is selected."><figcaption><p>A drawing of a search field during a composition. The small list comes from the IME, and it covers the list of the product.</p></figcaption></figure>
 
-**An IME is easy to mix up with a [keyboard layout](keyboard-layout.md).** A layout is a fixed rule: with the French layout, one key gives `é`, every time. An IME makes the text from several keys, and often asks the person to choose: `shi` gives し, and then 詩 or 市. People often use both, because the keys for the IME come from a layout.
+**An IME is easy to mix up with a [keyboard layout](keyboard-layout.md).** A layout is a fixed rule: with the French layout, one key gives é, every time. An IME makes the text from several keys, and often asks the person to choose: "shi" gives し, and then 詩 or 市. People often use both, because the keys for the IME come from a layout.
 
 People use an IME to type Chinese, Japanese and Korean,<sup>5</sup> and some use one for other languages, such as Hindi and Amharic.<sup>6</sup> Other people can have text in a field that is not finished yet too:
 
 * Somebody writes by hand on a touch screen.<sup>7</sup>
 * An Android phone suggests the rest of an English word, and often keeps the word unfinished until the space.<sup>8</sup>
-* On some keyboard layouts, people press `^` and then `e` to write `ê`, a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). This needs no IME, but browsers have to report a composition here too.<sup>9</sup>
+* On some keyboard layouts, people press ^ and then "e" to write ê, a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). This needs no IME, but browsers have to report a composition here too.<sup>9</sup>
 
 Input method editors are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>10</sup> That is the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.
 
@@ -69,7 +69,7 @@ Say your product has a search field with a list of suggestions, and it opens in 
 
 | Key | What the person wants from the IME<sup>11</sup> | What your component can do with it |
 | --- | --- | --- |
-| A letter | し in the field | It shows suggestions for `s`, and then for し. The list changes, and nothing is lost |
+| A letter | し in the field | It shows suggestions for "s", and then for し. The list changes, and nothing is lost |
 | Arrow down | The next character in the small list | It moves down in its own list too |
 | Escape | Back to the symbols that they typed | It closes the list |
 | Enter | "Use this one" | It opens the row that is selected. In a chat, it sends half a message |
@@ -92,15 +92,15 @@ The team takes these steps:
 
    | Round | Do this | What has to happen |
    | --- | --- | --- |
-   | 1 | Type `shi`. Press the space bar twice and the arrow down once. Press Enter until the underline is gone, which can take two presses | Your list stays open. The marked row does not change, and no row opens. In a chat, nothing is sent |
+   | 1 | Type "shi". Press the space bar twice and the arrow down once. Press Enter until the underline is gone, which can take two presses | Your list stays open. The marked row does not change, and no row opens. In a chat, nothing is sent |
    | | Press Enter once more | The component does what your specification says for Enter |
-   | 2 | Type `shi`, and press the space bar and Escape. If your component uses Tab, press Tab before Escape | Your list stays open, and Tab takes no row |
+   | 2 | Type "shi", and press the space bar and Escape. If your component uses Tab, press Tab before Escape | Your list stays open, and Tab takes no row |
    | 3 | On an Android phone, with the real search, type "recipe" without a space | Suggestions appear while you type |
    | | Press Enter, and in a chat try the send button too | The search or the message goes out |
 
    Do rounds 1 and 2 in Chrome, Firefox and Safari, and in every kind of field. They do not show an error that comes too early, or a cut at a limit. Afterwards, remove the IME, and Japanese from the Mac's list of languages. We have not tried this with a real IME or phone. In Chrome 159 and Firefox 162, key presses sent by code gave these results.<sup>18</sup>
 
-5. **Then ask people who type with an IME every day** to use the fields, on a computer and on a phone. Some also type [full-width](../text-in-software/full-width.md) digits like `０`.
+5. **Then ask people who type with an IME every day** to use the fields, on a computer and on a phone. Some also type [full-width](../text-in-software/full-width.md) digits like ０.
 
 ### Common mistake
 
@@ -121,7 +121,7 @@ The team takes these steps:
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a limit on the length should wait until they confirm
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A text field is one, and a search or a chat is often built with it, so say in its specification what it does until the person confirms the text
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for text that is not finished once, for the text field, so that each search and each chat does not need its own
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press `^` and then `e` to write `ê`, so text that is not finished yet can happen in French too
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press ^ and then "e" to write ê, so text that is not finished yet can happen in French too
 * [Full-width](../text-in-software/full-width.md): a wide form of a digit or a letter. Turn wide digits into ordinary ones when the person sends the form, and not while they are still typing
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
 
