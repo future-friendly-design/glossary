@@ -36,7 +36,7 @@ tags:
 
 In some South Asian (Indic) Brahmic scripts, a reph is the above-base form the consonant ra takes when it is the initial symbol in a consonant cluster.<sup>1</sup> A cluster is two or more consonants that come together with no vowel between them. It's a common example of a [script](script.md)'s [reordering](../../programming-terms/text-shaping-and-layout/reordering.md) rule in action.
 
-For example, in [Devanagari](devanagari.md) `कर्म` (karma), the ra that begins the cluster र्म is not drawn as a full consonant but as a small hook-like shape, the reph, sitting above the next consonant, ma.<sup>2</sup>
+For example, in [Devanagari](devanagari.md) कर्म (karma), the ra that begins the cluster र्म is not drawn as a full consonant but as a small hook-like shape, the reph, sitting above the next consonant, ma.<sup>2</sup>
 
 ### Why it matters in design systems
 
@@ -59,13 +59,13 @@ It's important to remember that supporting another [language](../linguistics/lan
 <summary>To see where it fits: what is it part of, and what kinds are there? (8)</summary>
 
 * [Conjunct](conjunct.md): a joined form of two or more consonants with no vowel between them. A reph comes from a group of consonants like this, when ra is first
-* [Devanagari script](devanagari.md): one of the scripts that have a reph. In `कर्म` (karma), the reph is the small hook above म
+* [Devanagari script](devanagari.md): one of the scripts that have a reph. In कर्म (karma), the reph is the small hook above म
 * [Joining](joining.md): a script rule where symbols connect and change shape, as in Arabic. Like a reph, joining needs a tool that does text shaping
 * [Script](script.md): a set of symbols, marks and rules for writing. A reph is found in some Indic scripts, such as Devanagari
 * [Script rules](script-rules.md): say how the symbols of a script behave. A reph is an example of a rule about the order symbols appear in
 * [Stacking script](stacking-script.md): a script that arranges the consonants of a cluster from top to bottom, as Tibetan does. A reph comes from a different rule, called reordering
 * [Symbol](symbol.md): one visual element of a script. A reph is another form of one symbol, the consonant ra
-* [Virama](virama.md): a mark that cancels the vowel built into a consonant. In `कर्म`, a virama is stored between the ra and the म
+* [Virama](virama.md): a mark that cancels the vowel built into a consonant. In कर्म, a virama is stored between the ra and the म
 
 </details>
 
@@ -73,7 +73,7 @@ It's important to remember that supporting another [language](../linguistics/lan
 
 <summary>To show it on screen: what does it need to look right? (7)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Characters are usually stored in the order they are typed, so in `कर्म` the ra is stored before म
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Characters are usually stored in the order they are typed, so in कर्म the ra is stored before म
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Placing a reph is part of that work
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Choose one that includes the reph form of ra
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. For a reph, software replaces the usual shape of ra with a small hook

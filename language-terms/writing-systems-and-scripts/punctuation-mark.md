@@ -55,7 +55,7 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 <summary>To see where it fits: what is it part of, and what kinds are there? (3)</summary>
 
-* [Diacritic](diacritic.md): a small mark added to another symbol, such as the accent in `é`. A punctuation mark is not added to a symbol
+* [Diacritic](diacritic.md): a small mark added to another symbol, such as the accent in é. A punctuation mark is not added to a symbol
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A punctuation mark shares the word "mark", but it stands alone
 * [Symbol](symbol.md): one visual element of a script. A punctuation mark is a symbol that structures text and does not stand for a sound
 

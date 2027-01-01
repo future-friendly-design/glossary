@@ -80,7 +80,7 @@ Looking at text layers, the [spacing](../../design-terms/design-tokens/spacing.m
 
 Icons that communicate direction, like arrows and chevrons, need to be considered alongside the text direction and re-oriented to match it: mirrored between left to right and right to left, or rotated for vertical text, so their meaning holds. The position of an icon next to its text label may also need to move.
 
-For example, an arrow communicating the next step in a user onboarding flow appears to the right of the label in a left-to-right direction, pointing right: `Save and continue →`. Translate the label to a right-to-left language and the arrow has to flip to ← and move to the other side of the label; leave it as → and it now points backward, reading as "go back" instead of "continue."
+For example, an arrow communicating the next step in a user onboarding flow appears to the right of the label in a left-to-right direction, pointing right: "Save and continue →". Translate the label to a right-to-left language and the arrow has to flip to ← and move to the other side of the label; leave it as → and it now points backward, reading as "go back" instead of "continue."
 
 So mirror icons whose direction tracks reading order,<sup>1</sup> but leave icons whose direction is a fixed convention, like a media player's fast-forward and rewind buttons ⏩ ⏪, which keep the same orientation in both left-to-right and right-to-left layouts.<sup>2</sup>
 

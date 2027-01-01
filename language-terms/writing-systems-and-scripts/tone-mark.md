@@ -35,7 +35,7 @@ tags:
 
 A tone mark is a diacritic that shows the pitch or tone of a syllable in tonal languages.
 
-For example, in Hanyu Pinyin (Mandarin written in the Latin [alphabet](alphabet.md)), the tone marks in `mā`, `má`, `mǎ`, and `mà` spell four different words.
+For example, in Hanyu Pinyin (Mandarin written in the Latin [alphabet](alphabet.md)), the tone marks in "mā", "má", "mǎ", and "mà" spell four different words.
 
 ### Why it matters in design systems
 
@@ -56,7 +56,7 @@ Vietnamese can stack a tone mark on a vowel letter that already carries a diacri
 <summary>To see where it fits: what is it part of, and what kinds are there? (2)</summary>
 
 * [Diacritic](diacritic.md): a small mark added to a symbol. Diacritics can show stress, a vowel sound or tone, and a tone mark is the kind that shows tone
-* [Mark](mark.md): a symbol that changes or goes with another symbol. A tone mark is added to a symbol, as in `á`, and does not stand on its own
+* [Mark](mark.md): a symbol that changes or goes with another symbol. A tone mark is added to a symbol, as in á, and does not stand on its own
 
 </details>
 
@@ -64,7 +64,7 @@ Vietnamese can stack a tone mark on a vowel letter that already carries a diacri
 
 <summary>To support more languages and scripts: what changes when you add one? (5)</summary>
 
-* [Alphabet](alphabet.md): a type of script with letters for consonants and vowels. Hanyu Pinyin writes Mandarin in the Latin alphabet, with tone marks such as `mā` and `má`
+* [Alphabet](alphabet.md): a type of script with letters for consonants and vowels. Hanyu Pinyin writes Mandarin in the Latin alphabet, with tone marks such as "mā" and "má"
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. In a tonal language, a different tone can make a different word
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. Vietnamese needs more than a language with single accents, because a tone mark can sit on top of another mark
 * [Orthography](orthography.md): the rules one language has for using a script. In Vietnamese, these rules allow a tone mark on a vowel that already has a diacritic

@@ -49,10 +49,10 @@ Here are some of the rules an orthography sets, with examples of how the same sc
 
 | Rule included in orthography | What it sets               | Example                        | Differs between        |
 | ---------------------------- | -------------------------- | ------------------------------ | ---------------------- |
-| Spelling                     | Which letters spell a word | `color` vs `colour`            | US and British English |
+| Spelling                     | Which letters spell a word | color vs colour            | US and British English |
 | Capitalization               | Which words take a capital | every noun capitalized, or not | German and English     |
-| Punctuation                  | Which marks, placed how    | `"…"` vs `« … »`               | English and French     |
-| Numbers                      | How digits are grouped     | `1,000.5` vs `1 000,5`         | English and French     |
+| Punctuation                  | Which marks, placed how    | "…" vs « … »               | English and French     |
+| Numbers                      | How digits are grouped     | 1,000.5 vs 1 000,5         | English and French     |
 
 ### Why it matters in design systems
 
@@ -68,13 +68,13 @@ So getting the script on screen is necessary, not sufficient. The symbols render
 
 #### Example
 
-American and British English share one language and the same [Latin script](latin-script.md), but follow different orthographies: `color` and `organize` in one, `colour` and `organise` in the other.<sup>1</sup> <sup>2</sup> Same words, same letters available, different spelling rules. Orthographies can differ more deeply than spelling, down to the script itself: Serbian is written in both [Cyrillic](cyrillic.md) and Latin,<sup>3</sup> which makes it two writing systems for one language.
+American and British English share one language and the same [Latin script](latin-script.md), but follow different orthographies: "color" and "organize" in one, "colour" and "organise" in the other.<sup>1</sup> <sup>2</sup> Same words, same letters available, different spelling rules. Orthographies can differ more deeply than spelling, down to the script itself: Serbian is written in both [Cyrillic](cyrillic.md) and Latin,<sup>3</sup> which makes it two writing systems for one language.
 
 ### Common mistake
 
-**The right script does not mean the right language support.** A font with full Latin glyphs has no opinion on whether the spelling is `color` or `colour`, whether every noun is capitalized (in German, it is), or which quotation marks French expects.<sup>4</sup> Those live in the orthography, not the script. Choosing a script gets the symbols on screen; it says nothing about the spelling, casing, and punctuation rules a language expects. A language code alone does not settle it either, since some languages (Serbian, Kurdish) use more than one orthography.
+**The right script does not mean the right language support.** A font with full Latin glyphs has no opinion on whether the spelling is "color" or "colour", whether every noun is capitalized (in German, it is), or which quotation marks French expects.<sup>4</sup> Those live in the orthography, not the script. Choosing a script gets the symbols on screen; it says nothing about the spelling, casing, and punctuation rules a language expects. A language code alone does not settle it either, since some languages (Serbian, Kurdish) use more than one orthography.
 
-**Code has its own orthography, and it does not follow the user's locale.** The text a person reads should follow their language: a Canadian reader should see `colour` and `centre`, not `color` and `center`. But the CSS property that sets text colour is spelled `color`, the US way, in every stylesheet in the world, no matter what language the page is in.<sup>5</sup> A [design-token](../../design-terms/design-token.md) type named `color` is the same. The mistake is "correcting" `color` to `colour` in the code because the site is Canadian. The browser does not recognize a property called `colour`, so it throws that whole declaration away and the colour silently never applies.<sup>6</sup>
+**Code has its own orthography, and it does not follow the user's locale.** The text a person reads should follow their language: a Canadian reader should see "colour" and "centre", not "color" and "center". But the CSS property that sets text colour is spelled `color`, the US way, in every stylesheet in the world, no matter what language the page is in.<sup>5</sup> A [design-token](../../design-terms/design-token.md) type named `color` is the same. The mistake is "correcting" `color` to `colour` in the code because the site is Canadian. The browser does not recognize a property called `colour`, so it throws that whole declaration away and the colour silently never applies.<sup>6</sup>
 
 So orthography forks into two layers that must not be mixed. The words a person reads follow their locale. The words the computer reads follow the code's own fixed spelling, which never changes for anyone.
 
@@ -109,7 +109,7 @@ So orthography forks into two layers that must not be mixed. The words a person 
 
 <summary>To support more languages and scripts: what changes when you add one? (13)</summary>
 
-* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language: Turkish `istanbul` becomes `İSTANBUL`, with a dot on the capital
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language: Turkish "istanbul" becomes İSTANBUL, with a dot on the capital
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things. It holds parts of an orthography, such as quotation marks and number formats
 * [Cyrillic script](cyrillic.md): one of the two scripts used to write Serbian. The other is Latin, so the name of the language does not tell you which orthography to use
 * [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. Ask readers what counts as one letter, because software can count differently
@@ -118,7 +118,7 @@ So orthography forks into two layers that must not be mixed. The words a person 
 * [Lexifier](../linguistics/lexifier.md): the language that most words of a creole come from. A creole can have its own orthography: French writes créole and Haitian Creole writes kreyòl, so a French spelling checker can mark correct words as mistakes
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `en-US`. Software uses it to look up many of the rules of an orthography
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): the work of adapting a product to one language and place. This includes its spelling, capital letters and quotation marks
-* [Phoneme](../linguistics/phoneme.md): a sound that tells one word from another. `fan` and `phone` start with the same sound but different letters, so people may search for a word the way it sounds
+* [Phoneme](../linguistics/phoneme.md): a sound that tells one word from another. "fan" and "phone" start with the same sound but different letters, so people may search for a word the way it sounds
 * [Segmentation](../../programming-terms/text-in-software/segmentation.md): dividing text into units such as words. The rules for where a line can break can change with the orthography
 * [SILICON](../linguistics/silicon.md): an initiative at Stanford University that supports languages on digital devices. A script can be in Unicode and still need better fonts, so check that yours has every character the orthography uses
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Text can have all the right characters and still break the spelling rules of a language

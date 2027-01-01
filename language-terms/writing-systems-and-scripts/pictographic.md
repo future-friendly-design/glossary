@@ -34,7 +34,7 @@ tags:
 
 ## Definition
 
-A pictographic symbol conveys meaning through a stylized picture of the thing it represents, rather than by spelling out sounds. [Unicode](../../programming-terms/text-in-software/unicode.md)'s example is `✈`, which denotes an airplane by a conventional visual likeness.<sup>1</sup> As a [script](script.md) category it is the historical precursor to writing, and it is distinct from an [ideographic](ideographic.md) [symbol](symbol.md) (an idea, shown more abstractly) and a [logographic](logographic.md) character (a specific word or morpheme of a [language](../linguistics/language.md)).
+A pictographic symbol conveys meaning through a stylized picture of the thing it represents, rather than by spelling out sounds. [Unicode](../../programming-terms/text-in-software/unicode.md)'s example is ✈, which denotes an airplane by a conventional visual likeness.<sup>1</sup> As a [script](script.md) category it is the historical precursor to writing, and it is distinct from an [ideographic](ideographic.md) [symbol](symbol.md) (an idea, shown more abstractly) and a [logographic](logographic.md) character (a specific word or morpheme of a [language](../linguistics/language.md)).
 
 ### Why it matters in design systems
 
@@ -67,10 +67,10 @@ Assuming a picture is universally understood. Pictographic legibility is cultura
 
 <summary>To see where it fits: what is it part of, and what kinds are there? (5)</summary>
 
-* [Ideographic](ideographic.md): describes a symbol that stands for an idea in a more abstract way, such as `♻` for recycling. A pictographic symbol looks like the thing it stands for
+* [Ideographic](ideographic.md): describes a symbol that stands for an idea in a more abstract way, such as ♻ for recycling. A pictographic symbol looks like the thing it stands for
 * [Logographic](logographic.md): the type of script whose symbols stand for words of a language. Do not call Chinese characters pictograms, because each one stands for a word or a part of one
 * [Script](script.md): a set of symbols, marks and rules for writing. "Pictographic" is listed among the types, but pictures came before full writing
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Its example of a pictographic symbol is `✈`, for an airplane
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. Its example of a pictographic symbol is ✈, for an airplane
 * [Writing system](writing-system.md): the symbols and rules for writing one language. Not everything has a picture, so icons alone cannot replace text
 
 </details>

@@ -46,7 +46,7 @@ tags:
 
 Bidirectional text refers to both [left-to-right (LTR)](left-to-right.md) and [right-to-left (RTL)](right-to-left.md) text appearing in the same line. This happens when content following one [text direction](text-direction.md) [script rule](script-rules.md), such as right-to-left Arabic, shares a line with content running the opposite direction, such as a Latin-script brand name or a number.
 
-For example, a line like `مرحبا iPhone 2026` mixes an Arabic greeting (right to left) with a Latin-script brand name and digits (left to right).
+For example, a line like "مرحبا iPhone 2026" mixes an Arabic greeting (right to left) with a Latin-script brand name and digits (left to right).
 
 ### Why it matters in design systems
 
@@ -62,7 +62,7 @@ Bidirectional text is only the content-level reality here; mirroring the wider l
 
 ### Example
 
-Take an English sentence with an Arabic phrase dropped into it, such as `The title is مفتاح معايير الويب in Arabic`. Its base direction is left to right, so the line reads left to right overall, but the embedded Arabic phrase مفتاح معايير الويب runs right to left inside it.<sup>2</sup>
+Take an English sentence with an Arabic phrase dropped into it, such as "The title is مفتاح معايير الويب in Arabic". Its base direction is left to right, so the line reads left to right overall, but the embedded Arabic phrase مفتاح معايير الويب runs right to left inside it.<sup>2</sup>
 
 That reordering is also why punctuation can land in the wrong spot. A comma that belongs to the English sentence correctly sits to the right of the Arabic, because as a neutral character between opposite-direction runs it takes on the left-to-right base direction.<sup>3</sup> The trap is punctuation that belongs to the embedded run itself: if the Arabic phrase ended with an exclamation mark you would expect it at the left edge of the Arabic, but by default it is treated the same way and lands on the right instead.<sup>4</sup> Setting the base direction correctly, and isolating each embedded run, is what keeps the brand name, the digits, and the punctuation in the right place.
 
