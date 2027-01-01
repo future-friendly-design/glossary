@@ -21,7 +21,7 @@ related:
   - unicode
 child_of: unicode
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,11 +49,11 @@ For example, the `é` in the name José can be stored in two ways that look the 
 
 * **NFC** puts the pieces together where it can. The letter `e` and a separate accent become one [precomposed character](precomposed-character.md), `é`. This is the usual form for comparing names.<sup>3</sup>
 * **NFD** takes the pieces apart. `é` becomes the letter `e` and a [combining mark](combining-mark.md), a character that attaches to a character before it.
-* **NFKC** and **NFKD**, the compatibility forms, also replace some characters with plainer ones. A [full-width](full-width.md) `Ａ` becomes an ordinary `A`, and `ﬁ`, two letters joined in one character (a [ligature](../fonts/ligature.md)), becomes `f` and `i`. This can help a search, but the text no longer shows what the person typed,<sup>4</sup> so use these two only on a copy. A number is another case: the page on full-width characters says what to save for a postcode.
+* **NFKC** and **NFKD**, the compatibility forms, also replace some characters with plainer ones. A [full-width](full-width.md) `Ａ` becomes an ordinary `A`, and `ﬁ`, two letters joined in one character (a [ligature](../fonts/ligature.md)), becomes `f` and `i`. This can help a search, but the text no longer shows what the person typed,<sup>4</sup> so use these two only on a copy. For a number that people type, such as a postcode, the page on full-width characters says what to save.
 
 All four also put [marks](../../language-terms/writing-systems-and-scripts/mark.md) in a fixed order. A letter can have one mark above it and one below it, and a person can type either one first. After normalization, both match.<sup>5</sup> This is not only about accents. The Korean syllable `한` can be stored as one character, or as its three letters,<sup>6</sup> and these two match as well.
 
-Normalization does not make look-alikes match, such as the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) `a` and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) `а`. It does not make a search for `Zoe` find `Zoë`, and it does not give text the right length for a character limit. "In practice" says what to do about those two.
+Normalization does not make look-alikes match, such as the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) `a` and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) `а`. It does not make a search for `Zoe` find `Zoë`, and it does not give text the right length for a character limit. The page on [code points](code-point.md) says what to do about look-alikes, and "In practice" about the other two.
 
 ### Why it matters in design systems
 
@@ -110,20 +110,22 @@ For a limit that people see, count [grapheme clusters](grapheme-cluster.md) inst
 
 <details>
 
-<summary>To let a search ignore small differences: which ones can it leave out? (5)</summary>
+<summary>To let a search ignore small differences: which ones can it leave out? (6)</summary>
 
 * [Collation](../internationalization-and-localization/collation.md): the rules for putting text in order in a language. They also say which symbols a search may treat as the same, so start with the language of the person who searches
 * [Full-width](full-width.md): the wide letters and digits used beside Chinese or Japanese text. NFKC, one of the four forms, turns `Ａ` into `A`, so use it on a copy when you compare text, and keep what the person typed
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. All four forms replace some of its variant characters with the usual ones, so a search can find both, but a saved copy loses the form that the person chose
 * [Language](../../language-terms/linguistics/language.md): what a community speaks, signs or writes. It decides whether a mark can be ignored: `ö` is a letter of its own in Swedish, and marks hold vowels in Hindi
 * [Ligature](../fonts/ligature.md): one shape for two or more characters. Some are stored as one character, such as `ﬁ`. NFKC turns it into `fi`, so that a search for "file" finds the word
+* [Segmentation](segmentation.md): dividing text into words. It finds where a word ends, and normalization makes two ways of storing the word match, so a search can need both
 
 </details>
 
 <details>
 
-<summary>To catch look-alikes: what does normalization not match? (2)</summary>
+<summary>To catch look-alikes: what does normalization not match? (3)</summary>
 
+* [Code point](code-point.md): the number Unicode gives a character. Two look-alikes have two numbers, so name the right one by its number in your content guidelines
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): used to write Russian and many other languages. Its `а` looks like the Latin `a`, and none of the four forms makes them match
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write English and many other languages. If one Cyrillic letter is in a name that is written in Latin letters, a search can miss the name, and normalization does not repair that
 

@@ -14,7 +14,7 @@ related:
   - unicode
 child_of: combining-mark
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -34,23 +34,23 @@ An enclosing mark is a [character](character.md) that is shown as a shape around
 
 For example, the box of the keycap 1️⃣, an emoji that looks like a key, is an enclosing mark. The keycap looks like one thing, and it is stored as three characters: the digit `1`, an invisible character that asks for the colourful emoji style, and the enclosing mark (U+20E3).<sup>1</sup>
 
-An enclosing mark is one of the three kinds of [combining mark](combining-mark.md), a character that attaches to one before it. The difference is where each kind goes. A nonspacing [mark](../../language-terms/writing-systems-and-scripts/mark.md), such as most [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), sits above, below or through the character. A [spacing combining mark](spacing-combining-mark.md) often stands beside it in the line. An enclosing mark goes around it. [Unicode](unicode.md), the standard that aims to give every character a number, gives this kind the short name `Me`.<sup>2</sup>
+An enclosing mark is one of the three kinds of [combining mark](combining-mark.md), a character that attaches to one before it. The difference is where each kind goes. A nonspacing [mark](../../language-terms/writing-systems-and-scripts/mark.md), such as most [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), usually sits above, below or through the character. A [spacing combining mark](spacing-combining-mark.md) often stands beside it in the line. An enclosing mark goes around it. [Unicode](unicode.md), the standard that aims to give every character a number, gives this kind the short name `Me`.<sup>2</sup>
 
 Many [fonts](../fonts/font.md) cannot draw an enclosing mark around another character.<sup>3</sup> When a font can, the shape may be bigger than the character inside it,<sup>4</sup> so leave room for it. There are also ready-made characters, such as `①`, which is one character with the circle already in it. For software, `①` and a `1` with an enclosing circle are different text.
 
-The character and its enclosing mark count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>5</sup> So a cursor has to pass both in one step, and a cut must not come between them.
+The character and its enclosing mark count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>5</sup> So the cursor should pass both in one step, and code that cuts a text should keep them together.
 
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), an enclosing mark is part of content, the words and numbers that your team writes, and is related to the [components](../../design-terms/component.md) that show numbers, such as a list of steps, and to fonts. It matters because a circle that a writer types may not appear around the number, or may not take your colours. So your team has to decide who draws the circle or the box around a number: the writer, with a character, or the component. When the component draws it, people see the number in its circle, in your own font and colour.
 
-Say a writer numbers the steps in a help page, and types a `1` with an enclosing circle. In our test with ten fonts on a Mac (December 2026), Chrome 159 drew the circle around the `1` in only one of them, Inter. In eight fonts it showed an empty box, called [tofu](../fonts/tofu.md), or a gap beside the `1`. Firefox 162 drew the circle around the `1` in nine of the ten.<sup>6</sup> So the writer can see a circle in one browser, and a reader an empty box in another.
+Say a writer numbers the steps in a help page, and types a `1` with an enclosing circle. In our test with ten fonts on a Mac (December 2026), Chrome 159 drew the circle around the `1` in only one of them, Inter. In eight fonts it showed an empty box, called [tofu](../fonts/tofu.md), or a gap beside the `1`, and in the last one the circle stood beside the `1`. Firefox 162 drew the circle around the `1` in nine of the ten.<sup>6</sup> So the writer can see a circle in one browser, and a reader an empty box in another.
 
 Then the writer tries the keycap 1️⃣. It appears in both browsers. But in our test, the digit and the box came from Apple's emoji font, and neither turned red in a label that we made red.<sup>7</sup> So when a designer changes the [design token](../../design-terms/design-token.md) for the colour of the label, the number may not change with it.
 
 The ready-made `①` does better, and it is still not a good choice for steps. In our test it appeared with all ten fonts, and it turned red in a red label. But with eight of them, Chrome took it from another font. And when our code searched the page for `1`, Chrome found the `①` and Firefox did not.<sup>8</sup>
 
-So the team gives this job to the component. The writer types an ordinary `1`. The designer decides the size and the colour of the circle, and a developer builds the component so that it draws the circle around the number.
+So the team gives this job to the component. The writer types an ordinary `1`. The designer decides the size and the colour of the circle, and a developer builds the component so that it draws the circle around the number, with the colours of both from your design tokens. Then a new colour in those tokens reaches them too.
 
 This rule is for the steps that your team writes. When a customer types 1️⃣ in a message, keep it as they typed it.
 

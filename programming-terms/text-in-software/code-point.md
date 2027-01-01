@@ -15,7 +15,7 @@ related:
   - plane-bmp
 child_of: unicode
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -39,7 +39,7 @@ After `U+` comes the number in hexadecimal, a way of counting with sixteen digit
 
 The numbers have a fixed range, called the codespace. It runs from 0 to 10FFFF in hexadecimal, which makes 1,114,112 possible code points.<sup>5</sup> Not every code point is assigned to a character.<sup>6</sup> Some are still free. Unicode calls them reserved, and keeps them for characters it has not added yet.<sup>7</sup>
 
-Storing a code point requires a [character encoding](character-encoding.md) to turn it into bytes, the data actually written to a file or a database. The pieces that it is stored in are called [code units](code-unit.md). In short, a code point says which character it is, and code units are the room that it takes. Visualizing the character in software requires a font that contains the correct [glyph](../fonts/glyph.md) to represent it.
+Storing a code point requires a [character encoding](character-encoding.md) to turn it into bytes, the data actually written to a file or a database. The pieces that it is stored in are called [code units](code-unit.md). In short, a code point says which character it is, and code units are the room that the character takes. Visualizing the character in software requires a font that contains the correct [glyph](../fonts/glyph.md) to represent it.
 
 One code point is not always one character on screen. The letter `á` has a code point of its own, and it can also be stored as two code points: the letter `a` and an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). An emoji can be built from several. What a reader counts as one character is, roughly, a [grapheme cluster](grapheme-cluster.md).
 
@@ -49,9 +49,9 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product shows the name Hawaiʻi. The character between the two letters `i` is the ʻokina, which stands for a sound in Hawaiian. Its code point is `U+02BB`.<sup>8</sup> The ʻokina looks a lot like the opening quotation mark ‘, which is `U+2018`. A writer puts the quotation mark into a label by mistake, and nobody sees the difference. Then somebody types the name with the ʻokina into your search. If the search compares the text character by character, it does not find the label.<sup>9</sup> Even [normalization](normalization.md), which rewrites text so that two ways of storing it match, does not help, because these are two different characters.
 
-So the content guideline says: "Write Hawaiʻi with the ʻokina, `U+02BB`." A writer can copy the right character from it, and a developer can check which one is stored. People may also type the name with a straight apostrophe, or leave the ʻokina out, so the writer lists those spellings, and a developer makes the search find the label from each one. Then a designer checks the font together with a developer, in the browser's developer tools, because a font can have the quotation mark and not the ʻokina. In our test on a Mac, that was true of Verdana and Gill Sans.<sup>10</sup> The browser then takes the ʻokina from another font, called a [fallback font](../fonts/fallback-font.md), and the name can still look right.
+So the content guideline says: "Write Hawaiʻi with the ʻokina, `U+02BB`." A writer can copy the right character from it, and a developer can check which one is stored. People may also type the name with a straight apostrophe or a quotation mark, or leave the ʻokina out, so the writer lists those spellings, and a developer makes the search find the label from each one. Then a designer checks the font together with a developer, in the browser's developer tools, because a font can have the quotation mark and not the ʻokina. In our test on a Mac, that was true of Verdana and Gill Sans.<sup>10</sup> The browser then takes the ʻokina from another font, called a [fallback font](../fonts/fallback-font.md), and the name can still look right.
 
-A number does not say everything. For a Han character, the guideline names the [language](../../language-terms/linguistics/language.md) of the text as well, and for Chinese also Simplified or Traditional, because the same number can be drawn in different ways.
+A code point does not say everything. For a Han character, the guideline names the [language](../../language-terms/linguistics/language.md) of the text as well, and for Chinese also Simplified or Traditional, because the same number can be drawn in different ways.
 
 If you are counting text for a limit, a [truncation](../internationalization-and-localization/truncation.md), or to move the cursor by one place, do not rely on the code point. It can match what your reader counts in one name, and be wrong in the next, because of an accent, a vowel [mark](../../language-terms/writing-systems-and-scripts/mark.md), or an emoji. Grapheme clusters come closer to what your reader counts.
 
@@ -114,9 +114,9 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 
 <details>
 
-<summary>Backlinks: 21 pages that link to Code point</summary>
+<summary>Backlinks: 22 pages that link to Code point</summary>
 
-**Text encoding & character terms (11):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-8](utf-8.md)
+**Text encoding & character terms (12):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Full-width](full-width.md) · [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Precomposed character](precomposed-character.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-8](utf-8.md)
 
 **Writing systems & script terms (7):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md)
 

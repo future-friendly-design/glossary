@@ -67,7 +67,7 @@ A grapheme cluster is easy to mix up with a [grapheme](grapheme.md). A grapheme 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a grapheme cluster is part of the text that people type in your product, and is related to the [components](../../design-terms/component.md) that cut text, such as an avatar (a small picture for a person), and to segmentation. It matters because a cut in the wrong place can take the accent off a name, or break an emoji. So your team has to decide where a component may cut a text: between two grapheme clusters, and never inside one. Then people see the start of their own name, with its marks.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a grapheme cluster is part of content, the text that people read and type in your product, and is related to the [components](../../design-terms/component.md) that cut or count text, such as an avatar (a small picture for a person) or a text field, and to segmentation. It matters because a cut in the wrong place can take the accent off a name, or break an emoji. So your team has to decide where a component may cut a text: between two grapheme clusters, and never inside one. Then people see the start of their own name, with its marks. A counter that counts grapheme clusters comes close to what people count.
 
 Say your avatar is a circle, and it shows the start of the person's name when there is no photo. A developer built it to show the first character. Then three people sign up:
 
@@ -77,15 +77,15 @@ Say your avatar is a circle, and it shows the start of the person's name when th
 | दीपिका | द, without its vowel mark | दी |
 | ไพลิน (Phailin), a Thai name | ไ, a vowel | ไ, a vowel |
 
-For ไพลิน, the avatar still shows a vowel without its consonant. In printed Thai, a large first letter can be such a vowel alone,<sup>8</sup> and a reader may still not want it in an avatar.
+For ไพลิน, the avatar still shows a vowel without its consonant. In printed Thai, a large first letter can be such a vowel alone.<sup>8</sup> But somebody who reads Thai may not want that in an avatar.
 
 So the team takes these steps:
 
 1. **Ask a reader for each script that your product supports.** Show a few names with their first cluster. For Thai, the reader chooses ไ or a picture of a person.
 2. **Write the answers in the specification.** For example: "Latin and Devanagari: the first grapheme cluster of the name. Every other name: a picture of a person." Thai comes into the list when a reader has answered.
 3. **Build it once, in the component.** A developer looks up the script of the first character in Unicode's data,<sup>9</sup> and not in a list such as A to Z, which leaves out Č. A bracket, a digit from 0 to 9 or an emoji belongs to no script, so such a name gets the picture. The avatar keeps the letter as it was typed, because [capitals](../internationalization-and-localization/case-mapping.md) differ by language.
-4. **Test it with these names.** Here, readers have checked only Latin and Devanagari, as in step 2. Émile with a separate accent has to show É, and émile has to show é. Čapek, typed in the ordinary way, has to show Č, and श्रेया (Shreya) has to show श्रे. Адам, (Anna) and 👍🏽 have to show the picture.<sup>2</sup> When a reader has answered for Thai, ไพลิน has to show that choice. This shows whether the component follows the specification. To store the accent separately, a developer writes `"Émile".normalize("NFD")`. NFD is the form of [normalization](normalization.md) that takes accents apart.
-5. **Ask the same readers to look at the finished avatars.** A mark above makes a cluster taller, as in श्रे, so it also has to fit in the circle.
+4. **Test it with these names.** Here, readers have checked only Latin and Devanagari, as in step 2. Émile with a separate accent has to show É, and émile has to show é. Čapek, typed in the ordinary way, has to show Č, and श्रेया (Shreya) has to show श्रे. Three names have to show the picture: Адам, 👍🏽, and Anna typed in brackets, as (Anna).<sup>2</sup> When a reader has answered for Thai, ไพลิน has to show that choice. This shows whether the component follows the specification. To store the accent separately, a developer writes `"Émile".normalize("NFD")`. NFD is the form of [normalization](normalization.md) that takes accents apart.
+5. **Ask the same readers to look at the finished avatars.** A mark can make a cluster taller, as in श्रे, or wider, as in दी, so it also has to fit in the circle.
 
 A script is not a language, so one thing stays open. Chovanec, the Slovak name, gets a C, because nothing in the name tells the software that it is Slovak.
 
@@ -96,8 +96,8 @@ Taking the `length` that a programming language gives for the number of characte
 ### In practice
 
 * **Write the unit beside each limit.** A designer writes "20 grapheme clusters" in the specification, and not "20 characters". Then the counter on the screen and every check behind it count the same thing. If they do not, one part can accept a name that another part refuses. A rule for cutting text short ([truncation](../internationalization-and-localization/truncation.md)) needs the same unit.
-* **Ask a developer to count and cut by grapheme cluster,** and to take away a `maxlength` that stops people before your own limit does. On the web, `Intl.Segmenter` does this.<sup>11</sup> For another programming language, the developer looks for code that follows [Unicode Standard](unicode-standard.md) Annex #29, the document with the rules. Ask for "extended grapheme clusters", because an older version of the rules, called "legacy", can separate a Hindi consonant from its vowel mark.<sup>12</sup>
-* **Ask what happens when a text is too long to save.** The database, the place where a product keeps its saved data, can have a limit in another unit. One is bytes, the small numbers that a computer stores. दीपिका has fewer clusters than Deepika, and needs more bytes: 18, and not 7.<sup>2</sup> So ask a developer to set that limit well above the one on the screen, and to save the longest names you test with in each language. A longer text is always possible, because a grapheme cluster has no greatest size.<sup>13</sup>
+* **Ask a developer to count and cut by grapheme cluster,** and to take away any `maxlength`, because it can stop people before your own limit does. On the web, `Intl.Segmenter` does this.<sup>11</sup> For another programming language, the developer looks for code that follows [Unicode Standard](unicode-standard.md) Annex #29, the document with the rules. Ask for "extended grapheme clusters", because an older version of the rules, called "legacy", can separate a Hindi consonant from its vowel mark.<sup>12</sup>
+* **Ask what happens when a text is too long to save.** The database, the place where a product keeps its saved data, can have a limit in another unit. One is bytes, the small numbers that a computer stores. दीपिका has fewer clusters than Deepika, and needs more bytes: 18, and not 7.<sup>2</sup> So ask a developer to set that limit well above the one on the screen, as the page on [UTF-8](utf-8.md) shows, and to save the longest names you test with in each language. A longer text is always possible, because a grapheme cluster has no greatest size.<sup>13</sup>
 * **Test the counter first.** Paste दीपिका, กัญญา and the two emoji into the field, and compare the counter with the second column of the first table. Then paste श्रेया, and put in Émile with a separate accent: the counter has to show 2 and 5.<sup>2</sup> If a number is higher, ask a developer what the software counts, or how old its rules are. This shows which unit the counter counts.
 * **Then test the limit.** For a limit of 20, paste दी 20 times and save. Open the text again: all 20 have to be there, and no message may come. With 21, the form has to say that the text is too long. Then save 👨‍👩‍👧 20 times: all 20 are there again, or a message says why the text cannot be saved. This shows whether anything is cut without a message.
 
@@ -145,7 +145,7 @@ Taking the `length` that a programming language gives for the number of characte
 
 <details>
 
-<summary>To write it in a specification: which word is exact? (7)</summary>
+<summary>To write it in a specification: which word is exact? (8)</summary>
 
 * [Case mapping](../internationalization-and-localization/case-mapping.md): changing small letters into capitals. The capital of `ß` is two letters by the usual rules, so an avatar that makes capitals can show two clusters
 * [Grapheme](grapheme.md): the unit that a writing system treats as different from any other. A cluster is what software can find, so write "grapheme cluster" for a limit in code
@@ -153,6 +153,7 @@ Taking the `length` that a programming language gives for the number of characte
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. One with a mark, such as का, is one cluster and two characters, so a counter that shows two is not counting clusters
 * [Unicode](unicode.md): the standard that gives every character a number. It publishes the rules and changes them, so two devices with different versions can give two counts for one Hindi name
 * [Unicode Standard](unicode-standard.md): the published specification. The rules are in Annex #29, in two versions, so say that you mean the extended one
+* [UTF-8](utf-8.md): the encoding for files and the web. One cluster can take many bytes, so when a limit counts bytes, write that word beside the number
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. It decides what counts as one unit for its readers, and the clusters only come close to that
 
 </details>

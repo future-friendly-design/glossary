@@ -10,7 +10,7 @@ That trip is not always one to one. What a reader counts as one [character](char
 
 Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a name field cuts the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because of its accent, open [Normalization](normalization.md). If it misses words in Thai or Japanese, open [Segmentation](segmentation.md). If a form refuses the digits that somebody types, such as `０１２` or `٠١٢`, open [Full-width](full-width.md). If a name shows odd characters, open [Character encoding](character-encoding.md). If that happens in a spreadsheet, or if a database refuses a name that the form accepted, open [UTF-8](utf-8.md).
 
-If an emoji breaks when a component cuts a text or shows it letter by letter, open [Surrogate pair](surrogate-pair.md). If a specification says "255", and not 255 of what, open [Code unit](code-unit.md). If a developer counts text with `length`, open [UTF-16](utf-16.md). If your product supports a script that is new in Unicode, open [Unicode Standard](unicode-standard.md). To choose a font for a language or a place, open [Font coverage](../fonts/font-coverage.md).
+If an emoji breaks when a component cuts a text or shows it piece by piece, open [Surrogate pair](surrogate-pair.md). If a specification says "255", and not 255 of what, open [Code unit](code-unit.md). If a developer counts text with `length`, open [UTF-16](utf-16.md). If your product supports a script that is new in Unicode, open [Unicode Standard](unicode-standard.md). To choose a font for a language or a place, open [Font coverage](../fonts/font-coverage.md).
 
 If this is new to you, start with [Character](character.md).
 
@@ -69,7 +69,7 @@ The Unicode Standard is the published specification that defines Unicode, mainta
 
 #### Storing text as bytes
 
-A code point is a number, not a file. An encoding is the rule that turns those numbers into bytes and back again, and a file opened with the wrong rule can come out as odd characters. UTF-8 and UTF-16 are two encodings, and a code unit is the smallest piece of storage that an encoding uses.
+A code point is only a number. An encoding is the rule that turns these numbers into bytes and back again, and a file opened with the wrong rule can come out as odd characters. UTF-8 and UTF-16 are two encodings, and a code unit is the smallest piece of storage that an encoding uses.
 
 [**Character encoding**](character-encoding.md)
 
@@ -140,6 +140,6 @@ A full-width character fills one full square cell, the same width as a typical C
 ### Where to go next
 
 * To add a language to your product, start with [Trace a language's requirements](../../language-terms/linguistics/language.md#trace-a-languages-requirements). It goes from the script to the fonts, the line height, and how dates and numbers are written.
-* The shapes these characters turn into are covered in [Text shaping & layout terms](../text-shaping-and-layout/) and [Font terms](../fonts/).
+* The shapes that show these characters are covered in [Text shaping & layout terms](../text-shaping-and-layout/) and [Font terms](../fonts/).
 * The [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) being represented are covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/).
 * Building a product for more than one [language](../../language-terms/linguistics/language.md) is covered in [Internationalization & localization terms](../internationalization-and-localization/).

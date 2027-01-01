@@ -19,7 +19,7 @@ related:
   - character
 child_of: character
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,13 +46,13 @@ Chinese<sup>2</sup> and Japanese<sup>3</sup> text is traditionally set on a grid
 
 In horizontal Japanese text, [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters usually keep their ordinary widths,<sup>5</sup> so the characters after them may not line up with the grid.
 
-[Unicode](unicode.md), the standard that aims to give every character a number, has a group for these forms, U+FF00 to U+FFEF. It holds wide letters, digits and punctuation. It also holds narrow forms of [Katakana](../../language-terms/writing-systems-and-scripts/katakana.md), one of the [scripts](../../language-terms/writing-systems-and-scripts/script.md) of Japanese, and of [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md), the Korean script.<sup>6</sup> All these forms exist mainly so that older text could be moved into Unicode and back without losing anything.<sup>7</sup>
+[Unicode](unicode.md), the standard that aims to give every character a number, has a group for these forms, U+FF00 to U+FFEF. It holds wide Latin letters, digits and punctuation. It also holds narrow forms of [Katakana](../../language-terms/writing-systems-and-scripts/katakana.md), one of the [scripts](../../language-terms/writing-systems-and-scripts/script.md) of Japanese, and of [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md), the Korean script.<sup>6</sup> All these forms exist mainly so that older text could be moved into Unicode and back without losing anything.<sup>7</sup>
 
 Full-width is about the width of a character, and not about counting. `０` and `0` each count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), full-width is part of the text that people type in your product, and is related to the [component](../../design-terms/component.md) for a text field and to the [input method editor](../internationalization-and-localization/input-method-editor.md) (IME), the software that people use to type languages such as Chinese and Japanese. It matters because a person can type the right number, and a form can refuse it because the digits are wide. So your team has to decide which digits and signs each field accepts, and which ones it saves. Then people can type a number in the way their keyboard gives it.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), full-width is part of content, the text that people type in your product, and is related to the [component](../../design-terms/component.md) for a text field and to the [input method editor](../internationalization-and-localization/input-method-editor.md) (IME), the software that people use to type languages such as Chinese and Japanese. It matters because a person can type the right number, and a form can refuse it because the digits are wide. So your team has to decide which digits and signs each field accepts, and which ones it saves. Then people can type a number in the way their keyboard gives it.
 
 Say your product opens in Japan, and somebody fills in an address. They type their postcode, 100-0001, with an IME that gives wide digits: `１００－０００１`. The field allows only the ordinary digits 0 to 9 and a hyphen. In our test, Chrome 159 and Firefox 162 both refused this postcode (December 2026).<sup>8</sup> The person sees the right number, and may not know which width they typed.<sup>9</sup>
 
@@ -67,7 +67,7 @@ So the designer writes this in the specification of the text field:
 A developer then builds this into the component, and every form that uses it accepts both:
 
 1. **Let the field take every digit.** A rule in the browser comes too early. With `pattern`, which says what a field accepts, a browser can refuse wide digits before the component has changed them. A number field (`type="number"`) can lose digits: in our test, `０９０` became 90 in Firefox, and ٠١٢ disappeared in Chrome. A `maxlength` of 7 cut off the last digit of `１００－０００１`.<sup>10</sup> The setting `inputmode="numeric"` refuses nothing. It asks a phone for a keyboard with the digits 0 to 9, and other keys can be missing.<sup>11</sup> So use it for a Japanese postcode, and not for a postcode with letters. For a phone number, `type="tel"` asks for the keys of a telephone, and refuses nothing either.<sup>10</sup>
-2. **Turn wide digits and letters into ordinary ones,**<sup>12</sup> when the person sends the form. This works for every country. Do not do it only when the person leaves the field: after a click on the send button, Firefox on a Mac did not report that in our test.<sup>10</sup>
+2. **Turn wide digits and letters into ordinary ones,**<sup>12</sup> when the person sends the form. This works for every country. Do not do it only when the person leaves the field: in our test, Firefox on a Mac did not tell the code that the person had left it, when they clicked the send button.<sup>10</sup>
 3. **Remove the signs between the digits,** in the way that the country needs. For a Japanese postcode, remove everything that is not a digit. For Canada, keep the letters.<sup>13</sup>
 4. **Check the number, and only now.** A Japanese postcode has seven digits. If it does not, the form says so.
 5. **Save it as text, and not as a number,** because a number loses a 0 at the start.
@@ -85,7 +85,7 @@ To test the field, copy each of these into it, and send the form once with the E
 
 This shows whether the steps work for a Japanese postcode, and not for another country. Then somebody types one with a real Japanese input method, on a computer and on a phone.
 
-Wide digits are not the only other digits. Somebody in Egypt can type ٠١٢, somebody who writes Marathi, in the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, ०१२, and somebody who writes [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) ๐๑๒.<sup>15</sup> NFKC does not change these digits, and code that removes everything except 0 to 9 deletes them all.<sup>16</sup> So for a product in these languages, the developer turns them into ordinary digits in step 2 too. For web pages, libphonenumber does this for the digits used with Arabic and Persian, and not for ०१२ or ๐๑๒.<sup>14</sup> To test it, a developer writes one phone number that starts with 0 in each kind of digit, for you to copy. The same number has to be saved each time.
+Wide digits are not the only other digits. Somebody in Egypt can type ٠١٢, somebody who writes Marathi, in the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, ०१२, and somebody who writes [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) ๐๑๒.<sup>15</sup> NFKC does not change these digits, and code that removes everything except 0 to 9 deletes them all.<sup>16</sup> So for a product in these languages, the developer turns them into the digits 0 to 9 in step 2 too. For web pages, libphonenumber does this for the digits used with Arabic and Persian, and not for ०१२ or ๐๑๒.<sup>14</sup> To test it, a developer writes one phone number that starts with 0 in each kind of digit, for you to copy. The same number has to be saved each time.
 
 ### Common mistake
 

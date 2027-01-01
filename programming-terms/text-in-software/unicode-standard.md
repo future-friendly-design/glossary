@@ -16,7 +16,7 @@ related:
   - noto-fonts
 child_of: unicode
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -34,7 +34,7 @@ tags:
 
 The Unicode Standard is the published specification that defines [Unicode](unicode.md), maintained by the Unicode Consortium.
 
-Unicode gives [characters](character.md) their numbers, and the standard is where those numbers and their rules are written down. For example, it says that `é` has the number `U+00E9`, shows what the letter looks like, and says that `e` followed by a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is another way to store it. The Consortium is a nonprofit organization, and [the current version](https://www.unicode.org/versions/latest/) is free to read on its website.
+Unicode gives [characters](character.md) their numbers, and the standard is where those numbers and their rules are written down. For example, it says that `é` has the number `U+00E9`, shows an example of its shape, and says that `e` followed by a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is another way to store it. The Consortium is a nonprofit organization, and [the current version](https://www.unicode.org/versions/latest/) is free to read on its website.
 
 It has four parts,<sup>1</sup> and each one answers another kind of question:
 
@@ -47,17 +47,17 @@ It has four parts,<sup>1</sup> and each one answers another kind of question:
 
 New versions add characters. Version 18.0, of September 2026,<sup>2</sup> added 13,007, for a total of 172,808.<sup>3</sup> A new version can change a rule too. Since version 15.1, of 2023, the Hindi क्ष counts as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character. Before that, it counted as two.<sup>4</sup>
 
-When a script has come into the standard, people cannot always write or read it on a screen yet. That also takes [fonts](../fonts/font.md), keyboards, and support in the devices that people have.<sup>5</sup>
+When a script is in the standard, people still cannot always write or read it on a screen. That also takes [fonts](../fonts/font.md), keyboards, and support in the devices that people have.<sup>5</sup>
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), the Unicode Standard is part of the rules behind your code and your fonts, and is related to the scripts that you support and to the devices that people use. It matters because a phone or a browser can be older than the characters that somebody types, or not have a font for them. So your team has to decide, for each script you support, whether to rely on the fonts of people's devices, or to send a font with your product. First look up the version that added the script, on the page of [supported scripts](https://www.unicode.org/standard/supported.html). The newer it is, the less you can rely on a device. Then people see their own words, and not boxes.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the Unicode Standard is part of the rules behind your code and your fonts, and is related to the scripts that you support and to the devices that people use. It matters because a phone or a browser can be older than the characters that somebody types, or not have a font for them. So your team has to decide, for each script you support, whether to choose a font that people's devices already have, or to send one with your product. First look up the version that added the script, on the page of [supported scripts](https://www.unicode.org/standard/supported.html). The newer the version, the less you can rely on a device to have a font for the script. Then people see their own words, and not boxes.
 
 Say your product supports Mundari, a [language](../../language-terms/linguistics/language.md) of India. It is written in several scripts,<sup>6</sup> and one of them, Nag Mundari, came into Unicode with version 15.0, in September 2022.<sup>7</sup> So the team tests the devices. In December 2026, a designer opens a page with real words on a Mac. The Mac has a font for it, and Chrome shows the letters. Firefox shows boxes, on the same computer, also when the code names that font.<sup>8</sup> One box on one device that you support is enough to decide.
 
 So the team sends a font with the product. The designer chooses one, such as Noto Sans Nag Mundari from the [Noto fonts](../fonts/noto-fonts.md). A developer makes the page load the font file, and does not only write its name in the code. In our test, Firefox then showed the letters too.<sup>8</sup> The developer checks the finished page on the oldest phone and computer that you support, and in each browser. No box may be left. Choose devices that do not have a font for the script, because a font that is only named can look right on the others, as in Chrome. This shows whether letters are missing, and not whether their shapes are right. So somebody who reads Mundari looks at the words too.
 
-A font is not the only thing to test. All the letters of a script this new are outside the first [plane](plane-bmp.md), and code can cut them in two ([surrogate pair](surrogate-pair.md)). So save a word and open it again: it has to be the same. The page on surrogate pairs has texts for the parts of your product that take a text apart.
+A font is not the only thing to test. All the characters of a script this new are outside the first [plane](plane-bmp.md), and code can cut them in two ([surrogate pair](surrogate-pair.md)). So save a word and open it again: it has to be the same. The page on surrogate pairs has texts for the parts of your product that take a text apart.
 
 For a newer script, there may be nothing to choose from yet. Garay, a script of West Africa, came with version 16.0, in September 2024.<sup>9</sup> In our test, both browsers showed boxes, and Google Fonts had no Noto font for it.<sup>8</sup> Then ask the people who write it which font they use.
 
@@ -90,14 +90,14 @@ The version belongs in a specification when a rule has changed. Write, for examp
 
 <summary>To support a script that was added a short time ago: what is still missing? (8)</summary>
 
-* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there, for each script, whether the product sends a font or relies on the device
+* [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there, for each script, whether the product sends a font, or uses one that you chose from the fonts on people's devices
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. A new version of the standard adds no shapes to the fonts you already have
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. It can have more than one script, as Mundari does, so ask people which one they read before you look for a font
 * [Noto fonts](../fonts/noto-fonts.md): a collection of free fonts that aims to cover every script in Unicode. Look here for a font, and check that the script is in it, because the newest ones may not be
 * [Plane / Basic Multilingual Plane](plane-bmp.md): one part of the range of Unicode's numbers. Every script added since 2012 is outside the first part, so an old database setting may not save it
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. It can be in the standard for years before people have the fonts and keyboards to use it
 * [SIL fonts](../fonts/sil.md): a collection of free fonts for languages that most fonts do not support well. Look here too when your own font has no shapes for a script
-* [Surrogate pair](surrogate-pair.md): two code units that hold one character. Every letter of a script this new is stored as one in JavaScript, so a cut by a count can break any word
+* [Surrogate pair](surrogate-pair.md): two code units that hold one character. Every character of a script this new is stored as one in JavaScript, so a cut by a count can break any word
 
 </details>
 

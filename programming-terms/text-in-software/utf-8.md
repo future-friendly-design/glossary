@@ -14,7 +14,7 @@ related:
   - code-point
 child_of: character-encoding
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -59,11 +59,11 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say a name field accepts 20 grapheme clusters, and the database has room for 20 bytes. Katherine Richardson has 20 characters, takes 20 bytes, and is saved. दीपिका शर्मा (Deepika Sharma) is only 6 grapheme clusters, and takes 34 bytes. The field accepts the name. Then the database refuses it, or cuts it short ([truncation](../internationalization-and-localization/truncation.md)).<sup>4</sup>
 
-So the designer writes "20 grapheme clusters" beside the field, and asks a developer for more room in the database. How much? An example by Unicode puts a limit of 300 grapheme clusters beside one of 3000 bytes.<sup>5</sup> That is ten bytes for each cluster. So multiply the limit that people see by ten: 200 bytes for 20 clusters, and 500 for 50. If the database counts characters and not bytes, the same number leaves at least as much room.
+So the designer writes "20 grapheme clusters" beside the field, and asks a developer for more room in the database. How much? An example by Unicode puts a limit of 300 grapheme clusters beside one of 3000 bytes.<sup>5</sup> That is ten bytes for each cluster. So multiply the limit that people see by ten: 200 bytes for 20 clusters, and 500 for 50. If the database counts characters and not bytes, the same number leaves at least as much room, because each character takes at least one byte.
 
 This is a place to start, and not a guarantee. For a limit below 8, ask for more, because one short word can go over it: राष्ट्र ("nation") is 2 clusters and 21 bytes. And 20 of the family emoji take 360 bytes. So the designer also writes the message that people see when a text is too long to save.
 
-These texts show whether the database has too little room. They are for a limit of 20. For another limit, repeat राष्ट्रीय, which is 3 clusters, until just below it, and the emoji as many times as the limit. A developer saves each one and opens it again:
+These texts show whether the database has too little room. They are for a limit of 20. For a limit of 50, for example, repeat राष्ट्रीय, which is 3 clusters, 16 times, and the emoji 50 times. A developer saves each one and opens it again:
 
 | Save this | What has to happen |
 | --- | --- |
@@ -130,9 +130,9 @@ Ten times the limit is not always possible. The `varchar` in this table stops at
 
 <details>
 
-<summary>Backlinks: 7 pages that link to UTF-8</summary>
+<summary>Backlinks: 8 pages that link to UTF-8</summary>
 
-**Text encoding & character terms (6):** [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md)
+**Text encoding & character terms (7):** [Character encoding](character-encoding.md) · [Code unit](code-unit.md) · [Grapheme cluster](grapheme-cluster.md) · [Plane / Basic Multilingual Plane](plane-bmp.md) · [Surrogate pair](surrogate-pair.md) · [Unicode](unicode.md) · [UTF-16](utf-16.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 

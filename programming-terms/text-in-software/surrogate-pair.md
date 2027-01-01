@@ -16,7 +16,7 @@ related:
   - code-point
 child_of: utf-16
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -56,11 +56,11 @@ When code separates the two halves, both are broken. In our test, Chrome 159 sho
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a surrogate pair is part of the text that your product shows, and is related to the [components](../../design-terms/component.md) that take a text apart, such as a preview of a message or a heading that appears letter by letter, and to the [scripts](../../language-terms/writing-systems-and-scripts/script.md) that people write in. It matters because code can cut between the two halves, and a test with English words never shows it. So your team has to decide which texts each of these components is tried with before it is released. Then people do not find a `�` in their own words.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a surrogate pair is part of the text that your product shows, and is related to the [components](../../design-terms/component.md) that take a text apart, such as a preview of a message or a heading that appears piece by piece, and to the [scripts](../../language-terms/writing-systems-and-scripts/script.md) that people write in. It matters because code can cut between the two halves, and a test with English words never shows it. So your team has to decide which texts each of these components is tried with before it is released. Then people do not find a `�` in their own words.
 
 Say your product has a heading that appears letter by letter. The developer's code takes the heading apart with `split("")`, which cuts after every code unit,<sup>7</sup> and moves each piece by itself. "Welcome" looks right. Then the product opens in Hong Kong, and a heading has the word 𨋢 in it. That one character becomes two `�` in Chrome, and two small boxes in Firefox. The team looks for another font, which does not help.
 
-So the designer writes in the specification: "A heading appears one [grapheme cluster](grapheme-cluster.md) at a time, with each word kept together, only when all its words are in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, and the page runs from left to right. Every other heading appears as a whole." A grapheme cluster is roughly what a reader counts as one character. English is written in Latin, and Hindi in Devanagari. A developer builds this by looking up the script of every character. Characters that belong to no single script in Unicode, such as spaces, digits, punctuation, `€` and emoji, do not count.
+So the designer writes in the specification: "A heading appears one [grapheme cluster](grapheme-cluster.md) at a time only when all its words are in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, and the page runs from left to right. Each word is kept together. Every other heading appears as a whole." A grapheme cluster is roughly what a reader counts as one character. English is written in Latin, and Hindi in Devanagari. A developer builds this by looking up the script of every character. Characters that belong to no single script in Unicode, such as spaces, digits, punctuation, `€` and emoji, do not count.
 
 The designer adds these texts:
 
@@ -74,11 +74,11 @@ The designer adds these texts:
 
 To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in a line below it that does not move, with the same style and direction. The designer compares the two in Chrome and in Firefox. When the heading has finished, the shapes and their order have to be the same. The spaces between letters can differ a little, and Latin letters that the line joins into one shape, such as fi in some fonts ([ligature](../fonts/ligature.md)), can stand apart in the heading. No `�` and no box may appear, also not on the way there. If the line below has a box too, a font is missing, so repair that first. The rule has a limit: in our test, the small hook above the Hindi word नैर्ऋत्य ("south-west") became a whole र in the heading.<sup>6</sup>
 
-Why as a whole? In our test, letters came apart in [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), which [connects](../../language-terms/writing-systems-and-scripts/joining.md) them, and in [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md). A Chinese line could start with a comma, and on a page that runs from right to left, Google Maps became Maps Google.<sup>6</sup> So a script joins the first two only after somebody who reads it has compared real words, in a narrow window too.
+Why as a whole? In our test, letters came apart in [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), which [connects](../../language-terms/writing-systems-and-scripts/joining.md) them, and in [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md). A Chinese line could start with a comma, and on a page that runs from right to left, Google Maps became Maps Google.<sup>6</sup> So add another script to the rule only after somebody who reads it has compared real words, in a narrow window too.
 
-In a preview that shortens a message, cut between two grapheme clusters. The page on UTF-16 shows how to see a wrong cut.
+In a preview that [shortens](../internationalization-and-localization/truncation.md) a message, cut between two grapheme clusters. The page on UTF-16 shows how to see a wrong cut.
 
-Every script that Unicode has added since 2012 has all its characters above 65,535.<sup>8</sup> In Adlam, a script used to write Fulani, every letter is a pair. So the people whose scripts came into Unicode most recently can meet this mistake in every word they write.
+Every script that Unicode has added since 2012 has all its characters above 65,535.<sup>8</sup> In Adlam, a script used to write Fulani, every letter is stored as a pair. So the people whose scripts came into Unicode most recently can meet this mistake in every word they write.
 
 ***
 
@@ -93,7 +93,7 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 <summary>To find out why � or a box appears: was the text cut? (6)</summary>
 
 * [Code unit](code-unit.md): the smallest piece of storage an encoding uses, and one half of a pair. Code that cuts after a fixed number of these can stop between the two halves of an emoji
-* [Component](../../design-terms/component.md): a reusable piece of an interface. Look for the ones that shorten a text or show it letter by letter, because each of those can break a pair
+* [Component](../../design-terms/component.md): a reusable piece of an interface. Look for the ones that shorten a text or show it piece by piece, because each of those can break a pair
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. No font has a shape for half a character, so ask a developer where the text is cut, and do not change the font
 * [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. In Firefox, half a pair is shown as a box too, so look at the stored text before you look for another font
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut "after 20 characters" in the code can fall inside a pair, so let the layout cut the text. If nothing cuts it, check the encoding

@@ -16,7 +16,7 @@ related:
   - writing-system
 child_of: writing-system
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -55,7 +55,7 @@ The first two are easy to mix up, because software people often say "grapheme" w
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a grapheme is part of content, the words that people read and type in your product, and is related to the writing system of each language and to the [components](../../design-terms/component.md) that sort names, such as a list of contacts. It matters because software can divide a name in another way than the people who read it. So your team has to decide who it asks, in each language, what counts as one unit of writing. That has to be somebody who reads the language, because the general rules of the software do not know. Then people find a name where they look for it.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a grapheme is part of content, the words that people read and type in your product, and is related to the writing system of each language and to the [components](../../design-terms/component.md) that sort names, such as a list of contacts. It matters because software can divide a name in another way than the people who read it. So your team has to decide who can say, in each language, what counts as one unit of writing. That has to be somebody who reads the language, because the general rules of the software do not know. Then people find a name where they look for it.
 
 Say your product has a list of contacts, with a heading for each letter, and it adds Slovak. A developer sorts the names by Slovak rules, so Chovanec comes after Horváth. But the component still takes each heading from the first character of the name. So the headings are now C, H, C and I:<sup>7</sup>
 
@@ -68,9 +68,9 @@ Say your product has a list of contacts, with a heading for each letter, and it 
 
 Two headings have the same letter. So the team takes these steps:
 
-1. **Take the headings from the language that the person has chosen in your product.** [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I. Leave out a heading that the order does not keep apart: CLDR also has Ď, Ľ and Ť, but its Slovak order mixes them with D, L and T.<sup>3</sup> A developer can use [ICU](../internationalization-and-localization/icu.md), ready-made code that can build a list with these headings.<sup>8</sup> The same language has to decide the order of the names ([collation](../internationalization-and-localization/collation.md)), and the order decides the heading: Čapek stands under Č in Slovak, and under C in English.
+1. **Take the headings from the language that the person has chosen in your product.** [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I. If the order mixes the names under two headings, keep only one of the two: CLDR also has Ď, Ľ and Ť, but its Slovak order mixes them with D, L and T.<sup>3</sup> A developer can use [ICU](../internationalization-and-localization/icu.md), ready-made code that can build a list with these headings.<sup>8</sup> The same language has to decide the order of the names ([collation](../internationalization-and-localization/collation.md)), and the order decides the heading: Čapek stands under Č in Slovak, and under C in English.
 2. **Show the headings to somebody who reads Slovak,** and ask which graphemes need a heading of their own. That can be the person who translates your product. If this person does not agree with CLDR, or CLDR does not have the language, the person writes down the headings and their order. A developer then sorts the names in that order too.
-3. **Write the answer in the specification of the list.** The designer also decides where a name goes that fits no heading, such as Андрей in a Slovak list.
+3. **Write the answer in the specification of the list.** The designer also decides where to put a name that fits no heading, such as Андрей in a Slovak list.
 4. **Test it with these names, entered in this order:** Dvorák, Ivanov, Čapek, Chovanec, Ľubomír, Ďuriš, Cibula, Horváth, Lukáč, Dudáš, Андрей. The result is in the table below. Андрей stands where step 3 says.
 5. **Ask the person who reads Slovak** to look for ten names in the finished list.
 

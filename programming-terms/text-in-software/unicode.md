@@ -15,7 +15,7 @@ related:
   - characters-encoding
 child_of: characters-encoding
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,7 +49,7 @@ What Unicode does not do is just as important. Before somebody's name appears on
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), Unicode is part of the code that stores and shows text, and is related to the [components](../../design-terms/component.md) that show what people write, to the fonts, and to the scripts that your product supports. It matters because a product that uses Unicode can store a person's name and still not be able to show it. So your team has to decide what a component has to pass before its specification may say that it supports a language. Start with three checks: the text is saved, a font that your team chose shows every character that the language uses, and the shapes are the right ones, in the right places. Then people see their own words on the screen, and not a row of empty boxes.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Unicode is part of the code that stores and shows text, and is related to the [components](../../design-terms/component.md) that show what people write, to the fonts, and to the scripts that your product supports. It matters because a product that uses Unicode can store a person's name and still not be able to show it. So your team has to decide which checks a component has to pass before you say that it supports a language. Start with three checks: the text is saved, a font that your team chose shows every character that the language uses, and the shapes are the right ones, in the right places. Then people see their own words on the screen, and not a row of empty boxes.
 
 Say your product already supports Amharic, which is written in the [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). The specification of your comment component says "supports Unicode". Somebody writes the Amharic greeting ሰላም ("selam", "peace"), and it is saved correctly. But your font has no shapes for Ethiopic. If a reader's device has another font for it, the browser can use that one, which nobody on your team chose. If not, three empty boxes may appear. So "supports Unicode" says how a product stores text, and not whether people can read it.
 

@@ -18,7 +18,7 @@ related:
   - character
 child_of: character
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -38,11 +38,11 @@ A precomposed character is a single [character](character.md) that can also be s
 
 For example, `é` is one precomposed character. The same letter can also be stored as two characters: a plain `e`, and then a character that only adds the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>2</sup> A character that is added in this way is called a [combining mark](combining-mark.md).
 
-Both ways look the same on the screen, and neither is wrong. But the stored numbers are different. In [Unicode](unicode.md), the standard that aims to give every character a number, the number ([code point](code-point.md)) of the precomposed `é` is U+00E9. The two characters are U+0065 and U+0301. So software that compares the stored characters one by one does not see the same letter.
+Both ways usually look the same on the screen, and neither is wrong. But the stored numbers are different. In [Unicode](unicode.md), the standard that aims to give every character a number, the number ([code point](code-point.md)) of the precomposed `é` is U+00E9. The two characters are U+0065 and U+0301. So software that compares the stored characters one by one does not see the same letter.
 
 [Normalization](normalization.md) rewrites text so that every `é` is stored in the same way.<sup>3</sup> A form called NFC usually gives precomposed characters.<sup>4</sup> Another form, NFD, takes them apart:<sup>5</sup> `é` into a letter and a [mark](../../language-terms/writing-systems-and-scripts/mark.md), and the Korean syllable `한` into its three letters.
 
-A letter with a mark is not always one character, even in NFC. The Yoruba letter ẹ́ has no precomposed character.<sup>6</sup> The Hindi letter क़ does have one, U+0958. But it is on a list of exceptions that NFC always stores in parts: the consonant, and then the dot below it.<sup>7</sup>
+A letter with a mark is not always one character, even in NFC. The Yoruba letter ẹ́ has no precomposed character.<sup>6</sup> The Hindi letter क़ does have one, U+0958. But it is an exception: NFC always turns it into two characters, the consonant and then the dot below it.<sup>7</sup>
 
 ### Why it matters in design systems
 

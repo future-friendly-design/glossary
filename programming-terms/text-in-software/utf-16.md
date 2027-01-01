@@ -36,7 +36,7 @@ tags:
 
 UTF-16 stores Unicode text in 16-bit units, using one or two units for each character.<sup>1</sup>
 
-For example, `A`, `é` and `न`, used to write Hindi, take one unit each, and 👍 takes two. A bit is a 0 or a 1, the smallest thing that a computer stores. Sixteen bits are two bytes, and hold one number. Such a unit is called a [code unit](code-unit.md).
+For example, `A`, `é` and `न`, used to write Hindi, take one unit each, and 👍 takes two. A bit is a 0 or a 1, the smallest thing that a computer stores. Sixteen bits are one unit: two bytes, which hold one number. Such a unit is called a [code unit](code-unit.md).
 
 [Unicode](unicode.md), the standard that aims to give every [character](character.md) a number, decides which characters get two. One unit can hold a number up to 65,535. Those numbers are the first [plane](plane-bmp.md) of Unicode, and most characters in everyday use are there.<sup>2</sup> A character with a higher number gets two units, called a [surrogate pair](surrogate-pair.md). Most emoji get a pair, and so do some [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md), and all letters of some [scripts](../../language-terms/writing-systems-and-scripts/script.md) that people use today, such as Adlam.<sup>3</sup>
 
@@ -64,12 +64,12 @@ Say your team writes the specification of a message field. The designer lists th
 | "Send" is off while the field is empty | Yes. An empty text has a length of 0 |
 | The counter shows how much room is left | No. Count grapheme clusters |
 | The preview shows the first 40 grapheme clusters of the message | No. A cut by `length` can fall inside an emoji |
-| The name of the sender fits in its column | No. Measure the width, because a count does not say how wide a text is |
+| The name of the sender fits in its column | No. Measure the width, as the page on [spacing combining marks](spacing-combining-mark.md) shows, because a count does not say how wide a text is |
 | The message fits in the database, where the product keeps its saved data | Only if the database counts UTF-16 units too, as one kind of text in SQL Server does.<sup>6</sup> Others count bytes or characters |
 
-To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The number on the counter has to change by one. A name such as Anna does not show this, because clusters, characters and `length` all give 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to show the whole family at its end, before any dots. A 👍 can hide a mistake here, because it is only one character.
+To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The number on the counter has to change by one. A name such as Anna does not show this, because clusters, characters and `length` all give 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to end with the whole emoji, or with the whole emoji and then three dots. A 👍 can hide a mistake here, because it is only one character.
 
-The server, the computer that receives the message, can count in another way. 👨‍👩‍👧 is 1 for the counter, 8 for a server that counts UTF-16 units, and 5 for one that counts characters, as Python does.<sup>7</sup> If both have the same limit, a message with such emoji can be too long for the server while the counter still shows room. Then the server can refuse it. So ask what the server counts.
+The server, the computer that receives the message, can count in another way. 👨‍👩‍👧 is 1 for the counter, 8 for a server that counts UTF-16 units, and 5 for one that counts characters, as Python does.<sup>7</sup> If both have the same limit, a message with such emoji can be too long for the server while the counter still shows room. Then the server can refuse it. So ask a developer what the server counts, and to make it count grapheme clusters too.
 
 ***
 
@@ -81,7 +81,7 @@ The server, the computer that receives the message, can count in another way. �
 
 <details>
 
-<summary>To count what people type: why is one emoji two? (7)</summary>
+<summary>To count what people type: why is one emoji two? (8)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. One takes one unit or two, so a name can be "longer" in the code than its number of characters
 * [Code unit](code-unit.md): the smallest piece of storage an encoding uses, two bytes here. The `length` of a text in JavaScript counts these, so it is the wrong number to show to a person
@@ -89,6 +89,7 @@ The server, the computer that receives the message, can count in another way. �
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there which rules may use `length`, so that each team does not have to find out
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Show this count in a form, so that one emoji uses up one
 * [Plane / Basic Multilingual Plane](plane-bmp.md): one part of the range of Unicode's numbers. Characters outside the first part, such as most emoji, are the ones that need two units
+* [Spacing combining mark](spacing-combining-mark.md): a mark with a width of its own. Two names with the same `length` can need different amounts of room, so measure the text and do not count it
 * [Surrogate pair](surrogate-pair.md): the two units that hold one of those characters. Code that cuts text between them breaks the character
 
 </details>

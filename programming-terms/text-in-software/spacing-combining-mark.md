@@ -20,7 +20,7 @@ related:
   - unicode
 child_of: combining-mark
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,17 +42,17 @@ For example, in [Devanagari](../../language-terms/writing-systems-and-scripts/de
 
 A spacing combining mark is one of the three kinds of [combining mark](combining-mark.md), a character that attaches to one before it. [Unicode](unicode.md), the standard that aims to give every character a number, gives this kind the short name `Mc`.<sup>2</sup> These are common in [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md), where many vowel marks ([matra](../../language-terms/writing-systems-and-scripts/matra.md)s) sit beside the consonant and occupy real horizontal space.
 
-The other two kinds go somewhere else. A nonspacing mark, such as most [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), sits above, below or through the character. An [enclosing mark](enclosing-mark.md) goes around it. Only the spacing kind has a width of its own.
+The other two kinds go somewhere else. A nonspacing mark, such as most [accents](../../language-terms/writing-systems-and-scripts/diacritic.md), usually sits above, below or through the character. An [enclosing mark](enclosing-mark.md) goes around it. Only the spacing kind has a width of its own.
 
 A consonant and its spacing combining mark usually count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>3</sup> So `क` counts as one and का counts as one, and का is wider.
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a spacing combining mark is part of the text in your labels, and is related to the [components](../../design-terms/component.md) that hold that text, such as a table or a tag, and to the scripts that your product supports. It matters because two words can have the same number of units for a reader, and need different amounts of room. So your team has to decide how a component gets its width: from the text itself, measured in its [font](../fonts/font.md), and not from a count. Then the end of a name is not cut off.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a spacing combining mark is part of content, such as the text in your labels, and is related to the [components](../../design-terms/component.md) that hold that text, such as a table or a tag, and to the scripts that your product supports. It matters because two words can have the same number of units for a reader, and need different amounts of room. So your team has to decide how a component gets its width: from the text itself, measured in its [font](../fonts/font.md), and not from a count. Then the end of a name is not [cut off](../internationalization-and-localization/truncation.md).
 
 Say your product shows a table of names. A developer gives the column room for a number of grapheme clusters, and tests it with the Hindi name नमन (Naman), which fits. Then दीपिका (Deepika) signs up. A reader counts three units in each name, but each unit of दीपिका has a vowel mark that takes up room. In our test with six Devanagari fonts, दीपिका was 46 to 70 percent wider than नमन. A single का was 34 to 48 percent wider than `क`.<sup>4</sup> So the end of the longer name is cut off.
 
-The designer changes the specification of the table: "The column grows with the longest name. If there is no more room, the name continues on a second line, also when it is one word." On a web page, a developer then takes away the fixed width, and the browser measures the text by itself. In our test, a browser did not break दीपिका by itself, so the developer has to allow that in the code.<sup>5</sup> Some code has to know the width before the text is shown, for example in a chart. There the developer can ask the browser with `measureText()`, which gives back the width of a text in a font.<sup>6</sup> The font has to be loaded first.
+The designer changes the specification of the table: "The column grows with the longest name. If there is no more room, the name continues on a second line, also when it is one word." On a web page, a developer then takes away the fixed width, and the browser measures the text by itself. In our test, a browser did not continue दीपिका on a second line by itself, so the developer has to allow that in the code.<sup>5</sup> Some code has to know the width before the text is shown, for example in a chart. There the developer can ask the browser with `measureText()`, which gives back the width of a text in a font.<sup>6</sup> The font has to be loaded first.
 
 Test the table with names that have these marks, such as दीपिका. A name such as नमन has none, so it does not show the problem. For more names, and for longer words, ask somebody who reads the [language](../../language-terms/linguistics/language.md).
 
@@ -95,19 +95,20 @@ Test the table with names that have these marks, such as दीपिका. A n
 
 <details>
 
-<summary>To count, cut or select text: what belongs together? (3)</summary>
+<summary>To count, cut or select text: what belongs together? (4)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. The mark is one of its own, so का counts as two in the code
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It usually holds the consonant and its mark, so a cursor has to pass both in one step
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. When a cut leaves out a vowel mark, the reader sees another syllable
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. These marks make a name wider, so decide first whether that name may be cut at all
 
 </details>
 
 <details>
 
-<summary>Backlinks: 4 pages that link to Spacing combining mark</summary>
+<summary>Backlinks: 5 pages that link to Spacing combining mark</summary>
 
-**Text encoding & character terms (3):** [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme cluster](grapheme-cluster.md)
+**Text encoding & character terms (4):** [Combining mark](combining-mark.md) · [Enclosing mark](enclosing-mark.md) · [Grapheme cluster](grapheme-cluster.md) · [UTF-16](utf-16.md)
 
 **Writing systems & script terms (1):** [Mark](../../language-terms/writing-systems-and-scripts/mark.md)
 
