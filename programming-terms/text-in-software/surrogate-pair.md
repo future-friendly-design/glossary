@@ -60,7 +60,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product has a heading that appears piece by piece. The developer's code takes the heading apart with `split("")`, which cuts after every code unit,<sup>7</sup> and moves each piece by itself. "Welcome" looks right. Then the product opens in Hong Kong, and a heading has the word 𨋢 in it. That one character becomes two � in Chrome, and two small boxes in Firefox. The team looks for another font, which does not help.
 
-So the designer writes in the specification: "A heading appears one [grapheme cluster](grapheme-cluster.md) at a time only when all its words are in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, and the page runs from left to right. No word is cut at the end of a line. Every other heading appears as a whole." A grapheme cluster is roughly what a reader counts as one character. English is written in Latin, and Hindi in Devanagari. A developer builds this by looking up the script of every character. Characters that belong to no single script in Unicode, such as spaces, digits, punctuation, € and emoji, do not count.
+So the designer writes in the specification: "A heading appears one [grapheme cluster](grapheme-cluster.md) at a time only when all its words are in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, and the page runs from left to right. In such a heading, no word is cut at the end of a line. Every other heading appears as a whole." A grapheme cluster is roughly what a reader counts as one character. English is written in Latin, and Hindi in Devanagari. A developer builds this by looking up the script of every character. Characters that belong to no single script in Unicode, such as spaces, digits, punctuation, € and emoji, do not count.
 
 The designer adds these texts:
 
@@ -96,7 +96,7 @@ Every script that Unicode has added since 2012 has all its characters above 65,5
 * [Component](../../design-terms/component.md): a reusable piece of an interface. Look for the ones that shorten a text or show it piece by piece, because each of those can break a pair
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. No font has a shape for half a character, so ask a developer where the text is cut, and do not change the font
 * [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. In Firefox, half a pair is shown as a box too, so look at the stored text before you look for another font
-* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut "after 20 characters" in the code can fall inside a pair, so let the layout cut the text. If nothing cuts it, check the encoding
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. A cut "after 20 characters" in the code can fall inside a pair, so ask the developer to cut between grapheme clusters. If nothing cuts it, check the encoding
 * [Unicode](unicode.md): the standard that gives every character a number. It keeps a range of numbers for the halves of a pair, so software can see that half a pair is a mistake
 
 </details>
